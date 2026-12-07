@@ -25,6 +25,9 @@ const MARGIN = Number(process.env.MARGIN ?? 40)
 const GAP = Number(process.env.GAP ?? 25)
 /** opening moves the learner rehearses by hand may trail the engine's best by this much */
 const WALK_MARGIN = Number(process.env.WALK_MARGIN ?? 60)
+/** traps: walking INTO a trap rehearses the trapper's dubious moves on purpose (the Englund's 1...e5,
+    Scholar's Qh5) — they only must not be outright blunders; the punishing blows stay strict puzzles */
+const TRAP_WALK_MARGIN = Number(process.env.TRAP_WALK_MARGIN ?? 250)
 
 const mod = await import(resolve(file))
 const lessons: Lesson[] = Object.values(mod).filter(Array.isArray).flat() as Lesson[]
@@ -199,8 +202,9 @@ if (engineOn) {
           const m = c.move(san)
           if (m.color !== st.side) continue
           const u = m.from + m.to + (m.promotion ?? '')
-          const g = await gapOf(fen, u, WALK_MARGIN)
-          if (g.gap > WALK_MARGIN) bad(`${tag}: walk move ${m.san} is ${g.gap}cp worse than engine ${g.best}`)
+          const limit = l.category === 'traps' ? TRAP_WALK_MARGIN : WALK_MARGIN
+          const g = await gapOf(fen, u, limit)
+          if (g.gap > limit) bad(`${tag}: walk move ${m.san} is ${g.gap}cp worse than engine ${g.best}`)
         }
       }
       if (st.kind === 'quiz') {
