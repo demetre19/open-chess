@@ -30,6 +30,7 @@ import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
 import { LogicTrain, moveLabel, type LogicStep } from '../../board/LogicTrain'
 import { Chess } from 'chess.js'
 import { useSettings } from '../../settings'
+import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
 import { TurnBadge } from '../../board/TurnBadge'
 import { GlossaryText } from '../glossary/GlossaryText'
 
@@ -243,6 +244,11 @@ export default function DrillTrainer() {
     }
   }, [drill.walkFens])
 
+  // Cmd/Ctrl+Z takes back a frozen mistake
+  useUndoRedoInput(
+    () => drill.frozen && drill.undoMiss(),
+    () => undefined,
+  )
   const shapes: DrawShape[] | undefined = useMemo(() => {
     if (!drill.correctArrow || drill.phase !== 'missed') return undefined
     return [uciArrow(drill.correctArrow, 'green'), ...(drill.frozen ? [uciArrow(drill.frozen.wrong, 'red')] : [])]

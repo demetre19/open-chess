@@ -117,6 +117,11 @@ export default function LessonPlayer() {
     }
   }, [lesson])
   const [finished, setFinished] = useState(false)
+  // the undo shortcut is bound once; it reads the lesson's position through these
+  const goToRef = useRef<(i: number) => void>(() => undefined)
+  const finishedRef = useRef(false)
+  const stepIdxRef = useRef(0)
+  const lessonLenRef = useRef(0)
   const [mistakes, setMistakes] = useState<FixItem[]>([])
   const step: LessonStep | undefined = lesson?.steps[stepIdx]
   /** the index the step's texts are keyed by */
@@ -409,6 +414,16 @@ export default function LessonPlayer() {
       pz.undoFrozen()
       return
     }
+    // Cmd/Ctrl+Z outside a game: back through the lesson — the finish screen returns to the last
+    // step, any other step to the one before, each re-showing its answer
+    if (finishedRef.current) {
+      goToRef.current(lessonLenRef.current - 1)
+      return
+    }
+    if (step && step.kind !== 'practice' && step.kind !== 'walk') {
+      if (stepIdxRef.current > 0) goToRef.current(stepIdxRef.current - 1)
+      return
+    }
     if (!step || step.kind !== 'practice') return
     if (!chess.current.history().length) return
     // drop any reply still on its way, then rewind to the player's own decision point
@@ -575,6 +590,10 @@ export default function LessonPlayer() {
     setFinished(false)
     setStepIdx(Math.max(0, Math.min(i, lesson.steps.length - 1)))
   }
+  goToRef.current = goTo
+  finishedRef.current = finished
+  stepIdxRef.current = stepIdx
+  lessonLenRef.current = lesson.steps.length
   const skip = () => {
     if (stepIdx < lesson.steps.length - 1) goTo(stepIdx + 1)
     else {
@@ -666,6 +685,9 @@ export default function LessonPlayer() {
                   ))}
                 </div>
                 <div className="mt-4 grid gap-2">
+                  <button className="btn btn-lg" onClick={() => goTo(lesson.steps.length - 1)} data-testid="review-last">
+                    <ArrowUUpLeft size={20} weight="bold" /> {t('lessons.reviewLast')}
+                  </button>
                   {mistakes.length > 0 && (
                     <button className="btn btn-lg border-2 border-danger/50 bg-danger/10 font-bold" onClick={() => nav(`/practice/lesson/${lesson.id}`)} data-testid="fix-again">
                       {t('lessons.fix.waiting', { count: mistakes.length })} · {t('lessons.fix.start')}

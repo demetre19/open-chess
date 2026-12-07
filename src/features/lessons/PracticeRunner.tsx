@@ -22,6 +22,7 @@ import { uciArrow } from '../../board/shapes'
 import { LESSONS } from './lessonData'
 import { SYSTEMS } from './systems'
 import { hasDrill } from './systems/drill'
+import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
 import { TurnBadge } from '../../board/TurnBadge'
 import { GlossaryText } from '../glossary/GlossaryText'
 import {
@@ -201,6 +202,11 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   const left = queue?.length ?? 0
   const progress = total ? Math.min(1, (outcomes.current.size + (done ? 1 : 0)) / total) : 0
 
+  // Cmd/Ctrl+Z takes back a frozen mistake
+  useUndoRedoInput(
+    () => pz.frozen && pz.undoFrozen(),
+    () => undefined,
+  )
   const boxedHighlights = useMemo(() => {
     const aids = board.fen ? teachingSquares(board.fen) : null
     if (!aids) return board.highlights
