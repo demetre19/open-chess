@@ -7735,6 +7735,2277 @@
           "10": "Il Bianco finalmente sviluppa e cerca Nb5 o pressione su e5."
         }
       }
+    },
+    "beat-caro-kann-setup": {
+      "title": "Battere la Caro: due cavalli fin dalla prima mossa",
+      "intro": "La Caro-Kann vuole una cosa sola: un pedone in d5, un pedone in c6 e una partita tranquilla. Tu rifiuti con due cavalli, un pedone in d4 e una lotta per e5. Gioca ogni linea a mano, poi a memoria.",
+      "steps": [
+        "La tua struttura obiettivo: cavalli in f3 e c3, un pedone in e5 e h4–h5 contro l'alfiere nero. Il muro c6–d5 è solido, quindi attacchi i pezzi attorno a esso, mai il muro stesso.",
+        "Il Nero inchioda subito. Segui le frecce e leggi cosa vuole ciascuna parte.",
+        "La stessa linea …Bg4 a memoria.",
+        "Perché il Bianco risponde a …Bg4 con Be2 invece di h3?",
+        "Il Nero cattura in e4. La donna esce e la colonna e diventa un'arma.",
+        "La linea …dxe4 a memoria.",
+        "Il Nero spinge …d4. A memoria: scansati, poi colpisci il pedone con c3.",
+        "Il Nero gioca …Bf5. A memoria: insegui l'alfiere e costruisci l'attacco.",
+        "Qual è l'unica regola dietro tutte e quattro queste linee?",
+        "Il Nero ha appena bloccato la colonna e con …Ngf6. Puniscilo.",
+        "L'hai giocata in quattro modi. Le stesse prime due mosse ogni volta; poi Be2 contro l'inchiodatura, Qe2 contro lo scambio, Ne2–c3 contro …d4 e h4–Ne5 contro …Bf5. Ora: come stringere la posizione."
+      ],
+      "why": {
+        "3": "h3 costa un tempo e lascia una piccola debolezza; Be2 sviluppa e prepara Nxe2 se il Nero scambia. All'inchiodatura si risponde con lo sviluppo, non con una mossa di pedone.",
+        "8": "La Caro è una struttura, non un trucco. Prima i cavalli, d4 quando è sostenuto, e5 quando il cavallo f6 può essere cacciato: quest'ordine funziona contro la cattura, la spinta e l'inchiodatura.",
+        "9": "Nd6 è matto: il cavallo dà scacco al re in e8 e ogni casa di fuga è occupata dai pezzi stessi del Nero. Il pedone e7 è inchiodato dalla donna in e2, quindi non può catturare."
+      },
+      "options": {
+        "3": [
+          "Sviluppare l'alfiere tiene h3 in riserva e permette al cavallo di ricatturare senza indebolire l'ala di re",
+          "La mossa di pedone h3 qui è illegale",
+          "Sviluppare l'alfiere vince subito un pedone"
+        ],
+        "8": [
+          "Sviluppa prima i cavalli e solo dopo metti un pedone in d4 — i cavalli devono essere pronti a ricatturare o a occupare e5",
+          "Scambia ogni pezzo il più velocemente possibile",
+          "Arrocca sempre lungo"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "Prendi il centro e apri entrambi gli alfieri prima che il muro c6–d5 sia completo.",
+          "2": "Prima il cavallo: sostiene e5 e mantiene d4 flessibile.",
+          "4": "Il secondo cavallo attacca d5 ed è pronto a ricatturare in e4.",
+          "6": "Affronta l'inchiodatura senza indebolirti: Be2 tiene h3 in riserva e permette al cavallo di ricatturare.",
+          "8": "Ora entra il pedone: d4 sostiene e5 e sfida il centro del Nero.",
+          "10": "Caccia il cavallo f6: il pedone e5 gli toglie f6 e d6.",
+          "12": "Il cavallo punta verso e6/f7; il Nero deve prima rispondere allo scambio degli alfieri.",
+          "14": "Riprendi con il cavallo: la colonna e resta chiusa e il cavallo può andare in f4 o g3."
+        },
+        "2": {
+          "0": "Prendi il centro e apri entrambi gli alfieri prima che il muro c6–d5 sia completo.",
+          "2": "Prima il cavallo: sostiene e5 e mantiene d4 flessibile.",
+          "4": "Il secondo cavallo attacca d5 ed è pronto a riprendere in e4.",
+          "6": "Affronta l'inchiodatura senza indebolirti: Be2 tiene h3 in riserva e permette al cavallo di riprendere.",
+          "8": "Ora entra il pedone: d4 sostiene e5 e sfida il centro del Nero.",
+          "10": "Caccia il cavallo in f6: il pedone e5 toglie f6 e d6 al Nero.",
+          "12": "Il cavallo punta verso e6/f7; il Nero deve prima rispondere allo scambio degli alfieri.",
+          "14": "Riprendi con il cavallo: la colonna e resta chiusa e il cavallo può andare in f4 o g3."
+        },
+        "4": {
+          "0": "Stessa prima mossa: e4.",
+          "2": "Il cavallo sostiene e5 e il prossimo d4.",
+          "4": "Il cavallo offre il pedone e4: se il Nero lo prende, riprende con tempo.",
+          "6": "Riprendi al centro: il cavallo in e4 colpisce c5, d6 e f6.",
+          "8": "La donna sostiene il cavallo sulla colonna e e prepara il matto con Nd6.",
+          "10": "Riprendi con la donna: si apre la colonna e e il …Nd7 del Nero deve guardarsi da Ne5.",
+          "12": "L'alfiere prende la diagonale a2–g8 e mira a f7.",
+          "14": "La donna torna in e2, mantenendo la colonna e e coprendo d3.",
+          "16": "Il cavallo arriva in e5, colpendo f7 e d7; il Nero deve scambiare o ritirarsi."
+        },
+        "5": {
+          "0": "Stessa prima mossa: e4.",
+          "2": "Il cavallo sostiene e5 e il prossimo d4.",
+          "4": "Il cavallo offre il pedone e4: se il Nero lo prende, riprende con tempo.",
+          "6": "Riprendi al centro: il cavallo in e4 colpisce c5, d6 e f6.",
+          "8": "La donna sostiene il cavallo sulla colonna e e prepara il matto con Nd6.",
+          "10": "Riprendi con la donna: si apre la colonna e e il …Nd7 del Nero deve guardarsi da Ne5.",
+          "12": "L'alfiere prende la diagonale a2–g8 e mira a f7.",
+          "14": "La donna torna in e2, mantenendo la colonna e e coprendo d3.",
+          "16": "Il cavallo arriva in e5, colpendo f7 e d7; il Nero deve scambiare o ritirarsi."
+        },
+        "6": {
+          "0": "e4: l'inizio non cambia mai.",
+          "2": "Sviluppa il cavallo e mantieni il centro flessibile.",
+          "4": "Il cavallo attacca d5; …d4 è l'alternativa per il Nero.",
+          "6": "Spostati e preparati a bloccare d4 con c3.",
+          "8": "c3 colpisce subito il pedone in d4 e apre al donna la strada verso a4.",
+          "10": "Riprendi: il pedone in d4 è ora isolato e bloccato dal cavallo.",
+          "12": "La donna inchioda il cavallo in c6 e mira a e5, la casa che d4 non può coprire.",
+          "14": "Il cavallo prende in d4: il pedone cade e il cavallo in c6 resta inchiodato."
+        },
+        "7": {
+          "0": "e4.",
+          "2": "Prima il cavallo, come sempre.",
+          "4": "Il cavallo offre il pedone in e4.",
+          "6": "Riprendi; l'alfiere in f5 è il bersaglio.",
+          "8": "Il cavallo attacca l'alfiere in f5 e libera e4.",
+          "10": "Guadagna spazio e minaccia h5, intrappolando l'alfiere.",
+          "12": "Il cavallo prende in e5 e colpisce f7; l'alfiere in h7 è quasi intrappolato.",
+          "14": "La donna si unisce all'attacco su f7 e h7."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Il Nero prepara …d5 con il pedone c, così un pedone può riprendere al centro.",
+          "3": "Il Nero rivendica il centro e ti invita a cambiare o spingere — è tutto il senso della Caro.",
+          "5": "Il Nero inchioda il cavallo in c3 e mira a …Bxf3, sperando di rovinare i tuoi pedoni.",
+          "7": "Il Nero costruisce il muro solido e per ora tiene l'alfiere in c8 dietro di esso.",
+          "9": "Il Nero sviluppa e colpisce e4, cercando di costringerti a difendere o cambiare.",
+          "11": "Il Nero ritira il cavallo e prepara …c5 contro il tuo pedone in d4.",
+          "13": "Il Nero cambia l'alfiere per lasciarti con un cavallo in e2 e senza la coppia degli alfieri.",
+          "15": "Il Nero completa lo sviluppo e prepara l'arrocco; il pedone in e5 è ancora una spina."
+        },
+        "2": {
+          "1": "Il Nero prepara …d5 con il pedone c, così un pedone può riprendere al centro.",
+          "3": "Il Nero rivendica il centro e ti invita a cambiare o spingere — è tutto il senso della Caro.",
+          "5": "Il Nero inchioda il cavallo in c3 e mira a …Bxf3, sperando di rovinare i tuoi pedoni.",
+          "7": "Il Nero costruisce il muro solido e per ora tiene l'alfiere in c8 dietro di esso.",
+          "9": "Il Nero sviluppa e colpisce e4, cercando di costringerti a difendere o cambiare.",
+          "11": "Il Nero ritira il cavallo e prepara …c5 contro il tuo pedone in d4.",
+          "13": "Il Nero cambia l'alfiere per lasciarti con un cavallo in e2 e senza la coppia degli alfieri.",
+          "15": "Il Nero completa lo sviluppo e prepara l'arrocco; il pedone in e5 è ancora una spina."
+        },
+        "4": {
+          "1": "Il Nero prepara …d5 con il pedone c.",
+          "3": "Il Nero rivendica il centro e invita allo scambio.",
+          "5": "Il Nero cattura il pedone e4 — la mossa su cui si fonda tutta la Caro.",
+          "7": "Il Nero si sviluppa e attacca il cavallo in e4, sperando di scambiarlo.",
+          "9": "Il Nero scambia il cavallo per smorzare il tuo attacco e aprire la colonna e.",
+          "11": "Il Nero si sviluppa e prepara …Nf6, ma la colonna e è pericolosa.",
+          "13": "Il Nero contesta la colonna e e punta a …Bg4.",
+          "15": "Il Nero inchioda il cavallo in f3 e prepara …Be6.",
+          "17": "Il Nero blocca la colonna e e sfida il cavallo in e5."
+        },
+        "5": {
+          "1": "Il Nero prepara …d5 con il pedone c.",
+          "3": "Il Nero rivendica il centro e invita allo scambio.",
+          "5": "Il Nero cattura il pedone e4 — la mossa su cui si fonda tutta la Caro.",
+          "7": "Il Nero si sviluppa e attacca il cavallo in e4, sperando di scambiarlo.",
+          "9": "Il Nero scambia il cavallo per smorzare il tuo attacco e aprire la colonna e.",
+          "11": "Il Nero si sviluppa e prepara …Nf6, ma la colonna e è pericolosa.",
+          "13": "Il Nero contesta la colonna e e punta a …Bg4.",
+          "15": "Il Nero inchioda il cavallo in f3 e prepara …Be6.",
+          "17": "Il Nero blocca la colonna e e sfida il cavallo in e5."
+        },
+        "6": {
+          "1": "Il Nero prepara …d5 con il pedone c.",
+          "3": "Il Nero rivendica il centro.",
+          "5": "Il Nero avanza oltre il tuo cavallo, guadagnando spazio e colpendo c3.",
+          "7": "Il Nero sostiene d4 e prepara …Nc6 per accumulare pressione sul pedone.",
+          "9": "Il Nero difende d4 e si sviluppa, invitandoti a catturare.",
+          "11": "Il Nero scambia in d4, lasciando il pedone isolato ma attivo.",
+          "13": "Il Nero difende d4 con la donna e punta a b2.",
+          "15": "Il Nero apre l'alfiere e prepara l'arrocco."
+        },
+        "7": {
+          "1": "Il Nero prepara …d5 con il pedone c.",
+          "3": "Il Nero rivendica il centro.",
+          "5": "Il Nero cattura il pedone e4.",
+          "7": "Il Nero sviluppa l'alfiere fuori dalla catena — l'orgoglio della Caro.",
+          "9": "Il Nero arretra e mantiene l'alfiere sulla diagonale h7–g6.",
+          "11": "Il Nero ferma h5 e dà all'alfiere una casa di fuga.",
+          "13": "Il Nero mette al sicuro l'alfiere, ma ora è un bersaglio.",
+          "15": "Il Nero attacca la donna e indebolisce f7 e h6."
+        }
+      }
+    },
+    "beat-caro-kann-1": {
+      "title": "Batti la Caro: stringi il pedone d4",
+      "intro": "Il muro della Caro ha due punti portanti: il pedone c6 e la casa d4. Scopri perché …d4 trasforma un pedone forte in un bersaglio e come il cavallo in c6 diventa un peso.",
+      "steps": [
+        "Quando il Nero spinge …d4, il pedone lascia indietro il cavallo in c6 e finisce su una casa che il tuo pedone c3 e il cavallo e2 possono colpire. Un pedone che non può essere difeso da altri pedoni è un bersaglio, non un guadagno di spazio.",
+        "Il blocco: Ne2, c3 e Nexd4. Il cavallo in d4 non può essere scacciato con …c5 o …e5 senza aprire linee per i tuoi pezzi, e il cavallo in c6 non ha pedoni che lo sostengano.",
+        "Perché …d4 è un rischio strategico per il Nero?",
+        "Il Nero ha difeso d4 con …e5, ma il cavallo in c6 è inchiodato. Prendi il pedone gratis.",
+        "Il pedone c6 è la base del muro. Qa4 inchioda il cavallo che lo difende, e Nb5 o Nxd4 rimuove l'ultimo sostegno. Attacca la base, non il muro.",
+        "Ora la donna del Nero difende d4. Qual è la continuazione più pulita per il Bianco?",
+        "Ricostruisci a memoria la posizione con …d4 e prendi il pedone.",
+        "Due bersagli, due strumenti: c3 più Ne2 contro il pedone d4, Qa4 più Nb5 contro la base c6. Quando il Nero mantiene intatto il muro, la stessa logica dice: colpisci e5 e l'alfiere in h7."
+      ],
+      "why": {
+        "2": "Lo spazio è utile solo se il pedone può essere sostenuto. Qui c3 e Ne2 attaccano d4 insieme, e i pezzi del Nero sono troppo indietro per difenderlo comodamente.",
+        "3": "Il cavallo in c6 non può ricatturare: spostarlo espone il re a Qa4+. Nxe5 vince un pedone, e il pedone d4 è ancora sotto attacco dal cavallo in e2 e dal pedone c3.",
+        "5": "Nexd4 vince il pedone e mantiene inchiodato il cavallo in c6. Se il Nero ricattura, l'inchiodatura e la colonna c aperta ti restituiscono l'iniziativa con gli interessi."
+      },
+      "options": {
+        "2": [
+          "Il pedone lascia indietro il cavallo in c6 e diventa un bersaglio per c3 e Ne2",
+          "Vince un pedone con la forza",
+          "Apre l'alfiere in c8"
+        ],
+        "5": [
+          "Nexd4 — prendi il pedone che la donna non può davvero mantenere",
+          "Scambia subito le donne",
+          "Ritira il cavallo in c1"
+        ]
+      },
+      "notes": {
+        "6": {
+          "0": "e4: l'inizio non cambia mai.",
+          "2": "Sviluppa il cavallo e mantieni flessibile il centro.",
+          "4": "Il cavallo attacca d5; …d4 del Nero è l'alternativa.",
+          "6": "Fatti da parte e preparati a bloccare d4 con c3.",
+          "8": "c3 colpisce subito il pedone d4 e apre alla donna la strada verso a4.",
+          "10": "Ricattura: il pedone d4 è ora isolato e bloccato dal cavallo.",
+          "12": "La donna inchioda il cavallo in c6 e punta e5, la casa che d4 non può coprire.",
+          "14": "Il cavallo prende d4: il pedone cade e il cavallo c6 è ancora inchiodato."
+        }
+      },
+      "theirNotes": {
+        "6": {
+          "1": "Il Nero prepara …d5 con il pedone c.",
+          "3": "Il Nero conquista il centro.",
+          "5": "Il Nero spinge oltre il tuo cavallo, guadagnando spazio e colpendo c3.",
+          "7": "Il Nero sostiene d4 e prepara …Nc6 per accumulare pressione sul pedone.",
+          "9": "Il Nero difende d4 e si sviluppa, invitandoti a prendere.",
+          "11": "Il Nero cambia su d4, lasciando il pedone isolato ma attivo.",
+          "13": "Il Nero difende d4 con la donna e punta b2.",
+          "15": "Il Nero apre l'alfiere e prepara l'arrocco."
+        }
+      }
+    },
+    "beat-caro-kann-2": {
+      "title": "Batti la Caro: matti e inchiodature",
+      "intro": "La Caro genera due tipi di trappole: la morsa di inchiodatura e scambio del Nero, e le reti di matto che il Bianco ottiene quando si apre la colonna e. Impara a riconoscere entrambe, poi rivolgile contro il Nero.",
+      "steps": [
+        "La trappola di sistema del Nero è l'inchiodatura: …Bg4 ti costringe a scegliere tra h3 (una debolezza) e Be2 (uno scambio). Se ti distrai, …Bxf3 e …dxe4 ti lasciano con pedoni doppiati e senza la coppia degli alfieri. L'antidoto è Be2 e una rapida ricattura con Ne2.",
+        "Qual è la vera minaccia del Nero dopo …Bg4?",
+        "Il Nero ha appena giocato …Ngf6 dopo Qe2. Perché è una mossa perdente?",
+        "Infliggi il matto soffocato.",
+        "Ricostruisci a memoria l'attacco …Bf5 — la posizione in cui l'alfiere del Nero è il bersaglio.",
+        "Il Nero ha completato lo sviluppo con …Bg7 e ha lasciato f7 al re. Sfondare.",
+        "Perché …Bg7 perde per forza?",
+        "Ricorda i segnali: un cavallo c6 inchiodato, un re su e8 dietro i propri pezzi, un alfiere sepolto su h7 e una donna su e2 che fronteggia la colonna e. Due segnali insieme significano calcolare — di solito il matto c'è."
+      ],
+      "why": {
+        "1": "L'inchiodatura non è un colpo immediato. È una morsa strutturale: …Bxf3 e …dxe4. Be2 si sviluppa attraverso di essa, e Nxe2 mantiene sani i tuoi pedoni.",
+        "2": "La colonna e è un'autostrada verso il re. …Ngf6 occupa le caselle di fuga di e8 e blocca l'alfiere, così il cavallo su e4 arriva su d6 con matto. Il pedone e7 è inchiodato e non può prendere.",
+        "3": "Nd6#: il re è soffocato dal suo stesso esercito. Questo è il peggior incubo del giocatore di Caro e il motivo per cui 5.Qe2 è una vera arma, non una mossa tranquilla.",
+        "5": "Nxf7! elimina la copertura del re. Dopo Kxf7, Qxe6+ è un attacco doppio al re e all'alfiere h7, e Qf7# chiude la rete. L'alfiere su c4 fissa f7 dalla nona mossa.",
+        "6": "La casella f7 ha un solo difensore, il re. Nxf7 lo trascina fuori, Qxe6+ colpisce l'alfiere su h7, e la donna arriva su f7 con matto. Le mosse di sviluppo che ignorano f7 sono l'abitudine fatale del giocatore di Caro."
+      },
+      "options": {
+        "1": [
+          "Cambia su f3 e su e4, lasciandoti con pedoni doppiati e una struttura passiva",
+          "Matto su h2 alla prossima mossa",
+          "Vinci la donna con …Bxd1"
+        ],
+        "2": [
+          "Blocca la colonna e con un pezzo che non può difendere d6, e Nd6 è matto",
+          "Permette Qxe4 con scacco",
+          "Perde la donna per Nxf6+"
+        ],
+        "6": [
+          "f7 è difeso solo dal re, e Ne5 più Bc4 lo sovraccaricano",
+          "Permette Qxa8 immediatamente",
+          "Intrappola l'alfiere nero stesso"
+        ]
+      },
+      "notes": {
+        "4": {
+          "0": "e4.",
+          "2": "Prima il cavallo, come sempre.",
+          "4": "Il cavallo offre il pedone e4.",
+          "6": "Ricattura; l'alfiere su f5 è il bersaglio.",
+          "8": "Il cavallo attacca l'alfiere f5 e libera e4.",
+          "10": "Guadagna spazio e minaccia h5, intrappolando l'alfiere.",
+          "12": "Il cavallo prende e5 e colpisce f7; l'alfiere su h7 è quasi intrappolato.",
+          "14": "La donna si unisce all'attacco su f7 e h7."
+        }
+      },
+      "theirNotes": {
+        "4": {
+          "1": "Il Nero prepara …d5 con il pedone c.",
+          "3": "Il Nero rivendica il centro.",
+          "5": "Il Nero prende il pedone e4.",
+          "7": "Il Nero sviluppa l'alfiere fuori dalla catena — l'orgoglio della Caro.",
+          "9": "Il Nero arretra e mantiene l'alfiere sulla diagonale h7–g6.",
+          "11": "Il Nero ferma h5 e dà all'alfiere una casa di fuga.",
+          "13": "Il Nero mette al riparo l'alfiere, ma ora è un bersaglio.",
+          "15": "Il Nero attacca la donna e indebolisce f7 e h6."
+        }
+      }
+    },
+    "beat-dutch-setup": {
+      "title": "Affronta l'Olandese dalla prima mossa",
+      "intro": "L'Olandese è un sistema aggressivo: …f5 prende spazio e mira al tuo re. La tua risposta è g3 e Bg2 — la lunga diagonale — più c4 e d5 per bloccare il centro e giocare sul lato di donna.",
+      "steps": [
+        "Questa è la morsa Leningrado: il tuo alfiere in g2 spazza la lunga diagonale, d5 ha chiuso il centro, e i cavalli neri sono stati spinti in fascia. Il Bianco gioca b3, Bb2 ed e4.",
+        "Gioca la linea principale Leningrado. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Ora a memoria. Stessa morsa, senza frecce.",
+        "Perché il Bianco fianchetta l'alfiere contro l'Olandese?",
+        "Il Nero costruisce lo Stonewall. Segui le frecce: c4, Nc3, Qc2, e la morsa a4.",
+        "La risposta allo Stonewall, a memoria.",
+        "Il Nero gioca l'Olandese classica con …Be7 e …Qe8. A memoria: c4, Nc3, b4.",
+        "Il Nero colpisce presto con …e5. A memoria: prendilo.",
+        "Quattro schieramenti olandesi, un solo metodo bianco: g3, Bg2, c4 e d5. Contro lo Stonewall, morsa con a4; contro la Classica, espandi con b4; contro un …e5 precoce, prendi il pedone."
+      ],
+      "why": {
+        "3": "…f5 indebolisce e5 ed e6. L'alfiere in g2 mira esattamente a quelle case e al lato di donna nero. Tiene anche il tuo re al sicuro dopo O-O. Ecco perché g3–Bg2 è l'antidoto standard all'Olandese."
+      },
+      "options": {
+        "3": [
+          "Controlla la lunga diagonale e le case e4 ed e5 indebolite",
+          "Attacca subito il pedone f5",
+          "Prepara l'arrocco lungo"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "O-O: re al sicuro prima che il centro si apra.",
+          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
+          "12": "Nc3 sostiene d5 e prepara e4.",
+          "14": "d5! blocca il centro e toglie c5 ed e5 ai cavalli neri.",
+          "16": "b3 prepara Bb2 e la lunga diagonale."
+        },
+        "2": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "O-O: re al sicuro prima che il centro si apra.",
+          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
+          "12": "Nc3 sostiene d5 e prepara e4.",
+          "14": "d5! blocca il centro e toglie c5 ed e5 ai cavalli neri.",
+          "16": "b3 prepara Bb2 e la lunga diagonale."
+        },
+        "4": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "O-O: re al sicuro prima che il centro si apra.",
+          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
+          "12": "Nc3 sostiene d5 e prepara e4.",
+          "14": "Qc2 sostiene e4 e collega le torri.",
+          "16": "a4! guadagna spazio sul lato di donna e ferma …b5."
+        },
+        "5": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "O-O: re al sicuro prima che il centro si apra.",
+          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
+          "12": "Nc3 sostiene d5 e prepara e4.",
+          "14": "Qc2 sostiene e4 e collega le torri.",
+          "16": "a4! guadagna spazio sul lato di donna e ferma …b5."
+        },
+        "6": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "O-O: re al sicuro prima che il centro si apra.",
+          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
+          "12": "Nc3 sostiene d5 e prepara e4.",
+          "14": "b4! prende spazio sul lato di donna e prepara b5."
+        },
+        "7": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "dxe5! vince un pedone e apre la colonna d mentre il re nero non ha arroccato."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima dello scontro centrale.",
+          "11": "…d6 sostiene …e5 e mantiene il centro flessibile.",
+          "13": "…Nc6 attacca d4 e prepara …e5.",
+          "15": "…Na5 punta a c5, da dove può sfidare d5."
+        },
+        "2": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima dello scontro centrale.",
+          "11": "…d6 sostiene …e5 e mantiene il centro flessibile.",
+          "13": "…Nc6 attacca d4 e prepara …e5.",
+          "15": "…Na5 punta a c5, da dove può sfidare d5."
+        },
+        "4": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
+          "7": "…d5 completa lo Stonewall e fissa il centro.",
+          "9": "…c6 sostiene d5 e mantiene il lato di donna flessibile.",
+          "11": "…Bd6 mette l'alfiere sulla diagonale b8–h2, mirando a h2.",
+          "13": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "15": "…Nbd7 sostiene …e5 e …c5."
+        },
+        "5": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
+          "7": "…d5 completa lo Stonewall e fissa il centro.",
+          "9": "…c6 sostiene d5 e mantiene il lato di donna flessibile.",
+          "11": "…Bd6 mette l'alfiere sulla diagonale b8–h2, mirando a h2.",
+          "13": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "15": "…Nbd7 sostiene …e5 e …c5."
+        },
+        "6": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
+          "7": "…Be7 sviluppa solidamente e mantiene …d6 e …e5 disponibili.",
+          "9": "…O-O: il Nero arrocca prima dello scontro centrale.",
+          "11": "…d6 sostiene …e5 e mantiene il centro flessibile.",
+          "13": "…Qe8 prepara …Qh5 e l'attacco sul lato di re."
+        },
+        "7": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…d6 sostiene …e5 ma lascia il centro flessibile.",
+          "7": "…e5 colpisce d4, ma il pedone è mal difeso."
+        }
+      }
+    },
+    "beat-dutch-1": {
+      "title": "Olandese: la lunga diagonale e la morsa d5",
+      "intro": "L'Olandese dà al Nero spazio sul lato di re ma indebolisce le case scure e il pedone e5. I tuoi piani sono semplici: morsa su d5, cambia gli alfieri camposcuro, ed espanditi sul lato di donna.",
+      "steps": [
+        "Il pedone …f5 del Nero è sia una lancia sia una debolezza: toglie e5 al cavallo ma lascia e5 ed e6 teneri. Il tuo alfiere in g2 e il tuo pedone d5 trasformano quelle case tenere in una morsa permanente.",
+        "Perché il Bianco gioca d5 qui?",
+        "Il Nero ha appena giocato …Nc6. Trova la mossa che blocca il centro e seppellisce il cavallo.",
+        "Contro lo Stonewall, perché a4 è il piano giusto?",
+        "Ricostruisci la risposta allo Stonewall dalla prima mossa, finendo sulla morsa a4.",
+        "Il Nero ha completato lo Stonewall. Trova la mossa che avvia la morsa sul lato di donna."
+      ],
+      "why": {
+        "1": "d5 è la morsa. I cavalli neri vogliono c5 ed e5; d5 prende entrambe. Il centro si chiude, il tuo spazio diventa permanente, e l'attacco nero sul lato di re deve correre senza supporto centrale.",
+        "2": "d5! toglie c5 ed e5 a entrambi i cavalli neri e fissa il centro. L'alfiere in g2 ha ora mano libera sulla lunga diagonale, e la rottura …e5 del Nero è sparita per sempre.",
+        "3": "Lo Stonewall è stretto sul lato di donna. a4 toglie b5 al Nero e prepara b4 o a5. Senza …b5, la posizione nera è un guscio passivo: l'alfiere in d6 non ha bersagli, e la rottura e5 è bloccata.",
+        "5": "a4! ferma …b5 e prepara b4 o a5. Il Nero non ha contropiede sul lato di donna, e l'alfiere in d6 è ridotto a difendere. Ecco come si batte uno Stonewall: togliendogli il suo unico pedone liberatorio."
+      },
+      "options": {
+        "1": [
+          "Chiude il centro e toglie c5 ed e5 ai cavalli neri",
+          "Vince il pedone f5",
+          "Prepara l'arrocco lungo"
+        ],
+        "3": [
+          "Guadagna spazio sul lato di donna e ferma …b5, il pedone che libererebbe il Nero",
+          "Attacca subito il pedone d5",
+          "Prepara Bf4"
+        ]
+      },
+      "notes": {
+        "4": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "O-O: re al sicuro prima che il centro si apra.",
+          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
+          "12": "Nc3 sostiene d5 e prepara e4.",
+          "14": "Qc2 sostiene e4 e collega le torri.",
+          "16": "a4! guadagna spazio sul lato di donna e ferma …b5."
+        }
+      },
+      "theirNotes": {
+        "4": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
+          "7": "…d5 completa lo Stonewall e fissa il centro.",
+          "9": "…c6 sostiene d5 e mantiene il lato di donna flessibile.",
+          "11": "…Bd6 mette l'alfiere sulla diagonale b8–h2, mirando a h2.",
+          "13": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "15": "…Nbd7 sostiene …e5 e …c5."
+        }
+      }
+    },
+    "beat-dutch-2": {
+      "title": "Trappole dell'Olandese: l'attacco Qh5 e il e5 prematuro",
+      "intro": "Il giocatore di Olandese vuole due cose: un attacco sul lato di re con …Qh5 e …g5, e una rottura centrale con …e5. Impara a rispondere alla prima con b5 e alla seconda con dxe5.",
+      "steps": [
+        "Il Nero ha speso due mosse su …Qe8–…Qh5. La donna sembra pericolosa, ma ha lasciato il lato di donna senza difesa. Il tuo piano b4–b5 è più veloce dell'attacco.",
+        "Rigioca la linea classica, questa volta osservando …Qe8–…Qh5.",
+        "Qual è il segnale di avvertimento che l'attacco …Qh5 del Nero è prematuro?",
+        "La donna nera è andata in h5. Trova la mossa che apre il lato di donna e ignora la minaccia vuota.",
+        "Il Nero gioca …e5 presto. Qual è la risposta corretta?",
+        "Il Nero ha appena giocato …e5. Puniscilo.",
+        "Rigioca la linea del …e5 precoce, finendo con dxe5. A memoria.",
+        "Due trappole olandesi, due risposte: contro …Qh5, gioca b5 e apri il lato di donna; contro …e5, prendi con dxe5. L'Olandese è aggressiva, ma la sua aggressività lascia dietro case e pedoni."
+      ],
+      "why": {
+        "2": "Un attacco ha bisogno di pezzi, non solo di una donna. …Qh5 da sola non dà matto, e mentre la donna è via, b5 colpisce c6 e apre il lato di donna. Il segnale di avvertimento è una donna che fa tutto il lavoro da sola.",
+        "3": "b5! colpisce c6 e apre la colonna b. Il …Qh5 del Nero non ha seguito perché cavalli e alfieri non sono coordinati. Se il Nero prova …Qxh2+, il re va in h1 e l'attacco muore.",
+        "4": "…e5 è una rottura in due mosse: il pedone non è sostenuto da …d6 come al solito e può essere preso. dxe5 apre la colonna d mentre il re nero è ancora al centro. Contro l'Olandese, punisci subito un …e5 prematuro.",
+        "5": "dxe5! vince un pedone e apre la colonna d. Se …dxe5, Qxd8+ vince la donna; se il cavallo riprende, Bxb7 colpisce la torre. Il …e5 precoce ha lasciato re e donna neri sulla stessa colonna."
+      },
+      "options": {
+        "2": [
+          "La donna ha lasciato il lato di donna, dove la tua rottura b5 è già più veloce",
+          "Il Nero non ha sviluppato l'alfiere",
+          "Il Bianco ha più pedoni"
+        ],
+        "4": [
+          "dxe5, vincendo un pedone e aprendo la colonna d",
+          "c4, ignorando il centro",
+          "O-O, arroccando dentro l'attacco"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "O-O: re al sicuro prima che il centro si apra.",
+          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
+          "12": "Nc3 sostiene d5 e prepara e4.",
+          "14": "b4! prende spazio sul lato di donna e prepara b5."
+        },
+        "6": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "dxe5! vince un pedone e apre la colonna d mentre il re nero non ha arroccato."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
+          "7": "…Be7 sviluppa solidamente e mantiene …d6 e …e5 disponibili.",
+          "9": "…O-O: il Nero arrocca prima dello scontro centrale.",
+          "11": "…d6 sostiene …e5 e mantiene il centro flessibile.",
+          "13": "…Qe8 prepara …Qh5 e l'attacco sul lato di re."
+        },
+        "6": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…d6 sostiene …e5 ma lascia il centro flessibile.",
+          "7": "…e5 colpisce d4, ma il pedone è mal difeso."
+        }
+      }
+    },
+    "beat-french-setup": {
+      "title": "Battere la Francese: la Tarrasch fin dalla prima mossa",
+      "intro": "La Francese costruisce un muro e colpisce d4 con …c5. Tu rispondi con la Tarrasch: 3.Nd2 sostiene e4, mantiene c3 libera ed evita il pin …Bb4. Gioca le linee principali con la scacchiera, poi a memoria.",
+      "steps": [
+        "Il tuo obiettivo: un cavallo su d4, un alfiere su b5 e il pedone d5 del Nero isolato su una colonna aperta. La Tarrasch scambia i pedoni c, poi mette sotto pressione d5 con ogni pezzo.",
+        "Il Nero gioca …c5 subito. Segui le frecce e leggi entrambi i piani.",
+        "La linea principale con …c5 a memoria.",
+        "Perché 3.Nd2 invece di 3.Nc3 nella Francese?",
+        "Il Nero si sviluppa con …Nf6. Il centro diventa una catena: gioca e5 e costruisci dietro di essa.",
+        "La catena con …Nf6 a memoria.",
+        "Il Nero cattura su e4. A memoria: ricattura, scambia su f6, sviluppa.",
+        "Il Nero scambia su d4. A memoria: ricattura, poi evita la forchetta …Qa5+.",
+        "Una regola vale per tutte e quattro le linee: sviluppa i cavalli, sostieni e4 e fai pagare al Nero …c5 o …dxe4 aprendo una colonna. Il muro della Francese è forte solo finché resta chiuso.",
+        "Nella posizione a catena, perché il Bianco attacca d4 ed e6 invece del re?"
+      ],
+      "why": {
+        "3": "3.Nc3 invita …Bb4 e la tempesta di pedoni della Winawer. 3.Nd2 mantiene mobile il pedone c e difeso il pedone e4, così la rottura …c5 del Nero costa una struttura di pedoni, non un pezzo.",
+        "9": "Una catena è forte solo quanto la sua base. Colpisci d4 con …c5 e tutta la struttura si allenta; poi i pedoni e6/d6 diventano bersagli per le torri e il cavallo f3."
+      },
+      "options": {
+        "3": [
+          "Sostiene e4, mantiene c3 libera per il pedone ed evita il pin …Bb4",
+          "Attacca d5 immediatamente",
+          "Prepara l'arrocco corto"
+        ],
+        "9": [
+          "La base della catena è d4 e la sua testa è e5; fai pressione sulla base, poi sui pedoni arretrati",
+          "Perché il re nero è sempre al sicuro",
+          "Perché gli alfieri non possono attaccare i re"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "Prendi il centro; la Francese colpirà d4, quindi e4 deve essere pronta ad avanzare.",
+          "2": "Costruisci il grande centro prima che …c5 del Nero lo colpisca.",
+          "4": "Il cavallo della Tarrasch: sostiene e4, mantiene c3 libera per il pedone ed evita il pin …Bb4.",
+          "6": "Il secondo cavallo sostiene d4 e prepara e5 se il Nero lo permette.",
+          "8": "Scambia su d5: il pedone del Nero lascia il centro e d5 diventa il bersaglio.",
+          "10": "L'alfiere inchioda il cavallo c6 e mette pressione sul pedone d5.",
+          "12": "Cattura il pedone c5: l'alfiere del Nero deve ricatturare e d5 resta isolato.",
+          "14": "Arrocca prima di aprire la posizione; il re deve essere al sicuro per il mediogioco.",
+          "16": "Il cavallo si sposta e punta c5/d4; l'alfiere in c5 è il bersaglio."
+        },
+        "2": {
+          "0": "Occupa il centro; il Francese colpirà d4, quindi e4 deve essere pronto ad avanzare.",
+          "2": "Costruisci il grande centro prima che …c5 di Nero lo colpisca.",
+          "4": "Il cavallo Tarrasch: sostiene e4, lascia c3 libero per il pedone e evita il pin …Bb4.",
+          "6": "Il secondo cavallo sostiene d4 e prepara e5 se Nero lo permette.",
+          "8": "Scambia in d5: il pedone di Nero lascia il centro e d5 diventa il bersaglio.",
+          "10": "L'alfiere inchioda il cavallo in c6 e mette pressione sul pedone d5.",
+          "12": "Prendi il pedone c5: l'alfiere di Nero deve ricatturare e d5 resta isolato.",
+          "14": "Arrocca prima di aprire la posizione; il re deve essere al sicuro per il mediogioco.",
+          "16": "Il cavallo si sposta e punta c5/d4; l'alfiere in c5 è il bersaglio."
+        },
+        "4": {
+          "0": "e4: il Francese inizia allo stesso modo.",
+          "2": "d4 costruisce il centro prima che arrivi …c5.",
+          "4": "Nd2: il cavallo Tarrasch, pronto a sostenere e4.",
+          "6": "Il pedone guadagna spazio e scaccia il cavallo in f6; la catena punta su d6.",
+          "8": "L'alfiere punta h7 e sostiene il pedone e5.",
+          "10": "c3 sostiene d4 e prepara a rispondere a …cxd4 con cxd4.",
+          "12": "Il cavallo si dirige verso f4/g3 e sostiene d4; libera anche c1 per l'alfiere.",
+          "14": "Ricattura: d4 è ora la base della catena e la colonna c si apre.",
+          "16": "Prendi in f6: alla rottura …f6 di Nero si risponde aprendo la colonna e.",
+          "18": "Il cavallo torna in f3, copre d4 e attacca i pedoni arretrati e6/d6.",
+          "20": "Arrocca: il re lascia il centro prima che la posizione si apra."
+        },
+        "5": {
+          "0": "e4: il Francese inizia allo stesso modo.",
+          "2": "d4 costruisce il centro prima che arrivi …c5.",
+          "4": "Nd2: il cavallo Tarrasch, pronto a sostenere e4.",
+          "6": "Il pedone guadagna spazio e scaccia il cavallo in f6; la catena punta su d6.",
+          "8": "L'alfiere punta h7 e sostiene il pedone e5.",
+          "10": "c3 sostiene d4 e prepara a rispondere a …cxd4 con cxd4.",
+          "12": "Il cavallo si dirige verso f4/g3 e sostiene d4; libera anche c1 per l'alfiere.",
+          "14": "Ricattura: d4 è ora la base della catena e la colonna c si apre.",
+          "16": "Prendi in f6: alla rottura …f6 di Nero si risponde aprendo la colonna e.",
+          "18": "Il cavallo ritorna in f3, coprendo d4 e attaccando i pedoni arretrati e6/d6.",
+          "20": "Arrocco: il re lascia il centro prima che la posizione si apra."
+        },
+        "6": {
+          "0": "e4.",
+          "2": "d4 rivendica il centro.",
+          "4": "Nd2 mantiene la struttura Tarrasch.",
+          "6": "Ricattura: il cavallo in e4 è attivo e la colonna e è aperta.",
+          "8": "Sviluppa e copre d4/e5; il cavallo prepara anche Nxf6+.",
+          "10": "Scambia il cavallo: la ricattura del Nero lascia la colonna e e d5 come bersagli.",
+          "12": "L'alfiere prende la diagonale b1–h7 e punta all'ala di re.",
+          "14": "Arrocco e collega le torri."
+        },
+        "7": {
+          "0": "e4.",
+          "2": "d4.",
+          "4": "Nd2.",
+          "6": "Il secondo cavallo sostiene d4.",
+          "8": "Ricattura: il cavallo in d4 è una roccia, e …dxe4 non guadagnerà un pedone.",
+          "10": "Ricattura: il cavallo in e4 colpisce f6 e d6.",
+          "12": "Scambia prima che il Nero si districhi; la ricattura della donna blocca la diagonale d8–h4.",
+          "14": "Il cavallo si dirige verso c7/d6 e si allontana dalle idee …Qe5."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Il Nero prepara …d5 e per ora tiene l'alfiere c8 dietro la catena.",
+          "3": "Il Nero rivendica il centro e sfida e4.",
+          "5": "Il Nero colpisce subito la base del tuo centro — la rottura principale della Francese.",
+          "7": "Il Nero sviluppa e aggiunge un secondo attaccante a d5/d4.",
+          "9": "Il Nero ricattura con il pedone, mantenendo un pedone centrale ma lasciando d5 isolato.",
+          "11": "Il Nero sviluppa attivamente e punta a h2; l'alfiere sostiene anche le idee …c5.",
+          "13": "Il Nero ricattura verso il centro e accetta un pedone d5 isolato.",
+          "15": "Il Nero sviluppa il cavallo verso f5/g6, dove può bloccare o attaccare d4.",
+          "17": "Il Nero riporta indietro l'alfiere, tenendolo sulla diagonale a7–g1."
+        },
+        "2": {
+          "1": "Il Nero prepara …d5 e per ora tiene l'alfiere c8 dietro la catena.",
+          "3": "Il Nero rivendica il centro e sfida e4.",
+          "5": "Il Nero colpisce subito la base del tuo centro — la rottura principale della Francese.",
+          "7": "Il Nero sviluppa e aggiunge un secondo attaccante su d5/d4.",
+          "9": "Il Nero ricattura con il pedone, mantenendo un pedone centrale ma lasciando solo d5.",
+          "11": "Il Nero sviluppa attivamente e punta h2; l'alfiere sostiene anche le idee …c5.",
+          "13": "Il Nero ricattura verso il centro e accetta un pedone d5 isolato.",
+          "15": "Il Nero sviluppa il cavallo verso f5/g6, dove può bloccare o attaccare d4.",
+          "17": "Il Nero riporta indietro l'alfiere, mantenendolo sulla diagonale a7–g1."
+        },
+        "4": {
+          "1": "Il Nero prepara …d5.",
+          "3": "Il Nero conquista il centro.",
+          "5": "Il Nero sviluppa e attacca e4, invitandoti ad avanzare o difendere.",
+          "7": "Il Nero ritira il cavallo e prepara …c5 contro la tua catena.",
+          "9": "Il Nero colpisce la base della catena: il contro standard della Francese.",
+          "11": "Il Nero aggiunge un secondo attaccante su d4.",
+          "13": "Il Nero scambia su d4 per allentare la catena.",
+          "15": "Il Nero attacca la testa della catena con il secondo colpo della Francese.",
+          "17": "Il Nero ricattura e sfida il tuo pedone e5.",
+          "19": "Il Nero sviluppa e punta h2, preparandosi ad arroccare.",
+          "21": "Il Nero arrocca; inizia la corsa tra i due re."
+        },
+        "5": {
+          "1": "Il Nero prepara …d5.",
+          "3": "Il Nero conquista il centro.",
+          "5": "Il Nero sviluppa e attacca e4, invitandoti ad avanzare o difendere.",
+          "7": "Il Nero ritira il cavallo e prepara …c5 contro la tua catena.",
+          "9": "Il Nero colpisce la base della catena: il contro standard della Francese.",
+          "11": "Il Nero aggiunge un secondo attaccante su d4.",
+          "13": "Il Nero scambia su d4 per allentare la catena.",
+          "15": "Il Nero attacca la testa della catena con il secondo colpo della Francese.",
+          "17": "Il Nero ricattura e sfida il tuo pedone e5.",
+          "19": "Il Nero sviluppa e punta h2, preparandosi ad arroccare.",
+          "21": "Il Nero arrocca; inizia la corsa tra i due re."
+        },
+        "6": {
+          "1": "Il Nero prepara …d5.",
+          "3": "Il Nero conquista il centro.",
+          "5": "Il Nero prende il pedone e4, lo scambio centrale della Francese.",
+          "7": "Il Nero sviluppa e prepara …Ngf6 per sfidare il cavallo in e4.",
+          "9": "Il Nero sviluppa e attacca di nuovo e4.",
+          "11": "Il Nero ricattura con il cavallo, mantenendo la struttura intatta.",
+          "13": "Il Nero sviluppa e prepara l'arrocco.",
+          "15": "Il Nero arrocca; la posizione è simmetrica ma il tuo alfiere è più attivo."
+        },
+        "7": {
+          "1": "Il Nero prepara …d5.",
+          "3": "Il Nero rivendica il centro.",
+          "5": "Il Nero colpisce subito d4.",
+          "7": "Il Nero scambia in d4 per aprire la colonna c e liberare la posizione.",
+          "9": "Il Nero prende il pedone e4, sperando che la ricattura del cavallo lasci d4 indifeso.",
+          "11": "Il Nero sviluppa e attacca e4.",
+          "13": "Il Nero ricattura con la donna, mantenendo i pedoni intatti ma esponendo la donna."
+        }
+      }
+    },
+    "beat-french-1": {
+      "title": "Batti la Francese: gioca contro il pedone isolato",
+      "intro": "Lo scambio centrale della Francese lascia al Nero un pedone in d5 senza un pedone compagno. Quel pedone non è debole di per sé — è debole quando i tuoi pezzi controllano la casa davanti a esso.",
+      "steps": [
+        "Il pedone isolato in d5. Non può essere difeso da un altro pedone, quindi ha bisogno dei pezzi. Il tuo compito è bloccare la casa d4, accumulare pressione su d5 e scambiare pezzi — il finale rende la debolezza permanente.",
+        "Il piano: Re1, Be3 o Bg5, e Nb3–d4. La torre in e1 sostiene la rottura e5; l'alfiere inchioda il cavallo in c6; il cavallo in d4 blocca la casa davanti al pedone.",
+        "Perché scambiare pezzi è buono per il Bianco qui?",
+        "Il Nero ha appena riportato l'alfiere in d6. Trova la mossa di torre che conquista la colonna e.",
+        "Contro la catena, il bersaglio cambia: la base d4 e i pedoni arretrati e6/d6. Usa la colonna c e la colonna e, e solo dopo cerca il re.",
+        "Qual è l'ordine corretto contro una catena di pedoni?",
+        "Ricostruisci a memoria l'intera linea principale e fermati sulla posizione con il pedone isolato."
+      ],
+      "why": {
+        "2": "Un pedone isolato è un fastidio nel mediogioco e un peso nel finale. Scambia i pezzi che difendono d5, tieni una torre e un cavallo, e il pedone cade o resta congelato per sempre.",
+        "3": "Re1 conquista la colonna e prima che il Nero possa contestarla. Sostiene e5, protegge il pedone e4 e prepara il raddoppio con la donna — la pressione standard contro il pedone isolato.",
+        "5": "La base d4 sostiene la testa e5. Mina d4 con idee …c5 o c3, e la testa perde il suo sostegno. È la stessa logica che il Nero usa contro di te — ora la usi tu per primo."
+      },
+      "options": {
+        "2": [
+          "Ogni scambio lascia al pedone d5 del Nero meno difensori, e il finale lo espone",
+          "Perché il Bianco è indietro nello sviluppo",
+          "Perché gli alfieri sono cattivi in ogni posizione Francese"
+        ],
+        "5": [
+          "Attacca prima la base, poi la testa — la base sostiene tutto",
+          "Attacca sempre prima la testa",
+          "Scambia subito ogni pedone"
+        ]
+      },
+      "notes": {
+        "6": {
+          "0": "Occupare il centro; il Francese colpirà d4, quindi e4 deve essere pronto ad avanzare.",
+          "2": "Costruisci il grande centro prima che …c5 del Nero lo colpisca.",
+          "4": "Il cavallo Tarrasch: sostiene e4, mantiene c3 libero per il pedone ed evita l'inchiodatura …Bb4.",
+          "6": "Il secondo cavallo sostiene d4 e prepara e5 se il Nero lo permette.",
+          "8": "Scambia su d5: il pedone del Nero lascia il centro e d5 diventa il bersaglio.",
+          "10": "L'alfiere inchioda il cavallo c6 e mette pressione sul pedone d5.",
+          "12": "Prendi il pedone c5: l'alfiere del Nero deve ricatturare e d5 rimane isolato.",
+          "14": "Arrocca prima di aprire la posizione; il re deve essere al sicuro per il mediogioco.",
+          "16": "Il cavallo si sposta e mira a c5/d4; l'alfiere su c5 è il bersaglio."
+        }
+      },
+      "theirNotes": {
+        "6": {
+          "1": "Il Nero prepara …d5 e per ora tiene l'alfiere c8 dietro la catena.",
+          "3": "Il Nero rivendica il centro e sfida e4.",
+          "5": "Il Nero colpisce subito la base del tuo centro — il principale break del Francese.",
+          "7": "Il Nero si sviluppa e aggiunge un secondo attaccante a d5/d4.",
+          "9": "Il Nero ricattura con il pedone, mantenendo un pedone centrale ma lasciando d5 solo.",
+          "11": "Il Nero si sviluppa attivamente e mira a h2; l'alfiere sostiene anche le idee …c5.",
+          "13": "Il Nero ricattura verso il centro e accetta un pedone d5 isolato.",
+          "15": "Il Nero sviluppa il cavallo verso f5/g6, dove può bloccare o attaccare d4.",
+          "17": "Il Nero riporta l'alfiere indietro, tenendolo sulla diagonale a7–g1."
+        }
+      }
+    },
+    "beat-french-2": {
+      "title": "Batti il Francese: la forchetta di donna e la colonna e",
+      "intro": "Il giocatore del Francese ha una trappola preferita — la forchetta …Qa5+ — e un incubo ricorrente — la colonna e e la diagonale h7. Impara a riconoscere la forchetta, poi scaglia l'incubo contro il Nero.",
+      "steps": [
+        "La forchetta …Qa5+. La donna del Nero dà scacco in a5 e, dopo Bd2, …Qe5 colpisce entrambi i cavalli. Compare ogni volta che il Bianco gioca Bg5 troppo presto e i cavalli d4/e4 perdono la loro copertura.",
+        "Il Bianco ha appena giocato Bg5. Qual è la confutazione del Nero?",
+        "Prendi la strada sicura: ricattura su d4, scambia su f6 e mantieni i cavalli coperti.",
+        "L'ultima mossa del Nero …b6 era naturale. Trova il doppio attacco sulla colonna e.",
+        "Perché …b6 perde una torre qui?",
+        "Due lezioni francesi in una: non lasciare mai che la forchetta …Qa5+ catturi i tuoi cavalli centrali e conta sempre la diagonale a8–h1 prima che il Nero giochi …b6. La stessa geometria vince e perde partite.",
+        "Qual è il filo conduttore in entrambe le trappole francesi?"
+      ],
+      "why": {
+        "1": "Lo scacco guadagna un tempo e la donna arriva su e5 con un doppio attacco. La lezione non è «non giocare mai Bg5» — è «conta i difensori dei tuoi cavalli centrali prima di inchiodare».",
+        "3": "Qe4! colpisce h7 e la torre a8 contemporaneamente. L'alfiere su d3 copre h7, quindi …g6 è forzata, e Qxa8 cattura la torre. …b6 del giocatore del Francese è la mossa che apre la diagonale.",
+        "4": "L'ordine delle mosse è l'intera trappola. …b6 va bene una volta che …Bb7 è pronto; giocata una mossa troppo presto, lascia la torre a8 dietro la diagonale aperta. La forchetta di donna fa il resto.",
+        "6": "Le trappole francesi sono trappole di geometria: le diagonali a4–e8 e a8–h1. Tieni il re e la donna lontani da esse finché i tuoi pezzi non sono sviluppati, e le trappole scompaiono."
+      },
+      "options": {
+        "1": [
+          "Lo scacco in a5 forza Bd2, poi la donna arriva in e5 e colpisce entrambi i cavalli centrali",
+          "La donna va in d6 e attacca il cavallo in d4",
+          "L'alfiere si sviluppa tranquillamente in d7"
+        ],
+        "4": [
+          "Apre la diagonale a8–h1 prima che l'alfiere c8 possa occuparla, e Qe4 colpisce sia h7 che a8",
+          "Permette Qxb6 immediatamente",
+          "Intrappola la donna in b6"
+        ],
+        "6": [
+          "Uno scacco di donna o una forchetta di donna su una diagonale aperta decidono la partita prima che lo sviluppo sia completato",
+          "Le catture di pedone vincono sempre",
+          "L'alfiere cattivo è irrilevante"
+        ]
+      },
+      "notes": {
+        "2": {
+          "0": "e4.",
+          "2": "d4.",
+          "4": "Nd2.",
+          "6": "Il secondo cavallo sostiene d4.",
+          "8": "Ricattura: il cavallo in d4 è una roccia, e …dxe4 non vincerà un pedone.",
+          "10": "Ricattura: il cavallo in e4 colpisce f6 e d6.",
+          "12": "Cambia prima che il Nero si districhi; la ricattura di donna blocca la diagonale d8–h4.",
+          "14": "Il cavallo punta a c7/d6 e si allontana dalle idee …Qe5."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Il Nero prepara …d5.",
+          "3": "Il Nero rivendica il centro.",
+          "5": "Il Nero colpisce subito d4.",
+          "7": "Il Nero cambia in d4 per aprire la colonna c e liberare la posizione.",
+          "9": "Il Nero prende il pedone e4, sperando che la ricattura di cavallo lasci d4 debole.",
+          "11": "Il Nero si sviluppa e attacca e4.",
+          "13": "Il Nero ricattura con la donna, mantenendo i pedoni intatti ma esponendo la donna."
+        }
+      }
+    },
+    "beat-kings-indian-setup": {
+      "title": "Affronta l'Est Indiana dalla prima mossa",
+      "intro": "L'Est Indiana ti concede il centro e poi lo attacca. La tua risposta è la morsa classica: d5 chiude la posizione, Ne1–d3 reindirizza il cavallo, e il tuo piano sul lato di donna parte prima che arrivi la tempesta nera.",
+      "steps": [
+        "Questa è la morsa classica: il centro è chiuso, il tuo cavallo va verso d3, e l'alfiere nero in g7 fissa un muro. Il gioco del Bianco è sul lato di donna — b4, a4, Rc1 — non al centro.",
+        "Gioca la linea principale classica. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Ora a memoria. Stessa morsa, senza frecce.",
+        "Perché il Bianco gioca d5 qui invece di dxe5?",
+        "Il Nero gioca …Na6 e …Ng4. Segui le frecce: Bg5, poi il calmo Bc1.",
+        "La linea …Na6 a memoria.",
+        "Il Nero tiene il pedone c libero con …Nbd7. A memoria: Be3, poi d5.",
+        "Il Nero sceglie …c5 e una struttura Benoni. A memoria: d5, O-O, exd5.",
+        "Quattro schieramenti neri, una sola idea bianca: chiudi il centro con d5, reindirizza il cavallo verso d3, e gioca sul lato di donna. L'Est Indiana è pericolosa solo quando il centro è aperto — tienilo chiuso."
+      ],
+      "why": {
+        "3": "dxe5 apre la posizione, e l'Est Indiana ama le posizioni aperte: l'alfiere in g7 e i cavalli diventano attivi. d5 dice: no grazie. Il centro è chiuso, il tuo spazio è permanente, e il Nero deve trovare un piano che non passi per …e5."
+      },
+      "options": {
+        "3": [
+          "Chiude il centro e toglie c5 ed e5 ai cavalli neri",
+          "Vince il pedone e5",
+          "Prepara l'arrocco lungo"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "O-O: re al sicuro prima che il centro si chiuda.",
+          "14": "d5! chiude il centro e toglie c5 ed e5 ai cavalli neri.",
+          "16": "Ne1 si reindirizza verso d3, da dove sostiene c5 e il lato di donna.",
+          "18": "Be3 prende la lunga diagonale e prepara f3 e f4."
+        },
+        "2": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "O-O: re al sicuro prima che il centro si chiuda.",
+          "14": "d5! chiude il centro e toglie c5 ed e5 ai cavalli neri.",
+          "16": "Ne1 si reindirizza verso d3, da dove sostiene c5 e il lato di donna.",
+          "18": "Be3 prende la lunga diagonale e prepara f3 e f4."
+        },
+        "4": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "O-O: re al sicuro prima che il centro si chiuda.",
+          "14": "Be3 prende la lunga diagonale e invita …Ng4.",
+          "16": "Bg5! inchioda il cavallo e ferma …f5 per ora.",
+          "18": "Bc1 arretra con calma; l'alfiere resta sulla diagonale h6–c1."
+        },
+        "5": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "O-O: re al sicuro prima che il centro si chiuda.",
+          "14": "Be3 prende la lunga diagonale e invita …Ng4.",
+          "16": "Bg5! inchioda il cavallo e ferma …f5 per ora.",
+          "18": "Bc1 arretra con calma; l'alfiere resta sulla diagonale h6–c1."
+        },
+        "6": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "O-O: re al sicuro prima che il centro si chiuda.",
+          "14": "Be3 prende la lunga diagonale e sorveglia d4.",
+          "16": "d5! chiude il centro prima che il Nero possa giocare …c6 e …b5."
+        },
+        "7": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "d5! prende spazio e ferma …e5 per sempre.",
+          "14": "O-O: re al sicuro prima che i pedoni cadano.",
+          "16": "exd5 riprende col pedone e e mantiene un centro mobile."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…e5 è il contraccolpo dell'Est Indiana.",
+          "13": "…Nc6 aggiunge pressione su d4.",
+          "15": "…Ne7 reindirizza il cavallo verso f5 e g6.",
+          "17": "…Nd7 sostiene la tempesta …f5.",
+          "19": "…f5 inizia l'attacco nero sul lato di re."
+        },
+        "2": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…e5 è il contraccolpo dell'Est Indiana.",
+          "13": "…Nc6 aggiunge pressione su d4.",
+          "15": "…Ne7 reindirizza il cavallo verso f5 e g6.",
+          "17": "…Nd7 sostiene la tempesta …f5.",
+          "19": "…f5 inizia l'attacco nero sul lato di re."
+        },
+        "4": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…Na6 tiene il pedone c7 libero e prepara …c5 o …Nc5.",
+          "13": "…e5 è il contraccolpo dell'Est Indiana.",
+          "15": "…Ng4 cerca di cambiare l'alfiere e ammorbidire il lato di re.",
+          "17": "…f6 caccia l'alfiere e prepara …f5."
+        },
+        "5": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…Na6 tiene il pedone c7 libero e prepara …c5 o …Nc5.",
+          "13": "…e5 è il contraccolpo dell'Est Indiana.",
+          "15": "…Ng4 cerca di cambiare l'alfiere e ammorbidire il lato di re.",
+          "17": "…f6 caccia l'alfiere e prepara …f5."
+        },
+        "6": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…Nbd7 tiene il pedone c7 libero e sostiene …e5.",
+          "13": "…e5 è il contraccolpo dell'Est Indiana.",
+          "15": "…c6 prepara …b5 e …Qc7."
+        },
+        "7": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…c5 contesta d4 e punta a una struttura Benoni.",
+          "13": "…e6 prepara …exd5 e …Re8.",
+          "15": "…exd5 apre la colonna e e fissa il centro."
+        }
+      }
+    },
+    "beat-kings-indian-1": {
+      "title": "Est Indiana: il piano sul lato di donna",
+      "intro": "Una volta chiuso il centro, la partita è una corsa: il Nero assalta il lato di re, tu sfondi sul lato di donna. Impara le mosse che rendono il tuo lato della corsa più veloce.",
+      "steps": [
+        "Il piano nero in arrivo è …f5–…f4 e una valanga sul lato di re. Il tuo piano è b4, a4, e c5 o b5. Chi apre una colonna per primo di solito vince la corsa — e la tua colonna è la colonna c.",
+        "Perché …f5 del Nero non fa ancora paura?",
+        "Il Nero ha appena giocato …f5. Trova la mossa che ferma …f4 e prepara ad affrontare la tempesta.",
+        "Qual è il senso di f3 oltre a fermare …f4?",
+        "Ricostruisci la morsa classica dalla prima mossa, finendo sullo schieramento Be3–f3.",
+        "Il Nero ha preso in f5 e ripreso col pedone g. Trova la mossa che vince il cavallo in g4."
+      ],
+      "why": {
+        "1": "Una tempesta di pedoni è veloce solo quando il centro è aperto o il difensore non ha contropiede. Qui d5 ha chiuso il centro, e il tuo piano b4–c5 apre la colonna c direttamente sulla donna e la torre nere. La velocità batte lo spazio.",
+        "2": "f3! è la mossa tranquilla che toglie …f4. Se il Nero spinge lo stesso, exf5 apre il centro mentre il re nero è impegnato sul lato di re. La tempesta di pedoni ha bisogno di case, e f3 gli nega la più importante.",
+        "3": "f3 è una mossa a doppio senso: ferma …f4 e prepara exf5. Appena il re nero entra nella tempesta, ogni cambio centrale ti aiuta. Questo è il senso profondo della morsa classica.",
+        "5": "h3! attacca il cavallo in g4, e il cavallo non ha case buone: …Nf6 va incontro a e5, …Nh6 riceve Bxh6, e …Ne5 riceve dxe5. La tempesta di pedoni ha lasciato il cavallo arenato."
+      },
+      "options": {
+        "1": [
+          "Il centro è chiuso, quindi la tempesta di pedoni è lenta e il tuo gioco sul lato di donna è più veloce",
+          "Perché …f5 perde subito un pedone",
+          "Perché il Nero non ha pezzi sul lato di re"
+        ],
+        "3": [
+          "Prepara exf5, aprendo il centro quando il re nero è impegnato",
+          "Attacca la donna nera",
+          "Prepara g4"
+        ]
+      },
+      "notes": {
+        "4": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "O-O: re al sicuro prima che il centro si chiuda.",
+          "14": "d5! chiude il centro e toglie c5 ed e5 ai cavalli neri.",
+          "16": "Ne1 si reindirizza verso d3, da dove sostiene c5 e il lato di donna.",
+          "18": "Be3 prende la lunga diagonale e prepara f3 e f4."
+        }
+      },
+      "theirNotes": {
+        "4": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…e5 è il contraccolpo dell'Est Indiana.",
+          "13": "…Nc6 aggiunge pressione su d4.",
+          "15": "…Ne7 reindirizza il cavallo verso f5 e g6.",
+          "17": "…Nd7 sostiene la tempesta …f5.",
+          "19": "…f5 inizia l'attacco nero sul lato di re."
+        }
+      }
+    },
+    "beat-kings-indian-2": {
+      "title": "Trappole dell'Est Indiana: la tempesta f5 e il cavallo arenato",
+      "intro": "Il giocatore di Est Indiana vuole che tu vada in panico quando arriva …f5. Impara le due risposte calme — exf5 e h3 — e la tempesta diventa un bersaglio.",
+      "steps": [
+        "Il Nero ha speso tre mosse su …Ng4, …f6 e …f5 per sfondare il tuo lato di re. Il conto arriva: il cavallo in g4 è scoperto e il pedone e5 è inchiodato alla difesa del re.",
+        "Rigioca la linea …Na6, questa volta osservando il momento in cui il cavallo atterra in g4.",
+        "Qual è il segnale di avvertimento che la tempesta …f5 del Nero è prematura?",
+        "Il Nero spinge …f5 per aprire il lato di re. Trova la cattura calma che rivolta la tempesta contro di lui.",
+        "Perché exf5 funziona anche se apre linee vicino al tuo stesso re?",
+        "Ricostruisci la morsa principale e finisci sulla posizione Be3. A memoria.",
+        "Due risposte alla tempesta: f3 ferma …f4, e exf5 o h3 punisce un …f5 prematuro. L'Est Indiana è una corsa — ma solo se tu glielo permetti. Chiudi il centro, poi fai dei pedoni neri il bersaglio."
+      ],
+      "why": {
+        "2": "Una tempesta è sana solo quando i pezzi dietro sono al sicuro. Qui …Ng4 è saltato su una casa dove h3 lo vince, e …f6 ha indebolito e6. Il segnale di avvertimento non è il pedone in f5 — è il cavallo arenato.",
+        "3": "exf5! apre il centro mentre il re nero è ancora il bersaglio principale. Se …gxf5, h3 vince il cavallo in g4; se il Nero riprende con l'alfiere, il tuo centro è mobile e l'attacco nero ha perso il suo carburante.",
+        "4": "Aprire il centro è un calcolo, non un umore. Conta i re: quello nero ha i buchi …f6 e …g6 intorno, e il cavallo g4 è scoperto. Il tuo ha pedoni in f2, g3 e h3. Le linee aperte favoriscono il lato il cui re è più sicuro."
+      },
+      "options": {
+        "2": [
+          "Il cavallo in g4 non ha ritirata e il pedone e5 è inchiodato",
+          "Il Nero non ha arroccato",
+          "Il Bianco ha più pedoni sul lato di donna"
+        ],
+        "4": [
+          "Perché è il re nero ad avere le case scure indebolite e un cavallo arenato",
+          "Perché il re bianco è completamente al sicuro",
+          "Perché il Nero non può riprendere"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "O-O: re al sicuro prima che il centro si chiuda.",
+          "14": "Be3 prende la lunga diagonale e invita …Ng4.",
+          "16": "Bg5! inchioda il cavallo e ferma …f5 per ora.",
+          "18": "Bc1 arretra con calma; l'alfiere resta sulla diagonale h6–c1."
+        },
+        "5": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "O-O: re al sicuro prima che il centro si chiuda.",
+          "14": "d5! chiude il centro e toglie c5 ed e5 ai cavalli neri.",
+          "16": "Ne1 si reindirizza verso d3, da dove sostiene c5 e il lato di donna.",
+          "18": "Be3 prende la lunga diagonale e prepara f3 e f4."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…Na6 tiene il pedone c7 libero e prepara …c5 o …Nc5.",
+          "13": "…e5 è il contraccolpo dell'Est Indiana.",
+          "15": "…Ng4 cerca di cambiare l'alfiere e ammorbidire il lato di re.",
+          "17": "…f6 caccia l'alfiere e prepara …f5."
+        },
+        "5": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…e5 è il contraccolpo dell'Est Indiana.",
+          "13": "…Nc6 aggiunge pressione su d4.",
+          "15": "…Ne7 reindirizza il cavallo verso f5 e g6.",
+          "17": "…Nd7 sostiene la tempesta …f5.",
+          "19": "…f5 inizia l'attacco nero sul lato di re."
+        }
+      }
+    },
+    "beat-nimzo-setup": {
+      "title": "Affronta la Nimzo-Indiana dalla prima mossa",
+      "intro": "La Nimzo-Indiana inchioda il tuo cavallo c3 e offre uno scambio: la coppia di alfieri contro pedoni raddoppiati. La tua risposta è 4.Qc2 e a3: mantieni i pedoni sani, vinci la coppia di alfieri, e gioca sulla colonna c e al centro.",
+      "steps": [
+        "Questa è la posizione che vuoi: i pedoni del lato di donna sono sani, la coppia di alfieri è tua, e le rotture …c5 e …e5 del Nero sono entrambe sotto controllo. Il gioco del Bianco è calmo e a lungo termine.",
+        "Gioca la linea principale classica 4.Qc2. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Ora a memoria. Stessa linea, senza frecce.",
+        "Perché il Bianco riprende con Qxc3 invece di bxc3?",
+        "Il Nero colpisce con …c5. Segui le frecce: dxc5, a3, e la trappola b4.",
+        "La linea …c5 a memoria.",
+        "Il Nero gioca …d5. A memoria: cxd5, Bg5, Bh4, e3.",
+        "Il Nero pianta …Ne4 e spinge …f5. A memoria: Qc2, e3, Nh3, Be2.",
+        "Quattro tentativi neri, un solo metodo bianco: Qc2, a3, Qxc3, poi sviluppa e gioca b4 o e4. La Nimzo è uno scambio — il tuo compito è assicurarti di averne la metà migliore."
+      ],
+      "why": {
+        "3": "bxc3 ti dà pedoni c raddoppiati e un lato di donna danneggiato — esattamente ciò che il giocatore di Nimzo vuole. Qxc3 mantiene la struttura pulita, e la donna in c3 sostiene c4 e controlla la colonna c. La coppia di alfieri è il compenso; non buttarla via con una ripresa negligente."
+      },
+      "options": {
+        "3": [
+          "Mantiene i pedoni sani e la donna attiva in c3",
+          "Vince un pedone",
+          "Evita la coppia di alfieri"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "a3 pone subito la domanda all'alfiere.",
+          "10": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
+          "12": "Nf3 sviluppa e controlla e5.",
+          "14": "e3 apre l'alfiere e prepara Be2.",
+          "16": "Be2 mette l'alfiere al sicuro dai trucchi …Ne4.",
+          "18": "O-O: re al sicuro; la coppia di alfieri è l'asso a lungo termine."
+        },
+        "2": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "a3 pone subito la domanda all'alfiere.",
+          "10": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
+          "12": "Nf3 sviluppa e controlla e5.",
+          "14": "e3 apre l'alfiere e prepara Be2.",
+          "16": "Be2 mette l'alfiere al sicuro dai trucchi …Ne4.",
+          "18": "O-O: re al sicuro; la coppia di alfieri è l'asso a lungo termine."
+        },
+        "4": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "dxc5 vince un pedone e apre la colonna d per la donna.",
+          "10": "a3 pone subito la domanda all'alfiere.",
+          "12": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
+          "14": "b4! intrappola il cavallo a6 e mantiene il pedone in più."
+        },
+        "5": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "dxc5 vince un pedone e apre la colonna d per la donna.",
+          "10": "a3 pone subito la domanda all'alfiere.",
+          "12": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
+          "14": "b4! intrappola il cavallo a6 e mantiene il pedone in più."
+        },
+        "6": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "cxd5 apre il centro e fissa il pedone d5 nero.",
+          "10": "Bg5 inchioda il cavallo f6 e lotta per e4.",
+          "12": "Bh4 mantiene l'inchiodatura dopo …h6.",
+          "14": "e3 apre l'alfiere e prepara Be2."
+        },
+        "7": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "a3 pone subito la domanda all'alfiere.",
+          "10": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
+          "12": "Qc2 arretra e mantiene la donna attiva.",
+          "14": "e3! ferma …Nxg3 e prepara Be2 senza indebolire il re.",
+          "16": "Nh3 reindirizza il cavallo verso f4, da dove sfida il cavallo e4.",
+          "18": "Be2 sviluppa e prepara Nf4."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "9": "…Bxc3+ cede la coppia di alfieri per danneggiare la struttura bianca.",
+          "11": "…b6 prepara …Bb7 e la lunga diagonale.",
+          "13": "…Bb7 guarda e4 e la lunga diagonale.",
+          "15": "…d6 trattiene e4 e prepara …Nbd7.",
+          "17": "…Nbd7 sostiene …c5 e …e5."
+        },
+        "2": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "9": "…Bxc3+ cede la coppia di alfieri per danneggiare la struttura bianca.",
+          "11": "…b6 prepara …Bb7 e la lunga diagonale.",
+          "13": "…Bb7 guarda e4 e la lunga diagonale.",
+          "15": "…d6 trattiene e4 e prepara …Nbd7.",
+          "17": "…Nbd7 sostiene …c5 e …e5."
+        },
+        "4": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…c5 contesta d4 e apre la posizione per la coppia di alfieri.",
+          "9": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "11": "…Bxc3+ vende l'alfiere in cambio di danni strutturali.",
+          "13": "…Na6 attacca il pedone c5 e prepara …Nxc5."
+        },
+        "5": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…c5 contesta d4 e apre la posizione per la coppia di alfieri.",
+          "9": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "11": "…Bxc3+ vende l'alfiere in cambio di danni strutturali.",
+          "13": "…Na6 attacca il pedone c5 e prepara …Nxc5."
+        },
+        "6": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…d5 prende il centro e contesta c4.",
+          "9": "…exd5 riprende e mantiene un pedone in d5.",
+          "11": "…h6 caccia l'alfiere e gli chiede di dichiararsi.",
+          "13": "…O-O: il Nero arrocca prima che il centro si apra."
+        },
+        "7": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "9": "…Bxc3+ cede la coppia di alfieri per danneggiare la struttura bianca.",
+          "11": "…Ne4 pianta il cavallo al centro e guarda g3.",
+          "13": "…f5 sostiene il cavallo e inizia un ammasso sul lato di re.",
+          "15": "…b6 prepara …Bb7 e mantiene il centro flessibile.",
+          "17": "…Bb7 sviluppa e pressa e4."
+        }
+      }
+    },
+    "beat-nimzo-1": {
+      "title": "Nimzo-Indiana: la coppia di alfieri e la rottura b4",
+      "intro": "Il giocatore di Nimzo cede la coppia di alfieri per danneggiare i tuoi pedoni. Se mantieni i pedoni sani, i due alfieri diventano un'arma a lungo termine — e i pedoni del lato di donna neri diventano bersagli.",
+      "steps": [
+        "La tua coppia di alfieri non ha tattiche immediate; la sua forza è la minaccia di un buon finale. La rottura …c5 del Nero è il principale equalizzatore. Rispondile con dxc5 e b4, non con difesa passiva.",
+        "Perché b4 riconquista il pedone c5?",
+        "L'altro piano nero è …Ne4 e …f5. Il cavallo in e4 è fastidioso, ma è anche un bersaglio. e3 gli toglie g3, e Nh3–f4 lo sfida direttamente.",
+        "Il Nero sostiene il cavallo e4 con …f5. Trova la mossa tranquilla che toglie al cavallo la sua casa migliore.",
+        "Perché e3 è meglio di f3 qui?",
+        "Ricostruisci la linea principale classica dalla prima mossa, finendo sulla posizione O-O.",
+        "Il Nero ha giocato …b6 per sviluppare l'alfiere. Trova la mossa di cavallo che punta a f4 e sfida il cavallo e4."
+      ],
+      "why": {
+        "1": "b4! attacca il cavallo a6 e difende c5 con l'alfiere c1. Il cavallo non ha case buone — …Nxb4 riceve cxb4 — e il Nero deve perdere tempo a districarsi. Ecco come un sacrificio di pedone posizionale diventa una vittoria strutturale.",
+        "3": "e3! ferma …Nxg3 e prepara Be2 e Nh3–f4. Il cavallo in e4 non ha ritirata sicura, e ogni cambio aiuta il lato con la coppia di alfieri. Le mosse tranquille vincono le battaglie posizionali.",
+        "4": "f3 spinge un pedone davanti al tuo re e lascia comunque g3 disponibile al cavallo. e3 è la mossa professionale: copre g3, apre l'alfiere e mantiene intatto il riparo del re. Contro la Nimzo, le piccole debolezze sono permanenti.",
+        "6": "Nh3! reindirizza il cavallo verso f4, da dove attacca il cavallo e4 e sostiene d5. Il cavallo e4 non ha una casa comoda, e la coppia di alfieri si rafforza a ogni cambio."
+      },
+      "options": {
+        "1": [
+          "Attacca il cavallo in a6 e protegge il pedone c5 con l'alfiere",
+          "Intrapola la donna nera",
+          "Forza il cambio delle donne"
+        ],
+        "4": [
+          "Copre g3 e tiene il re al sicuro — f3 indebolirebbe il re e permetterebbe comunque …Cxg3",
+          "Vince subito il cavallo",
+          "L’altra mossa di pedone è illegale"
+        ]
+      },
+      "notes": {
+        "5": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "a3 pone subito la domanda all'alfiere.",
+          "10": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
+          "12": "Nf3 sviluppa e controlla e5.",
+          "14": "e3 apre l'alfiere e prepara Be2.",
+          "16": "Be2 mette l'alfiere al sicuro dai trucchi …Ne4.",
+          "18": "O-O: re al sicuro; la coppia di alfieri è l'asso a lungo termine."
+        }
+      },
+      "theirNotes": {
+        "5": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "9": "…Bxc3+ cede la coppia di alfieri per danneggiare la struttura bianca.",
+          "11": "…b6 prepara …Bb7 e la lunga diagonale.",
+          "13": "…Bb7 guarda e4 e la lunga diagonale.",
+          "15": "…d6 trattiene e4 e prepara …Nbd7.",
+          "17": "…Nbd7 sostiene …c5 e …e5."
+        }
+      }
+    },
+    "beat-nimzo-2": {
+      "title": "Trappole della Nimzo: la rete b4 e l'antidoto e3",
+      "intro": "Il giocatore di Nimzo ha due esche preferite: …c5–…Na6 per vincere il pedone c5, e …Ne4–…f5 per soffocare il tuo alfiere. Impara la rete b4 e l'antidoto e3, ed entrambe le esche diventano le tue occasioni.",
+      "steps": [
+        "Il …Na6 del Nero sembra naturale: attacca c5 e prepara …Nxc5. Ma il cavallo è lontano da casa, e b4 rovescia la caccia. Questa è la trappola che il Bianco tende, non quella che evita.",
+        "Rigioca la linea …c5, finendo con la rete b4. A memoria.",
+        "Qual è il segnale di avvertimento che il …Na6 del Nero è andato troppo oltre?",
+        "Fai scattare la rete: trova la mossa di pedone che intrappola il cavallo a6 e mantiene il pedone in più.",
+        "Il …Ne4–…f5 del Nero sembra aggressivo. Qual è il pericolo per il Bianco?",
+        "Rigioca la linea …Ne4, questa volta finendo sullo schieramento Be2–Nh3. A memoria.",
+        "La Nimzo è un'apertura posizionale, e le sue trappole sono posizionali: un cavallo in fascia, un cavallo in e4, un pedone in c5. Rispondi con b4, e3 e Nh3, e la coppia di alfieri fa il resto."
+      ],
+      "why": {
+        "2": "Un cavallo in a6 è buono solo se può saltare in c5 o b4 con supporto. Qui b4 gli toglie entrambe le case e l'alfiere in c1 difende c5. Il segnale di avvertimento è un cavallo senza case in avanti — è allora che lo attacchi.",
+        "3": "b4! attacca il cavallo e difende c5. Se …Nxb4, cxb4 vince un pezzo; se il cavallo arretra, il Bianco è un pedone in più, pulito, con la coppia di alfieri. La trappola è sana perché ogni tentativo nero perde materiale.",
+        "4": "Il cavallo in e4 guarda g3 e f2. Se atterra in g3, colpisce l'alfiere in e2 e la torre h1 — la tattica classica della Nimzo. L'antidoto non è il panico: e3 toglie g3, e Nh3–f4 sfida il cavallo."
+      },
+      "options": {
+        "2": [
+          "Il cavallo è in fascia e il pedone c5 è difeso dall'alfiere",
+          "Il Nero non ha arroccato",
+          "Il Bianco ha più spazio"
+        ],
+        "4": [
+          "Il cavallo e4 può saltare in g3 e cambiare l'alfiere che difende il re",
+          "Il Nero minaccia matto immediato",
+          "Il Bianco perde la donna"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "dxc5 vince un pedone e apre la colonna d per la donna.",
+          "10": "a3 pone subito la domanda all'alfiere.",
+          "12": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
+          "14": "b4! intrappola il cavallo a6 e mantiene il pedone in più."
+        },
+        "5": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "a3 pone subito la domanda all'alfiere.",
+          "10": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
+          "12": "Qc2 arretra e mantiene la donna attiva.",
+          "14": "e3! ferma …Nxg3 e prepara Be2 senza indebolire il re.",
+          "16": "Nh3 reindirizza il cavallo verso f4, da dove sfida il cavallo e4.",
+          "18": "Be2 sviluppa e prepara Nf4."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…c5 contesta d4 e apre la posizione per la coppia di alfieri.",
+          "9": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "11": "…Bxc3+ vende l'alfiere in cambio di danni strutturali.",
+          "13": "…Na6 attacca il pedone c5 e prepara …Nxc5."
+        },
+        "5": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "9": "…Bxc3+ cede la coppia di alfieri per danneggiare la struttura bianca.",
+          "11": "…Ne4 pianta il cavallo al centro e guarda g3.",
+          "13": "…f5 sostiene il cavallo e inizia un ammasso sul lato di re.",
+          "15": "…b6 prepara …Bb7 e mantiene il centro flessibile.",
+          "17": "…Bb7 sviluppa e pressa e4."
+        }
+      }
+    },
+    "beat-pirc-setup": {
+      "title": "Affronta la Pirc dalla prima mossa",
+      "intro": "La Pirc ti lascia costruire un grande centro e poi lo attacca. La tua risposta è la Pirc in fianchetto: g3, Bg2, Nge2, h3 e Be3 — una morsa flessibile che tiene il centro forte e la lunga diagonale tua.",
+      "steps": [
+        "Questa è la morsa in fianchetto: l'alfiere in g2 spazza la lunga diagonale, h3 ha fermato …Bg4, e Be3 prepara d5. La rottura …e5 del Nero è stata ricevuta e il centro è ancora tuo.",
+        "Gioca la linea principale in fianchetto. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Ora a memoria. Stessa morsa, senza frecce.",
+        "Perché il Bianco sviluppa il cavallo in e2 invece che in f3?",
+        "Il Nero gioca …c6 e …b5. Segui le frecce: arrocca, poi prepara la risposta centrale.",
+        "La linea …c6/…b5 a memoria.",
+        "Il Nero inchioda con …Bg4. A memoria: h3, Qxe2.",
+        "Il Nero tiene il pedone c libero con …Nbd7. A memoria: h3 e la morsa centrale.",
+        "Quattro schieramenti neri, un solo metodo bianco: g3, Bg2, Nge2, h3 e Be3. La Pirc in fianchetto non è un attacco di matto — è una morsa che fa costare le rotture …e5 e …b5 più di quanto guadagnano."
+      ],
+      "why": {
+        "3": "In f3 il cavallo è un bersaglio per i trucchi …Bg4 e …e4. In e2 sostiene d4 e c3, lascia f3 disponibile al pedone, e può reindirizzarsi verso f4 o d5 più tardi. Contro la Pirc, la flessibilità batte la convenzione."
+      },
+      "options": {
+        "3": [
+          "Lascia f3 libero per il pedone ed evita le inchiodature …Bg4",
+          "Attacca subito il pedone d6",
+          "Prepara l'arrocco lungo"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "O-O: re al sicuro prima che il centro si apra.",
+          "14": "h3 ferma …Bg4 e prepara Be3.",
+          "16": "Be3 prende la lunga diagonale e prepara la morsa d4–d5.",
+          "18": "Nxd4 riprende col cavallo e mantiene il centro mobile."
+        },
+        "2": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "O-O: re al sicuro prima che il centro si apra.",
+          "14": "h3 ferma …Bg4 e prepara Be3.",
+          "16": "Be3 prende la lunga diagonale e prepara la morsa d4–d5.",
+          "18": "Nxd4 riprende col cavallo e mantiene il centro mobile."
+        },
+        "4": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "O-O: re al sicuro prima che il centro si apra."
+        },
+        "5": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "O-O: re al sicuro prima che il centro si apra."
+        },
+        "6": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "h3 chiede all'alfiere di dichiararsi prima che possa inchiodare il cavallo.",
+          "14": "Qxe2 riprende con la donna e mantiene il centro intatto."
+        },
+        "7": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "O-O: re al sicuro prima che il centro si apra.",
+          "14": "h3 ferma …Bg4 e prepara Be3."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…e5 è il contraccolpo della Pirc.",
+          "13": "…Nc6 aggiunge pressione su d4.",
+          "15": "…Re8 sostiene …e5 e prepara …Bf8.",
+          "17": "…exd4 apre la colonna e e sfida il centro."
+        },
+        "2": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…e5 è il contraccolpo della Pirc.",
+          "13": "…Nc6 aggiunge pressione su d4.",
+          "15": "…Re8 sostiene …e5 e prepara …Bf8.",
+          "17": "…exd4 apre la colonna e e sfida il centro."
+        },
+        "4": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…c6 prepara …b5 e …Qc7.",
+          "13": "…b5 prende spazio sul lato di donna e prepara …b4."
+        },
+        "5": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…c6 prepara …b5 e …Qc7.",
+          "13": "…b5 prende spazio sul lato di donna e prepara …b4."
+        },
+        "6": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…Bg4 inchioda il cavallo f3 e guarda d4.",
+          "13": "…Bxe2 cambia l'alfiere per il cavallo."
+        },
+        "7": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…e5 è il contraccolpo della Pirc.",
+          "13": "…Nbd7 sostiene …e5 e mantiene il pedone c libero."
+        }
+      }
+    },
+    "beat-pirc-1": {
+      "title": "Pirc: la morsa centrale e la lunga diagonale",
+      "intro": "Il giocatore di Pirc vuole che tu estenda troppo il centro per poterlo attaccare. I tuoi piani sono l'opposto: mantieni il centro solido, chiudi con d5, e usa la lunga diagonale e il lato di donna.",
+      "steps": [
+        "La rottura …e5 del Nero è stata ricevuta, e il centro è ancora tuo. Il passo successivo è d5: toglie c5 ed e5 ai cavalli e trasforma il tuo spazio in una morsa permanente.",
+        "Perché d5 è il piano giusto qui?",
+        "Il Nero ha appena giocato …Re8. Trova la mossa che blocca il centro per sempre.",
+        "Il Nero ha giocato …c6 e …b5. Qual è il pericolo?",
+        "Ricostruisci la linea principale in fianchetto dalla prima mossa, finendo sullo schieramento Be3–Nxd4.",
+        "Il Nero ha appena giocato …b5. Trova la mossa che apre il centro prima che arrivi …b4."
+      ],
+      "why": {
+        "1": "d5 è la morsa. I cavalli in c6 e f6 vogliono c5 ed e5; d5 prende entrambe. Il centro si chiude, la rottura …e5 del Nero sparisce, e il tuo alfiere in g2 ha mano libera sulla lunga diagonale.",
+        "2": "d5! toglie c5 ed e5 a entrambi i cavalli e fissa il centro. La rottura …e5 del Nero sparisce, e l'alfiere in g2 ora guarda dritto il lato di donna nero. Questa è la posizione meno preferita dal giocatore di Pirc.",
+        "3": "Il piano …b5–…b4 è il contropiede sul lato di donna del giocatore di Pirc: colpisce il cavallo che difende e4. La risposta non è aspettare — e5! apre il centro prima che arrivi …b4 e trasforma l'attacco di ala in un bersaglio.",
+        "5": "e5! colpisce il cavallo f6 e apre il centro mentre il re nero è impegnato sul lato di re. Se …b4, exf6 vince un pezzo; se il cavallo arretra, d5 cade e il tuo centro rotola avanti."
+      },
+      "options": {
+        "1": [
+          "Chiude il centro e toglie c5 ed e5 ai cavalli neri",
+          "Vince il pedone e5",
+          "Prepara l'arrocco lungo"
+        ],
+        "3": [
+          "…b4 caccerà il cavallo c3 e colpirà e4",
+          "Il Nero minaccia matto immediato",
+          "Il Bianco perde l'alfiere in g2"
+        ]
+      },
+      "notes": {
+        "4": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "O-O: re al sicuro prima che il centro si apra.",
+          "14": "h3 ferma …Bg4 e prepara Be3.",
+          "16": "Be3 prende la lunga diagonale e prepara la morsa d4–d5.",
+          "18": "Nxd4 riprende col cavallo e mantiene il centro mobile."
+        }
+      },
+      "theirNotes": {
+        "4": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…e5 è il contraccolpo della Pirc.",
+          "13": "…Nc6 aggiunge pressione su d4.",
+          "15": "…Re8 sostiene …e5 e prepara …Bf8.",
+          "17": "…exd4 apre la colonna e e sfida il centro."
+        }
+      }
+    },
+    "beat-pirc-2": {
+      "title": "Trappole della Pirc: la spinta b5 e l'inchiodatura Bg4",
+      "intro": "Le due esche preferite del giocatore di Pirc sono …b5–…b4 e …Bg4. Entrambe sembrano attive, ed entrambe lasciano il centro senza difesa. Impara la risposta e5 e la replica h3.",
+      "steps": [
+        "Il …b5 del Nero è un attacco di ala con un costo nascosto: porta via un difensore dal centro. e5 colpisce f6, apre la posizione, e trasforma la spinta di ala in una debolezza.",
+        "Rigioca la linea …c6/…b5, osservando il momento in cui …b4 diventa una minaccia.",
+        "Qual è il segnale di avvertimento che il …b5 del Nero è prematuro?",
+        "Punisci …b5 con la rottura centrale.",
+        "Il Nero inchioda con …Bg4. Perché e5 è la risposta giusta?",
+        "Il Nero ha appena giocato …Bg4. Trova la rottura centrale che punisce l'inchiodatura.",
+        "Rigioca la linea …Bg4, finendo con h3 e Qxe2. A memoria.",
+        "Due trappole di Pirc, due risposte: contro …b5–…b4, gioca e5 e apri il centro; contro …Bg4, gioca h3 e poi e5. La Pirc è un'apertura di contraccolpo — colpisci per primo e non ha nulla da contrare."
+      ],
+      "why": {
+        "2": "Un attacco di ala è sicuro solo quando il centro è chiuso. Qui e4–e5 apre la posizione, e il cavallo f6 è sovraccarico: difende e4 e d5. Il segnale di avvertimento è un centro aperto più una spinta di ala.",
+        "3": "e5! vince un pezzo o il centro. Se …b4, exf6 vince il cavallo; se …dxe5, dxe5 colpisce la donna; se il cavallo arretra, d5 cade e il Bianco sta vincendo.",
+        "4": "…Bg4 è un'inchiodatura, non una minaccia al centro. e5 colpisce f6 e apre la posizione mentre l'alfiere nero è lontano dal lato di donna. Se il Nero prende in e2, Qxe2 mantiene il tuo centro intatto e la tua donna attiva.",
+        "5": "e5! colpisce il cavallo f6 e apre il centro. L'alfiere nero è in g4, lontano dal lato di donna, e l'inchiodatura su f3 non ferma il pedone. I pezzi del giocatore di Pirc sono improvvisamente scoordinati."
+      },
+      "options": {
+        "2": [
+          "Il centro è ancora aperto e il cavallo f6 è l'unico difensore di e4",
+          "Il Nero non ha arroccato",
+          "Il Bianco ha più pedoni sul lato di donna"
+        ],
+        "4": [
+          "L'alfiere ha lasciato il lato di donna, quindi il centro si apre a favore del Bianco",
+          "Vince l'alfiere in g4",
+          "Costringe il Nero ad arroccare"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "O-O: re al sicuro prima che il centro si apra."
+        },
+        "6": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "h3 chiede all'alfiere di dichiararsi prima che possa inchiodare il cavallo.",
+          "14": "Qxe2 riprende con la donna e mantiene il centro intatto."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…c6 prepara …b5 e …Qc7.",
+          "13": "…b5 prende spazio sul lato di donna e prepara …b4."
+        },
+        "6": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…Bg4 inchioda il cavallo f3 e guarda d4.",
+          "13": "…Bxe2 cambia l'alfiere per il cavallo."
+        }
+      }
+    },
+    "beat-sicilian-setup": {
+      "title": "Batti la Siciliana: l'Alapin fin dalla prima mossa",
+      "intro": "Una mossa risponde a tutta la Siciliana: 2.c3. Sostiene d4, risponde a …cxd4 con cxd4 e aggira la teoria della Siciliana Aperta. Gioca a mano le quattro risposte principali, poi a memoria.",
+      "steps": [
+        "Il tuo obiettivo: pedoni in d4 ed e4 (o e5), un cavallo in c3 e la donna o il pedone d del Nero sotto pressione. L'Alapin non è un trucco: è un centro che capisci.",
+        "Il Nero colpisce con …d5. Segui le frecce e guarda la donna diventare un bersaglio.",
+        "La linea principale con …d5 a memoria.",
+        "Perché 2.c3 risponde così bene alla Siciliana?",
+        "Il Nero si sviluppa con …Nf6. Il cavallo in d5 diventa il bersaglio: gioca e5 e costruisci alle sue spalle.",
+        "La linea con …Nf6 a memoria.",
+        "Il Nero gioca …e6 e costruisce un muro francese. A memoria: prendi spazio e fissa la catena.",
+        "Il Nero si sviluppa con …Nc6. A memoria: centro pieno, poi e5 e Nh4.",
+        "Quattro risposte, un'idea: un centro pieno, pezzi su case attive e la rottura d4–d5 o la morsa e5. Il contrattacco della Siciliana arriva dopo: prima viene il tuo centro.",
+        "Il cavallo del Nero è finito in g6. Puniscilo per l'assenza del difensore f7."
+      ],
+      "why": {
+        "3": "La Siciliana Aperta dà al Nero uno scambio di pedoni e un bersaglio in d4. L'Alapin tiene insieme i pedoni: c3 sostiene d4 e, se il Nero cattura, cxd4 ricattura verso il centro.",
+        "9": "Qxf7 è matto: l'alfiere in c4 copre la diagonale e il cavallo in f6 non c'è più. La trappola del cavallo vagante è la vittoria più rapida dell'Alapin."
+      },
+      "options": {
+        "3": [
+          "Sostiene d4, così a …cxd4 si risponde con cxd4 e il Bianco mantiene un centro pieno",
+          "Attacca subito c5",
+          "Prepara l'arrocco lungo"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "Prendi il centro; la Siciliana risponderà sul fianco.",
+          "2": "La mossa dell'Alapin: c3 sostiene d4, così a …cxd4 si risponde con cxd4.",
+          "4": "Scambio in d5: la donna del Nero ricattura e diventa un bersaglio per Nc3.",
+          "6": "Costruisci il grande centro; il pedone d4 è la base di tutto.",
+          "8": "Sviluppa e copri d4; il cavallo prepara anche Nc3 con tempo.",
+          "10": "Sviluppa e preparati ad arroccare; Be2 spezza anche il pin …Bg4.",
+          "12": "Ricattura: il pedone d4 è isolato ma forte, e la colonna c si apre.",
+          "14": "Il cavallo attacca la donna in d5 e sostiene la rottura d4.",
+          "16": "Arrocca: il re lascia il centro prima che la posizione si apra."
+        },
+        "2": {
+          "0": "Prendi il centro; la Siciliana risponderà sul fianco.",
+          "2": "La mossa dell'Alapin: c3 sostiene d4, così a …cxd4 si risponde con cxd4.",
+          "4": "Cambia su d5: la donna nera ricattura e diventa un bersaglio per Nc3.",
+          "6": "Costruisci il grande centro; il pedone d4 è la base di tutto.",
+          "8": "Sviluppa e copri d4; il cavallo prepara anche Nc3 con tempo.",
+          "10": "Sviluppa e preparati ad arroccare; Be2 spezza anche il pin …Bg4.",
+          "12": "Ricattura: il pedone d4 è isolato ma forte, e la colonna c si apre.",
+          "14": "Il cavallo attacca la donna su d5 e sostiene la rottura d4.",
+          "16": "Arrocca: il re lascia il centro prima che la posizione si apra."
+        },
+        "4": {
+          "0": "e4.",
+          "2": "c3: l'Alapin, pronto a sostenere d4.",
+          "4": "Il pedone scaccia il cavallo f6 e toglie f6/d6 al Nero.",
+          "6": "Costruisci il centro; il pedone e5 è la testa della catena.",
+          "8": "Sviluppa e copri d4.",
+          "10": "L'alfiere punta f7 e sostiene l'attacco.",
+          "12": "L'alfiere arretra e mantiene la diagonale a2–g8.",
+          "14": "Prendi su d6: la struttura del Nero è danneggiata e la colonna e si apre.",
+          "16": "Arrocca e collega le torri."
+        },
+        "5": {
+          "0": "e4.",
+          "2": "c3: l'Alapin, pronto a sostenere d4.",
+          "4": "Il pedone scaccia il cavallo f6 e toglie f6/d6 al Nero.",
+          "6": "Costruisci il centro; il pedone e5 è la testa della catena.",
+          "8": "Sviluppa e copri d4.",
+          "10": "L'alfiere punta f7 e sostiene l'attacco.",
+          "12": "L'alfiere arretra e mantiene la diagonale a2–g8.",
+          "14": "Prendi su d6: la struttura del Nero è danneggiata e la colonna e si apre.",
+          "16": "Arrocca e collega le torri."
+        },
+        "6": {
+          "0": "e4.",
+          "2": "c3: l'Alapin.",
+          "4": "Costruisci il centro; il …e6 del Nero è un muro francese.",
+          "6": "Prendi spazio e fissa la catena; l'attacco arriverà sul lato di re.",
+          "8": "Sviluppa e copri d4.",
+          "10": "a3 allontana b4 dai pezzi del Nero e prepara b4.",
+          "12": "Il cavallo sostiene il centro e si prepara a fronteggiare …c4."
+        },
+        "7": {
+          "0": "e4.",
+          "2": "c3.",
+          "4": "Costruisci il centro; …Nc6 è la risposta più comune a livello di club.",
+          "6": "Riprendi: l'intero centro è tuo.",
+          "8": "Allontana il cavallo e fissa la catena.",
+          "10": "Sviluppa e sostieni il centro.",
+          "12": "Sviluppa e copri d4.",
+          "14": "Il cavallo attacca l'alfiere in f5 e si prepara a scambiarlo."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Il Nero scambia un pedone di ala per il centro — il patto della Siciliana.",
+          "3": "Il Nero colpisce subito il centro, la principale risposta all'Alapin.",
+          "5": "Il Nero riprende con la donna; la donna è attiva ma esposta.",
+          "7": "Il Nero sviluppa e attacca d4.",
+          "9": "Il Nero inchioda il cavallo in f3 e fa pressione su d4.",
+          "11": "Il Nero scambia su d4 per aprire la colonna c e liberare la posizione.",
+          "13": "Il Nero costruisce un muro solido e prepara …Nf6.",
+          "15": "La donna del Nero lascia la colonna d e punta a idee a5–e1.",
+          "17": "Il Nero sviluppa e contesta e4."
+        },
+        "2": {
+          "1": "Il Nero scambia un pedone di ala per il centro — il patto della Siciliana.",
+          "3": "Il Nero colpisce subito il centro, la principale risposta all'Alapin.",
+          "5": "Il Nero riprende con la donna; la donna è attiva ma esposta.",
+          "7": "Il Nero sviluppa e attacca d4.",
+          "9": "Il Nero inchioda il cavallo in f3 e fa pressione su d4.",
+          "11": "Il Nero scambia su d4 per aprire la colonna c e liberare la posizione.",
+          "13": "Il Nero costruisce un muro solido e prepara …Nf6.",
+          "15": "La donna del Nero lascia la colonna d e punta a idee a5–e1.",
+          "17": "Il Nero sviluppa e contesta e4."
+        },
+        "4": {
+          "1": "Il Nero scambia un pedone di ala per il centro.",
+          "3": "Il Nero sviluppa e attacca e4, invitando e5 o la difesa.",
+          "5": "Il Nero centralizza il cavallo, ma diventa un bersaglio.",
+          "7": "Il Nero scambia in d4.",
+          "9": "Il Nero sviluppa e attacca d4.",
+          "11": "Il Nero attacca l'alfiere in c4 e difende d5.",
+          "13": "Il Nero contrattacca al centro.",
+          "15": "Il Nero riprende con la donna, mantenendo il centro.",
+          "17": "Il Nero sviluppa e sfida l'alfiere in b3."
+        },
+        "5": {
+          "1": "Il Nero scambia un pedone di ala per il centro.",
+          "3": "Il Nero sviluppa e attacca e4, invitando e5 o la difesa.",
+          "5": "Il Nero centralizza il cavallo, ma diventa un bersaglio.",
+          "7": "Il Nero scambia in d4.",
+          "9": "Il Nero sviluppa e attacca d4.",
+          "11": "Il Nero attacca l'alfiere in c4 e difende d5.",
+          "13": "Il Nero contrattacca al centro.",
+          "15": "Il Nero riprende con la donna, mantenendo il centro.",
+          "17": "Il Nero sviluppa e sfida l'alfiere in b3."
+        },
+        "6": {
+          "1": "Il Nero scambia un pedone di ala per il centro.",
+          "3": "Il Nero costruisce il muro francese e prepara …d5.",
+          "5": "Il Nero rivendica il centro.",
+          "7": "Il Nero attacca d4.",
+          "9": "Il Nero fa pressione su d4 e b2.",
+          "11": "Il Nero guadagna spazio e fissa l'ala di donna."
+        },
+        "7": {
+          "1": "Il Nero scambia un pedone di ala per il centro.",
+          "3": "Il Nero sviluppa e attacca d4.",
+          "5": "Il Nero scambia in d4.",
+          "7": "Il Nero colpisce il centro.",
+          "9": "Il Nero sviluppa l'alfiere attivamente.",
+          "11": "Il Nero costruisce il muro.",
+          "13": "Il Nero sviluppa e prepara …Ng6 o …Nf5."
+        }
+      }
+    },
+    "beat-sicilian-1": {
+      "title": "Batti la Siciliana: il centro e la rottura d5",
+      "intro": "L'Alapin ti offre tre strutture: un pedone d isolato, una catena di spazio con e5 e un muro in stile francese. Ognuna ha un piano. Impara a riconoscere la struttura prima di muovere.",
+      "steps": [
+        "Struttura uno: il pedone d isolato. La donna nera è attiva ma il pedone d5 non ha un pedone compagno. Metti un cavallo su c3, un alfiere su e2, arrocca e gioca d4–d5 oppure accumula pressione su d5.",
+        "Struttura due: la catena con e5. Il pedone su e5 toglie f6 e d6 al Nero. Il tuo piano è sul lato di re: Bc4–b3, Nbd2–f1–g3 e una lenta costruzione contro f7.",
+        "Perché Nc3 viene con tempo nella linea con …d5?",
+        "L'alfiere nero su f5 è indifeso. Trova il salto di cavallo che lo attacca.",
+        "Ricostruisci a memoria la posizione dell'IQP e fermati dove inizia la pressione.",
+        "Struttura tre: il muro francese. …e6 e …d5 del Nero bloccano l'alfiere c8. Il tuo piano è la spinta sul lato di re e la morsa sul lato di donna: a3, b4 e un cavallo su f3–h4 o d2–b3.",
+        "Qual è il problema permanente del Nero nel muro francese?"
+      ],
+      "why": {
+        "2": "La donna nera è su d5. Nc3 la colpisce, guadagna un tempo e porta il cavallo sulla casa che sostiene d5. Ogni pezzo dovrebbe unirsi alla lotta contro il pedone isolato.",
+        "3": "Nh4 colpisce l'alfiere f5 e prepara lo scambio. L'alfiere deve muoversi o essere scambiato, e il tuo pedone e5 tiene fermo il centro — il piano standard contro …Bf5.",
+        "6": "Un alfiere dietro la propria catena è quasi uno spettatore. Ecco perché il giocatore francese ha bisogno di …b6 e …Bb7 o di uno scambio di alfieri. Il tuo spazio sul lato di re è l'altra faccia della stessa medaglia."
+      },
+      "options": {
+        "2": [
+          "Il cavallo attacca la donna su d5 e sostiene la rottura d4–d5",
+          "Difende il pedone b2",
+          "Prepara l'arrocco lungo"
+        ],
+        "6": [
+          "L'alfiere c8 è bloccato dai propri pedoni …e6 e …d5",
+          "Il re è già esposto",
+          "Il Nero non ha pedoni sul lato di donna"
+        ]
+      },
+      "notes": {
+        "4": {
+          "0": "Prendi il centro; il Siciliano risponderà sul fianco.",
+          "2": "La mossa dell'Alapin: c3 sostiene d4, quindi a …cxd4 si risponde con cxd4.",
+          "4": "Scambia su d5: la donna nera ricattura e diventa un bersaglio per Nc3.",
+          "6": "Costruisci il grande centro; il pedone d4 è la base di tutto.",
+          "8": "Sviluppa e copri d4; il cavallo prepara anche Nc3 con tempo.",
+          "10": "Sviluppa e prepara l'arrocco; Be2 spezza anche il pin …Bg4.",
+          "12": "Ricattura: il pedone d4 è isolato ma forte, e la colonna c si apre.",
+          "14": "Il cavallo attacca la donna su d5 e sostiene la rottura d4.",
+          "16": "Arrocca: il re lascia il centro prima che la posizione si apra."
+        }
+      },
+      "theirNotes": {
+        "4": {
+          "1": "Il Nero scambia un pedone di fianco per il centro — il patto del Siciliano.",
+          "3": "Il Nero colpisce subito il centro, la principale risposta all'Alapin.",
+          "5": "Il Nero ricattura con la donna; la donna è attiva ma esposta.",
+          "7": "Il Nero sviluppa e attacca d4.",
+          "9": "Il Nero inchioda il cavallo in f3 e mette pressione su d4.",
+          "11": "Il Nero scambia su d4 per aprire la colonna c e liberare la posizione.",
+          "13": "Il Nero costruisce un muro solido e prepara …Nf6.",
+          "15": "La donna del Nero lascia la colonna d e punta a idee a5–e1.",
+          "17": "Il Nero si sviluppa e sfida e4."
+        }
+      }
+    },
+    "beat-sicilian-2": {
+      "title": "Batti la Siciliana: trappole di donna e reti di matto",
+      "intro": "La Siciliana è terra di trappole. Il Nero tende la trappola dell'alfiere con …c4 e la caccia alla donna con …Qa4+; tu tendi la forchetta Qa4+, la trappola materiale Bb5+ e il matto del cavallo errante. Individua, evita, poi scatta.",
+      "steps": [
+        "Il …c4 del Nero colpisce il tuo alfiere in d3 e blocca l'ala di donna. Il tentante Qa4+ sembra un guadagno di tempo, ma …b5! para lo scacco e attacca la donna, e l'alfiere in d3 cade subito dopo.",
+        "Perché 7.Qa4+ è un errore qui?",
+        "Prendi la strada sicura: rispondi a …c4 con Be2, non con Qa4+.",
+        "Il Nero ha preso il pedone e4, ma la diagonale a4–e8 è aperta. Recupera il pezzo con scacco.",
+        "Il Nero ha preso la donna in d1. Ignoralo: lo scacco in b5 recupera tutto.",
+        "Il cavallo errante ha lasciato f6. Dai il matto.",
+        "Perché Bb5+ funziona anche se il Nero è in vantaggio di una donna?",
+        "Tre segnali: una donna in d5 con un cavallo indifeso in c6, un re in e8 dietro i propri pezzi e un cavallo che lascia f6. Individua il segnale, calcola gli scacchi e la trappola è tua."
+      ],
+      "why": {
+        "1": "Uno scacco non è un tempo se il blocco ti attacca anche. Be2 è la mossa tranquilla: salva l'alfiere e mantiene il centro. La trappola funziona perché Qa4+ sembra attiva.",
+        "3": "Qa4+ dà scacco al re e attacca il cavallo in e4. Dopo il blocco forzato, Qxe4 vince il pezzo. La trappola è il pedone gratis: il cavallo in e4 e il re condividono una diagonale.",
+        "4": "Bb5+ costringe la donna a bloccare, Bxd7+ trascina fuori il re e Nxf7+ fa forchetta tra re e torre. La donna in d1 era un'esca; gli scacchi valgono di più.",
+        "5": "Qxf7#: l'alfiere in c4 copre la fuga e f7 non ha difensori. Nell'Alapin, un cavallo che lascia f6 è un invito al matto.",
+        "6": "Una donna vinta conta solo se il re sopravvive. Qui ogni mossa del Bianco è uno scacco, quindi il Nero non ha mai una mossa libera per consolidare. Conta gli scacchi prima del materiale."
+      },
+      "options": {
+        "1": [
+          "…b5! para lo scacco, attacca la donna e l'alfiere in d3 è perso",
+          "Permette …Qxd4 immediatamente",
+          "Intrappola la donna del Nero in a5"
+        ],
+        "6": [
+          "Prima gli scacchi: il re viene trascinato fuori e il cavallo fa forchetta alla torre, così il materiale segue",
+          "Perché la donna in d1 è intrappolata",
+          "Perché il Nero non può arroccare"
+        ]
+      },
+      "notes": {
+        "2": {
+          "0": "e4.",
+          "2": "c3: l'Alapin.",
+          "4": "Scambia su d5 e fai ricatturare alla donna.",
+          "6": "Costruisci il centro.",
+          "8": "Sviluppa e copri d4.",
+          "10": "L'alfiere prende la diagonale b1–h7.",
+          "12": "La mossa tranquilla: Be2 salva l'alfiere e rifiuta l'esca Qa4+.",
+          "14": "Il cavallo sostiene il centro e si prepara a fronteggiare …c4."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Il Nero scambia un pedone di lato per il centro.",
+          "3": "Il Nero colpisce il centro con …d5.",
+          "5": "Il Nero ricattura con la donna.",
+          "7": "Il Nero costruisce il muro francese.",
+          "9": "Il Nero si sviluppa e attacca e4.",
+          "11": "Il Nero guadagna spazio con …c4 e attacca l'alfiere in d3.",
+          "13": "Il Nero si sviluppa e mantiene fisso il lato di donna."
+        }
+      }
+    },
+    "beat-slav-setup": {
+      "title": "Affronta la Slava dalla prima mossa",
+      "intro": "La Slava è solida perché d5 è difeso da c6 e l'alfiere campochiaro esce. La tua risposta è la Slava lenta: e3, cambio su d5, e fai della colonna c e della rottura e4 le tue armi. Giocala prima a mano.",
+      "steps": [
+        "Questa è la posizione che miri: le donne sono uscite, i pedoni b neri sono raddoppiati e il tuo alfiere in b5 inchioda il cavallo. Il Bianco ha un vantaggio pulito e pratico.",
+        "Gioca la linea principale della Slava lenta. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Ora a memoria. Stessa linea, senza frecce.",
+        "Perché il Bianco sceglie e3 qui invece di Nc3?",
+        "Il Nero prende in c4. Segui le frecce: riprendi, arrocca, poi colpisci i difensori di d4.",
+        "La risposta alla Slava aperta, a memoria.",
+        "Il Nero costruisce il triangolo semislavo. A memoria: Bd3, Bxc4 e la rottura e4.",
+        "Il Nero fianchetta con …g6. A memoria: Be2, O-O, cxd5, Qb3.",
+        "Quattro schieramenti neri, un solo metodo bianco: e3, cambio su d5, sviluppa l'alfiere in c4 o b5, e usa la colonna c e la rottura e4. La Slava è solida — ma è anche passiva se non le fai mai una domanda."
+      ],
+      "why": {
+        "3": "Nc3 invita …dxc4 e una Slava aperta tagliente. e3 dice: riprenderò in c4 con l'alfiere, svilupperò normalmente e giocherò e4 al momento giusto. Il prezzo è una partenza più lenta — la ricompensa è una posizione che capisci."
+      },
+      "options": {
+        "3": [
+          "Mantiene il centro solido, evita la teoria della Slava aperta e apre la strada dell'alfiere verso c4",
+          "Vince subito il pedone d5",
+          "Prepara l'arrocco lungo"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Cambia su d5 mentre l'alfiere nero è in f5; la ripresa apre la colonna c.",
+          "10": "Qb3 colpisce b7 e d5 e costringe il Nero a rispondere.",
+          "12": "Qxb6! rimuove la donna attiva del Nero e lascia pedoni b raddoppiati.",
+          "14": "Nc3 sviluppa e guarda d5 ed e4.",
+          "16": "Bb5+ sfrutta il pedone e6: lo scacco guadagna tempo e inchioda il cavallo c6."
+        },
+        "2": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Cambia su d5 mentre l'alfiere nero è in f5; la ripresa apre la colonna c.",
+          "10": "Qb3 colpisce b7 e d5 e costringe il Nero a rispondere.",
+          "12": "Qxb6! rimuove la donna attiva del Nero e lascia pedoni b raddoppiati.",
+          "14": "Nc3 sviluppa e guarda d5 ed e4.",
+          "16": "Bb5+ sfrutta il pedone e6: lo scacco guadagna tempo e inchioda il cavallo c6."
+        },
+        "4": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Bxc4 riprende con l'alfiere, mirando a f7.",
+          "10": "O-O: re al sicuro prima che il centro si apra.",
+          "12": "Qe2 sostiene e4 e collega le torri.",
+          "14": "Rd1 mette la torre sulla colonna d e sostiene d4.",
+          "16": "Bb3 tiene l'alfiere sulla diagonale a2–g8 ed evita …c4.",
+          "18": "Nc3 completa lo sviluppo e prepara e4."
+        },
+        "5": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Bxc4 riprende con l'alfiere, mirando a f7.",
+          "10": "O-O: re al sicuro prima che il centro si apra.",
+          "12": "Qe2 sostiene e4 e collega le torri.",
+          "14": "Rd1 mette la torre sulla colonna d e sostiene d4.",
+          "16": "Bb3 tiene l'alfiere sulla diagonale a2–g8 ed evita …c4.",
+          "18": "Nc3 completa lo sviluppo e prepara e4."
+        },
+        "6": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Nc3 sviluppa e sostiene e4.",
+          "10": "Bd3 mira a h7 e prepara la rottura e4.",
+          "12": "Bxc4 riprende; l'alfiere è attivo sulla diagonale a2–g8.",
+          "14": "Bd3 arretra sulla diagonale — la rottura e4 sta arrivando.",
+          "16": "e4! colpisce al centro prima che il Nero finisca …c5."
+        },
+        "7": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Nc3 sviluppa e sostiene il centro.",
+          "10": "Be2 è flessibile ed evita le inchiodature …Bg4.",
+          "12": "O-O: re al sicuro prima che la colonna c si apra.",
+          "14": "cxd5 apre la colonna c e fissa il pedone d5 nero.",
+          "16": "Qb3 colpisce b7 e d5."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…Bf5 porta l'alfiere fuori prima di …e6.",
+          "9": "…cxd5 riprende e mantiene un pedone in d5.",
+          "11": "…Qb6 sfida la donna e guarda b2.",
+          "13": "…axb6 riprende lontano dal centro, lasciando pedoni b raddoppiati.",
+          "15": "…e6 apre l'alfiere e prepara …Nc6.",
+          "17": "…Nc6 blocca lo scacco e sviluppa."
+        },
+        "2": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…Bf5 porta l'alfiere fuori prima di …e6.",
+          "9": "…cxd5 riprende e mantiene un pedone in d5.",
+          "11": "…Qb6 sfida la donna e guarda b2.",
+          "13": "…axb6 riprende lontano dal centro, lasciando pedoni b raddoppiati.",
+          "15": "…e6 apre l'alfiere e prepara …Nc6.",
+          "17": "…Nc6 blocca lo scacco e sviluppa."
+        },
+        "4": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…dxc4 prende il pedone e libera la posizione.",
+          "9": "…e6 apre l'alfiere e prepara …c5.",
+          "11": "…c5 colpisce d4 e prende spazio.",
+          "13": "…a6 prepara …b5.",
+          "15": "…b5 guadagna spazio sul lato di donna e caccia l'alfiere.",
+          "17": "…Bb7 sviluppa e guarda la lunga diagonale."
+        },
+        "5": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…dxc4 prende il pedone e libera la posizione.",
+          "9": "…e6 apre l'alfiere e prepara …c5.",
+          "11": "…c5 colpisce d4 e prende spazio.",
+          "13": "…a6 prepara …b5.",
+          "15": "…b5 guadagna spazio sul lato di donna e caccia l'alfiere.",
+          "17": "…Bb7 sviluppa e guarda la lunga diagonale."
+        },
+        "6": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…e6 costruisce il triangolo semislavo.",
+          "9": "…Nbd7 sostiene e5 e c5 e prepara …dxc4.",
+          "11": "…dxc4 prende il pedone.",
+          "13": "…b5 guadagna spazio e tiene c4.",
+          "15": "…Bb7 sviluppa e pressa e4."
+        },
+        "7": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…g6 prepara il fianchetto.",
+          "9": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "11": "…O-O: il Nero arrocca prima di impegnare il centro.",
+          "13": "…Bf5 porta l'alfiere fuori prima di …e6.",
+          "15": "…cxd5 riprende e mantiene il centro equilibrato."
+        }
+      }
+    },
+    "beat-slav-1": {
+      "title": "Slava: la colonna c e la rottura e4",
+      "intro": "La struttura slava ha due punti deboli: il pedone d5 è un bersaglio permanente, e il pedone b7 resta scoperto appena l'alfiere campochiaro se ne va. Impara i piani che trasformano quei punti in vantaggio.",
+      "steps": [
+        "Dopo il cambio delle donne, i pedoni b6 neri sono raddoppiati e il pedone d5 è fissato. La tua torre va sulla colonna c, il tuo cavallo in c3 o e5, e la rottura e4 arriva quando i pezzi neri sono legati a d5.",
+        "Perché Qxb6 è la mossa giusta, e non Qxd5?",
+        "Nella Slava aperta la colonna c è già semiaperta e il tuo alfiere è sulla diagonale a2–g8. Il piano è Rd1, Nc3 ed e4 — la rottura che finalmente sfida il pedone d5 nero.",
+        "Il Nero ha appena giocato …Nbd7. Trova la rottura centrale che punisce il pedone d5 scoperto.",
+        "Perché e4 funziona anche se il pedone nero in b5 può spingere in b4?",
+        "Ricostruisci il piano della Slava aperta dalla prima mossa, finendo sullo schieramento Rd1–Nc3–e4.",
+        "Il Nero spinge …b4 per cacciare il tuo cavallo. Trova la mossa che trasforma l'attacco di ala in rottura centrale."
+      ],
+      "why": {
+        "1": "Qxd5?? perde la donna per …Bxc2+ o …Nc6. Qxb6 è un vero cambio: il Nero deve riprendere col pedone a, e quei pedoni b raddoppiati diventano bersagli per il resto della partita. Non stai cercando di vincere materiale qui — stai migliorando la struttura.",
+        "3": "e4! colpisce d5 e apre la posizione mentre il re nero è ancora al centro. Se il Nero prende, Bxd5 riconquista il pedone con un alfiere dominante; se il Nero spinge …b4, e5 guadagna ancora più spazio.",
+        "4": "Un attacco di ala è pericoloso solo quando il centro è chiuso. Qui e4 apre il centro immediatamente, e il re nero è ancora in e8. Questa è la regola generale contro la Slava: rispondi a una spinta di ala con una rottura centrale, non col panico.",
+        "6": "e5! colpisce il cavallo f6 e apre la diagonale a2–g8 per il tuo alfiere. Se il Nero prende in e5, Bxe5 vince un pezzo; se il cavallo arretra, d5 cade e il tuo centro rotola avanti."
+      },
+      "options": {
+        "1": [
+          "Rimuove la donna attiva del Nero e lascia pedoni b raddoppiati",
+          "Vince un secondo pedone",
+          "Evita il cambio delle donne"
+        ],
+        "4": [
+          "Perché il centro si apre prima e il re nero non ha ancora arroccato",
+          "Perché b4 perde un pedone di forza",
+          "Perché il Bianco può ignorare completamente il lato di donna"
+        ]
+      },
+      "notes": {
+        "5": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Bxc4 riprende con l'alfiere, mirando a f7.",
+          "10": "O-O: re al sicuro prima che il centro si apra.",
+          "12": "Qe2 sostiene e4 e collega le torri.",
+          "14": "Rd1 mette la torre sulla colonna d e sostiene d4.",
+          "16": "Bb3 tiene l'alfiere sulla diagonale a2–g8 ed evita …c4.",
+          "18": "Nc3 completa lo sviluppo e prepara e4."
+        }
+      },
+      "theirNotes": {
+        "5": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…dxc4 prende il pedone e libera la posizione.",
+          "9": "…e6 apre l'alfiere e prepara …c5.",
+          "11": "…c5 colpisce d4 e prende spazio.",
+          "13": "…a6 prepara …b5.",
+          "15": "…b5 guadagna spazio sul lato di donna e caccia l'alfiere.",
+          "17": "…Bb7 sviluppa e guarda la lunga diagonale."
+        }
+      }
+    },
+    "beat-slav-2": {
+      "title": "Trappole della Slava: l'alfiere in b3 e la rottura e5",
+      "intro": "Il trucco preferito del giocatore di Slava è …b5–…c4, intrappolando l'alfiere in b3. Impara a vederlo arrivare, arretra con Bc2, e poi trasforma lo stesso spazio di ala in un bersaglio con e5.",
+      "steps": [
+        "Il …b5 del Nero non è solo spazio: prepara …c4. Appena quel pedone arriva, il tuo alfiere in b3 ha una sola casa sicura. Vedi la trappola prima che si chiuda.",
+        "Gioca la via sicura: …b5, …c4 e il calmo Bc2. A memoria.",
+        "Qual è il segnale di avvertimento che …c4 sta arrivando?",
+        "L'ultima mossa del Nero …Nc6 ha bloccato lo scacco ma ha lasciato una casa scoperta. Puniscila.",
+        "Perché il Nero non può semplicemente giocare …f6 per cacciare il cavallo?",
+        "Ora gioca tu la linea della trappola, finendo con Ne5. A memoria.",
+        "Due trappole slave, due risposte: contro …b5–…c4, arretra con Bc2 e conserva l'alfiere; contro un …Nc6 passivo, pianta il cavallo in e5. Non difendere mai la Slava con paura — sempre con una casa concreta."
+      ],
+      "why": {
+        "2": "Il pedone …b5 è l'innesco. Una volta sostenuto da …c5, il pedone c può avanzare senza essere preso, e l'alfiere in b3 diventa il bersaglio. Bc2 esce dal cammino del pedone e tiene l'alfiere attivo sulla diagonale b1–h7.",
+        "3": "Ne5! il cavallo è sostenuto da d4 e non può essere cacciato da …f6 senza indebolire il re. Il pedone e6 nero è inchiodato dall'alfiere in b5, quindi il cavallo in e5 è una spina permanente.",
+        "4": "Il pedone e6 è inchiodato contro il re da Bb5. …f6 non rimuoverebbe il cavallo e lascerebbe e6 in presa. Questo è il valore pratico dello scacco: crea una casa che il tuo cavallo può occupare per il resto della partita."
+      },
+      "options": {
+        "2": [
+          "Il pedone b nero è avanzato e il pedone c5 è pronto a spingere",
+          "Il Nero ha cambiato le donne",
+          "Il Bianco ha arroccato corto"
+        ],
+        "4": [
+          "Perché …f6 indebolisce e6 e il cavallo in e5 non può essere preso",
+          "Perché …f6 è illegale finché l'alfiere è in b5",
+          "Perché il cavallo può catturare il re"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Bxc4 riprende con l'alfiere, mirando a f7.",
+          "10": "O-O: re al sicuro prima che il centro si apra.",
+          "12": "Qe2 sostiene e4 e collega le torri.",
+          "14": "Rd1 mette la torre sulla colonna d e sostiene d4.",
+          "16": "Ab3 tiene l’alfiere sulla diagonale a2–g8, ma ora …c4 può colpirlo.",
+          "18": "Bc2! arretra prima che …c4 intrappoli l'alfiere in b3."
+        },
+        "5": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Cambia su d5 mentre l'alfiere nero è in f5; la ripresa apre la colonna c.",
+          "10": "Qb3 colpisce b7 e d5 e costringe il Nero a rispondere.",
+          "12": "Qxb6! rimuove la donna attiva del Nero e lascia pedoni b raddoppiati.",
+          "14": "Nc3 sviluppa e guarda d5 ed e4.",
+          "16": "Bb5+ sfrutta il pedone e6: lo scacco guadagna tempo e inchioda il cavallo c6.",
+          "18": "Ne5! il cavallo atterra sulla casa che il pedone e6 non può coprire."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…dxc4 prende il pedone e libera la posizione.",
+          "9": "…e6 apre l'alfiere e prepara …c5.",
+          "11": "…c5 colpisce d4 e prende spazio.",
+          "13": "…a6 prepara …b5.",
+          "15": "…b5 guadagna spazio sul lato di donna e caccia l'alfiere.",
+          "17": "…c4 caccia l'alfiere e cerca di fissare il lato di donna."
+        },
+        "5": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…Bf5 porta l'alfiere fuori prima di …e6.",
+          "9": "…cxd5 riprende e mantiene un pedone in d5.",
+          "11": "…Qb6 sfida la donna e guarda b2.",
+          "13": "…axb6 riprende lontano dal centro, lasciando pedoni b raddoppiati.",
+          "15": "…e6 apre l'alfiere e prepara …Nc6.",
+          "17": "…Nc6 ha bloccato lo scacco ma ha lasciato e5 scoperta."
+        }
+      }
     }
   },
   "bots": {
@@ -8355,6 +10626,38 @@
     "beat-vienna": {
       "name": "Battere la Viennese",
       "tagline": "Rispondi a f4 con d5, disinnesca Qh5 e usa il contrattacco Frankenstein-Dracula"
+    },
+    "beat-caro-kann": {
+      "name": "Battere la Caro-Kann",
+      "tagline": "Due cavalli, una conquista di spazio e l'avamposto e5 — la Caro non respira"
+    },
+    "beat-dutch": {
+      "name": "Battere l'Olandese",
+      "tagline": "g3 e Bg2: colpisci la casa e5 indebolita, morsa su d5, e gioca sul lato di donna"
+    },
+    "beat-french": {
+      "name": "Battere la Francese",
+      "tagline": "La Tarrasch: sostieni e4, scambia su d5 e fai pagare il muro"
+    },
+    "beat-kings-indian": {
+      "name": "Battere l'Est Indiana",
+      "tagline": "La morsa classica: d5, Ne1–d3, e un piano sul lato di donna prima della tempesta"
+    },
+    "beat-nimzo": {
+      "name": "Battere la Nimzo-Indiana",
+      "tagline": "4.Qc2: mantieni i pedoni sani, vinci la coppia di alfieri, gioca b4 ed e4"
+    },
+    "beat-pirc": {
+      "name": "Battere la Pirc",
+      "tagline": "La Pirc in fianchetto: g3, h3 ed e5 — prendi il centro prima del Nero"
+    },
+    "beat-sicilian": {
+      "name": "Batti la Siciliana",
+      "tagline": "L'Alapin: una mossa, un centro pieno e le trappole arrivano da sole"
+    },
+    "beat-slav": {
+      "name": "Battere la Slava",
+      "tagline": "La Slava lenta: morsa su d5, cambio del buon alfiere, rottura con e4"
     }
   },
   "glossary": {
