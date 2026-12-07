@@ -118,6 +118,66 @@ export function pinAfter(fen: string, uci: string): { pinned: Target; behind: Ta
   return null
 }
 
+/**
+ * After `uci`, one of the mover's sliders hits an enemy piece it was not hitting before,
+ * because the moved piece itself was the one standing in the way: the line behind it was
+ * otherwise clear, so its stepping aside is what opened the attack. The target must be worth
+ * the strike — the king, or a piece that is loose or outvalues the piece that moved.
+ */
+export function discoveredAfter(fen: string, uci: string): { sniper: Target; target: Target } | null {
+  const before = new Chess(fen)
+  const mover = before.turn()
+  const probe = new Chess(fen)
+  const move = playUci(probe, uci)
+  if (!move) return null
+  const fromSq = move.from as Square
+  const movedValue = PIECE_VALUE[move.piece] || 1
+
+  const after = new Chess(probe.fen())
+  const ff = FILES.indexOf(fromSq[0])
+  const fr = Number(fromSq[1])
+
+  for (const s of piecesOf(after, mover)) {
+    if (!['b', 'r', 'q'].includes(s.piece)) continue
+    const sf = FILES.indexOf(s.square[0])
+    const sr = Number(s.square[1])
+    const df = Math.sign(ff - sf)
+    const dr = Math.sign(fr - sr)
+    if (df === 0 && dr === 0) continue // the sniper is never the piece that moved away... and vice versa
+    const alignedStraight = df === 0 || dr === 0
+    const alignedDiagonal = Math.abs(ff - sf) === Math.abs(fr - sr)
+    if (!alignedStraight && !alignedDiagonal) continue
+    if ((s.piece === 'r' && !alignedStraight) || (s.piece === 'b' && !alignedDiagonal)) continue
+
+    // everything strictly between the sniper and the vacated square must have been empty:
+    // the moved piece was the sole blocker, or this is no discovery
+    let sole = true
+    for (let f = sf + df, r = sr + dr; f !== ff || r !== fr; f += df, r += dr) {
+      if (before.get((FILES[f] + r) as Square)) {
+        sole = false
+        break
+      }
+    }
+    if (!sole) continue
+
+    // the first piece beyond the vacated square in the after position is what the line now hits
+    for (let f = ff + df, r = fr + dr; f >= 0 && f < 8 && r >= 1 && r <= 8; f += df, r += dr) {
+      const sq = (FILES[f] + r) as Square
+      const p = after.get(sq)
+      if (!p) continue
+      if (p.color === mover || p.type === 'p') break
+      const target: Target = { piece: p.type, square: sq }
+      const worth =
+        p.type === 'k' ||
+        PIECE_VALUE[p.type] > movedValue ||
+        after.attackers(sq, other(mover)).length === 0
+      if (worth) return { sniper: s, target }
+      break
+    }
+  }
+  return null
+}
+
 /** Playing `line` from `fen` ends in mate by a rook or queen on the mated king's first rank. */
 export function backRankMate(fen: string, line: string[]): boolean {
   const c = new Chess(fen)

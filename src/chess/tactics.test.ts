@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { backRankMate, forkAfter, pinAfter, trappedAfter, tradeIntoEndgame , shelterLoss, structureDamage } from './tactics'
+import { backRankMate, discoveredAfter, forkAfter, pinAfter, trappedAfter, tradeIntoEndgame , shelterLoss, structureDamage } from './tactics'
 
 describe('forkAfter', () => {
   it('finds a knight hitting king and rook', () => {
@@ -101,5 +101,37 @@ describe('tradeIntoEndgame', () => {
   })
   it('needs a recapture on the same square', () => {
     expect(tradeIntoEndgame('3rk3/8/8/3r4/8/8/3R4/4K3 w - - 0 1', 'd2d5', 'e8e7')).toBe(false)
+  })
+})
+
+describe('discoveredAfter', () => {
+  it('names a discovered check: the knight steps off the bishop\u2019s diagonal', () => {
+    // bishop b2 looks down the long diagonal at the king on h8, knight e5 in the way; Nc4 opens it
+    expect(discoveredAfter('7k/p7/8/4N3/8/8/1B4K1/8 w - - 0 1', 'e5c4')).toEqual({
+      sniper: { piece: 'b', square: 'b2' },
+      target: { piece: 'k', square: 'h8' },
+    })
+  })
+
+  it('names a discovery on a heavy piece: the rook behind the knight hits the queen', () => {
+    expect(discoveredAfter('4q1k1/8/8/8/4N3/8/8/4R1K1 w - - 0 1', 'e4g5')).toEqual({
+      sniper: { piece: 'r', square: 'e1' },
+      target: { piece: 'q', square: 'e8' },
+    })
+  })
+
+  it('is null when the blocker never moves', () => {
+    // the knight moves along the diagonal instead of off it — e5f7 stays off the line but... check geometry
+    expect(discoveredAfter('4q1k1/8/8/8/4N3/8/8/4R1K1 w - - 0 1', 'e1e5')).toBeNull()
+  })
+
+  it('is null when a second piece also blocks the line', () => {
+    // a white pawn on e3 also blocks the rook — moving the knight opens nothing
+    expect(discoveredAfter('4q1k1/8/8/8/4N3/4P3/8/4R1K1 w - - 0 1', 'e4g5')).toBeNull()
+  })
+
+  it('is null when the moved piece lands on the same line and keeps it closed', () => {
+    // bishop e3 steps up the same diagonal to g5 — the line to the queen on h6 stays shut
+    expect(discoveredAfter('7k/8/p7/7q/8/4B3/8/2B3K1 w - - 0 1', 'e3g5')).toBeNull()
   })
 })

@@ -1,5 +1,5 @@
 import { Chess } from 'chess.js'
-import { backRankMate, forkAfter, pinAfter, trappedAfter, type Target } from '../../chess/tactics'
+import { backRankMate, discoveredAfter, forkAfter, pinAfter, trappedAfter, type Target } from '../../chess/tactics'
 import { playUci } from '../../chess/util'
 import { puzzleStartFen, type Puzzle } from './puzzlesData'
 
@@ -13,6 +13,7 @@ import { puzzleStartFen, type Puzzle } from './puzzlesData'
 export type PuzzleWhy =
   | { key: 'fork'; san: string; targets: Target[] }
   | { key: 'pin'; san: string; pinned: Target; behind: Target }
+  | { key: 'discovered'; san: string; sniper: Target; target: Target }
   | { key: 'trapped'; san: string; piece: Target }
   | { key: 'backRank' }
   | { key: 'mate' }
@@ -49,6 +50,8 @@ export function puzzleWhy(puzzle: Puzzle): PuzzleWhy | null {
       if (fork) return { key: 'fork', san: sanOf(fen, uci) ?? uci, targets: fork.targets }
       const pin = pinAfter(fen, uci)
       if (pin) return { key: 'pin', san: sanOf(fen, uci) ?? uci, pinned: pin.pinned, behind: pin.behind }
+      const disc = discoveredAfter(fen, uci)
+      if (disc) return { key: 'discovered', san: sanOf(fen, uci) ?? uci, sniper: disc.sniper, target: disc.target }
       const trapped = trappedAfter(fen, uci)
       if (trapped) return { key: 'trapped', san: sanOf(fen, uci) ?? uci, piece: trapped }
     }

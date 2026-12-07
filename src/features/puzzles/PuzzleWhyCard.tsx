@@ -11,6 +11,8 @@ export function whySentence(why: PuzzleWhy, t: TFunction, lang: string): string 
       return t('puzzles.why.fork', { san: why.san, targets: new Intl.ListFormat(lang, { type: 'conjunction' }).format(why.targets.map(on)) })
     case 'pin':
       return t('puzzles.why.pin', { san: why.san, pinned: on(why.pinned), behind: on(why.behind) })
+    case 'discovered':
+      return t('puzzles.why.discovered', { san: why.san, sniper: on(why.sniper), target: on(why.target) })
     case 'trapped':
       return t('puzzles.why.trapped', { san: why.san, piece: on(why.piece) })
     case 'backRank':
