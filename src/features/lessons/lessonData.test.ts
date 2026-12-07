@@ -57,3 +57,25 @@ describe('system paths', () => {
     for (const s of SYSTEMS) expect(levels.has(s.id), `${s.id} has lessons`).toBe(true)
   })
 })
+
+describe('system drills', () => {
+  it('every system has drill lines: legal, and one move per position for the side that plays it', async () => {
+    const drills = (await import('./systems/drills.json')).default as Record<string, { side: 'w' | 'b'; lines: string[] }>
+    for (const s of SYSTEMS) {
+      const d = drills[s.id]
+      expect(d?.lines.length, `${s.id} drill lines`).toBeGreaterThan(0)
+      expect(d.side).toBe(s.side)
+      const answer = new Map<string, string>()
+      for (const line of d.lines) {
+        const c = new Chess()
+        for (const san of line.split(' ')) {
+          const key = c.fen().split(' ').slice(0, 4).join(' ')
+          const m = c.move(san)
+          if (m.color !== d.side) continue
+          expect(answer.get(key) ?? m.san, `${s.id}: two answers at ${key}`).toBe(m.san)
+          answer.set(key, m.san)
+        }
+      }
+    }
+  })
+})

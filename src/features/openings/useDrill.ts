@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Chess } from 'chess.js'
-import { START_FEN, epd, fenTurn, playUci, uciOf } from '../../chess/util'
+import { START_FEN, epd, playUci, uciOf } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
 import { useSettings } from '../../settings'
 import type { RepertoireRow } from '../../db/db'
@@ -25,6 +25,25 @@ export interface XpPop {
 /** Pacing of the repetition loop: long enough to see the right move, short enough to keep flow. */
 const MISS_SHOW_MS = Math.max(SNAP_BACK_DELAY, 900)
 const WALK_CELEBRATE_MS = 750
+
+/**
+ * A drill scoped to one opening system (from its lessons) instead of the whole repertoire:
+ * split into two halves, and replaying every missed position until it is answered.
+ */
+export interface DrillOptions {
+  /** part 1: each walk ends once this many plies are on the board */
+  endPly?: number
+  /** part 2: each walk starts this many plies in, auto-played along one of the tree's lines */
+  startPly?: number
+  /** SAN paths from the start to positions missed before: the next walks replay them first */
+  replay?: string[][]
+  /** a miss: the SAN path to the position the user got wrong */
+  onMissPath?: (path: string[]) => void
+  /** a replayed position answered correctly: it can leave the replay list */
+  onReplayCleared?: (path: string[]) => void
+  /** every answer, with the card it was for — system drills count reps without the repertoire DB */
+  onAnswer?: (card: RepertoireRow, correct: boolean) => void
+}
 
 export interface DrillBoard {
   tree: DrillTree | null
@@ -61,7 +80,9 @@ function gradeFresh(card: RepertoireRow, quality: number): void {
   })
 }
 
-export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target: number): DrillBoard {
+export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target: number, opts: DrillOptions = {}): DrillBoard {
+  const optsRef = useRef(opts)
+  optsRef.current = opts
   const band = useSettings((s) => s.opponentBand)
   const tree: DrillTree | null = useMemo(() => (cards?.length ? buildTree(cards, color) : null), [cards, color])
   const [fen, setFen] = useState(START_FEN)
@@ -83,6 +104,13 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   const shownAt = useRef(0)
   const expected = useRef<{ san: string; uci: string; card: RepertoireRow } | null>(null)
   const walkHadMiss = useRef(false)
+  /** missed positions still to replay (SAN paths), and the one this walk is steering to */
+  const replayQueue = useRef<string[][]>([])
+  const forced = useRef<string[] | null>(null)
+  /** the walk's moves in SAN from the start — kept apart from chess.js history, which the board
+      copy taken on each correct answer (new Chess(fen)) would otherwise reset */
+  const sans = useRef<string[]>([])
+  const history = () => sans.current
   const scoreRef = useRef(score)
   scoreRef.current = score
 
@@ -120,6 +148,11 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
 
   /** The user side is to move: arm the expected repertoire move and wait for input. */
   const userTurn = useCallback(() => {
+    const end = optsRef.current.endPly
+    if (end && sans.current.length >= end) {
+      finishWalk()
+      return
+    }
     const key = epd(chess.current.fen())
     const exp = tree?.userMoves.get(key) ?? null
     expected.current = exp
@@ -136,11 +169,32 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   const opponentTurn = useCallback(() => {
     setPhase('opponent')
     later(() => {
+      const end = optsRef.current.endPly
+      if (end && sans.current.length >= end) {
+        finishWalk()
+        return
+      }
       const key = epd(chess.current.fen())
-      const uci = chooseOpponent(tree?.oppMoves.get(key), bookMoves(key, band))
+      // replaying a miss: the opponent walks the exact line that led to it
+      const path = forced.current
+      const played = sans.current
+      const steer = path && played.length < path.length && played.every((san, i) => path[i] === san) ? path[played.length] : null
+      let steerUci: string | null = null
+      if (steer) {
+        try {
+          const m = new Chess(chess.current.fen()).move(steer)
+          steerUci = uciOf(m)
+        } catch {
+          steerUci = null
+        }
+      }
+      const uci = steerUci ?? chooseOpponent(tree?.oppMoves.get(key), bookMoves(key, band))
       const fenBeforeOpp = chess.current.fen()
       const m = uci ? playUci(chess.current, uci) : null
-      if (m && uci) setLastOpponent({ fenBefore: fenBeforeOpp, uci })
+      if (m && uci) {
+        setLastOpponent({ fenBefore: fenBeforeOpp, uci })
+        sans.current = [...sans.current, m.san]
+      }
       if (!m) {
         finishWalk()
         return
@@ -160,13 +214,27 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     setLastOpponent(null)
     setHighlights(undefined)
     setCorrectArrow(null)
+    forced.current = replayQueue.current.shift() ?? null
+    sans.current = []
+    // part 2: jump in mid-line — the first plies are played for you, along the replay path or a random line
+    const start = optsRef.current.startPly
+    if (start && tree) {
+      const candidates = forced.current && forced.current.length >= start ? [forced.current] : tree.lines.map((l) => l.split(' ')).filter((l) => l.length > start)
+      const pick = candidates[Math.floor(Math.random() * candidates.length)]
+      if (pick) {
+        let last = null
+        for (const san of pick.slice(0, start)) last = chess.current.move(san)
+        sans.current = pick.slice(0, start)
+        if (last) setLastMove([last.from, last.to])
+      }
+    }
     sync()
-    if (fenTurn(START_FEN) === color) {
+    if (chess.current.turn() === color) {
       later(() => userTurn(), SETUP_DELAY / 2)
     } else {
       opponentTurn()
     }
-  }, [color, sync, later, userTurn, opponentTurn])
+  }, [color, sync, later, userTurn, opponentTurn, tree])
   const startWalkRef = useRef(startWalk)
   startWalkRef.current = startWalk
 
@@ -177,9 +245,18 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     void warmEvals()
   }, [tree, band])
 
-  // kick off the first walk
+  // kick off the first walk, after queueing the stored misses that still lead to a drilled position
   useEffect(() => {
     if (!tree) return
+    replayQueue.current = (optsRef.current.replay ?? []).filter((path) => {
+      const c = new Chess()
+      try {
+        for (const san of path) c.move(san)
+      } catch {
+        return false
+      }
+      return c.turn() === color && tree.userMoves.has(epd(c.fen()))
+    })
     setPhase('starting')
     const id = window.setTimeout(() => startWalkRef.current(), 300)
     return () => window.clearTimeout(id)
@@ -207,9 +284,14 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       const ms = performance.now() - shownAt.current
 
       if (uci === exp.uci) {
+        const path = forced.current
+        const at = history()
+        if (path && at.length === path.length && at.every((san, i) => path[i] === san)) optsRef.current.onReplayCleared?.(path)
+        optsRef.current.onAnswer?.(exp.card, true)
         setArmed(null)
         setLastCorrect({ fenBefore: chess.current.fen(), uci })
         chess.current = trial
+        sans.current = [...sans.current, m.san]
         playMoveSound(m)
         setLastMove([m.from, m.to])
         setHighlights(new Map([[m.to, 'right']]))
@@ -237,6 +319,11 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       setPhase('missed')
       setArmed(null)
       walkHadMiss.current = true
+      // the exact line to this position is replayed next walk, and remembered for the next session
+      const missPath = history()
+      replayQueue.current = [missPath, ...replayQueue.current.filter((p) => p.join(' ') !== missPath.join(' '))]
+      optsRef.current.onMissPath?.(missPath)
+      optsRef.current.onAnswer?.(exp.card, false)
       recordAttempt(epd(chess.current.fen()), color, false, Date.now() - shownAt.current)
       setScore((s) => scoreMiss(s))
       gradeFresh(exp.card, answerQuality(false, 0))

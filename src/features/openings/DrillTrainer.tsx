@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Book, Brain, CaretDown, Fire, Lightning, Repeat, Trophy } from '@phosphor-icons/react'
+import { Book, Brain, CaretDown, CaretLeft, Fire, Lightning, Repeat, Trophy } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
@@ -22,6 +22,9 @@ import { sessionTarget } from './drill'
 import { db, type RepertoireRow } from '../../db/db'
 import { uciArrow } from '../../board/shapes'
 import type { DrawShape } from '@lichess-org/chessground/draw'
+import { SYSTEMS } from '../lessons/systems'
+import { SPLIT, addMiss, clearMiss, countRep, loadMisses, systemCards, type DrillPart } from '../lessons/systems/drill'
+import { useSettings } from '../../settings'
 
 /** XP gains float up next to the counter and fade — every correct move pays visibly. */
 function XpPops({ pops }: { pops: { id: number; amount: number }[] }) {
@@ -144,14 +147,31 @@ function DeviationVerdict({ fenBefore, uci }: { fenBefore: string; uci: string }
 
 export default function DrillTrainer() {
   const { color = 'w' } = useParams()
-  const side = color === 'b' ? 'b' : 'w'
+  const [params] = useSearchParams()
+  // a system drill: only that system's lesson lines, in one of two halves or whole
+  const system = params.get('system')
+  const part = (params.get('part') ?? 'full') as DrillPart
+  const systemInfo = system ? SYSTEMS.find((s) => s.id === system) : undefined
+  const side = systemInfo?.side ?? (color === 'b' ? 'b' : 'w')
   const { t } = useTranslation()
+  const lang = useSettings((s) => s.lang)
+  const [replay, setReplay] = useState<string[][] | null>(null)
   // one snapshot per session: grading writes rows on every answer, and a live query would
   // rebuild the tree and restart the walk each time
   const [cards, setCards] = useState<RepertoireRow[] | null>(null)
   useEffect(() => {
     setCards(null)
     let live = true
+    if (system) {
+      void Promise.all([systemCards(system), loadMisses(system)]).then(([{ cards }, misses]) => {
+        if (!live) return
+        setReplay(misses)
+        setCards(cards)
+      })
+      return () => {
+        live = false
+      }
+    }
     void db.repertoire
       .where('color')
       .equals(side)
@@ -163,8 +183,22 @@ export default function DrillTrainer() {
     return () => {
       live = false
     }
-  }, [side])
-  const drill = useDrill(cards ?? null, side, useMemo(() => (cards?.length ? sessionTarget(cards.length) : 3), [cards]))
+  }, [side, system])
+  const drill = useDrill(
+    cards ?? null,
+    side,
+    useMemo(() => (cards?.length ? sessionTarget(cards.length) : 3), [cards]),
+    system
+      ? {
+          endPly: part === '1' ? SPLIT : undefined,
+          startPly: part === '2' ? SPLIT : undefined,
+          replay: replay ?? [],
+          onMissPath: (path) => void addMiss(system, path),
+          onReplayCleared: (path) => void clearMiss(system, path),
+          onAnswer: (card, correct) => void countRep(system, card, correct),
+        }
+      : undefined,
+  )
   const [openingName, setOpeningName] = useState<string | null>(null)
   const [hintFor, setHintFor] = useState<string | null>(null)
   const [lifetimeXp, setLifetimeXp] = useState(0)
@@ -219,10 +253,19 @@ export default function DrillTrainer() {
         <div data-drill-phase={drill.phase}>
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
+            {system && (
+              <Link to="/lessons" className="btn btn-ghost -ml-2 min-h-11 shrink-0 px-2" aria-label={t('lessons.toList')} title={t('lessons.toList')}>
+                <CaretLeft size={22} weight="bold" />
+              </Link>
+            )}
             <Brain size={22} weight="fill" className="text-[var(--q-book)]" />
             <div className="min-w-0">
-              <h1 className="truncate text-lg font-extrabold">{openingName ?? t('openings.drill.title')}</h1>
-              {openingName && <p className="text-xs text-fg-3">{t('openings.drill.title')}</p>}
+              <h1 className="text-lg font-extrabold leading-tight">
+                {systemInfo ? localize(systemInfo.name, lang, `systems.${systemInfo.id}.name`) : (openingName ?? t('openings.drill.title'))}
+              </h1>
+              <p className="text-xs text-fg-3">
+                {systemInfo ? t(`lessons.drill.part.${part}`) : openingName && t('openings.drill.title')}
+              </p>
             </div>
             <span className="ml-auto"><LevelChip refreshKey={drill.score.xp} /></span>
             <span className="tabular flex items-center gap-1 text-sm font-bold text-accent">
@@ -310,13 +353,14 @@ export default function DrillTrainer() {
                 <button className="btn btn-primary btn-lg mb-2 w-full" onClick={drill.keepGoing}>
                   {t('openings.drill.keepGoing')}
                 </button>
-                <Link to="/openings" className="btn w-full">
+                <Link to={system ? '/lessons' : '/openings'} className="btn w-full">
                   {t('common.back')}
                 </Link>
               </div>
             )}
           </div>
-          <PlanPanel fen={drill.fen} />
+          {/* a system drill's plan is its lessons; the repertoire plan panel would guess another opening */}
+          {!system && <PlanPanel fen={drill.fen} />}
 
           {cards && !cards.length && (
             <div className="border-t border-line p-4">

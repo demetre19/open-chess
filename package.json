@@ -21,7 +21,8 @@
     "data:sounds": "node scripts/build-sounds.mjs",
     "android": "npm run build && npx cap sync android",
     "postinstall": "node scripts/copy-engine.mjs",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "data:drills": "vite-node scripts/build-system-drills.mts"
   },
   "dependencies": {
     "@capacitor/android": "^8.6.3",
@@ -63,6 +64,7 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
     "vite": "^8.4.0",
+    "vite-node": "^6.0.0",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
   }

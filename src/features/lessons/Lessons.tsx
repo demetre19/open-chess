@@ -5,6 +5,7 @@ import { CheckCircle, CaretRight, Star } from '@phosphor-icons/react'
 import { PageHeader, Panel } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
 import { SYSTEMS, type SystemInfo } from './systems'
+import { hasDrill, partAvailable } from './systems/drill'
 
 const FAMILIES: SystemInfo['family'][] = ['white-d4', 'white-e4', 'white-flank', 'vs-e4', 'vs-d4']
 import { db } from '../../db/db'
@@ -95,6 +96,23 @@ export default function Lessons() {
                             )
                           })}
                         </div>
+                        {hasDrill(sys.id) && (
+                          // the practice half: the system's lines from move one, replaying every miss
+                          <div className="mt-1.5 flex flex-wrap items-center gap-1.5" data-testid={`drill-${sys.id}`}>
+                            <span className="text-xs font-bold text-fg-3">{t('lessons.drill.title')}</span>
+                            {(['1', '2', 'full'] as const)
+                              .filter((part) => partAvailable(sys.id, part))
+                              .map((part) => (
+                                <Link
+                                  key={part}
+                                  to={`/openings/trainer/${sys.side}?system=${sys.id}&part=${part}`}
+                                  className="flex min-h-9 items-center rounded-ui border border-line px-2.5 text-xs font-bold text-fg-2 transition-colors duration-150 hover:bg-raise"
+                                >
+                                  {t(`lessons.drill.chip.${part}`)}
+                                </Link>
+                              ))}
+                          </div>
+                        )}
                       </div>
                     </Panel>
                   )

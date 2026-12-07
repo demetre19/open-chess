@@ -22,6 +22,7 @@ import { analyzeEndgameFailure, type FailureWhy, type TryMove } from '../endgame
 import { unlock } from '../achievements/achievements'
 import { describeWhy } from '../review/Coach'
 import { uciArrow } from '../../board/shapes'
+import { hasDrill, partAvailable } from './systems/drill'
 import type { Arrow } from './lessonData'
 
 /**
@@ -499,6 +500,18 @@ export default function LessonPlayer() {
                       }}
                     >
                       {t('lessons.nextLesson')} <ArrowRight size={20} weight="bold" />
+                    </button>
+                  )}
+                  {lesson.system && hasDrill(lesson.system) && (
+                    <button
+                      className="btn btn-primary btn-lg"
+                      onClick={() => {
+                        const part = lesson.level === 1 && partAvailable(lesson.system!, '1') ? '1' : lesson.level === 2 && partAvailable(lesson.system!, '2') ? '2' : 'full'
+                        nav(`/openings/trainer/${lesson.side}?system=${lesson.system}&part=${part}`)
+                      }}
+                      data-testid="drill-system"
+                    >
+                      {t('lessons.drill.cta')} <ArrowRight size={20} weight="bold" />
                     </button>
                   )}
                   {lesson.drill && (
