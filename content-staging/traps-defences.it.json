@@ -1,0 +1,1269 @@
+{
+  "lessons": {
+    "traps-defences-sicilian-a": {
+      "title": "Trappole siciliane I",
+      "intro": "Cinque trappole siciliane: la siberiana matto, due reti Smith-Morra donna, la forchetta Wing Gambit e l'avvelenata Najdorf pedone. Forare l'esca, il segnale di avvertimento e la strada sicura.",
+      "steps": [
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco vuole giocare h3 e semplicemente calciare il tuo cavallo. Cosa dovrebbe far sì che quella mossa allarmasse il difensore?",
+        "Il bianco ha giocato l'automatica h3. Fai scattare la trappola siberiana.",
+        "Ora difenditi come il Bianco che ricorda: incontra Ng4 con Nb5, insegui la donna, e solo allora spingi il centro.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero può vincere e5 pedone. Quale caratteristica nascosta rende dxe5 pericoloso?",
+        "Il Nero ha preso la e5 pedone. Fai esplodere la trappola di Magnus Smith.",
+        "Ora sopravvivi come Nero a memoria: quando appare e5, attacca l'alfiere con Ng4 invece di prendere il pedone.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero sta per vincere e5 pedone. Cosa dovrebbe notare prima la vittima?",
+        "Il Nero ha catturato l'e5 pedone avvelenato. Colpisci attraverso f7.",
+        "Ora, come Nero, rifiuta l’esca a memoria: ritira il cavallo, ricatturalo più tardi e mantieni chiuso il fascicolo del donne.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco vuole riconquistare automaticamente in b4. Quale caratteristica tattica dovrebbe fermare la mano?",
+        "Il bianco ha ripreso in b4. Fai scattare la forcella Wing Gambit.",
+        "Ora prendi la strada sicura del Bianco dalla memoria: sviluppa con Nf3 e Bb2 prima ancora di pensare a riconquistare b4.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco può semplicemente sviluppare Be2. Perché questa mossa è un errore tattico dopo Qxb2?",
+        "Il bianco ha scelto lo sbadato Be2. Punire l'avvelenato-pedone.",
+        "Ora gioca il Bianco a memoria: non ignorare mai la donna in b2. Colpiscilo con Rb1 e usa il tempo libero per rompere con e5."
+      ],
+      "why": {
+        "1": "Il calcio non risolve la minaccia. Nd4 attacca la donna del Bianco, e se il cavallo viene catturato c7 donna arriva in h2 perché g4 cavallo lo difende ancora.",
+        "2": "Nd4! usa la donna come esca e arma allo stesso tempo. Dopo Nxd4, Qh2 è matto: il cavallo in g4 copre la casa di matto.",
+        "5": "Dopo dxe5 si apre il file d. Bxf7+ trascina il re lontano dalla difesa e il Bianco prende semplicemente la donna nero in d8.",
+        "6": "Bxf7+! è una deviazione, non un sacrificio donna. Kxf7 perde la guardia d8, quindi Qxd8 vince la donna per l'alfiere.",
+        "9": "dxe5 cancella il file donne. Bxf7+ forza Kxf7, dopodiché Qxd8 vince a titolo definitivo la donna del Nero.",
+        "10": "L'alfiere viene dato per allontanare il re dalla difesa della donna. Una volta forzato Kxf7, Qxd8 è una vittoria netta.",
+        "13": "Dopo axb4 la diagonale da d5 ad a1 è aperta. Qe5+ dà scacco e attacca la torre, quindi il blocco perde materiale invece di salvarlo.",
+        "14": "Qe5+! è un attacco doppio: prima si deve parare il re, poi viene raccolto la torre su a1.",
+        "17": "Il b2 donna non è ancora messo alle strette. Si guarda lateralmente lungo la seconda traversa e Be2 lascia indifeso a1 torre.",
+        "18": "Qxa1+ vince la torre con scacco. Il Bianco doveva attaccare immediatamente la donna con Rb1, non svilupparsi dietro di esso."
+      },
+      "options": {
+        "1": [
+          "G4 cavallo difende h2 mentre c6 cavallo può colpire donna in e2",
+          "G4 cavallo non ha caselle di ritirata",
+          "La donna del Nero sta semplicemente attaccando il pedone e4"
+        ],
+        "5": [
+          "Re e donna condividono il file d, quindi Bxf7+ può deviare il re",
+          "Il c6 pedone è all'indietro",
+          "L'alfiere del Bianco sta semplicemente attaccando un solido f7 pedone"
+        ],
+        "9": [
+          "Si aprirà il file d mentre f7 è difeso solo dal re",
+          "Il cavallo del Nero è già intrappolato",
+          "C3 cavallo del Bianco è sospesa"
+        ],
+        "13": [
+          "La donna in d5 può controllare attraverso e5 mentre continua ad attaccare a1",
+          "C5 pedone del Nero sta per promuovere",
+          "Il file a è già controllato da Black"
+        ],
+        "17": [
+          "La donna vede già a1, quindi lo sviluppo tranquillo perde la torre con scacco",
+          "L'alfiere su g5 è bloccato",
+          "Il Nero non minaccia nulla ed è solo in vantaggio di pedone"
+        ]
+      },
+      "notes": {
+        "0": {
+          "1": "Rispondi e4 con il siciliano; vuoi una lotta sbilanciata, non simmetria.",
+          "3": "Rimuovete il pedone centrale e invitate il Bianco ad acquistare uno sviluppo rapido.",
+          "5": "Accettare il pedone. Il prezzo è il tempo, quindi ogni pezzo deve uscire rapidamente.",
+          "7": "Sviluppatevi verso d4 ed e5 mentre il pedone extra rimane nella banca.",
+          "9": "Solidificare e6 e aprire l'alfiere a quadrato scuro senza esporre la donna.",
+          "11": "Metti il ​​donna sulla diagonale lunga; h2 è l'obiettivo segreto.",
+          "13": "Sviluppare il cavallo e prepararsi a evacuare il re.",
+          "15": "Vai a g4. Il cavallo attacca f2 e, soprattutto, protegge h2."
+        },
+        "3": {
+          "0": "Prendere il centro e invitare i siciliani alla lotta.",
+          "2": "Colpisci immediatamente il c-pedone e sfida il Nero ad aprire la partita.",
+          "4": "Offrire il c-pedone; qui la velocità conta più del materiale.",
+          "6": "Riconquistare con il cavallo e accelerare lo sviluppo.",
+          "8": "Sviluppare il re cavallo e mantenere la pressione sul centro.",
+          "10": "Puntare l'alfiere in f7 prima che il Nero si organizzi.",
+          "12": "Arrocco solo dopo che i tuoi pezzi sono attivi.",
+          "14": "Supportate e5, ma calcolate il salto cavallo del Nero prima di rilassarvi.",
+          "16": "Attaccate prima la donna. Questa è la mossa sicura che il trapper spera che tu perda.",
+          "18": "Guidare il centravanti solo dopo che l'idea dell'accoppiamento è stata disinnescata."
+        },
+        "4": {
+          "0": "Rivendica il centro e invita l'Open Sicilian.",
+          "2": "Sviluppare con la pressione su d4 ed e5.",
+          "4": "Apri il centro prima della coordinata pezzi del Nero.",
+          "6": "Riacquisisci attivamente e mantieni in gioco entrambi i file centrali.",
+          "8": "Sostenere il cavallo e preparare un rapido sviluppo.",
+          "10": "Mettete l'alfiere sulla diagonale f7; questa è la pistola carica della trappola.",
+          "12": "Scambia cavalli in modo che il file d e l'interruzione e5 diventino forzanti.",
+          "14": "Premi e5. Il pedone è l’esca che apre la strada al donna del Nero."
+        },
+        "7": {
+          "1": "Scegli il siciliano e combatti in modo asimmetrico.",
+          "3": "Sostieni il centro e mantieni flessibile la tua struttura.",
+          "5": "Scambio al centro quando il Bianco lo apre.",
+          "7": "Svilupparsi attivamente contro e4.",
+          "9": "Sviluppo naturale completo.",
+          "11": "Fianchetto solo dopo aver controllato l'ordine di mossa; qui è giocabile ma tagliente.",
+          "13": "Riconquistare e mantenere compatto il centro.",
+          "15": "Attaccare l'alfiere e rifiutare il pedone. Questa è la strada sicura."
+        },
+        "8": {
+          "0": "Apri il gioco e invita alla lotta Smith-Morra.",
+          "2": "Colpire immediatamente il c-pedone ed accelerare l'apertura.",
+          "4": "Offri il fianco pedone per uno sviluppo rapido.",
+          "6": "Riprendere con il cavallo e prendere l'iniziativa.",
+          "8": "Puntate l'alfiere direttamente su f7 prima che il Nero termini lo sviluppo.",
+          "10": "Premi e5. Se il Nero la afferra, i donna e re si allineano sulla colonna d."
+        },
+        "11": {
+          "1": "Incontra e4 con il siciliano e accetta un duro combattimento.",
+          "3": "Scambiare il pedone centrale quando sfidato.",
+          "5": "Accetta la scommessa, ma tratta lo sviluppo come il tuo primo dovere.",
+          "7": "Mantieni il centro solido ed evita le mosse inutili della donna.",
+          "9": "Sviluppare il cavallo, sapendo che e5 potrebbe essere avanzato.",
+          "11": "Ritirare e rifiutare il pedone. Il cavallo rimane flessibile e il dossier rimane chiuso.",
+          "13": "Riprendi solo dopo che il Bianco ha rilasciato la tensione centrale."
+        },
+        "12": {
+          "1": "Scegli il siciliano e invita la dimostrazione dell’ala di White.",
+          "3": "Accettare il primo pedone; il centro conta più del fianco.",
+          "5": "Colpisci immediatamente il centro con d5.",
+          "7": "Riprendetela con la donna e piazzatela sulla diagonale mortale."
+        },
+        "15": {
+          "0": "Prendi il centro prima di accettare qualsiasi avventura sulle ali.",
+          "2": "Offri il pedone solo se ottieni linee aperte per questo.",
+          "4": "Offrire un secondo pedone solo perché compra linee aperte e sviluppo.",
+          "6": "Scambiate e fate impegnare in anticipo la donna del Nero.",
+          "8": "Sviluppa prima. Coprire e5 e tenere al sicuro a1 torre prima di toccare b4.",
+          "10": "Mettete l'alfiere sulla diagonale lunga e completate la messa in sicurezza."
+        },
+        "16": {
+          "1": "Gioca con l'ordine di mosse Najdorf: flessibile, acuto e pronto per b2.",
+          "3": "Supportate e5 e mantenete onesto il cavallo del Bianco.",
+          "5": "Scambia al centro prima di impegnare il tuo lato di Donna.",
+          "7": "Attacca e4 prima che il Bianco completi lo sviluppo.",
+          "9": "Preparare ...e5 e trattenere il salto cavallo in b5.",
+          "11": "Sostenere il centro e aprire l'alfiere squadrato scuro.",
+          "13": "Occhio b2. Il pedone viene avvelenato solo se White conosce l'esatto antidoto.",
+          "15": "Prendi il pedone e trascina il tuo donna lontano da casa."
+        },
+        "19": {
+          "0": "Prendi il centro e sfida direttamente il siciliano.",
+          "2": "Sviluppare il cavallo prima di aprire il centro.",
+          "4": "Apri la partita mentre il lato di Donna del Nero dorme.",
+          "6": "Centralizza il cavallo e obbliga il Nero a calcolare ogni cattura.",
+          "8": "Sostenere il centro e preparare lo sviluppo normale.",
+          "10": "Appuntare il cavallo e aumentare la pressione.",
+          "12": "Ottieni spazio sul lato del re e prepara e5.",
+          "14": "Offri b2 come una trappola calcolata, non come un pranzo gratis.",
+          "16": "Attaccate subito la donna. Questo è l'unico modo sicuro per gestire la presa.",
+          "18": "Aprite il centro mentre il nero donna viene esiliato in a3."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "0": "Il bianco prende il centro e invita allo scontro immediato.",
+          "2": "D4 colpisce il tuo c-pedone prima che tu possa consolidare.",
+          "4": "C3 è l'offerta Morra: un pedone per file aperti e velocità.",
+          "6": "Nxc3 si sviluppa ripristinando la pressione del materiale.",
+          "8": "Nf3 sviluppa, copre e5 e mantiene l'iniziativa in movimento.",
+          "10": "Bc4 punta su f7 e chiede se il tuo re è davvero sicuro.",
+          "12": "Il arrocco sembra un semplice consolidamento.",
+          "14": "Qe2 supporta e5 e collega il torri, ma la donna diventa un bersaglio tattico.",
+          "16": "H3 tenta di calciare il tuo cavallo senza controllare la geometria dell'accoppiamento."
+        },
+        "3": {
+          "1": "Il Nero sceglie lo squilibrio siciliano.",
+          "3": "Il Nero accetta lo scambio centrale e invita al tuo gambetto.",
+          "5": "Il Nero accetta il pedone e cerca di sopravvivere al tuo vantaggio nello sviluppo.",
+          "7": "Nc6 sviluppa e attacca il tuo centro.",
+          "9": "E6 apre l'alfiere e mantiene compatta la struttura.",
+          "11": "Qc7 punta tranquillamente a h2.",
+          "13": "Nf6 sviluppa e prepara il arrocco.",
+          "15": "Ng4 è l'esca: h3 sembra naturale ma trascura il rete dei donna e cavallo.",
+          "17": "Qb8 salva la donna preservando la pressione tattica."
+        },
+        "4": {
+          "1": "Il Nero sceglie il siciliano e contesta il centro.",
+          "3": "D6 supporta e5 e prepara una configurazione flessibile.",
+          "5": "Il Nero effettua uno scambio per ridurre lo spazio centrale del Bianco.",
+          "7": "Nf6 sviluppa e attacca e4.",
+          "9": "Nc6 completa lo sviluppo naturale.",
+          "11": "G6 sembra un normale fianchetto del Drago ma trascura l'ordine tattico delle mosse.",
+          "13": "Bxc6 mantiene il pezzi centrale ma lascia la donna e il re sullo stesso file.",
+          "15": "dxe5 vince il pedone e non vede che f7 è diventato il bersaglio decisivo."
+        },
+        "7": {
+          "0": "Il bianco occupa per primo il centro.",
+          "2": "Nf3 sviluppa e attacca la tua struttura pedone.",
+          "4": "D4 apre la posizione prima che tu sia completamente sviluppato.",
+          "6": "Nxd4 centralizza con il tempo.",
+          "8": "Nc3 aumenta la pressione centrale.",
+          "10": "Bc4 punta il mirino di Magnus Smith su f7.",
+          "12": "Nxc6 danneggia la tua struttura.",
+          "14": "E5 è un'esca: dxe5 apre il fatale d-file."
+        },
+        "8": {
+          "1": "Il Nero risponde con il siciliano.",
+          "3": "Il Nero accetta lo scambio centrale.",
+          "5": "Il Nero tenta il gambetto pedone e spera di consolidarsi.",
+          "7": "D6 sostiene il centro ma lascia il re al centro.",
+          "9": "Nf6 attacca il pedone e sembra un semplice sviluppo.",
+          "11": "dxe5 abbocca e apre il d-file."
+        },
+        "11": {
+          "0": "Il Bianco apre il centro e invita alla lotta siciliana.",
+          "2": "D4 colpisce il tuo c-pedone prima che tu possa consolidare.",
+          "4": "C3 è l'offerta Smith-Morra: un pedone per la velocità.",
+          "6": "Nxc3 riconquista e accelera lo sviluppo.",
+          "8": "Bc4 punta immediatamente su f7.",
+          "10": "E5 è l'esca che tenta dxe5.",
+          "12": "exd6 apre le righe, ma il tuo re non è più legato al d-file."
+        },
+        "12": {
+          "0": "Il bianco occupa per primo il centro.",
+          "2": "Il Wing Gambit devia il tuo c-pedone e tenta di aprire il lato di Donna.",
+          "4": "A3 offre un secondo pedone per aprire il file a.",
+          "6": "exd5 apre il centro e invita il tuo donna in avanti.",
+          "8": "axb4 è la riconquista golosa: lascia re e torre sulla stessa diagonale."
+        },
+        "15": {
+          "1": "Il nero sceglie il siciliano.",
+          "3": "Il Nero accetta e chiede se la tua ail pedone conta davvero.",
+          "5": "D5 contrattacca al centro.",
+          "7": "Qxd5 centralizza e osserva il tuo a1 torre.",
+          "9": "E5 afferra lo spazio centrale mentre sei ancora sottosviluppato.",
+          "11": "Nc6 sviluppa e aumenta la pressione."
+        },
+        "16": {
+          "0": "Il bianco inizia con la rivendicazione centrale più naturale.",
+          "2": "Nf3 sviluppa e attacca il tuo centro.",
+          "4": "D4 apre la partita mentre il tuo lato di Donna non è sviluppato.",
+          "6": "Nxd4 centralizza attivamente.",
+          "8": "Nc3 difende il cavallo e aumenta la pressione centrale.",
+          "10": "Bg5 blocca il cavallo e acuisce il combattimento.",
+          "12": "F4 prepara il gioco d'attacco in e5 e sul lato di re.",
+          "14": "Qd2 lascia deliberatamente b2 come esca.",
+          "16": "Be2 sembra uno sviluppo tranquillo, ma dimentica la torre su a1."
+        },
+        "19": {
+          "1": "Il nero sceglie il siciliano.",
+          "3": "D6 mantiene la posizione flessibile.",
+          "5": "Il nero scambia e riduce la tua presenza centrale.",
+          "7": "Nf6 attacca e4.",
+          "9": "A6 predispone espansione e protezioni b5.",
+          "11": "E6 solidifica il centro.",
+          "13": "Qb6 punta a b2 pedone.",
+          "15": "Qxb2 accetta l'esca e incaglia la donna lontano dalla difesa.",
+          "17": "Qa3 è la ritirata principale, ma la donna è quasi fuori gioco."
+        }
+      }
+    },
+    "traps-defences-sicilian-b": {
+      "title": "Trappole siciliane II",
+      "intro": "Altre cinque trappole siciliane: i trucchi con l'ordine di movimento del Drago e del Drago accelerato, Alapin e Grand Prix sciolti alfieri e il Kan Pin Break. Impara l'avvertimento, il colpo e l'antidoto.",
+      "steps": [
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero vuole molestare il tuo alfiere con Ng4. Perché il salto del cavallo è prematuro?",
+        "Il Nero è saltato in g4 troppo presto. Fai scattare la trappola del Drago alfiere.",
+        "Ora, come Nero, ricorda il regola del Drago: da alfiere a g7 e re salva prima, poi pensa ad attaccare in e3.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco vede uno scacco donna in a4. Perché l'assegno è un'illusione?",
+        "Il bianco ha scelto il controllo donna vuoto. Scatta la trappola di Alapin alfiere.",
+        "Adesso difenditi come il Bianco a memoria: quando ...c4 attacca l'alfiere, scegli Be2 invece di un check che non salva nulla.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco vuole la mossa tranquilla in d3. Quale caratteristica tattica lo rende imprudente?",
+        "Il bianco ha giocato l'automatica d3. Scatta la trappola del Gran Premio alfiere.",
+        "Ora allontana il Bianco dalla trappola della memoria: dopo Ne2, gioca a4 e assicurati il ​​alfiere prima dello sviluppo tranquillo.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco vuole la mossa jugoslava standard f3. Perché fallisce in questa esatta posizione?",
+        "Il bianco ha giocato f3 a memoria. Fai scattare la trappola del Drago Accelerato donna.",
+        "Ora proteggi il Bianco dalla memoria: nel Drago Accelerato, infila l'alfiere in b3 prima di spendere un tempo in f3.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco vuole connettere pezzi con Qd2. Perché quella mossa naturale continua a fallire tatticamente?",
+        "Il bianco ha lasciato viva la spilla con Qd2. Fai scattare la trappola centrale Kan.",
+        "Ora prendete a memoria la strada sicura del Bianco: quando il Kan alfiere inchioda c3, rispondete allo spillo con Bd2 prima di toccare la donna."
+      ],
+      "why": {
+        "1": "Il cavallo non è ancora sicuro perché il Nero non ha il arrocco. Bb5+ forza un blocco, dopodiché il Bianco può semplicemente raccogliere cavallo in g4.",
+        "2": "Bb5+! cambia argomento con il segno di spunta. Quando l'alfiere blocca in d7, Qxg4 vince il cavallo che credeva di attaccare.",
+        "5": "Qa4+ spende una mossa mentre l'alfiere rimane attaccato. Il nero blocca con b5, la donna deve ritirarsi e cxd3 raccoglie il pezzo.",
+        "6": "...b5! è allo stesso tempo un blocco e uno scudo per il pedone. Una volta che la donna si ritira, ...cxd3 vince l'alfiere a titolo definitivo.",
+        "9": "L'alfiere in b5 è libero, e l’apertura della diagonale permette al donna del Nero di dare scacco lungo a5-e1. Il blocco dell'assegno non difende l'alfiere.",
+        "10": "Qa5+! è un doppio attacco. Il bianco deve rispondere allo scacco e Qxb5 rimuove l'alfiere sciolto.",
+        "13": "F3 difende il pedone ma non l'alfiere. Qb6 crea un doppio attacco e anche lo scambio in c6 lascia il Nero che raccoglie e3 con scacco.",
+        "14": "Qb6! colpisce due punti loose. Dopo Nxc6, Qxe3+ vince prima l'alfiere e il danno sul lato di Donna arriva dopo.",
+        "17": "Qd2 sembra un rinforzo, ma c3 cavallo è ancora immobilizzato. Il Nero gioca ...Nf6 e ...d5, ed e4 non può essere veramente difeso.",
+        "18": "...d5! è la chiave di svolta. La c3 cavallo non può muoversi a causa dello spillo, quindi il Nero vince in modo netto il pedone centrale."
+      },
+      "options": {
+        "1": [
+          "Uno Zwischenzug di controllo su b5 lascia in sospeso il cavallo",
+          "Il cavallo attacca e3 due volte",
+          "L'alfiere del Bianco non prevede alcuna ritirata"
+        ],
+        "5": [
+          "B5 blocca lo scacco e lascia d3 alfiere intrappolato dal pedone",
+          "L’assegno fa vincere immediatamente la donna del Nero",
+          "La donna in d5 è fissato al re"
+        ],
+        "9": [
+          "Qa5+ controlla il re e attacca l'indifeso b5 alfiere",
+          "L'alfiere del Nero è intrappolato in g7",
+          "Il cavallo in e2 è già immune alla cattura"
+        ],
+        "13": [
+          "Qb6 attacca contemporaneamente b2 e e3 alfiere non sufficientemente difeso",
+          "Il Nero sta già dando scacco matto al Bianco",
+          "Il g7 alfiere si contrappone al re"
+        ],
+        "17": [
+          "La c3 cavallo inchiodata non può difendere e4, quindi il break ...d5 vince il pedone",
+          "La donna del Nero è già intrappolato",
+          "L'alfiere su b4 è sospeso senza motivo"
+        ]
+      },
+      "notes": {
+        "0": {
+          "0": "Prendi il centro e invita la struttura del Drago.",
+          "2": "Sviluppate il cavallo attaccando i quadrati scuri centrali.",
+          "4": "Apri la posizione prima che il fianchetto del Nero sia pronto.",
+          "6": "Riconquistare centralmente e mantenere attivo il cavallo.",
+          "8": "Sostieni il cavallo e prepara il gioco rapido del pezzo.",
+          "10": "Sviluppare l'alfiere dove appare vulnerabile. Quella vulnerabilità è l’esca."
+        },
+        "3": {
+          "1": "Scegli il siciliano e accetta una dura lotta centrale.",
+          "3": "Mantieni la struttura flessibile e supporta le tue pause centrali.",
+          "5": "Scambio quando il Bianco apre il centro.",
+          "7": "Svilupparsi attivamente contro e4.",
+          "9": "Preparate il fianchetto del Drago.",
+          "11": "Finire prima il fianchetto; l'alfiere su e3 può aspettare.",
+          "13": "Arrocco prima di iniziare qualsiasi molestia cavallo."
+        },
+        "4": {
+          "1": "Scegli il siciliano e invita l’impostazione antisiciliana di White.",
+          "3": "Contrattaccare al centro prima che c3 e d4 diventino un muro.",
+          "5": "Ripresa con la donna; l’attività compensa il trasloco anticipato della donna.",
+          "7": "Sostenere il centro e mantenere flessibile lo sviluppo.",
+          "9": "Sviluppare il cavallo e fare pressione sul centro.",
+          "11": "Spingere il c-pedone sul alfiere. Il pedone è l’innesco della trappola."
+        },
+        "7": {
+          "0": "Scegli l'Alapin e mantieni il centro compatto.",
+          "2": "Preparate d4 senza entrare in un teorico campo minato.",
+          "4": "Scambiare il pedone centrale e fare il commit della donna.",
+          "6": "Costruisci il centro ampio mentre lo sviluppo è uguale.",
+          "8": "Sviluppare il cavallo e presidiare le piazze centrali.",
+          "10": "Svilupparsi attivamente, ma tenere traccia dell’attacco del c-pedone.",
+          "12": "Ritirati con modestia. Un alfiere sicuro vale più di un assegno inutile."
+        },
+        "8": {
+          "1": "Scegli il siciliano e invita Bianco a mostrare il programma del Gran Premio.",
+          "3": "Sviluppare il cavallo verso i quadrati scuri centrali.",
+          "5": "Fianchetto e pressione in diagonale lunga sul centro di Bianco.",
+          "7": "Completa il posizionamento aggressivo del alfiere.",
+          "9": "Saltate in d4 e obbligate il Bianco a risolvere il cavallo.",
+          "11": "Riconquistare con c-pedone, spingendo indietro il cavallo del Bianco.",
+          "13": "Preparare lo sviluppo mentre il b5 alfiere manca silenziosamente di protezione."
+        },
+        "11": {
+          "0": "Scegli deliberatamente la struttura del Grand Prix.",
+          "2": "Sviluppare il cavallo prima di impegnare il f-pedone.",
+          "4": "Ottieni spazio sul lato del re e dichiara il tuo piano di attacco.",
+          "6": "Sviluppare il re cavallo e difendere le piazze centrali.",
+          "8": "Appunta attivamente, ma ricorda che l'alfiere può allentarsi.",
+          "10": "Sostituire l'invasivo cavallo quando necessario.",
+          "12": "Ritirati e riorganizzati invece di far finta che lo spillo funzioni ancora.",
+          "14": "Assicurati prima lo spazio sul lato regina; non aprire la diagonale a5 con noncuranza."
+        },
+        "12": {
+          "1": "Usa l'ordine di movimento del Drago Accelerato e mantieni ...d5 a disposizione.",
+          "3": "Fianchetto subito e pressione al centro da g7.",
+          "5": "Completa la casa del alfiere sulla lunga diagonale.",
+          "7": "Scambio quando il Bianco apre il centro.",
+          "9": "Sviluppare attivamente e centralizzare la contromossa.",
+          "11": "Attacca e4 e completa la configurazione del Drago.",
+          "13": "Arrocco prima di colpire; il tiro tattico necessita della sicurezza re."
+        },
+        "15": {
+          "0": "Prendi il centro e sfida a testa alta i siciliani.",
+          "2": "Sviluppare il cavallo prima di aprire la posizione.",
+          "4": "Apri il centro mentre il Nero passa il tempo a fidanzarsi.",
+          "6": "Sostieni il tuo cavallo centrale.",
+          "8": "Centralizzare il cavallo e accettare la tensione.",
+          "10": "Preparare il piazzamento offensivo alfiere.",
+          "12": "Puntare l'alfiere in f7.",
+          "14": "Fatti da parte prima. Il quadrato sicuro impedisce il doppio attacco ...Qb6."
+        },
+        "16": {
+          "1": "Scegli il Kan flessibile: ritarda gli impegni e osserva l’impostazione del Bianco.",
+          "3": "Sostenere il centro senza bloccare l'alfiere.",
+          "5": "Scambio quando il Bianco apre la partita.",
+          "7": "Preparate l’espansione e mantenete il cavallo del Bianco fuori b5.",
+          "9": "Collegare la donna al centro e preparare la controgioco.",
+          "11": "Appuntare il cavallo; il perno è la batteria tattica."
+        },
+        "19": {
+          "0": "Prendi il centro contro il Kan flessibile.",
+          "2": "Sviluppa prima di impegnare la tua struttura centrale.",
+          "4": "Apri il gioco mentre il Nero rimane sottosviluppato.",
+          "6": "Centralizzare il cavallo e accettare il problema dei pin.",
+          "8": "Sostieni il centro, ma nota quanto facilmente c3 può essere bloccato.",
+          "10": "Sviluppa attivamente senza far finta che il perno sia risolto.",
+          "12": "Rompere correttamente il perno. Bd2 mantiene e4 reale invece che illusorio."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "1": "Il Nero sceglie il contrattacco siciliano.",
+          "3": "D6 mantiene la posizione flessibile e supporta e5.",
+          "5": "Scambi neri per ridurre lo spazio centrale.",
+          "7": "Nf6 sviluppa e attacca il tuo e-pedone.",
+          "9": "G6 prepara il Drago alfiere.",
+          "11": "Ng4 insegue l'alfiere troppo presto e dimentica che il re è ancora al centro."
+        },
+        "3": {
+          "0": "Il bianco rivendica il centro.",
+          "2": "Nf3 si sviluppa attaccando le caselle centrali.",
+          "4": "D4 apre rapidamente la posizione.",
+          "6": "Nxd4 centralizza il cavallo.",
+          "8": "Nc3 difende e rafforza il centro.",
+          "10": "Be3 prepara il setup offensivo in stile jugoslavo.",
+          "12": "F3 rinforza e4 e prepara una successiva tempesta pedone."
+        },
+        "4": {
+          "0": "Il bianco conquista per primo il centro.",
+          "2": "C3 prepara d4 senza consentire un siciliano aperto.",
+          "4": "exd5 rimuove il tuo punto d'appoggio centrale.",
+          "6": "D4 completa l'ampio centro Alapin.",
+          "8": "Nf3 sviluppa e ricopre i quadrati centrali.",
+          "10": "Bd3 si sviluppa attivamente ma raggiunge l'obiettivo di c-pedone.",
+          "12": "Qa4+ è il check allettante che non fa nulla per salvare l'alfiere."
+        },
+        "7": {
+          "1": "Il nero sceglie il siciliano.",
+          "3": "D5 contrattacca immediatamente il tuo centro.",
+          "5": "Qxd5 centralizza anticipatamente la donna.",
+          "7": "E6 sostiene il centro e apre l'alfiere.",
+          "9": "Nf6 si sviluppa e attacca le caselle centrali.",
+          "11": "C4 guida al tuo alfiere.",
+          "13": "B5 sostiene il pedone e guadagna spazio sul lato di Donna."
+        },
+        "8": {
+          "0": "Il bianco prende il centro.",
+          "2": "Nc3 avvia il setup del Gran Premio.",
+          "4": "F4 dichiara le intenzioni di attacco del lato di re.",
+          "6": "Nf3 sviluppa e sostiene il centro.",
+          "8": "Bb5 blocca il cavallo e sembra comodamente attivo.",
+          "10": "Nxd4 rimuove l'intruso ma apre il percorso del tuo c-pedone.",
+          "12": "Ne2 ritira il cavallo nella passività.",
+          "14": "D3 è uno sviluppo automatico che dimentica l'alfiere sciolto su b5."
+        },
+        "11": {
+          "1": "Il Nero risponde con il siciliano.",
+          "3": "Nc6 si sviluppa verso il centro.",
+          "5": "G6 prepara il fianchetto.",
+          "7": "Bg7 fa pressione sul tuo centro da lontano.",
+          "9": "Nd4 salta nel tuo campo e impone una decisione.",
+          "11": "cxd4 guida il tuo cavallo all'indietro.",
+          "13": "E6 prepara uno sviluppo calmo."
+        },
+        "12": {
+          "0": "Il bianco conquista per primo il centro.",
+          "2": "Nf3 si sviluppa naturalmente.",
+          "4": "D4 apre il centro contro il tuo fianchetto.",
+          "6": "Nc3 rafforza il cavallo centrale.",
+          "8": "Nxd4 centralizza e mantiene l'iniziativa.",
+          "10": "Be3 copia il setup offensivo jugoslavo.",
+          "12": "Bc4 considera f7 ma lascia e3 dipendente dal calcolo esatto.",
+          "14": "F3 sostiene e4 per abitudine e dimentica l'alfiere sciolto su e3."
+        },
+        "15": {
+          "1": "Il nero sceglie il siciliano.",
+          "3": "G6 prepara il Drago alfiere.",
+          "5": "Bg7 completa velocemente il fianchetto.",
+          "7": "cxd4 riduce il controllo centrale.",
+          "9": "Nc6 si sviluppa con la pressione.",
+          "11": "Nf6 attacca il tuo e-pedone.",
+          "13": "O-O assicura il re prima della tattica."
+        },
+        "16": {
+          "0": "Il bianco prende il centro.",
+          "2": "Nf3 si sviluppa naturalmente.",
+          "4": "D4 apre il gioco prima che tu sia completamente sviluppato.",
+          "6": "Nxd4 centralizza il cavallo.",
+          "8": "Nc3 difende il cavallo ma va a segno.",
+          "10": "Be3 sviluppa l'alfiere senza indirizzare il pin.",
+          "12": "Qd2 collega il pesante pezzi, ma non rompe il birillo in c3."
+        },
+        "19": {
+          "1": "Il nero sceglie il siciliano.",
+          "3": "E6 mantiene la struttura flessibile.",
+          "5": "cxd4 riduce la tua presenza centrale.",
+          "7": "A6 frena b5 e prepara l’espansione.",
+          "9": "Qc7 centralizza la donna e vigila e5.",
+          "11": "Bb4 blocca il tuo cavallo e piazza la trappola centrale."
+        }
+      }
+    },
+    "traps-defences-french-caro": {
+      "title": "Trappole francesi e caro",
+      "intro": "Cinque trappole punitive del francese e del Caro-Kann: donne sciolto, un Dono Greco, un matto soffocato e il sacrificio dei Due cavalli. Impara la configurazione, l'allarme e l'antidoto.",
+      "steps": [
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Apparentemente il Nero può vincere d4 con Nxd4. Qual è il segnale di avvertimento tattico?",
+        "Il Nero ha preso d4 pedone. Scatta la trappola Advance French donna.",
+        "Ora seguite dalla memoria la strada sicura del Nero: giocate Bd7 prima di toccare d4, e la trappola del controllo sparirà.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero vuole il fianchetto standard di Donna in b6. Cosa rende pericoloso il tempismo?",
+        "Il Nero ha giocato l'automatica b6. Scatta il doppio attacco francese classico.",
+        "Ora evita la trappola come il Nero a memoria: rompi prima con c5, non b6, quindi a8 non diventa mai un regalo.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il nero può arrocco in apparente sicurezza. Perché il Kingside non è affatto sicuro?",
+        "Nero arrocco per abitudine. Primavera il regalo greco di Tarrasch.",
+        "Adesso difenditi come il Nero a memoria: affronta la mossa re con f6 e attacca la catena prima ancora di pensare al arrocco.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero vuole sviluppare la seconda da cavallo a f6. Perché qui quel quadrato è fatale?",
+        "Il Nero ha sviluppato il cavallo sbagliato. Consegnare il Caro-Kann soffocato matto.",
+        "Ora evitate il matto come Nero a memoria: d7 cavallo va in f6, mai g8 cavallo.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il nero è pronto a completare lo sviluppo con Bg7. Quale caratteristica rende il movimento troppo lento?",
+        "Il Nero ha sviluppato l'alfiere troppo tardi. Primavera del sacrificio dei Due cavalli.",
+        "Ora difenditi come Nero a memoria: prima dello sviluppo di routine, aggiungi donna a f7 ed e6 con Qe7."
+      ],
+      "why": {
+        "1": "La cattura sembra libera solo perché il cavallo viene ripreso. Quando la donna finisce in d4, Bb5+ usa la diagonale aperta per separare donna e re.",
+        "2": "Prima rimuovete il cavallo, poi usate Bb5+ per forzare il re attraverso il controllo. Quando il fumo si dirada, il Bianco possiede la donna del Nero.",
+        "5": "Le posizioni tranquille hanno ancora tattiche. Una volta scomparso f6 cavallo, Qe4 crea una minaccia di matto e attacca la torre dietro la diagonale aperta.",
+        "6": "Bxf6 rimuove il difensore, poi Qe4 minaccia matto in h7 e torre in a8. Il Nero non può rispondere in modo pulito ad entrambi gli attacchi.",
+        "9": "L'assegno non ha davvero disturbato White. Nel frattempo Bxh7+ seguito da Ng5+ espone il re del Nero prima che il pezzi del lato di Donna possa aiutare.",
+        "10": "Bxh7+! trascina fuori il re. Dopo Kxh7, Ng5+ inizia la caccia all'accoppiamento, seguito da Qd3 perché il solito percorso Qh5 è bloccato.",
+        "13": "Dopo Ngf6 il re è circondato dal proprio esercito. Nd6 è matto perché e7 pedone inchiodato non può catturare cavallo.",
+        "14": "Nd6# è puro soffocamento: donna, alfiere, cavalli e pedoni bloccano tutti il ​​re, mentre Qe2 fa di e7 un difensore inchiodato.",
+        "17": "Il Nero ha impiegato diversi tempi per salvare l'alfiere del quadrato chiaro. Nel frattempo il Bianco ha costruito un attacco diretto, e f7 è difeso solo dal re.",
+        "18": "Nxf7! rimuove il riparo del re. Qxe6+ guida il re all'indietro e Qf7 è matto perché h7 alfiere non può aiutare."
+      },
+      "options": {
+        "1": [
+          "La donna rimarrà libero in d4 mentre Bb5+ darà un assegno vincente",
+          "Il cavallo del Nero sta attaccando f3",
+          "Il centro del Bianco è permanentemente rotto"
+        ],
+        "5": [
+          "Dopo lo scambio cavallo, Qe4 colpisce sia h7 che a8 nudo torre",
+          "Il b6 pedone può essere catturato immediatamente",
+          "La donna del Bianco è intrappolato in e2"
+        ],
+        "9": [
+          "Il d3 alfiere ed entrambi i cavalli sono già piazzati per un attacco Dono Greco",
+          "Il re del Bianco in f1 controlla l'intera scacchiera",
+          "La donna del Nero è bloccato al re"
+        ],
+        "13": [
+          "Il pezzi del Nero soffoca il re mentre Qe2 blocca la e7 pedone",
+          "Il bianco può vincere il cavallo con una semplice forchetta da pedone",
+          "La donna in d8 è già sospeso"
+        ],
+        "17": [
+          "I cavallo, alfiere e donna convergono tutti in f7 prima che il re possa arrocco",
+          "H7 alfiere attacca la donna del Bianco",
+          "La torre del Nero protegge già f7"
+        ]
+      },
+      "notes": {
+        "0": {
+          "0": "Prendi il centro e invita la lotta francese.",
+          "2": "Costruisci l’ampio centro prima che il Nero possa indebolirlo.",
+          "4": "Avanzare e guadagnare spazio; la catena diventa la piattaforma d'attacco.",
+          "6": "Supporta d4 quindi la contropressione del Nero costa tempo.",
+          "8": "Sviluppare il cavallo e difendere nuovamente il centro.",
+          "10": "Mettete l'alfiere sulla diagonale di controllo e invitate ad afferrare il pedone.",
+          "12": "Riprendi con calma; il pezzo su d4 è un'esca, non un profitto."
+        },
+        "3": {
+          "1": "Scegli il francese e combatti pazientemente il vantaggio spaziale del Bianco.",
+          "3": "Contesta subito il centro.",
+          "5": "Minare la base della catena pedone.",
+          "7": "Aggiungere il cavallo alla pressione d4.",
+          "9": "Centralizzare la donna e aumentare la compressione.",
+          "11": "Scambia il difensore prima di decidere se afferrare.",
+          "13": "Copri prima b5. Questa mossa silenziosa del alfiere è l’intero antidoto.",
+          "15": "Ora cattura; la stessa tattica non esiste più.",
+          "17": "Riprenditi con la donna e goditi la posizione attiva."
+        },
+        "4": {
+          "0": "Apri il centro e invita il francese classico.",
+          "2": "Occupare il centro prima di scegliere gli obiettivi pezzo.",
+          "4": "Sviluppare in modo naturale e premere e5.",
+          "6": "Appuntare il cavallo e aumentare la tensione centrale.",
+          "8": "Scambia in una posizione in cui i tuoi pezzi sono più veloci.",
+          "10": "Posizionare l'alfiere sulla diagonale h7 ed attendere lo sviluppo automatico.",
+          "12": "Scambia il difensore di h7.",
+          "14": "Sviluppare il secondo cavallo senza rilasciare la pressione.",
+          "16": "Preparare la donna mantenendo nascosta la minaccia."
+        },
+        "7": {
+          "1": "Scegliete i francesi e accettate una lotta centrale.",
+          "3": "Contestate immediatamente il centro pedone del Bianco.",
+          "5": "Sviluppare il cavallo con pressione su e4.",
+          "7": "Rilascia la tensione quando i tuoi pezzi sono pronti.",
+          "9": "Sviluppare il secondo cavallo e sostenere il centro.",
+          "11": "Sviluppo completo del Kingside.",
+          "13": "Riprendete e mantenete coperto il re.",
+          "15": "Arrocco prima di aprire le linee del lato di Donna.",
+          "17": "Colpisci prima il centro; la lunga diagonale rimane ben chiusa."
+        },
+        "8": {
+          "0": "Entrate nel Tarrasch e mantenete libero il c-pedone per sostenere il centro.",
+          "2": "Costruisci il duo centrale.",
+          "4": "Sviluppare la donna cavallo con modestia e mantenere disponibile il c3.",
+          "6": "Guadagna spazio e chiedi al cavallo dove va.",
+          "8": "Puntare l'alfiere ad h7; il Dono Greco è già in fase di caricamento.",
+          "10": "Rinforza d4 prima che arrivi il contrattacco.",
+          "12": "Deviare il cavallo difendendo il centro.",
+          "14": "Riportate il cavallo al lato del re esattamente al momento giusto.",
+          "16": "Scambia e mantieni intatta la struttura centrale.",
+          "18": "Fatti da parte con il re; il controllo alfiere è un'esca, non un problema."
+        },
+        "11": {
+          "1": "Scegli il francese e preparati ad attaccare la catena del Bianco.",
+          "3": "Contesta subito il centro.",
+          "5": "Sviluppare il cavallo e la pressione e5.",
+          "7": "Ritirata con uno scopo: sta arrivando c5.",
+          "9": "Minare la base della catena pedone.",
+          "11": "Aggiungi più forza a d4.",
+          "13": "Centralizzare la donna e intensificare la pressione.",
+          "15": "Scambia il difensore.",
+          "17": "Controlla prima, ma non dare per scontato che la mossa re significhi che sei al sicuro.",
+          "19": "Sfida il pedone avanzato prima del arrocco; non donare mai il Dono Greco."
+        },
+        "12": {
+          "0": "Prendi il centro e invita il Caro-Kann Classico.",
+          "2": "Completa l'ampia struttura centrale.",
+          "4": "Svilupparsi difendendo l'e-pedone.",
+          "6": "Riconquistare attivamente; anche il cavallo è un accoppiamento pezzo.",
+          "8": "Fate scorrere la donna dietro il cavallo e fissate segretamente il pedone e7."
+        },
+        "15": {
+          "1": "Scegli il Caro-Kann e mantieni compatta la tua struttura.",
+          "3": "Sfidare il centro prima di sviluppare il alfieri.",
+          "5": "Scambiare il pedone centrale.",
+          "7": "Sviluppare la donna cavallo e preparare la corretta ripresa.",
+          "9": "Usa d7 cavallo per sfidare e4; non bloccare mai il tuo re.",
+          "11": "Riconquista e ripara il respiro del re."
+        },
+        "16": {
+          "0": "Invita i Due cavalli Caro-Kann e sviluppa rapidamente.",
+          "2": "Sostieni il centro senza bloccare il tuo pezzi.",
+          "4": "Sviluppate il secondo cavallo e completate la configurazione dei Due cavalli.",
+          "6": "Catturare attivamente e centralizzare il cavallo.",
+          "8": "Ritirati guadagnando spazio sul lato del re.",
+          "10": "Premi h-pedone e interroga l'alfiere.",
+          "12": "Salta in e5 e crea pressione su f7.",
+          "14": "Portate la donna verso il fragile lato del re.",
+          "16": "Aggiungi l'alfiere all'attacco f7.",
+          "18": "Fate un passo indietro con la donna e ricaricate il sacrificio."
+        },
+        "19": {
+          "1": "Scegli il Caro-Kann e mantieni la posizione compatta.",
+          "3": "Sfida subito il centro.",
+          "5": "Scambiare il pedone centrale.",
+          "7": "Sviluppare l'alfiere fuori dalla catena del pedone.",
+          "9": "Conservare l'alfiere concedendo un po' di tempo.",
+          "11": "Crea il quadrato della ritirata.",
+          "13": "Metti via l'alfiere, ma calcola il costo in tempi.",
+          "15": "Calcia la donna e rivendica la copertura del quadrato scuro.",
+          "17": "Chiudi il centro mentre guardi f7.",
+          "19": "Aggiungere la donna alla difesa. Questa è la mossa che la trappola dipende dalla tua dimenticanza."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "1": "Il nero sceglie la solida struttura francese.",
+          "3": "D5 contesta immediatamente il tuo centro.",
+          "5": "C5 attacca la base della tua catena pedone.",
+          "7": "Nc6 aggiunge un secondo attaccante in d4.",
+          "9": "Qb6 aumenta la pressione e prende di mira i quadrati centrali sciolti.",
+          "11": "cxd4 toglie il difensore e sembra chiarire il centro.",
+          "13": "Nxd4 afferra il pedone prima che l'alfiere raggiunga d7."
+        },
+        "3": {
+          "0": "Il bianco rivendica il centro.",
+          "2": "D4 completa l'ampio centro pedone.",
+          "4": "E5 guadagna spazio e blocca la catena.",
+          "6": "C3 rinforza la base della catena.",
+          "8": "Nf3 sviluppa e difende d4.",
+          "10": "Bd3 prepara la trappola donna.",
+          "12": "cxd4 apre la posizione.",
+          "14": "O-O rimuove il re prima di allentare la tensione.",
+          "16": "Nxd4 accetta lo scambio."
+        },
+        "4": {
+          "1": "Il Nero sceglie la difesa francese.",
+          "3": "D5 contesta immediatamente il centro.",
+          "5": "Nf6 sviluppa e attacca il tuo e-pedone.",
+          "7": "dxe4 rilascia la tensione centrale.",
+          "9": "Nbd7 si sviluppa con calma e sostiene il cavallo.",
+          "11": "Be7 completa un solido sviluppo.",
+          "13": "Nxf6 mantiene coordinato il pezzi.",
+          "15": "O-O mette al sicuro il re e sembra la fine del pericolo.",
+          "17": "B6 prepara l'alfiere ma apre la lunga diagonale verso a8."
+        },
+        "7": {
+          "0": "Il bianco rivendica il centro.",
+          "2": "D4 completa il duo centrale.",
+          "4": "Nc3 si sviluppa con pressione centrale.",
+          "6": "Bg5 blocca il tuo re cavallo.",
+          "8": "Nxe4 riprende il gioco attivo.",
+          "10": "Bd3 osserva la tua posizione arrocco.",
+          "12": "Nxf6+ rimuove un difensore chiave.",
+          "14": "Nf3 si sviluppa tranquillamente.",
+          "16": "Qe2 prepara il doppio attacco in h7 e a8."
+        },
+        "8": {
+          "1": "Il nero sceglie il solido francese.",
+          "3": "D5 contesta il tuo centro.",
+          "5": "Nf6 sviluppa e attacca l'avanzato pedone.",
+          "7": "Nfd7 si ritira ma prepara la controgioco standard in c5.",
+          "9": "C5 attacca la base della tua catena.",
+          "11": "Nc6 aggiunge pressione a d4.",
+          "13": "Qb6 accumula più forza sullo stesso pedone.",
+          "15": "cxd4 allenta la tensione.",
+          "17": "Bb4+ dà un check allettante e sembra disturbare il tuo re.",
+          "19": "O-O sembra automatico ma si arrocca direttamente nel sacrificio."
+        },
+        "11": {
+          "0": "Il bianco sceglie il flessibile Tarrasch.",
+          "2": "D4 completa il centro.",
+          "4": "Nd2 si sviluppa modestamente preservando il c-pedone.",
+          "6": "E5 guadagna spazio.",
+          "8": "Bd3 carica l'alfiere verso h7.",
+          "10": "C3 rinforza la catena.",
+          "12": "Ne2 difende e dirotta il cavallo.",
+          "14": "Nf3 ritorna al fianco del re.",
+          "16": "cxd4 mantiene intatta la struttura.",
+          "18": "Kf1 elude il tuo check preservando l'attacco pezzi."
+        },
+        "12": {
+          "1": "Il nero sceglie il solido Caro-Kann.",
+          "3": "D5 sfida il tuo centro.",
+          "5": "dxe4 vince il pedone e ti invita a ricatturare.",
+          "7": "Nd7 si sviluppa preparando il secondo cavallo.",
+          "9": "Ngf6 sembra uno sviluppo innocuo ma blocca l’ultima aria del re."
+        },
+        "15": {
+          "0": "Il bianco occupa il centro.",
+          "2": "D4 completa il centro ampio.",
+          "4": "Nc3 difende il pedone centrale.",
+          "6": "Nxe4 centralizza attivamente.",
+          "8": "Qe2 nasconde il perno dietro il cavallo.",
+          "10": "Nxf6+ scambia l'impegnativo cavallo."
+        },
+        "16": {
+          "1": "Il nero sceglie la struttura Caro-Kann.",
+          "3": "D5 sfida immediatamente il centro.",
+          "5": "dxe4 rimuove il pedone centrale.",
+          "7": "Bf5 sviluppa il problema alfiere prima di e6.",
+          "9": "Bg6 preserva l'alfiere dallo scambio.",
+          "11": "H6 dà una ritirata al alfiere ma costa un tempo.",
+          "13": "Bh7 parcheggia l'alfiere lontano dalla vera difesa.",
+          "15": "G6 dà il via al donna ma indebolisce le case scure.",
+          "17": "E6 blocca il centro lasciando f7 sottodifeso.",
+          "19": "Bg7 sembra uno sviluppo normale e manca il sacrificio."
+        },
+        "19": {
+          "0": "Il bianco sviluppa e invita alla variazione Due cavalli.",
+          "2": "Nc3 appoggia il centro e prepara la riconquista del cavallo.",
+          "4": "Nf3 sviluppa il secondo cavallo e sostiene il centro.",
+          "6": "Nxe4 centralizza attivamente.",
+          "8": "Ng3 lascia il posto all'h-pedone.",
+          "10": "H4 mette in discussione il tuo alfiere.",
+          "12": "Ne5 occupa l'avamposto attaccante.",
+          "14": "Qh5 punta al tuo lato di Re.",
+          "16": "Bc4 si unisce all'attacco in f7.",
+          "18": "Qe2 ricarica il sacrificio invece di ritirarsi passivamente."
+        }
+      }
+    },
+    "traps-defences-caro-scandi": {
+      "title": "Trappole caro e scandinave",
+      "intro": "Cinque trappole del Caro-Kann e della Scandinava: un alfiere inseguito, un sacrificio Fantasy f7, due trappole donna e il raid di accoppiamento islandese.",
+      "steps": [
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero vuole la mossa di sviluppo automatico e6. Perché il tempismo è sbagliato?",
+        "Il Nero ha scelto la routine e6. Fai scattare la trappola Advance alfiere.",
+        "Ora salvate l'alfiere come Nero dalla memoria: rispondete h4 con h5 prima ancora di pensare ad e6.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero vuole terminare lo sviluppo con Be7. Perché questa mossa non è sicura?",
+        "Il nero si è sviluppato troppo lentamente. Lancia la trappola Fantasy f7.",
+        "Ora sopravvivi come Nero a memoria: quando appare Ng5, assicurati il ​​alfiere libero con Bg6 invece di fare mosse di routine.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero vuole terminare lo sviluppo del lato di Donna con Nbd7. Cosa dovrebbe far suonare l'allarme?",
+        "Il nero si è sviluppato nella gabbia. La primavera scandinava soffoca il matto.",
+        "Ora difenditi come il Nero a memoria: muovi prima la donna in c7, così Nb5 non avrà più un seguito di accoppiamento.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco vuole la mossa di sviluppo naturale Bd2. Perché è tatticamente disastroso?",
+        "Il bianco ha sviluppato l'alfiere sulla casa sbagliata. Primavera il raid islandese donna.",
+        "Ora difendetevi come Bianco a memoria: dopo Ne4, sviluppate Ne2 e mettete in discussione l'alfiere; Bd2 si autoblocca.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero può salvare la spilla con Qh5. Perché la mossa della donna è un errore?",
+        "Il Nero ha provato Qh5. Scatta la trappola scandinava donna.",
+        "Ora evitate la trappola della donna poiché il Nero è a memoria: quando arriva h3, spostate l'alfiere, non la donna."
+      ],
+      "why": {
+        "1": "Il Nero deve giocare immediatamente in h5. Giocando e6 lascia l'alfiere senza ritirata, quindi deve arrendersi in e4.",
+        "2": "H5! rimuove l'ultimo quadrato. L'alfiere può solo ritornare in e4, dove fxe4 lo raccoglie e lascia al Bianco un pezzo avanti.",
+        "5": "Il conteggio dello sviluppo è importante. Rxf5 rimuove l'alfiere sciolto, e quando riprende e-pedone abbandona anche la difesa di f7.",
+        "6": "Rxf5! è un sacrificio di scambio con uno scopo concreto: exf5 apre la strada a Nxf7, una forchetta difesa che riconquista materiale con una posizione schiacciante.",
+        "9": "Nbd7 blocca il volo del re e il percorso di ritorno della donna lungo la fila d. Nb5 minaccia Nd6 matto, e Qd8 non aiuta perché d7 cavallo è d'intralcio.",
+        "10": "Nb5! crea la minaccia decisiva del matto. Anche dopo Qd8, il cavallo in d7 blocca la donna, quindi Nd6 è matto.",
+        "13": "La donna del Bianco era il pezzo che guardava d4 lungo la colonna. Bd2 si intromette, quindi Qxd4 diventa legale e la donna cattura in f2 con matto.",
+        "14": "Qxd4! sfrutta il difensore bloccato. Nf3 attacca la donna, ma Qxf2 è matto perché il re non ha passaggio attraverso il proprio pezzi.",
+        "17": "La donna si trova nel fascicolo h. Dopo hxg4 il pedone lo attacca, quindi afferrare la torre è solo un tentativo pratico mentre il Bianco costruisce una gabbia.",
+        "18": "hxg4! sacrifica la torre solo in apparenza. Qxh1 è la prova pratica del Nero, ma Ne2 inizia la gabbia e il Nero sta effettivamente giocando senza donna."
+      },
+      "options": {
+        "1": [
+          "G6 alfiere è a una spinta dall'essere intrappolati, ed e6 non crea una casa di fuga",
+          "Il c6 pedone è sotto attacco diretto",
+          "H-pedone del Bianco è semplicemente un premio"
+        ],
+        "5": [
+          "F5 alfiere è allentata, e sacrificare lo scambio espone f7",
+          "L'e6 pedone viene difeso tre volte",
+          "Il cavallo del Bianco in g5 è intrappolato"
+        ],
+        "9": [
+          "I pezzi del Nero affollano il re, e Nb5 crea una minaccia di accoppiamento a cui la donna non può realmente rispondere",
+          "L'alfiere del Nero viene attaccato due volte",
+          "La donna del Bianco è bloccato al re"
+        ],
+        "13": [
+          "L'alfiere blocca la donna del Bianco, quindi il Nero può prendere d4 e matto in f2",
+          "Il cavallo in e4 è già intrappolato",
+          "L'alfiere del Nero in b4 è sospeso senza compensazione"
+        ],
+        "17": [
+          "hxg4 scopre un attacco al donna, quindi il Nero deve spendere la risposta per salvarlo",
+          "L'h3 pedone viene attaccato due volte",
+          "L'alfiere del Bianco è già intrappolato"
+        ]
+      },
+      "notes": {
+        "0": {
+          "0": "Prendi il centro e invita l'Advance Caro-Kann.",
+          "2": "Costruisci l’ampio centro prima che il Nero si stabilisca.",
+          "4": "Guadagna spazio e chiudi la struttura centrale.",
+          "6": "Molestare immediatamente l'alfiere; il fianco pedoni sono il rete della trappola.",
+          "8": "Continua a inseguire e offri l'alfiere senza quadrati comodi.",
+          "10": "Spingi ancora e chiedi dove sta andando veramente l'alfiere."
+        },
+        "3": {
+          "1": "Scegli il Caro-Kann e mantieni un centro compatto.",
+          "3": "Sfida il centro del Bianco prima di svilupparlo.",
+          "5": "Sviluppare l'alfiere fuori dalla catena del pedone.",
+          "7": "Centralizzare l'alfiere quando è inseguito.",
+          "9": "Conservare l'alfiere anziché cederlo per un pedone.",
+          "11": "Affronta la spinta finale frontalmente; la casella di fuga del alfiere conta più dello sviluppo di routine."
+        },
+        "4": {
+          "0": "Entra nel Caro-Kann e prepara la struttura Fantasy pedone.",
+          "2": "Prendi il centro ampio.",
+          "4": "Difendi prima, poi offri l'f-pedone per la velocità.",
+          "6": "Sfida immediatamente il pedone catturato.",
+          "8": "Riconquista con il cavallo e accetta un enorme vantaggio nello sviluppo.",
+          "10": "Punta l'alfiere in f7 mentre il Nero sta ancora dormendo.",
+          "12": "Arrocco e collegare la torre all'attacco.",
+          "14": "Vai a g5; f7 è già il vero obiettivo."
+        },
+        "7": {
+          "1": "Scegli il Caro-Kann e rimani compatto.",
+          "3": "Sfida subito il centro.",
+          "5": "Scambiare il pedone centrale.",
+          "7": "Accetta il Fantasy pedone solo se dai priorità allo sviluppo successivo.",
+          "9": "Sviluppare attivamente l'alfiere.",
+          "11": "Chiudi il centro e riduci le minacce immediate del Bianco.",
+          "13": "Sviluppare il cavallo prima di toccare le mosse di routine del alfiere.",
+          "15": "Rimettere in salvo l'alfiere; pezzi sciolti sono il vero problema."
+        },
+        "8": {
+          "0": "Inizia dal centro e invita alla sfida scandinava.",
+          "2": "Cattura il pedone e fai trascorrere del tempo al Nero con la donna.",
+          "4": "Attaccare la donna sviluppando un cavallo.",
+          "6": "Prendi il centro e chiedi al Nero di dimostrare la posizione della donna.",
+          "8": "Svilupparsi attivamente mentre la donna resta esposto.",
+          "10": "Aggiungete l'alfiere al perno nascosto e preparate la trappola.",
+          "12": "Portare la donna dietro il cavallo; Il re del Nero è ora a corto di aria."
+        },
+        "11": {
+          "1": "Sfida subito il centro con lo scandinavo.",
+          "3": "Riprendere e accettare una donna attivo ma esposto.",
+          "5": "Ritiratevi mantenendo la pressione sul Bianco.",
+          "7": "Sviluppare il re cavallo.",
+          "9": "Sviluppare l'alfiere prima di fissarlo.",
+          "11": "Sostieni il centro e prepara lo sviluppo del Queenside.",
+          "13": "Spostare la donna fuori dalla diagonale pericolosa prima di toccare la casa d7."
+        },
+        "12": {
+          "1": "Offrire lo scandinavo pedone e sviluppare invece di riconquistare.",
+          "3": "Sfida subito il centro.",
+          "5": "Sacrificare un altro pedone per linee aperte e velocità.",
+          "7": "Riprendete con l'alfiere e puntatelo verso il lato di Donna.",
+          "9": "Effettua un controllo distruttivo prima che il Bianco si consolidi.",
+          "11": "Centralizzare il cavallo; il vero bersaglio è il difensore di d4."
+        },
+        "15": {
+          "0": "Aprite il centro e accettate la sfida scandinava.",
+          "2": "Accetta il pedone solo se sai quanto costa lo sviluppo.",
+          "4": "Conserva il pedone in più e preparati a restituirlo se necessario.",
+          "6": "Cattura e apri la posizione mentre sei avanti nel materiale.",
+          "8": "Prendi il centro prima che il vantaggio del Nero nello sviluppo diventi decisivo.",
+          "10": "Blocca attivamente il controllo, ma nota il salto cavallo.",
+          "12": "Sviluppare prima il cavallo in e2; non ostacolare mai la difesa del tuo donna.",
+          "14": "Interroga l'alfiere e finisci di coordinarti prima di prenderne altro."
+        },
+        "16": {
+          "0": "Apri il centro e invita alla sfida scandinava.",
+          "2": "Catturate il pedone e fate esporre la donna.",
+          "4": "Attacca la donna durante lo sviluppo.",
+          "6": "Rivendica il centro e costringi il Nero a giustificare la camminata donna.",
+          "8": "Sviluppare il cavallo e aumentare la pressione centrale.",
+          "10": "Metti in discussione l'alfiere e tenta il Nero di mantenerlo in vita con la donna."
+        },
+        "19": {
+          "1": "Sfida subito il centro.",
+          "3": "Riprendere con la donna e accettare la perdita di tempo.",
+          "5": "Ritirati attivamente senza diventare un bersaglio.",
+          "7": "Sviluppare il cavallo verso il centro.",
+          "9": "Appunta il cavallo ma ricorda che l'alfiere è il pezzo vulnerabile.",
+          "11": "Conservare lo stesso alfiere; non trasformare la donna nel pezzo di salvataggio."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "1": "Il nero sceglie il solido Caro-Kann.",
+          "3": "D5 sfida immediatamente il tuo centro.",
+          "5": "Bf5 si sviluppa all'esterno della catena prima di e6.",
+          "7": "Be4 sembra attivo e centrale.",
+          "9": "Bg6 conserva l'alfiere ma usa un altro tempo.",
+          "11": "E6 sembra naturale e dimentica che l'alfiere non ha ancora alcun rifugio."
+        },
+        "3": {
+          "0": "Il bianco prende il centro.",
+          "2": "D4 completa il duo centrale.",
+          "4": "E5 blocca la struttura e guadagna spazio.",
+          "6": "G4 inizia l'inseguimento sul fianco.",
+          "8": "F3 continua a far avanzare il tuo alfiere all'indietro.",
+          "10": "H4 minaccia di rimuovere la casa di fuga finale del alfiere."
+        },
+        "4": {
+          "1": "Il nero sceglie il Caro-Kann.",
+          "3": "D5 contesta il tuo centro.",
+          "5": "dxe4 accetta la prima cattura centrale.",
+          "7": "exf3 accetta il pedone e rimane più indietro nello sviluppo.",
+          "9": "Bf5 sviluppa l'alfiere ma non aiuta il re.",
+          "11": "E6 solidifica il centro a costo di più tempo.",
+          "13": "Nf6 si sviluppa e sembra che il pericolo sia passato.",
+          "15": "Be7 è uno sviluppo di routine che lascia f7 fatalmente esposto."
+        },
+        "7": {
+          "0": "Il bianco occupa il centro.",
+          "2": "D4 completa il centro ampio.",
+          "4": "Nc3 difende prima di offrire il pedone.",
+          "6": "Sacrifici f3 per un rapido sviluppo.",
+          "8": "Nxf3 si sviluppa con ritmo.",
+          "10": "Bc4 punta direttamente a f7.",
+          "12": "O-O mette in salvo il re.",
+          "14": "Ng5 aggiunge un altro attaccante in f7."
+        },
+        "8": {
+          "1": "Il Nero sceglie l’immediato contrattacco scandinavo.",
+          "3": "Qxd5 riprende presto ed espone la donna.",
+          "5": "Qa5 si ritira mantenendo una certa attività.",
+          "7": "Nf6 si sviluppa e attacca il centro.",
+          "9": "Bf5 si sviluppa al di fuori della catena pedone.",
+          "11": "C6 stabilizza il centro ma usa un altro tempo.",
+          "13": "Nbd7 sembra uno sviluppo normale e completa il rete soffocante."
+        },
+        "11": {
+          "0": "Il bianco apre il centro e attende la tua sfida.",
+          "2": "exd5 accetta il pedone ed espone il tuo donna.",
+          "4": "Nc3 attacca il tuo donna e si sviluppa.",
+          "6": "D4 prende il centro.",
+          "8": "Bc4 si sviluppa attivamente verso f7.",
+          "10": "Bd2 prepara silenziosamente la trappola della donna.",
+          "12": "Qe2 si nasconde dietro il cavallo e crea la spilla."
+        },
+        "12": {
+          "0": "Il bianco prende il centro.",
+          "2": "exd5 accetta il pedone.",
+          "4": "C4 cerca di trattenere il materiale extra.",
+          "6": "dxe6 accetta il secondo pedone e apre il tuo alfiere.",
+          "8": "D4 prende il centro mentre lo sviluppo ritarda.",
+          "10": "Nc3 blocca il controllo ma blocca il difensore di d4.",
+          "12": "Bd2 sembra uno sviluppo naturale e blocca la difesa d4 della donna."
+        },
+        "15": {
+          "1": "Il nero offre lo scandinavo pedone.",
+          "3": "Nf6 si sviluppa invece di riconquistare.",
+          "5": "E6 offre un secondo pedone.",
+          "7": "Bxe6 si sviluppa con pressione centrale attiva.",
+          "9": "Bb4+ interrompe la tua coordinazione.",
+          "11": "Ne4 centralizza e prende di mira la tua configurazione difensiva.",
+          "13": "O-O assicura il re e mantiene l'iniziativa."
+        },
+        "16": {
+          "1": "Il Nero colpisce immediatamente il centro.",
+          "3": "Qxd5 riconquista prima dello sviluppo.",
+          "5": "Qa5 si ritira ma rimane esposto.",
+          "7": "Nf6 si sviluppa e attacca il centro.",
+          "9": "Bg4 fissa il cavallo e sembra attivo.",
+          "11": "Qh5 salva la spillatura ma abbandona l'alfiere e finisce in una trappola scoperta della donna."
+        },
+        "19": {
+          "0": "Il bianco apre per primo il centro.",
+          "2": "exd5 accetta la sfida scandinava.",
+          "4": "Nc3 attacca il tuo donna.",
+          "6": "D4 rivendica il centro.",
+          "8": "Nf3 sviluppa e difende il centro.",
+          "10": "H3 chiede se il tuo alfiere è veramente sicuro."
+        }
+      }
+    },
+    "traps-defences-misc-e4": {
+      "title": "Trappole e4 insolite",
+      "intro": "Cinque trappole da difese insolite in e4: il centro sovraesteso di Alekhine, il perno Pirc, il rete di accoppiamento di Owen, un controllo intermedio di Nimzowitsch e il raid moderno in f7.",
+      "steps": [
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco vuole continuare a marciare in d6. Perché la catena avanzata pedone è un'illusione tattica?",
+        "Il bianco ha spinto troppo oltre un pedone. Scatta il contrattacco dei Quattro pedoni.",
+        "Ora prendiamo a memoria la strada sicura del Bianco: quando la massa pedone smette di muoversi da sola, sviluppa Nf3 invece di spingere d6.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il bianco vuole terminare lo sviluppo con O-O. Quale dettaglio tattico rende il arrocco imprudente in questo caso?",
+        "Bianco arrocco nel perno. Scatta la trappola del centrale austriaco.",
+        "Ora difenditi come il Bianco a memoria: prima del arrocco, rinforza il centro con Qe2 in modo che il birillo non possa vincere e4.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero può attaccare il tuo donna con Nf6. Perché quella mossa apparentemente attiva è fatale?",
+        "Il Nero ha attaccato la donna troppo tardi. Il finale soffocato di Spring Owen.",
+        "Ora sopravvivi come Nero a memoria: mantieni il re coperto con e6 e contrasta con c5, non la linea f5 che cattura pedone.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero può catturare il tuo donna in d1. Perché non dovresti avere paura?",
+        "Il Nero ha preso la donna. Fai scattare il controllo intermedio di Nimzowitsch.",
+        "Ora difenditi come il Nero a memoria: quando d5 attacca il cavallo, ritirati in b8 e sviluppa invece di fare affidamento su uno spillo.",
+        "Gioca alle mosse dell'intrappolatore. Osserva come risposte apparentemente ordinarie creano debolezza tattica.",
+        "Il Nero vuole uno sviluppo tranquillo con Nd7. Perché questa mossa naturale crea problemi?",
+        "Il Nero ha giocato la passiva Nd7. Lancia la trappola Modern f7.",
+        "Ora difenditi come Nero a memoria: usa Nf6, non Nd7, quindi la donna veglia su e6 e f7."
+      ],
+      "why": {
+        "1": "Il bianco ha spinto il pedoni invece di sviluppare. Dopo d6, Qh4+ forza una debolezza e Qe4+ attacca sia il re che la torre messo alle strette.",
+        "2": "Qh4+! avvia la sequenza. Dopo g3, Qe4+ è il doppio attacco che vince la torre e mette a nudo tutta la posizione sovraestesa.",
+        "5": "La spilla significa che il Bianco non può riconquistare con il cavallo. Il Nero rimuove il difensore con Nxc3 e poi prende l'alfiere scoperto o il pedone centrale.",
+        "6": "Nxc3! rimuove il difensore. La donna del Bianco deve risolvere l'attacco, e Bxc4 raccoglie il pezzo scoperto con un netto extra pedone e una posizione.",
+        "9": "Il Bianco non è obbligato a salvare immediatamente la donna. gxh7+ viene per primo; dopo Nxh5 l'alfiere finisce in g6 con matto.",
+        "10": "gxh7+! mantiene l'iniziativa. Nxh5 blocca la fuga del re e Bg6 è matto al centro del tabellone.",
+        "13": "La cattura ignora il controllo. Bb5+ forza c6, poi dxc6 squarcia il lato di Donna mentre il Bianco emerge molto più avanti.",
+        "14": "Bb5+! cambia l'ordine delle mosse. Dopo c6, dxc6 è schiacciante; Il Nero non ha mai tempo per godersi la donna catturato.",
+        "17": "Il re del Nero è ancora al centro e la donna non difende più e6. Bxf7+ seguito da Ng5+ trasforma il tranquillo movimento di sviluppo in una caccia al re.",
+        "18": "Bxf7+! trascina fuori il re. Ng5+ respinge, poi Ne6 vince la donna perché il d7 cavallo ha bloccato la sua difesa."
+      },
+      "options": {
+        "1": [
+          "Il re è ancora al centro e la donna può raggiungere h4 con un doppio attacco",
+          "Il d6 pedone è già un pedone superato",
+          "Il cavallo del Nero in b4 non ha ritirata"
+        ],
+        "5": [
+          "C3 cavallo è inchiodato, quindi e4 non è realmente difeso",
+          "L'alfiere del Nero in e6 è già in premio",
+          "Il re del Bianco è più sicuro al centro"
+        ],
+        "9": [
+          "Il g-pedone può controllare per primo, e il Chase della donna blocca l’unica via d’uscita del re",
+          "Il cavallo sul g8 difendeva la donna",
+          "La donna del Bianco è intrappolato in h5"
+        ],
+        "13": [
+          "Bb5+ è un controllo intermedio che lascia al Bianco materiale vincente",
+          "La donna in d1 è già intrappolato",
+          "L'alfiere di Black è difeso dal re"
+        ],
+        "17": [
+          "Il cavallo blocca la difesa di e6 della donna proprio mentre f7 diventa vulnerabile",
+          "L'alfiere in g7 è già intrappolato",
+          "L'alfiere del Bianco non ha un bersaglio utile"
+        ]
+      },
+      "notes": {
+        "0": {
+          "1": "Attaccare immediatamente il centro e provocare la tempesta del pedone.",
+          "3": "Ritirati centralmente; ogni mossa pedone del bianco crea un bersaglio futuro.",
+          "5": "Chip al pedone avanzato prima che il Bianco si consolidi.",
+          "7": "Scambiatelo ed esponete il centro sovraesteso.",
+          "9": "Attacca d4 e chiedi al Bianco di continuare a spingere.",
+          "11": "Usate l'avamposto b4 e puntate c2.",
+          "13": "Sviluppa attivamente l'alfiere mentre il pedoni sembra impressionante.",
+          "15": "Minare la catena finale del pedone prima che diventi reale."
+        },
+        "3": {
+          "0": "Prendi il centro e accetta la sfida di Alekhine.",
+          "2": "Insegui il cavallo, ma ricorda che lo spazio dietro ha bisogno di sviluppo.",
+          "4": "Costruisci il centro e prepara il gioco normale del pezzo.",
+          "6": "Aggiungi il quarto pedone solo se puoi sostenerlo.",
+          "8": "Riacquisire e mantenere l'equilibrio materiale.",
+          "10": "Insegui il cavallo e tieni insieme il centro.",
+          "12": "Spingi quando forzato, ma smetti di considerare il pedoni come sviluppo.",
+          "14": "Svilupparsi anche su un quadrato scomodo piuttosto che lasciare addormentato il pezzi.",
+          "16": "Sviluppa ora. Deve venire prima il re, non un’altra spinta del pedone."
+        },
+        "4": {
+          "1": "Usa l'ordine di movimento Pirc e invita la tempesta austriaca pedone.",
+          "3": "Sviluppare il cavallo prima di impegnarsi nel re alfiere.",
+          "5": "Fianchetto e creare una lunga pressione diagonale.",
+          "7": "Completa la casa lunga diagonale del alfiere.",
+          "9": "Arrocco prima di toccare il centro; il tempismo è tutto.",
+          "11": "Rompere il pedone avanzato invece di ritirarsi passivamente.",
+          "13": "Centralizzare il cavallo e costringere il Bianco a calcolare lo spillo.",
+          "15": "Sviluppare l'alfiere e attaccare il centro sovraesteso."
+        },
+        "7": {
+          "0": "Prendi il centro e invita la battaglia austriaca.",
+          "2": "Completa l'ampio centro prima di attaccare.",
+          "4": "Sviluppare il cavallo e sostenere e4.",
+          "6": "Scegliete deliberatamente la tempesta austriaca pedone.",
+          "8": "Preparare e5 durante lo sviluppo.",
+          "10": "Avanza e verifica se il Nero ha davvero una contromossa.",
+          "12": "Riprendi e accetta le linee aperte.",
+          "14": "Punta l'alfiere in f7, ma conta i difensori di e4.",
+          "16": "Proteggere adeguatamente e4 prima del arrocco; le mosse automatiche perdono."
+        },
+        "8": {
+          "0": "Prendi il centro e lascia che Nero mostri la rischiosa configurazione di Owen.",
+          "2": "Completa il duo centrale e invita all'affondo f-pedone.",
+          "4": "Sviluppare l'alfiere dove tiene d'occhio il lato del re.",
+          "6": "Cattura e apri le linee verso il re non ancorato.",
+          "8": "Dare controllo e forzare in avanti la pensilina pedone.",
+          "10": "Mantenere la valanga pedone in movimento; la donna stuzzica il cavallo."
+        },
+        "11": {
+          "1": "Scegli la struttura Owen solo con moderazione.",
+          "3": "Fianchetto e pressione al centro.",
+          "5": "Assicurare prima il centro; non esagerare con f5.",
+          "7": "Sfida il pedone centrale prima che si sviluppi l’attacco del Bianco."
+        },
+        "12": {
+          "0": "Scopri Nimzowitsch con un semplice controllo centrale.",
+          "2": "Sviluppare il cavallo ed evitare di aprire righe non necessarie.",
+          "4": "Prendi il centro largo e chiedi al Nero di giustificare lo spillo.",
+          "6": "Guadagnare spazio e costringere il cavallo a dichiararsi.",
+          "8": "Accetta il sacrificio della donna che non è affatto un sacrificio."
+        },
+        "15": {
+          "1": "Scegli Nimzowitsch e mantieni flessibile il tuo sviluppo.",
+          "3": "Sostenere il centro e preparare una struttura solida.",
+          "5": "Bloccare il cavallo solo dopo aver controllato le caselle di ritirata.",
+          "7": "Ritirare gli aggrediti cavallo; il materiale e il coordinamento contano più dell’orgoglio.",
+          "9": "Sviluppare l'altro cavallo e completare la configurazione sicura."
+        },
+        "16": {
+          "0": "Prendi il centro contro il Moderno e sviluppati in modo naturale.",
+          "2": "Completa l'ampio centro prima di scegliere un bersaglio.",
+          "4": "Puntare immediatamente l'alfiere su f7.",
+          "6": "Sviluppa il cavallo in modo che possa passare all'attacco."
+        },
+        "19": {
+          "1": "Scegli il Moderno ma mantieni collegati i difensori del re.",
+          "3": "Fianchetto e pressione al centro.",
+          "5": "Sostieni il centro senza diventare passivo.",
+          "7": "Sviluppare attivamente il cavallo; non bloccare mai la linea della donna verso e6."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "0": "Il bianco prende il centro.",
+          "2": "E5 insegue immediatamente il tuo cavallo.",
+          "4": "D4 costruisce la prima ampia massa pedone.",
+          "6": "F4 è l'ambizione dei Quattro pedoni: prima lo spazio, poi la sicurezza.",
+          "8": "fxe5 ripristina il materiale ma lascia il centro libero.",
+          "10": "C4 rincorre nuovamente il cavallo e si estende ulteriormente.",
+          "12": "D5 continua a spingere senza completare lo sviluppo.",
+          "14": "Na3 si sviluppa in modo goffo perché le caselle naturali sono occupate.",
+          "16": "D6 è la spinta fatale e avida nella linea del tuo donna."
+        },
+        "3": {
+          "1": "Il Nero attacca il tuo centro con l'Alekhine.",
+          "3": "Nd5 arretra ma resta centrale.",
+          "5": "D6 attacca il tuo pedone avanzato.",
+          "7": "dxe5 scambia e allenta la tua struttura.",
+          "9": "C5 attacca la base del tuo centro.",
+          "11": "Nb4 usa l'avamposto contro c2.",
+          "13": "Bf5 si sviluppa attivamente.",
+          "15": "E6 mina la tua catena finale pedone."
+        },
+        "4": {
+          "0": "Il bianco occupa il centro.",
+          "2": "D4 completa il centro ampio.",
+          "4": "Nc3 difende e sviluppa.",
+          "6": "F4 annuncia l'attacco austriaco.",
+          "8": "Nf3 prepara e5 e sviluppo rapido.",
+          "10": "E5 attacca il tuo cavallo e si impadronisce dello spazio.",
+          "12": "fxe5 riprende ma apre la diagonale verso il re.",
+          "14": "Bc4 punta in f7 lasciando inchiodati i cavallo di c3.",
+          "16": "O-O sembra automatico e lascia e4 sottodifeso."
+        },
+        "7": {
+          "1": "Il Nero sceglie il Pirc flessibile.",
+          "3": "Nf6 sviluppa e attacca il tuo centro.",
+          "5": "G6 prepara il fianchetto.",
+          "7": "Bg7 preme da lontano sul centro.",
+          "9": "O-O assicura il re prima della controgioco.",
+          "11": "dxe5 sfida il tuo pedone avanzato.",
+          "13": "Nd5 centralizza il cavallo.",
+          "15": "Be6 sviluppa e attacca la tua configurazione centrale."
+        },
+        "8": {
+          "1": "Il Nero sceglie subito la Difesa di Owen e il fidanzamento.",
+          "3": "Bb7 mette pressione al tuo centro dalla lunga diagonale.",
+          "5": "F5 è l'ambiziosa controspinta che mette a nudo il re.",
+          "7": "Bxg2 prende un pedone ma trascura completamente il re.",
+          "9": "G6 blocca lo scacco ma indebolisce ogni casella scura.",
+          "11": "Nf6 attacca il tuo donna e va dritto nel matto."
+        },
+        "11": {
+          "0": "Il bianco prende il centro.",
+          "2": "D4 completa il centro ampio.",
+          "4": "Bd3 osserva il tuo lato re.",
+          "6": "Nf3 sviluppa e sostiene il centro."
+        },
+        "12": {
+          "1": "Il Nero sceglie la flessibile Difesa Nimzowitsch.",
+          "3": "D6 sostiene il centro senza impegnarsi completamente.",
+          "5": "Bg4 blocca il tuo cavallo e sembra una pressione attiva.",
+          "7": "Ne5 attacca il tuo cavallo e sembra aumentare lo spillo.",
+          "9": "Bxd1 esegue la donna, senza che la tua mossa di controllo venga prima."
+        },
+        "15": {
+          "0": "Il bianco rivendica il centro.",
+          "2": "Nf3 si sviluppa e attacca le caselle centrali.",
+          "4": "D4 costruisce il centro ampio.",
+          "6": "D5 attacca il tuo cavallo e chiede la presa.",
+          "8": "Be2 si sviluppa con calma."
+        },
+        "16": {
+          "1": "Il Nero sceglie il Moderno e ritarda l’occupazione centrale.",
+          "3": "Bg7 completa il fianchetto.",
+          "5": "D6 sostiene il centro ma rimane passivo.",
+          "7": "Nd7 blocca la difesa di donna in e6 e lascia fragile f7."
+        },
+        "19": {
+          "0": "Il bianco rivendica il centro.",
+          "2": "D4 completa il centro ampio.",
+          "4": "Bc4 punta a f7.",
+          "6": "Nf3 prepara il salto offensivo."
+        }
+      }
+    }
+  }
+}

@@ -10884,6 +10884,1271 @@
           "16": "Le saut du cavalier blanc incite votre dame à se placer sur la vulnérable case f6."
         }
       }
+    },
+    "traps-defences-sicilian-a": {
+      "title": "Pièges siciliens I",
+      "intro": "Cinq pièges siciliens : le Sibérien mat, deux filets Smith-Morra dame, le fourche Wing Gambit et le Najdorf empoisonné pion. Percez l'appât, le panneau d'avertissement et la route sûre.",
+      "steps": [
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les blancs veulent jouer h3 et simplement botter votre cavalier. Qu’est-ce qui devrait alarmer le défenseur lors de ce mouvement ?",
+        "Les blancs ont joué le h3 automatique. Lancez le piège sibérien.",
+        "Maintenant, défendez-vous en tant que Blanc de mémoire : rencontrez Ng4 avec Nb5, poursuivez la dame, et ensuite seulement poussez le centre.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs peuvent gagner le e5 pion. Quelle fonctionnalité cachée rend dxe5 dangereux ?",
+        "Les noirs ont saisi le e5 pion. Faites exploser le piège Magnus Smith.",
+        "Survivez maintenant en tant que Noir de mémoire : lorsque e5 apparaît, attaquez le fou avec Ng4 au lieu de saisir le pion.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs sont sur le point de gagner le e5 pion. Que doit remarquer la victime en premier ?",
+        "Les noirs ont capturé le e5 pion empoisonné. Barrez f7.",
+        "Maintenant en tant que Noir, refusez l'appât de mémoire : retirez le cavalier, recapturez plus tard, et gardez le dossier de la dames fermé.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les blancs veulent reprendre automatiquement sur b4. Quelle caractéristique tactique devrait arrêter la main ?",
+        "Blanc repris en b4. Ressortez le fourche Wing Gambit.",
+        "Maintenant, prenez de mémoire le chemin sûr des Blancs : développez avec Nf3 et Bb2 avant même de penser à reprendre b4.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les blancs peuvent simplement développer Be2. Pourquoi ce mouvement est-il une erreur tactique après Qxb2?",
+        "Les blancs ont choisi le Be2 imprudent. Punir la saisie empoisonnée-pion.",
+        "Jouez maintenant les Blancs de mémoire : n'ignorez jamais la dame sur b2. Frappez-le avec Rb1 et utilisez le temps libre pour rompre avec e5."
+      ],
+      "why": {
+        "1": "Le coup de pied ne résout pas la menace. Nd4 attaque la dame des Blancs, et si le cavalier est capturé, le c7 dame atteint h2 car le g4 cavalier le garde toujours.",
+        "2": "Nd4! utilise la dame comme appât et comme arme à la fois. Après Nxd4, Qh2 est le mat : le cavalier sur g4 couvre le carré d'accouplement.",
+        "5": "Après dxe5, le fichier d s'ouvre. Bxf7+ éloigne le roi de la défense, et les Blancs prennent simplement la dame noir en d8.",
+        "6": "Bxf7+! est une déviation, pas un sacrifice dame. Kxf7 perd la garde de d8, donc Qxd8 remporte la dame pour le fou.",
+        "9": "dxe5 efface le fichier dames. Bxf7+ force Kxf7, après quoi Qxd8 remporte la dame des Noirs.",
+        "10": "Le fou est donné pour éloigner le roi de la défense de la dame. Une fois Kxf7 forcé, Qxd8 est une victoire nette.",
+        "13": "Après axb4, la diagonale de d5 à a1 est ouverte. Qe5+ fait un check et attaque la tour, donc le bloc perd du matériel au lieu de le sauvegarder.",
+        "14": "Qe5+! est une double attaque : le roi doit être sauvegardé en premier, donc la tour sur a1 est récupéré ensuite.",
+        "17": "Le b2 dame n'est pas encore acculé. Il regarde de côté le deuxième rang et Be2 laisse l'a1 tour sans défense.",
+        "18": "Qxa1+ remporte la tour avec échec. Les blancs devaient attaquer immédiatement la dame avec Rb1, et non se développer derrière."
+      },
+      "options": {
+        "1": [
+          "Le g4 cavalier garde h2 tandis que le c6 cavalier peut frapper la dame sur e2",
+          "Le g4 cavalier n'a pas de case de retraite",
+          "La dame des Noirs attaque simplement le e4 pion"
+        ],
+        "5": [
+          "Les roi et dame partagent le fichier d, donc Bxf7+ peut dévier le roi",
+          "Le c6 pion est à l'envers",
+          "Le fou des Blancs attaque simplement un f7 pion solide comme le roc"
+        ],
+        "9": [
+          "Le fichier d s'ouvrira tandis que f7 n'est défendu que par le roi",
+          "Le cavalier des Noirs est déjà piégé",
+          "Le c3 cavalier des Blancs est suspendu"
+        ],
+        "13": [
+          "La dame sur d5 peut checker e5 tout en attaquant a1",
+          "Le c5 pion des noirs est sur le point de promouvoir",
+          "Le fichier a est déjà contrôlé par Black"
+        ],
+        "17": [
+          "La dame voit déjà a1, donc le développement tranquille perd la tour avec contrôle",
+          "Le fou sur g5 est épinglé",
+          "Les noirs ne menacent rien et ne représentent qu'un pion en hausse"
+        ]
+      },
+      "notes": {
+        "0": {
+          "1": "Répondez e4 avec le sicilien ; vous voulez un combat déséquilibré, pas de symétrie.",
+          "3": "Supprimez le pion central et invitez les Blancs à acheter un développement rapide.",
+          "5": "Acceptez le pion. Le prix est le temps, donc chaque pièce doit sortir rapidement.",
+          "7": "Développez vers d4 et e5 tandis que le pion supplémentaire reste en banque.",
+          "9": "Solidifiez e6 et ouvrez le fou au carré noir sans exposer la dame.",
+          "11": "Mettez la dame sur la grande diagonale ; h2 est la cible secrète.",
+          "13": "Aménager le cavalier et préparer l'évacuation du roi.",
+          "15": "Passez à g4. Le cavalier attaque f2 et, surtout, garde h2."
+        },
+        "3": {
+          "0": "Prenez le centre et invitez le combat sicilien.",
+          "2": "Frappez immédiatement le c-pion et mettez les Noirs au défi d'ouvrir la partie.",
+          "4": "Offrez le c-pion ; la vitesse compte ici plus que le matériel.",
+          "6": "Reconquérir avec le cavalier et accélérer le développement.",
+          "8": "Développer les roicavalier et maintenir la pression sur le centre.",
+          "10": "Visez le fou sur f7 avant que les Noirs ne soient organisés.",
+          "12": "Roque seulement une fois que vos pièces sont actifs.",
+          "14": "Supportez e5, mais calculez le saut cavalier des Noirs avant de vous détendre.",
+          "16": "Attaquez d'abord la dame. C’est le geste sûr que le trappeur espère que vous manquerez.",
+          "18": "Faites avancer le centre seulement après que l’idée d’accouplement ait été désamorcée."
+        },
+        "4": {
+          "0": "Réclamez le centre et invitez l'Open Sicilian.",
+          "2": "Développer avec pression sur d4 et e5.",
+          "4": "Ouvrez le centre avant la coordonnée pièces de Noir.",
+          "6": "Récupérez activement et gardez les deux fichiers centraux en jeu.",
+          "8": "Soutenir le cavalier et préparer un développement rapide.",
+          "10": "Mettez le fou sur la diagonale f7 ; c’est l’arme chargée du piège.",
+          "12": "Échangez le cavaliers pour que le fichier d et la pause e5 deviennent forcés.",
+          "14": "Appuyez sur e5. Le pion est un appât qui ouvre la voie à la dame des Noirs."
+        },
+        "7": {
+          "1": "Choisissez le Sicilien et combattez de manière asymétrique.",
+          "3": "Soutenez le centre et gardez votre structure flexible.",
+          "5": "Échangez au centre lorsque Blanc l'ouvre.",
+          "7": "Développez-vous activement contre e4.",
+          "9": "Développement naturel complet.",
+          "11": "Fianchetto seulement après avoir vérifié l'ordre de déplacement ; ici c'est jouable mais pointu.",
+          "13": "Récupérez et gardez le centre compact.",
+          "15": "Attaquer le fou et décliner le pion. C'est la route sûre."
+        },
+        "8": {
+          "0": "Ouvrez le jeu et invitez le combat Smith-Morra.",
+          "2": "Frapper immédiatement le c-pion et accélérer l'ouverture.",
+          "4": "Offrez le flanc pion pour un développement rapide.",
+          "6": "Reprenez au cavalier et prenez l'initiative.",
+          "8": "Visez le fou directement sur f7 avant que Noir ne termine son développement.",
+          "10": "Appuyez sur e5. Si Noir l'attrape, les dame et roi s'alignent sur le fichier d."
+        },
+        "11": {
+          "1": "Rencontrez e4 avec le Sicilien et acceptez un combat acharné.",
+          "3": "Échangez le pion central en cas de défi.",
+          "5": "Acceptez le pari, mais considérez le développement comme votre premier devoir.",
+          "7": "Gardez le centre solide et évitez les mouvements dame inutiles.",
+          "9": "Développer le cavalier, sachant que e5 peut être avancé.",
+          "11": "Reculez et déclinez le pion. Le cavalier reste flexible et le dossier reste clos.",
+          "13": "Recapturez seulement après que les Blancs aient relâché la tension centrale."
+        },
+        "12": {
+          "1": "Choisissez le Sicilien et invitez la démonstration de l’aile blanche.",
+          "3": "Acceptez le premier pion ; le centre compte plus que le flanc.",
+          "5": "Frappez immédiatement le centre avec d5.",
+          "7": "Reprenez avec la dame et placez-le sur la diagonale mortelle."
+        },
+        "15": {
+          "0": "Prenez le centre avant d'accepter une aventure en aile.",
+          "2": "Proposez le pion uniquement si vous obtenez des lignes ouvertes pour celui-ci.",
+          "4": "Proposer un deuxième pion uniquement parce qu'il achète des lignes ouvertes et du développement.",
+          "6": "Échangez et faites en sorte que la dame de Black s'engage tôt.",
+          "8": "Développez d’abord. Couvrez e5 et gardez le a1 tour en sécurité avant de toucher b4.",
+          "10": "Mettez le fou sur la grande diagonale et terminez la mise en place sécurisée."
+        },
+        "16": {
+          "1": "Jouez dans l'ordre des mouvements de Najdorf : flexible, précis et prêt pour b2.",
+          "3": "Soutenez e5 et gardez le cavalier des Blancs honnête.",
+          "5": "Échangez au centre avant d'engager votre aile reine.",
+          "7": "Attaquez e4 avant que les Blancs ne terminent leur développement.",
+          "9": "Préparez ...e5 et limitez le saut cavalier vers b5.",
+          "11": "Soutenez le centre et ouvrez le carré noir fou.",
+          "13": "Oeil b2. Le pion n'est empoisonné que si Blanc connaît l'antidote exact.",
+          "15": "Prenez le pion et traînez votre dame loin de chez vous."
+        },
+        "19": {
+          "0": "Prenez le centre et défiez directement le Sicilien.",
+          "2": "Développer le cavalier avant d'ouvrir le centre.",
+          "4": "Ouvrez le jeu pendant que l’aile-dame des Noirs est endormie.",
+          "6": "Centralisez les cavalier et forcez les Noirs à calculer chaque capture.",
+          "8": "Soutenir le centre et préparer un développement normal.",
+          "10": "Épinglez le cavalier et augmentez la pression.",
+          "12": "Gagnez de l'espace côté roi et préparez e5.",
+          "14": "Offrez b2 comme un piège calculé, pas comme un déjeuner gratuit.",
+          "16": "Attaquez immédiatement la dame. C'est le seul moyen sûr de manipuler la benne.",
+          "18": "Ouvrez le centre pendant que la dame noir est exilé sur a3."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "0": "Les blancs prennent le centre et invitent à une confrontation immédiate.",
+          "2": "D4 frappe votre c-pion avant que vous puissiez consolider.",
+          "4": "C3 est l'offre Morra : un pion pour les fichiers ouverts et la rapidité.",
+          "6": "Nxc3 se développe en rétablissant la pression du matériau.",
+          "8": "Nf3 développe, couvre e5 et fait avancer l'initiative.",
+          "10": "Bc4 pointe sur f7 et demande si votre roi est vraiment sûr.",
+          "12": "Le roque ressemble à une simple consolidation.",
+          "14": "Qe2 supporte e5 et connecte la tours, mais la dame devient une cible tactique.",
+          "16": "H3 essaie de donner un coup de pied à votre cavalier sans vérifier la géométrie d'accouplement."
+        },
+        "3": {
+          "1": "Les noirs choisissent le déséquilibre sicilien.",
+          "3": "Les noirs acceptent l'échange central et invitent à votre pari.",
+          "5": "Noir accepte le pion et essaie de survivre à votre avance dans le développement.",
+          "7": "Nc6 développe et attaque votre centre.",
+          "9": "E6 ouvre le fou et maintient la structure compacte.",
+          "11": "Qc7 pointe tranquillement vers h2.",
+          "13": "Nf6 développe et prépare le roque.",
+          "15": "Ng4 est l'appât : h3 semble naturel mais néglige le réseà la dame-et-cavalier.",
+          "17": "Qb8 sauve la dame tout en préservant la pression tactique."
+        },
+        "4": {
+          "1": "Les noirs choisissent le sicilien et contestent le centre.",
+          "3": "D6 prend en charge e5 et prépare une configuration flexible.",
+          "5": "Les noirs échangent pour réduire l’espace central des blancs.",
+          "7": "Nf6 développe et attaque e4.",
+          "9": "Nc6 achève le développement naturel.",
+          "11": "G6 ressemble à un fianchetto Dragon normal mais néglige l'ordre des mouvements tactiques.",
+          "13": "Bxc6 garde la pièces central mais laisse les dame et roi sur le même fichier.",
+          "15": "dxe5 remporte le pion et rate que f7 soit devenu l'objectif décisif."
+        },
+        "7": {
+          "0": "Les blancs occupent le centre en premier.",
+          "2": "Nf3 développe et attaque votre structure pion.",
+          "4": "D4 ouvre le poste avant que vous ne soyez complètement développé.",
+          "6": "Nxd4 centralise avec tempo.",
+          "8": "Nc3 augmente la pression centrale.",
+          "10": "Bc4 met le cap sur Magnus Smith en f7.",
+          "12": "Nxc6 endommage votre structure.",
+          "14": "E5 est un appât : dxe5 ouvre le fichier d fatal."
+        },
+        "8": {
+          "1": "Black répond avec le Sicilien.",
+          "3": "Les noirs acceptent l'échange central.",
+          "5": "Les noirs prennent le pari pion et espèrent consolider.",
+          "7": "D6 soutient le centre mais laisse le roi au milieu.",
+          "9": "Nf6 attaque le pion et ressemble à un développement simple.",
+          "11": "dxe5 mord à l'hameçon et ouvre le fichier d."
+        },
+        "11": {
+          "0": "Les blancs ouvrent le centre et invitent au combat sicilien.",
+          "2": "D4 frappe votre c-pion avant que vous puissiez consolider.",
+          "4": "C3 est l'offre Smith-Morra : un pion pour la vitesse.",
+          "6": "Nxc3 reprend et accélère le développement.",
+          "8": "Bc4 pointe immédiatement sur f7.",
+          "10": "E5 est l'appât qui tente dxe5.",
+          "12": "exd6 ouvre des lignes, mais votre roi n'est plus lié au fichier d."
+        },
+        "12": {
+          "0": "Les blancs occupent le centre en premier.",
+          "2": "Le Wing Gambit dévie votre c-pion et tente d'ouvrir l'aile reine.",
+          "4": "A3 propose un deuxième pion pour ouvrir le fichier a.",
+          "6": "exd5 ouvre le centre et invite votre dame à avancer.",
+          "8": "axb4 est la reconquête gourmande : elle laisse roi et tour sur la même diagonale."
+        },
+        "15": {
+          "1": "Noir choisit le Sicilien.",
+          "3": "Noir accepte et demande si votre aile pion compte vraiment.",
+          "5": "D5 contre-attaque au centre.",
+          "7": "Qxd5 centralise et surveille votre a1 tour.",
+          "9": "E5 s'empare de l'espace central alors que vous êtes encore sous-développé.",
+          "11": "Nc6 développe et augmente la pression."
+        },
+        "16": {
+          "0": "Les blancs commencent par la revendication centrale la plus naturelle.",
+          "2": "Nf3 développe et attaque votre centre.",
+          "4": "D4 ouvre le jeu alors que votre côté reine n'est pas développé.",
+          "6": "Nxd4 centralise activement.",
+          "8": "Nc3 défend le cavalier et augmente la pression centrale.",
+          "10": "Bg5 épingle le cavalier et aiguise le combat.",
+          "12": "F4 prépare le jeu offensif e5 et kingside.",
+          "14": "Qd2 laisse délibérément b2 comme appât.",
+          "16": "Be2 ressemble à un développement calme, mais il oublie la tour sur a1."
+        },
+        "19": {
+          "1": "Noir choisit le Sicilien.",
+          "3": "D6 maintient la position flexible.",
+          "5": "Le noir échange et réduit votre présence centrale.",
+          "7": "Nf6 attaque e4.",
+          "9": "A6 prépare l'expansion et garde b5.",
+          "11": "E6 solidifie le centre.",
+          "13": "Qb6 cible le b2 pion.",
+          "15": "Qxb2 accepte l'appât et échoue la dame loin de la défense.",
+          "17": "Qa3 est la retraite principale, mais la dame est quasiment hors jeu."
+        }
+      }
+    },
+    "traps-defences-sicilian-b": {
+      "title": "Pièges siciliens II",
+      "intro": "Cinq autres pièges siciliens : les astuces d'ordre de mouvement Dragon et Accelerated Dragon, Alapin et Grand Prix lâches fous, et le casse-quille Kan. Apprenez l'avertissement, le coup et l'antidote.",
+      "steps": [
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs veulent harceler votre fou avec Ng4. Pourquoi ce saut du cavalier est-il prématuré ?",
+        "Les noirs ont sauté en g4 trop tôt. Faites jaillir le piège du Dragon fou.",
+        "Maintenant, en tant que Noir, souvenez-vous de la règle du Dragon : fou à g7 et roi en sécurité d'abord, puis pensez à attaquer e3.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les blancs voient un chèque dame sur a4. Pourquoi le chèque est-il une illusion ?",
+        "Les blancs ont choisi le chèque dame vide. Faites jaillir le piège Alapin fou.",
+        "Défendez maintenant comme les Blancs de mémoire : quand ...c4 attaque le fou, choisissez Be2 plutôt qu'un check qui ne sauve rien.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les blancs veulent le coup de développement tranquille d3. Quelle caractéristique tactique le rend imprudent ?",
+        "Les blancs ont joué le d3 automatique. Ressort le piège du Grand Prix fou.",
+        "Éloignez maintenant les Blancs du piège de mémoire : après Ne2, jouez a4 et sécurisez le fou avant un développement tranquille.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les blancs veulent le coup yougoslave standard f3. Pourquoi échoue-t-il dans cette position exacte ?",
+        "Les blancs jouaient f3 par cœur. Lancez le piège du dragon accéléré dame.",
+        "Protégez maintenant les Blancs de mémoire : dans le Dragon Accéléré, rentrez le fou sur b3 avant de passer un tempo sur f3.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les blancs veulent connecter la pièces avec Qd2. Pourquoi ce mouvement naturel échoue-t-il toujours sur le plan tactique ?",
+        "Les blancs ont laissé l'épingle en vie avec Qd2. Lancez le piège central Kan.",
+        "Reprenons maintenant de mémoire le chemin sûr des Blancs : lorsque le Kan fou épingle c3, répondez à l'épingle par Bd2 avant de toucher la dame."
+      ],
+      "why": {
+        "1": "Le cavalier n'est pas encore sûr car les Noirs n'ont pas le roque. Bb5+ force un blocage, après quoi les Blancs peuvent simplement récupérer le cavalier sur g4.",
+        "2": "Bb5+! change de sujet avec chèque. Lorsque le fou bloque en d7, Qxg4 remporte le cavalier qui pensait attaquer.",
+        "5": "Qa4+ passe un coup tandis que le fou reste attaqué. Noir bloque avec b5, la dame doit battre en retraite, et cxd3 récupère la pièce.",
+        "6": "...b5! est à la fois un bloc et un bouclier pour le pion. Une fois la dame retiré, ...cxd3 remporte carrément le fou.",
+        "9": "Le fou sur b5 est lâche, et l'ouverture de la diagonale permet à la dame des Noirs de faire échec le long de a5-e1. Le blocage du chèque ne défend pas le fou.",
+        "10": "Qa5+! est une double attaque. Les blancs doivent répondre au chèque, et Qxb5 retire alors le fou lâche.",
+        "13": "F3 défend le pion mais pas le fou. Qb6 crée une double attaque, et même en échangeant sur c6, les Noirs collectent e3 avec échec.",
+        "14": "Qb6! touche deux points lâches. Après Nxc6, Qxe3+ remporte le fou en premier et les dégâts sur l'aile-dame surviennent plus tard.",
+        "17": "Qd2 ressemble à un renfort, mais le c3 cavalier est toujours épinglé. Les noirs jouent ...Nf6 et ...d5, et e4 ne peut pas être véritablement défendu.",
+        "18": "...d5! est la pause clé. Le c3 cavalier ne peut pas bouger à cause de l'épingle, donc les Noirs remportent proprement le pion central."
+      },
+      "options": {
+        "1": [
+          "Un Zwischenzug vérifiant sur b5 laisse le cavalier en suspens",
+          "Le cavalier attaque e3 deux fois",
+          "Le fou de White n’a aucune retraite"
+        ],
+        "5": [
+          "B5 bloque le check et laisse le d3 fou piégé par le pion",
+          "Le chèque remporte immédiatement la dame des Noirs",
+          "La dame en d5 est épinglé au roi"
+        ],
+        "9": [
+          "Qa5+ vérifie le roi et attaque le b5 fou non défendu",
+          "Le fou des Noirs est piégé sur g7",
+          "Le cavalier sur e2 est déjà immunisé contre la capture"
+        ],
+        "13": [
+          "Qb6 attaque b2 et le e3 fou insuffisamment défendu en même temps",
+          "Les noirs font déjà échec et mat aux blancs",
+          "Le g7 fou est plaqué contre le roi"
+        ],
+        "17": [
+          "Le c3 cavalier épinglé ne peut pas défendre e4, donc le break ...d5 remporte le pion",
+          "La dame des Noirs est déjà piégé",
+          "Le fou sur b4 se bloque sans raison"
+        ]
+      },
+      "notes": {
+        "0": {
+          "0": "Prenez le centre et invitez la structure Dragon.",
+          "2": "Développez le cavalier en attaquant les cases noires centrales.",
+          "4": "Ouvrez la position avant que le fianchetto de Black ne soit prêt.",
+          "6": "Récupérez de manière centralisée et gardez le cavalier actif.",
+          "8": "Soutenez le cavalier et préparez un jeu rapide au pièce.",
+          "10": "Développer le fou là où il apparaît vulnérable. Cette vulnérabilité est l’appât."
+        },
+        "3": {
+          "1": "Choisissez le Sicilien et acceptez un combat central pointu.",
+          "3": "Gardez la structure flexible et soutenez vos pauses centrales.",
+          "5": "Échangez lorsque Blanc ouvre le centre.",
+          "7": "Développez-vous activement contre e4.",
+          "9": "Préparez le fianchetto du Dragon.",
+          "11": "Terminez d'abord le fianchetto; le fou sur e3 peut attendre.",
+          "13": "Roque avant de commencer tout harcèlement cavalier."
+        },
+        "4": {
+          "1": "Choisissez le Sicilien et invitez la configuration anti-sicilienne des Blancs.",
+          "3": "Contre-attaque au centre avant que c3 et d4 ne deviennent un mur.",
+          "5": "Reprise à la dame ; l'activité compense le déplacement précoce de la dame.",
+          "7": "Soutenez le centre et maintenez la flexibilité du développement.",
+          "9": "Développer le cavalier et faire pression sur le centre.",
+          "11": "Poussez le c-pion sur le fou. Le pion est le déclencheur du piège."
+        },
+        "7": {
+          "0": "Choisissez l'Alapin et gardez le centre compact.",
+          "2": "Préparez d4 sans entrer dans un champ de mines théorique.",
+          "4": "Échangez le pion central et faites commit la dame.",
+          "6": "Construisez le grand centre pendant que le développement est égal.",
+          "8": "Développer les cavalier et garder les places centrales.",
+          "10": "Développez-vous activement, mais suivez l’attaque du c-pion.",
+          "12": "Reculez modestement. Un coffre-fort fou vaut plus qu'un contrôle inutile."
+        },
+        "8": {
+          "1": "Choisissez le Sicilien et invitez Blanc à montrer le plan du Grand Prix.",
+          "3": "Développez le cavalier vers les carrés noirs centraux.",
+          "5": "Fianchetto et a exercé une longue pression diagonale sur le centre de White.",
+          "7": "Complétez le placement agressif du fou.",
+          "9": "Sautez en d4 et forcez les Blancs à résoudre le cavalier.",
+          "11": "Recapturez avec le c-pion, faisant reculer le cavalier des Blancs.",
+          "13": "Préparez le développement alors que le b5 fou manque tranquillement de protection."
+        },
+        "11": {
+          "0": "Choisissez délibérément la structure Grand Prix.",
+          "2": "Développer le cavalier avant de commettre le f-pion.",
+          "4": "Gagnez de l'espace au côté du roi et déclarez votre plan d'attaque.",
+          "6": "Développer les roicavalier et défendre les places centrales.",
+          "8": "Épinglez activement, mais rappelez-vous que le fou peut se détacher.",
+          "10": "Échangez le cavalier intrusif lorsque cela est nécessaire.",
+          "12": "Retirez-vous et réorganisez-vous plutôt que de prétendre que l’épingle fonctionne toujours.",
+          "14": "Sécurisez d’abord l’espace côté reine ; n'ouvrez pas la diagonale a5 avec précaution."
+        },
+        "12": {
+          "1": "Utilisez l’ordre de déplacement Accelerated Dragon et gardez ...d5 disponible.",
+          "3": "Fianchetto immédiatement et faites pression sur le centre depuis g7.",
+          "5": "Complétez la maison du fou sur la grande diagonale.",
+          "7": "Échangez lorsque Blanc ouvre le centre.",
+          "9": "Développez activement et centralisez le contre-jeu.",
+          "11": "Attaquez e4 et terminez la configuration du Dragon.",
+          "13": "Roque avant de frapper ; le tir tactique nécessite la sécurité du roi."
+        },
+        "15": {
+          "0": "Prenez le centre et défiez de front le Sicilien.",
+          "2": "Développer le cavalier avant d’ouvrir le poste.",
+          "4": "Ouvrez le centre pendant que Noir passe du temps à faire du fianchetto.",
+          "6": "Soutenez votre centrale cavalier.",
+          "8": "Centralisez les cavalier et acceptez la tension.",
+          "10": "Préparez le placement offensif fou.",
+          "12": "Pointez le fou sur f7.",
+          "14": "Écartez-vous d’abord. Le carré de sécurité empêche la double attaque ...Qb6."
+        },
+        "16": {
+          "1": "Choisissez le Kan flexible : retardez les engagements et observez la configuration de White.",
+          "3": "Soutenir le centre sans bloquer le fou.",
+          "5": "Échangez lorsque les Blancs ouvrent la partie.",
+          "7": "Préparez l’expansion et gardez le cavalier des Blancs en dehors de b5.",
+          "9": "Connectez la dame au centre et préparez le contre-jeu.",
+          "11": "Épinglez le cavalier ; la broche est la batterie tactique."
+        },
+        "19": {
+          "0": "Prendre le centre contre le flexible Kan.",
+          "2": "Développez avant d’engager votre structure centrale.",
+          "4": "Ouvrez le jeu pendant que les Noirs restent sous-développés.",
+          "6": "Centralisez le cavalier et acceptez le problème de pin.",
+          "8": "Soutenez le centre, mais remarquez avec quelle facilité c3 peut être épinglé.",
+          "10": "Développez-vous activement sans prétendre que le problème est résolu.",
+          "12": "Cassez la goupille correctement. Bd2 garde e4 réel au lieu d'illusoire."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "1": "Les noirs choisissent la contre-attaque sicilienne.",
+          "3": "D6 maintient la position flexible et prend en charge e5.",
+          "5": "Des échanges noirs pour réduire votre espace central.",
+          "7": "Nf6 développe et attaque votre e-pion.",
+          "9": "G6 prépare le Dragon fou.",
+          "11": "Ng4 poursuit le fou trop tôt et oublie que le roi est toujours au centre."
+        },
+        "3": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "Nf3 se développe en attaquant les places centrales.",
+          "4": "D4 ouvre la position rapidement.",
+          "6": "Nxd4 centralise les cavalier.",
+          "8": "Nc3 défend et renforce le centre.",
+          "10": "Be3 prépare la configuration offensive de style yougoslave.",
+          "12": "F3 renforce e4 et prépare une tempête pion ultérieure."
+        },
+        "4": {
+          "0": "Les blancs prennent le centre en premier.",
+          "2": "C3 prépare d4 sans autoriser un sicilien ouvert.",
+          "4": "exd5 supprime votre pied central.",
+          "6": "D4 complète le large centre Alapin.",
+          "8": "Nf3 développe et couvre les places centrales.",
+          "10": "Bd3 se développe activement mais se dirige vers la cible du c-pion.",
+          "12": "Qa4+ est le chèque tentant qui ne fait rien pour sauver le fou."
+        },
+        "7": {
+          "1": "Noir choisit le Sicilien.",
+          "3": "D5 contre-attaque immédiatement votre centre.",
+          "5": "Qxd5 centralise les dame de manière anticipée.",
+          "7": "E6 soutient le centre et ouvre le fou.",
+          "9": "Nf6 développe et attaque les places centrales.",
+          "11": "C4 roule à votre fou.",
+          "13": "B5 prend en charge le pion et gagne de l'espace côté reine."
+        },
+        "8": {
+          "0": "Les blancs occupent le centre.",
+          "2": "Nc3 démarre la configuration du Grand Prix.",
+          "4": "F4 déclare les intentions d'attaque du côté roi.",
+          "6": "Nf3 développe et soutient le centre.",
+          "8": "Bb5 épingle le cavalier et semble confortablement actif.",
+          "10": "Nxd4 supprime l'intrus mais ouvre le chemin de votre c-pion.",
+          "12": "Ne2 replie le cavalier dans la passivité.",
+          "14": "D3 est un développement automatique qui oublie le fou lâche sur b5."
+        },
+        "11": {
+          "1": "Black répond avec le Sicilien.",
+          "3": "Nc6 se développe vers le centre.",
+          "5": "G6 prépare le fianchetto.",
+          "7": "Bg7 fait pression sur votre centre à distance.",
+          "9": "Nd4 saute dans votre camp et force une décision.",
+          "11": "cxd4 fait reculer votre cavalier.",
+          "13": "E6 prépare un développement serein."
+        },
+        "12": {
+          "0": "Les blancs prennent le centre en premier.",
+          "2": "Nf3 se développe naturellement.",
+          "4": "D4 ouvre le centre contre votre fianchetto.",
+          "6": "Nc3 renforce le cavalier central.",
+          "8": "Nxd4 centralise et garde l'initiative.",
+          "10": "Be3 copie la configuration d'attaque yougoslave.",
+          "12": "Bc4 regarde f7 mais laisse e3 dépendant du calcul exact.",
+          "14": "F3 soutient e4 par habitude et oublie le fou lâche sur e3."
+        },
+        "15": {
+          "1": "Noir choisit le Sicilien.",
+          "3": "G6 prépare le Dragon fou.",
+          "5": "Bg7 termine le fianchetto rapidement.",
+          "7": "cxd4 réduit votre contrôle central.",
+          "9": "Nc6 se développe avec la pression.",
+          "11": "Nf6 attaque votre e-pion.",
+          "13": "O-O sécurise le roi avant la tactique."
+        },
+        "16": {
+          "0": "Les blancs occupent le centre.",
+          "2": "Nf3 se développe naturellement.",
+          "4": "D4 ouvre le jeu avant que vous ne soyez complètement développé.",
+          "6": "Nxd4 centralise les cavalier.",
+          "8": "Nc3 défend le cavalier mais entre dans le trou.",
+          "10": "Be3 développe le fou sans aborder la broche.",
+          "12": "Qd2 connecte le lourd pièces, mais il ne casse pas le pin sur c3."
+        },
+        "19": {
+          "1": "Noir choisit le Sicilien.",
+          "3": "E6 maintient la structure flexible.",
+          "5": "cxd4 réduit votre présence centrale.",
+          "7": "A6 retient b5 et prépare l'expansion.",
+          "9": "Qc7 centralise la dame et surveille e5.",
+          "11": "Bb4 épingle votre cavalier et positionne le piège central."
+        }
+      }
+    },
+    "traps-defences-french-caro": {
+      "title": "Pièges français et Caro",
+      "intro": "Cinq pièges punitifs des Français et de Caro-Kann : la dames lâche, un Don grec, un mat étouffé et le sacrifice des Deux cavaliers. Apprenez la configuration, l'alarme et l'antidote.",
+      "steps": [
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs peuvent apparemment gagner d4 avec Nxd4. Qu'est-ce que le panneau d'avertissement tactique ?",
+        "Les noirs s'emparent du d4 pion. Lancez le piège Advance French dame.",
+        "Maintenant, prenez de mémoire le chemin sûr des Noirs : jouez Bd7 avant de toucher d4, et le piège de contrôle disparaît.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs veulent le fianchetto standard de l'aila dame avec b6. Qu’est-ce qui rend le timing dangereux ?",
+        "Les noirs ont joué le b6 automatique. Printemps la double attaque classique française.",
+        "Évitez maintenant le piège en tant que Noir de mémoire : rompez d'abord avec c5, pas b6, donc a8 ne devient jamais un cadeau.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs peuvent roque en sécurité apparente. Pourquoi le côté roi n'est-il pas du tout sûr ?",
+        "Noir roque par habitude. Printemps le cadeau grec Tarrasch.",
+        "Maintenant, défendez en tant que Noir de mémoire : rencontrez le coup roi avec f6 et attaquez la chaîne avant même de penser au roque.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs veulent développer le deuxième cavalier en f6. Pourquoi ce carré est-il fatal ici ?",
+        "Les noirs ont développé le mauvais cavalier. Livrez le Caro-Kann étouffé mat.",
+        "Evitez maintenant le mat comme Noir de mémoire : le d7 cavalier passe en f6, jamais le g8 cavalier.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Black est prêt à terminer le développement avec Bg7. Quelle fonctionnalité rend ce mouvement trop lent ?",
+        "Les noirs ont développé le fou trop tard. Printemps les Deux cavaliers sacrifice.",
+        "Défendez maintenant en tant que Noir de mémoire : avant le développement de routine, ajoutez la dame à f7 et e6 avec Qe7."
+      ],
+      "why": {
+        "1": "La capture n'a l'air libre que parce que le cavalier est recapturé. Lorsque la dame atterrit sur d4, Bb5+ utilise la diagonale ouverte pour séparer la dame et le roi.",
+        "2": "Supprimez d'abord le cavalier, puis utilisez Bb5+ pour forcer le roi à passer la vérification. Lorsque la fumée se dissipe, les Blancs possèdent la dame des Noirs.",
+        "5": "Les positions tranquilles ont encore des tactiques. Une fois le f6 cavalier disparu, Qe4 crée une menace d'accouplement et attaque la tour derrière la diagonale ouverte.",
+        "6": "Bxf6 élimine le défenseur, puis Qe4 menace le mat sur h7 et la tour sur a8. Les noirs ne peuvent pas répondre proprement aux deux attaques.",
+        "9": "Le chèque n’a pas vraiment gêné les Blancs. Pendant ce temps, Bxh7+ suivi de Ng5+ expose le roi des Noirs avant que l'aila dame pièces puisse aider.",
+        "10": "Bxh7+! fait glisser le roi. Après Kxh7, Ng5+ commence la chasse à l'accouplement, suivi de Qd3 car la route habituelle de Qh5 est bloquée.",
+        "13": "Après Ngf6 le roi est encerclé par sa propre armée. Nd6 est mat car le e7 pion épinglé ne peut pas capturer le cavalier.",
+        "14": "Nd6# est une pure suffocation : dame, fou, cavaliers et pions bloquent tous le roi, tandis que Qe2 fait de e7 un défenseur épinglé.",
+        "17": "Les noirs ont passé plusieurs tempi à sauver le fou au carré clair. Pendant ce temps, les Blancs ont construit une attaque directe, et f7 n'est défendu que par le roi.",
+        "18": "Nxf7! supprime l'abri du roi. Qxe6+ fait reculer le roi, et Qf7 est le mat car le h7 fou ne peut pas aider."
+      },
+      "options": {
+        "1": [
+          "La dame se détachera en d4 tandis que Bb5+ fera un chèque gagnant",
+          "Le cavalier des Noirs attaque f3",
+          "Le centre des Blancs est définitivement brisé"
+        ],
+        "5": [
+          "Après l'échange cavalier, Qe4 frappe à la fois h7 et le a8 nu tour",
+          "Le b6 pion peut être capturé immédiatement",
+          "La dame des Blancs est piégé en e2"
+        ],
+        "9": [
+          "Le d3 fou et les deux cavaliers sont déjà placés pour une attaque Greek Gift",
+          "Le roi des Blancs en f1 contrôle tout le plateau",
+          "La dame des Noirs est épinglé au roi"
+        ],
+        "13": [
+          "La pièces des Noirs étouffe le roi tandis que Qe2 épingle le e7 pion",
+          "Les blancs peuvent gagner le cavalier avec une simple fourchette du pion",
+          "La dame sur d8 est déjà suspendu"
+        ],
+        "17": [
+          "Les cavalier, fou et dame convergent tous vers f7 avant que les roi puissent roque",
+          "Le h7 fou attaque la dame des Blancs",
+          "La tour des Noirs garde déjà f7"
+        ]
+      },
+      "notes": {
+        "0": {
+          "0": "Prenez le centre et invitez le combat français.",
+          "2": "Construisez le large centre avant que les Noirs ne puissent le saper.",
+          "4": "Avancez et gagnez de l’espace ; la chaîne devient la plateforme d'attaque.",
+          "6": "Soutenez d4 pour que la contre-pression des Noirs coûte du temps.",
+          "8": "Développer le cavalier et défendre à nouveau le centre.",
+          "10": "Placez le fou sur la diagonale de contrôle et invitez le pion à saisir.",
+          "12": "Reprenez calmement; la pièce sur d4 est un appât, pas un profit."
+        },
+        "3": {
+          "1": "Choisissez les Français et combattez patiemment l’avantage spatial des Blancs.",
+          "3": "Contestez le centre immédiatement.",
+          "5": "Saper la base de la chaîne pion.",
+          "7": "Ajoutez le cavalier à la pression d4.",
+          "9": "Centralisez la dame et augmentez le squeeze.",
+          "11": "Échangez le défenseur avant de décider de l'attraper.",
+          "13": "Couvrez d'abord b5. Ce mouvement discret du fou est tout l’antidote.",
+          "15": "Maintenant, capturez ; la même tactique n’existe plus.",
+          "17": "Reprenez avec la dame et profitez de la position active."
+        },
+        "4": {
+          "0": "Ouvrez le centre et invitez le classique français.",
+          "2": "Occupez le centre avant de choisir les cibles pièce.",
+          "4": "Développez-vous naturellement et appuyez sur e5.",
+          "6": "Épinglez le cavalier et augmentez la tension centrale.",
+          "8": "Échangez vers une position où vos pièces sont plus rapides.",
+          "10": "Mettez le fou sur la diagonale h7 et attendez le développement automatique.",
+          "12": "Échangez le défenseur de h7.",
+          "14": "Développez le deuxième cavalier sans relâcher la pression.",
+          "16": "Préparez la dame tout en gardant la menace cachée."
+        },
+        "7": {
+          "1": "Choisissez les Français et acceptez une lutte centrale.",
+          "3": "Contestez immédiatement le centre pion des Blancs.",
+          "5": "Développez le cavalier avec une pression sur e4.",
+          "7": "Relâchez la tension lorsque vos pièces sont prêts.",
+          "9": "Développer le deuxième cavalier et soutenir le centre.",
+          "11": "Développement complet du côté roi.",
+          "13": "Récupérez et gardez le roi couvert.",
+          "15": "Roque avant d'ouvrir les lignes queenside.",
+          "17": "Frappez d’abord le centre ; la longue diagonale reste fermée en toute sécurité."
+        },
+        "8": {
+          "0": "Entrez dans le Tarrasch et gardez le c-pion libre pour soutenir le centre.",
+          "2": "Construisez le duo central.",
+          "4": "Développer modestement les damecavalier et garder c3 disponible.",
+          "6": "Gagnez de la place et demandez au cavalier où ça va.",
+          "8": "Pointez le fou sur h7 ; le cadeau grec est déjà en cours de chargement.",
+          "10": "Renforcez d4 avant que la contre-attaque n'arrive.",
+          "12": "Déroutez le cavalier en défendant le centre.",
+          "14": "Ramenez le cavalier du côté du roi exactement au bon moment.",
+          "16": "Échangez et gardez la structure centrale intacte.",
+          "18": "Écartez-vous avec le roi ; le contrôle fou est un appât, pas un problème."
+        },
+        "11": {
+          "1": "Choisissez les Français et préparez-vous à attaquer la chaîne des Blancs.",
+          "3": "Contestez immédiatement le centre.",
+          "5": "Développer le cavalier et la pression e5.",
+          "7": "Retraite avec un but : c5 arrive.",
+          "9": "Saper la base de la chaîne pion.",
+          "11": "Ajoutez plus de force à d4.",
+          "13": "Centraliser les dame et intensifier la pression.",
+          "15": "Échangez le défenseur.",
+          "17": "Vérifiez d'abord, mais ne présumez pas que le mouvement roi signifie que vous êtes en sécurité.",
+          "19": "Challenger les pion avancés avant les roque ; ne donnez jamais le don grec."
+        },
+        "12": {
+          "0": "Prenez le centre et invitez le Caro-Kann classique.",
+          "2": "Compléter la vaste structure centrale.",
+          "4": "Développer en défendant le e-pion.",
+          "6": "Récupérer activement ; le cavalier est aussi une pièce d'accouplement.",
+          "8": "Glissez la dame derrière le cavalier et épinglez secrètement le e7 pion."
+        },
+        "15": {
+          "1": "Choisissez le Caro-Kann et gardez votre structure compacte.",
+          "3": "Challenger le centre avant de développer le fous.",
+          "5": "Echangez la centrale pion.",
+          "7": "Développer la damecavalier et préparer la bonne recapture.",
+          "9": "Utilisez le d7 cavalier pour défier e4 ; ne bloquez jamais votre propre roi.",
+          "11": "Reprendre et réparer la salle de respiration du roi."
+        },
+        "16": {
+          "0": "Invitez les Deux cavaliers Caro-Kann et développez-vous rapidement.",
+          "2": "Soutenez le centre sans bloquer votre pièces.",
+          "4": "Développez le deuxième cavalier et complétez la configuration Deux cavaliers.",
+          "6": "Capturer activement et centraliser les cavalier.",
+          "8": "Retirez-vous tout en gagnant de l’espace du côté du roi.",
+          "10": "Poussez le h-pion et questionnez le fou.",
+          "12": "Sautez en e5 et créez une pression sur f7.",
+          "14": "Amenez la dame vers le fragile flanc du roi.",
+          "16": "Ajoutez le fou à l'attaque f7.",
+          "18": "Reculez avec la dame et rechargez le sacrifice."
+        },
+        "19": {
+          "1": "Choisissez le Caro-Kann et gardez la position compacte.",
+          "3": "Défiez immédiatement le centre.",
+          "5": "Echangez la centrale pion.",
+          "7": "Développer le fou en dehors de la chaîne des pion.",
+          "9": "Conserver le fou en concédant un peu de temps.",
+          "11": "Créez le carré de retraite.",
+          "13": "Rangez le fou, mais comptez le coût en tempos.",
+          "15": "Kick la dame et revendiquez la couverture du carré noir.",
+          "17": "Fermez le centre en regardant f7.",
+          "19": "Ajouter la dame à la défense. C'est le mouvement que le piège dépend de votre oubli."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "1": "Black choisit la solide structure française.",
+          "3": "D5 conteste immédiatement votre centre.",
+          "5": "C5 attaque la base de votre chaîne pion.",
+          "7": "Nc6 ajoute un deuxième attaquant à d4.",
+          "9": "Qb6 augmente la pression et surveille les carrés centraux lâches.",
+          "11": "cxd4 supprime le défenseur et semble clarifier le centre.",
+          "13": "Nxd4 récupère le pion avant que le fou n'atteigne d7."
+        },
+        "3": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "D4 complète le large centre pion.",
+          "4": "E5 gagne de la place et verrouille la chaîne.",
+          "6": "C3 renforce la base de la chaîne.",
+          "8": "Nf3 développe et garde d4.",
+          "10": "Bd3 prépare le piège dame.",
+          "12": "cxd4 ouvre la position.",
+          "14": "O-O supprime le roi avant de relâcher la tension.",
+          "16": "Nxd4 accepte l'échange."
+        },
+        "4": {
+          "1": "Les noirs choisissent la défense française.",
+          "3": "D5 conteste immédiatement le centre.",
+          "5": "Nf6 développe et attaque votre e-pion.",
+          "7": "dxe4 libère la tension centrale.",
+          "9": "Nbd7 évolue sereinement et supporte le cavalier.",
+          "11": "Be7 achève un développement solide.",
+          "13": "Nxf6 maintient la pièces coordonné.",
+          "15": "O-O sécurise le roi et ressemble à la fin du danger.",
+          "17": "B6 prépare le fou mais ouvre la grande diagonale vers a8."
+        },
+        "7": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "D4 complète le duo central.",
+          "4": "Nc3 se développe avec une pression centrale.",
+          "6": "Bg5 épingle votre roicavalier.",
+          "8": "Nxe4 reprend le jeu actif.",
+          "10": "Bd3 surveille votre position roque.",
+          "12": "Nxf6+ supprime un défenseur clé.",
+          "14": "Nf3 se développe tranquillement.",
+          "16": "Qe2 prépare la double attaque sur h7 et a8."
+        },
+        "8": {
+          "1": "Noir choisit le solide français.",
+          "3": "D5 conteste votre centre.",
+          "5": "Nf6 développe et attaque les pion avancés.",
+          "7": "Nfd7 bat en retraite mais prépare le contre-jeu standard c5.",
+          "9": "C5 attaque la base de votre chaîne.",
+          "11": "Nc6 ajoute de la pression à d4.",
+          "13": "Qb6 accumule plus de force sur le même pion.",
+          "15": "cxd4 libère la tension.",
+          "17": "Bb4+ donne un chèque tentant et semble perturber votre roi.",
+          "19": "O-O semble automatique mais se lance directement dans le sacrifice."
+        },
+        "11": {
+          "0": "White choisit le Tarrasch flexible.",
+          "2": "D4 complète le centre.",
+          "4": "Nd2 se développe modestement tout en préservant le c-pion.",
+          "6": "E5 gagne de l'espace.",
+          "8": "Bd3 charge le fou vers h7.",
+          "10": "C3 renforce la chaîne.",
+          "12": "Ne2 défend et redirige le cavalier.",
+          "14": "Nf3 revient du côté du roi.",
+          "16": "cxd4 maintient la structure intacte.",
+          "18": "Kf1 contourne votre contrôle tout en préservant l'attaque pièces."
+        },
+        "12": {
+          "1": "Black choisit le solide Caro-Kann.",
+          "3": "D5 défie votre centre.",
+          "5": "dxe4 remporte le pion et vous invite à reconquérir.",
+          "7": "Nd7 se développe lors de la préparation du deuxième cavalier.",
+          "9": "Ngf6 ressemble à un développement inoffensif mais bloque le dernier air du roi."
+        },
+        "15": {
+          "0": "Les blancs occupent le centre.",
+          "2": "D4 complète le large centre.",
+          "4": "Nc3 défend le pion central.",
+          "6": "Nxe4 centralise activement.",
+          "8": "Qe2 cache le pin derrière le cavalier.",
+          "10": "Nxf6+ échange le difficile cavalier."
+        },
+        "16": {
+          "1": "Noir choisit la structure Caro-Kann.",
+          "3": "D5 défie immédiatement le centre.",
+          "5": "dxe4 supprime le pion central.",
+          "7": "Bf5 développe le problème fou avant e6.",
+          "9": "Bg6 préserve les fou de l'échange.",
+          "11": "H6 donne au fou une retraite mais coûte un tempo.",
+          "13": "Bh7 gare le fou loin de la véritable défense.",
+          "15": "G6 donne un coup de pied à la dame mais affaiblit les cases sombres.",
+          "17": "E6 bloque le centre tout en laissant f7 sous-défendu.",
+          "19": "Bg7 ressemble à un développement normal et manque le sacrifice."
+        },
+        "19": {
+          "0": "White développe et invite la variation Two cavaliers.",
+          "2": "Nc3 soutient le centre et prépare la recapture cavalier.",
+          "4": "Nf3 développe le deuxième cavalier et soutient le centre.",
+          "6": "Nxe4 centralise activement.",
+          "8": "Ng3 laisse la place au h-pion.",
+          "10": "H4 interroge votre fou.",
+          "12": "Ne5 occupe l'avant-poste attaquant.",
+          "14": "Qh5 pointe vers votre côté roi.",
+          "16": "Bc4 rejoint l'attaque sur f7.",
+          "18": "Qe2 recharge le sacrifice au lieu de reculer passivement."
+        }
+      }
+    },
+    "traps-defences-caro-scandi": {
+      "title": "Pièges Caro et Scandinaves",
+      "intro": "Cinq pièges du Caro-Kann et du Scandinave : un fou pourchassé, un sacrifice Fantasy f7, deux pièges dame et le raid d'accouplement islandais.",
+      "steps": [
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs veulent le coup de développement automatique e6. Pourquoi le timing est-il erroné ?",
+        "Les noirs ont choisi la routine e6. Déclenchez le piège Advance fou.",
+        "Enregistrez maintenant le fou en tant que Noir de mémoire : répondez h4 avec h5 avant même de penser à e6.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Black veut terminer le développement avec Be7. Pourquoi ce mouvement n’est-il pas sûr ?",
+        "Le noir s'est développé trop lentement. Lancez le piège Fantasy f7.",
+        "Survivez maintenant en tant que Noir de mémoire : lorsque Ng5 apparaît, sécurisez le fou libre avec Bg6 au lieu de faire des mouvements de routine.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs veulent terminer le développement de l'aila dame avec Nbd7. Qu'est-ce qui devrait sonner l'alarme ?",
+        "Le noir s'est développé dans la cage. Printemps les Scandinaves étouffés mat.",
+        "Maintenant, défendez-vous en tant que Noir de mémoire : déplacez d'abord la dame vers c7, donc Nb5 n'est plus accompagné d'un suivi d'accouplement.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les blancs veulent le mouvement de développement naturel Bd2. Pourquoi est-ce tactiquement désastreux ?",
+        "Les blancs ont développé le fou sur la mauvaise case. Printemps le raid islandais dame.",
+        "Défendez maintenant en Blanc de mémoire : après Ne4, développez Ne2 et remettez en question le fou ; Bd2 est auto-épinglé.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs peuvent sauver l'épingle avec Qh5. Pourquoi ce déplacement de la dame est-il une erreur ?",
+        "Noir a essayé Qh5. Sortez le piège scandinave dame.",
+        "Évitez maintenant le piège de la dame comme Noir de mémoire : quand h3 arrive, déplacez le fou, pas la dame."
+      ],
+      "why": {
+        "1": "Les noirs doivent s'occuper de h5 immédiatement. Jouer e6 laisse le fou sans retraite, il doit donc se rendre en e4.",
+        "2": "H5 ! supprime le dernier carré. Le fou ne peut revenir qu'en e4, où fxe4 le récupère et laisse aux Blancs une pièce d'avance.",
+        "5": "Le nombre de développements compte. Rxf5 supprime le fou lâche, et lorsque le e-pion reprend, il abandonne également la défense de f7.",
+        "6": "Rxf5! est un sacrifice d'échange avec un point concret : exf5 ouvre la voie à Nxf7, une fourche défendue qui récupère de la matière avec une position d'écrasement.",
+        "9": "Nbd7 bloque le vol du roi et le retour de la dame le long du fichier d. Nb5 menace Nd6 mat, et Qd8 n'aide pas car le d7 cavalier gêne.",
+        "10": "Nb5! crée la menace décisive mat. Même après Qd8, le cavalier sur d7 bloque la dame, donc Nd6 est le mat.",
+        "13": "La dame des Blancs était la pièce qui surveillait d4 tout au long du fichier. Bd2 fait obstacle, donc Qxd4 devient légal et la dame capture sur f2 avec mat.",
+        "14": "Qxd4! exploite le défenseur bloqué. Nf3 attaque la dame, mais Qxf2 est le mat car le roi n'a pas de route via son propre pièces.",
+        "17": "La dame est sur le fichier h. Après hxg4, le pion l'attaque, donc saisir la tour n'est qu'un essai pratique pendant que les Blancs construisent une cage.",
+        "18": "hxg4! ne sacrifie la tour qu'en apparence. Qxh1 est un essai pratique de Noir, mais Ne2 commence la cage et Noir joue effectivement sans dame."
+      },
+      "options": {
+        "1": [
+          "Le g6 fou est à une poussée d'être piégé, et e6 ne crée pas de case de fuite",
+          "Le c6 pion est attaqué directement",
+          "Le h-pion des Blancs est simplement une prise"
+        ],
+        "5": [
+          "Le f5 fou est lâche, et sacrifier l'échange expose f7",
+          "Le e6 pion est défendu trois fois",
+          "Le cavalier des Blancs sur g5 est piégé"
+        ],
+        "9": [
+          "La pièces des Noirs envahit le roi, et Nb5 crée une menace d'accouplement à laquelle la dame ne peut pas vraiment répondre.",
+          "Le fou des Noirs est attaqué deux fois",
+          "La dame de White est épinglé au roi"
+        ],
+        "13": [
+          "Le fou bloque la dame des Blancs, donc les Noirs peuvent prendre d4 et mat en f2",
+          "Le cavalier sur e4 est déjà piégé",
+          "Le fou des Noirs sur b4 est suspendu sans compensation"
+        ],
+        "17": [
+          "hxg4 découvre une attaque sur la dame, les Noirs doivent donc passer la réponse à le sauver",
+          "Le h3 pion est attaqué deux fois",
+          "Le fou des Blancs est déjà piégé"
+        ]
+      },
+      "notes": {
+        "0": {
+          "0": "Prenez le centre et invitez l'Avance Caro-Kann.",
+          "2": "Construisez le large centre avant que les Noirs ne s’installent.",
+          "4": "Gagnez de l'espace et fermez la structure centrale.",
+          "6": "Harceler immédiatement les fou ; le flanc pions constitue le filet du piège.",
+          "8": "Continuez à courir et proposez aux fou des carrés sans confort.",
+          "10": "Appuyez à nouveau et demandez où va réellement le fou."
+        },
+        "3": {
+          "1": "Choisissez le Caro-Kann et gardez un centre compact.",
+          "3": "Défiez le centre de White avant de vous développer.",
+          "5": "Développer le fou en dehors de la chaîne des pion.",
+          "7": "Centralisez le fou lorsqu'il est pourchassé.",
+          "9": "Conserver le fou plutôt que de l'abandonner pour un pion.",
+          "11": "Affrontez la poussée finale de front ; l’échappatoire du fou compte plus que le développement de routine."
+        },
+        "4": {
+          "0": "Entrez dans le Caro-Kann et préparez la structure Fantasy pion.",
+          "2": "Prenez le centre large.",
+          "4": "Défendez d’abord, puis offrez le f-pion pour la vitesse.",
+          "6": "Défiez immédiatement le pion capturé.",
+          "8": "Reprenez avec le cavalier et acceptez une énorme avance dans le développement.",
+          "10": "Pointez le fou sur f7 pendant que Noir est encore endormi.",
+          "12": "Roque et relier la tour à l'attaque.",
+          "14": "Passez à g5 ; f7 est déjà la véritable cible."
+        },
+        "7": {
+          "1": "Choisissez le Caro-Kann et restez compact.",
+          "3": "Défiez immédiatement le centre.",
+          "5": "Echangez la centrale pion.",
+          "7": "Acceptez le Fantasy pion seulement si vous priorisez le développement par la suite.",
+          "9": "Développer activement le fou.",
+          "11": "Fermez le centre et réduisez les menaces immédiates des Blancs.",
+          "13": "Développez le cavalier avant de toucher aux mouvements de routine du fou.",
+          "15": "Remettez le fou en sécurité ; les pièces lâches sont le vrai problème."
+        },
+        "8": {
+          "0": "Commencez par le centre et invitez le défi scandinave.",
+          "2": "Capturez le pion et faites passer du temps aux Noirs avec la dame.",
+          "4": "Attaquer la dame tout en développant un cavalier.",
+          "6": "Prenez le centre et faites prouver aux Noirs la position de la dame.",
+          "8": "Développer activement pendant que la dame reste exposé.",
+          "10": "Ajoutez le fou à la goupille cachée et préparez le piège.",
+          "12": "Amener la dame derrière le cavalier ; Le roi des Noirs est maintenant à court d’air."
+        },
+        "11": {
+          "1": "Défiez immédiatement le centre avec le Scandinave.",
+          "3": "Reprendre et accepter une dame actif mais exposé.",
+          "5": "Reculez tout en gardant la pression sur les Blancs.",
+          "7": "Développer le roicavalier.",
+          "9": "Développez le fou avant de le verrouiller.",
+          "11": "Soutenir le centre et préparer le développement du côté reine.",
+          "13": "Déplacez la dame hors de la diagonale dangereuse avant de toucher la case d7."
+        },
+        "12": {
+          "1": "Proposer le pion scandinave et développer au lieu de reconquérir.",
+          "3": "Défiez immédiatement le centre.",
+          "5": "Sacrifiez un autre pion pour les lignes ouvertes et la vitesse.",
+          "7": "Recapturez avec le fou et pointez-le vers l'aile reine.",
+          "9": "Effectuez un contrôle perturbateur avant que les Blancs ne consolident.",
+          "11": "Centraliser les cavalier ; la véritable cible est le défenseur de d4."
+        },
+        "15": {
+          "0": "Ouvrez le centre et acceptez le défi scandinave.",
+          "2": "Acceptez le pion seulement si vous savez combien de développement cela coûte.",
+          "4": "Conservez le pion supplémentaire et préparez-vous à le restituer si besoin.",
+          "6": "Capturez et ouvrez la position en avance dans le matériel.",
+          "8": "Prenez le centre avant que l’avance des Noirs en matière de développement ne devienne décisive.",
+          "10": "Bloquez activement le contrôle, mais remarquez le saut cavalier.",
+          "12": "Développez d'abord les cavalier à e2 ; ne bloquez jamais la défense de votre propre dame.",
+          "14": "Remettez en question le fou et terminez la coordination avant d’en saisir davantage."
+        },
+        "16": {
+          "0": "Ouvrez le centre et invitez le défi scandinave.",
+          "2": "Capturez le pion et faites en sorte que la dame s'expose.",
+          "4": "Attaquer la dame en développant.",
+          "6": "Réclamez le centre et forcez les Noirs à justifier la marche dame.",
+          "8": "Développer le cavalier et augmenter la pression centrale.",
+          "10": "Remettez en question le fou et tentez Noir de le maintenir en vie avec la dame."
+        },
+        "19": {
+          "1": "Défiez immédiatement le centre.",
+          "3": "Reprenez avec la dame et acceptez la perte de tempo.",
+          "5": "Retirez-vous activement sans devenir une cible.",
+          "7": "Développer le cavalier vers le centre.",
+          "9": "Épinglez le cavalier mais rappelez-vous que le fou est la pièce vulnérable.",
+          "11": "Conserver le fou lui-même ; ne transformez pas la dame en pièce de sauvetage."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "1": "Black choisit le solide Caro-Kann.",
+          "3": "D5 défie immédiatement votre centre.",
+          "5": "Bf5 se développe en dehors de la chaîne avant e6.",
+          "7": "Be4 semble actif et central.",
+          "9": "Bg6 conserve le fou mais utilise un autre tempo.",
+          "11": "E6 semble naturel et oublie que le fou n'a toujours pas de refuge."
+        },
+        "3": {
+          "0": "Les blancs occupent le centre.",
+          "2": "D4 complète le duo central.",
+          "4": "E5 verrouille la structure et gagne de l'espace.",
+          "6": "G4 démarre la poursuite de flanc.",
+          "8": "F3 continue de faire reculer votre fou.",
+          "10": "H4 menace de supprimer la dernière case de fuite du fou."
+        },
+        "4": {
+          "1": "Noir choisit le Caro-Kann.",
+          "3": "D5 conteste votre centre.",
+          "5": "dxe4 accepte la première capture centrale.",
+          "7": "exf3 accepte le pion et prend encore plus de retard dans le développement.",
+          "9": "Bf5 développe le fou mais n'aide pas le roi.",
+          "11": "E6 solidifie le centre au prix de plus de temps.",
+          "13": "Nf6 se développe et semble que le danger soit passé.",
+          "15": "Be7 est un développement de routine qui laisse f7 fatalement exposé."
+        },
+        "7": {
+          "0": "Les blancs occupent le centre.",
+          "2": "D4 complète le large centre.",
+          "4": "Nc3 se défend avant de proposer le pion.",
+          "6": "F3 sacrifices pour un développement rapide.",
+          "8": "Nxf3 se développe avec le tempo.",
+          "10": "Bc4 pointe directement sur f7.",
+          "12": "O-O met le roi en sécurité.",
+          "14": "Ng5 ajoute un autre attaquant à f7."
+        },
+        "8": {
+          "1": "Les noirs choisissent la contre-attaque scandinave immédiate.",
+          "3": "Qxd5 reprend tôt et expose la dame.",
+          "5": "Qa5 recule tout en gardant une certaine activité.",
+          "7": "Nf6 développe et attaque le centre.",
+          "9": "Bf5 se développe en dehors de la chaîne pion.",
+          "11": "C6 stabilise le centre mais utilise un autre tempo.",
+          "13": "Nbd7 ressemble à un développement normal et complète le réseau étouffant."
+        },
+        "11": {
+          "0": "White ouvre le centre et attend votre défi.",
+          "2": "exd5 accepte le pion et expose votre dame.",
+          "4": "Nc3 attaque votre dame et se développe.",
+          "6": "D4 prend le centre.",
+          "8": "Bc4 se développe activement vers f7.",
+          "10": "Bd2 prépare tranquillement le piège dame.",
+          "12": "Qe2 se cache derrière le cavalier et crée le pin."
+        },
+        "12": {
+          "0": "Les blancs occupent le centre.",
+          "2": "exd5 accepte le pion.",
+          "4": "C4 essaie de retenir le matériel supplémentaire.",
+          "6": "dxe6 accepte le deuxième pion et ouvre votre fou.",
+          "8": "D4 prend le centre alors que le développement est en retard.",
+          "10": "Nc3 bloque le check mais épingle le défenseur de d4.",
+          "12": "Bd2 ressemble à un développement naturel et bloque la propre défense de la dame en d4."
+        },
+        "15": {
+          "1": "Black propose le pion scandinave.",
+          "3": "Nf6 se développe au lieu de reconquérir.",
+          "5": "E6 propose un deuxième pion.",
+          "7": "Bxe6 se développe avec une pression centrale active.",
+          "9": "Bb4+ perturbe votre coordination.",
+          "11": "Ne4 centralise et cible votre configuration défensive.",
+          "13": "O-O sécurise le roi et garde l'initiative."
+        },
+        "16": {
+          "1": "Les noirs frappent immédiatement le centre.",
+          "3": "Qxd5 récupère avant le développement.",
+          "5": "Qa5 recule mais reste exposé.",
+          "7": "Nf6 développe et attaque le centre.",
+          "9": "Bg4 épingle le cavalier et semble actif.",
+          "11": "Qh5 sauve l'épingle mais abandonne le fou et entre dans un piège dame découvert."
+        },
+        "19": {
+          "0": "Les blancs ouvrent le centre en premier.",
+          "2": "exd5 relève le défi scandinave.",
+          "4": "Nc3 attaque votre dame.",
+          "6": "D4 revendique le centre.",
+          "8": "Nf3 développe et défend le centre.",
+          "10": "H3 demande si votre fou est vraiment sûr."
+        }
+      }
+    },
+    "traps-defences-misc-e4": {
+      "title": "Pièges e4 décalés",
+      "intro": "Cinq pièges des défenses e4 décalées : le centre trop étendu d'Alekhine, le pin Pirc, le filet d'accouplement d'Owen, un échec intermédiaire de Nimzowitsch et le raid Modern f7.",
+      "steps": [
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les blancs veulent continuer à marcher avec d6. Pourquoi la chaîne avancée pion est-elle une illusion tactique ?",
+        "Les blancs ont poussé un pion trop loin. Printemps contre-attaque des Quatre pions.",
+        "Reprenons maintenant de mémoire le chemin sûr des Blancs : lorsque la masse pion cesse de bouger d'elle-même, développez Nf3 au lieu de pousser d6.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "White veut terminer le développement avec O-O. Quel détail tactique rend le roque négligent ici ?",
+        "Blanc roque dans la goupille. Lancez le piège central autrichien.",
+        "Défendez maintenant en tant que Blanc de mémoire : avant le roque, renforcez le centre avec Qe2 pour que l'épingle ne puisse pas gagner e4.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs peuvent attaquer votre dame avec Nf6. Pourquoi ce mouvement apparemment actif est-il fatal ?",
+        "Les noirs ont attaqué la dame trop tard. Finition étouffée de Spring Owen.",
+        "Maintenant, survivez en tant que Noir de mémoire : gardez le roi couvert avec e6 et contrez avec c5, pas la ligne f5 qui saisit le pion.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Les noirs peuvent capturer votre dame en d1. Pourquoi ne devriez-vous pas avoir peur ?",
+        "Les noirs ont saisi la dame. Ressortez le chèque intermédiaire Nimzowitsch.",
+        "Défendez maintenant comme Noir de mémoire : lorsque d5 attaque le cavalier, reculez vers b8 et développez-vous au lieu de vous appuyer sur une épingle.",
+        "Jouez les mouvements du poseur de pièges. Regardez comment des réponses d’apparence ordinaire créent une faiblesse tactique.",
+        "Black veut un développement silencieux avec Nd7. Pourquoi ce mouvement naturel pose-t-il des problèmes ?",
+        "Les noirs ont joué le passif Nd7. Lancez le piège F7 moderne.",
+        "Défendez maintenant en tant que Noir de mémoire : utilisez Nf6, pas Nd7, afin que la dame surveille e6 et f7."
+      ],
+      "why": {
+        "1": "Les blancs ont poussé le pions au lieu de développer. Après d6, Qh4+ force une faiblesse et Qe4+ attaque à la fois le roi et la tour acculé.",
+        "2": "Qh4+! démarre la séquence. Après g3, Qe4+ est la double attaque qui remporte la tour et expose toute la position trop étendue.",
+        "5": "L'épingle signifie que les Blancs ne peuvent pas recapturer avec le cavalier. Les noirs éliminent le défenseur avec Nxc3 puis prennent le fou exposé ou le pion central.",
+        "6": "Nxc3! supprime le défenseur. La dame des Blancs doit résoudre l'attaque, et Bxc4 récupère la pièce exposé avec un pion et une position supplémentaires propres.",
+        "9": "Les blancs ne sont pas obligés de sauvegarder la dame immédiatement. gxh7+ vient en premier ; après Nxh5 le fou atterrit sur g6 avec le mat.",
+        "10": "gxh7+! garde l'initiative. Nxh5 bloque la fuite du roi, et Bg6 est le mat au milieu du plateau.",
+        "13": "La capture ignore le contrôle. Bb5+ force c6, puis dxc6 déchire l'aile reine tandis que les Blancs émergent loin devant.",
+        "14": "Bb5+! modifie l'ordre de déplacement. Après c6, dxc6 écrase ; Les noirs n'ont jamais le temps de profiter de la dame capturé.",
+        "17": "Le roi des Noirs est toujours au centre et la dame ne garde plus e6. Bxf7+ suivi de Ng5+ transforme le mouvement de développement tranquille en une chasse au roi.",
+        "18": "Bxf7+! fait glisser le roi. Ng5+ le repousse, puis Ne6 remporte la dame car le d7 cavalier a bloqué sa défense."
+      },
+      "options": {
+        "1": [
+          "Le roi est toujours au centre et la dame peut atteindre h4 avec une double attaque",
+          "Le d6 pion est déjà un pion passé",
+          "Le cavalier des Noirs sur b4 n'a pas de retraite"
+        ],
+        "5": [
+          "Le c3 cavalier est épinglé, donc e4 n'est pas vraiment défendu",
+          "Le fou des Noirs sur e6 est déjà en jeu",
+          "Le roi des Blancs est plus sûr au centre"
+        ],
+        "9": [
+          "Le g-pion peut vérifier en premier, et la poursuite de la dame bloque la seule évasion du roi",
+          "Le cavalier sur g8 défendait la dame",
+          "La dame des Blancs est piégé en h5"
+        ],
+        "13": [
+          "Bb5+ est un échec intermédiaire qui laisse le matériel gagnant aux Blancs",
+          "La dame sur d1 est déjà piégé",
+          "Le fou des Noirs est défendu par le roi"
+        ],
+        "17": [
+          "Le cavalier bloque la défense de e6 de la dame au moment où f7 devient vulnérable",
+          "Le fou sur g7 est déjà piégé",
+          "Le fou de White n’a pas de cible utile"
+        ]
+      },
+      "notes": {
+        "0": {
+          "1": "Attaquez immédiatement le centre et provoquez la tempête pion.",
+          "3": "Retraite centralement ; chaque mouvement blanc pion crée une cible future.",
+          "5": "Chip au pion avancé avant que White ne consolide.",
+          "7": "Échangez-le et exposez le centre trop étendu.",
+          "9": "Attaquez d4 et demandez aux Blancs de continuer à pousser.",
+          "11": "Utilisez l'avant-poste b4 et ciblez c2.",
+          "13": "Développez activement le fou tandis que le pions semble impressionnant.",
+          "15": "Saper la chaîne finale pion avant qu’elle ne devienne réelle."
+        },
+        "3": {
+          "0": "Prenez le centre et acceptez le défi Alekhine.",
+          "2": "Poursuivez le cavalier, mais rappelez-vous que l'espace a besoin de développement derrière lui.",
+          "4": "Construisez le centre et préparez le jeu pièce normal.",
+          "6": "Ajoutez le quatrième pion seulement si vous pouvez le soutenir.",
+          "8": "Récupérer et maintenir l’équilibre matière.",
+          "10": "Poursuivez le cavalier et maintenez le centre ensemble.",
+          "12": "Poussez lorsque vous êtes forcé, mais arrêtez de compter le pions comme un développement.",
+          "14": "Développez-vous même sur une case peu pratique plutôt que de laisser la pièces endormi.",
+          "16": "Développez maintenant. Le roi doit venir en premier, pas une autre poussée du pion."
+        },
+        "4": {
+          "1": "Utilisez l'ordre de déplacement Pirc et invitez la tempête autrichienne pion.",
+          "3": "Développer le cavalier avant de commettre le roifou.",
+          "5": "Fianchetto et crée une pression diagonale longue.",
+          "7": "Complétez la maison en longue diagonale du fou.",
+          "9": "Roque avant de toucher le centre ; le timing est tout.",
+          "11": "Briser les pion avancés au lieu de reculer passivement.",
+          "13": "Centralisez les cavalier et forcez les Blancs à calculer la broche.",
+          "15": "Développer le fou et attaquer le centre trop étendu."
+        },
+        "7": {
+          "0": "Prenez le centre et invitez la bataille autrichienne.",
+          "2": "Complétez le large centre avant d’attaquer.",
+          "4": "Développer le cavalier et soutenir e4.",
+          "6": "Choisissez délibérément la tempête autrichienne pion.",
+          "8": "Préparez e5 pendant le développement.",
+          "10": "Avancez et testez si les Noirs ont vraiment un contre-jeu.",
+          "12": "Récupérez et acceptez les lignes ouvertes.",
+          "14": "Pointez le fou en f7, mais comptez les défenseurs de e4.",
+          "16": "Protéger correctement e4 avant le roque ; les mouvements automatiques perdent."
+        },
+        "8": {
+          "0": "Prenez le centre et laissez Black montrer la configuration risquée d'Owen.",
+          "2": "Complétez le duo central et invitez la fente f-pion.",
+          "4": "Développez le fou là où il regarde le côté roi.",
+          "6": "Capturez et ouvrez les lignes vers les roi sans château.",
+          "8": "Faites échec et forcez l'abri pion vers l'avant.",
+          "10": "Maintenir l'avalanche pion en mouvement ; la dame appâte le cavalier."
+        },
+        "11": {
+          "1": "Choisissez la structure Owen uniquement avec retenue.",
+          "3": "Fianchetto et fait pression sur le centre.",
+          "5": "Sécurisez d’abord le centre ; ne vous déchaînez pas avec f5.",
+          "7": "Défiez le pion central avant que l’attaque des Blancs ne se développe."
+        },
+        "12": {
+          "0": "Rencontrez le Nimzowitsch avec une commande centrale simple.",
+          "2": "Développez le cavalier et évitez d’ouvrir des lignes inutiles.",
+          "4": "Prenez le centre large et demandez à Noir de justifier l'épingle.",
+          "6": "Gagnez de l'espace et forcez le cavalier à se déclarer.",
+          "8": "Acceptez le sacrifice dame qui n'est pas du tout un sacrifice."
+        },
+        "15": {
+          "1": "Choisissez le Nimzowitsch et gardez votre développement flexible.",
+          "3": "Soutenez le centre et préparez une structure solide.",
+          "5": "Épinglez le cavalier seulement après avoir vérifié les cases de retraite.",
+          "7": "Retrait des attaqués cavalier ; le matériel et la coordination comptent plus que la fierté.",
+          "9": "Développez les autres cavalier et complétez la configuration sécurisée."
+        },
+        "16": {
+          "0": "Prenez le centre contre le Moderne et développez-vous naturellement.",
+          "2": "Complétez le large centre avant de choisir une cible.",
+          "4": "Pointez immédiatement le fou sur f7.",
+          "6": "Développez le cavalier pour qu’il puisse se lancer dans l’attaque."
+        },
+        "19": {
+          "1": "Choisissez le Moderne mais gardez les défenseurs du roi connectés.",
+          "3": "Fianchetto et fait pression sur le centre.",
+          "5": "Soutenez le centre sans devenir passif.",
+          "7": "Développer activement le cavalier ; ne bloquez jamais la ligne de la dame vers e6."
+        }
+      },
+      "theirNotes": {
+        "0": {
+          "0": "Les blancs occupent le centre.",
+          "2": "E5 poursuit votre cavalier immédiatement.",
+          "4": "D4 construit la première masse large pion.",
+          "6": "F4 est l'ambition des Quatre pions : l'espace d'abord, la sécurité ensuite.",
+          "8": "fxe5 restaure le matériau mais laisse le centre lâche.",
+          "10": "C4 poursuit à nouveau le cavalier et s'étend davantage.",
+          "12": "D5 continue de pousser sans terminer le développement.",
+          "14": "Na3 se développe maladroitement car les cases naturelles sont occupées.",
+          "16": "D6 est la poussée gourmande et fatale dans la ligne de votre dame."
+        },
+        "3": {
+          "1": "Les noirs attaquent votre centre avec l'Alekhine.",
+          "3": "Nd5 recule mais reste central.",
+          "5": "D6 attaque votre pion avancé.",
+          "7": "dxe5 échange et desserre votre structure.",
+          "9": "C5 attaque la base de votre centre.",
+          "11": "Nb4 utilise l'avant-poste contre c2.",
+          "13": "Bf5 se développe activement.",
+          "15": "E6 sape votre chaîne finale pion."
+        },
+        "4": {
+          "0": "Les blancs occupent le centre.",
+          "2": "D4 complète le large centre.",
+          "4": "Nc3 défend et développe.",
+          "6": "F4 annonce l'attaque autrichienne.",
+          "8": "Nf3 prépare e5 et développement rapide.",
+          "10": "E5 attaque votre cavalier et s'empare de l'espace.",
+          "12": "fxe5 reprend mais ouvre la diagonale vers le roi.",
+          "14": "Bc4 pointe sur f7 tout en laissant le cavalier sur c3 épinglé.",
+          "16": "O-O semble automatique et laisse e4 sous-défensé."
+        },
+        "7": {
+          "1": "Noir choisit le Pirc flexible.",
+          "3": "Nf6 développe et attaque votre centre.",
+          "5": "G6 prépare le fianchetto.",
+          "7": "Bg7 fait pression sur le centre de loin.",
+          "9": "O-O sécurise le roi avant le contre-jeu.",
+          "11": "dxe5 défie votre pion avancé.",
+          "13": "Nd5 centralise les cavalier.",
+          "15": "Be6 développe et attaque votre configuration centrale."
+        },
+        "8": {
+          "1": "Les noirs choisissent la défense d'Owen et les fianchettos en même temps.",
+          "3": "Bb7 fait pression sur votre centre depuis la longue diagonale.",
+          "5": "F5 est la contre-attaque ambitieuse qui expose le roi.",
+          "7": "Bxg2 saisit un pion mais néglige complètement le roi.",
+          "9": "G6 bloque le contrôle mais affaiblit chaque case sombre.",
+          "11": "Nf6 attaque votre dame et entre directement dans le mat."
+        },
+        "11": {
+          "0": "Les blancs occupent le centre.",
+          "2": "D4 complète le large centre.",
+          "4": "Bd3 regarde votre côté roi.",
+          "6": "Nf3 développe et soutient le centre."
+        },
+        "12": {
+          "1": "Les noirs choisissent la défense flexible Nimzowitsch.",
+          "3": "D6 soutient le centre sans s'engager pleinement.",
+          "5": "Bg4 épingle votre cavalier et ressemble à une pression active.",
+          "7": "Ne5 attaque votre cavalier et semble augmenter le pin.",
+          "9": "Bxd1 prend la dame, manquant que votre coup de contrôle vienne en premier."
+        },
+        "15": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "Nf3 développe et attaque les places centrales.",
+          "4": "D4 construit le centre large.",
+          "6": "D5 attaque votre cavalier et demande la tour.",
+          "8": "Be2 se développe sereinement."
+        },
+        "16": {
+          "1": "Noir choisit le Moderne et retarde l'occupation centrale.",
+          "3": "Bg7 complète le fianchetto.",
+          "5": "D6 soutient le centre mais reste passif.",
+          "7": "Nd7 bloque la défense de la dame de e6 et laisse f7 fragile."
+        },
+        "19": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "D4 complète le large centre.",
+          "4": "Bc4 pointe sur f7.",
+          "6": "Nf3 prépare le saut offensif."
+        }
+      }
     }
   },
   "bots": {
