@@ -45,11 +45,14 @@ export const LONDON: Lesson[] = [
       {
         kind: 'quiz',
         fen: SETUP,
-        text: l('Black offers a bishop trade with …Bd6. What does the London player do?', 'Las negras ofrecen cambiar alfiles con …Ad6. ¿Qué hace el jugador del London?'),
+        text: l(
+          'Black offers a bishop trade with …Bd6, and the London player answers Bg3 — slide back one square. Why there?',
+          'Las negras ofrecen cambiar alfiles con …Ad6 y el jugador del London responde Ag3, retrocediendo una casilla. ¿Por qué ahí?',
+        ),
         options: [
-          l('Bxd6 — take first', 'Axd6 — cambiar primero'),
-          l('Bg3 — slide back one square', 'Ag3 — retroceder una casilla'),
-          l('Be5 — stand up to the bishop', 'Ae5 — plantar cara al alfil'),
+          l('Bg3 attacks Black’s queen', 'Ag3 ataca a la dama negra'),
+          l('If Black takes, hxg3 opens the h-file and the pawns stay healthy', 'Si las negras cambian, hxg3 abre la columna h y los peones siguen sanos'),
+          l('It prepares to castle queenside', 'Prepara el enroque largo'),
         ],
         answer: 1,
         why: l(
@@ -111,13 +114,13 @@ export const LONDON: Lesson[] = [
         text: l('Black attacks b2. What is the clean answer?', 'Las negras atacan b2. ¿Cuál es la respuesta limpia?'),
         options: [
           l('Qb3 — offer the queen trade', 'Db3 — ofrecer el cambio de damas'),
-          l('b3 — just protect the pawn', 'b3 — proteger el peón y ya'),
+          l('Qd2 — guard d4 instead', 'Dd2 — defender d4 en su lugar'),
           l('Nf3 — ignore it and keep developing', 'Cf3 — ignorarlo y seguir desarrollando'),
         ],
         answer: 0,
         why: l(
-          'Qb3! It covers b2 and asks the queen a question at once. If Black trades, axb3 hands your rook the half-open a-file. b3 would loosen c3 and the long diagonal for good — and simply developing with Nf3 just drops the b2 pawn.',
-          '¡Db3! Cubre b2 y le hace una pregunta a la dama de inmediato. Si las negras cambian, axb3 regala a tu torre la columna a semiabierta. b3 debilitaría c3 y la gran diagonal para siempre, y desarrollar sin más con Cf3 simplemente regala el peón de b2.',
+          'Qb3! It covers b2 and asks the queen a question at once. If Black trades, axb3 hands your rook the half-open a-file. Qd2 guards d4 but leaves b2 hanging, and simply developing with Nf3 drops the b2 pawn too.',
+          '¡Db3! Cubre b2 y le hace una pregunta a la dama de inmediato. Si las negras cambian, axb3 regala a tu torre la columna a semiabierta. Dd2 defiende d4 pero deja b2 colgando, y desarrollar sin más con Cf3 también regala el peón de b2.',
         ),
         arrows: arrows('key', 'd1b3'),
       },

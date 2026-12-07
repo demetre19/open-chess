@@ -6,7 +6,7 @@
       "steps": [
         "d4, puis le fou en f4 tout de suite. L’ordre est essentiel : le fou sort AVANT que e3 ne lui ferme la porte. Joue e3 d’abord et ce fou reste enterré derrière ses propres pions toute la partie.",
         "La structure terminée. Les pions c3, d4 et e3 forment une pyramide que rien ne peut briser. Cavaliers en f3 et d2, fous en g3 et d3 visant le roi noir. Tu obtiens ceci contre presque toutes les défenses : tu apprends des plans, pas des lignes.",
-        "Les Noirs proposent l’échange des fous avec …Fd6. Que fait le joueur du Londres ?",
+        "Les Noirs proposent l’échange des fous avec …Fd6, et le joueur du Londres répond Fg3 — reculer d’une case. Pourquoi là ?",
         "Tout le plan noir contre le Londres tient en un coup : …e5. Dès que ce pion arrive en sécurité, les Noirs égalisent. e5 est donc la case à un million : qui la tient, tient le milieu de partie.",
         "La dame noire soutient maintenant …e5. Occupe la case à un million en premier.",
         "Qu’est-ce qui rend le Londres si populaire, du débutant au grand maître ?",
@@ -17,13 +17,13 @@
         "2": "Fg3 ! Si les Noirs prennent, hxg3 ouvre la colonne h pour ta tour et tes pions restent sains. Prendre toi-même en d6 amène seulement la dame noire au centre — exactement là où elle aide à pousser …e5.",
         "4": "Le cavalier occupe e5 avant le pion. d4 et le fou en g3 le défendent, et f4 en fait ensuite un roc : les Noirs ne peuvent plus jouer …e5 sans perdre du matériel.",
         "5": "Tu construis la même pyramide et les mêmes fous contre presque toutes les défenses, donc tu joues des milieux de partie que tu comprends déjà. Le prix : il ne lutte pas pour un avantage d’ouverture — tu dois créer le jeu toi-même, sinon il devient vraiment ennuyeux.",
-        "7": "Db3 ! Elle couvre b2 et pose tout de suite une question à la dame. Si les Noirs échangent, axb3 offre à ta tour la colonne a semi-ouverte. b3 affaiblirait c3 et la grande diagonale pour toujours — et développer simplement avec Cf3 perd tout bonnement le pion b2."
+        "7": "Db3 ! Elle couvre b2 et pose tout de suite une question à la dame. Si les Noirs échangent, axb3 offre à ta tour la colonne a semi-ouverte. Dd2 défend d4 mais laisse b2 en prise, et développer simplement avec Cf3 perd aussi le pion b2."
       },
       "options": {
         "2": [
-          "Fxd6 — prendre le premier",
-          "Fg3 — reculer d’une case",
-          "Fe5 — tenir tête au fou"
+          "Fg3 attaque la dame noire",
+          "Si les Noirs prennent, hxg3 ouvre la colonne h et les pions restent sains",
+          "Il prépare le grand roque"
         ],
         "5": [
           "Il gagne du matériel par force dans l’ouverture",
@@ -32,7 +32,7 @@
         ],
         "7": [
           "Db3 — proposer l’échange des dames",
-          "b3 — simplement protéger le pion",
+          "Dd2 — défendre plutôt d4",
           "Cf3 — l’ignorer et continuer à développer"
         ]
       }

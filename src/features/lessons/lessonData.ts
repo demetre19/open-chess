@@ -1,4 +1,5 @@
 import { SYSTEM_LESSONS } from './systems'
+import { TRACK_LESSONS } from './tracks'
 
 export type L10n = { es: string; en: string }
 
@@ -66,7 +67,7 @@ export type LessonStep =
 
 export interface Lesson {
   id: string
-  category: 'basics' | 'checkmates' | 'tactics' | 'endgames' | 'systems'
+  category: 'basics' | 'checkmates' | 'tactics' | 'strategy' | 'endgames' | 'systems'
   title: L10n
   intro: L10n
   steps: LessonStep[]
@@ -621,7 +622,7 @@ id: 'kr-vs-k',
   },
 ]
 
-export const LESSONS: Lesson[] = [...CORE_LESSONS, ...SYSTEM_LESSONS]
+export const LESSONS: Lesson[] = [...CORE_LESSONS, ...TRACK_LESSONS, ...SYSTEM_LESSONS]
 
 /** the flat categories listed lesson by lesson; systems get their own section, a path of levels per system */
-export const CATEGORIES: Lesson['category'][] = ['basics', 'checkmates', 'tactics', 'endgames']
+export const CATEGORIES: Lesson['category'][] = ['basics', 'checkmates', 'tactics', 'strategy', 'endgames']
