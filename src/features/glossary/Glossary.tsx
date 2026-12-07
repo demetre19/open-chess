@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { MagnifyingGlass } from '@phosphor-icons/react'
@@ -10,6 +10,7 @@ import { after } from '../lessons/systems/build'
 import { TERMS, type Term } from './terms'
 import { TERM_BY_ID, termText } from './lookup'
 import { GlossaryText } from './GlossaryText'
+import { Zoomable } from '../../ui/Zoomable'
 
 const TOPICS: Term['topic'][] = ['system', 'opening', 'strategy', 'tactics', 'endgame', 'notation', 'general']
 
@@ -78,8 +79,9 @@ export default function Glossary() {
             const firstOfLetter = i === 0 || entries[i - 1].tx.term[0]?.toLocaleUpperCase(lang) !== letter
             const level1 = term.system ? LESSONS.find((l) => l.system === term.system && l.level === 1) : undefined
             const fen = term.setup ? after(term.setup) : term.fen
-            // a system is seen from its player's side; an example position from the side to move
-            const orientation = level1?.side ?? (fen?.split(' ')[1] === 'b' ? 'b' : 'w')
+            // a system is seen from its player's side, any other opening from White's (as books show
+            // it); an example position from the side to move
+            const orientation = level1?.side ?? (term.setup ? 'w' : fen?.split(' ')[1] === 'b' ? 'b' : 'w')
             return (
               <div key={term.id} className="scroll-mt-16">
                 {firstOfLetter && (
@@ -137,9 +139,9 @@ export default function Glossary() {
                     )}
                   </div>
                   {fen && (
-                    <div className="board-thumb pointer-events-none w-24 shrink-0 self-start sm:w-36">
-                      <Board fen={fen} orientation={orientation} />
-                    </div>
+                    <Zoomable className="w-24 shrink-0 self-start sm:w-36" label={tx.term} large={<Board fen={fen} orientation={orientation} />}>
+                      <LazyThumb fen={fen} orientation={orientation} />
+                    </Zoomable>
                   )}
                 </Panel>
               </div>
@@ -147,6 +149,24 @@ export default function Glossary() {
           })}
         </div>
       </div>
+    </div>
+  )
+}
+
+/** A board thumbnail that mounts once it scrolls near: the glossary holds hundreds of them. */
+function LazyThumb({ fen, orientation }: { fen: string; orientation: 'w' | 'b' }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const [near, setNear] = useState(false)
+  useEffect(() => {
+    const el = ref.current
+    if (!el || near) return
+    const io = new IntersectionObserver((es) => es.some((e) => e.isIntersecting) && setNear(true), { rootMargin: '600px 0px' })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [near])
+  return (
+    <div ref={ref} className="board-thumb pointer-events-none aspect-square">
+      {near && <Board fen={fen} orientation={orientation} />}
     </div>
   )
 }
