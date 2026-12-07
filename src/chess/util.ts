@@ -44,6 +44,16 @@ export function parseUci(uci: string): { from: Square; to: Square; promotion?: s
 
 export const isUciMove = (uci: string) => UCI_MOVE.test(uci)
 
+/**
+ * The lichess opening explorer writes castling king-takes-rook style (e1h1) instead of the
+ * standard two-square king move (e1g1) chess.js expects — uncorrected, the drill opponent can
+ * never castle and the walk silently ends where castling was the right reply. In standard chess
+ * no legal non-castling move ever matches these four patterns, so the remap is total.
+ */
+export function normalizeExplorerUci(uci: string): string {
+  return { e1h1: 'e1g1', e1a1: 'e1c1', e8h8: 'e8g8', e8a8: 'e8c8' }[uci] ?? uci
+}
+
 /** The side to move in a FEN. */
 export function fenTurn(fen: string): Side {
   return fen.split(' ')[1] === 'b' ? 'b' : 'w'
