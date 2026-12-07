@@ -3,6 +3,8 @@ import type { TFunction } from 'i18next'
 import { db, kvGet, kvSet, put, type PuzzleAttemptRow } from '../../db/db'
 import { playUci, uid } from '../../chess/util'
 import { DEFAULT_GLICKO, updateGlicko, type Glicko } from './glicko'
+import { themeProgress } from './curriculum'
+import { unlock } from '../achievements/achievements'
 
 export interface Puzzle {
   id: string
@@ -232,6 +234,11 @@ export async function recordAttempt(p: Puzzle, solved: boolean, mode: PuzzleAtte
       date: Date.now(),
       ratingAfter,
     })
+    // mastery levels are counted across all attempts of the theme — the crossing is a moment
+    if (solved && theme) {
+      const count = await db.puzzleAttempts.filter((a) => !a.deleted && a.solved && a.theme === theme).count()
+      if (themeProgress(count).level >= 3) void unlock('puzzle-level-3')
+    }
     return ratingAfter
   })
 }

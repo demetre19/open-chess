@@ -211,7 +211,9 @@
       "voiceHint": "设备以应用语言朗读——无需下载音频。"
     },
     "sparring": "练习我的开局",
-    "sparringHint": "机器人会把对局引向你的开局库变化——在实战中演练。"
+    "sparringHint": "机器人会把对局引向你的开局库变化——在实战中演练。",
+    "hintsUsed": "提示: {{count}}",
+    "undosUsed": "悔棋: {{count}}"
   },
   "bots": {
     "group": {
@@ -1308,6 +1310,48 @@
       "games10": "下完 10 盘对机器人的棋",
       "streak3": "连续 3 天",
       "streak7": "连续 7 天"
+    }
+  },
+  "achievements": {
+    "label": "成就",
+    "flawless-game": "无提示无悔棋获胜",
+    "no-hint-win": "无提示获胜",
+    "no-undo-win": "无悔棋获胜",
+    "first-3star-lesson": "完美课程——三星",
+    "first-mistake-mastered": "首个错误被攻克",
+    "first-endgame-convert": "首个残局转化",
+    "title": "成就",
+    "first-win": "首胜",
+    "pawn-promotion": "兵升变",
+    "first-review": "首次复盘",
+    "lessons-5": "完成五节课",
+    "perfect-walk": "完美开局训练",
+    "endgame-combo-5": "残局五连击",
+    "puzzle-level-3": "战术主题3级",
+    "mistakes-5-mastered": "攻克五个错误",
+    "level-5": "达到5级",
+    "how": {
+      "first-win": "战胜任意机器人",
+      "flawless-game": "不用提示和悔棋赢下一局",
+      "no-hint-win": "不用提示赢下一局",
+      "no-undo-win": "不用悔棋赢下一局",
+      "pawn-promotion": "在对机器人的对局中升变一个兵",
+      "first-review": "完成一局并查看复盘",
+      "first-3star-lesson": "无错误无提示完成任意课程",
+      "lessons-5": "完成五节课",
+      "perfect-walk": "开局训练中无一失误完成一轮",
+      "first-endgame-convert": "转化任意残局一次",
+      "endgame-combo-5": "一次训练中连续转化五个残局",
+      "puzzle-level-3": "任意战术主题达到3级",
+      "first-mistake-mastered": "在错题训练中彻底纠正一个错误",
+      "mistakes-5-mastered": "攻克五个你的错误",
+      "level-5": "获得足够经验达到5级"
+    },
+    "stats": {
+      "games": "对局数",
+      "lessons": "已完成课程",
+      "level": "等级",
+      "streak": "连续天数"
     }
   }
 }

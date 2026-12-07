@@ -211,7 +211,9 @@
       "voiceHint": "Cihaz, uygulamanın dilinde seslendirir — ses indirme yok."
     },
     "sparring": "Açılışlarımı çalış",
-    "sparringHint": "Bot oyunu repertuarının varyantlarına yönlendirir — onları gerçek oyunda çalış."
+    "sparringHint": "Bot oyunu repertuarının varyantlarına yönlendirir — onları gerçek oyunda çalış.",
+    "hintsUsed": "İpuçları: {{count}}",
+    "undosUsed": "Geri almalar: {{count}}"
   },
   "bots": {
     "group": {
@@ -1308,6 +1310,48 @@
       "games10": "Botlara karşı 10 oyun bitirildi",
       "streak3": "Art arda 3 gün",
       "streak7": "Art arda 7 gün"
+    }
+  },
+  "achievements": {
+    "label": "Başarı",
+    "flawless-game": "İpucu ve geri alma olmadan galibiyet",
+    "no-hint-win": "İpucu olmadan galibiyet",
+    "no-undo-win": "Geri alma olmadan galibiyet",
+    "first-3star-lesson": "Mükemmel ders — üç yıldız",
+    "first-mistake-mastered": "İlk hata ustalaşıldı",
+    "first-endgame-convert": "İlk oyun sonu kazanıldı",
+    "title": "Başarılar",
+    "first-win": "İlk galibiyet",
+    "pawn-promotion": "Piyon terfisi",
+    "first-review": "İlk oyun analizi",
+    "lessons-5": "Beş ders tamamlandı",
+    "perfect-walk": "Kusursuz açılış seansı",
+    "endgame-combo-5": "Oyun sonu kombo ×5",
+    "puzzle-level-3": "Taktik teması seviye 3",
+    "mistakes-5-mastered": "Beş hata ustalaşıldı",
+    "level-5": "Seviye 5’e ulaşıldı",
+    "how": {
+      "first-win": "Herhangi bir bota karşı oyun kazan",
+      "flawless-game": "İpucu ve geri alma kullanmadan oyun kazan",
+      "no-hint-win": "İpucu kullanmadan oyun kazan",
+      "no-undo-win": "Geri alma yapmadan oyun kazan",
+      "pawn-promotion": "Bota karşı bir oyunda piyonu terfi ettir",
+      "first-review": "Bir oyunu bitir ve analizini aç",
+      "first-3star-lesson": "Herhangi bir dersi hatasız ve ipucuz bitir",
+      "lessons-5": "Beş dersi tamamla",
+      "perfect-walk": "Açılış seansını tek hata yapmadan bitir",
+      "first-endgame-convert": "Herhangi bir oyun sonunu bir kez kazan",
+      "endgame-combo-5": "Bir seansta üst üste beş oyun sonu kazan",
+      "puzzle-level-3": "Herhangi bir taktik temasında seviye 3’e ulaş",
+      "first-mistake-mastered": "Hata antrenmanında bir hatanı kalıcı olarak düzelt",
+      "mistakes-5-mastered": "Beş hatanı ustalaş",
+      "level-5": "Seviye 5’e ulaşacak kadar XP kazan"
+    },
+    "stats": {
+      "games": "Oynanan oyunlar",
+      "lessons": "Biten dersler",
+      "level": "Seviye",
+      "streak": "Günlük seri"
     }
   }
 }

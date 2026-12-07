@@ -202,6 +202,12 @@ export default function Profile() {
           title={t('goals.title')}
           sub={streak === undefined ? undefined : t('goals.streak', { count: streak })}
         />
+        <LinkRow
+          to="/achievements"
+          size="compact"
+          icon={<Trophy size={20} weight="fill" className="shrink-0 text-warn" aria-hidden />}
+          title={t('achievements.title')}
+        />
 
         <Panel className="p-4">
           <h2 className="mb-3 font-extrabold">{t('profile.puzzleRatingHistory')}</h2>

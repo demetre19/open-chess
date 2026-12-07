@@ -6,6 +6,7 @@ import { Logo } from './Logo'
 import { AppIcon } from './AppIcon'
 import { BoardScreenSkeleton, HubSkeleton, useDismiss } from './kit'
 import { ErrorBoundary } from './ErrorBoundary'
+import { AchievementHost } from '../features/achievements/AchievementHost'
 import { useRouteChange } from './useRouteChange'
 import { NAV_ROUTES, navItemFor, skeletonFor, type NavItem } from './routes'
 
@@ -58,6 +59,7 @@ export function Layout() {
 
   return (
     <div className="flex h-full pt-[var(--inset-top)]">
+      <AchievementHost />
       <a
         href="#main"
         onClick={skipToMain}

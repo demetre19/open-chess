@@ -19,6 +19,7 @@ const CloneManager = lazy(() => import('../features/clone/CloneManager'))
 const PuzzleRated = lazy(() => import('../features/puzzles/PuzzleRated'))
 const PuzzleRush = lazy(() => import('../features/puzzles/PuzzleRush'))
 const PuzzleMistakes = lazy(() => import('../features/puzzles/PuzzleMistakes'))
+const AchievementsPage = lazy(() => import('../features/achievements/AchievementsPage'))
 const Openings = lazy(() => import('../features/openings/Openings'))
 const DrillTrainer = lazy(() => import('../features/openings/DrillTrainer'))
 const Endgames = lazy(() => import('../features/endgames/Endgames'))
@@ -78,6 +79,7 @@ export const APP_ROUTES: AppRoute[] = [
   { path: 'games', element: page(Games), title: 'nav.games', skeleton: 'hub', nav: { label: 'nav.games', icon: 'games', rail: 'top', mobile: 'more' } },
   { path: 'import', element: page(Import), title: 'nav.import', skeleton: 'hub', nav: { label: 'nav.import', icon: 'import', rail: 'top', mobile: 'more' } },
   { path: 'profile', element: page(Profile), title: 'nav.profile', skeleton: 'hub', nav: { label: 'nav.profile', icon: 'profile', rail: 'bottom', mobile: 'more' } },
+  { path: 'achievements', element: page(AchievementsPage), title: 'achievements.title', skeleton: 'hub' },
   { path: 'settings', element: page(SettingsPage), title: 'nav.settings', skeleton: 'hub', nav: { label: 'nav.settings', icon: 'settings', rail: 'bottom', mobile: 'more' } },
 
   // league rivals are bots whose id starts with "league-" (rivalId in league.ts): their games belong to the League

@@ -42,12 +42,16 @@ import { spokenSan } from '../../board/speech'
 import { EngineLines } from './EngineLines'
 import { MoveNav, NavButton } from '../analysis/MoveNav'
 import { variantReplayUrl } from '../variants/links'
+import { unlock } from '../achievements/achievements'
 
 type Mode = 'summary' | 'moves'
 /** analysis progress; `eta` is the estimated time left in ms, once there is a pace to go by */
 type Progress = { done: number; total: number; eta: number | null }
 
 export default function Review() {
+  useEffect(() => {
+    void unlock('first-review')
+  }, [])
   const { id = '' } = useParams()
   const { t, i18n } = useTranslation()
   const nav = useNavigate()

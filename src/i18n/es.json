@@ -211,7 +211,9 @@
       "voiceHint": "El dispositivo los pronuncia en el idioma de la app — sin descargas de audio."
     },
     "sparring": "Practica mis aperturas",
-    "sparringHint": "El bot dirige la partida hacia las líneas de tu repertorio — ensáyalas en juego real."
+    "sparringHint": "El bot dirige la partida hacia las líneas de tu repertorio — ensáyalas en juego real.",
+    "hintsUsed": "Pistas: {{count}}",
+    "undosUsed": "Deshacer: {{count}}"
   },
   "bots": {
     "group": {
@@ -1308,6 +1310,48 @@
       "games10": "10 partidas contra bots terminadas",
       "streak3": "3 días seguidos",
       "streak7": "7 días seguidos"
+    }
+  },
+  "achievements": {
+    "label": "Logro",
+    "flawless-game": "Ganaste sin pistas ni deshacer",
+    "no-hint-win": "Ganaste sin pistas",
+    "no-undo-win": "Ganaste sin deshacer",
+    "first-3star-lesson": "Lección perfecta — tres estrellas",
+    "first-mistake-mastered": "Primer error dominado",
+    "first-endgame-convert": "Primer final convertido",
+    "title": "Logros",
+    "first-win": "Primera victoria",
+    "pawn-promotion": "Peón coronado",
+    "first-review": "Primera partida analizada",
+    "lessons-5": "Cinco lecciones completadas",
+    "perfect-walk": "Sesión de apertura perfecta",
+    "endgame-combo-5": "Combo de finales ×5",
+    "puzzle-level-3": "Tema de táctica nivel 3",
+    "mistakes-5-mastered": "Cinco errores dominados",
+    "level-5": "Nivel 5 alcanzado",
+    "how": {
+      "first-win": "Gana una partida contra cualquier bot",
+      "flawless-game": "Gana una partida casual sin gastar pistas ni deshacer",
+      "no-hint-win": "Gana una partida casual sin gastar pistas",
+      "no-undo-win": "Gana una partida casual sin deshacer",
+      "pawn-promotion": "Corona un peón en una partida contra un bot",
+      "first-review": "Termina una partida y abre su análisis",
+      "first-3star-lesson": "Termina cualquier lección sin errores ni pistas",
+      "lessons-5": "Completa cinco lecciones",
+      "perfect-walk": "Termina una sesión de aperturas sin un solo fallo",
+      "first-endgame-convert": "Convierte cualquier final una vez",
+      "endgame-combo-5": "Convierte cinco finales seguidos en una sesión",
+      "puzzle-level-3": "Alcanza el nivel 3 en cualquier tema de táctica",
+      "first-mistake-mastered": "Corrige para siempre uno de tus errores en el entrenamiento de errores",
+      "mistakes-5-mastered": "Domina cinco de tus errores",
+      "level-5": "Gana suficiente XP para llegar al nivel 5"
+    },
+    "stats": {
+      "games": "Partidas jugadas",
+      "lessons": "Lecciones hechas",
+      "level": "Nivel",
+      "streak": "Racha de días"
     }
   }
 }
