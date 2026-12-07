@@ -14,12 +14,136 @@ export const NIMZO_INFO: SystemInfo = {
   tagline: { en: "Pin, provoke doubled pawns, then blockade and attack them", es: "Clava, provoca peones doblados, bloquea y atácalos" },
 }
 
+const START = after('')
+const NIMZO_MAIN = 'd4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 Nf3 c5 O-O dxc4 Bxc4 Nbd7'
+const NIMZO_QC2 = 'd4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6'
+const NIMZO_A3 = 'd4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 O-O f3 Ne8 e4 b6 Bd3 Ba6'
+const NIMZO_F3 = 'd4 Nf6 c4 e6 Nc3 Bb4 f3 d5 a3 Bxc3+ bxc3 c5'
+const NIMZO_NF3 = 'd4 Nf6 c4 e6 Nc3 Bb4 Nf3 c5 e3 Nc6 Bd3 Bxc3+ bxc3 d6'
+const NIMZO_QI = 'd4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O'
+const NIMZO_GOLDEN = 'd4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6 Be2 Nbd7 O-O'
+const NIMZO_PIN = 'd4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 Bg5 h6 Bh4 g5 Bg3'
+
+const NIMZO_CORE_NOTES = {
+  1: l('Develop the knight and control e4 before committing a central pawn.', 'Desarrolla el caballo y controla e4 antes de comprometer un peón central.'),
+  3: l('e6 opens the king’s bishop while keeping …d5 and queenside play flexible.', 'e6 abre el alfil de rey y mantiene flexibles …d5 y el juego en el flanco de dama.'),
+  5: l('Pin the knight that supports e4. The pin is the Nimzo’s central weapon.', 'Clava el caballo que apoya e4. La clavada es el arma central de la Nimzo.'),
+}
+const NIMZO_MAIN_NOTES = {
+  ...NIMZO_CORE_NOTES,
+  7: l('Castle first: the centre may open once the pin starts working.', 'Enroca primero: el centro puede abrirse cuando la clavada empiece a funcionar.'),
+  9: l('Challenge c4 with …d5; piece pressure alone is not enough.', 'Desafía c4 con …d5; la presión de piezas por sí sola no basta.'),
+  11: l('Attack d4 before White’s centre becomes comfortable.', 'Ataca d4 antes de que el centro blanco se sienta cómodo.'),
+  13: l('Exchange when asked; White must spend a tempo recapturing with the bishop.', 'Cambia cuando te lo piden; las blancas gastan un tiempo recapturando con el alfil.'),
+  15: l('Develop toward e5 and c5 without blocking the bishop’s diagonal.', 'Desarrolla hacia e5 y c5 sin bloquear la diagonal del alfil.'),
+}
+const NIMZO_QC2_NOTES = {
+  ...NIMZO_CORE_NOTES,
+  7: l('Meet Qc2 with …b6: the bishop will pressure e4 from b7.', 'Responde a Dc2 con …b6: el alfil presionará e4 desde b7.'),
+  9: l('The long diagonal becomes your central weapon once the bishop reaches b7.', 'La gran diagonal se convierte en tu arma central cuando el alfil llega a b7.'),
+  11: l('Trade when a3 asks; the queen recapture costs White coordination even without doubled pawns.', 'Cambia cuando a3 lo pide; la recaptura de dama cuesta coordinación aunque no haya peones doblados.'),
+  13: l('Castle before committing the centre; your pieces already point at e4.', 'Enroca antes de comprometer el centro; tus piezas ya apuntan a e4.'),
+  15: l('Keep the centre restrained with …d6 and prepare …Nbd7 followed by …Ne4.', 'Mantén el centro restringido con …d6 y prepara …Cbd7 seguido de …Ce4.'),
+}
+const NIMZO_A3_NOTES = {
+  ...NIMZO_CORE_NOTES,
+  7: l('Take when a3 asks: White gains the bishop pair but inherits doubled c-pawns.', 'Toma cuando a3 lo pregunta: las blancas ganan la pareja de alfiles pero heredan peones c doblados.'),
+  9: l('Castle before opening lines; the structural battle will not run away.', 'Enroca antes de abrir líneas; la batalla estructural no desaparecerá.'),
+  11: l('Step out of bishop pins and keep the knight aimed at the damaged queenside.', 'Sal de las clavadas del alfil y mantén el caballo apuntando al flanco de dama dañado.'),
+  13: l('Fianchetto toward a6, the shortest road to the weak c4 pawn.', 'Fianchetta hacia a6, el camino más corto al peón débil de c4.'),
+  15: l('Aim at c4 immediately; the doubled pawn becomes a permanent target.', 'Apunta a c4 de inmediato; el peón doblado se convierte en un objetivo permanente.'),
+}
+const NIMZO_F3_NOTES = {
+  ...NIMZO_CORE_NOTES,
+  7: l('Answer f3 with …d5: occupy the centre before White is allowed e4.', 'Responde a f3 con …d5: ocupa el centro antes de permitir e4.'),
+  9: l('White’s a3 still asks for the bishop; sell it for damaged pawns.', 'La jugada a3 todavía pregunta al alfil; véndelo por peones dañados.'),
+  11: l('Use …c5 as a crowbar against the doubled c-pawns.', 'Usa …c5 como palanca contra los peones c doblados.'),
+}
+const NIMZO_NF3_NOTES = {
+  1: NIMZO_CORE_NOTES[1],
+  3: NIMZO_CORE_NOTES[3],
+  5: l('The pin still fights for e4; now Nf3 reinforces the centre before you strike it.', 'La clavada sigue luchando por e4; ahora Cf3 refuerza el centro antes de que lo golpees.'),
+  7: l('Strike the centre before White’s extra development becomes lasting space.', 'Golpea el centro antes de que el desarrollo extra blanco se convierta en espacio duradero.'),
+  9: l('Add pressure to d4 and keep the …e5 blockade idea available.', 'Añade presión sobre d4 y mantén disponible la idea de bloqueo …e5.'),
+  11: l('Give up the bishop only for structural damage and stable knight squares.', 'Entrega el alfil solo a cambio de daño estructural y casillas estables para los caballos.'),
+  13: l('Close ranks with …d6; the Hübner plan wants a restrained centre.', 'Cierra filas con …d6; el plan Hübner quiere un centro restringido.'),
+}
+const NIMZO_QI_NOTES = {
+  1: NIMZO_CORE_NOTES[1],
+  3: NIMZO_CORE_NOTES[3],
+  5: l('No knight on c3 means no Nimzo pin: switch to the Queen’s Indian with …b6.', 'Sin caballo en c3 no hay clavada Nimzo: cambia a la India de Dama con …b6.'),
+  7: l('The bishop on b7 now fights for e4 from afar.', 'El alfil en b7 ahora lucha por e4 desde lejos.'),
+  9: l('Develop solidly; …Be7 keeps later …Bb4 or …d5 choices open.', 'Desarrolla con solidez; …Ae7 mantiene abiertas opciones posteriores de …Ab4 o …d5.'),
+  11: l('Castle, then choose …d5 or …c5 according to White’s centre.', 'Enroca y luego elige …d5 o …c5 según el centro blanco.'),
+}
+
+const NIMZO_SETUP: Lesson = {
+  id: 'nimzo-setup',
+  category: 'systems',
+  system: 'nimzo',
+  level: 1,
+  side: 'b',
+  title: l('Build the Nimzo from move one', 'Construye la Nimzo desde la primera jugada'),
+  intro: l(
+    'The Nimzo is a move-order skill: wait for the knight, pin it, then choose the plan White’s fourth move permits. Play every branch yourself until the setup sticks.',
+    'La Nimzo es una habilidad de orden de jugadas: espera al caballo, clávalo y elige el plan que permite la cuarta jugada blanca. Juega tú cada rama hasta que la estructura se quede grabada.',
+  ),
+  steps: [
+    {
+      kind: 'concept',
+      fen: after(NIMZO_MAIN),
+      text: l(
+        'This is one healthy Nimzo position: the pin has become central pressure, Black is castled, and both c4 and d4 are being questioned. Now build the move order yourself.',
+        'Esta es una posición Nimzo sana: la clavada se convirtió en presión central, las negras están enrocadas y tanto c4 como d4 son cuestionados. Ahora construye tú el orden de jugadas.',
+      ),
+      arrows: [...arrows('key', 'b4c3 c5d4'), ...arrows('plan', 'd7e5')],
+      marks: [...marks('key', 'e4'), ...marks('weak', 'd4')],
+    },
+    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: NIMZO_MAIN, notes: NIMZO_MAIN_NOTES, text: l('Play the Rubinstein main line by hand, from the first move.', 'Juega la línea principal Rubinstein con tus manos, desde la primera jugada.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: NIMZO_MAIN, notes: NIMZO_MAIN_NOTES, text: l('Rebuild the Rubinstein branch from memory.', 'Reconstruye la rama Rubinstein de memoria.') },
+    {
+      kind: 'quiz',
+      fen: after('d4 Nf6 c4 e6'),
+      text: l('Why does Black wait for Nc3 before playing …Bb4?', '¿Por qué esperan las negras a Cc3 antes de jugar …Ab4?'),
+      options: [
+        l('The bishop move only creates a pin when the knight is on c3', 'La jugada de alfil solo crea clavada cuando el caballo está en c3'),
+        l('The bishop cannot move before e6 is played twice', 'El alfil no puede moverse antes de jugar e6 dos veces'),
+        l('Black is trying to castle queenside', 'Las negras intentan enrocarse largo'),
+      ],
+      answer: 0,
+      why: l(
+        'The Nimzo is not just “bishop to b4”. It is a pin against Nc3, reducing White’s control of e4. Without that knight, choose a Queen’s Indian or another setup.',
+        'La Nimzo no es solo “alfil a b4”. Es una clavada contra Cc3 que reduce el control blanco de e4. Sin ese caballo, elige una India de Dama u otra estructura.',
+      ),
+      arrows: arrows('route', 'f8b4'),
+      marks: marks('key', 'e4'),
+    },
+    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: NIMZO_QC2, notes: NIMZO_QC2_NOTES, text: l('White protects c3 with Qc2. Follow the arrows into the b6 bishop setup.', 'Las blancas protegen c3 con Dc2. Sigue las flechas hacia la estructura con b6.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: NIMZO_QC2, notes: NIMZO_QC2_NOTES, text: l('Recall the Classical Qc2 branch from move one.', 'Recuerda la rama Clásica con Dc2 desde la primera jugada.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: NIMZO_A3, notes: NIMZO_A3_NOTES, text: l('White kicks the bishop with a3. Recall how to sell it and attack c4.', 'Las blancas expulsan el alfil con a3. Recuerda cómo venderlo y atacar c4.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: NIMZO_F3, notes: NIMZO_F3_NOTES, text: l('White prepares e4 with f3. Recall the central …d5 answer.', 'Las blancas preparan e4 con f3. Recuerda la respuesta central …d5.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: NIMZO_NF3, notes: NIMZO_NF3_NOTES, text: l('White chooses 4.Nf3 after Nc3. Recall …c5 and the Hübner structure.', 'Las blancas eligen 4.Cf3 tras Cc3. Recuerda …c5 y la estructura Hübner.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: NIMZO_QI, notes: NIMZO_QI_NOTES, text: l('White avoids Nc3 altogether. Recall the Queen’s Indian switch with …b6.', 'Las blancas evitan Cc3 por completo. Recuerda el cambio a la India de Dama con …b6.') },
+    {
+      kind: 'concept',
+      fen: after(NIMZO_MAIN),
+      text: l(
+        'Now the order is yours: pin only when c3 is occupied; attack the centre against e3 and f3; fianchetto against Qc2; sell the bishop against a3; switch to …b6 when White avoids the Nimzo.',
+        'Ahora el orden es tuyo: clava solo cuando c3 esté ocupado; ataca el centro contra e3 y f3; fianchetta contra Dc2; vende el alfil contra a3; cambia a …b6 cuando las blancas evitan la Nimzo.',
+      ),
+      arrows: [...arrows('key', 'b4c3'), ...arrows('route', 'c8b7 c8a6')],
+      marks: [...marks('key', 'e4'), ...marks('weak', 'c4')],
+    },
+  ],
+}
+
 export const NIMZO: Lesson[] = [
+  NIMZO_SETUP,
   {
     id: "nimzo-1",
     category: 'systems',
     system: "nimzo",
-    level: 1,
+    level: 2,
     side: 'b',
     title: l("Nimzo-Indian: pin and provoke", "Nimzoindia: clava y provoca"),
     intro: l(
@@ -106,13 +230,33 @@ export const NIMZO: Lesson[] = [
         arrows: [...arrows("route", "c8b7 b8d7 f6e4")],
         marks: [...marks("key", "e4")],
       },
+      {
+        kind: 'walk',
+        fen: START,
+        side: 'b',
+        mode: 'recall',
+        line: NIMZO_A3,
+        text: l('Rebuild the Sämisch branch from move one until your bishop reaches a6.', 'Reconstruye la rama Sämisch desde la primera jugada hasta que tu alfil llegue a a6.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: after('d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 O-O f3 Ne8 e4 b6 Bd3 Ba6 Nh3'),
+        text: l('The bishop is aiming at c4. Add the knight that joins the siege.', 'El alfil apunta a c4. Añade el caballo que se une al asedio.'),
+        moves: uci(after('d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 O-O f3 Ne8 e4 b6 Bd3 Ba6 Nh3'), 'Nc6'),
+        why: l(
+          'Nc6 heads for a5 without giving up central influence. Bishop, knight and later the c-file all converge on the doubled c-pawns.',
+          'Cc6 se dirige a a5 sin renunciar a la influencia central. Alfil, caballo y después la columna c convergen sobre los peones c doblados.',
+        ),
+        arrows: arrows('route', 'c6a5 a6c4'),
+        marks: marks('weak', 'c4'),
+      },
     ],
   },
   {
     id: "nimzo-2",
     category: 'systems',
     system: "nimzo",
-    level: 2,
+    level: 3,
     side: 'b',
     title: l("Nimzo middlegame plans", "Planes del medio juego Nimzo"),
     intro: l(
@@ -198,13 +342,33 @@ export const NIMZO: Lesson[] = [
         arrows: [...arrows("key", "e5d4"), ...arrows("route", "f6e8 e8d6")],
         marks: [...marks("key", "e4"), ...marks("weak", "c4")],
       },
+      {
+        kind: 'walk',
+        fen: START,
+        side: 'b',
+        mode: 'recall',
+        line: NIMZO_GOLDEN,
+        text: l('Recall the Qc2 branch from move one until the golden setup is complete.', 'Recuerda la rama con Dc2 desde la primera jugada hasta completar la estructura dorada.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: after('d4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6 Be2 Nbd7 O-O Ne4 Qc2'),
+        text: l('Your knight has landed on e4. Glue the outpost in place before White expels it.', 'Tu caballo llegó a e4. Fija el puesto avanzado antes de que las blancas lo expulsen.'),
+        moves: uci(after('d4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6 Be2 Nbd7 O-O Ne4 Qc2'), 'f5'),
+        why: l(
+          'f5 gives the knight pawn support. White must now spend time and concessions to remove an outpost that already controls the centre.',
+          'f5 da al caballo apoyo de peón. Las blancas deben gastar tiempo y hacer concesiones para eliminar un puesto que ya controla el centro.',
+        ),
+        arrows: arrows('key', 'f7f5 f5e4'),
+        marks: marks('key', 'e4'),
+      },
     ],
   },
   {
     id: "nimzo-3",
     category: 'systems',
     system: "nimzo",
-    level: 3,
+    level: 4,
     side: 'b',
     title: l("Nimzo traps and tactics", "Trampas y táctica Nimzo"),
     intro: l(
@@ -282,6 +446,26 @@ export const NIMZO: Lesson[] = [
         ),
         arrows: [...arrows("key", "f6e4 b4c3 e4g3")],
         marks: [...marks("weak", "c3"), ...marks("weak", "g3")],
+      },
+      {
+        kind: 'walk',
+        fen: START,
+        side: 'b',
+        mode: 'recall',
+        line: NIMZO_PIN,
+        text: l('Recall the pin-and-chase branch: …b6, …Bb7, then …h6 and …g5 driving the bishop back.', 'Recuerda la rama de clavada y persecución: …b6, …Ab7, luego …h6 y …g5 expulsando al alfil.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: after('d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 b6 f3 Ba6 e4 Nc6 Be3 Na5 Qd2 O-O Nh3 c5 d5 Rc8 Bd3'),
+        text: l('White’s queen and rook are loose while your knight sits on a5. Find the fork.', 'La dama y la torre blancas están sueltas mientras tu caballo espera en a5. Encuentra la horquilla.'),
+        moves: uci(after('d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 b6 f3 Ba6 e4 Nc6 Be3 Na5 Qd2 O-O Nh3 c5 d5 Rc8 Bd3'), 'Nb3'),
+        why: l(
+          'Nb3 attacks queen and rook at once. The pressure against White’s damaged queenside turns into material because the pieces cannot coordinate.',
+          'Cb3 ataca dama y torre a la vez. La presión contra el flanco de dama dañado se convierte en material porque las piezas blancas no pueden coordinarse.',
+        ),
+        arrows: [...arrows('key', 'a5b3'), ...arrows('threat', 'b3d2 b3a1')],
+        marks: [...marks('weak', 'd2'), ...marks('weak', 'a1')],
       },
     ],
   },

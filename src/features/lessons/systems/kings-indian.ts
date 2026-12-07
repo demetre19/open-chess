@@ -14,12 +14,114 @@ export const KINGS_INDIAN_INFO: SystemInfo = {
   tagline: { en: "Give White the centre, then strike it and storm the king", es: "Cede el centro, golpéalo y asalta al rey" },
 }
 
+const START = after('')
+const KID_MAIN = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6'
+const KID_SAMISCH = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f3 O-O Be3 c5'
+const KID_FOUR_PAWNS = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f4 O-O Nf3 Na6 Be2 e5'
+const KID_FIANCHETTO = 'd4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 d6 O-O Nc6'
+const KID_LONDON = 'd4 Nf6 Bf4 g6 e3 Bg7 Bd3 d6 c3 O-O Nf3 Nc6 Nbd2 e5'
+const KID_STORM_START = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5'
+const KID_SAMISCH_DEEP = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f3 O-O Be3 c5 d5 e6 Qd2 exd5 cxd5 Re8'
+
+const KID_CORE_NOTES = {
+  1: l('Develop a piece and control e4 before White can occupy it comfortably.', 'Desarrolla una pieza y controla e4 antes de que las blancas lo ocupen cómodamente.'),
+  3: l('Prepare the bishop for g7; the centre is challenged later, not occupied now.', 'Prepara el alfil para g7; el centro se desafiará después, no se ocupa ahora.'),
+  5: l('The bishop owns the long diagonal and keeps pressure on White’s centre.', 'El alfil domina la gran diagonal y mantiene presión sobre el centro blanco.'),
+  7: l('d6 restrains e5 and prepares your own …e5 counterpunch.', 'd6 contiene e5 y prepara tu propio contragolpe …e5.'),
+  9: l('Castle early: the King’s Indian attacks only after the king is safe.', 'Enroca pronto: la India de Rey ataca solo cuando el rey está seguro.'),
+}
+const KID_MAIN_NOTES = {
+  ...KID_CORE_NOTES,
+  11: l('Strike d4. White must close the centre, exchange, or live with the tension.', 'Golpea d4. Las blancas deben cerrar el centro, cambiar o convivir con la tensión.'),
+  13: l('The knight attacks d4 and e5 while keeping your …f5 ideas alive.', 'El caballo ataca d4 y e5 mientras mantiene vivas tus ideas de …f5.'),
+}
+const KID_SAMISCH_NOTES = {
+  ...KID_CORE_NOTES,
+  11: l('Hit the centre before White finishes the attacking shell with Qd2 and Bh6.', 'Golpea el centro antes de que las blancas completen la estructura atacante con Dd2 y Ah6.'),
+}
+const KID_FOUR_PAWNS_NOTES = {
+  ...KID_CORE_NOTES,
+  11: l('The knight heads for c5, where it attacks the overextended e4 pawn.', 'El caballo se dirige a c5, desde donde ataca el peón e4 demasiado extendido.'),
+  13: l('Challenge the big centre before White’s space advantage becomes permanent.', 'Desafía el gran centro antes de que la ventaja espacial blanca sea permanente.'),
+}
+const KID_FIANCHETTO_NOTES = {
+  ...KID_CORE_NOTES,
+  11: l('Develop toward d4 and e5; the central break can wait until White reveals a target.', 'Desarrolla hacia d4 y e5; la ruptura central puede esperar a que las blancas muestren un blanco.'),
+}
+const KID_LONDON_NOTES = {
+  1: KID_CORE_NOTES[1],
+  3: KID_CORE_NOTES[3],
+  5: KID_CORE_NOTES[5],
+  7: KID_CORE_NOTES[7],
+  9: KID_CORE_NOTES[9],
+  11: l('The knight pressures d4 and prepares the central strike rather than passive defence.', 'El caballo presiona d4 y prepara el golpe central en vez de una defensa pasiva.'),
+  13: l('Strike e5 before the London pieces settle; both bishops can become targets.', 'Golpea con e5 antes de que las piezas del London se asienten; ambos alfiles pueden volverse blancos.'),
+}
+
+const KID_SETUP: Lesson = {
+  id: 'kings-indian-setup',
+  category: 'systems',
+  system: 'kings-indian',
+  level: 1,
+  side: 'b',
+  title: l('Build the King’s Indian from move one', 'Construye la India de Rey desde la primera jugada'),
+  intro: l(
+    'You do not “get” a King’s Indian position by accident. Build it by hand from move one, first with guidance, then from memory, then against the five White systems you will actually meet.',
+    'No se llega a una India de Rey por accidente. Constrúyela con tus manos desde la primera jugada: primero guiado, luego de memoria y después contra los cinco sistemas blancos que verás de verdad.',
+  ),
+  steps: [
+    {
+      kind: 'concept',
+      fen: after(KID_MAIN),
+      text: l(
+        'This is the target: knight f6, bishop g7, king safe, pawns g6 and d6, then …e5 and …Nc6 hitting back. White owns space; you own the counterpunch.',
+        'Este es el objetivo: caballo f6, alfil g7, rey seguro, peones g6 y d6, y luego …e5 y …Cc6 contraatacando. Las blancas poseen espacio; tú posees el contragolpe.',
+      ),
+      arrows: [...arrows('plan', 'e5d4 f7f5'), ...arrows('key', 'g7b2')],
+      marks: [...marks('key', 'd4'), ...marks('key', 'e5')],
+    },
+    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: KID_MAIN, notes: KID_MAIN_NOTES, text: l('Play the Classical main line by hand. Follow the arrows and read why each Black move belongs.', 'Juega la línea principal Clásica con tus manos. Sigue las flechas y lee por qué pertenece cada jugada negra.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_MAIN, notes: KID_MAIN_NOTES, text: l('Now rebuild the Classical setup from memory, without help.', 'Ahora reconstruye la estructura contra la Clásica de memoria, sin ayuda.') },
+    {
+      kind: 'quiz',
+      fen: after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3'),
+      text: l('Why does Black usually castle before launching the central counterpunch?', '¿Por qué suelen enrocarse las negras antes de lanzar el contragolpe central?'),
+      options: [
+        l('The centre may open, so the king must be safe first', 'El centro puede abrirse, así que el rey debe estar seguro primero'),
+        l('Castling develops the queen', 'Enrocar desarrolla la dama'),
+        l('The rook must guard the b-pawn', 'La torre debe defender el peón b'),
+      ],
+      answer: 0,
+      why: l(
+        'The King’s Indian invites central tension. If the position opens while your king is still in the middle, the counterpunch rebounds on you; castle first, then strike.',
+        'La India de Rey invita a la tensión central. Si la posición se abre con tu rey aún en el centro, el contragolpe se vuelve contra ti; enroca primero y golpea después.',
+      ),
+      arrows: arrows('key', 'e8g8'),
+    },
+    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: KID_SAMISCH, notes: KID_SAMISCH_NOTES, text: l('White chooses the Sämisch wall with f3. Same shell, sharper central answer.', 'Las blancas eligen el muro Sämisch con f3. Misma estructura, respuesta central más afilada.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_SAMISCH, notes: KID_SAMISCH_NOTES, text: l('Recall the Sämisch answer from move one.', 'Recuerda la respuesta a la Sämisch desde la primera jugada.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_FOUR_PAWNS, notes: KID_FOUR_PAWNS_NOTES, text: l('White builds the Four Pawns centre. Recall the knight route and the strike.', 'Las blancas construyen el centro de los Cuatro Peones. Recuerda la ruta del caballo y el golpe.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_FIANCHETTO, notes: KID_FIANCHETTO_NOTES, text: l('White fianchettoes quietly. Recall the flexible setup with …Nc6.', 'Las blancas fianchettan con calma. Recuerda la estructura flexible con …Cc6.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_LONDON, notes: KID_LONDON_NOTES, text: l('A London player appears. Recall how the King’s Indian setup strikes it.', 'Aparece un jugador de London. Recuerda cómo la estructura india de rey lo golpea.') },
+    {
+      kind: 'concept',
+      fen: after(KID_MAIN),
+      text: l(
+        'Five White systems, one Black identity: …Nf6, …g6, …Bg7, …d6 and castling first. Then strike — …e5 against the Classical, …c5 against the Sämisch, and piece pressure against the rest.',
+        'Cinco sistemas blancos, una identidad negra: …Cf6, …g6, …Ag7, …d6 y primero el enroque. Luego golpea: …e5 contra la Clásica, …c5 contra la Sämisch y presión de piezas contra el resto.',
+      ),
+      arrows: [...arrows('plan', 'e5d4 c7c5 f7f5'), ...arrows('key', 'g7b2')],
+    },
+  ],
+}
+
 export const KINGS_INDIAN: Lesson[] = [
+  KID_SETUP,
   {
     id: "kings-indian-1",
     category: 'systems',
     system: "kings-indian",
-    level: 1,
+    level: 2,
     side: 'b',
     title: l("King's Indian: the counterpunch", "India de Rey: el contragolpe"),
     intro: l(
@@ -106,13 +208,33 @@ export const KINGS_INDIAN: Lesson[] = [
         arrows: [...arrows("plan", "f7f5"), ...arrows("threat", "c4c5")],
         marks: [...marks("key", "f5"), ...marks("weak", "d6")],
       },
+      {
+        kind: 'walk',
+        fen: START,
+        side: 'b',
+        mode: 'recall',
+        line: KID_MAIN,
+        text: l('Rebuild the Classical King’s Indian from move one until …Nc6. This is the launch position.', 'Reconstruye la India de Rey contra la Clásica desde la primera jugada hasta …Cc6. Esta es la posición de lanzamiento.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Na6 d5 Nc5 Qc2'),
+        text: l('White wants b4 to chase your knight away. Secure the outpost before continuing.', 'Las blancas quieren b4 para expulsar tu caballo. Asegura el puesto antes de continuar.'),
+        moves: uci(after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Na6 d5 Nc5 Qc2'), 'a5'),
+        why: l(
+          'a5 stops b4 at the source. The knight stays on c5, where it attacks e4 and keeps White’s centre under pressure.',
+          'a5 detiene b4 en origen. El caballo permanece en c5, donde ataca e4 y mantiene presión sobre el centro blanco.',
+        ),
+        arrows: arrows('key', 'a5b4 c5e4'),
+        marks: marks('key', 'c5'),
+      },
     ],
   },
   {
     id: "kings-indian-2",
     category: 'systems',
     system: "kings-indian",
-    level: 2,
+    level: 3,
     side: 'b',
     title: l("The King’s Indian plans", "Los planes de la India de Rey"),
     intro: l(
@@ -195,13 +317,33 @@ export const KINGS_INDIAN: Lesson[] = [
         ),
         arrows: [...arrows("plan", "c7c5 e7e6"), ...arrows("threat", "h2h4")],
       },
+      {
+        kind: 'walk',
+        fen: START,
+        side: 'b',
+        mode: 'recall',
+        line: KID_STORM_START,
+        text: l('Recall the full Classical route from move one until the …f5 break is on the board.', 'Recuerda toda la ruta contra la Clásica desde la primera jugada hasta colocar la ruptura …f5 en el tablero.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5 f3'),
+        text: l('White has reinforced e4 with f3. Close the centre and begin the kingside race.', 'Las blancas reforzaron e4 con f3. Cierra el centro y comienza la carrera del flanco de rey.'),
+        moves: uci(after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5 f3'), 'f4'),
+        why: l(
+          'f4 seals the centre, so White cannot answer your pawn storm with central counterplay. Next comes …g5-g4 against the defensive wall.',
+          'f4 sella el centro, así que las blancas no pueden responder a tu tormenta de peones con contrajuego central. Después llega …g5-g4 contra el muro defensivo.',
+        ),
+        arrows: [...arrows('key', 'f5f4'), ...arrows('plan', 'g6g5 g5g4')],
+        marks: marks('weak', 'f3'),
+      },
     ],
   },
   {
     id: "kings-indian-3",
     category: 'systems',
     system: "kings-indian",
-    level: 3,
+    level: 4,
     side: 'b',
     title: l("King’s Indian traps", "Trampas de la India de Rey"),
     intro: l(
@@ -278,6 +420,26 @@ export const KINGS_INDIAN: Lesson[] = [
         ),
         arrows: [...arrows("plan", "g4g3 f4g3"), ...arrows("key", "f8f1 h5h4")],
         marks: [...marks("weak", "g3"), ...marks("weak", "h2")],
+      },
+      {
+        kind: 'walk',
+        fen: START,
+        side: 'b',
+        mode: 'recall',
+        line: KID_SAMISCH_DEEP,
+        text: l('Recall the anti-Sämisch route from move one: castle, strike with …c5, then open the centre with …e6.', 'Recuerda la ruta anti-Sämisch desde la primera jugada: enroca, golpea con …c5 y luego abre el centro con …e6.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: after('d4 Nf6 Bf4 g6 e3 Bg7 Bd3 d6 c3 O-O Nf3 Nc6 Nbd2'),
+        text: l('The London pieces have settled behind their pawns. Strike the centre before they become comfortable.', 'Las piezas del London se instalaron detrás de sus peones. Golpea el centro antes de que se sientan cómodas.'),
+        moves: uci(after('d4 Nf6 Bf4 g6 e3 Bg7 Bd3 d6 c3 O-O Nf3 Nc6 Nbd2'), 'e5'),
+        why: l(
+          'e5 challenges the London bishop and opens tactical possibilities against both white bishops. Passive play lets the pyramid harden.',
+          'e5 desafía al alfil del London y abre posibilidades tácticas contra ambos alfiles blancos. El juego pasivo permite que la pirámide se endurezca.',
+        ),
+        arrows: [...arrows('key', 'e7e5'), ...arrows('threat', 'e5f4 d8d3')],
+        marks: marks('weak', 'f4'),
       },
     ],
   },
