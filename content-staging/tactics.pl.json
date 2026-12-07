@@ -9,13 +9,19 @@
         "Ruch czarnych. Szachuj aż do końca i nie pozwól białym na spokojny ruch.",
         "Nie ma wygrywającego szacha ani bicia? Przejdź do trzeciego poziomu: stwórz groźbę. Zaatakuj coś cennego i źle bronionego. Tutaj skromny pion g2 może zaatakować czarnego hetmana.",
         "Który ruch poprawnie używa trzeciego poziomu?",
-        "Ruch białych. Złap hetmana, używając najtańszego atakującego na szachownicy."
+        "Ruch białych. Złap hetmana, używając najtańszego atakującego na szachownicy.",
+        "Ruch czarnych. Skanuj tylko szachy: popędź króla, a potem szukaj następnego szacha.",
+        "Ruch białych. Postaw szacha hetmanem na początku skanu i dokończ wymuszoną linię.",
+        "Ruch czarnych. Nawet szach pionem może to zacząć; skanuj dalej, aż siatka się zamknie."
       ],
       "why": {
         "1": "Szach może być zły, ale nigdy nie jest spokojny. Przeciwnik musi na niego odpowiedzieć, więc możesz liczyć konkretne odpowiedzi zamiast zgadywać wśród dziesiątek normalnych ruchów.",
         "2": "Rg5+ zapędza króla na h1, a potem Qxf3 jest matem. Przeglądanie szachów nie polega na daniu jednego; polega na sprawdzeniu, czy nadal istnieje następny szach.",
         "4": "g4! atakuje hetmana pionem. Nie ma on dobrej ucieczki; wzięcie gońca na g5 pozwala tylko twojemu hetmanowi go odbić. Spokojne ruchy są ogólnie użyteczne, ale tutaj nic nie wygrywają.",
-        "5": "g4 atakuje hetmana i zamyka mu ucieczkę. Jeśli zabierze gońca, twój hetman go zbije. Szachy i bicia nie wygrywały od razu, więc zadanie wykonał atak wymuszający."
+        "5": "g4 atakuje hetmana i zamyka mu ucieczkę. Jeśli zabierze gońca, twój hetman go zbije. Szachy i bicia nie wygrywały od razu, więc zadanie wykonał atak wymuszający.",
+        "6": "Rf1+ zmusza króla na g2, a Rg1 jest matem, bo pudło jest już zamknięte. Skan utrzymuje całą linię wymuszoną.",
+        "7": "Qd6+ zostawia królowi tylko jeden kierunek, a Qe7 jest matem, bo skoczek i goniec kontrolują wyjścia.",
+        "8": "h5+ ściąga króla na h4, a potem Ng6 jest matem. Pierwszy ruch działa, bo każde pole ucieczki jest już zajęte."
       },
       "options": {
         "1": [
@@ -39,13 +45,19 @@
         "Ruch czarnych. Użyj hetmana, by jednocześnie zaatakować białego króla i luźnego gońca.",
         "Wieże robią widły na rzędach i kolumnach. Czarna wieża może wejść na d3 i patrzeć bokiem na oba białe skoczki. Jedna figura atakuje dwie; tylko jedną można uratować.",
         "Co czyni Rd3 prawdziwym atakiem podwójnym, a nie tylko centralizacją?",
-        "Ruch czarnych. Ustaw wieżę tak, by atakowała oba skoczki, a potem zabierz jednego."
+        "Ruch czarnych. Ustaw wieżę tak, by atakowała oba skoczki, a potem zabierz jednego.",
+        "Ruch białych. Użyj skoczka, by dać szacha i zaatakować drugi cel.",
+        "Ruch białych. Scentralizuj skoczka tam, gdzie jeden szach tworzy drugą groźbę.",
+        "Ruch białych. Użyj geometrii hetmana: szach na jednej linii i atak na wieżę na innej."
       ],
       "why": {
         "1": "Atak podwójny wygrywa, ponieważ jeden obrońca nie może pokryć dwóch niezależnych problemów. Niebronione figury czynią drugą groźbę realną, a nie tylko pozorną.",
         "2": "Qa5+ szachuje po jednej przekątnej, a jednocześnie atakuje b5 wzdłuż piątego rzędu. Białe muszą odpowiedzieć na szacha, więc goniec zostanie zebrany w następnym ruchu.",
         "4": "Taktyka jest konkretna: oba skoczki są atakowane natychmiast. Białe mogą odpowiedzieć tylko na jedną część problemu, więc materiał zostaje zdobyty siłą.",
-        "5": "Rd3 uderza jednocześnie w b3 i e3. Re1 ratuje jednego skoczka, ale drugi nadal jest luźny. Ataki podwójne to arytmetyka: dwie groźby, jeden ruch, jedna odpowiedź."
+        "5": "Rd3 uderza jednocześnie w b3 i e3. Re1 ratuje jednego skoczka, ale drugi nadal jest luźny. Ataki podwójne to arytmetyka: dwie groźby, jeden ruch, jedna odpowiedź.",
+        "6": "Nd3+ szachuje króla, celując jednocześnie w b2. Gdy król odejdzie, skoczek zbiera luźną wieżę.",
+        "7": "Nd6+ uderza w króla i hetmana na f5. Ponieważ szach jest pierwszy, hetmana nie da się uratować.",
+        "8": "Hetman szachuje, aż jego przekątna sięgnie też luźnej wieży. Dwie groźby, jeden obrońca, o jedną odpowiedź za mało."
       },
       "options": {
         "1": [
@@ -69,13 +81,19 @@
         "Ruch białych. Odciągnij króla, a potem zabierz to, co bronił.",
         "Jeden strażnik, dwa zadania. Biały goniec atakuje c5, a wieża atakuje e6. Czarny hetman osłania oba. Po Bxc5 Qxc5 hetman został odciągnięty z e6 — Rxe6 jest sednem.",
         "Dlaczego najpierw zbić skoczka na d4, zanim dotkniemy wieżę na c2?",
-        "Ruch białych. Najpierw usuń obrońcę, potem zabierz wieżę, którą osłaniał."
+        "Ruch białych. Najpierw usuń obrońcę, potem zabierz wieżę, którą osłaniał.",
+        "Ruch białych. Usuń gońca broniącego e4, a potem zabierz skoczka.",
+        "Ruch białych. Zabierz obrońcę, nawet jeśli kosztuje to hetmana; policz, co staje się luźne.",
+        "Ruch białych. Zerwij łańcuch obronny i licz dalej figury pozostawione luźne."
       ],
       "why": {
         "1": "Wieża jest przynętą z celem. Jeśli król ją zbije, przestaje bronić c7 i hetman pada. To jest odciągnięcie: odsunąć strażnika od jego obowiązku.",
         "2": "Re7+ zmusza króla do odejścia od c7. Po Kxe7, Qxc7+ wygrywa czarnego hetmana, ponieważ jego ochroniarz zmienił pole.",
         "4": "Skoczek jest strażnikiem. Rxd4 usuwa go z tempem; gdy czarne odbiją, c2 nie jest już bronione i biały hetman zabiera wieżę.",
-        "5": "Rxd4 usuwa skoczka, który osłaniał c2. Czarny hetman odbija, ale wtedy Qxc2 wygrywa wieżę. Policz obrońców, zanim zabierzesz materiał."
+        "5": "Rxd4 usuwa skoczka, który osłaniał c2. Czarny hetman odbija, ale wtedy Qxc2 wygrywa wieżę. Policz obrońców, zanim zabierzesz materiał.",
+        "6": "Nxc6 usuwa obrońcę, nie tylko figurę. Po bxc6 skoczek na e4 nie ma już osłony.",
+        "7": "Qxd7 usuwa hetmana, który bronił e7. Po odbiciu hetmana przez skoczka, Bxe7 zbiera już niebronionego gońca.",
+        "8": "Rxe6 usuwa kluczowe ogniwo. Po odbiciu Qxd5 atakuje figury, które już się wzajemnie nie bronią."
       },
       "options": {
         "1": [
@@ -99,13 +117,19 @@
         "Ruch czarnych. Poświęć jedną wieżę, by wciągnąć króla na drogę drugiej.",
         "Króle też można przyciągać. Wieża z h2 może zaoferować się na h7. Jeśli król przyjmie, wejdzie dokładnie na pole, na którym ostatnia przekątna hetmana zamknie się wokół niego.",
         "Co czyni Rxh7+ wabikiem, a nie przypadkową ofiarą?",
-        "Ruch białych. Zwab czarnego króla na h7, a potem dokończ wzorzec mata."
+        "Ruch białych. Zwab czarnego króla na h7, a potem dokończ wzorzec mata.",
+        "Ruch czarnych. Zaoferuj hetmana, by król wszedł na linię wieży.",
+        "Ruch czarnych. Poświęć jedną wieżę, by król wszedł na autostradę drugiej wieży.",
+        "Ruch białych. Pozwól królowi zabrać skoczka, a potem użyj piona, by ściągnąć go do przodu."
       ],
       "why": {
         "1": "Ofiara zmienia pole króla. Gdy staje na f1, geometria ostatniego rzędu jest fatalna i Rd1 jest matem.",
         "2": "Rxf1+ nie jest przypadkową ofiarą. Kxf1 zostaje zmuszony do wejścia na fatalną linię, a Rd1 matuje, ponieważ król nie może wrócić.",
         "4": "Ofiara ma mapę: h7 jest polem, na którym król musi stać, by Qh5 dało mata. Jeśli wzięcie przynęty tworzy cel, przynęta jest wabikiem.",
-        "5": "Rxh7+ wyciąga króla naprzód. Po Kxh7, Qh5 jest matem, ponieważ król został wywabiony ze swojego schronienia."
+        "5": "Rxh7+ wyciąga króla naprzód. Po Kxh7, Qh5 jest matem, ponieważ król został wywabiony ze swojego schronienia.",
+        "6": "Zabranie hetmana stawia króla na f1, dokładnie tam, gdzie Re1 jest matem. Przynęta działa, bo bicie jest wymuszone.",
+        "7": "Rxh2+ ściąga króla do przodu. Po Kxh2 druga wieża używa tej samej linii, by dać mata.",
+        "8": "Skoczek jest przynętą. Gdy król stanie na g5, h4+ odpędza go od schronienia i król białych wygrywa wyścig."
       },
       "options": {
         "1": [
@@ -129,13 +153,19 @@
         "Ruch białych. Przetnij obronę hetmana nad wieżą, a potem zabierz wieżę.",
         "Zwolnienie linii to odwrotna gra linii: twoja własna figura odchodzi z tempem. Skoczek na h4 zajmuje pole, którego chce biały hetman. Skacze na g6 z szachem i zwalnia h4.",
         "Dlaczego zwolnienie linii jest silniejsze niż zwykłe wycofanie skoczka?",
-        "Ruch białych. Zwolnij h4 ruchem wymuszającym, a potem użyj tego pola do mata."
+        "Ruch białych. Zwolnij h4 ruchem wymuszającym, a potem użyj tego pola do mata.",
+        "Ruch czarnych. Włam się w zatłoczone linie obronne i utrzymaj atak wymuszony.",
+        "Ruch czarnych. Zaparkuj gońca na krytycznym polu i pozwól wieży użyć oczyszczonej linii.",
+        "Ruch białych. Oczyść ostatni rząd szachem, a potem dokończ wzdłuż niego."
       ],
       "why": {
         "1": "Przesłona jest wsparta. Qxb6 straciłby hetmana po Rxb6, więc czarne muszą zaakceptować, że wieża na a5 straciła obrońcę.",
         "2": "Bb6 blokuje przekątną i jest broniony przez wieżę na b1. Hetman musi się wycofać, więc Bxa5 wygrywa wieżę, którą wcześniej osłaniał.",
         "4": "Zwolnienie linii działa, gdy ruch uwalniający jest wymuszający. Ng6+ otwiera drogę hetmanowi na h4, a przy okazji odciąga broniącego piona z h7.",
-        "5": "Ng6+ zwalnia h4 z szachem i odsuwa piona h. Potem Qh4 matuje na polu, które skoczek grzecznie zwolnił."
+        "5": "Ng6+ zwalnia h4 z szachem i odsuwa piona h. Potem Qh4 matuje na polu, które skoczek grzecznie zwolnił.",
+        "6": "Qb2+ wykorzystuje korek wokół króla białych. Po wymuszonym kroku Qxa1+ zbiera wieżę, której obrona nie utrzymała w połączeniu.",
+        "7": "Bb7 czyści linię a i tworzy pułapkę. Hetman białych nie obroni wszystkiego, więc inwazja wieży wygrywa materiał.",
+        "8": "Poświęcenie skoczka otwiera drogę i wymusza blokadę wieżą. Rd8+ i Rxf8 matują, bo każde wstawienie jest tymczasowe."
       },
       "options": {
         "1": [
@@ -159,13 +189,19 @@
         "Ruch czarnych. Użyj hetmana jako tarana; wieża za nim jest prawdziwym rentgenem.",
         "Zwischenzug to ruch pośredni. Rxa4 wygląda oczywiście, ale wtedy Rxd8 zdobywa czarnego gońca. Najpierw czarne wstawiają Bb6+, odsuwając gońca z szachem — dopiero potem bicie jest bezpieczne.",
         "Dlaczego natychmiastowe Rxa4 jest błędem?",
-        "Ruch czarnych. Zanim zabierzesz gońca, wstaw ratującego szacha."
+        "Ruch czarnych. Zanim zabierzesz gońca, wstaw ratującego szacha.",
+        "Ruch czarnych. Użyj hetmana jako pierwszego tarana; wieża za nim przeładowuje.",
+        "Ruch czarnych. Wstaw szacha przed zabraniem materiału.",
+        "Ruch czarnych. Poświęć na pole, które twoja wieża już prześwietla."
       ],
       "why": {
         "1": "Hetman jest tylko pierwszym taranem. Gdy białe go zbiją, rentgen wieży staje się realny i Rxd1 jest matem.",
         "2": "Qxd1+ zmusza białą wieżę do bicia. Potem Rxd1 matuje, ponieważ druga czarna wieża cały czas prześwietlała to pole.",
         "4": "Oczywiste bicie ignoruje luźnego gońca za kulisami. Bb6+ najpierw ratuje go z tempem; dopiero potem czarne zbierają na a4.",
-        "5": "Bb6+ odsuwa luźnego czarnego gońca z szachem. Po Kh1, Rxa4 jest bezpieczne, ponieważ białe nie mają już Rxd8. Nigdy nie odbijaj automatycznie."
+        "5": "Bb6+ odsuwa luźnego czarnego gońca z szachem. Po Kh1, Rxa4 jest bezpieczne, ponieważ białe nie mają już Rxd8. Nigdy nie odbijaj automatycznie.",
+        "6": "Gdy białe zabiorą hetmana, prześwietlenie wieży staje się realne. Rxe1 jest matem, bo ostatni rząd nigdy nie był naprawdę broniony.",
+        "7": "Re3+ to ruch pośredni. Najpierw poprawia atakującą wieżę z tempem, więc potem Rxc4 jest bezpieczne.",
+        "8": "Hetman zmusza wieżę białych na c1. Potem ukryta wieża za linią przejmuje atak."
       },
       "options": {
         "1": [
@@ -189,13 +225,19 @@
         "Ruch czarnych. Biały ostatni rząd jest przeciążony. Rozbij go i promuj z matem.",
         "Defensywne pytania Fischera są praktyczne: czy król może uciec, czy figura może zbić atakującego ostatni rząd i czy inna może użytecznie się wstawić? Jeśli wszystkie trzy odpowiedzi brzmią nie, jest mat.",
         "Dlaczego czarne poświęcają hetmana na f1 w tej kombinacji ostatniego rzędu?",
-        "Ruch czarnych. Szachami zrywaj białych obrońców, aż wieża będzie mogła wejść."
+        "Ruch czarnych. Szachami zrywaj białych obrońców, aż wieża będzie mogła wejść.",
+        "Ruch białych. Usuń ostatniego obrońcę ostatniego rzędu i wpuść wieżę.",
+        "Ruch białych. Obieraj ostatni rząd jednym szachem po drugim.",
+        "Ruch białych. Otwórz drzwi więzienia szachami, a potem dokończ mata wieżą."
       ],
       "why": {
         "1": "Luft znaczy powietrze. Jeden krok piona wygląda powoli, ale jest taktyczny: po szachu na ostatnim rzędzie król może wejść na h2 zamiast dostać mata we własnej klatce.",
         "2": "Rd1+ zmusza białą wieżę do opuszczenia c1 i zbicia. Potem pion c odbija na d1, promuje z szachem i zamknięty biały król zostaje zmatowany.",
         "4": "Hetman jest łomem. Każdy szach usuwa lub odciąga obrońcę ostatniego rzędu, aż czarna wieża wejdzie na f1 z matem.",
-        "5": "Qf2+ zapędza króla do rogu, Qf1+ odciąga białego hetmana, a Rxf1 jest matem. Wzorzec jest systematyczny: usuń każde użyteczne zasłonięcie."
+        "5": "Qf2+ zapędza króla do rogu, Qf1+ odciąga białego hetmana, a Rxf1 jest matem. Wzorzec jest systematyczny: usuń każde użyteczne zasłonięcie.",
+        "6": "Qxf8+ ściąga hetmana czarnych na fatalne pole. Po wymianie Rxf8 jest matem, bo król nie ma okienka.",
+        "7": "Każdy szach usuwa albo odciąga obrońcę. Gdy wieża w końcu ląduje na f8, nie zostaje żadne pole ucieczki.",
+        "8": "Hetman zmusza króla i wieżę do jednej linii. Rxd8 matuje, bo klatka ostatniego rzędu jest wciąż zamknięta."
       },
       "options": {
         "1": [
@@ -219,13 +261,19 @@
         "Ruch białych. Zedrzyj osłonę z h7, szachuj dalej i zamknij sieć.",
         "Kombinacje łączą motywy. Biały hetman chce h7, ale skoczek na e4 zasłania jego przekątną. Nf6+ to zwolnienie linii, ofiara i usunięcie obrońcy w jednym ruchu.",
         "Dlaczego zacząć od Nf6+, zamiast od razu zagrać Qh7?",
-        "Ruch białych. Zwolnij przekątną hetmana wymuszoną ofiarą, a potem zamatuj."
+        "Ruch białych. Zwolnij przekątną hetmana wymuszoną ofiarą, a potem zamatuj.",
+        "Ruch białych. Policz wyjścia, a potem zamknij siatkę szachami.",
+        "Ruch białych. Najpierw zdejmij wieżę obronną, a potem użyj pola hetmana.",
+        "Ruch czarnych. Połącz szachy w łańcuch, aż ostatnia wieża wyląduje wewnątrz siatki."
       ],
       "why": {
         "1": "Jedno odkryte wyjście obala cały atak. Oblicz szachy i odpowiedzi króla; jeśli wszystkie kończą się w sieci, ofiara jest poprawna.",
         "2": "Rxg7+ usuwa osłonę defensywną. Po wymuszonym odbiciu Qh6+ kontroluje ucieczki, a Qxg7 domyka sieć zbudowaną przez hetmana, skoczka i wieżę.",
         "4": "Pierwszy ruch rozwiązuje dwa problemy naraz: zwalnia linię hetmana i usuwa obrońcę. To czyni go kombinacją, a nie sztuczką z jednym motywem.",
-        "5": "Nf6+ zwalnia e4 z szachem i usuwa skoczka broniącego h7. Gdy gxf6 otwiera osłonę króla, Qh7 jest matem."
+        "5": "Nf6+ zwalnia e4 z szachem i usuwa skoczka broniącego h7. Gdy gxf6 otwiera osłonę króla, Qh7 jest matem.",
+        "6": "Qg4+ zmusza króla do rogu, gdzie Qg7 jest matem. Siatka działa, bo każde pole ucieczki było już kontrolowane.",
+        "7": "Rf8+ usuwa wieżę blokującą linię matową. Qxf8 matuje, bo król nigdy nie zyskał prawdziwego wyjścia.",
+        "8": "Szachy hetmanem odciągają króla i skoczka z rogu. Rxh1 jest matem, bo kombinacja usunęła ostatnią figurę osłaniającą."
       },
       "options": {
         "1": [

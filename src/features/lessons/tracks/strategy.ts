@@ -30,6 +30,47 @@ const BACKWARD_TARGET = 'r4rk1/5ppp/3p4/2p1p3/8/8/PP1R1PPP/3R2K1 w - - 0 1'
 const PASSED_PAWN = '6k1/P4ppp/8/8/8/8/8/R5K1 w - - 0 1'
 const BLOCKADED_PASSER = 'r5k1/P4ppp/8/8/8/8/8/R5K1 w - - 0 1'
 const OUTSIDE_PASSER = '6k1/5ppp/8/8/P7/8/5PPP/6K1 w - - 0 1'
+// Fresh hands-on positions adapted from the app's CC0 Lichess puzzle corpus; comments show SAN.
+const SCAN_DRILL_1 = '3rB1k1/p2n4/1pp1p2p/5pb1/2P5/P2n1R2/6PB/5R1K w - - 0 36' // Rxd3 Rxe8 Rxd7
+const SCAN_DRILL_2 = '1r3rk1/pp1nqppp/5n2/2p1N3/2b2PP1/P1N1Q2P/1P4B1/R4RK1 w - - 5 20' // Nxc4 Qxe3+ Nxe3
+const SCAN_DRILL_3 = '6k1/4b1pp/p1N1p3/2n5/r7/4B1PK/7P/3R1r2 w - - 0 27' // Nxe7+ Kf7 Rxf1+ Kxe7 Bxc5+
+
+const MINOR_DRILL_1 = 'r1b1k1nr/ppp2pbp/3p1qp1/4p3/2BnP3/N2P2QP/PPP2PP1/R1B1K2R w KQkq - 0 10' // Bg5 Qxg5 Qxg5
+const MINOR_DRILL_2 = '1r3k1r/pNqnppb1/6pn/2p3Np/7P/2P2Q2/PP3PP1/R1B1K2R w KQ - 3 16' // Ne6+ Kg8 Nxc7
+const MINOR_DRILL_3 = '8/p5p1/4p2p/3p1k2/5P2/1B1n1KP1/P6P/8 w - - 5 43' // Bc2 Kf6 Bxd3
+
+const OUTPOST_DRILL_1 = 'rnb3k1/pp3pp1/2p2p1p/8/3P4/2Pr1N2/PP4PP/R3R1K1 w - - 0 16' // Re8+ Kh7 Rxc8
+const OUTPOST_DRILL_2 = '4rk1r/1pp2p2/p2p3p/3N4/3P2q1/8/PPP5/1K2Q1NR w - - 2 24' // Qxe8+ Kxe8 Nf6+ Ke7 Nxg4
+const OUTPOST_DRILL_3 = '3r2k1/1b4bR/p2P2p1/3p2N1/2p5/2P2N2/PP6/2K5 w - - 0 29' // Rxg7+ Kxg7 Ne6+ Kg8 Nxd8
+
+const STRUCTURE_DRILL_1 = 'r3r1k1/ppp2ppp/2nnq3/8/3P4/P1P1P1P1/2Q3BP/R1B1KR2 w Q - 5 17' // d5 Qe5 dxc6
+const STRUCTURE_DRILL_2 = '3r4/p5k1/1p1qpr1p/1Q1pn1p1/3P1pP1/1PP5/P5PP/4RRK1 w - - 0 30' // dxe5 Qc5+ Qxc5 bxc5 exf6+
+const STRUCTURE_DRILL_3 = '5kr1/pp1b1p2/4p2p/2KpP2B/5P2/P5R1/7P/8 w - - 5 35' // Rxg8+ Kxg8 Kd6
+
+const PASSER_DRILL_1 = '6k1/6p1/4Pq1p/2p2P2/2PpQ1P1/1P6/r1B4P/7K w - - 0 44' // e7 Qxe7 Qxe7
+const PASSER_DRILL_2 = '8/3P4/8/2k2pbP/8/5K2/8/8 w - - 0 52' // h6 Kc6 h7 Kxd7 h8=Q
+const PASSER_DRILL_3 = 'R7/P4p2/7p/q3k1n1/5R2/7P/5PK1/8 w - - 3 47' // Re8+ Kxf4 a8=Q Qxa8+ Rxa8
+
+const SPACE_DRILL_1 = 'r2qkb1r/1pp2ppp/p5P1/4n3/3p4/6N1/PPP1PP1P/R2QKBNR b KQkq - 0 12' // Bb4+ c3 dxc3
+const SPACE_DRILL_2 = 'r2q1rk1/pppb1ppp/1b3n2/4B3/2Q5/2N5/PPP3PP/2KR1B1R w - - 1 13' // Bxf6 Qxf6 Rxd7
+const SPACE_DRILL_3 = 'r4rk1/pp2bppp/2b1pn2/4N3/3qN3/3B4/PP3PPP/R2QR1K1 w - - 0 14' // Nxf6+ Bxf6 Bxh7+ Kxh7 Qxd4
+
+const INITIATIVE_DRILL_1 = 'rnb1kbnr/pp1pq1pp/2p2p2/4N2Q/3PP3/8/PPP2PPP/RNB1KB1R b KQkq - 2 5' // g6 Qh4 fxe5
+const INITIATIVE_DRILL_2 = '1k2r2r/1pp4p/8/2b5/p1q4Q/P1P1p1P1/1P5P/RKB5 w - - 0 28' // Qxc4 e2 Bd2
+const INITIATIVE_DRILL_3 = '5R2/8/p5pp/2B5/5b1P/P3p3/8/3K1k2 b - - 3 46' // e2+ Kc2 e1=Q Rxf4+ Kg2
+
+/** Compact authoring helper for the added hands-on drills: arrow the first solver move. */
+const practical = (fen: string, en: string, es: string, line: string, whyEn: string, whyEs: string) => {
+  const moves = line.split(' ')
+  return {
+    kind: 'puzzle' as const,
+    fen,
+    text: l(en, es),
+    moves,
+    why: l(whyEn, whyEs),
+    arrows: arrows('key', moves[0]),
+  }
+}
 
 export const STRATEGY_LESSONS: Lesson[] = [
   {
@@ -122,6 +163,30 @@ export const STRATEGY_LESSONS: Lesson[] = [
         arrows: [...arrows('route', 'c6d4'), ...arrows('threat', 'f3e5')],
         marks: marks('weak', 'e5'),
       },
+      practical(
+        SCAN_DRILL_1,
+        'White to move. Scan captures before plans: one loose piece leads to another.',
+        'Juegan las blancas. Revisa capturas antes que planes: una pieza suelta lleva a otra.',
+        'f3d3 d8e8 d3d7',
+        'Rxd3 starts with the loosest target. Black’s reply wins a piece back, but the scan continues: Rxd7 collects the next loose defender.',
+        'Txd3 empieza por el objetivo más suelto. La respuesta negra recupera una pieza, pero el escaneo continúa: Txd7 cobra al siguiente defensor flojo.',
+      ),
+      practical(
+        SCAN_DRILL_2,
+        'White to move. Take the loose bishop, then keep scanning through the check.',
+        'Juegan las blancas. Toma el alfil suelto y sigue revisando a través del jaque.',
+        'e5c4 e7e3 c4e3',
+        'Nxc4 is only the first capture. When Qxe3+ looks like a counterattack, Nxe3 is the calm reply the scan was meant to find.',
+        'Cxc4 es solo la primera captura. Cuando Dxe3+ parece un contraataque, Cxe3 es la respuesta tranquila que el escaneo debía encontrar.',
+      ),
+      practical(
+        SCAN_DRILL_3,
+        'White to move. Force the king first, then keep asking what each reply leaves loose.',
+        'Juegan las blancas. Obliga primero al rey y sigue preguntando qué deja suelto cada respuesta.',
+        'c6e7 g8f7 d1f1 f7e7 e3c5',
+        'The scan never stops after one good move. Check, capture with check, and only then harvest the piece Black cannot keep defending.',
+        'El escaneo no se detiene tras una buena jugada. Jaque, captura con jaque y solo después cobra la pieza que las negras no pueden seguir defendiendo.',
+      ),
     ],
   },
   {
@@ -210,6 +275,30 @@ export const STRATEGY_LESSONS: Lesson[] = [
         arrows: arrows('route', 'c8d7 f8d6'),
         marks: marks('key', 'd6 f6'),
       },
+      practical(
+        MINOR_DRILL_1,
+        'White to move. Use the bishop’s active diagonal to attack the queen.',
+        'Juegan las blancas. Usa la diagonal activa del alfil para atacar a la dama.',
+        'c1g5 f6g5 g3g5',
+        'Bg5 is powerful because the open position gives the bishop reach. If Black takes it, the queen recaptures and the minor piece has done its work.',
+        'Ag5 es poderosa porque la posición abierta da alcance al alfil. Si las negras lo toman, la dama recaptura y la pieza menor ya hizo su trabajo.',
+      ),
+      practical(
+        MINOR_DRILL_2,
+        'White to move. Jump the knight into the square the pinned pieces cannot cover.',
+        'Juegan las blancas. Salta con el caballo a la casilla que las piezas clavadas no pueden cubrir.',
+        'g5e6 f8g8 e6c7',
+        'Ne6+ uses the knight’s jumps in a crowded position. The king must move, and the knight lands on c7 with a concrete fork.',
+        'Ce6+ usa los saltos del caballo en una posición congestionada. El rey debe moverse y el caballo llega a c7 con una horquilla concreta.',
+      ),
+      practical(
+        MINOR_DRILL_3,
+        'White to move. Reposition the bishop so its long range wins the trapped knight.',
+        'Juegan las blancas. Reposiciona el alfil para que su largo alcance gane al caballo atrapado.',
+        'b3c2 f5f6 c2d3',
+        'The bishop does not need to rush. Bc2 keeps the diagonal, and after Black’s king moves the stranded knight is collected.',
+        'El alfil no necesita apurarse. Ac2 conserva la diagonal y, cuando el rey negro se mueve, el caballo aislado es capturado.',
+      ),
     ],
   },
   {
@@ -309,6 +398,30 @@ export const STRATEGY_LESSONS: Lesson[] = [
         arrows: arrows('threat', 'e2e8'),
         marks: marks('weak', 'f7 g7 h7'),
       },
+      practical(
+        OUTPOST_DRILL_1,
+        'White to move. Use the open file all the way to the back rank.',
+        'Juegan las blancas. Usa la columna abierta hasta llegar a la última fila.',
+        'e1e8 g8h7 e8c8',
+        'Re8+ is the entry square. Once the king is pushed away, the same rook turns sideways and collects the piece the file exposed.',
+        'Te8+ es la casilla de entrada. Cuando el rey es empujado, la misma torre gira lateralmente y cobra la pieza que la columna expuso.',
+      ),
+      practical(
+        OUTPOST_DRILL_2,
+        'White to move. Clear the file, then let the central knight harvest from its outpost.',
+        'Juegan las blancas. Despeja la columna y deja que el caballo central coseche desde su puesto.',
+        'e1e8 f8e8 d5f6 e8e7 f6g4',
+        'The exchange on e8 hands White the file and the move. Nf6+ then shows why the stable central knight mattered: it forks king and queen.',
+        'El cambio en e8 entrega la columna y el turno a las blancas. Cf6+ muestra después por qué importaba el caballo central estable: horca al rey y a la dama.',
+      ),
+      practical(
+        OUTPOST_DRILL_3,
+        'White to move. Sacrifice the cover, then use the knight outpost before Black can rebuild.',
+        'Juegan las blancas. Sacrifica la cobertura y usa el puesto del caballo antes de que las negras reconstruyan.',
+        'h7g7 g8g7 g5e6 g7g8 e6d8',
+        'After the defensive pawn structure is torn away, Ne6+ is both check and fork. The outpost matters because it turns control into tactics.',
+        'Cuando la estructura defensiva queda rota, Ce6+ es jaque y horquilla a la vez. El puesto avanzado importa porque convierte el control en táctica.',
+      ),
     ],
   },
   {
@@ -406,6 +519,30 @@ export const STRATEGY_LESSONS: Lesson[] = [
         arrows: arrows('threat', 'd2d6 d1d6'),
         marks: marks('weak', 'd6'),
       },
+      practical(
+        STRUCTURE_DRILL_1,
+        'White to move. Push the central pawn spike and attack the pieces standing on its squares.',
+        'Juegan las blancas. Empuja la púa central y ataca las piezas situadas en sus casillas.',
+        'd4d5 e6e5 d5c6',
+        'd5 is a structural move with immediate force: it drives through the centre, displaces defenders, and wins the piece the pawn chain cannot keep.',
+        'd5 es una jugada estructural con fuerza inmediata: atraviesa el centro, desplaza defensores y gana la pieza que la cadena no puede conservar.',
+      ),
+      practical(
+        STRUCTURE_DRILL_2,
+        'White to move. Transform the centre with the pawn capture, then use the damaged structure.',
+        'Juegan las blancas. Transforma el centro con la captura de peón y usa después la estructura dañada.',
+        'd4e5 d6c5 b5c5 b6c5 e5f6',
+        'The pawn capture changes the central map before pieces are exchanged. After the queens come off, exf6+ attacks from a structure Black helped create.',
+        'La captura de peón cambia el mapa central antes de cambiar piezas. Cuando las damas desaparecen, exf6+ ataca desde una estructura que las negras ayudaron a crear.',
+      ),
+      practical(
+        STRUCTURE_DRILL_3,
+        'White to move. Simplify only because the king can invade the weakened structure.',
+        'Juegan las blancas. Simplifica solo porque el rey puede invadir la estructura debilitada.',
+        'g3g8 f8g8 c5d6',
+        'Rxg8+ is not automatic trading. It is a transformation: after the rook leaves, Kd6 reaches the fixed pawn weaknesses.',
+        'Txg8+ no es un cambio automático. Es una transformación: cuando la torre desaparece, Rd6 alcanza las debilidades fijas de peones.',
+      ),
     ],
   },
   {
@@ -491,6 +628,30 @@ export const STRATEGY_LESSONS: Lesson[] = [
         ),
         arrows: arrows('plan', 'a7a8'),
       },
+      practical(
+        PASSER_DRILL_1,
+        'White to move. Push the advanced passer and force the defender to abandon duty.',
+        'Juegan las blancas. Empuja el peón pasado avanzado y obliga al defensor a abandonar su tarea.',
+        'e6e7 f6e7 e4e7',
+        'e7 turns promotion into a deflection. Black’s queen must stop the pawn, and White’s queen wins the piece that was left exposed.',
+        'e7 convierte la coronación en una desviación. La dama negra debe parar el peón y la dama blanca gana la pieza que quedó expuesta.',
+      ),
+      practical(
+        PASSER_DRILL_2,
+        'White to move. Do not babysit the passer; race it forward while the king is busy.',
+        'Juegan las blancas. No vigiles pasivamente al peón pasado; arráncalo mientras el rey está ocupado.',
+        'h5h6 c5c6 h6h7 c6d7 h7h8q',
+        'Every push shortens the distance to promotion. Black spends moves capturing the other pawn, but the outside passer reaches the last square first.',
+        'Cada avance acorta la distancia a la coronación. Las negras gastan jugadas capturando el otro peón, pero el pasado exterior llega primero.',
+      ),
+      practical(
+        PASSER_DRILL_3,
+        'White to move. Use the passer as a distraction first, then crown it at the right moment.',
+        'Juegan las blancas. Usa el peón pasado primero como distracción y corónalo en el momento correcto.',
+        'a8e8 e5f4 a7a8q a5a8 e8a8',
+        'Re8+ drags the king away before a8=Q. Even when Black wins the new queen, White’s rook recaptures and the passer has decided the endgame.',
+        'Te8+ aleja al rey antes de a8=D. Aunque las negras ganen la nueva dama, la torre blanca recaptura y el peón pasado decidió el final.',
+      ),
     ],
   },
   {
@@ -575,6 +736,30 @@ export const STRATEGY_LESSONS: Lesson[] = [
         arrows: [...arrows('threat', 'g5f7 d1f3'), ...arrows('key', 'c4f7')],
         marks: marks('weak', 'f7'),
       },
+      practical(
+        SPACE_DRILL_1,
+        'Black to move. White is undeveloped; use the open lines before the king escapes.',
+        'Juegan las negras. Las blancas están atrasadas; usa las líneas abiertas antes de que el rey escape.',
+        'f8b4 c2c3 d4c3',
+        'Bb4+ exploits the development lead immediately. When c3 blocks, dxc3 keeps opening lines instead of giving White time to coordinate.',
+        'Ab4+ explota la ventaja de desarrollo de inmediato. Cuando c3 bloquea, dxc3 sigue abriendo líneas en vez de dar tiempo a coordinarse.',
+      ),
+      practical(
+        SPACE_DRILL_2,
+        'White to move. Convert active pieces into concrete damage before Black finishes developing.',
+        'Juegan las blancas. Convierte las piezas activas en daño concreto antes de que las negras terminen el desarrollo.',
+        'e5f6 d8f6 d1d7',
+        'Bxf6 removes a defender and forces the queen offline. Rxd7 is the harvest: development mattered because it created targets first.',
+        'Axf6 elimina un defensor y desvía a la dama. Txd7 es la cosecha: el desarrollo importó porque primero creó objetivos.',
+      ),
+      practical(
+        SPACE_DRILL_3,
+        'White to move. Use the superior activity to strip the king before Black consolidates.',
+        'Juegan las blancas. Usa la actividad superior para desnudar al rey antes de que las negras consoliden.',
+        'e4f6 e7f6 d3h7 g8h7 d1d4',
+        'The combination opens the king while Black’s pieces are still passive. Space and development are spent here for something permanent.',
+        'La combinación abre al rey mientras las piezas negras siguen pasivas. Aquí el espacio y el desarrollo se invierten en algo permanente.',
+      ),
     ],
   },
   {
@@ -670,6 +855,30 @@ export const STRATEGY_LESSONS: Lesson[] = [
         arrows: arrows('route', 'c8d7 a8c8 b7b5'),
         marks: [...marks('key', 'b5'), ...marks('weak', 'c2')],
       },
+      practical(
+        INITIATIVE_DRILL_1,
+        'Black to move. Meet the early attack with a move that defends and develops.',
+        'Juegan las negras. Responde al ataque temprano con una jugada que defiende y desarrolla.',
+        'g7g6 h5h4 f6e5',
+        'g6 asks the queen a question while covering the immediate danger. After the retreat, fxe5 wins back the central pawn and the initiative.',
+        'g6 hace una pregunta a la dama mientras cubre el peligro inmediato. Tras la retirada, fxe5 recupera el peón central y la iniciativa.',
+      ),
+      practical(
+        INITIATIVE_DRILL_2,
+        'White to move. Remove the attacker first, then solve the remaining emergency.',
+        'Juegan las blancas. Elimina primero al atacante y luego resuelve la emergencia restante.',
+        'h4c4 e3e2 c1d2',
+        'Qxc4 is urgent because it removes Black’s most dangerous piece. Bd2 then covers the promotion square without panicking.',
+        'Dxc4 es urgente porque elimina la pieza negra más peligrosa. Después Ad2 cubre la casilla de coronación sin pánico.',
+      ),
+      practical(
+        INITIATIVE_DRILL_3,
+        'Black to move. Defend by creating a counter-threat strong enough to interrupt White’s plan.',
+        'Juegan las negras. Defiende creando una contraamenaza lo bastante fuerte para interrumpir el plan blanco.',
+        'e3e2 d1c2 e2e1q f8f4 f1g2',
+        'e2+ is active defence: the pawn promotes before White’s attack lands. Counterplay does not ignore the threat; it changes who must answer.',
+        'e2+ es defensa activa: el peón corona antes de que llegue el ataque blanco. El contrajuego no ignora la amenaza; cambia quién debe responder.',
+      ),
     ],
   },
 ]

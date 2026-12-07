@@ -883,12 +883,18 @@
         "Quale squilibrio indica più chiaramente il controgioco del Nero?",
         "Applica l’analisi in ordine. Il Bianco ha uno scacco che termina subito la partita.",
         "Perché esaminare l’idea avversaria prima dei tuoi scacchi, catture e attacchi?",
-        "Il …Nd4 nero attacca l’alfiere, ma il cavallo difendeva anche e5. Prima di giocare ciò che una mossa guadagna, chiedi che cosa restituisce: un difensore è partito, una linea si è aperta, una casa è stata abbandonata."
+        "Il …Nd4 nero attacca l’alfiere, ma il cavallo difendeva anche e5. Prima di giocare ciò che una mossa guadagna, chiedi che cosa restituisce: un difensore è partito, una linea si è aperta, una casa è stata abbandonata.",
+        "Tocca al bianco. Analizza prima le catture, non i piani: un pezzo sguarnito ne trascina un altro.",
+        "Tocca al bianco. Cattura l'alfiere indifeso, poi continua ad analizzare anche dopo lo scacco.",
+        "Tocca al bianco. Prima forza il re, poi continua a chiederti cosa lascia indifeso ogni risposta."
       ],
       "why": {
         "2": "Il Nero ha cambiato il pedone c contro il pedone d bianco. La colonna c semiaperta, l’espansione sul lato di donna e la lotta per d5 formano la mappa posizionale. Bisogna leggere la mappa prima di scegliere una mossa.",
         "3": "Qxf7 è matto perché l’alfiere in c4 protegge la donna e i pezzi neri bloccano tutte le vie di fuga. Gli scacchi vengono per primi nell’analisi: il matto rende irrilevante ogni altro squilibrio.",
-        "4": "L’analisi è ordinata per urgenza. Se l’avversario guadagna un pezzo o dà matto alla mossa successiva, la tua bella idea posizionale non accadrà mai. Prima neutralizza ciò che richiede risposta; poi imponi il tuo piano."
+        "4": "L’analisi è ordinata per urgenza. Se l’avversario guadagna un pezzo o dà matto alla mossa successiva, la tua bella idea posizionale non accadrà mai. Prima neutralizza ciò che richiede risposta; poi imponi il tuo piano.",
+        "6": "Rxd3 parte dal bersaglio più indifeso. La risposta del nero riconquista un pezzo, ma l'analisi continua: Rxd7 raccoglie il difensore rimasto scoperto.",
+        "7": "Nxc4 è solo la prima cattura. Quando Qxe3+ sembra un contrattacco, Nxe3 è la risposta calma che l'analisi doveva trovare.",
+        "8": "L'analisi non si ferma mai dopo una buona mossa. Scacco, cattura con scacco, e solo dopo si raccoglie il pezzo che il nero non può più difendere."
       },
       "options": {
         "2": [
@@ -912,12 +918,18 @@
         "Quando i cavalli superano più spesso gli alfieri?",
         "La lunga diagonale è aperta e la donna nera si trova su di essa. Usa la portata dell’alfiere.",
         "Che cosa rende esattamente “cattivo” un alfiere?",
-        "Se i tuoi pedoni occupano case chiare, il tuo alfiere di case scure protegge i buchi che essi non coprono. Cambia l’alfiere del colore dei pedoni fissi quando non ha futuro, non quello che tiene insieme la posizione."
+        "Se i tuoi pedoni occupano case chiare, il tuo alfiere di case scure protegge i buchi che essi non coprono. Cambia l’alfiere del colore dei pedoni fissi quando non ha futuro, non quello che tiene insieme la posizione.",
+        "Tocca al bianco. Usa la diagonale attiva dell'alfiere per attaccare la donna.",
+        "Tocca al bianco. Fai saltare il cavallo nella casa che i pezzi inchiodati non possono coprire.",
+        "Tocca al bianco. Riposiziona l'alfiere in modo che la sua lunga portata vinca il cavallo intrappolato."
       ],
       "why": {
         "2": "Il cavallo salta sopra il traffico e attacca entrambi i colori, quindi le catene bloccate lo limitano meno. Su una scacchiera aperta, la velocità a lungo raggio dell’alfiere vale di solito di più.",
         "3": "Bxf6 guadagna la donna per un alfiere: anche dopo la ripresa …gxf6, il Bianco ha cambiato un pezzo minore per il pezzo più potente. Nelle posizioni aperte, una lunga diagonale può trasformare un alfiere in un’arma tattica.",
-        "4": "Il colore da solo non condanna un alfiere. Il problema è una catena fissa di pedoni su quel colore che gli toglie diagonali. Se quei pedoni poi avanzano o vengono cambiati, lo stesso alfiere può diventare eccellente."
+        "4": "Il colore da solo non condanna un alfiere. Il problema è una catena fissa di pedoni su quel colore che gli toglie diagonali. Se quei pedoni poi avanzano o vengono cambiati, lo stesso alfiere può diventare eccellente.",
+        "6": "Bg5 è potente perché la posizione aperta dà portata all'alfiere. Se il nero lo cattura, la donna riprende e il pezzo leggero ha fatto il suo lavoro.",
+        "7": "Ne6+ sfrutta i salti del cavallo in una posizione affollata. Il re deve muoversi, e il cavallo arriva in c7 con una forchetta concreta.",
+        "8": "L'alfiere non ha fretta. Bc2 mantiene la diagonale, e dopo la mossa del re del nero il cavallo abbandonato viene raccolto."
       },
       "options": {
         "2": [
@@ -942,13 +954,19 @@
         "Il cavallo dominante ha trovato la casa dei suoi sogni. Trasforma quella stabilità in materiale.",
         "Una torre sull’unica colonna aperta è una risorsa posizionale. Non cambiarla automaticamente quando le torri si fronteggiano: la tua cattura può consegnare la colonna al pezzo che riprende. Rinforza prima; infiltra dopo.",
         "Quando le torri si fronteggiano su una colonna aperta, perché catturare per primo può essere sbagliato?",
-        "Qui il calcolo concreto batte la regola “non cambiare”. Usa la colonna aperta per concludere."
+        "Qui il calcolo concreto batte la regola “non cambiare”. Usa la colonna aperta per concludere.",
+        "Tocca al bianco. Usa la colonna aperta fino in fondo, all'ultima traversa.",
+        "Tocca al bianco. Libera la colonna, poi lascia che il cavallo centrale raccolga dal suo avamposto.",
+        "Tocca al bianco. Sacrifica la copertura, poi usa l'avamposto del cavallo prima che il nero possa ricostruire."
       ],
       "why": {
         "2": "Un avamposto combina sicurezza e utilità. Il sostegno mantiene il pezzo in posizione; l’assenza di un pedone avversario capace di cacciarlo rende la permanenza duratura. Senza entrambe le cose è solo un parcheggio temporaneo.",
         "3": "La forca è il raccolto concreto. Il controllo posizionale toglie prima all’avversario il potere di cacciare il tuo pezzo; poi quel pezzo usa la sua portata superiore per creare tattiche.",
         "5": "La colonna è la risorsa. Se catturare permette alla torre o alla donna avversaria di riprendere sulla stessa colonna, hai regalato esattamente ciò per cui stavi lottando. A volte, però, una tattica concreta — come il matto — prevale sulla regola.",
-        "6": "Rxe8 è matto: la colonna aperta ha permesso alla torre di raggiungere l’ultima traversa, mentre gli stessi pedoni neri chiudevano la fuga del re. Il controllo posizionale diventa decisivo quando raggiunge un bersaglio vulnerabile."
+        "6": "Rxe8 è matto: la colonna aperta ha permesso alla torre di raggiungere l’ultima traversa, mentre gli stessi pedoni neri chiudevano la fuga del re. Il controllo posizionale diventa decisivo quando raggiunge un bersaglio vulnerabile.",
+        "7": "Re8+ è la casa d'ingresso. Una volta spinto via il re, la stessa torre gira in orizzontale e raccoglie il pezzo che la colonna ha esposto.",
+        "8": "Il cambio in e8 consegna al bianco colonna e iniziativa. Nf6+ mostra poi perché contava il cavallo centrale stabile: forchetta su re e donna.",
+        "9": "Dopo che la struttura pedonale difensiva è stata distrutta, Ne6+ è sia scacco che forchetta. L'avamposto conta perché trasforma il controllo in tattica."
       },
       "options": {
         "2": [
@@ -973,13 +991,19 @@
         "Un pedone arretrato ha un vicino, ma quel vicino è troppo avanzato per difenderlo. Nella Najdorf, d6 è arretrato eppure giocabile: il Nero lotta per d5 e ha pezzi pronti a proteggerlo.",
         "I pedoni c neri sono raddoppiati, ma non automaticamente cattivi. Insieme controllano case centrali come b5 e d5. Chiedi che cosa controlla la struttura prima di definirla brutta.",
         "Quando i pedoni raddoppiati sono accettabili?",
-        "Il pedone arretrato in d6 è fisso ed esposto sulla colonna. Incassa la debolezza."
+        "Il pedone arretrato in d6 è fisso ed esposto sulla colonna. Incassa la debolezza.",
+        "Tocca al bianco. Spingi la punta centrale del pedone e attacca i pezzi che occupano le sue case.",
+        "Tocca al bianco. Trasforma il centro con la cattura di pedone, poi sfrutta la struttura danneggiata.",
+        "Tocca al bianco. Semplifica solo perché il re può invadere la struttura indebolita."
       ],
       "why": {
         "1": "Il pedone diventa più facile da attaccare man mano che i difensori spariscono. Un blocco gli impedisce di avanzare, i cambi riducono il controgioco e poi diversi pezzi possono attaccare un pedone che nessun pedone protegge.",
         "2": "Nxd5 guadagna il pedone perché nessun pedone nero vicino può riprendere. Questo è il problema a lungo termine del pedone isolato: alla fine i pezzi devono fare da babysitter, e le babysitter possono essere distratte o eliminate.",
         "5": "I pedoni raddoppiati, isolati e arretrati sono segnali d’allarme, non verdetti. Se controllano case chiave, aprono una colonna o procurano la coppia degli alfieri, il prezzo può valere la pena. I fatti concreti battono le etichette.",
-        "6": "I pedoni vicini sono troppo avanzati per proteggere d6, e la casa davanti è controllata. I pezzi pesanti raddoppiati sulla colonna trasformano una debolezza statica in materiale."
+        "6": "I pedoni vicini sono troppo avanzati per proteggere d6, e la casa davanti è controllata. I pezzi pesanti raddoppiati sulla colonna trasformano una debolezza statica in materiale.",
+        "7": "d5 è una mossa strutturale con forza immediata: sfonda il centro, sposta i difensori e vince il pezzo che la catena di pedoni non può mantenere.",
+        "8": "La cattura di pedone cambia la mappa centrale prima che i pezzi vengano cambiati. Dopo il cambio delle donne, exf6+ attacca da una struttura che il nero stesso ha contribuito a creare.",
+        "9": "Rxg8+ non è un cambio automatico. È una trasformazione: dopo l'uscita della torre, Kd6 raggiunge le debolezze pedonali fisse."
       },
       "options": {
         "1": [
@@ -1003,12 +1027,18 @@
         "Qual è il metodo difensivo più pulito contro un pedone passato?",
         "Non c’è nessun bloccatore. Spingi il pedone passato e reclama la futura donna.",
         "Un pedone passato esterno è potente perché trascina il difensore lontano dalla vera battaglia. Mentre il re o un pezzo insegue il pedone a, gli altri tuoi pezzi attaccano altrove.",
-        "Quale pedone passato è di solito il più pericoloso?"
+        "Quale pedone passato è di solito il più pericoloso?",
+        "Tocca al bianco. Spingi il pedone passato avanzato e costringi il difensore ad abbandonare il suo compito.",
+        "Tocca al bianco. Non cullare il passato: corri in avanti mentre il re è impegnato.",
+        "Tocca al bianco. Prima usa il passato come distrazione, poi incoronalo al momento giusto."
       ],
       "why": {
         "2": "Un pedone non può promuovere attraverso una casa occupata. Prima fermalo, poi accerchialo. Se l’attaccante non può eliminare il bloccatore, anche un pedone a una casa dalla promozione può essere innocuo.",
         "3": "Il pedone promuove con matto. I pedoni passati avanzati cambiano il valore di ogni pezzo intorno: i difensori devono prima fermare il pedone, anche se significa ignorare tutto il resto.",
-        "5": "L’avanzamento crea minacce immediate di promozione; il sostegno le rende difficili da fermare. Ancora meglio, i pezzi avversari diventano guardiani passivi, lasciandoti libero di creare una seconda debolezza altrove."
+        "5": "L’avanzamento crea minacce immediate di promozione; il sostegno le rende difficili da fermare. Ancora meglio, i pezzi avversari diventano guardiani passivi, lasciandoti libero di creare una seconda debolezza altrove.",
+        "6": "e7 trasforma la promozione in deviazione. La donna del nero deve fermare il pedone, e la donna del bianco vince il pezzo rimasto esposto.",
+        "7": "Ogni spinta accorcia la distanza dalla promozione. Il nero perde mosse a catturare l'altro pedone, ma il passato esterno arriva per primo all'ultima casa.",
+        "8": "Re8+ trascina via il re prima di a8=D. Anche quando il nero vince la nuova donna, la torre del bianco riprende e il passato ha deciso il finale."
       },
       "options": {
         "2": [
@@ -1032,12 +1062,18 @@
         "Hai più spazio. Che cosa dovresti normalmente evitare?",
         "Il Bianco ha sacrificato un pedone per lo sviluppo: tre pezzi sono attivi mentre il re nero è ancora al centro. È materiale contro tempo. Lo sviluppo è carburante temporaneo — usalo prima che evapori.",
         "Che cosa deve dare priorità il lato in ritardo di sviluppo?",
-        "Il Nero ha centralizzato il cavallo ma ha lasciato il re a casa. Trasforma lo sviluppo bianco in pressione concreta."
+        "Il Nero ha centralizzato il cavallo ma ha lasciato il re a casa. Trasforma lo sviluppo bianco in pressione concreta.",
+        "Tocca al nero. Il bianco è sottosviluppato; usa le linee aperte prima che il re scappi.",
+        "Tocca al bianco. Converti i pezzi attivi in danno concreto prima che il nero finisca lo sviluppo.",
+        "Tocca al bianco. Usa l'attività superiore per denudare il re prima che il nero si consolidi."
       ],
       "why": {
         "2": "Lo spazio premia l’attività. Ogni cambio riduce la folla nel campo del difensore e rende meno importante il territorio extra. Cambia quando guadagna qualcosa di concreto, non perché sembra sicuro.",
         "4": "Un vantaggio di sviluppo è mortale quando le linee si aprono. Il difensore deve recuperare: sviluppare, arroccare ed evitare nuove avventure per catturare pedoni. Quando gli eserciti sono pari, il vantaggio materiale può iniziare a contare.",
-        "5": "Nxf7 trascina fuori il re e Qf3+ rinnova l’attacco prima che il Nero possa coordinarsi. Il vantaggio di sviluppo non è decorativo: deve diventare linee aperte, re esposto o materiale mentre il difensore non è ancora pronto."
+        "5": "Nxf7 trascina fuori il re e Qf3+ rinnova l’attacco prima che il Nero possa coordinarsi. Il vantaggio di sviluppo non è decorativo: deve diventare linee aperte, re esposto o materiale mentre il difensore non è ancora pronto.",
+        "6": "Bb4+ sfrutta subito il vantaggio di sviluppo. Quando c3 blocca, dxc3 continua ad aprire linee invece di dare al bianco il tempo di coordinarsi.",
+        "7": "Bxf6 elimina un difensore e costringe la donna fuori linea. Rxd7 è il raccolto: lo sviluppo contava perché ha creato prima i bersagli.",
+        "8": "La combinazione apre il re mentre i pezzi del nero sono ancora passivi. Spazio e sviluppo vengono spesi qui per qualcosa di permanente."
       },
       "options": {
         "2": [
@@ -1062,12 +1098,18 @@
         "Il Bianco minaccia Qxf7 matto. Tocca al Nero: difenditi e allo stesso tempo poni una domanda alla donna.",
         "Il Nero ha difeso senza panico: …g6 ha attaccato la donna, poi …Nf6 ha bloccato la colonna e sviluppato. Copri la casa critica, limita le scelte dell’attaccante e recupera lo sviluppo.",
         "Qual è la mentalità giusta quando si difende contro un attacco pericoloso?",
-        "Superare un avversario alla pari è pressione paziente, non un knockout forzato. Migliora il pezzo peggiore, espanditi sul tuo lato forte, provoca una debolezza e poi attaccala. In questa struttura Najdorf il Nero spesso costruisce con …b5, una torre in c8 e pressione su c2."
+        "Superare un avversario alla pari è pressione paziente, non un knockout forzato. Migliora il pezzo peggiore, espanditi sul tuo lato forte, provoca una debolezza e poi attaccala. In questa struttura Najdorf il Nero spesso costruisce con …b5, una torre in c8 e pressione su c2.",
+        "Tocca al nero. Rispondi all'attacco precoce con una mossa che difende e sviluppa.",
+        "Tocca al bianco. Elimina prima l'attaccante, poi risolvi l'emergenza rimanente.",
+        "Tocca al nero. Difenditi creando una controminaccia abbastanza forte da interrompere il piano del bianco."
       ],
       "why": {
         "2": "Il lato con l’iniziativa impone il proprio programma: le minacce costringono alle risposte e ogni risposta riduce la libertà del difensore. Il materiale è uno squilibrio separato; a volte l’attività vale più di un pedone.",
         "3": "…g6 blocca il cammino della donna verso f7 e attacca la donna in h5. Una buona difesa è attiva quando possibile: risolve l’emergenza creando un problema all’attaccante. Nota anche il costo — le case scure ora sono più deboli.",
-        "5": "Difendere è un’abilità, non una cerimonia di resa. Costringi l’attaccante a dimostrare l’attacco mossa dopo mossa. Il materiale conta, ma attività, sicurezza del re e controgioco possono mantenere viva una posizione."
+        "5": "Difendere è un’abilità, non una cerimonia di resa. Costringi l’attaccante a dimostrare l’attacco mossa dopo mossa. Il materiale conta, ma attività, sicurezza del re e controgioco possono mantenere viva una posizione.",
+        "7": "g6 pone una domanda alla donna coprendo il pericolo immediato. Dopo la ritirata, fxe5 riconquista il pedone centrale e l'iniziativa.",
+        "8": "Qxc4 è urgente perché elimina il pezzo più pericoloso del nero. Poi Bd2 copre la casa di promozione senza panico.",
+        "9": "e2+ è difesa attiva: il pedone promuove prima che arrivi l'attacco del bianco. Il controgioco non ignora la minaccia; cambia chi deve rispondere."
       },
       "options": {
         "2": [
@@ -1091,13 +1133,19 @@
         "Tocca al Nero. Usa scacchi fino alla fine e non concedere al Bianco una mossa tranquilla.",
         "Nessuno scacco o cattura vincente? Passa al terzo livello: crea una minaccia. Attacca qualcosa di prezioso e mal difeso. Qui l’umile pedone g2 può attaccare la donna nera.",
         "Quale mossa usa correttamente il terzo livello?",
-        "Tocca al Bianco. Intrappola la donna usando l’attaccante più economico sulla scacchiera."
+        "Tocca al Bianco. Intrappola la donna usando l’attaccante più economico sulla scacchiera.",
+        "Tocca al nero. Analizza solo gli scacchi: spingi il re, poi cerca lo scacco successivo.",
+        "Tocca al bianco. Metti lo scacco di donna in cima all'analisi e completa la variante forzata.",
+        "Tocca al nero. Anche uno scacco di pedone può iniziare; continua ad analizzare finché la rete si chiude."
       ],
       "why": {
         "1": "Uno scacco può essere cattivo, ma non è mai tranquillo. L’avversario deve rispondere, quindi puoi calcolare repliche concrete invece di indovinare tra decine di mosse normali.",
         "2": "Rg5+ manda il re in h1, poi Qxf3 è matto. Controllare gli scacchi non serve a darne uno solo; serve a verificare se esiste ancora lo scacco successivo.",
         "4": "g4! attacca la donna con un pedone. Non ha una buona ritirata; prendere l’alfiere in g5 permette soltanto alla tua donna di ricatturarla. Le mosse tranquille sono utili in generale, ma qui non vincono nulla.",
-        "5": "g4 attacca la donna e chiude la sua fuga. Se prende l’alfiere, la tua donna la cattura. Scacchi e catture non vincevano subito, quindi l’attacco forzante ha fatto il lavoro."
+        "5": "g4 attacca la donna e chiude la sua fuga. Se prende l’alfiere, la tua donna la cattura. Scacchi e catture non vincevano subito, quindi l’attacco forzante ha fatto il lavoro.",
+        "6": "Rf1+ costringe il re in g2, e Rg1 è matto perché la gabbia è già sigillata. L'analisi mantiene tutta la variante forzata.",
+        "7": "Qd6+ lascia al re una sola direzione, e Qe7 è matto perché cavallo e alfiere controllano le uscite.",
+        "8": "h5+ trascina il re in h4, poi Ng6 è matto. La prima mossa funziona perché ogni casa di fuga è già controllata."
       },
       "options": {
         "1": [
@@ -1121,13 +1169,19 @@
         "Tocca al Nero. Usa la donna per attaccare contemporaneamente il re bianco e l’alfiere indifeso.",
         "Le torri fanno forchette su traverse e colonne. La torre nera può arrivare in d3 e guardare lateralmente entrambi i cavalli bianchi. Un pezzo ne attacca due; solo uno può salvarsi.",
         "Che cosa rende Rd3 un vero attacco doppio e non solo una centralizzazione?",
-        "Tocca al Nero. Metti la torre dove attacca entrambi i cavalli, poi incassane uno."
+        "Tocca al Nero. Metti la torre dove attacca entrambi i cavalli, poi incassane uno.",
+        "Tocca al bianco. Usa il cavallo per dare scacco e attaccare un secondo bersaglio.",
+        "Tocca al bianco. Centralizza il cavallo dove uno scacco crea una seconda minaccia.",
+        "Tocca al bianco. Usa la geometria della donna: scacco su una linea e attacco alla torre su un'altra."
       ],
       "why": {
         "1": "Un attacco doppio vince perché un difensore non può coprire due problemi indipendenti. I pezzi non difesi rendono reale la seconda minaccia invece di lasciarla soltanto visiva.",
         "2": "Qa5+ dà scacco su una diagonale mentre attacca b5 lungo la quinta traversa. Il Bianco deve rispondere allo scacco, quindi l’alfiere viene raccolto dopo.",
         "4": "La tattica è concreta: entrambi i cavalli sono attaccati immediatamente. Il Bianco può rispondere solo a una metà del problema, quindi il materiale si vince per forza.",
-        "5": "Rd3 colpisce b3 ed e3 insieme. Re1 salva un cavallo, ma l’altro resta indifeso. Gli attacchi doppi sono aritmetica: due minacce, una mossa, una risposta."
+        "5": "Rd3 colpisce b3 ed e3 insieme. Re1 salva un cavallo, ma l’altro resta indifeso. Gli attacchi doppi sono aritmetica: due minacce, una mossa, una risposta.",
+        "6": "Nd3+ dà scacco al re mirando a b2. Quando il re si muove, il cavallo raccoglie la torre indifesa.",
+        "7": "Nd6+ colpisce il re e la donna in f5. Siccome lo scacco viene prima, la donna non può essere salvata.",
+        "8": "La donna continua a dare scacco finché la sua diagonale raggiunge anche la torre indifesa. Due minacce, un difensore, una risposta di troppo poco."
       },
       "options": {
         "1": [
@@ -1151,13 +1205,19 @@
         "Tocca al Bianco. Devia il re, poi prendi ciò che difendeva.",
         "Un guardiano, due compiti. L’alfiere bianco attacca c5 e la torre attacca e6. La donna nera li copre entrambi. Dopo Bxc5 Qxc5, la donna è stata trascinata via da e6 — Rxe6 è il punto.",
         "Perché catturare il cavallo in d4 prima di toccare la torre in c2?",
-        "Tocca al Bianco. Elimina prima il difensore, poi prendi la torre che proteggeva."
+        "Tocca al Bianco. Elimina prima il difensore, poi prendi la torre che proteggeva.",
+        "Tocca al bianco. Elimina l'alfiere che difende e4, poi raccogli il cavallo.",
+        "Tocca al bianco. Cattura il difensore anche se costa la donna; conta cosa resta indifeso.",
+        "Tocca al bianco. Spezza la catena difensiva e continua a contare i pezzi rimasti indifesi."
       ],
       "why": {
         "1": "La torre è un’esca con uno scopo. Se il re la cattura, non difende più c7 e la donna cade. Questa è la deviazione: allontanare la guardia dal suo dovere.",
         "2": "Re7+ costringe il re ad allontanarsi da c7. Dopo Kxe7, Qxc7+ vince la donna nera perché la sua guardia del corpo ha cambiato casa.",
         "4": "Il cavallo è la guardia. Rxd4 lo elimina con tempo; quando il Nero ricattura, c2 non è più protetta e la donna bianca raccoglie la torre.",
-        "5": "Rxd4 elimina il cavallo che copriva c2. La donna nera ricattura, ma allora Qxc2 vince la torre. Conta i difensori prima di prendere."
+        "5": "Rxd4 elimina il cavallo che copriva c2. La donna nera ricattura, ma allora Qxc2 vince la torre. Conta i difensori prima di prendere.",
+        "6": "Nxc6 elimina il difensore, non solo un pezzo. Dopo bxc6 il cavallo in e4 non ha più protezione.",
+        "7": "Qxd7 elimina la donna che difendeva e7. Dopo che il cavallo ricattura la donna bianca, Bxe7 raccoglie l'alfiere ormai indifeso.",
+        "8": "Rxe6 elimina l'anello chiave. Dopo la ripresa, Qxd5 attacca pezzi che non si difendono più a vicenda."
       },
       "options": {
         "1": [
@@ -1181,13 +1241,19 @@
         "Tocca al Nero. Sacrifica una torre per attirare il re nel percorso dell’altra.",
         "Anche i re possono essere attratti. La torre in h2 può offrirsi in h7. Se il re accetta, cammina sulla casa esatta in cui la diagonale finale della donna si chiude intorno a lui.",
         "Che cosa rende Rxh7+ un’esca invece di un sacrificio casuale?",
-        "Tocca al Bianco. Attira il re nero su h7, poi completa lo schema di matto."
+        "Tocca al Bianco. Attira il re nero su h7, poi completa lo schema di matto.",
+        "Tocca al nero. Offri la donna così il re entra nella colonna della torre.",
+        "Tocca al nero. Sacrifica una torre così il re cammina sull'autostrada dell'altra torre.",
+        "Tocca al bianco. Lascia che il re catturi il cavallo, poi usa un pedone per trascinarlo in avanti."
       ],
       "why": {
         "1": "Il sacrificio cambia la casa del re. Quando è in f1, la geometria dell’ultima traversa è fatale e Rd1 è matto.",
         "2": "Rxf1+ non è un sacrificio casuale. Kxf1 è costretto a entrare nella linea fatale e Rd1 dà matto perché il re non può tornare indietro.",
         "4": "Il sacrificio ha una mappa: h7 è la casa su cui il re deve trovarsi perché Qh5 dia matto. Se prendere l’esca crea il bersaglio, l’esca è un’attrazione.",
-        "5": "Rxh7+ attira il re in avanti. Dopo Kxh7, Qh5 è matto perché il re è stato attirato fuori dal suo rifugio."
+        "5": "Rxh7+ attira il re in avanti. Dopo Kxh7, Qh5 è matto perché il re è stato attirato fuori dal suo rifugio.",
+        "6": "Catturare la donna mette il re in f1, esattamente dove Re1 è matto. L'esca funziona perché la cattura è forzata.",
+        "7": "Rxh2+ attira il re in avanti. Dopo Kxh2, la seconda torre usa la stessa colonna per dare matto.",
+        "8": "Il cavallo è un'esca. Quando il re è in g5, h4+ lo spinge lontano dal riparo e il re del bianco vince la corsa."
       },
       "options": {
         "1": [
@@ -1211,13 +1277,19 @@
         "Tocca al Bianco. Taglia la difesa della donna sulla torre, poi raccoglila.",
         "Lo sgombero è il tipo opposto di gioco di linee: un tuo pezzo si sposta con tempo. Il cavallo in h4 occupa la casa che vuole la donna bianca. Salta in g6 con scacco e libera h4.",
         "Perché lo sgombero è più forte della semplice ritirata del cavallo?",
-        "Tocca al Bianco. Libera h4 con una mossa forzante, poi usa quella casa per dare matto."
+        "Tocca al Bianco. Libera h4 con una mossa forzante, poi usa quella casa per dare matto.",
+        "Tocca al nero. Entra nelle linee difensive congestionate e mantieni l'attacco forzato.",
+        "Tocca al nero. Parcheggia l'alfiere sulla casa critica e lascia che la torre usi la linea liberata.",
+        "Tocca al bianco. Libera l'ultima traversa con scacco, poi concludi lungo di essa."
       ],
       "why": {
         "1": "L’interferenza è sostenuta. Qxb6 perderebbe la donna dopo Rxb6, quindi il Nero deve accettare che la torre in a5 abbia perso il suo difensore.",
         "2": "Bb6 blocca la diagonale ed è protetto dalla torre in b1. La donna deve ritirarsi, quindi Bxa5 vince la torre che prima difendeva.",
         "4": "Lo sgombero funziona quando la mossa che libera è forzante. Ng6+ apre la strada della donna verso h4 e inoltre trascina via da h7 il pedone difensore.",
-        "5": "Ng6+ libera h4 con scacco e allontana il pedone h. Poi Qh4 dà matto sulla casa che il cavallo ha gentilmente sgomberato."
+        "5": "Ng6+ libera h4 con scacco e allontana il pedone h. Poi Qh4 dà matto sulla casa che il cavallo ha gentilmente sgomberato.",
+        "6": "Qb2+ sfrutta il traffico intorno al re bianco. Dopo il passo forzato, Qxa1+ raccoglie la torre che la difesa non riusciva a tenere collegata.",
+        "7": "Bb7 libera la colonna a e crea una trappola. La donna del bianco non può difendere tutto, quindi l'invasione della torre vince materiale.",
+        "8": "Il sacrificio di cavallo apre la strada e forza il blocco della torre. Rd8+ e Rxf8 danno matto perché ogni interposizione è temporanea."
       },
       "options": {
         "1": [
@@ -1241,13 +1313,19 @@
         "Tocca al Nero. Usa la donna come ariete; la torre dietro è il vero raggio X.",
         "Uno zwischenzug è una mossa intermedia. Rxa4 sembra ovvia, ma allora Rxd8 vince l’alfiere nero. Prima il Nero inserisce Bb6+, spostando l’alfiere con scacco — poi la cattura è sicura.",
         "Perché Rxa4 immediata è un errore?",
-        "Tocca al Nero. Prima di prendere l’alfiere, inserisci lo scacco che salva."
+        "Tocca al Nero. Prima di prendere l’alfiere, inserisci lo scacco che salva.",
+        "Tocca al nero. Usa la donna come primo ariete; la torre dietro ricarica.",
+        "Tocca al nero. Inserisci lo scacco prima di prendere il materiale.",
+        "Tocca al nero. Sacrifica nella casa che la tua torre già attacca a raggi X."
       ],
       "why": {
         "1": "La donna è solo il primo ariete. Quando il Bianco la cattura, il raggio X della torre diventa reale e Rxd1 è matto.",
         "2": "Qxd1+ costringe la torre bianca a catturare. Poi Rxd1 dà matto perché la seconda torre nera faceva raggi X sulla casa da sempre.",
         "4": "La cattura ovvia ignora un alfiere indifeso dietro le quinte. Bb6+ lo salva prima con tempo; solo dopo il Nero incassa in a4.",
-        "5": "Bb6+ sposta l’alfiere nero indifeso con scacco. Dopo Kh1, Rxa4 è sicura perché il Bianco non ha più Rxd8. Non ricatturare mai in automatico."
+        "5": "Bb6+ sposta l’alfiere nero indifeso con scacco. Dopo Kh1, Rxa4 è sicura perché il Bianco non ha più Rxd8. Non ricatturare mai in automatico.",
+        "6": "Quando il bianco cattura la donna, il raggio X della torre diventa reale. Rxe1 è matto perché l'ultima traversa non era mai davvero difesa.",
+        "7": "Re3+ è la mossa intermedia. Prima migliora la torre attaccante con tempo, così Rxc4 è sicura dopo.",
+        "8": "La donna costringe la torre del bianco in c1. Poi la torre nascosta dietro la linea prende il controllo dell'attacco."
       },
       "options": {
         "1": [
@@ -1271,13 +1349,19 @@
         "Tocca al Nero. L’ultima traversa bianca è sovraccarica. Aprila e promuovi con matto.",
         "Le domande difensive di Fischer sono pratiche: il re può fuggire, un pezzo può catturare l’attaccante dell’ultima traversa e un altro può interporsi utilmente? Se tutte e tre le risposte sono no, è matto.",
         "Perché il Nero sacrifica la donna in f1 in questa combinazione di ultima traversa?",
-        "Tocca al Nero. Usa gli scacchi per strappare i difensori bianchi finché la torre può entrare."
+        "Tocca al Nero. Usa gli scacchi per strappare i difensori bianchi finché la torre può entrare.",
+        "Tocca al bianco. Elimina l'ultimo difensore dell'ultima traversa e fai entrare la torre.",
+        "Tocca al bianco. Spella l'ultima traversa uno scacco alla volta.",
+        "Tocca al bianco. Apri la porta della prigione con gli scacchi, poi completa il matto di torre."
       ],
       "why": {
         "1": "Luft significa aria. Un passo di pedone sembra lento, ma è tattico: dopo uno scacco in ultima traversa, il re può andare in h2 invece di essere matto nella sua gabbia.",
         "2": "Rd1+ costringe la torre bianca a lasciare c1 e catturare. Poi il pedone c ricattura in d1, promuove con scacco e il re bianco chiuso è matto.",
         "4": "La donna è il piede di porco. Ogni scacco elimina o trascina via un difensore dell’ultima traversa finché la torre nera entra in f1 con matto.",
-        "5": "Qf2+ spinge il re nell’angolo, Qf1+ attira la donna bianca e Rxf1 è matto. Lo schema è sistematico: eliminare ogni interposizione utile."
+        "5": "Qf2+ spinge il re nell’angolo, Qf1+ attira la donna bianca e Rxf1 è matto. Lo schema è sistematico: eliminare ogni interposizione utile.",
+        "6": "Qxf8+ trascina la donna del nero sulla casa fatale. Dopo il cambio, Rxf8 è matto perché il re non ha aria.",
+        "7": "Ogni scacco elimina o trascina via un difensore. Quando la torre arriva finalmente in f8, non resta alcuna casa di fuga.",
+        "8": "La donna costringe re e torre sulla stessa linea. Rxd8 dà matto perché la gabbia dell'ultima traversa è ancora chiusa."
       },
       "options": {
         "1": [
@@ -1301,13 +1385,19 @@
         "Tocca al Bianco. Strappa la copertura di h7, continua a dare scacchi e chiudi la rete.",
         "Le combinazioni concatenano motivi. La donna bianca vuole h7, ma il cavallo in e4 blocca la sua diagonale. Nf6+ è sgombero, sacrificio ed eliminazione del difensore in una sola mossa.",
         "Perché iniziare con Nf6+ invece di giocare subito Qh7?",
-        "Tocca al Bianco. Libera la diagonale della donna con un sacrificio forzante, poi dai matto."
+        "Tocca al Bianco. Libera la diagonale della donna con un sacrificio forzante, poi dai matto.",
+        "Tocca al bianco. Conta le uscite, poi chiudi la rete con gli scacchi.",
+        "Tocca al bianco. Prima elimina la torre difensiva, poi usa la casa della donna.",
+        "Tocca al nero. Concatena gli scacchi finché la torre finale atterra dentro la rete."
       ],
       "why": {
         "1": "Una sola uscita scoperta confuta tutto l’attacco. Calcola gli scacchi e le risposte del re; se tutte finiscono dentro la rete, il sacrificio è corretto.",
         "2": "Rxg7+ elimina la copertura difensiva. Dopo la ricattura forzata, Qh6+ controlla le uscite e Qxg7 completa una rete costruita da donna, cavallo e torre.",
         "4": "La prima mossa risolve due problemi insieme: libera la linea della donna ed elimina il difensore. È questo che la rende una combinazione, non un trucco di un solo motivo.",
-        "5": "Nf6+ libera e4 con scacco ed elimina il cavallo che difendeva h7. Quando gxf6 apre il rifugio del re, Qh7 è matto."
+        "5": "Nf6+ libera e4 con scacco ed elimina il cavallo che difendeva h7. Quando gxf6 apre il rifugio del re, Qh7 è matto.",
+        "6": "Qg4+ costringe il re nell'angolo, dove Qg7 è matto. La rete funziona perché ogni casa di fuga era già coperta.",
+        "7": "Rf8+ elimina la torre che blocca la linea di matto. Qxf8 dà matto perché il re non ha mai ottenuto una vera uscita.",
+        "8": "Gli scacchi di donna trascinano re e cavallo lontano dall'angolo. Rxh1 è matto perché la combinazione ha eliminato l'ultimo pezzo di copertura."
       },
       "options": {
         "1": [
@@ -2630,13 +2720,18 @@
         "Tocca al Bianco. Avvia l’attacco di minoranza e continua se il Nero cattura il pedone.",
         "La leva è finita, ma la lezione no. Il Nero non ha più il pedone c6; restano il pedone b7 arretrato e il pedone a7 fissato. Prima vinci la posizione: occupa colonne e case di ingresso prima di catturare.",
         "Tocca al Bianco. Usa la colonna aperta prima che il Nero riorganizzi la difesa.",
-        "Che cosa ha davvero vinto l’attacco di minoranza a questo punto?"
+        "Che cosa ha davvero vinto l’attacco di minoranza a questo punto?",
+        "Tocca al bianco. Avvia la leva di minoranza prima che il nero abbia tempo di riorganizzarsi.",
+        "Tocca al bianco. La leva ha fatto il suo lavoro; fissa la torre sul pedone bloccato.",
+        "Ora converti tu: mantieni fissi i bersagli sul lato di donna, attiva le torri e vinci col pedone in più."
       ],
       "why": {
         "1": "Dopo b5 cxb5, axb5 è il punto chiave. Il Bianco cambia un piccolo pedone, lascia pedoni arretrati al Nero e apre colonne per le torri.",
         "2": "b5 costringe a decidere. Dopo cxb5 axb5 il pedone c6 è sparito, ma b7 è arretrato e a7 fissato: bersagli permanenti per il finale.",
         "4": "Ta5 si attacca ad a7, prepara il raddoppio sulla colonna a e mantiene il Nero passivo. La debolezza non scapperà; l’attività la rende impossibile da difendere.",
-        "5": "È un attacco posizionale. Non deve vincere subito materiale: crea pedoni da sorvegliare e torri più attive dei loro difensori."
+        "5": "È un attacco posizionale. Non deve vincere subito materiale: crea pedoni da sorvegliare e torri più attive dei loro difensori.",
+        "6": "b5 cambia il piccolo pedone attaccante nella catena del nero. Dopo cxb5 axb5, i pedoni del lato di donna sono bersagli fissi invece di una maggioranza sana.",
+        "7": "Ra5 usa la colonna aperta prima che il nero possa coordinarsi. La pressione nel finale significa legare i difensori a una debolezza prima di prenderla."
       },
       "options": {
         "1": [
@@ -2660,13 +2755,18 @@
         "Non affrettare il cavallo. Migliora prima il re, poi poni una domanda alla catena di pedoni fissata.",
         "Come deve continuare il Bianco la presa?",
         "Quando re e pedoni controllano le case chiare, il cavallo salta nei buchi scuri. L’alfiere non può contesterne nessuno.",
-        "Tocca al Bianco. Manda il cavallo nei buchi delle case scure."
+        "Tocca al Bianco. Manda il cavallo nei buchi delle case scure.",
+        "Tocca al bianco. Usa la forchetta di cavallo per vincere l'alfiere che non può scappare.",
+        "Tocca al bianco. Centralizza il cavallo con scacco e costringi l'alfiere a cadere in una forchetta fatale.",
+        "Gioca tu la stretta: migliora il re, usa i buchi scuri e trasforma il pedone in più in vittoria."
       ],
       "why": {
         "1": "Il confronto è concreto, non una religione. Qui ogni pedone nero fissato su una casa chiara è una porta chiusa per l’alfiere e un invito scuro per il cavallo.",
         "2": "Rf2 centralizza il re mentre nulla può scappare. Poi c4 attacca la struttura stessa; quando i pedoni fissati si muovono, le case scure si aprono di più.",
         "3": "La struttura dell’ala di donna è il muro della prigione dell’alfiere, quindi attaccala. Le spinte sull’ala di re non cambiano ciò che conta e danno al Nero il tempo di riorganizzare la difesa.",
-        "5": "Cd6 invade la posizione e attacca f7. L’alfiere nero vive nell’altro complesso cromatico, quindi può solo guardare il cavallo atterrare."
+        "5": "Cd6 invade la posizione e attacca f7. L’alfiere nero vive nell’altro complesso cromatico, quindi può solo guardare il cavallo atterrare.",
+        "6": "Nc1+ attacca re e alfiere contemporaneamente. Dopo che il re si muove, il cavallo cattura il pezzo che le case scure non hanno potuto salvare.",
+        "7": "Nd4+ spinge il re sulla stessa geometria dell'alfiere. I pezzi scompaiono, ma il re bianco entra per primo nel finale di pedoni."
       },
       "options": {
         "1": [
@@ -2690,13 +2790,18 @@
         "Tocca al Bianco. Migliora l’alfiere senza allentare nessuna vite difensiva.",
         "Contro un cavallo, il superpotere dell’alfiere è la distanza. Un solo alfiere attacca b7 e h5 su ali opposte, mentre tutti i pedoni bianchi occupano case scure e lasciano aperta la diagonale chiara.",
         "Tocca al Bianco. L’alfiere domina già entrambe le ali. Usa quella distrazione per entrare con il tuo re.",
-        "Quando dovresti valutare di cambiare il tuo alfiere buono?"
+        "Quando dovresti valutare di cambiare il tuo alfiere buono?",
+        "Tocca al bianco. Cambia il buon alfiere solo perché il finale di pedoni è concreto.",
+        "Tocca al bianco. Migliora prima il re, poi lascia che l'alfiere a lungo raggio catturi il cavallo.",
+        "Converti tu il finale col buon alfiere: usa i bersagli lontani, entra col re e vinci."
       ],
       "why": {
         "1": "“Buono” è una descrizione del lavoro, non un colore. Questo alfiere attacca h5, domina la grande diagonale e tiene occupate tutte le pedine nere contemporaneamente.",
         "2": "Ae2 mantiene la pressione su h5 e copre anche c4. L’alfiere non perde influenza mentre il Bianco prepara a passare la mossa al Nero.",
         "4": "Rd4 e Rc5 usano il corridoio scuro mentre il cavallo spende una mossa per dare scacco. L’alfiere continua ad attaccare entrambe le ali, quindi il Nero non può liberare il cavallo senza abbandonare un pedone.",
-        "5": "Anche un pezzo dominante è un mezzo, non un trofeo. Cambialo solo quando la trasformazione dà al re o ai pedoni qualcosa di concreto."
+        "5": "Anche un pezzo dominante è un mezzo, non un trofeo. Cambialo solo quando la trasformazione dà al re o ai pedoni qualcosa di concreto.",
+        "6": "Bxf4 elimina il cavallo, ma il punto è ciò che segue: Ke4 e dxe5+ trasformano la massa di pedoni danneggiata in bersagli prima che il nero possa riorganizzarsi.",
+        "7": "Ke4 stringe la rete prima della cattura. Una volta che il nero perde una mossa, Bxf5+ mostra perché l'alfiere dominava il cavallo a distanza."
       },
       "options": {
         "1": [
@@ -2720,13 +2825,18 @@
         "Che cosa rende così potente la settima traversa?",
         "Le torri vanno dietro i pedoni passati. La torre bianca sostiene il pedone a senza bloccarlo; quella nera è davanti, ridotta a un semplice ingombro.",
         "La tua torre occupa già la posizione ideale. Usa la risorsa che protegge.",
-        "Perché la torre nera è passiva anche se blocca il pedone?"
+        "Perché la torre nera è passiva anche se blocca il pedone?",
+        "Tocca al bianco. Rendi prima attiva la torre; i pedoni resteranno lì.",
+        "Tocca al bianco. Usa gli scacchi per cambiare la torre nemica e trascinare il re lontano dal pedone passato.",
+        "Converti tu il finale di torri: invadi la settima traversa, immobilizza il nero e usa il pedone in più."
       ],
       "why": {
         "1": "Te7 attacca i pedoni non avanzati sulla settima traversa e limita il re nero. Una torre in settima vale spesso più di un pedone perché tutto diventa fragile.",
         "2": "La maggior parte dei pedoni inizia su quella traversa. Quando la torre arriva lì, attacca più bersagli contemporaneamente e il re ha quasi zero mosse.",
         "4": "La torre non deve muoversi: è già attiva dietro il pedone passato. Spingere a6 incatena la torre nera ad a8 e avvicina la promozione.",
-        "5": "Un blocco può essere anche una prigione. La torre deve restare a guardare; intanto il re bianco è libero di attaccare l’altra ala."
+        "5": "Un blocco può essere anche una prigione. La torre deve restare a guardare; intanto il re bianco è libero di attaccare l’altra ala.",
+        "6": "Rxh5+ forza una risposta e mantiene la torre in movimento laterale attraverso la massa di pedoni. L'attività viene prima del conteggio del materiale.",
+        "7": "Rf8+ e Rxf4+ eliminano il difensore attivo. Quando il re ricattura, è troppo lontano, e a5 crea il pedone passato esterno decisivo."
       },
       "options": {
         "2": [
@@ -2750,13 +2860,18 @@
         "Il re nero è legato al pedone a. Apri adesso il secondo fronte.",
         "Diverse piccole debolezze possono diventare una rete. Il Nero deve difendere pedoni e case di ingresso con pochissime mosse. Quando ogni risposta peggiora qualcosa, la posizione è zugzwang.",
         "Tocca al Bianco. Triangola con il re e restituisci la mossa al Nero.",
-        "Perché i giocatori forti a volte “sprecano” un tempo in un finale vincente?"
+        "Perché i giocatori forti a volte “sprecano” un tempo in un finale vincente?",
+        "Tocca al bianco. Il nero è occupato sul lato di donna; apri il secondo fronte con re e pedoni.",
+        "Tocca al bianco. Triangola col re e costringi il difensore a scegliere quale debolezza muore prima.",
+        "Gioca tu la conversione: usa il pedone a come catena, attacca la seconda debolezza sul lato di re e vinci."
       ],
       "why": {
         "1": "Niente fretta. a6 permette di bloccare o catturare in condizioni migliori, mentre Rf4 attacca prima la seconda debolezza. Il pedone passato è una catena, non un biglietto della lotteria.",
         "2": "Il re nero non può essere in due posti. Mentre insegue il pedone a5, il re bianco divora l’ala di re: la seconda debolezza crolla per prima.",
-        "4": "Il re percorre c3-d2-c2 per tornare in c3 con il tratto al Nero. Nulla è ancora vinto; il difensore sta semplicemente finendo le mosse accettabili.",
-        "5": "Lo zugzwang è un’arma. Se ogni mossa difensiva abbandona un pedone, una casa di ingresso o il blocco, perdere un tempo può essere il modo più preciso di vincere."
+        "4": "Il re percorre c3-b2-c2 per tornare su c3 con la mossa al nero. Non si vince ancora nulla; il difensore sta semplicemente esaurendo le mosse accettabili.",
+        "5": "Lo zugzwang è un’arma. Se ogni mossa difensiva abbandona un pedone, una casa di ingresso o il blocco, perdere un tempo può essere il modo più preciso di vincere.",
+        "6": "Kg7 fissa prima il lato di re, poi f5 lo apre. Il passato sull'altra ala ha reso la difesa troppo lenta per coprire tutto.",
+        "7": "Il re non corre in avanti. Trasferisce la mossa, raggiunge d4 al momento giusto, e i pedoni sparsi del nero diventano finalmente catturabili."
       },
       "options": {
         "1": [
@@ -2781,14 +2896,19 @@
         "Il Bianco ha una maggioranza di due contro uno sull’ala di donna. Non è decorativa: cambiare un pedone lascia un pedone passato esterno che trascina lontano il re avversario.",
         "Tocca al Bianco. Trasforma la maggioranza in un pedone passato esterno.",
         "Perché un pedone passato esterno è così prezioso?",
-        "La tua maggioranza di tre contro due è pronta. Crea subito il pedone passato."
+        "La tua maggioranza di tre contro due è pronta. Forza subito la concessione sul lato di re.",
+        "Tocca al nero. Sfida prima la massa di pedoni, poi attiva il re attraverso la breccia.",
+        "Tocca al bianco. La maggioranza è pronta; aprila e fabbrica il pedone passato.",
+        "Ora gioca tu: attiva il re, crea il passato esterno e converti il pedone in più."
       ],
       "why": {
         "1": "Re4 centralizza e tiene aperte entrambe le direzioni. Da qui il re può attaccare l’ala di donna o spostarsi verso l’ala di re secondo la risposta nera.",
         "2": "Una spinta di pedone è un impegno. Metti prima il re dove può attaccare, difendere e fare da guida; allora la spinta avrà sostegno e scopo.",
         "4": "b5 cambia il pedone più avanzato. Dopo axb5 il pedone b bianco rimasto è passato e lontano dall’ala di re: il re nero deve viaggiare molto per fermarlo.",
         "5": "Il pedone passato spesso è prima una distrazione e poi una donna. Quando il difensore attraversa la scacchiera per fermarlo, il tuo re attacca tutto ciò che è rimasto indietro.",
-        "6": "f5+ è la leva. Se il Nero cattura, il Bianco ricattura e appare un pedone passato; se rifiuta, il re viene respinto e la maggioranza continua ad avanzare."
+        "6": "h5 è la leva precisa. Attacca g6 prima che il nero possa coordinarsi; che il nero catturi o permetta hxg6, la maggioranza ha forzato una concessione strutturale permanente.",
+        "7": "h5 costringe la struttura a dichiararsi. Quando il bianco spinge, Kf5 usa il percorso di case scure appena aperto nella posizione.",
+        "8": "f5 è la leva. Dopo la cattura, e6 crea un passato il cui unico scopo è trascinare il re del nero lontano dagli altri pedoni."
       },
       "options": {
         "2": [

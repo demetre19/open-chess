@@ -24,6 +24,52 @@ const NO_LUFT = 'r5k1/5ppp/8/8/8/8/5PPP/6K1 w - - 0 1'
 const LUFT = 'r5k1/5ppp/8/8/8/7P/5PP1/6K1 w - - 0 1'
 const NET_ROOK = '1r4r1/2q2ppk/2pb1n2/1p2pN1p/4P3/4Q1RP/PP3PP1/R5K1 w - - 0 26'
 const NET_CLEAR = 'r2q1rk1/pp2bpp1/2p1b2p/4P3/3PNn2/1P1Q3P/P4BP1/1BR2RK1 w - - 5 26'
+// Fresh hands-on positions adapted from the CC0 Lichess puzzle corpus. Each solution was
+// checked with Stockfish before insertion; the comments show the solver-visible line in SAN.
+const TSCAN_DRILL_1 = '1R2R3/p7/1p1k3p/1Pb5/P5p1/6P1/5r1P/7K b - - 7 41' // Rf1+ Kg2 Rg1#
+const TSCAN_DRILL_2 = '3r1k2/p2n3p/1p2Bpp1/2r2N2/4q3/6QP/P5P1/5R1K w - - 2 41' // Qd6+ Ke8 Qe7#
+const TSCAN_DRILL_3 = '4r1k1/p1R1n2p/4N3/5r2/6K1/6PP/P3R3/8 b - - 4 46' // h5+ Kh4 Ng6#
+
+const DOUBLE_DRILL_1 = '8/p7/2R3p1/4Nn2/2P2k1p/7K/Pr6/8 w - - 4 51' // Nd3+ Kg5 Nxb2
+const DOUBLE_DRILL_2 = 'r3k2r/pp3ppp/n1p1b3/1N1p1q2/3P4/1BP5/PP4PP/R1BQ3K w kq - 0 15' // Nd6+ Kd7 Nxf5
+const DOUBLE_DRILL_3 = '6k1/5p1p/Q3p3/1p3q2/7P/P5P1/3r1P2/4R1K1 w - - 1 38' // Qc8+ Kg7 Qc3+ Qf6 Qxd2
+
+const DEFENDER_DRILL_1 = '1r2kr2/pp3p1p/2b1p3/4N3/2P1n3/1N1B4/P3KP1P/6R1 w - - 5 22' // Nxc6 bxc6 Bxe4
+const DEFENDER_DRILL_2 = 'r4rk1/pp1qbppp/4pn2/6B1/4p3/P1NQ4/1PP2PPP/R4RK1 w - - 0 15' // Qxd7 Nxd7 Bxe7
+const DEFENDER_DRILL_3 = '4rrk1/p1q3pp/3bb3/Np1n1p2/1Ppp1P2/P2P1QNP/2PB2P1/R3R1K1 w - - 2 21' // Rxe6 Rxe6 Qxd5
+
+const DECOY_DRILL_1 = '4r1k1/pp2rp1p/5Rp1/1q6/P7/1P4Q1/5PPP/5RK1 b - - 0 22' // Qxf1+ Kxf1 Re1#
+const DECOY_DRILL_2 = '3r3r/4kp2/4p1p1/4P3/2Q2P2/4q3/P5PP/2R2R1K b - - 2 27' // Rxh2+ Kxh2 Rh8#
+const DECOY_DRILL_3 = '8/8/5k2/5pnp/8/5NKP/6P1/8 w - - 12 67' // Nxg5 Kxg5 h4+ Kf6 Kf4
+
+const LINES_DRILL_1 = '2b5/p1p2kqp/1p1p2p1/3P4/1PP5/4QPn1/P2K2P1/R3R3 b - - 12 37' // Qb2+ Kd1 Qxa1+
+const LINES_DRILL_2 = 'Q1b2rk1/2q2p1p/1p2pbp1/pP6/2P5/P2B1N2/5PPP/3R1RK1 b - - 0 20' // Bb7 Qa7 Ra8 Qxa8+ Bxa8
+const LINES_DRILL_3 = '5r1k/p3Nppp/1p1Np3/1Pr1P3/7P/2P2bq1/P5P1/3R2K1 w - - 0 32' // Nxf7+ Rxf7 Rd8+ Rf8 Rxf8#
+
+const XRAY_DRILL_1 = '5r1k/3p2bp/p4pp1/qp1Pr3/8/1Q4B1/PP2RPPP/4R1K1 b - - 0 23' // Qxe1+ Rxe1 Rxe1#
+const XRAY_DRILL_2 = '8/p1r3pk/8/3R4/2Rp4/3r1P2/P3K1PP/8 b - - 0 36' // Re3+ Kd2 Rxc4
+const XRAY_DRILL_3 = '2r2r1k/2R2ppp/p3P3/1p6/5N2/3BPN2/Pq3PPP/2R3K1 b - - 2 25' // Qxc1+ Rxc1 Rxc1+
+
+const BACKRANK_DRILL_1 = 'rn1q1r1k/p1b3pp/2p4N/P2pp3/1pPP1QP1/7P/1P6/R4RK1 w - - 2 23' // Qxf8+ Qxf8 Rxf8#
+const BACKRANK_DRILL_2 = '2r2nk1/p5pp/bp2p3/3pP1q1/3P4/1P3QP1/P2N2B1/5RK1 w - - 2 24' // Qf7+ Kh8 Qxf8+ Rxf8 Rxf8#
+const BACKRANK_DRILL_3 = 'r3k1nr/pp2npp1/2p4p/4q2P/8/2N1B3/PPPQb1P1/3R2KR w kq - 0 16' // Qd7+ Kf8 Qd8+ Rxd8 Rxd8#
+
+const NET_DRILL_1 = '3r1rk1/p3R2p/2p2p2/1pP5/1n1P1P2/1q4P1/1B2Q2P/2K1R3 w - - 4 33' // Qg4+ Kh8 Qg7#
+const NET_DRILL_2 = '4r2k/2q4r/2p4Q/p5P1/1p1Pp1P1/2P1N2P/PP6/4bRK1 w - - 1 29' // Rf8+ Rxf8 Qxf8#
+const NET_DRILL_3 = '6k1/pBp2ppp/7r/1P5q/2PP2b1/P5N1/3Q1PP1/R5K1 b - - 8 25' // Qh2+ Kf1 Qh1+ Nxh1 Rxh1#
+
+/** Compact authoring helper for the added hands-on drills: arrow the first solver move. */
+const practical = (fen: string, en: string, es: string, line: string, whyEn: string, whyEs: string) => {
+  const moves = line.split(' ')
+  return {
+    kind: 'puzzle' as const,
+    fen,
+    text: l(en, es),
+    moves,
+    why: l(whyEn, whyEs),
+    arrows: arrows('key', moves[0]),
+  }
+}
 
 export const TACTICS_LESSONS: Lesson[] = [
   {
@@ -110,6 +156,30 @@ export const TACTICS_LESSONS: Lesson[] = [
         ),
         arrows: [...arrows('key', 'g2g4'), ...arrows('threat', 'h5g5 d2g5')],
       },
+      practical(
+        TSCAN_DRILL_1,
+        'Black to move. Scan only checks: drive the king, then look for the next check.',
+        'Juegan las negras. Revisa solo jaques: empuja al rey y busca el siguiente jaque.',
+        'f2f1 h1g2 f1g1',
+        'Rf1+ forces the king onto g2, and Rg1 is mate because the box is already sealed. The scan keeps the whole line forcing.',
+        'Tf1+ obliga al rey a pasar a g2, y Tg1 es mate porque la caja ya está cerrada. El escaneo mantiene forzosa toda la línea.',
+      ),
+      practical(
+        TSCAN_DRILL_2,
+        'White to move. Put the queen check first in the scan and finish the forced line.',
+        'Juegan las blancas. Pon el jaque de dama primero en el escaneo y termina la línea forzada.',
+        'g3d6 f8e8 d6e7',
+        'Qd6+ leaves the king only one direction, and Qe7 is mate because the knight and bishop control the exits.',
+        'Dd6+ deja al rey una sola dirección, y De7 es mate porque el caballo y el alfil controlan las salidas.',
+      ),
+      practical(
+        TSCAN_DRILL_3,
+        'Black to move. Even a pawn check can start it; keep scanning until the net closes.',
+        'Juegan las negras. Incluso un jaque de peón puede empezarla; sigue revisando hasta cerrar la red.',
+        'h7h5 g4h4 e7g6',
+        'h5+ drags the king to h4, then Ng6 is mate. The first move works because every flight square is already owned.',
+        'h5+ arrastra al rey a h4, y después Cg6 es mate. La primera jugada funciona porque todas las salidas ya están controladas.',
+      ),
     ],
   },
   {
@@ -195,6 +265,30 @@ export const TACTICS_LESSONS: Lesson[] = [
         ),
         arrows: [...arrows('key', 'd8d3'), ...arrows('threat', 'd3b3 d3e3')],
       },
+      practical(
+        DOUBLE_DRILL_1,
+        'White to move. Use the knight to check and attack a second target.',
+        'Juegan las blancas. Usa el caballo para dar jaque y atacar un segundo objetivo.',
+        'e5d3 f4g5 d3b2',
+        'Nd3+ checks the king while aiming at b2. Once the king moves, the knight collects the loose rook.',
+        'Cd3+ da jaque al rey mientras apunta a b2. Cuando el rey se mueve, el caballo captura la torre suelta.',
+      ),
+      practical(
+        DOUBLE_DRILL_2,
+        'White to move. Centralize the knight where one check creates a second threat.',
+        'Juegan las blancas. Centraliza el caballo donde un jaque crea una segunda amenaza.',
+        'b5d6 e8d7 d6f5',
+        'Nd6+ hits the king and the queen on f5. Because the check comes first, the queen cannot be saved.',
+        'Cd6+ golpea al rey y a la dama de f5. Como el jaque va primero, la dama no puede salvarse.',
+      ),
+      practical(
+        DOUBLE_DRILL_3,
+        'White to move. Use the queen’s geometry: check on one line and attack a rook on another.',
+        'Juegan las blancas. Usa la geometría de la dama: jaque en una línea y ataque a una torre en otra.',
+        'a6c8 g8g7 c8c3 f5f6 c3d2',
+        'The queen keeps checking until her diagonal also reaches the loose rook. Two threats, one defender, one answer too few.',
+        'La dama sigue dando jaques hasta que su diagonal también llega a la torre suelta. Dos amenazas, un defensor y una respuesta de menos.',
+      ),
     ],
   },
   {
@@ -281,6 +375,30 @@ export const TACTICS_LESSONS: Lesson[] = [
         ),
         arrows: [...arrows('key', 'd1d4'), ...arrows('threat', 'a4c2')],
       },
+      practical(
+        DEFENDER_DRILL_1,
+        'White to move. Remove the bishop that guards e4, then collect the knight.',
+        'Juegan las blancas. Elimina el alfil que defiende e4 y luego cobra el caballo.',
+        'e5c6 b7c6 d3e4',
+        'Nxc6 removes the defender, not merely a piece. After bxc6 the knight on e4 has no guard left.',
+        'Cxc6 elimina al defensor, no solo una pieza. Tras bxc6, el caballo de e4 se queda sin guardia.',
+      ),
+      practical(
+        DEFENDER_DRILL_2,
+        'White to move. Capture the defender even when it costs the queen; count what becomes loose.',
+        'Juegan las blancas. Captura al defensor aunque cueste la dama; cuenta lo que queda suelto.',
+        'd3d7 f6d7 g5e7',
+        'Qxd7 removes the queen that guarded e7. After the knight recaptures White’s queen, Bxe7 collects the now-undefended bishop.',
+        'Dxd7 elimina la dama que defendía e7. Cuando el caballo recaptura la dama blanca, Axe7 cobra el alfil que quedó sin defensa.',
+      ),
+      practical(
+        DEFENDER_DRILL_3,
+        'White to move. Break the defensive chain and keep counting the pieces left loose.',
+        'Juegan las blancas. Rompe la cadena defensiva y sigue contando las piezas que quedan sueltas.',
+        'e1e6 e8e6 f3d5',
+        'Rxe6 removes the key link. After the recapture, Qxd5 attacks pieces that no longer defend one another.',
+        'Txe6 elimina el eslabón clave. Tras la recaptura, Dxd5 ataca piezas que ya no se defienden entre sí.',
+      ),
     ],
   },
   {
@@ -366,6 +484,30 @@ export const TACTICS_LESSONS: Lesson[] = [
         ),
         arrows: [...arrows('key', 'h2h7'), ...arrows('threat', 'g4h5')],
       },
+      practical(
+        DECOY_DRILL_1,
+        'Black to move. Offer the queen so the king steps into the rook’s file.',
+        'Juegan las negras. Ofrece la dama para que el rey entre en la columna de la torre.',
+        'b5f1 g1f1 e7e1',
+        'Taking the queen puts the king on f1, exactly where Re1 is mate. The bait works because the capture is forced.',
+        'Tomar la dama coloca al rey en f1, justo donde Te1 es mate. El cebo funciona porque la captura es forzada.',
+      ),
+      practical(
+        DECOY_DRILL_2,
+        'Black to move. Sacrifice one rook so the king walks onto the other rook’s highway.',
+        'Juegan las negras. Sacrifica una torre para que el rey camine hacia la autopista de la otra.',
+        'h8h2 h1h2 d8h8',
+        'Rxh2+ pulls the king forward. After Kxh2, the second rook uses the same file to deliver mate.',
+        'Txh2+ atrae al rey hacia adelante. Tras Rxh2, la segunda torre usa la misma columna para dar mate.',
+      ),
+      practical(
+        DECOY_DRILL_3,
+        'White to move. Let the king capture the knight, then use a pawn to drag him forward.',
+        'Juegan las blancas. Deja que el rey capture el caballo y luego usa un peón para arrastrarlo.',
+        'f3g5 f6g5 h3h4 g5f6 g3f4',
+        'The knight is bait. Once the king stands on g5, h4+ drives him away from shelter and White’s king wins the race.',
+        'El caballo es el cebo. Cuando el rey está en g5, h4+ lo aleja del refugio y el rey blanco gana la carrera.',
+      ),
     ],
   },
   {
@@ -451,6 +593,30 @@ export const TACTICS_LESSONS: Lesson[] = [
         ),
         arrows: [...arrows('key', 'h4g6'), ...arrows('threat', 'e4h4')],
       },
+      practical(
+        LINES_DRILL_1,
+        'Black to move. Step into the crowded defensive lines and keep the attack forcing.',
+        'Juegan las negras. Entra en las líneas defensivas congestionadas y mantén el ataque forzoso.',
+        'g7b2 d2d1 b2a1',
+        'Qb2+ exploits the traffic around White’s king. After the forced step, Qxa1+ harvests the rook the defence could not keep connected.',
+        'Db2+ aprovecha el tráfico alrededor del rey blanco. Tras el paso forzado, Dxa1+ cobra la torre que la defensa no pudo mantener conectada.',
+      ),
+      practical(
+        LINES_DRILL_2,
+        'Black to move. Park the bishop on the critical square and let the rook use the cleared line.',
+        'Juegan las negras. Coloca el alfil en la casilla crítica y deja que la torre use la línea despejada.',
+        'c8b7 a8a7 f8a8 a7a8 b7a8',
+        'Bb7 clears the a-file and creates a trap. White’s queen cannot defend everything, so the rook invasion wins material.',
+        'Ab7 despeja la columna a y crea una trampa. La dama blanca no puede defenderlo todo, así que la entrada de la torre gana material.',
+      ),
+      practical(
+        LINES_DRILL_3,
+        'White to move. Clear the back rank with check, then finish along it.',
+        'Juegan las blancas. Despeja la última fila con jaque y luego remata por ella.',
+        'd6f7 f8f7 d1d8 f7f8 d8f8',
+        'The knight sacrifice opens the road and forces the rook blockade. Rd8+ and Rxf8 mate because every interposition is temporary.',
+        'El sacrificio de caballo abre el camino y obliga al bloqueo de la torre. Td8+ y Txf8 dan mate porque toda interposición es temporal.',
+      ),
     ],
   },
   {
@@ -536,6 +702,30 @@ export const TACTICS_LESSONS: Lesson[] = [
         ),
         arrows: [...arrows('key', 'd8b6'), ...arrows('threat', 'a8a4')],
       },
+      practical(
+        XRAY_DRILL_1,
+        'Black to move. Use the queen as the first battering ram; the rook behind reloads.',
+        'Juegan las negras. Usa la dama como primer ariete; la torre detrás recarga.',
+        'a5e1 e2e1 e5e1',
+        'When White captures the queen, the rook’s x-ray becomes real. Rxe1 is mate because the back rank was never truly defended.',
+        'Cuando las blancas capturan la dama, el rayo X de la torre se vuelve real. Txe1 es mate porque la última fila nunca estuvo defendida de verdad.',
+      ),
+      practical(
+        XRAY_DRILL_2,
+        'Black to move. Insert the check before grabbing the material.',
+        'Juegan las negras. Inserta el jaque antes de capturar el material.',
+        'd3e3 e2d2 c7c4',
+        'Re3+ is the in-between move. It improves the attacking rook with tempo first, so Rxc4 is safe afterwards.',
+        'Te3+ es la jugada intermedia. Primero mejora la torre atacante con tempo, así que Txc4 después es segura.',
+      ),
+      practical(
+        XRAY_DRILL_3,
+        'Black to move. Sacrifice into the square your rook is already x-raying.',
+        'Juegan las negras. Sacrifica en la casilla que tu torre ya mira con rayos X.',
+        'b2c1 c7c1 c8c1',
+        'The queen forces White’s rook onto c1. Then the hidden rook behind the line takes over the attack.',
+        'La dama obliga a la torre blanca a entrar en c1. Entonces la torre oculta detrás de la línea toma el relevo del ataque.',
+      ),
     ],
   },
   {
@@ -624,6 +814,30 @@ export const TACTICS_LESSONS: Lesson[] = [
         arrows: [...arrows('route', 'f6f2 f2f1'), ...arrows('key', 'f8f1')],
         marks: marks('weak', 'h1'),
       },
+      practical(
+        BACKRANK_DRILL_1,
+        'White to move. Remove the last back-rank defender and let the rook enter.',
+        'Juegan las blancas. Elimina al último defensor de la última fila y deja entrar a la torre.',
+        'f4f8 d8f8 f1f8',
+        'Qxf8+ drags Black’s queen onto the fatal square. After the exchange, Rxf8 is mate because the king has no luft.',
+        'Dxf8+ arrastra a la dama negra a la casilla fatal. Tras el cambio, Txf8 es mate porque el rey no tiene luft.',
+      ),
+      practical(
+        BACKRANK_DRILL_2,
+        'White to move. Peel away the back rank one check at a time.',
+        'Juegan las blancas. Arranca la última fila jaque a jaque.',
+        'f3f7 g8h8 f7f8 c8f8 f1f8',
+        'Each check removes or drags away a defender. When the rook finally lands on f8, no escape square remains.',
+        'Cada jaque elimina o arrastra a un defensor. Cuando la torre finalmente entra en f8, no queda ninguna salida.',
+      ),
+      practical(
+        BACKRANK_DRILL_3,
+        'White to move. Open the prison door with checks, then complete the rook mate.',
+        'Juegan las blancas. Abre la puerta de la prisión con jaques y completa el mate de torre.',
+        'd2d7 e8f8 d7d8 a8d8 d1d8',
+        'The queen forces the king and rook into the same line. Rxd8 mates because the back-rank cage is still shut.',
+        'La dama obliga al rey y a la torre a entrar en la misma línea. Txd8 da mate porque la jaula de la última fila sigue cerrada.',
+      ),
     ],
   },
   {
@@ -709,6 +923,30 @@ export const TACTICS_LESSONS: Lesson[] = [
         ),
         arrows: [...arrows('key', 'e4f6'), ...arrows('threat', 'd3h7')],
       },
+      practical(
+        NET_DRILL_1,
+        'White to move. Count the exits, then close the net with checks.',
+        'Juegan las blancas. Cuenta las salidas y luego cierra la red con jaques.',
+        'e2g4 g8h8 g4g7',
+        'Qg4+ forces the king into the corner, where Qg7 is mate. The net works because every flight square was already covered.',
+        'Dg4+ obliga al rey a entrar en la esquina, donde Dg7 es mate. La red funciona porque todas las salidas ya estaban cubiertas.',
+      ),
+      practical(
+        NET_DRILL_2,
+        'White to move. Strip the defensive rook first, then use the queen’s square.',
+        'Juegan las blancas. Elimina primero la torre defensora y luego usa la casilla de la dama.',
+        'f1f8 e8f8 h6f8',
+        'Rf8+ removes the rook that blocks the mating line. Qxf8 mates because the king never gained a real exit.',
+        'Tf8+ elimina la torre que bloquea la línea de mate. Dxf8 da mate porque el rey nunca obtuvo una salida real.',
+      ),
+      practical(
+        NET_DRILL_3,
+        'Black to move. Chain the checks together until the final rook lands inside the net.',
+        'Juegan las negras. Encadena los jaques hasta que la torre final entre en la red.',
+        'h5h2 g1f1 h2h1 g3h1 h6h1',
+        'The queen checks drag the king and knight away from the corner. Rxh1 is mate because the combination removed the last covering piece.',
+        'Los jaques de dama arrastran al rey y al caballo lejos de la esquina. Txh1 es mate porque la combinación eliminó la última pieza protectora.',
+      ),
     ],
   },
 ]

@@ -883,12 +883,18 @@
         "Która nierównowaga najwyraźniej wskazuje kontrgrę czarnych?",
         "Zastosuj analizę we właściwej kolejności. Białe mają szacha, który natychmiast kończy partię.",
         "Dlaczego najpierw badamy pomysł przeciwnika, a dopiero potem własne szachy, bicia i ataki?",
-        "Czarne …Nd4 atakuje gońca, ale skoczek chronił też e5. Zanim zagrasz to, co ruch zyskuje, zapytaj, co oddaje: obrońca odszedł, linia się otworzyła, pole zostało porzucone."
+        "Czarne …Nd4 atakuje gońca, ale skoczek chronił też e5. Zanim zagrasz to, co ruch zyskuje, zapytaj, co oddaje: obrońca odszedł, linia się otworzyła, pole zostało porzucone.",
+        "Ruch białych. Najpierw przeskanuj bicia, zanim ułożysz plan: jedna luźna figura prowadzi do następnej.",
+        "Ruch białych. Zabierz luźnego gońca, a potem skanuj dalej przez szacha.",
+        "Ruch białych. Najpierw zmuszaj króla, a potem wciąż pytaj, co każda odpowiedź zostawia luźne."
       ],
       "why": {
         "2": "Czarne wymieniły pionka c za białego pionka d. Półotwartą kolumnę c, ekspansję na skrzydle hetmańskim i walkę o d5 tworzą mapę pozycyjną. Najpierw trzeba odczytać mapę, a dopiero potem wybrać ruch.",
         "3": "Qxf7 jest matem, ponieważ goniec z c4 chroni hetmana, a czarne figury blokują wszystkie drogi ucieczki. Szachy sprawdzamy najpierw: mat czyni wszystkie inne nierównowagi nieistotnymi.",
-        "4": "Analiza jest uporządkowana według pilności. Jeśli przeciwnik zdobędzie figurę albo da mata w następnym ruchu, twój piękny pomysł pozycyjny nigdy nie nastąpi. Najpierw zneutralizuj to, co wymaga odpowiedzi; potem realizuj własny plan."
+        "4": "Analiza jest uporządkowana według pilności. Jeśli przeciwnik zdobędzie figurę albo da mata w następnym ruchu, twój piękny pomysł pozycyjny nigdy nie nastąpi. Najpierw zneutralizuj to, co wymaga odpowiedzi; potem realizuj własny plan.",
+        "6": "Rxd3 zaczyna od najbardziej luźnego celu. Odpowiedź czarnych odbiera figurę, ale skan trwa dalej: Rxd7 zbiera kolejnego luźnego obrońcę.",
+        "7": "Nxc4 to dopiero pierwsze bicie. Gdy Qxe3+ wygląda na kontratak, Nxe3 jest spokojną odpowiedzią, którą skan miał znaleźć.",
+        "8": "Skan nigdy nie zatrzymuje się po jednym dobrym ruchu. Szach, bicie z szachem i dopiero potem zbiory figury, której czarne nie utrzymają."
       },
       "options": {
         "2": [
@@ -912,12 +918,18 @@
         "Kiedy skoczki najczęściej przewyższają gońce?",
         "Długa przekątna jest otwarta, a czarny hetman stoi na niej. Wykorzystaj zasięg gońca.",
         "Co dokładnie czyni gońca „złym”?",
-        "Jeśli twoje pionki stoją na jasnych polach, goniec ciemnych pól strzeże luk, których one nie osłaniają. Wymieniaj gońca koloru nieruchomych pionków, gdy nie ma przyszłości — nie tego, który trzyma pozycję."
+        "Jeśli twoje pionki stoją na jasnych polach, goniec ciemnych pól strzeże luk, których one nie osłaniają. Wymieniaj gońca koloru nieruchomych pionków, gdy nie ma przyszłości — nie tego, który trzyma pozycję.",
+        "Ruch białych. Użyj aktywnej przekątnej gońca, by zaatakować hetmana.",
+        "Ruch białych. Wskocz skoczkiem na pole, którego związane figury nie kontrolują.",
+        "Ruch białych. Przestaw gońca tak, by jego daleki zasięg wygrał uwięzionego skoczka."
       ],
       "why": {
         "2": "Skoczek przeskakuje nad zatłoczoną pozycją i atakuje oba kolory, więc zablokowane łańcuchy mniej go ograniczają. Na otwartej szachownicy dalekosiężna szybkość gońca zwykle jest cenniejsza.",
         "3": "Bxf6 zdobywa hetmana za gońca: nawet po odbiciu …gxf6 białe wymieniły figurę lekką na najsilniejszą figurę. W otwartych pozycjach jedna długa przekątna może zamienić gońca w taktyczną broń.",
-        "4": "Sam kolor nie skazuje gońca. Problemem jest nieruchomy łańcuch pionków na tym kolorze, odbierający mu przekątne. Jeśli te pionki później ruszą albo zostaną wymienione, ten sam goniec może stać się znakomity."
+        "4": "Sam kolor nie skazuje gońca. Problemem jest nieruchomy łańcuch pionków na tym kolorze, odbierający mu przekątne. Jeśli te pionki później ruszą albo zostaną wymienione, ten sam goniec może stać się znakomity.",
+        "6": "Bg5 jest silne, bo otwarta pozycja daje gońcowi zasięg. Jeśli czarne go zabiorą, hetman odbije i lekka figura zrobi swoje.",
+        "7": "Ne6+ wykorzystuje skoki skoczka w zatłoczonej pozycji. Król musi odejść, a skoczek ląduje na c7 z konkretnymi widłami.",
+        "8": "Goniec nie musi się spieszyć. Bc2 utrzymuje przekątną, a po ruchu króla czarnych zagubiony skoczek zostaje zebrany."
       },
       "options": {
         "2": [
@@ -942,13 +954,19 @@
         "Dominujący skoczek znalazł pole swoich marzeń. Zamień tę stabilność na materiał.",
         "Wieża na jedynej otwartej kolumnie jest atutem pozycyjnym. Nie wymieniaj jej automatycznie, gdy wieże stoją naprzeciw siebie: twoje bicie może oddać kolumnę figurze, która odbije. Najpierw wzmocnij; potem penetruj.",
         "Gdy wieże stają naprzeciw siebie na otwartej kolumnie, dlaczego bicie jako pierwszy może być błędem?",
-        "Tutaj konkretny rachunek wygrywa z zasadą „nie wymieniaj”. Użyj otwartej kolumny, aby skończyć."
+        "Tutaj konkretny rachunek wygrywa z zasadą „nie wymieniaj”. Użyj otwartej kolumny, aby skończyć.",
+        "Ruch białych. Użyj otwartej linii aż do ostatniego rzędu.",
+        "Ruch białych. Oczyść linię, a potem pozwól centralnemu skoczkowi zbierać z przedpola.",
+        "Ruch białych. Poświęć osłonę, a potem użyj przedpola skoczka, zanim czarne zdążą się odbudować."
       ],
       "why": {
         "2": "Posterunek łączy bezpieczeństwo z użytecznością. Wsparcie utrzymuje figurę na miejscu; brak wrogiego pionka zdolnego ją przepędzić czyni pobyt długoterminowym. Bez obu warunków to tylko tymczasowy parking.",
         "3": "Widły są konkretnym zbiorem. Kontrola pozycyjna najpierw odbiera przeciwnikowi możliwość przepędzenia twojej figury; potem ta figura używa lepszego zasięgu do tworzenia taktyki.",
         "5": "Kolumna jest atutem. Jeśli bicie pozwala wrogiej wieży lub hetmanowi odbić na tej samej kolumnie, podarowałeś dokładnie to, o co walczyłeś. Czasem jednak konkretna taktyka — jak mat — jest ważniejsza niż reguła.",
-        "6": "Rxe8 jest matem: otwarta kolumna pozwoliła wieży dotrzeć do ostatniej linii, a własne pionki czarnych zamknęły ucieczkę króla. Kontrola pozycyjna staje się rozstrzygająca, gdy dociera do wrażliwego celu."
+        "6": "Rxe8 jest matem: otwarta kolumna pozwoliła wieży dotrzeć do ostatniej linii, a własne pionki czarnych zamknęły ucieczkę króla. Kontrola pozycyjna staje się rozstrzygająca, gdy dociera do wrażliwego celu.",
+        "7": "Re8+ to pole wejścia. Gdy król zostanie odpchnięty, ta sama wieża skręca w bok i zbiera figurę, którą linia odsłoniła.",
+        "8": "Wymiana na e8 oddaje białym linię i ruch. Nf6+ pokazuje potem, dlaczego stabilny centralny skoczek był ważny: robi widły na króla i hetmana.",
+        "9": "Po zniszczeniu defensywnej struktury pionowej Ne6+ jest zarazem szachem i widłami. Przedpole jest ważne, bo zamienia kontrolę w taktykę."
       },
       "options": {
         "2": [
@@ -973,13 +991,19 @@
         "Cofnięty pionek ma sąsiada, ale ten sąsiad jest zbyt zaawansowany, by go bronić. W Najdorfie d6 jest cofnięty, a mimo to grywalny: czarne walczą o d5 i mają figury gotowe do obrony pionka.",
         "Czarne pionki c są podwojone, ale nie są automatycznie złe. Razem kontrolują centralne pola, takie jak b5 i d5. Zapytaj, co kontroluje struktura, zanim nazwiesz ją brzydką.",
         "Kiedy podwojone pionki są akceptowalne?",
-        "Cofnięty pionek na d6 jest unieruchomiony i odsłonięty na kolumnie. Zainkasuj słabość."
+        "Cofnięty pionek na d6 jest unieruchomiony i odsłonięty na kolumnie. Zainkasuj słabość.",
+        "Ruch białych. Popchnij centralny kolec pionowy i atakuj figury stojące na jego polach.",
+        "Ruch białych. Przekształć centrum biciem piona, a potem użyj uszkodzonej struktury.",
+        "Ruch białych. Upraszczaj tylko dlatego, że król może wejść w osłabioną strukturę."
       ],
       "why": {
         "1": "Pionek staje się łatwiejszy do ataku w miarę zanikania obrońców. Blokada powstrzymuje jego marsz, wymiany zmniejszają kontrgrę, a potem kilka figur może atakować pionka, którego żaden pionek nie chroni.",
         "2": "Nxd5 zdobywa pionka, ponieważ żaden sąsiedni czarny pionek nie może odbić. To długofalowy problem izolowanego pionka: figury muszą go pilnować, a opiekunów można rozproszyć albo usunąć.",
         "5": "Podwojone, izolowane i cofnięte pionki są sygnałami ostrzegawczymi, nie wyrokami. Jeśli kontrolują kluczowe pola, otwierają kolumnę albo dają parę gońców, cena może być warta zapłacenia. Konkretne fakty wygrywają z etykietami.",
-        "6": "Sąsiednie pionki są zbyt zaawansowane, by chronić d6, a pole przed nim jest kontrolowane. Ciężkie figury zdwojone na kolumnie zamieniają statyczną słabość w materiał."
+        "6": "Sąsiednie pionki są zbyt zaawansowane, by chronić d6, a pole przed nim jest kontrolowane. Ciężkie figury zdwojone na kolumnie zamieniają statyczną słabość w materiał.",
+        "7": "d5 to ruch strukturalny o natychmiastowej sile: przebija centrum, wypycha obrońców i wygrywa figurę, której łańcuch pionów nie utrzyma.",
+        "8": "Bicie piona zmienia centralną mapę przed wymianą figur. Po zejściu hetmanów exf6+ atakuje ze struktury, którą czarne same pomogły stworzyć.",
+        "9": "Rxg8+ to nie automatyczna wymiana. To przekształcenie: po odejściu wieży Kd6 dociera do unieruchomionych słabych pionów."
       },
       "options": {
         "1": [
@@ -1003,12 +1027,18 @@
         "Jaka jest najczystsza metoda obrony przed pionkiem przechodnim?",
         "Nie ma blokującego. Popchnij pionka przechodniego i odbierz przyszłego hetmana.",
         "Zewnętrzny pionek przechodni jest potężny, bo odciąga obrońcę daleko od prawdziwej bitwy. Gdy król albo figura goni pionka a, twoje pozostałe figury atakują gdzie indziej.",
-        "Który pionek przechodni jest zwykle najniebezpieczniejszy?"
+        "Który pionek przechodni jest zwykle najniebezpieczniejszy?",
+        "Ruch białych. Popchnij zaawansowanego wolnego piona i zmuś obrońcę do porzucenia zadania.",
+        "Ruch białych. Nie opiekuj się wolnym pionem; pędź nim naprzód, gdy król jest zajęty.",
+        "Ruch białych. Najpierw użyj wolnego piona jako odwrócenia uwagi, a potem koronuj go we właściwej chwili."
       ],
       "why": {
         "2": "Pionek nie może promować przez zajęte pole. Najpierw go zatrzymaj, potem otocz. Jeśli atakujący nie może usunąć blokującego, nawet pionek o jedno pole od promocji może być nieszkodliwy.",
         "3": "Pionek promuje z matem. Zaawansowane pionki przechodnie zmieniają wartość każdej figury wokół: obrońcy muszą najpierw zatrzymać pionka, nawet jeśli to oznacza ignorowanie wszystkiego innego.",
-        "5": "Zaawansowanie tworzy natychmiastowe groźby promocji; wsparcie utrudnia ich zatrzymanie. Najlepiej, gdy wrogie figury stają się pasywnymi opiekunami, co pozwala ci stworzyć drugą słabość gdzie indziej."
+        "5": "Zaawansowanie tworzy natychmiastowe groźby promocji; wsparcie utrudnia ich zatrzymanie. Najlepiej, gdy wrogie figury stają się pasywnymi opiekunami, co pozwala ci stworzyć drugą słabość gdzie indziej.",
+        "6": "e7 zamienia promocję w odciągnięcie. Hetman czarnych musi zatrzymać piona, a hetman białych wygrywa figurę pozostawioną bez osłony.",
+        "7": "Każde popchnięcie skraca drogę do promocji. Czarne tracą ruchy na zabieranie drugiego piona, ale zewnętrzny wolny pion dociera pierwszy na ostatnie pole.",
+        "8": "Re8+ odciąga króla przed a8=Q. Nawet gdy czarne zabiorą nowego hetmana, wieża białych odbija i wolny pion rozstrzyga końcówkę."
       },
       "options": {
         "2": [
@@ -1032,12 +1062,18 @@
         "Masz więcej przestrzeni. Czego zwykle należy unikać?",
         "Białe poświęciły pionka za rozwój: trzy figury są aktywne, podczas gdy czarny król wciąż stoi w centrum. To materiał przeciwko czasowi. Rozwój jest tymczasowym paliwem — użyj go, zanim wyparuje.",
         "Co powinna priorytetyzować strona z opóźnieniem w rozwoju?",
-        "Czarne scentralizowały skoczka, ale zostawiły króla w domu. Zamień rozwój białych w konkretną presję."
+        "Czarne scentralizowały skoczka, ale zostawiły króla w domu. Zamień rozwój białych w konkretną presję.",
+        "Ruch czarnych. Białe są nierozwinięte; użyj otwartych linii, zanim król ucieknie.",
+        "Ruch białych. Zamień aktywne figury w konkretne straty, zanim czarne dokończą rozwój.",
+        "Ruch białych. Użyj przewagi w aktywności, by odsłonić króla, zanim czarne się skonsolidują."
       ],
       "why": {
         "2": "Przestrzeń nagradza aktywność. Każda wymiana zmniejsza tłok w obozie obrońcy i czyni dodatkowe terytorium mniej ważnym. Wymieniaj, gdy zyskuje to coś konkretnego, a nie dlatego, że wydaje się bezpieczne.",
         "4": "Przewaga rozwoju jest śmiertelna, gdy linie się otwierają. Obrońca musi nadrobić: rozwijać figury, rochować i unikać kolejnych przygód z łapaniem pionków. Gdy armie się zrównają, przewaga materialna może zacząć się liczyć.",
-        "5": "Nxf7 wyciąga króla na zewnątrz, a Qf3+ odnawia atak, zanim czarne zdążą się skoordynować. Przewaga rozwoju nie jest ozdobą: musi stać się otwartymi liniami, odsłoniętym królem albo materiałem, póki obrońca nie jest gotowy."
+        "5": "Nxf7 wyciąga króla na zewnątrz, a Qf3+ odnawia atak, zanim czarne zdążą się skoordynować. Przewaga rozwoju nie jest ozdobą: musi stać się otwartymi liniami, odsłoniętym królem albo materiałem, póki obrońca nie jest gotowy.",
+        "6": "Bb4+ natychmiast wykorzystuje przewagę w rozwoju. Gdy c3 zasłania, dxc3 dalej otwiera linie zamiast dawać białym czas na skoordynowanie.",
+        "7": "Bxf6 usuwa obrońcę i zmusza hetmana do zejścia z linii. Rxd7 to zbiory: rozwój miał znaczenie, bo najpierw stworzył cele.",
+        "8": "Kombinacja otwiera króla, gdy figury czarnych są wciąż pasywne. Przestrzeń i rozwój są tu wydawane na coś trwałego."
       },
       "options": {
         "2": [
@@ -1062,12 +1098,18 @@
         "Białe grożą matem Qxf7. Ruch czarnych: obróń się i jednocześnie zadaj pytanie hetmanowi.",
         "Czarne broniły się bez paniki: …g6 zaatakowało hetmana, potem …Nf6 zablokowało kolumnę i rozwinęło figurę. Osłaniaj krytyczne pole, ograniczaj wybory atakującego i nadrabiaj rozwój.",
         "Jaka jest właściwa mentalność podczas obrony przed niebezpiecznym atakiem?",
-        "Prześciganie równego przeciwnika to cierpliwa presja, nie wymuszony nokaut. Popraw najgorzej ustawioną figurę, rozszerz się na swojej mocnej stronie, wywołaj słabość, a potem ją atakuj. W tej strukturze Najdorf czarne często budują grę przez …b5, wieżę na c8 i presję na c2."
+        "Prześciganie równego przeciwnika to cierpliwa presja, nie wymuszony nokaut. Popraw najgorzej ustawioną figurę, rozszerz się na swojej mocnej stronie, wywołaj słabość, a potem ją atakuj. W tej strukturze Najdorf czarne często budują grę przez …b5, wieżę na c8 i presję na c2.",
+        "Ruch czarnych. Odpowiedz na wczesny atak ruchem, który broni i rozwija.",
+        "Ruch białych. Najpierw usuń atakującą figurę, a potem rozwiąż pozostały problem.",
+        "Ruch czarnych. Broń się, tworząc kontrogróźbę na tyle silną, by przerwać plan białych."
       ],
       "why": {
         "2": "Strona z inicjatywą narzuca własny program: groźby wymuszają odpowiedzi, a każda odpowiedź zmniejsza wolność obrońcy. Materiał jest osobną nierównowagą; czasem aktywność jest warta więcej niż pionek.",
         "3": "…g6 zamyka drogę hetmana do f7 i atakuje hetmana na h5. Dobra obrona jest aktywna, gdy to możliwe: rozwiązuje nagły problem, jednocześnie stwarzając problem atakującemu. Zauważ też koszt — ciemne pola są teraz słabsze.",
-        "5": "Obrona jest umiejętnością, nie ceremonią poddania. Zmuszaj atakującego do udowadniania ataku ruch po ruchu. Materiał ma znaczenie, ale aktywność, bezpieczeństwo króla i kontrgra mogą utrzymać pozycję przy życiu."
+        "5": "Obrona jest umiejętnością, nie ceremonią poddania. Zmuszaj atakującego do udowadniania ataku ruch po ruchu. Materiał ma znaczenie, ale aktywność, bezpieczeństwo króla i kontrgra mogą utrzymać pozycję przy życiu.",
+        "7": "g6 zadaje hetmanowi pytanie, osłaniając bezpośrednie zagrożenie. Po odwrocie fxe5 odbiera centralnego piona i inicjatywę.",
+        "8": "Qxc4 jest pilne, bo usuwa najgroźniejszą figurę czarnych. Bd2 potem osłania pole promocji bez paniki.",
+        "9": "e2+ to aktywna obrona: pion promuje, zanim atak białych dojdzie do celu. Kontrgra nie ignoruje groźby; zmienia to, kto musi odpowiadać."
       },
       "options": {
         "2": [
@@ -1091,13 +1133,19 @@
         "Ruch czarnych. Szachuj aż do końca i nie pozwól białym na spokojny ruch.",
         "Nie ma wygrywającego szacha ani bicia? Przejdź do trzeciego poziomu: stwórz groźbę. Zaatakuj coś cennego i źle bronionego. Tutaj skromny pion g2 może zaatakować czarnego hetmana.",
         "Który ruch poprawnie używa trzeciego poziomu?",
-        "Ruch białych. Złap hetmana, używając najtańszego atakującego na szachownicy."
+        "Ruch białych. Złap hetmana, używając najtańszego atakującego na szachownicy.",
+        "Ruch czarnych. Skanuj tylko szachy: popędź króla, a potem szukaj następnego szacha.",
+        "Ruch białych. Postaw szacha hetmanem na początku skanu i dokończ wymuszoną linię.",
+        "Ruch czarnych. Nawet szach pionem może to zacząć; skanuj dalej, aż siatka się zamknie."
       ],
       "why": {
         "1": "Szach może być zły, ale nigdy nie jest spokojny. Przeciwnik musi na niego odpowiedzieć, więc możesz liczyć konkretne odpowiedzi zamiast zgadywać wśród dziesiątek normalnych ruchów.",
         "2": "Rg5+ zapędza króla na h1, a potem Qxf3 jest matem. Przeglądanie szachów nie polega na daniu jednego; polega na sprawdzeniu, czy nadal istnieje następny szach.",
         "4": "g4! atakuje hetmana pionem. Nie ma on dobrej ucieczki; wzięcie gońca na g5 pozwala tylko twojemu hetmanowi go odbić. Spokojne ruchy są ogólnie użyteczne, ale tutaj nic nie wygrywają.",
-        "5": "g4 atakuje hetmana i zamyka mu ucieczkę. Jeśli zabierze gońca, twój hetman go zbije. Szachy i bicia nie wygrywały od razu, więc zadanie wykonał atak wymuszający."
+        "5": "g4 atakuje hetmana i zamyka mu ucieczkę. Jeśli zabierze gońca, twój hetman go zbije. Szachy i bicia nie wygrywały od razu, więc zadanie wykonał atak wymuszający.",
+        "6": "Rf1+ zmusza króla na g2, a Rg1 jest matem, bo pudło jest już zamknięte. Skan utrzymuje całą linię wymuszoną.",
+        "7": "Qd6+ zostawia królowi tylko jeden kierunek, a Qe7 jest matem, bo skoczek i goniec kontrolują wyjścia.",
+        "8": "h5+ ściąga króla na h4, a potem Ng6 jest matem. Pierwszy ruch działa, bo każde pole ucieczki jest już zajęte."
       },
       "options": {
         "1": [
@@ -1121,13 +1169,19 @@
         "Ruch czarnych. Użyj hetmana, by jednocześnie zaatakować białego króla i luźnego gońca.",
         "Wieże robią widły na rzędach i kolumnach. Czarna wieża może wejść na d3 i patrzeć bokiem na oba białe skoczki. Jedna figura atakuje dwie; tylko jedną można uratować.",
         "Co czyni Rd3 prawdziwym atakiem podwójnym, a nie tylko centralizacją?",
-        "Ruch czarnych. Ustaw wieżę tak, by atakowała oba skoczki, a potem zabierz jednego."
+        "Ruch czarnych. Ustaw wieżę tak, by atakowała oba skoczki, a potem zabierz jednego.",
+        "Ruch białych. Użyj skoczka, by dać szacha i zaatakować drugi cel.",
+        "Ruch białych. Scentralizuj skoczka tam, gdzie jeden szach tworzy drugą groźbę.",
+        "Ruch białych. Użyj geometrii hetmana: szach na jednej linii i atak na wieżę na innej."
       ],
       "why": {
         "1": "Atak podwójny wygrywa, ponieważ jeden obrońca nie może pokryć dwóch niezależnych problemów. Niebronione figury czynią drugą groźbę realną, a nie tylko pozorną.",
         "2": "Qa5+ szachuje po jednej przekątnej, a jednocześnie atakuje b5 wzdłuż piątego rzędu. Białe muszą odpowiedzieć na szacha, więc goniec zostanie zebrany w następnym ruchu.",
         "4": "Taktyka jest konkretna: oba skoczki są atakowane natychmiast. Białe mogą odpowiedzieć tylko na jedną część problemu, więc materiał zostaje zdobyty siłą.",
-        "5": "Rd3 uderza jednocześnie w b3 i e3. Re1 ratuje jednego skoczka, ale drugi nadal jest luźny. Ataki podwójne to arytmetyka: dwie groźby, jeden ruch, jedna odpowiedź."
+        "5": "Rd3 uderza jednocześnie w b3 i e3. Re1 ratuje jednego skoczka, ale drugi nadal jest luźny. Ataki podwójne to arytmetyka: dwie groźby, jeden ruch, jedna odpowiedź.",
+        "6": "Nd3+ szachuje króla, celując jednocześnie w b2. Gdy król odejdzie, skoczek zbiera luźną wieżę.",
+        "7": "Nd6+ uderza w króla i hetmana na f5. Ponieważ szach jest pierwszy, hetmana nie da się uratować.",
+        "8": "Hetman szachuje, aż jego przekątna sięgnie też luźnej wieży. Dwie groźby, jeden obrońca, o jedną odpowiedź za mało."
       },
       "options": {
         "1": [
@@ -1151,13 +1205,19 @@
         "Ruch białych. Odciągnij króla, a potem zabierz to, co bronił.",
         "Jeden strażnik, dwa zadania. Biały goniec atakuje c5, a wieża atakuje e6. Czarny hetman osłania oba. Po Bxc5 Qxc5 hetman został odciągnięty z e6 — Rxe6 jest sednem.",
         "Dlaczego najpierw zbić skoczka na d4, zanim dotkniemy wieżę na c2?",
-        "Ruch białych. Najpierw usuń obrońcę, potem zabierz wieżę, którą osłaniał."
+        "Ruch białych. Najpierw usuń obrońcę, potem zabierz wieżę, którą osłaniał.",
+        "Ruch białych. Usuń gońca broniącego e4, a potem zabierz skoczka.",
+        "Ruch białych. Zabierz obrońcę, nawet jeśli kosztuje to hetmana; policz, co staje się luźne.",
+        "Ruch białych. Zerwij łańcuch obronny i licz dalej figury pozostawione luźne."
       ],
       "why": {
         "1": "Wieża jest przynętą z celem. Jeśli król ją zbije, przestaje bronić c7 i hetman pada. To jest odciągnięcie: odsunąć strażnika od jego obowiązku.",
         "2": "Re7+ zmusza króla do odejścia od c7. Po Kxe7, Qxc7+ wygrywa czarnego hetmana, ponieważ jego ochroniarz zmienił pole.",
         "4": "Skoczek jest strażnikiem. Rxd4 usuwa go z tempem; gdy czarne odbiją, c2 nie jest już bronione i biały hetman zabiera wieżę.",
-        "5": "Rxd4 usuwa skoczka, który osłaniał c2. Czarny hetman odbija, ale wtedy Qxc2 wygrywa wieżę. Policz obrońców, zanim zabierzesz materiał."
+        "5": "Rxd4 usuwa skoczka, który osłaniał c2. Czarny hetman odbija, ale wtedy Qxc2 wygrywa wieżę. Policz obrońców, zanim zabierzesz materiał.",
+        "6": "Nxc6 usuwa obrońcę, nie tylko figurę. Po bxc6 skoczek na e4 nie ma już osłony.",
+        "7": "Qxd7 usuwa hetmana, który bronił e7. Po odbiciu hetmana przez skoczka, Bxe7 zbiera już niebronionego gońca.",
+        "8": "Rxe6 usuwa kluczowe ogniwo. Po odbiciu Qxd5 atakuje figury, które już się wzajemnie nie bronią."
       },
       "options": {
         "1": [
@@ -1181,13 +1241,19 @@
         "Ruch czarnych. Poświęć jedną wieżę, by wciągnąć króla na drogę drugiej.",
         "Króle też można przyciągać. Wieża z h2 może zaoferować się na h7. Jeśli król przyjmie, wejdzie dokładnie na pole, na którym ostatnia przekątna hetmana zamknie się wokół niego.",
         "Co czyni Rxh7+ wabikiem, a nie przypadkową ofiarą?",
-        "Ruch białych. Zwab czarnego króla na h7, a potem dokończ wzorzec mata."
+        "Ruch białych. Zwab czarnego króla na h7, a potem dokończ wzorzec mata.",
+        "Ruch czarnych. Zaoferuj hetmana, by król wszedł na linię wieży.",
+        "Ruch czarnych. Poświęć jedną wieżę, by król wszedł na autostradę drugiej wieży.",
+        "Ruch białych. Pozwól królowi zabrać skoczka, a potem użyj piona, by ściągnąć go do przodu."
       ],
       "why": {
         "1": "Ofiara zmienia pole króla. Gdy staje na f1, geometria ostatniego rzędu jest fatalna i Rd1 jest matem.",
         "2": "Rxf1+ nie jest przypadkową ofiarą. Kxf1 zostaje zmuszony do wejścia na fatalną linię, a Rd1 matuje, ponieważ król nie może wrócić.",
         "4": "Ofiara ma mapę: h7 jest polem, na którym król musi stać, by Qh5 dało mata. Jeśli wzięcie przynęty tworzy cel, przynęta jest wabikiem.",
-        "5": "Rxh7+ wyciąga króla naprzód. Po Kxh7, Qh5 jest matem, ponieważ król został wywabiony ze swojego schronienia."
+        "5": "Rxh7+ wyciąga króla naprzód. Po Kxh7, Qh5 jest matem, ponieważ król został wywabiony ze swojego schronienia.",
+        "6": "Zabranie hetmana stawia króla na f1, dokładnie tam, gdzie Re1 jest matem. Przynęta działa, bo bicie jest wymuszone.",
+        "7": "Rxh2+ ściąga króla do przodu. Po Kxh2 druga wieża używa tej samej linii, by dać mata.",
+        "8": "Skoczek jest przynętą. Gdy król stanie na g5, h4+ odpędza go od schronienia i król białych wygrywa wyścig."
       },
       "options": {
         "1": [
@@ -1211,13 +1277,19 @@
         "Ruch białych. Przetnij obronę hetmana nad wieżą, a potem zabierz wieżę.",
         "Zwolnienie linii to odwrotna gra linii: twoja własna figura odchodzi z tempem. Skoczek na h4 zajmuje pole, którego chce biały hetman. Skacze na g6 z szachem i zwalnia h4.",
         "Dlaczego zwolnienie linii jest silniejsze niż zwykłe wycofanie skoczka?",
-        "Ruch białych. Zwolnij h4 ruchem wymuszającym, a potem użyj tego pola do mata."
+        "Ruch białych. Zwolnij h4 ruchem wymuszającym, a potem użyj tego pola do mata.",
+        "Ruch czarnych. Włam się w zatłoczone linie obronne i utrzymaj atak wymuszony.",
+        "Ruch czarnych. Zaparkuj gońca na krytycznym polu i pozwól wieży użyć oczyszczonej linii.",
+        "Ruch białych. Oczyść ostatni rząd szachem, a potem dokończ wzdłuż niego."
       ],
       "why": {
         "1": "Przesłona jest wsparta. Qxb6 straciłby hetmana po Rxb6, więc czarne muszą zaakceptować, że wieża na a5 straciła obrońcę.",
         "2": "Bb6 blokuje przekątną i jest broniony przez wieżę na b1. Hetman musi się wycofać, więc Bxa5 wygrywa wieżę, którą wcześniej osłaniał.",
         "4": "Zwolnienie linii działa, gdy ruch uwalniający jest wymuszający. Ng6+ otwiera drogę hetmanowi na h4, a przy okazji odciąga broniącego piona z h7.",
-        "5": "Ng6+ zwalnia h4 z szachem i odsuwa piona h. Potem Qh4 matuje na polu, które skoczek grzecznie zwolnił."
+        "5": "Ng6+ zwalnia h4 z szachem i odsuwa piona h. Potem Qh4 matuje na polu, które skoczek grzecznie zwolnił.",
+        "6": "Qb2+ wykorzystuje korek wokół króla białych. Po wymuszonym kroku Qxa1+ zbiera wieżę, której obrona nie utrzymała w połączeniu.",
+        "7": "Bb7 czyści linię a i tworzy pułapkę. Hetman białych nie obroni wszystkiego, więc inwazja wieży wygrywa materiał.",
+        "8": "Poświęcenie skoczka otwiera drogę i wymusza blokadę wieżą. Rd8+ i Rxf8 matują, bo każde wstawienie jest tymczasowe."
       },
       "options": {
         "1": [
@@ -1241,13 +1313,19 @@
         "Ruch czarnych. Użyj hetmana jako tarana; wieża za nim jest prawdziwym rentgenem.",
         "Zwischenzug to ruch pośredni. Rxa4 wygląda oczywiście, ale wtedy Rxd8 zdobywa czarnego gońca. Najpierw czarne wstawiają Bb6+, odsuwając gońca z szachem — dopiero potem bicie jest bezpieczne.",
         "Dlaczego natychmiastowe Rxa4 jest błędem?",
-        "Ruch czarnych. Zanim zabierzesz gońca, wstaw ratującego szacha."
+        "Ruch czarnych. Zanim zabierzesz gońca, wstaw ratującego szacha.",
+        "Ruch czarnych. Użyj hetmana jako pierwszego tarana; wieża za nim przeładowuje.",
+        "Ruch czarnych. Wstaw szacha przed zabraniem materiału.",
+        "Ruch czarnych. Poświęć na pole, które twoja wieża już prześwietla."
       ],
       "why": {
         "1": "Hetman jest tylko pierwszym taranem. Gdy białe go zbiją, rentgen wieży staje się realny i Rxd1 jest matem.",
         "2": "Qxd1+ zmusza białą wieżę do bicia. Potem Rxd1 matuje, ponieważ druga czarna wieża cały czas prześwietlała to pole.",
         "4": "Oczywiste bicie ignoruje luźnego gońca za kulisami. Bb6+ najpierw ratuje go z tempem; dopiero potem czarne zbierają na a4.",
-        "5": "Bb6+ odsuwa luźnego czarnego gońca z szachem. Po Kh1, Rxa4 jest bezpieczne, ponieważ białe nie mają już Rxd8. Nigdy nie odbijaj automatycznie."
+        "5": "Bb6+ odsuwa luźnego czarnego gońca z szachem. Po Kh1, Rxa4 jest bezpieczne, ponieważ białe nie mają już Rxd8. Nigdy nie odbijaj automatycznie.",
+        "6": "Gdy białe zabiorą hetmana, prześwietlenie wieży staje się realne. Rxe1 jest matem, bo ostatni rząd nigdy nie był naprawdę broniony.",
+        "7": "Re3+ to ruch pośredni. Najpierw poprawia atakującą wieżę z tempem, więc potem Rxc4 jest bezpieczne.",
+        "8": "Hetman zmusza wieżę białych na c1. Potem ukryta wieża za linią przejmuje atak."
       },
       "options": {
         "1": [
@@ -1271,13 +1349,19 @@
         "Ruch czarnych. Biały ostatni rząd jest przeciążony. Rozbij go i promuj z matem.",
         "Defensywne pytania Fischera są praktyczne: czy król może uciec, czy figura może zbić atakującego ostatni rząd i czy inna może użytecznie się wstawić? Jeśli wszystkie trzy odpowiedzi brzmią nie, jest mat.",
         "Dlaczego czarne poświęcają hetmana na f1 w tej kombinacji ostatniego rzędu?",
-        "Ruch czarnych. Szachami zrywaj białych obrońców, aż wieża będzie mogła wejść."
+        "Ruch czarnych. Szachami zrywaj białych obrońców, aż wieża będzie mogła wejść.",
+        "Ruch białych. Usuń ostatniego obrońcę ostatniego rzędu i wpuść wieżę.",
+        "Ruch białych. Obieraj ostatni rząd jednym szachem po drugim.",
+        "Ruch białych. Otwórz drzwi więzienia szachami, a potem dokończ mata wieżą."
       ],
       "why": {
         "1": "Luft znaczy powietrze. Jeden krok piona wygląda powoli, ale jest taktyczny: po szachu na ostatnim rzędzie król może wejść na h2 zamiast dostać mata we własnej klatce.",
         "2": "Rd1+ zmusza białą wieżę do opuszczenia c1 i zbicia. Potem pion c odbija na d1, promuje z szachem i zamknięty biały król zostaje zmatowany.",
         "4": "Hetman jest łomem. Każdy szach usuwa lub odciąga obrońcę ostatniego rzędu, aż czarna wieża wejdzie na f1 z matem.",
-        "5": "Qf2+ zapędza króla do rogu, Qf1+ odciąga białego hetmana, a Rxf1 jest matem. Wzorzec jest systematyczny: usuń każde użyteczne zasłonięcie."
+        "5": "Qf2+ zapędza króla do rogu, Qf1+ odciąga białego hetmana, a Rxf1 jest matem. Wzorzec jest systematyczny: usuń każde użyteczne zasłonięcie.",
+        "6": "Qxf8+ ściąga hetmana czarnych na fatalne pole. Po wymianie Rxf8 jest matem, bo król nie ma okienka.",
+        "7": "Każdy szach usuwa albo odciąga obrońcę. Gdy wieża w końcu ląduje na f8, nie zostaje żadne pole ucieczki.",
+        "8": "Hetman zmusza króla i wieżę do jednej linii. Rxd8 matuje, bo klatka ostatniego rzędu jest wciąż zamknięta."
       },
       "options": {
         "1": [
@@ -1301,13 +1385,19 @@
         "Ruch białych. Zedrzyj osłonę z h7, szachuj dalej i zamknij sieć.",
         "Kombinacje łączą motywy. Biały hetman chce h7, ale skoczek na e4 zasłania jego przekątną. Nf6+ to zwolnienie linii, ofiara i usunięcie obrońcy w jednym ruchu.",
         "Dlaczego zacząć od Nf6+, zamiast od razu zagrać Qh7?",
-        "Ruch białych. Zwolnij przekątną hetmana wymuszoną ofiarą, a potem zamatuj."
+        "Ruch białych. Zwolnij przekątną hetmana wymuszoną ofiarą, a potem zamatuj.",
+        "Ruch białych. Policz wyjścia, a potem zamknij siatkę szachami.",
+        "Ruch białych. Najpierw zdejmij wieżę obronną, a potem użyj pola hetmana.",
+        "Ruch czarnych. Połącz szachy w łańcuch, aż ostatnia wieża wyląduje wewnątrz siatki."
       ],
       "why": {
         "1": "Jedno odkryte wyjście obala cały atak. Oblicz szachy i odpowiedzi króla; jeśli wszystkie kończą się w sieci, ofiara jest poprawna.",
         "2": "Rxg7+ usuwa osłonę defensywną. Po wymuszonym odbiciu Qh6+ kontroluje ucieczki, a Qxg7 domyka sieć zbudowaną przez hetmana, skoczka i wieżę.",
         "4": "Pierwszy ruch rozwiązuje dwa problemy naraz: zwalnia linię hetmana i usuwa obrońcę. To czyni go kombinacją, a nie sztuczką z jednym motywem.",
-        "5": "Nf6+ zwalnia e4 z szachem i usuwa skoczka broniącego h7. Gdy gxf6 otwiera osłonę króla, Qh7 jest matem."
+        "5": "Nf6+ zwalnia e4 z szachem i usuwa skoczka broniącego h7. Gdy gxf6 otwiera osłonę króla, Qh7 jest matem.",
+        "6": "Qg4+ zmusza króla do rogu, gdzie Qg7 jest matem. Siatka działa, bo każde pole ucieczki było już kontrolowane.",
+        "7": "Rf8+ usuwa wieżę blokującą linię matową. Qxf8 matuje, bo król nigdy nie zyskał prawdziwego wyjścia.",
+        "8": "Szachy hetmanem odciągają króla i skoczka z rogu. Rxh1 jest matem, bo kombinacja usunęła ostatnią figurę osłaniającą."
       },
       "options": {
         "1": [
@@ -2630,13 +2720,18 @@
         "Ruch białych. Rozpocznij atak mniejszości i kontynuuj go, jeśli czarne zbiją pion.",
         "Dźwignia się skończyła, ale lekcja nie. Czarne nie mają już pion c6; pozostały zacofany pion b7 i unieruchomiony a7. Najpierw wygrywaj pozycję: zajmij kolumny i pola wejścia, zanim cokolwiek zabierzesz.",
         "Ruch białych. Użyj otwartej kolumny, zanim czarne zorganizują obronę na nowo.",
-        "Co atak mniejszości naprawdę zyskał na tym etapie?"
+        "Co atak mniejszości naprawdę zyskał na tym etapie?",
+        "Ruch białych. Zacznij dźwignię mniejszościową, zanim czarne zdążą się przeorganizować.",
+        "Ruch białych. Dźwignia zrobiła swoje; przypnij wieżę do unieruchomionego piona.",
+        "Teraz wygraj sam: utrzymuj cele hetmańskiego skrzydła unieruchomione, aktywizuj wieże i wygraj dodatkowym pionem."
       ],
       "why": {
         "1": "Po b5 cxb5 kluczowe jest axb5. Białe wymieniają jeden mały pion, zostawiają czarnym zacofane piony i otwierają kolumny dla wież.",
         "2": "b5 wymusza decyzję. Po cxb5 axb5 pion c6 zniknął, ale b7 jest zacofany, a a7 unieruchomiony: stałe cele w końcówce.",
         "4": "Wa5 wiąże się z a7, przygotowuje podwojenie w kolumnie a i utrzymuje czarne w pasywności. Słabość nie ucieknie; aktywność sprawia, że nie da się jej obronić.",
-        "5": "To atak pozycyjny. Nie musi od razu zdobywać materiału; tworzy piony, których trzeba pilnować, oraz wieże aktywniejsze od obrońców."
+        "5": "To atak pozycyjny. Nie musi od razu zdobywać materiału; tworzy piony, których trzeba pilnować, oraz wieże aktywniejsze od obrońców.",
+        "6": "b5 wymienia małego atakującego piona w łańcuch czarnych. Po cxb5 axb5 piony hetmańskiego skrzydła są unieruchomionymi celami zamiast zdrową większością.",
+        "7": "Ra5 używa otwartej linii, zanim czarne się skoordynują. Presja w końcówce oznacza przywiązanie obrońców do słabości przed jej zabraniem."
       },
       "options": {
         "1": [
@@ -2660,13 +2755,18 @@
         "Nie spiesz skoczka naprzód. Najpierw popraw króla, a potem zadaj pytanie unieruchomionemu łańcuchowi pionów.",
         "Jak białe powinny kontynuować zaciskanie?",
         "Gdy król i piony kontrolują jasne pola, skoczek przeskakuje przez ciemne dziury. Goniec nie może konkurować o żadne z nich.",
-        "Ruch białych. Wyślij skoczka w ciemne pola-dziury."
+        "Ruch białych. Wyślij skoczka w ciemne pola-dziury.",
+        "Ruch białych. Wykorzystaj widełki skoczka, aby zdobyć gońca, który nie może uciec.",
+        "Ruch białych. Scentralizuj skoczka z szachem i zmusz gońca do fatalnych widełek.",
+        "Zagraj ścisk sam: popraw króla, użyj ciemnych dziur i zamień dodatkowego piona w wygraną."
       ],
       "why": {
         "1": "Porównanie jest konkretne, nie religią. Tutaj każdy czarny pion unieruchomiony na jasnym polu jest zamkniętymi drzwiami dla gońca i ciemnym zaproszeniem dla skoczka.",
         "2": "Kf2 centralizuje króla, gdy nic nie może uciec. Potem c4 atakuje samą strukturę; gdy unieruchomione piony się ruszą, ciemne pola otworzą się szerzej.",
         "3": "Struktura na skrzydle hetmańskim jest murem więzienia gońca, więc atakuj ją. Posuwanie pionów na skrzydle królewskim nie zmienia tego, co ważne, i daje czarnym czas na reorganizację obrony.",
-        "5": "Sd6 wdziera się do pozycji i atakuje f7. Czarny goniec żyje w przeciwnym kompleksie kolorystycznym, więc może tylko patrzeć, jak skoczek ląduje."
+        "5": "Sd6 wdziera się do pozycji i atakuje f7. Czarny goniec żyje w przeciwnym kompleksie kolorystycznym, więc może tylko patrzeć, jak skoczek ląduje.",
+        "6": "Nc1+ atakuje króla i gońca jednocześnie. Po ruchu króla skoczek zbiera figurę, której ciemne pola nie zdołały uratować.",
+        "7": "Nd4+ zmusza króla do wejścia na tę samą geometrię co goniec. Figury znikają, ale biały król pierwszy wchodzi do końcówki pionowej."
       },
       "options": {
         "1": [
@@ -2690,13 +2790,18 @@
         "Ruch białych. Popraw gońca, nie luzując żadnej defensywnej śruby.",
         "Przeciwko skoczkowi supermocą gońca jest dystans. Jeden goniec atakuje b7 i h5 na przeciwnych skrzydłach, a wszystkie białe piony stoją na ciemnych polach i zostawiają otwartą jasną przekątną.",
         "Ruch białych. Goniec już panuje nad oboma skrzydłami. Wykorzystaj to odwrócenie uwagi, by wejść królem.",
-        "Kiedy warto rozważyć wymianę swojego dobrego gońca?"
+        "Kiedy warto rozważyć wymianę swojego dobrego gońca?",
+        "Ruch białych. Wymień dobrego gońca tylko dlatego, że końcówka pionowa jest konkretna.",
+        "Ruch białych. Najpierw popraw pozycję króla, a potem pozwól dalekosiężnemu gońcowi zebrać skoczka.",
+        "Wygraj końcówkę z dobrym gońcem sam: użyj odległych celów, wejdź królem i wygraj."
       ],
       "why": {
         "1": "„Dobry” to opis pracy, nie kolor. Ten goniec atakuje h5, panuje nad długą przekątną i jednocześnie zajmuje wszystkie czarne figury.",
         "2": "Ge2 utrzymuje presję na h5 i osłania również c4. Goniec nie traci wpływu, podczas gdy białe przygotowują oddanie ruchu czarnym.",
         "4": "Kd4 i Kc5 korzystają z ciemnego korytarza, gdy skoczek traci ruch na szacha. Goniec nadal atakuje oba skrzydła, więc czarne nie mogą uwolnić skoczka bez porzucenia piona.",
-        "5": "Nawet dominująca figura jest środkiem, nie trofeum. Wymieniaj ją tylko wtedy, gdy transformacja daje królowi lub pionom coś konkretnego."
+        "5": "Nawet dominująca figura jest środkiem, nie trofeum. Wymieniaj ją tylko wtedy, gdy transformacja daje królowi lub pionom coś konkretnego.",
+        "6": "Bxf4 usuwa skoczka, ale sedno tkwi w tym, co następuje: Ke4 i dxe5+ zamieniają uszkodzoną masę pionów w cele, zanim czarne zdążą się zreorganizować.",
+        "7": "Ke4 zacieśnia sieć przed biciem. Gdy czarne tracą ruch, Bxf5+ pokazuje, dlaczego goniec dominował skoczka z dystansu."
       },
       "options": {
         "1": [
@@ -2720,13 +2825,18 @@
         "Co czyni siódmą linię tak potężną?",
         "Wieże należą za wolnymi pionami. Biała wieża wspiera pion a, nie blokując go; czarna stoi przed nim, zredukowana do zwykłej przeszkody.",
         "Twoja wieża zajmuje już idealne miejsce. Użyj atutu, którego pilnuje.",
-        "Dlaczego czarna wieża jest pasywna, mimo że blokuje pion?"
+        "Dlaczego czarna wieża jest pasywna, mimo że blokuje pion?",
+        "Ruch białych. Najpierw uaktywnij wieżę; piony nigdzie nie uciekną.",
+        "Ruch białych. Użyj szachów, aby wymienić nieprzyjacielską wieżę i odciągnąć króla od wolnego piona.",
+        "Wygraj końcówkę wieżową sam: wdrzyj się na siódmy rząd, przywiąż czarne i użyj dodatkowego piona."
       ],
       "why": {
         "1": "We7 atakuje nieruszone piony na siódmej linii i ogranicza czarnego króla. Wieża na siódmej często jest warta więcej niż pion, bo wszystko staje się luźne.",
         "2": "Większość pionów zaczyna na tej linii. Gdy wieża tam dociera, atakuje kilka celów naraz, a król ma prawie żadne ruchy.",
         "4": "Wieża nie musi się ruszać: już jest aktywna za wolnym pionem. Posunięcie a6 przykuwa czarną wieżę do a8 i przybliża promocję.",
-        "5": "Blokada też może być więzieniem. Wieża musi siedzieć i patrzeć; tymczasem biały król może swobodnie atakować drugie skrzydło."
+        "5": "Blokada też może być więzieniem. Wieża musi siedzieć i patrzeć; tymczasem biały król może swobodnie atakować drugie skrzydło.",
+        "6": "Rxh5+ wymusza odpowiedź i utrzymuje wieżę w ruchu w bok przez masę pionów. Aktywność jest przed liczeniem materiału.",
+        "7": "Rf8+ i Rxf4+ usuwają aktywnego obrońcę. Gdy król odbije, jest zbyt daleko, a a5 tworzy rozstrzygającego zewnętrznego wolnego piona."
       },
       "options": {
         "2": [
@@ -2750,13 +2860,18 @@
         "Czarny król jest związany z pionem a. Teraz otwórz drugi front.",
         "Kilka małych słabości może utworzyć sieć. Czarne muszą pilnować pionów i pól wejścia przy bardzo małej liczbie ruchów. Gdy każda odpowiedź pogarsza coś, pozycja jest zugzwangiem.",
         "Ruch białych. Trianguluj królem i oddaj ruch czarnym.",
-        "Dlaczego silni gracze czasem „marnują” tempo w wygrywanej końcówce?"
+        "Dlaczego silni gracze czasem „marnują” tempo w wygrywanej końcówce?",
+        "Ruch białych. Czarne są zajęte na hetmańskim skrzydle; otwórz drugi front królem i pionami.",
+        "Ruch białych. Trianguluj królem i zmuś obrońcę do wyboru, która słabość umrze pierwsza.",
+        "Zagraj realizację sam: użyj piona a jako łańcucha, zaatakuj drugą słabość królewskiego skrzydła i wygraj."
       ],
       "why": {
         "1": "Bez pośpiechu. a6 pozwala czarnym zablokować lub zbić w lepszych warunkach, a Kf4 najpierw atakuje drugą słabość. Wolny pion jest łańcuchem, nie losiem na loterię.",
         "2": "Czarny król nie może być w dwóch miejscach. Gdy goni pion a5, biały król zjada skrzydło królewskie: druga słabość zapada się pierwsza.",
-        "4": "Król chodzi c3-d2-c2, aby wrócić na c3 przy ruchu czarnych. Nic jeszcze nie jest wygrane; obrońca po prostu kończy sobie akceptowalne ruchy.",
-        "5": "Zugzwang jest bronią. Jeśli każdy ruch obronny porzuca pion, pole wejścia albo blokadę, strata tempa może być najdokładniejszym sposobem wygrania."
+        "4": "Król idzie c3-b2-c2, aby wrócić na c3 przy ruchu czarnych. Nic jeszcze nie jest wygrane; obrońcy po prostu kończą się akceptowalne ruchy.",
+        "5": "Zugzwang jest bronią. Jeśli każdy ruch obronny porzuca pion, pole wejścia albo blokadę, strata tempa może być najdokładniejszym sposobem wygrania.",
+        "6": "Kg7 najpierw unieruchamia królewskie skrzydło, a potem f5 je otwiera. Wolny pion na drugim skrzydle sprawił, że obrona była zbyt wolna, by wszystko pokryć.",
+        "7": "Król nie spieszy się naprzód. Przekazuje ruch, dociera na d4 we właściwej chwili, a rozproszone piony czarnych w końcu można zabrać."
       },
       "options": {
         "1": [
@@ -2781,14 +2896,19 @@
         "Białe mają większość dwa na jednego na skrzydle hetmańskim. To nie ozdoba: wymiana jednego piona zostawia zewnętrznego wolnego piona, który odciąga wrogiego króla daleko.",
         "Ruch białych. Zamień większość w zewnętrznego wolnego piona.",
         "Dlaczego zewnętrzny wolny pion jest tak cenny?",
-        "Twoja większość trzy na dwa jest gotowa. Teraz stwórz wolnego piona."
+        "Twoja większość trzech na dwa jest gotowa. Wymuś teraz ustępstwo na skrzydle królewskim.",
+        "Ruch czarnych. Najpierw zakwestionuj masę pionów, a potem aktywizuj króla przez lukę.",
+        "Ruch białych. Większość jest gotowa; otwórz ją i stwórz wolnego piona.",
+        "Teraz zagraj sam: aktywizuj króla, stwórz zewnętrznego wolnego piona i zrealizuj dodatkowego piona."
       ],
       "why": {
         "1": "Ke4 centralizuje i utrzymuje otwarte oba kierunki. Stąd król może atakować skrzydło hetmańskie albo skręcić ku skrzydłu królewskiemu, zależnie od odpowiedzi czarnych.",
         "2": "Posunięcie piona jest zobowiązaniem. Najpierw postaw króla tam, gdzie może atakować, bronić i eskortować; wtedy posunięcie ma wsparcie i cel.",
         "4": "b5 wymienia przedniego piona. Po axb5 pozostały biały pion b jest wolny i daleko od skrzydła królewskiego, więc czarny król musi daleko odejść, by go zatrzymać.",
         "5": "Wolny pion często jest najpierw odwróceniem uwagi, a dopiero potem hetmanem. Gdy obrońca przechodzi przez planszę, by go zatrzymać, twój król atakuje wszystko pozostawione z tyłu.",
-        "6": "f5+ jest dźwignią. Jeśli czarne zbiją, białe odbiją i pojawi się wolny pion; jeśli odmówią, król zostanie odepchnięty, a większość potoczy się dalej."
+        "6": "h5 jest dokładną dźwignią. Atakuje g6, zanim czarne zdążą się zorganizować; czy zbiją, czy pozwolą na hxg6, większość wymusiła trwałe ustępstwo strukturalne.",
+        "7": "h5 zmusza strukturę do ujawnienia się. Gdy białe popchną, Kf5 używa nowo otwartej ciemnopolowej drogi w głąb pozycji.",
+        "8": "f5 to dźwignia. Po biciu e6 tworzy wolnego piona, którego celem jest odciągnięcie króla czarnych od pozostałych pionów."
       },
       "options": {
         "2": [

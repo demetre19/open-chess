@@ -29,6 +29,51 @@ const ZUGZWANG_NET = '8/1k3b2/p7/P1p2p1p/P4P1P/2K5/4B3/8 w - - 2 2'
 const KING_ACTIVATION = '8/6p1/4k3/p7/P7/4K3/6P1/8 w - - 0 1'
 const OUTSIDE_PASSER = '8/6kp/p7/8/PP6/8/6KP/8 w - - 0 1'
 const MAJORITY_BREAK = '8/8/4k1pp/8/4KPPP/8/8/8 w - - 0 1'
+// Added practical positions: the minority-attack pair is a fresh teaching construction; the
+// remaining drills are adapted from the app's CC0 Lichess puzzle corpus (SAN in comments).
+const MINORITY_LEVER_FRESH = 'r1b2rk1/pp3ppp/2p2n2/3p4/PP1P4/3BPN2/5PPP/R4RK1 w - - 0 1' // b5 cxb5 axb5
+const MINORITY_FILE_FRESH = 'r1b2rk1/pp3ppp/5n1p/1P1p4/3P4/3BPN2/5PPP/R4RK1 w - - 0 3' // Ra5
+const MINORITY_PRACTICE = 'r4rk1/pp1b1pp1/5n2/1P1p4/3P4/3BPN2/5PPP/R4RK1 w - - 0 1'
+
+const KNIGHT_DRILL_1 = '8/8/8/8/8/1b1kpKP1/4N3/8 w - - 6 56' // Nc1+ Kc2 Nxb3
+const KNIGHT_DRILL_2 = '8/6p1/4k3/5b2/4p3/1NK1P3/5P2/8 w - - 1 44' // Nd4+ Ke5 Nxf5 Kxf5 Kd4
+const KNIGHT_PRACTICE = '8/p2b1pk1/1pp1p1p1/3pP3/2NP1P2/P1PK4/1P4PP/8 w - - 0 1'
+
+const BISHOP_DRILL_1 = '8/8/p1p1pk2/6p1/1P1P1nPp/3K3P/3B4/8 w - - 5 43' // Bxf4 gxf4 Ke4 e5 dxe5+
+const BISHOP_DRILL_2 = '8/1pp5/1p2k2p/4Pnp1/2P5/PP1K3B/7P/8 w - - 0 34' // Ke4 h5 Bxf5+
+const BISHOP_PRACTICE = '8/1pk1n3/p5p1/P6p/1P5P/2K2BP1/5P2/8 w - - 0 1'
+
+const ROOK_DRILL_1 = '7R/8/p3p3/2rk3p/p4K2/6PP/P7/8 w - - 4 40' // Rxh5+ e5+ Rxe5+
+const ROOK_DRILL_2 = '4R3/1p6/1Pp4K/5k2/P4r2/8/8/8 w - - 0 51' // Rf8+ Ke4 Rxf4+ Kxf4 a5
+const ROOK_PRACTICE = 'r5k1/5ppp/8/8/P7/8/4RPPP/6K1 w - - 0 1'
+
+const WEAKNESS_DRILL_1 = '4k3/p1pp3p/1p3K2/8/5P2/8/8/8 w - - 5 45' // Kg7 h5 f5 h4 f6
+const WEAKNESS_DRILL_2 = '8/8/p6p/1p1k1p1P/1Pp2P2/2P5/P3K3/8 w - - 5 40' // Ke3 Kd6 Kd4 a5 bxa5
+const WEAKNESS_PRACTICE = '8/1k6/6p1/P6p/5K1P/6P1/8/8 w - - 0 1'
+
+const MAJORITY_DRILL_1 = '8/5p1p/3p1kp1/3P4/5PPP/8/3K4/8 b - - 0 44' // h5 g5+ Kf5
+const MAJORITY_DRILL_2 = '8/p5p1/4p3/3pP2p/5P1P/K1P3k1/8/8 w - - 0 43' // f5 exf5 e6 f4 e7
+const MAJORITY_PRACTICE = '8/5pkp/p7/8/PP6/8/4K1PP/8 w - - 0 1'
+
+/** Compact authoring helper for the added hands-on drills: arrow the first solver move. */
+const practical = (fen: string, en: string, es: string, line: string, whyEn: string, whyEs: string) => {
+  const moves = line.split(' ')
+  return {
+    kind: 'puzzle' as const,
+    fen,
+    text: l(en, es),
+    moves,
+    why: l(whyEn, whyEs),
+    arrows: arrows('key', moves[0]),
+  }
+}
+
+const practiceWin = (fen: string, en: string, es: string) => ({
+  kind: 'practice' as const,
+  fen,
+  text: l(en, es),
+  goal: 'win' as const,
+})
 
 export const ENDGAME_LESSONS: Lesson[] = [
   {
@@ -130,6 +175,27 @@ export const ENDGAME_LESSONS: Lesson[] = [
         arrows: arrows('route', 'a1a5'),
         marks: marks('weak', 'a7 b7'),
       },
+      practical(
+        MINORITY_LEVER_FRESH,
+        'White to move. Start the minority lever before Black has time to reorganize.',
+        'Juegan las blancas. Inicia la palanca de minorías antes de que las negras se reorganicen.',
+        'b4b5 c6b5 a4b5',
+        'b5 exchanges the small attacking pawn into Black’s chain. After cxb5 axb5, the queenside pawns are fixed targets instead of a healthy majority.',
+        'b5 cambia el peón atacante pequeño dentro de la cadena negra. Tras cxb5 axb5, los peones de dama quedan como objetivos fijos y no como una mayoría sana.',
+      ),
+      practical(
+        MINORITY_FILE_FRESH,
+        'White to move. The lever has done its work; fasten the rook onto the fixed pawn.',
+        'Juegan las blancas. La palanca hizo su trabajo; fija la torre sobre el peón debilitado.',
+        'a1a5',
+        'Ra5 uses the open file before Black can coordinate. Endgame pressure means tying defenders to a weakness before grabbing it.',
+        'Ta5 usa la columna abierta antes de que las negras se coordinen. La presión en el final significa atar defensores a una debilidad antes de capturarla.',
+      ),
+      practiceWin(
+        MINORITY_PRACTICE,
+        'Now convert it yourself: keep the queenside targets fixed, activate the rooks and win with the extra pawn.',
+        'Ahora conviértelo tú: mantén fijos los objetivos de dama, activa las torres y gana con el peón de más.',
+      ),
     ],
   },
   {
@@ -225,6 +291,27 @@ export const ENDGAME_LESSONS: Lesson[] = [
         arrows: arrows('route', 'c4d6'),
         marks: [...marks('key', 'd6'), ...marks('weak', 'f7')],
       },
+      practical(
+        KNIGHT_DRILL_1,
+        'White to move. Use the knight fork to win the bishop that cannot escape.',
+        'Juegan las blancas. Usa la horquilla de caballo para ganar el alfil que no puede escapar.',
+        'e2c1 d3c2 c1b3',
+        'Nc1+ attacks king and bishop at once. After the king moves, the knight captures the piece the dark squares could not save.',
+        'Cc1+ ataca al rey y al alfil a la vez. Cuando el rey se mueve, el caballo captura la pieza que las casillas oscuras no pudieron salvar.',
+      ),
+      practical(
+        KNIGHT_DRILL_2,
+        'White to move. Centralize the knight with check and force the bishop into a fatal fork.',
+        'Juegan las blancas. Centraliza el caballo con jaque y obliga al alfil a caer en una horquilla fatal.',
+        'b3d4 e6e5 d4f5 e5f5 c3d4',
+        'Nd4+ drives the king onto the same geometry as the bishop. The pieces disappear, but White’s king enters the pawn endgame first.',
+        'Cd4+ lleva al rey a la misma geometría que el alfil. Las piezas desaparecen, pero el rey blanco entra primero en el final de peones.',
+      ),
+      practiceWin(
+        KNIGHT_PRACTICE,
+        'Play the squeeze yourself: improve the king, use the dark holes and turn the extra pawn into a win.',
+        'Juega tú la presión: mejora el rey, usa los agujeros oscuros y convierte el peón de más en victoria.',
+      ),
     ],
   },
   {
@@ -320,6 +407,27 @@ export const ENDGAME_LESSONS: Lesson[] = [
         arrows: arrows('route', 'c3d4 d4c5'),
         marks: [...marks('key', 'c5'), ...marks('weak', 'b7 h5')],
       },
+      practical(
+        BISHOP_DRILL_1,
+        'White to move. Exchange the good bishop only because the pawn endgame is concrete.',
+        'Juegan las blancas. Cambia el alfil bueno solo porque el final de peones es concreto.',
+        'd2f4 g5f4 d3e4 e6e5 d4e5',
+        'Bxf4 removes the knight, but the point is what follows: Ke4 and dxe5+ turn the damaged pawn mass into targets before Black can reorganize.',
+        'Axf4 elimina el caballo, pero la clave es lo que sigue: Re4 y dxe5+ convierten la masa de peones dañada en objetivos antes de que las negras se reorganicen.',
+      ),
+      practical(
+        BISHOP_DRILL_2,
+        'White to move. Improve the king first, then let the long-range bishop collect the knight.',
+        'Juegan las blancas. Mejora primero el rey y deja que el alfil de largo alcance capture el caballo.',
+        'd3e4 h6h5 h3f5',
+        'Ke4 tightens the net before the capture. Once Black spends a move, Bxf5+ shows why the bishop dominated the knight from a distance.',
+        'Re4 aprieta la red antes de la captura. Cuando las negras gastan una jugada, Axf5+ muestra por qué el alfil dominaba al caballo a distancia.',
+      ),
+      practiceWin(
+        BISHOP_PRACTICE,
+        'Convert the good-bishop endgame yourself: use the distant targets, enter with the king and win.',
+        'Convierte tú el final de alfil bueno: usa los objetivos lejanos, entra con el rey y gana.',
+      ),
     ],
   },
   {
@@ -409,6 +517,27 @@ export const ENDGAME_LESSONS: Lesson[] = [
         arrows: arrows('route', 'g3f4 f4g5'),
         marks: marks('weak', 'a8'),
       },
+      practical(
+        ROOK_DRILL_1,
+        'White to move. Make the rook active first; the pawns will still be there.',
+        'Juegan las blancas. Activa primero la torre; los peones seguirán ahí.',
+        'h8h5 e6e5 h5e5',
+        'Rxh5+ forces a reply and keeps the rook moving sideways through the pawn mass. Activity comes before counting material.',
+        'Txh5+ obliga a responder y mantiene a la torre moviéndose lateralmente entre los peones. La actividad va antes que contar material.',
+      ),
+      practical(
+        ROOK_DRILL_2,
+        'White to move. Use checks to exchange the enemy rook and drag the king away from the passer.',
+        'Juegan las blancas. Usa jaques para cambiar la torre rival y arrastrar al rey lejos del pasado.',
+        'e8f8 f5e4 f8f4 e4f4 a4a5',
+        'Rf8+ and Rxf4+ remove the active defender. When the king recaptures, he is too far away, and a5 creates the decisive outside passer.',
+        'Tf8+ y Txf4+ eliminan al defensor activo. Cuando el rey recaptura, está demasiado lejos, y a5 crea el peón pasado exterior decisivo.',
+      ),
+      practiceWin(
+        ROOK_PRACTICE,
+        'Convert the rook endgame yourself: invade the seventh rank, tie Black down and use the extra pawn.',
+        'Convierte tú el final de torres: entra en séptima, ata a las negras y usa el peón de más.',
+      ),
     ],
   },
   {
@@ -476,13 +605,12 @@ export const ENDGAME_LESSONS: Lesson[] = [
           'White to move. Triangulate with the king and hand the move back to Black.',
           'Juegan las blancas. Triangula con el rey y devuelve el turno a las negras.',
         ),
-        moves: uci(ZUGZWANG_NET, 'Kd2 Ka7 Kc2'),
+        moves: uci(ZUGZWANG_NET, 'Kb2 Ka7 Kc2'),
         why: l(
-          'The king is walking c3-d2-c2 so it can return to c3 with Black to move. Nothing is won yet; the defender is simply running out of acceptable moves.',
-          'El rey camina c3-d2-c2 para volver a c3 con turno negro. Todavía no se gana nada; el defensor simplemente se queda sin jugadas aceptables.',
+          'The king is walking c3-b2-c2 so it can return to c3 with Black to move. Nothing is won yet; the defender is simply running out of acceptable moves.',
+          'El rey camina c3-b2-c2 para volver a c3 con turno negro. Todavía no se gana nada; el defensor simplemente se queda sin jugadas aceptables.',
         ),
-        arrows: arrows('route', 'c3d2 d2c2 c2c3'),
-        marks: marks('key', 'c3'),
+        arrows: arrows('route', 'c3b2 b2c2 c2c3'),
       },
       {
         kind: 'quiz',
@@ -498,9 +626,30 @@ export const ENDGAME_LESSONS: Lesson[] = [
           'Zugzwang is a weapon. If every defensive move abandons a pawn, an entry square or the blockade, losing a tempo can be the most accurate way to win.',
           'El zugzwang es un arma. Si cada jugada defensiva abandona un peón, una entrada o el bloqueo, perder un tiempo puede ser la forma más precisa de ganar.',
         ),
-        arrows: arrows('route', 'c3d2 d2c2 c2c3'),
+        arrows: arrows('route', 'c3b2 b2c2 c2c3'),
         marks: marks('key', 'c3'),
       },
+      practical(
+        WEAKNESS_DRILL_1,
+        'White to move. Black is busy on the queenside; open the second front with your king and pawns.',
+        'Juegan las blancas. Las negras están ocupadas en el flanco de dama; abre el segundo frente con rey y peones.',
+        'f6g7 h7h5 f4f5 h5h4 f5f6',
+        'Kg7 fixes the kingside first, then f5 breaks it open. The passer on the other wing made the defence too slow to cover everything.',
+        'Rg7 fija primero el flanco de rey y después f5 lo rompe. El peón pasado del otro flanco hizo la defensa demasiado lenta para cubrirlo todo.',
+      ),
+      practical(
+        WEAKNESS_DRILL_2,
+        'White to move. Triangulate with the king and make the defender choose which weakness dies first.',
+        'Juegan las blancas. Triangula con el rey y obliga al defensor a elegir qué debilidad cae primero.',
+        'e2e3 d5d6 e3d4 a6a5 b4a5',
+        'The king does not rush forward. It transfers the move, reaches d4 at the right moment, and Black’s scattered pawns finally become capturable.',
+        'El rey no se apura. Pasa el turno, llega a d4 en el momento exacto y los peones negros dispersos por fin se vuelven capturables.',
+      ),
+      practiceWin(
+        WEAKNESS_PRACTICE,
+        'Play the conversion yourself: use the a-pawn as a chain, attack the kingside second weakness and win.',
+        'Juega tú la conversión: usa el peón a como cadena, ataca la segunda debilidad de rey y gana.',
+      ),
     ],
   },
   {
@@ -593,15 +742,36 @@ export const ENDGAME_LESSONS: Lesson[] = [
       {
         kind: 'puzzle',
         fen: MAJORITY_BREAK,
-        text: l('Your three-against-two majority is ready. Create the passed pawn now.', 'Tu mayoría de tres contra dos está lista. Crea ahora el peón pasado.'),
-        moves: uci(MAJORITY_BREAK, 'f5+'),
+        text: l('Your three-against-two majority is ready. Force the kingside concession now.', 'Tu mayoría de tres contra dos está lista. Obliga ahora a la concesión en el flanco de rey.'),
+        moves: uci(MAJORITY_BREAK, 'h5'),
         why: l(
-          'f5+ is the lever. If Black captures, White recaptures and a passed pawn appears; if Black refuses, the king is pushed away and the majority keeps rolling.',
-          'f5+ es la palanca. Si las negras capturan, las blancas recapturan y aparece un peón pasado; si no, el rey es empujado y la mayoría sigue rodando.',
+          'h5 is the accurate lever. It attacks g6 before Black can coordinate; whether Black captures or allows hxg6, the majority has forced a permanent structural concession.',
+          'h5 es la palanca precisa. Ataca g6 antes de que las negras se coordinen; tanto si capturan como si permiten hxg6, la mayoría ha forzado una concesión estructural permanente.',
         ),
-        arrows: arrows('plan', 'f4f5 g4g5'),
-        marks: marks('key', 'f5'),
+        arrows: arrows('plan', 'h4h5 h5g6'),
+        marks: marks('key', 'g6 h5'),
       },
+      practical(
+        MAJORITY_DRILL_1,
+        'Black to move. Challenge the pawn mass first, then activate your king through the gap.',
+        'Juegan las negras. Desafía primero la masa de peones y activa luego a tu rey por la brecha.',
+        'h7h5 g4g5 f6f5',
+        'h5 forces the structure to declare itself. When White pushes, Kf5 uses the newly opened dark-square path into the position.',
+        'h5 obliga a la estructura a declararse. Cuando las blancas avanzan, Rf5 usa la nueva ruta oscura para entrar en la posición.',
+      ),
+      practical(
+        MAJORITY_DRILL_2,
+        'White to move. The majority is ready; break it open and manufacture the passed pawn.',
+        'Juegan las blancas. La mayoría está lista; rómpela y fabrica el peón pasado.',
+        'f4f5 e6f5 e5e6 f5f4 e6e7',
+        'f5 is the lever. After the capture, e6 creates a passer whose whole point is to drag Black’s king away from the other pawns.',
+        'f5 es la palanca. Tras la captura, e6 crea un pasado cuyo objetivo es arrastrar al rey negro lejos de los otros peones.',
+      ),
+      practiceWin(
+        MAJORITY_PRACTICE,
+        'Now play it yourself: activate the king, create the outside passer and convert the extra pawn.',
+        'Ahora juégalo tú: activa al rey, crea el peón pasado exterior y convierte el peón de más.',
+      ),
     ],
   },
 ]

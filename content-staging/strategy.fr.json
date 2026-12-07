@@ -9,12 +9,18 @@
         "Quel déséquilibre indique le plus clairement le contre-jeu des Noirs ?",
         "Applique l’analyse dans l’ordre. Les Blancs ont un échec qui termine la partie immédiatement.",
         "Pourquoi examiner l’idée adverse avant tes propres échecs, captures et attaques ?",
-        "Le …Nd4 noir attaque le fou, mais le cavalier défendait aussi e5. Avant de jouer ce qu’un coup gagne, demande ce qu’il rend : un défenseur est parti, une ligne s’est ouverte, une case a été abandonnée."
+        "Le …Nd4 noir attaque le fou, mais le cavalier défendait aussi e5. Avant de jouer ce qu’un coup gagne, demande ce qu’il rend : un défenseur est parti, une ligne s’est ouverte, une case a été abandonnée.",
+        "Aux blancs de jouer. Examinez les captures avant les plans : une pièce en prise en entraîne une autre.",
+        "Aux blancs de jouer. Prenez le fou en prise, puis continuez l'examen à travers l'échec.",
+        "Aux blancs de jouer. Forcez d'abord le roi, puis demandez-vous ce que chaque réponse laisse en prise."
       ],
       "why": {
         "2": "Les Noirs ont échangé leur pion c contre le pion d blanc. La colonne c semi-ouverte, l’expansion à l’aile dame et la lutte pour d5 forment la carte positionnelle. Il faut lire la carte avant de choisir un coup.",
         "3": "Qxf7 est mat parce que le fou en c4 protège la dame et que les pièces noires bloquent toutes les sorties. Les échecs passent d’abord dans l’analyse : le mat rend tous les autres déséquilibres sans importance.",
-        "4": "L’analyse est ordonnée par urgence. Si l’adversaire gagne une pièce ou mate au prochain coup, ta belle idée positionnelle n’aura jamais lieu. Neutralise d’abord ce qui exige une réponse, puis impose ton propre plan."
+        "4": "L’analyse est ordonnée par urgence. Si l’adversaire gagne une pièce ou mate au prochain coup, ta belle idée positionnelle n’aura jamais lieu. Neutralise d’abord ce qui exige une réponse, puis impose ton propre plan.",
+        "6": "Rxd3 commence par la cible la plus en prise. La réponse des noirs regagne une pièce, mais l'examen continue : Rxd7 ramasse le défenseur en prise suivant.",
+        "7": "Nxc4 n'est que la première capture. Quand Qxe3+ ressemble à une contre-attaque, Nxe3 est la réponse calme que l'examen devait trouver.",
+        "8": "L'examen ne s'arrête jamais après un seul bon coup. Échec, capture avec échec, et seulement ensuite la récolte de la pièce que les noirs ne peuvent plus défendre."
       },
       "options": {
         "2": [
@@ -38,12 +44,18 @@
         "Quand les cavaliers surpassent-ils le plus souvent les fous ?",
         "La longue diagonale est ouverte et la dame noire s’y trouve. Utilise la portée du fou.",
         "Qu’est-ce qui rend exactement un fou « mauvais » ?",
-        "Si tes pions occupent des cases claires, ton fou de cases noires garde les trous qu’ils ne couvrent pas. Échange le fou de la couleur des pions fixés quand il n’a pas d’avenir, pas celui qui maintient la position."
+        "Si tes pions occupent des cases claires, ton fou de cases noires garde les trous qu’ils ne couvrent pas. Échange le fou de la couleur des pions fixés quand il n’a pas d’avenir, pas celui qui maintient la position.",
+        "Aux blancs de jouer. Utilisez la diagonale active du fou pour attaquer la dame.",
+        "Aux blancs de jouer. Faites sauter le cavalier sur la case que les pièces clouées ne peuvent couvrir.",
+        "Aux blancs de jouer. Repositionnez le fou pour que sa longue portée gagne le cavalier piégé."
       ],
       "why": {
         "2": "Le cavalier saute par-dessus la circulation et attaque les deux couleurs ; les chaînes bloquées le gênent donc moins. Sur un échiquier ouvert, la vitesse à longue portée du fou vaut généralement davantage.",
         "3": "Bxf6 gagne la dame contre un fou : même après la reprise …gxf6, les Blancs ont échangé une pièce mineure contre la pièce la plus puissante. Dans les positions ouvertes, une longue diagonale peut transformer un fou en arme tactique.",
-        "4": "La couleur seule ne condamne pas un fou. Le problème est une chaîne de pions fixée sur cette couleur qui lui enlève des diagonales. Si ces pions avancent ou sont échangés plus tard, le même fou peut devenir excellent."
+        "4": "La couleur seule ne condamne pas un fou. Le problème est une chaîne de pions fixée sur cette couleur qui lui enlève des diagonales. Si ces pions avancent ou sont échangés plus tard, le même fou peut devenir excellent.",
+        "6": "Bg5 est puissant car la position ouverte donne de la portée au fou. Si les noirs le prennent, la dame reprend et la pièce mineure a fait son travail.",
+        "7": "Ne6+ utilise les sauts du cavalier dans une position encombrée. Le roi doit bouger, et le cavalier atterrit en c7 avec une fourchette concrète.",
+        "8": "Le fou n'a pas besoin de se presser. Bc2 garde la diagonale, et après le déplacement du roi noir, le cavalier abandonné est ramassé."
       },
       "options": {
         "2": [
@@ -68,13 +80,19 @@
         "Le cavalier dominant a trouvé la case de ses rêves. Transforme cette stabilité en matériel.",
         "Une tour sur la seule colonne ouverte est un atout positionnel. Ne l’échange pas automatiquement quand les tours se font face : ta capture peut donner la colonne à la pièce qui reprend. Renforce d’abord ; infiltre ensuite.",
         "Quand les tours se font face sur une colonne ouverte, pourquoi prendre en premier peut-il être mauvais ?",
-        "Ici, le calcul concret bat la règle « n’échange pas ». Utilise la colonne ouverte pour finir."
+        "Ici, le calcul concret bat la règle « n’échange pas ». Utilise la colonne ouverte pour finir.",
+        "Aux blancs de jouer. Utilisez la colonne ouverte jusqu'à la dernière rangée.",
+        "Aux blancs de jouer. Libérez la colonne, puis laissez le cavalier central récolter depuis son avant-poste.",
+        "Aux blancs de jouer. Sacrifiez la protection, puis utilisez l'avant-poste du cavalier avant que les noirs ne reconstruisent."
       ],
       "why": {
         "2": "Un avant-poste combine sécurité et utilité. Le soutien maintient la pièce en place ; l’absence de pion adverse capable de la chasser rend son séjour durable. Sans les deux, ce n’est qu’un parking temporaire.",
         "3": "La fourchette est la récolte concrète. Le contrôle positionnel retire d’abord à l’adversaire le pouvoir de chasser ta pièce ; ensuite cette pièce utilise sa portée supérieure pour créer des tactiques.",
         "5": "La colonne est l’atout. Si la capture permet à la tour ou à la dame adverse de reprendre sur la même colonne, tu as offert exactement ce pour quoi tu luttais. Parfois, cependant, une tactique concrète — comme le mat — passe avant la règle.",
-        "6": "Rxe8 est mat : la colonne ouverte a permis à la tour d’atteindre la dernière rangée, tandis que les propres pions noirs fermaient la sortie du roi. Le contrôle positionnel devient décisif lorsqu’il atteint une cible vulnérable."
+        "6": "Rxe8 est mat : la colonne ouverte a permis à la tour d’atteindre la dernière rangée, tandis que les propres pions noirs fermaient la sortie du roi. Le contrôle positionnel devient décisif lorsqu’il atteint une cible vulnérable.",
+        "7": "Re8+ est la case d'entrée. Une fois le roi repoussé, la même tour pivote latéralement et ramasse la pièce que la colonne a exposée.",
+        "8": "L'échange en e8 donne la colonne et le trait aux blancs. Nf6+ montre alors pourquoi le cavalier central stable comptait : il fourchette roi et dame.",
+        "9": "Après la destruction de la structure défensive de pions, Ne6+ est à la fois échec et fourchette. L'avant-poste compte car il transforme le contrôle en tactique."
       },
       "options": {
         "2": [
@@ -99,13 +117,19 @@
         "Un pion arriéré a un voisin, mais ce voisin est trop avancé pour le défendre. Dans la Najdorf, d6 est arriéré et pourtant jouable : les Noirs luttent pour d5 et ont des pièces prêtes à le protéger.",
         "Les pions c noirs sont doublés, mais pas automatiquement mauvais. Ensemble, ils contrôlent des cases centrales comme b5 et d5. Demande ce que la structure contrôle avant de la trouver laide.",
         "Quand les pions doublés sont-ils acceptables ?",
-        "Le pion arriéré en d6 est fixe et exposé sur la colonne. Encaisse la faiblesse."
+        "Le pion arriéré en d6 est fixe et exposé sur la colonne. Encaisse la faiblesse.",
+        "Aux blancs de jouer. Poussez la pointe centrale du pion et attaquez les pièces placées sur ses cases.",
+        "Aux blancs de jouer. Transformez le centre avec la capture de pion, puis exploitez la structure endommagée.",
+        "Aux blancs de jouer. Simplifiez uniquement parce que le roi peut envahir la structure affaiblie."
       ],
       "why": {
         "1": "Le pion devient plus facile à attaquer à mesure que ses défenseurs disparaissent. Un blocus l’empêche d’avancer, les échanges réduisent le contre-jeu, puis plusieurs pièces peuvent attaquer un pion qu’aucun pion ne protège.",
         "2": "Nxd5 gagne le pion parce qu’aucun pion voisin noir ne peut reprendre. Voilà le problème à long terme du pion isolé : les pièces finissent par devoir le garder, et les gardiens peuvent être distraits ou éliminés.",
         "5": "Les pions doublés, isolés et arriérés sont des signaux d’alerte, pas des verdicts. S’ils contrôlent des cases clés, ouvrent une colonne ou procurent la paire de fous, le prix peut valoir la peine. Les faits concrets battent les étiquettes.",
-        "6": "Les pions voisins sont trop avancés pour protéger d6, et la case devant lui est contrôlée. Les pièces lourdes doublées sur la colonne transforment une faiblesse statique en matériel."
+        "6": "Les pions voisins sont trop avancés pour protéger d6, et la case devant lui est contrôlée. Les pièces lourdes doublées sur la colonne transforment une faiblesse statique en matériel.",
+        "7": "d5 est un coup structurel avec une force immédiate : il perce le centre, déplace les défenseurs et gagne la pièce que la chaîne de pions ne peut garder.",
+        "8": "La capture de pion change la carte centrale avant les échanges de pièces. Après l'échange des dames, exf6+ attaque depuis une structure que les noirs ont aidé à créer.",
+        "9": "Rxg8+ n'est pas un échange automatique. C'est une transformation : après le départ de la tour, Kd6 atteint les faiblesses de pions fixées."
       },
       "options": {
         "1": [
@@ -129,12 +153,18 @@
         "Quelle est la méthode défensive la plus propre contre un pion passé ?",
         "Il n’y a pas de bloqueur. Pousse le pion passé et réclame la future dame.",
         "Un pion passé extérieur est puissant parce qu’il entraîne le défenseur loin de la vraie bataille. Pendant que le roi ou une pièce poursuit le pion a, tes autres pièces attaquent ailleurs.",
-        "Quel pion passé est généralement le plus dangereux ?"
+        "Quel pion passé est généralement le plus dangereux ?",
+        "Aux blancs de jouer. Poussez le pion passé avancé et forcez le défenseur à abandonner sa tâche.",
+        "Aux blancs de jouer. Ne surveillez pas le passé ; faites-le avancer en course pendant que le roi est occupé.",
+        "Aux blancs de jouer. Utilisez d'abord le passé comme diversion, puis couronnez-le au bon moment."
       ],
       "why": {
         "2": "Un pion ne peut pas promouvoir à travers une case occupée. Arrête-le d’abord, puis encercle-le. Si l’attaquant ne peut pas éliminer le bloqueur, même un pion à une case de la promotion peut être inoffensif.",
         "3": "Le pion promeut avec mat. Les pions passés avancés changent la valeur de toutes les pièces autour d’eux : les défenseurs doivent d’abord arrêter le pion, même si cela signifie ignorer tout le reste.",
-        "5": "L’avancement crée des menaces immédiates de promotion ; le soutien les rend difficiles à arrêter. Mieux encore, les pièces adverses deviennent des gardiennes passives, ce qui te laisse libre de créer une seconde faiblesse ailleurs."
+        "5": "L’avancement crée des menaces immédiates de promotion ; le soutien les rend difficiles à arrêter. Mieux encore, les pièces adverses deviennent des gardiennes passives, ce qui te laisse libre de créer une seconde faiblesse ailleurs.",
+        "6": "e7 transforme la promotion en déviation. La dame noire doit arrêter le pion, et la dame blanche gagne la pièce laissée exposée.",
+        "7": "Chaque poussée raccourcit la distance vers la promotion. Les noirs passent des coups à capturer l'autre pion, mais le passé extérieur atteint la dernière case en premier.",
+        "8": "Re8+ attire le roi loin avant a8=Q. Même quand les noirs gagnent la nouvelle dame, la tour blanche reprend et le passé a décidé de la finale."
       },
       "options": {
         "2": [
@@ -158,12 +188,18 @@
         "Tu as plus d’espace. Que faut-il généralement éviter ?",
         "Les Blancs ont sacrifié un pion pour le développement : trois pièces sont actives pendant que le roi noir est encore au centre. C’est matériel contre temps. Le développement est un carburant temporaire — utilise-le avant qu’il ne s’évapore.",
         "Que doit prioriser le camp en retard de développement ?",
-        "Les Noirs ont centralisé le cavalier mais ont laissé leur roi à la maison. Transforme le développement blanc en pression concrète."
+        "Les Noirs ont centralisé le cavalier mais ont laissé leur roi à la maison. Transforme le développement blanc en pression concrète.",
+        "Aux noirs de jouer. Les blancs sont sous-développés ; utilisez les lignes ouvertes avant que le roi ne s'échappe.",
+        "Aux blancs de jouer. Convertissez les pièces actives en dégâts concrets avant que les noirs finissent leur développement.",
+        "Aux blancs de jouer. Utilisez l'activité supérieure pour dénuder le roi avant que les noirs ne consolident."
       ],
       "why": {
         "2": "L’espace récompense l’activité. Chaque échange réduit la foule dans le camp du défenseur et rend le territoire supplémentaire moins important. Échange quand cela gagne quelque chose de concret, pas parce que cela semble sûr.",
         "4": "Une avance de développement est mortelle quand les lignes s’ouvrent. Le défenseur doit rattraper : développer, roquer et éviter de nouvelles aventures pour prendre des pions. Une fois les armées égales, l’avantage matériel peut commencer à compter.",
-        "5": "Nxf7 fait sortir le roi, et Qf3+ renouvelle l’attaque avant que les Noirs puissent se coordonner. Une avance de développement n’est pas décorative : elle doit devenir lignes ouvertes, roi exposé ou matériel tant que le défenseur n’est pas prêt."
+        "5": "Nxf7 fait sortir le roi, et Qf3+ renouvelle l’attaque avant que les Noirs puissent se coordonner. Une avance de développement n’est pas décorative : elle doit devenir lignes ouvertes, roi exposé ou matériel tant que le défenseur n’est pas prêt.",
+        "6": "Bb4+ exploite immédiatement l'avance de développement. Quand c3 bloque, dxc3 continue d'ouvrir les lignes au lieu de donner aux blancs le temps de se coordonner.",
+        "7": "Bxf6 élimine un défenseur et dévie la dame. Rxd7 est la récolte : le développement comptait car il a d'abord créé des cibles.",
+        "8": "La combinaison ouvre le roi pendant que les pièces noires sont encore passives. L'espace et le développement sont dépensés ici pour quelque chose de permanent."
       },
       "options": {
         "2": [
@@ -188,12 +224,18 @@
         "Les Blancs menacent Qxf7 mat. Aux Noirs de jouer : défends-toi et pose en même temps une question à la dame.",
         "Les Noirs ont défendu sans paniquer : …g6 a attaqué la dame, puis …Nf6 a bloqué la colonne et développé. Couvre la case critique, limite les choix de l’attaquant et rattrape ton développement.",
         "Quelle est la bonne mentalité pour défendre contre une attaque dangereuse ?",
-        "Prendre le dessus sur un adversaire à égalité est une pression patiente, pas un knock-out forcé. Améliore ta pièce la plus mal placée, étends-toi sur ton côté fort, provoque une faiblesse, puis attaque-la. Dans cette structure de Najdorf, les Noirs construisent souvent avec …b5, une tour en c8 et une pression sur c2."
+        "Prendre le dessus sur un adversaire à égalité est une pression patiente, pas un knock-out forcé. Améliore ta pièce la plus mal placée, étends-toi sur ton côté fort, provoque une faiblesse, puis attaque-la. Dans cette structure de Najdorf, les Noirs construisent souvent avec …b5, une tour en c8 et une pression sur c2.",
+        "Aux noirs de jouer. Répondez à l'attaque précoce par un coup qui défend et développe.",
+        "Aux blancs de jouer. Éliminez d'abord l'attaquant, puis résolvez l'urgence restante.",
+        "Aux noirs de jouer. Défendez en créant une contre-menace assez forte pour interrompre le plan des blancs."
       ],
       "why": {
         "2": "Le camp qui possède l’initiative impose son propre programme : les menaces forcent les réponses, et chaque réponse réduit la liberté du défenseur. Le matériel est un déséquilibre séparé ; parfois l’activité vaut plus qu’un pion.",
         "3": "…g6 bloque le chemin de la dame vers f7 et attaque la dame en h5. Une bonne défense est active quand c’est possible : elle résout l’urgence tout en créant un problème à l’attaquant. Remarque aussi le coût — les cases noires sont maintenant plus faibles.",
-        "5": "Défendre est une compétence, pas une cérémonie d’abandon. Force l’attaquant à prouver son attaque coup après coup. Le matériel compte, mais l’activité, la sécurité du roi et le contre-jeu peuvent maintenir une position en vie."
+        "5": "Défendre est une compétence, pas une cérémonie d’abandon. Force l’attaquant à prouver son attaque coup après coup. Le matériel compte, mais l’activité, la sécurité du roi et le contre-jeu peuvent maintenir une position en vie.",
+        "7": "g6 pose une question à la dame tout en couvrant le danger immédiat. Après la retraite, fxe5 regagne le pion central et l'initiative.",
+        "8": "Qxc4 est urgent car il élimine la pièce la plus dangereuse des noirs. Bd2 couvre ensuite la case de promotion sans paniquer.",
+        "9": "e2+ est une défense active : le pion promeut avant que l'attaque blanche ne frappe. Le contre-jeu n'ignore pas la menace ; il change qui doit répondre."
       },
       "options": {
         "2": [
