@@ -37,8 +37,8 @@ export interface DrillBoard {
   lastCorrect: { fenBefore: string; uci: string } | null
   /** the opponent's last reply, for explaining what their move does */
   lastOpponent: { fenBefore: string; uci: string } | null
-  /** the armed user position, for hinting before the move */
-  armed: { fen: string; uci: string } | null
+  /** the armed user position, for hinting before the move; reps drives teach-vs-test mode */
+  armed: { fen: string; uci: string; reps: number } | null
   phase: DrillPhase
   score: DrillScore
   pops: XpPop[]
@@ -69,7 +69,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   const [correctArrow, setCorrectArrow] = useState<string | null>(null)
   const [lastCorrect, setLastCorrect] = useState<{ fenBefore: string; uci: string } | null>(null)
   const [lastOpponent, setLastOpponent] = useState<{ fenBefore: string; uci: string } | null>(null)
-  const [armed, setArmed] = useState<{ fen: string; uci: string } | null>(null)
+  const [armed, setArmed] = useState<{ fen: string; uci: string; reps: number } | null>(null)
   const [walkFens, setWalkFens] = useState<string[]>([])
   const [phase, setPhase] = useState<DrillPhase>('starting')
   const [score, setScore] = useState<DrillScore>(freshScore)
@@ -127,7 +127,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       return
     }
     shownAt.current = performance.now()
-    setArmed({ fen: chess.current.fen(), uci: exp.uci })
+    setArmed({ fen: chess.current.fen(), uci: exp.uci, reps: exp.card.reps })
     setPhase('user')
   }, [tree, finishWalk])
 

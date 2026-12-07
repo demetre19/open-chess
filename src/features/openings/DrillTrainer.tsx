@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Brain, Fire, Lightning, Repeat, Trophy } from '@phosphor-icons/react'
+import { Book, Brain, CaretDown, Fire, Lightning, Repeat, Trophy } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
@@ -9,9 +9,10 @@ import { useDrill } from './useDrill'
 import { whyMove, type Why } from './whyMove'
 import { levelProgress } from '../xp'
 import { LevelChip } from '../LevelChip'
-import { packNote } from './starterPacks'
+import { packTheory } from './theory'
+import { packNote, packAtPosition } from './starterPacks'
 import { accuracyByPosition } from './accuracy'
-import { localize } from '../../i18n/content'
+import { localize, localizeList } from '../../i18n/content'
 import type { Lang } from '../../settings'
 import { xpTotal } from '../xp'
 import { latestOpening } from './openingsData'
@@ -62,6 +63,59 @@ function whyText(w: Why, t: ReturnType<typeof useTranslation>['t']): string {
     default:
       return t('openings.why.solidMove')
   }
+}
+
+/**
+ * The plan is always in view while drilling pack lines: the final goal answers "why are we playing
+ * this way" before any single move does. Collapsible because it becomes noise once learned — but
+ * it starts open every session, exactly like a coach repeating the idea at the start of class.
+ */
+function PlanPanel({ fen }: { fen: string }) {
+  const { t, i18n } = useTranslation()
+  const [open, setOpen] = useState(true)
+  const theory = useMemo(() => {
+    const packId = packAtPosition(fen)
+    return packId ? packTheory(packId) : null
+  }, [fen])
+  if (!theory) return null
+  const lang = i18n.language as Lang
+  return (
+    <div className="border-b border-line" data-testid="plan-panel">
+      <button className="flex w-full items-center gap-2 px-4 py-2 text-left" onClick={() => setOpen((o) => !o)} aria-expanded={open}>
+        <Book size={17} weight="fill" className="shrink-0 text-accent" />
+        <span className="text-sm font-bold">{t('openings.drill.thePlan')}</span>
+        <CaretDown size={15} weight="bold" className={`ml-auto transition-transform ${open ? 'rotate-180' : ''}`} />
+      </button>
+      {open && (
+        <div className="px-4 pb-3 text-sm leading-relaxed text-fg-2">
+          <p>{localize(theory.goal, lang, `theory.${packAtPosition(fen)}.goal`)}</p>
+          <ul className="mt-2 list-disc space-y-1 pl-5 text-fg-3">
+            {localizeList(theory.plans, lang, `theory.${packAtPosition(fen)}.plans`).slice(0, 3).map((plan, i) => (
+              <li key={i}>{plan}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  )
+}
+
+/**
+ * Teach before the move, test after it — Dr. Wolf's order. While a card is young (fresh, or
+ * lapsed back to zero reps by a miss) its authored note is visible during the decision, so the
+ * first exposures are teaching, not testing. Once the card is trained the note moves behind the
+ * move and becomes reinforcement in WhyLine.
+ */
+function PreMoveTeaching({ fen, uci }: { fen: string; uci: string }) {
+  const { i18n } = useTranslation()
+  const note = useMemo(() => packNote(fen, uci), [fen, uci])
+  if (!note) return null
+  return (
+    <div className="pop mt-2 flex items-start gap-2 rounded-xl border border-accent/40 bg-accent/5 p-3 text-sm" data-testid="pre-move-teaching">
+      <Book size={18} weight="fill" className="mt-0.5 shrink-0 text-accent" />
+      <p className="text-fg-2">{localize(note, i18n.language as Lang, note.path)}</p>
+    </div>
+  )
 }
 
 function WhyLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
@@ -193,6 +247,8 @@ export default function DrillTrainer() {
             <p className="tabular mt-1 text-xs text-fg-3">{t('openings.drill.walkProgress', { done: score.cleanWalks, target: drill.target })}</p>
           </div>
 
+          {/* the interactive prompt comes first: on mobile it must sit next to the board without
+              scrolling — the plan panel hangs below, there when the student scrolls for it */}
           <div className="min-h-[120px] p-4">
             {drill.phase === 'user' && (
               <div className="pop">
@@ -205,6 +261,9 @@ export default function DrillTrainer() {
                   )}
                 </div>
                 {drill.armed && hintFor === drill.armed.uci && <WhyLine fenBefore={drill.armed.fen} uci={drill.armed.uci} />}
+                {drill.armed && drill.armed.reps < 2 && hintFor !== drill.armed.uci && (
+                  <PreMoveTeaching fen={drill.armed.fen} uci={drill.armed.uci} />
+                )}
               </div>
             )}
             {drill.phase === 'missed' && (
@@ -256,6 +315,7 @@ export default function DrillTrainer() {
               </div>
             )}
           </div>
+          <PlanPanel fen={drill.fen} />
 
           {cards && !cards.length && (
             <div className="border-t border-line p-4">

@@ -187,3 +187,33 @@ export function packNote(fenBefore: string, uci: string): PackNoteHit | null {
   const epd = fenBefore.split(' ').slice(0, 4).join(' ')
   return packNotesIndex().get(`${epd}|${uci}`) ?? null
 }
+
+let theoryIndex: Map<string, string> | null = null
+
+/**
+ * Every position inside a starter pack's lines, mapped to that pack: transpositions inherit the
+ * theory of whatever pack they appear in. Built lazily once — the lines never change at runtime.
+ */
+function packTheoryIndex(): Map<string, string> {
+  if (theoryIndex) return theoryIndex
+  theoryIndex = new Map()
+  for (const pack of STARTER_PACKS) {
+    for (const line of validLines(pack)) {
+      const c = new Chess()
+      // the start position belongs to every pack's territory — the drill asks its first move there
+      if (!theoryIndex.has(c.fen().split(' ').slice(0, 4).join(' '))) theoryIndex.set(c.fen().split(' ').slice(0, 4).join(' '), pack.id)
+      for (const san of line.split(' ').filter(Boolean)) {
+        if (!c.move(san, { strict: false })) break
+        const epd = c.fen().split(' ').slice(0, 4).join(' ')
+        if (!theoryIndex.has(epd)) theoryIndex.set(epd, pack.id)
+      }
+    }
+  }
+  return theoryIndex
+}
+
+/** The pack a position belongs to, when it sits inside any starter line — the drill shows its plan. */
+export function packAtPosition(fen: string): string | null {
+  const epd = fen.split(' ').slice(0, 4).join(' ')
+  return packTheoryIndex().get(epd) ?? null
+}

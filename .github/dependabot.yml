@@ -15,6 +15,10 @@ updates:
       # the avatar style it draws with (@dicebear/open-peeps) stops at 9 and only accepts core 9
       - dependency-name: '@dicebear/core'
         update-types: ['version-update:semver-major']
+      # playwright 1.65.x ships webkit v2388, whose macOS-26 build delivers pointer input at wrong
+      # coordinates (click at 1178,164 arrives at 100,1275) — every webkit click misses its target.
+      # pinned to 1.64.1 (webkit v2370) until a release ships a fixed webkit build.
+      - dependency-name: '@playwright/test'
 
   - package-ecosystem: github-actions
     directory: /
