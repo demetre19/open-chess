@@ -131,6 +131,90 @@ const LEVEL3_NOTES = {
   11: ALAPIN_NOTES[11],
 }
 
+const OPEN_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c5 attacks the centre sideways instead of copying it.', 'Las blancas toman el centro y liberan dama y alfil: tu …c5 ataca el centro de lado en vez de copiarlo.'),
+  2: l('White develops, preparing d4 to open the centre — your …d6 guards e5 and keeps everything compact.', 'Las blancas desarrollan, preparando d4 para abrir el centro: tu …d6 guarda e5 y mantiene todo compacto.'),
+  4: l('White opens the centre while ahead in development — it costs the centre pawn; your …cxd4 makes the Sicilian bargain.', 'Las blancas abren el centro con ventaja de desarrollo; cuesta el peón central: tu …cxd4 firma el trueque siciliano.'),
+  6: l('White recaptures, centralising the knight — dominant but kickable; your …Nf6 develops attacking the e4 pawn.', 'Las blancas recapturan, centralizando el caballo; dominante pero expulsable: tu …Cf6 desarrolla atacando el peón e4.'),
+  8: l('White defends e4 and develops — solid, unambitious; your …a6 keeps pieces off b5 and prepares …b5.', 'Las blancas defienden e4 y desarrollan; sólidas, sin ambición: tu …a6 aleja las piezas de b5 y prepara …b5.'),
+  10: l('White develops modestly, preparing to castle — no aggression; your …e5 kicks the knight before it settles forever.', 'Las blancas desarrollan modestamente, preparando el enroque; sin agresión: tu …e5 expulsa al caballo antes de que se instale para siempre.'),
+  12: l('White retreats the knight, conceding central influence — tempo lost; your …Be7 develops and prepares castling.', 'Las blancas retiran el caballo, cediendo influencia central; tiempo perdido: tu …Ae7 desarrolla y prepara el enroque.'),
+  14: l('White castles into a balanced middlegame — nothing immediate; your …O-O castles before the tactics begin.', 'Las blancas enrocan hacia un medio juego equilibrado; nada inmediato: tu …O-O enroca antes de que empiece la táctica.'),
+}
+
+const ALAPIN_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c5 attacks the centre sideways instead of copying it.', 'Las blancas toman el centro y liberan dama y alfil: tu …c5 ataca el centro de lado en vez de copiarlo.'),
+  2: l('White prepares d4 for the ideal pawn centre — it costs a tempo and blocks the knight; your …d5 strikes before it exists.', 'Las blancas preparan d4 para el centro ideal de peones; cuesta un tiempo y bloquea al caballo: tu …d5 golpea antes de que exista.'),
+  4: l('White exchanges, luring your queen out early — but nothing is developed to attack it; your …Qxd5 recaptures centrally.', 'Las blancas cambian, atrayendo a tu dama temprano, pero nada está desarrollado para atacarla: tu …Dxd5 recaptura en el centro.'),
+  6: l('White finally builds the centre — but behind in development; your …cxd4 removes it before the clamp appears.', 'Las blancas por fin construyen el centro, pero van detrás en desarrollo: tu …cxd4 lo elimina antes de que aparezca la pinza.'),
+  8: l('White recaptures, keeping one central pawn — but d4 becomes a target; your …Nc6 develops attacking it.', 'Las blancas recapturan, conservando un peón central, pero d4 se vuelve objetivo: tu …Cc6 desarrolla atacándolo.'),
+  10: l('White develops, forced to defend d4 — passive necessity; your …Bg4 pins the defender.', 'Las blancas desarrollan, obligadas a defender d4; necesidad pasiva: tu …Ag4 clava al defensor.'),
+  12: l('White develops quietly, still nursing d4 — slow; your …e6 opens the bishop and solidifies your compact centre.', 'Las blancas desarrollan en calma, aún cuidando d4; lentas: tu …e6 abre el alfil y solidifica tu centro compacto.'),
+  14: l('White castles, development nearly level — no attack exists; your …Nf6 finishes development with central pressure.', 'Las blancas enrocan, desarrollo casi igualado; no existe ataque: tu …Cf6 completa el desarrollo con presión central.'),
+}
+
+const CLOSED_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c5 attacks the centre sideways instead of copying it.', 'Las blancas toman el centro y liberan dama y alfil: tu …c5 ataca el centro de lado en vez de copiarlo.'),
+  2: l('White refuses the open fight, keeping the centre closed — it concedes the initiative; your …Nc6 develops naturally, unbothered.', 'Las blancas rechazan la lucha abierta y mantienen el centro cerrado; ceden la iniciativa: tu …Cc6 desarrolla natural, sin molestias.'),
+  4: l('White prepares a slow fianchetto — zero central pressure; your …g6 mirrors it, pressuring the centre long-term.', 'Las blancas preparan un fianchetto lento; cero presión central: tu …g6 lo copia, presionando el centro a largo plazo.'),
+  6: l('White completes the fianchetto, eyeing the long diagonal — still nothing in the centre; your …Bg7 finishes the dark-square setup.', 'Las blancas completan el fianchetto, mirando la gran diagonal; aún nada en el centro: tu …Ag7 completa la estructura de casillas negras.'),
+  8: l('White solidifies behind a house of pawns — passive; your …d6 keeps the centre compact before choosing a break.', 'Las blancas se solidifican tras una casita de peones; pasivas: tu …d6 mantiene el centro compacto antes de elegir una ruptura.'),
+}
+
+const GRAND_PRIX_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c5 attacks the centre sideways instead of copying it.', 'Las blancas toman el centro y liberan dama y alfil: tu …c5 ataca el centro de lado en vez de copiarlo.'),
+  2: l('White announces a kingside pawn storm — but weakens the king and ignores the centre; your …Nc6 develops calmly, covering d4.', 'Las blancas anuncian una tormenta de peones en el rey, pero debilitan su rey e ignoran el centro: tu …Cc6 desarrolla tranquilo, cubriendo d4.'),
+  4: l('White develops, preparing the attack — nothing immediate; your …g6 builds the fianchetto wall before the storm.', 'Las blancas desarrollan, preparando el ataque; nada inmediato: tu …g6 construye el muro del fianchetto antes de la tormenta.'),
+  6: l('White pins the knight, planning to wreck your structure — the pin cannot hurt yet; your …Bg7 completes the dark-square wall.', 'Las blancas clavan al caballo, planeando arruinar tu estructura; la clavada aún no puede dañar: tu …Ag7 completa el muro de casillas negras.'),
+  8: l('White castles before launching the pawn storm — still slow; your …d6 keeps e5 guarded and the centre compact.', 'Las blancas enrocan antes de lanzar la tormenta de peones; aún lento: tu …d6 mantiene e5 guardada y el centro compacto.'),
+}
+
+const MORRA_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c5 attacks the centre sideways instead of copying it.', 'Las blancas toman el centro y liberan dama y alfil: tu …c5 ataca el centro de lado en vez de copiarlo.'),
+  2: l('White offers a pawn for rapid development — the Morra gamble; your …cxd4 accepts, knowing defence must be disciplined.', 'Las blancas ofrecen un peón por desarrollo rápido; la apuesta Morra: tu …cxd4 acepta, sabiendo que la defensa exige disciplina.'),
+  4: l('White offers a second pawn for a huge development lead — pure gambling; your …dxc3 takes it and accepts the defensive duty.', 'Las blancas ofrecen un segundo peón por una gran ventaja de desarrollo; puro juego: tu …dxc3 lo toma y acepta el deber defensivo.'),
+  6: l('White recaptures, knights flying out — the compensation is real; your …Nc6 develops and covers the e5 square.', 'Las blancas recapturan, caballos volando; la compensación es real: tu …Cc6 desarrolla y cubre la casilla e5.'),
+  8: l('White develops both knights, the lead growing — dangerous if you sleep; your …d6 builds the small centre wall.', 'Las blancas desarrollan ambos caballos, la ventaja crece; peligroso si duermes: tu …d6 construye la pequeña muralla central.'),
+  10: l('White aims the bishop at f7, the classic gambit threat — your …e6 completes the wall and blocks the diagonal.', 'Las blancas apuntan el alfil a f7, la clásica amenaza de gambito: tu …e6 completa la muralla y bloquea la diagonal.'),
+  12: l('White castles, fully mobilised — threats everywhere; your …Nf6 attacks e4 and brings the king nearer castling.', 'Las blancas enrocan, totalmente movilizadas; amenazas por todas partes: tu …Cf6 ataca e4 y acerca al rey al enroque.'),
+  14: l('White masses pieces for central pressure — but the attack is running out of steam; your …Be7 prepares to castle into safety.', 'Las blancas amontonan piezas para presión central, pero el ataque se queda sin fuelle: tu …Ae7 prepara enrocar hacia la seguridad.'),
+}
+
+const MOSCOW_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c5 attacks the centre sideways instead of copying it.', 'Las blancas toman el centro y liberan dama y alfil: tu …c5 ataca el centro de lado en vez de copiarlo.'),
+  2: l('White develops, preparing d4 to open the centre — your …d6 guards e5 and keeps everything compact.', 'Las blancas desarrollan, preparando d4 para abrir el centro: tu …d6 guarda e5 y mantiene todo compacto.'),
+  4: l('White checks, forcing a response — but offers a bishop trade instead of a fight; your …Bd7 blocks and invites the exchange.', 'Las blancas dan jaque, forzando respuesta, pero ofrecen cambio de alfiles en vez de lucha: tu …Ad7 tapa e invita al cambio.'),
+  6: l('White exchanges, surrendering the bishop pair for speed — your …Qxd7 recaptures actively, unblocking your pieces.', 'Las blancas cambian, entregando la pareja de alfiles por velocidad: tu …Dxd7 recaptura activa, desbloqueando tus piezas.'),
+  8: l('White castles fast, ahead in development — but with no targets; your …Nc6 develops toward the centre.', 'Las blancas enrocan rápido, por delante en desarrollo, pero sin objetivos: tu …Cc6 desarrolla hacia el centro.'),
+  10: l('White overprotects e4, preparing central play — slow; your …Nf6 attacks e4 and finishes kingside development.', 'Las blancas sobreprotegen e4, preparando juego central; lentas: tu …Cf6 ataca e4 y completa el desarrollo de rey.'),
+  12: l('White prepares d4 with pawn support — a tempo spent quietly; your …e6 keeps it compact, backing a later …d5.', 'Las blancas preparan d4 con apoyo de peón; un tiempo gastado en calma: tu …e6 lo mantiene compacto, apoyando un …d5 posterior.'),
+}
+
+const LEVEL2_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c5 attacks the centre sideways instead of copying it.', 'Las blancas toman el centro y liberan dama y alfil: tu …c5 ataca el centro de lado en vez de copiarlo.'),
+  2: l('White develops, preparing d4 to open the centre — your …d6 guards e5 and keeps everything compact.', 'Las blancas desarrollan, preparando d4 para abrir el centro: tu …d6 guarda e5 y mantiene todo compacto.'),
+  4: l('White opens the centre while ahead in development — it costs the centre pawn; your …cxd4 makes the Sicilian bargain.', 'Las blancas abren el centro con ventaja de desarrollo; cuesta el peón central: tu …cxd4 firma el trueque siciliano.'),
+  6: l('White recaptures, centralising the knight — dominant but kickable; your …Nf6 develops attacking the e4 pawn.', 'Las blancas recapturan, centralizando el caballo; dominante pero expulsable: tu …Cf6 desarrolla atacando el peón e4.'),
+  8: l('White defends e4 and develops — solid, unambitious; your …a6 keeps pieces off b5 and prepares …b5.', 'Las blancas defienden e4 y desarrollan; sólidas, sin ambición: tu …a6 aleja las piezas de b5 y prepara …b5.'),
+  10: l('White develops modestly, preparing to castle — no aggression; your …e5 kicks the knight before it settles forever.', 'Las blancas desarrollan modestamente, preparando el enroque; sin agresión: tu …e5 expulsa al caballo antes de que se instale para siempre.'),
+  12: l('White retreats the knight, conceding central influence — tempo lost; your …Be7 develops and prepares castling.', 'Las blancas retiran el caballo, cediendo influencia central; tiempo perdido: tu …Ae7 desarrolla y prepara el enroque.'),
+  14: l('White castles into a balanced middlegame — nothing immediate; your …O-O castles before the tactics begin.', 'Las blancas enrocan hacia un medio juego equilibrado; nada inmediato: tu …O-O enroca antes de que empiece la táctica.'),
+  16: l('White sidesteps the long diagonal, preparing f4 — slow attacking buildup; your …Be6 develops the last piece and connects your rooks.', 'Las blancas se apartan de la gran diagonal, preparando f4; preparación lenta: tu …Ae6 desarrolla la última pieza y conecta tus torres.'),
+  18: l('White launches the pawn storm — but it tears open the centre you control; your …exf4 trades and opens your pieces.', 'Las blancas lanzan la tormenta de peones, pero abren el centro que tú controlas: tu …exf4 cambia y abre tus piezas.'),
+  20: l('White recaptures, bishop active — but the centre now belongs to your pieces; your …Nc6 pressures d4 and e5, threatening …d5.', 'Las blancas recapturan, alfil activo, pero el centro ahora es de tus piezas: tu …Cc6 presiona d4 y e5, amenazando …d5.'),
+  22: l('White connects the rooks and eyes your king — too slow; your rehearsed …d5 break is ready to strike back.', 'Las blancas conectan las torres y miran a tu rey; demasiado lento: tu ensayada ruptura …d5 está lista para contraatacar.'),
+}
+
+const LEVEL3_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c5 attacks the centre sideways instead of copying it.', 'Las blancas toman el centro y liberan dama y alfil: tu …c5 ataca el centro de lado en vez de copiarlo.'),
+  2: l('White prepares d4 for the ideal pawn centre — it costs a tempo and blocks the knight; your …d5 strikes before it exists.', 'Las blancas preparan d4 para el centro ideal de peones; cuesta un tiempo y bloquea al caballo: tu …d5 golpea antes de que exista.'),
+  4: l('White exchanges, luring your queen out early — but nothing is developed to attack it; your …Qxd5 recaptures centrally.', 'Las blancas cambian, atrayendo a tu dama temprano, pero nada está desarrollado para atacarla: tu …Dxd5 recaptura en el centro.'),
+  6: l('White finally builds the centre — but behind in development; your …cxd4 removes it before the clamp appears.', 'Las blancas por fin construyen el centro, pero van detrás en desarrollo: tu …cxd4 lo elimina antes de que aparezca la pinza.'),
+  8: l('White recaptures, keeping one central pawn — but d4 becomes a target; your …Nc6 develops attacking it.', 'Las blancas recapturan, conservando un peón central, pero d4 se vuelve objetivo: tu …Cc6 desarrolla atacándolo.'),
+  10: l('White develops, forced to defend d4 — passive necessity; your …Bg4 pins the defender.', 'Las blancas desarrollan, obligadas a defender d4; necesidad pasiva: tu …Ag4 clava al defensor.'),
+  12: l('White attacks your queen with tempo, developing — but the knights are stepping on each other; your …Bxf3 exchange starts the trap.', 'Las blancas atacan tu dama con tempo, desarrollando, pero los caballos se estorban entre sí: tu cambio …Axf3 inicia la trampa.'),
+}
+
 const SICILIAN_SETUP: Lesson = {
   id: 'sicilian-setup',
   category: 'systems',
@@ -152,8 +236,8 @@ const SICILIAN_SETUP: Lesson = {
       ),
       marks: marks('key', 'd6 e5 c5'),
     },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: OPEN_LINE, notes: OPEN_NOTES, text: l('Play the Open Sicilian setup — follow the arrows and read why Black’s moves work.', 'Juega la estructura de la Siciliana abierta: sigue las flechas y lee por qué funcionan las jugadas negras.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: OPEN_LINE, notes: OPEN_NOTES, text: l('Now the same Open Sicilian from memory.', 'Ahora la misma Siciliana abierta de memoria.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: OPEN_LINE, notes: OPEN_NOTES, theirNotes: OPEN_THEIR_NOTES, text: l('Play the Open Sicilian setup — follow the arrows and read why Black’s moves work.', 'Juega la estructura de la Siciliana abierta: sigue las flechas y lee por qué funcionan las jugadas negras.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: OPEN_LINE, notes: OPEN_NOTES, theirNotes: OPEN_THEIR_NOTES, text: l('Now the same Open Sicilian from memory.', 'Ahora la misma Siciliana abierta de memoria.') },
     {
       kind: 'quiz',
       fen: after('e4 c5 Nf3'),
@@ -170,12 +254,12 @@ const SICILIAN_SETUP: Lesson = {
       ),
       arrows: arrows('key', 'd7d6'),
     },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: ALAPIN_LINE, notes: ALAPIN_NOTES, text: l('White chooses the Alapin. Follow the arrows: hit the centre before c3–d4 appears.', 'Las blancas eligen la Alapin. Sigue las flechas: golpea el centro antes de que aparezca c3–d4.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: ALAPIN_LINE, notes: ALAPIN_NOTES, text: l('The Alapin answer from memory.', 'La respuesta a la Alapin de memoria.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: CLOSED_LINE, notes: CLOSED_NOTES, text: l('White closes the Sicilian with 2.Nc3. From memory: develop, fianchetto, stay compact.', 'Las blancas cierran la Siciliana con 2.Cc3. De memoria: desarrolla, fianchetta y mantén la compactitud.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: GRAND_PRIX_LINE, notes: GRAND_PRIX_NOTES, text: l('White plays the Grand Prix with f4. From memory: build the dark-square wall.', 'Las blancas juegan el Gran Prix con f4. De memoria: construye el muro de casillas negras.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: MORRA_LINE, notes: MORRA_NOTES, text: l('White gambits a pawn with the Smith-Morra. From memory: accept carefully, then build the wall.', 'Las blancas gambetan un peón con la Smith-Morra. De memoria: acepta con cuidado y construye la muralla.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: MOSCOW_LINE, notes: MOSCOW_NOTES, text: l('White checks with the Moscow. From memory: trade the bishop, develop, stay solid.', 'Las blancas dan jaque con la Moscú. De memoria: cambia el alfil, desarrolla y mantén la solidez.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: ALAPIN_LINE, notes: ALAPIN_NOTES, theirNotes: ALAPIN_THEIR_NOTES, text: l('White chooses the Alapin. Follow the arrows: hit the centre before c3–d4 appears.', 'Las blancas eligen la Alapin. Sigue las flechas: golpea el centro antes de que aparezca c3–d4.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: ALAPIN_LINE, notes: ALAPIN_NOTES, theirNotes: ALAPIN_THEIR_NOTES, text: l('The Alapin answer from memory.', 'La respuesta a la Alapin de memoria.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: CLOSED_LINE, notes: CLOSED_NOTES, theirNotes: CLOSED_THEIR_NOTES, text: l('White closes the Sicilian with 2.Nc3. From memory: develop, fianchetto, stay compact.', 'Las blancas cierran la Siciliana con 2.Cc3. De memoria: desarrolla, fianchetta y mantén la compactitud.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: GRAND_PRIX_LINE, notes: GRAND_PRIX_NOTES, theirNotes: GRAND_PRIX_THEIR_NOTES, text: l('White plays the Grand Prix with f4. From memory: build the dark-square wall.', 'Las blancas juegan el Gran Prix con f4. De memoria: construye el muro de casillas negras.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: MORRA_LINE, notes: MORRA_NOTES, theirNotes: MORRA_THEIR_NOTES, text: l('White gambits a pawn with the Smith-Morra. From memory: accept carefully, then build the wall.', 'Las blancas gambetan un peón con la Smith-Morra. De memoria: acepta con cuidado y construye la muralla.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: MOSCOW_LINE, notes: MOSCOW_NOTES, theirNotes: MOSCOW_THEIR_NOTES, text: l('White checks with the Moscow. From memory: trade the bishop, develop, stay solid.', 'Las blancas dan jaque con la Moscú. De memoria: cambia el alfil, desarrolla y mantén la solidez.') },
     {
       kind: 'concept',
       fen: after(OPEN_LINE),
@@ -323,6 +407,13 @@ export const SICILIAN: Lesson[] = [
           5: OPEN_NOTES[5],
           7: OPEN_NOTES[7],
         },
+        theirNotes: {
+          0: OPEN_THEIR_NOTES[0],
+          2: OPEN_THEIR_NOTES[2],
+          4: OPEN_THEIR_NOTES[4],
+          6: OPEN_THEIR_NOTES[6],
+          8: OPEN_THEIR_NOTES[8],
+        },
         text: l('Rebuild the Open Sicilian from move one, stopping when White has developed the knight.', 'Reconstruye la Siciliana abierta desde la primera jugada, hasta que las blancas desarrollan el caballo.'),
       },
       {
@@ -454,6 +545,7 @@ export const SICILIAN: Lesson[] = [
         mode: 'recall',
         line: LEVEL2_WALK,
         notes: LEVEL2_NOTES,
+        theirNotes: LEVEL2_THEIR_NOTES,
         text: l('Replay the whole Najdorf road until the …d5 break is ready. Stop and look at the key position.', 'Repite todo el camino Najdorf hasta que la ruptura …d5 esté lista. Detente y observa la posición clave.'),
       },
       {
@@ -573,6 +665,7 @@ export const SICILIAN: Lesson[] = [
         mode: 'recall',
         line: LEVEL3_WALK,
         notes: LEVEL3_NOTES,
+        theirNotes: LEVEL3_THEIR_NOTES,
         text: l('Rebuild the Alapin line until White attacks your queen. This is where the loose-piece trap begins.', 'Reconstruye la línea Alapin hasta que las blancas atacan tu dama. Aquí empieza la trampa de la pieza floja.'),
       },
       {

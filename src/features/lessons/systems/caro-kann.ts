@@ -93,6 +93,71 @@ const CARO_FANTASY_NOTES = {
 }
 
 
+const CARO_CLASSICAL_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c6 prepares …d5 to challenge it before it settles.', 'Las blancas toman el centro y liberan dama y alfil: tu …c6 prepara …d5 para desafiarlo antes de que se asiente.'),
+  2: l('White builds the ideal two-pawn centre — but it becomes a target; your …d5 attacks e4 before the centre hardens.', 'Las blancas construyen el centro ideal de dos peones, pero se vuelve un objetivo: tu …d5 ataca e4 antes de que se endurezca.'),
+  4: l('White defends e4 and develops — but the knight blocks the c-pawn; your …dxe4 forces a piece recapture and frees your game.', 'Las blancas defienden e4 y desarrollan, pero el caballo bloquea el peón c: tu …dxe4 obliga a recapturar con pieza y libera tu juego.'),
+  6: l('White recaptures with an active knight on e4 — but both centre pawns are gone; your …Bf5 develops outside before …e6.', 'Las blancas recapturan con un caballo activo en e4, pero ambos peones centrales se fueron: tu …Af5 se desarrolla fuera antes de …e6.'),
+  8: l('White attacks your bishop and frees the f-pawn — slow, though; your …Bg6 retreats while keeping the active diagonal.', 'Las blancas atacan tu alfil y liberan el peón f, aunque es lento: tu …Ag6 retrocede manteniendo la diagonal activa.'),
+  10: l('White develops and eyes e5 — nothing forced yet; your …Nd7 develops quietly, ready to challenge the e4 knight.', 'Las blancas desarrollan y miran e5; nada forzado aún: tu …Cd7 desarrolla tranquilo, listo para desafiar al caballo de e4.'),
+  12: l('White aims the bishop at h7, dreaming of an attack — it costs time; your …Bxd3 swaps it before any sacrifice appears.', 'Las blancas apuntan a h7, soñando con un ataque; cuesta tiempo: tu …Axd3 lo cambia antes de que aparezca cualquier sacrificio.'),
+  14: l('White recaptures with the queen, central but exposed — your …e6 builds the wall with the dangerous bishop already gone.', 'Las blancas recapturan con la dama, central pero expuesta: tu …e6 construye el muro con el alfil peligroso ya eliminado.'),
+  16: l('White castles, planning central piece play — no real threat; your …Ngf6 finishes development and hits the e4 knight.', 'Las blancas enrocan, planeando juego de piezas central; sin amenaza real: tu …Cgf6 completa el desarrollo y golpea al caballo de e4.'),
+}
+
+const CARO_ADVANCE_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c6 prepares …d5 to challenge it before it settles.', 'Las blancas toman el centro y liberan dama y alfil: tu …c6 prepara …d5 para desafiarlo antes de que se asiente.'),
+  2: l('White builds the ideal two-pawn centre — but it becomes a target; your …d5 attacks e4 before the centre hardens.', 'Las blancas construyen el centro ideal de dos peones, pero se vuelve un objetivo: tu …d5 ataca e4 antes de que se endurezca.'),
+  4: l('White grabs space before developing — but the chain’s base at d4 is exposed; your …c5 attacks it immediately.', 'Las blancas ganan espacio antes de desarrollar, pero la base de la cadena en d4 queda expuesta: tu …c5 la ataca de inmediato.'),
+  6: l('White reinforces d4, keeping the chain alive — but it is slow and blocks the knight’s best square; your …Nc6 attacks d4.', 'Las blancas refuerzan d4 y mantienen viva la cadena, pero es lento y bloquea la mejor casilla del caballo: tu …Cc6 ataca d4.'),
+  8: l('White develops and defends d4 again — solid but passive; your …cxd4 removes the base before it is fully supported.', 'Las blancas desarrollan y defienden d4 otra vez; sólido pero pasivo: tu …cxd4 elimina la base antes de que esté bien apoyada.'),
+  10: l('White recaptures, keeping a central pawn — yet d4 stays loose; your …Bg4 pins the knight that defends it.', 'Las blancas recapturan y conservan un peón central, pero d4 sigue flojo: tu …Ag4 clava al caballo que lo defiende.'),
+  12: l('White develops modestly, preparing to castle — unambitious; your …e6 builds the wall with the bishop already active outside.', 'Las blancas desarrollan modestamente, preparando el enroque; sin ambición: tu …e6 construye el muro con el alfil ya activo fuera.'),
+  14: l('White castles to safety before the squeeze — no threat created; your …Nge7 routes the knight toward f5 and more pressure on d4.', 'Las blancas enrocan a salvo antes de la presión; sin crear amenazas: tu …Cge7 dirige el caballo a f5 y más presión sobre d4.'),
+  16: l('White reroutes the knight via the edge to shore up d4 — it costs time; your …Nf5 lands and piles onto d4.', 'Las blancas redirigen el caballo por el borde para apuntalar d4; cuesta tiempo: tu …Cf5 aterriza y se amontona sobre d4.'),
+}
+
+const CARO_EXCHANGE_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c6 prepares …d5 to challenge it before it settles.', 'Las blancas toman el centro y liberan dama y alfil: tu …c6 prepara …d5 para desafiarlo antes de que se asiente.'),
+  2: l('White builds the ideal two-pawn centre — but it becomes a target; your …d5 attacks e4 before the centre hardens.', 'Las blancas construyen el centro ideal de dos peones, pero se vuelve un objetivo: tu …d5 ataca e4 antes de que se endurezca.'),
+  4: l('White exchanges, choosing a simple symmetrical game — it gives up every space advantage; your …cxd5 keeps a central strongpoint.', 'Las blancas cambian, eligiendo una partida simple y simétrica; renuncian a toda ventaja de espacio: tu …cxd5 mantiene un punto fuerte central.'),
+  6: l('White develops quietly, eyeing e5 — no pressure on you; your …Nc6 develops and starts the pressure on d4.', 'Las blancas desarrollan tranquilo, mirando e5; sin presión sobre ti: tu …Cc6 desarrolla y empieza la presión sobre d4.'),
+  8: l('White mirrors your development — d4 stays a long-term target; your …Nf6 develops before committing either bishop.', 'Las blancas copian tu desarrollo; d4 sigue siendo un objetivo a largo plazo: tu …Cf6 desarrolla antes de comprometer los alfiles.'),
+  10: l('White develops the bishop outside the chain — active but slow-burn; your …Bf5 copies the idea before …e6 locks it in.', 'Las blancas sacan el alfil fuera de la cadena; activo pero lento: tu …Af5 copia la idea antes de que …e6 lo encierre.'),
+  12: l('White prepares to castle, solid but toothless — your …e6 closes the wall with your bishop already active outside.', 'Las blancas preparan el enroque, sólido pero inofensivo: tu …e6 cierra el muro con tu alfil ya activo fuera.'),
+  14: l('White castles into a quiet middlegame — nothing threatened; your …Be7 finishes development, ready to castle next.', 'Las blancas enrocan hacia un medio juego tranquilo; nada amenazado: tu …Ae7 completa el desarrollo, listo para enrocar.'),
+}
+
+const CARO_PANOV_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c6 prepares …d5 to challenge it before it settles.', 'Las blancas toman el centro y liberan dama y alfil: tu …c6 prepara …d5 para desafiarlo antes de que se asiente.'),
+  2: l('White builds the ideal two-pawn centre — but it becomes a target; your …d5 attacks e4 before the centre hardens.', 'Las blancas construyen el centro ideal de dos peones, pero se vuelve un objetivo: tu …d5 ataca e4 antes de que se endurezca.'),
+  4: l('White exchanges, choosing a simple symmetrical game — it gives up every space advantage; your …cxd5 keeps a central strongpoint.', 'Las blancas cambian, eligiendo una partida simple y simétrica; renuncian a toda ventaja de espacio: tu …cxd5 mantiene un punto fuerte central.'),
+  6: l('White attacks d5 again, heading for an isolated queen’s pawn — active but the d4 pawn will be weak; your …Nf6 develops and pressures.', 'Las blancas atacan d5 otra vez, camino de un peón de dama aislado; activo pero el peón d4 será débil: tu …Cf6 desarrolla y presiona.'),
+  8: l('White defends d4 and develops — committed to the isolani now; your …e6 supports d5 and opens the dark bishop.', 'Las blancas defienden d4 y desarrollan, ya comprometidas con el peón aislado: tu …e6 apoya d5 y abre el alfil negro.'),
+  10: l('White develops, guarding e5 and d4 — no threat yet; your …Be7 prepares to castle before touching the tension.', 'Las blancas desarrollan, guardando e5 y d4; aún sin amenazas: tu …Ae7 prepara el enroque antes de tocar la tensión.'),
+  12: l('White aims at h7 but leaves c4 loose — your …dxc4 makes the bishop move twice and isolates the d4 pawn.', 'Las blancas apuntan a h7 pero dejan c4 flojo: tu …dxc4 obliga al alfil a moverse dos veces y aísla el peón d4.'),
+  14: l('White recaptures with the bishop, active but stuck with the isolated d4 pawn — your …O-O castles, then blockades d4.', 'Las blancas recapturan con el alfil, activo pero atado al peón aislado d4: tu …O-O enroca y luego bloquea d4.'),
+}
+
+const CARO_TWO_KNIGHTS_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c6 prepares …d5 to challenge it before it settles.', 'Las blancas toman el centro y liberan dama y alfil: tu …c6 prepara …d5 para desafiarlo antes de que se asiente.'),
+  2: l('White defends e4 but keeps the d-pawn at home — less central control; your …d5 claims the centre anyway.', 'Las blancas defienden e4 pero dejan el peón d en casa; menos control central: tu …d5 reclama el centro de todos modos.'),
+  4: l('White develops, eyeing e5 — no immediate threat; your …Bg4 pins the knight before it jumps forward.', 'Las blancas desarrollan, mirando e5; sin amenaza inmediata: tu …Ag4 clava al caballo antes de que salte adelante.'),
+  6: l('White spends a tempo questioning the bishop — time conceded; your …Bxf3 exchanges and keeps developing with a healthy structure.', 'Las blancas gastan un tiempo interrogando al alfil; tiempo concedido: tu …Axf3 cambia y sigue desarrollando con estructura sana.'),
+  8: l('White recaptures with the queen, active but exposed early — your …e6 builds the wall, unbothered by the queen’s outing.', 'Las blancas recapturan con la dama, activa pero expuesta temprano: tu …e6 construye el muro, sin molestarte por la salida de dama.'),
+  10: l('White finally builds the centre — but with the queen out and no c-pawn support; your …Nf6 develops and eyes the e4 pawn.', 'Las blancas por fin construyen el centro, pero con la dama fuera y sin apoyo del peón c: tu …Cf6 desarrolla y mira al peón e4.'),
+}
+
+const CARO_FANTASY_THEIR_NOTES = {
+  0: l('White claims the centre, freeing queen and bishop — your …c6 prepares …d5 to challenge it before it settles.', 'Las blancas toman el centro y liberan dama y alfil: tu …c6 prepara …d5 para desafiarlo antes de que se asiente.'),
+  2: l('White builds the ideal two-pawn centre — but it becomes a target; your …d5 attacks e4 before the centre hardens.', 'Las blancas construyen el centro ideal de dos peones, pero se vuelve un objetivo: tu …d5 ataca e4 antes de que se endurezca.'),
+  4: l('White reinforces e4 for a big pawn centre — but f3 tears open the king’s diagonal; your …dxe4 forces it to prove itself.', 'Las blancas refuerzan e4 para un gran centro de peones, pero f3 abre la diagonal del rey: tu …dxe4 lo obliga a demostrarse.'),
+  6: l('White recaptures, two centre pawns abreast — yet the king’s diagonal is wide open; your …e5 strikes while the king is naked.', 'Las blancas recapturan con dos peones centrales juntos, pero la diagonal del rey está abierta: tu …e5 golpea con el rey desnudo.'),
+  8: l('White grabs a pawn — pure greed with an exposed king; your …Qh4+ uses the opened diagonal at once.', 'Las blancas toman un peón; pura avaricia con el rey expuesto: tu …Dh4+ usa la diagonal abierta de inmediato.'),
+  10: l('White blocks the check but leaves the h1 rook loose on the diagonal — your …Qxe4+ wins the pawn back with check.', 'Las blancas tapan el jaque pero dejan floja la torre h1 en la diagonal: tu …Dxe4+ recupera el peón con jaque.'),
+  12: l('White offers a queen trade to end the checks — it costs the h1 rook; your …Qxh1 collects it.', 'Las blancas ofrecen cambio de damas para acabar los jaques; cuesta la torre h1: tu …Dxh1 la cobra.'),
+}
+
 export const CARO_KANN_INFO: SystemInfo = {
   id: 'caro-kann',
   side: 'b',
@@ -127,8 +192,8 @@ export const CARO_KANN: Lesson[] = [
         arrows: arrows('route', 'c8f5 f5g6'),
         marks: marks('key', 'e4 e6'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: CARO_CLASSICAL_LINE, notes: CARO_CLASSICAL_NOTES, text: l('Against the Classical knight, follow the arrows and build the main Caro setup.', 'Contra el caballo clásico, sigue las flechas y construye la estructura principal de la Caro.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_CLASSICAL_LINE, notes: CARO_CLASSICAL_NOTES, text: l('Now build the Classical setup from memory.', 'Ahora construye la estructura clásica de memoria.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: CARO_CLASSICAL_LINE, notes: CARO_CLASSICAL_NOTES, theirNotes: CARO_CLASSICAL_THEIR_NOTES, text: l('Against the Classical knight, follow the arrows and build the main Caro setup.', 'Contra el caballo clásico, sigue las flechas y construye la estructura principal de la Caro.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_CLASSICAL_LINE, notes: CARO_CLASSICAL_NOTES, theirNotes: CARO_CLASSICAL_THEIR_NOTES, text: l('Now build the Classical setup from memory.', 'Ahora construye la estructura clásica de memoria.') },
       {
         kind: 'quiz',
         fen: CLASSICAL,
@@ -145,11 +210,11 @@ export const CARO_KANN: Lesson[] = [
         ),
         arrows: [...arrows('route', 'c8f5'), ...arrows('threat', 'e7e6')],
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: CARO_ADVANCE_LINE, notes: CARO_ADVANCE_NOTES, text: l('White grabs space with the Advance. Follow the arrows: attack the chain, then develop.', 'Las blancas ganan espacio con el Avance. Sigue las flechas: ataca la cadena y luego desarrolla.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_ADVANCE_LINE, notes: CARO_ADVANCE_NOTES, text: l('The Advance setup from memory: hit d4, bishop out, knight to f5.', 'La estructura contra el Avance de memoria: golpea d4, alfil fuera y caballo a f5.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_EXCHANGE_LINE, notes: CARO_EXCHANGE_NOTES, text: l('White chooses the Exchange. From memory: bishop outside first, then …e6.', 'Las blancas eligen el Cambio. De memoria: primero el alfil fuera, luego …e6.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_PANOV_LINE, notes: CARO_PANOV_NOTES, text: l('White tries the Panov. From memory: develop, then capture when it isolates d4.', 'Las blancas prueban el Panov. De memoria: desarrolla y captura cuando aisle d4.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_TWO_KNIGHTS_LINE, notes: CARO_TWO_KNIGHTS_NOTES, text: l('White uses the Two Knights. From memory: pin, exchange, then build the wall.', 'Las blancas usan los Dos Caballos. De memoria: clava, cambia y construye el muro.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: CARO_ADVANCE_LINE, notes: CARO_ADVANCE_NOTES, theirNotes: CARO_ADVANCE_THEIR_NOTES, text: l('White grabs space with the Advance. Follow the arrows: attack the chain, then develop.', 'Las blancas ganan espacio con el Avance. Sigue las flechas: ataca la cadena y luego desarrolla.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_ADVANCE_LINE, notes: CARO_ADVANCE_NOTES, theirNotes: CARO_ADVANCE_THEIR_NOTES, text: l('The Advance setup from memory: hit d4, bishop out, knight to f5.', 'La estructura contra el Avance de memoria: golpea d4, alfil fuera y caballo a f5.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_EXCHANGE_LINE, notes: CARO_EXCHANGE_NOTES, theirNotes: CARO_EXCHANGE_THEIR_NOTES, text: l('White chooses the Exchange. From memory: bishop outside first, then …e6.', 'Las blancas eligen el Cambio. De memoria: primero el alfil fuera, luego …e6.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_PANOV_LINE, notes: CARO_PANOV_NOTES, theirNotes: CARO_PANOV_THEIR_NOTES, text: l('White tries the Panov. From memory: develop, then capture when it isolates d4.', 'Las blancas prueban el Panov. De memoria: desarrolla y captura cuando aisle d4.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_TWO_KNIGHTS_LINE, notes: CARO_TWO_KNIGHTS_NOTES, theirNotes: CARO_TWO_KNIGHTS_THEIR_NOTES, text: l('White uses the Two Knights. From memory: pin, exchange, then build the wall.', 'Las blancas usan los Dos Caballos. De memoria: clava, cambia y construye el muro.') },
       {
         kind: 'concept',
         fen: after(CARO_CLASSICAL_LINE),
@@ -267,7 +332,7 @@ export const CARO_KANN: Lesson[] = [
         arrows: [...arrows('plan', 'c5d4'), ...arrows('threat', 'f7f6')],
         marks: marks('weak', 'd4 e5'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_EXCHANGE_LINE, notes: CARO_EXCHANGE_NOTES, text: l('Rebuild the Exchange model from the first move, without arrows.', 'Reconstruye el modelo del Cambio desde la primera jugada, sin flechas.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_EXCHANGE_LINE, notes: CARO_EXCHANGE_NOTES, theirNotes: CARO_EXCHANGE_THEIR_NOTES, text: l('Rebuild the Exchange model from the first move, without arrows.', 'Reconstruye el modelo del Cambio desde la primera jugada, sin flechas.') },
       {
         kind: 'puzzle',
         fen: EXCHANGE_BISHOP_CHOICE,
@@ -382,7 +447,7 @@ export const CARO_KANN: Lesson[] = [
         arrows: arrows('route', 'g6h7'),
         marks: marks('key', 'h6 h7'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_PANOV_LINE, notes: CARO_PANOV_NOTES, text: l('Rebuild the Panov path from move one until White recaptures on c4.', 'Reconstruye la ruta del Panov desde la primera jugada hasta que las blancas recapturan en c4.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_PANOV_LINE, notes: CARO_PANOV_NOTES, theirNotes: CARO_PANOV_THEIR_NOTES, text: l('Rebuild the Panov path from move one until White recaptures on c4.', 'Reconstruye la ruta del Panov desde la primera jugada hasta que las blancas recapturan en c4.') },
       {
         kind: 'puzzle',
         fen: PANOV_CAPTURED,
@@ -501,7 +566,7 @@ export const CARO_KANN: Lesson[] = [
         arrows: arrows('threat', 'h4e1'),
         marks: marks('weak', 'e1'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_FANTASY_LINE, notes: CARO_FANTASY_NOTES, text: l('Rehearse the Fantasy punishment from the first move until the rook falls.', 'Ensaya el castigo a la Fantasía desde la primera jugada hasta que cae la torre.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_FANTASY_LINE, notes: CARO_FANTASY_NOTES, theirNotes: CARO_FANTASY_THEIR_NOTES, text: l('Rehearse the Fantasy punishment from the first move until the rook falls.', 'Ensaya el castigo a la Fantasía desde la primera jugada hasta que cae la torre.') },
       {
         kind: 'puzzle',
         fen: PRETRAP,

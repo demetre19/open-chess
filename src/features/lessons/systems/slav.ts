@@ -100,6 +100,84 @@ const SLAV_EXCHANGE_QB3_NOTES = {
 }
 
 
+const SLAV_MAIN_THEIR_NOTES = {
+  0: l('White claims the centre and opens the dark bishop — solid but slow to attack; your …d5 meets it head-on.', 'Las blancas toman el centro y abren el alfil negro; sólido pero lento para atacar: tu …d5 le hace frente.'),
+  2: l('White attacks d5 with the queen’s gambit — but the c-pawn itself becomes a target; your …c6 guards d5 without blocking the bishop.', 'Las blancas atacan d5 con el gambito de dama, pero el propio peón c se vuelve objetivo: tu …c6 guarda d5 sin bloquear al alfil.'),
+  4: l('White develops and controls e5 — quiet, nothing threatened; your …Nf6 develops and keeps the central tension flexible.', 'Las blancas desarrollan y controlan e5; tranquilo, nada amenazado: tu …Cf6 desarrolla y mantiene flexible la tensión central.'),
+  6: l('White adds pressure on d5 while developing — it invites the capture; your …dxc4 wins a pawn that costs White time to recover.', 'Las blancas añaden presión sobre d5 al desarrollar; invita a la captura: tu …dxc4 gana un peón que cuesta tiempo recuperar.'),
+  8: l('White stops …b5 before it exists, spending a tempo instead of developing — your …Bf5 escapes before …e6 closes the door.', 'Las blancas impiden …b5 antes de que exista, gastando un tiempo en vez de desarrollar: tu …Af5 escapa antes de que …e6 cierre la puerta.'),
+  10: l('White prepares to recover c4 and solidifies — passive, though; your …e6 builds the wall with the bishop already active outside.', 'Las blancas preparan recuperar c4 y se solidifican; pasivas, eso sí: tu …e6 construye el muro con el alfil ya activo fuera.'),
+  12: l('White recovers the pawn with the bishop developed — but b4 and the c-file invite counterplay; your …Bb4 pins with pressure.', 'Las blancas recuperan el peón con el alfil desarrollado, pero b4 y la columna c invitan al contrajuego: tu …Ab4 clava con presión.'),
+  14: l('White castles, compact and safe — no concrete threat; your …O-O matches it, the queenside majority your later plan.', 'Las blancas enrocan, compactas y seguras; sin amenaza concreta: tu …O-O las iguala, con la mayoría de dama como plan futuro.'),
+}
+
+const SLAV_QUIET_THEIR_NOTES = {
+  0: l('White claims the centre and opens the dark bishop — solid but slow to attack; your …d5 meets it head-on.', 'Las blancas toman el centro y abren el alfil negro; sólido pero lento para atacar: tu …d5 le hace frente.'),
+  2: l('White attacks d5 with the queen’s gambit — but the c-pawn itself becomes a target; your …c6 guards d5 without blocking the bishop.', 'Las blancas atacan d5 con el gambito de dama, pero el propio peón c se vuelve objetivo: tu …c6 guarda d5 sin bloquear al alfil.'),
+  4: l('White develops and controls e5 — quiet, nothing threatened; your …Nf6 develops and keeps the central tension flexible.', 'Las blancas desarrollan y controlan e5; tranquilo, nada amenazado: tu …Cf6 desarrolla y mantiene flexible la tensión central.'),
+  6: l('White chooses a quiet wall instead of pressure on d5 — slow; your …Bf5 brings the bishop outside first.', 'Las blancas eligen un muro tranquilo en vez de presión sobre d5; lento: tu …Af5 saca primero al alfil.'),
+  8: l('White develops toward the centre — no threat to d5 yet; your …e6 closes the wall with the bishop already outside.', 'Las blancas desarrollan hacia el centro; aún sin amenaza sobre d5: tu …e6 cierra el muro con el alfil ya fuera.'),
+  10: l('White develops modestly, preparing to castle — passive; your …Bd6 posts the bishop actively, facing the centre.', 'Las blancas desarrollan modestamente, preparando el enroque; pasivas: tu …Ad6 coloca al alfil activo, mirando al centro.'),
+  12: l('White castles into a slow maneuvering game — nothing forced; your …O-O castles too, then …Nbd7 and a central break.', 'Las blancas enrocan hacia una partida lenta de maniobras; nada forzado: tu …O-O enroca también, luego …Cbd7 y una ruptura central.'),
+}
+
+const SLAV_EXCHANGE_THEIR_NOTES = {
+  0: l('White claims the centre and opens the dark bishop — solid but slow to attack; your …d5 meets it head-on.', 'Las blancas toman el centro y abren el alfil negro; sólido pero lento para atacar: tu …d5 le hace frente.'),
+  2: l('White attacks d5 with the queen’s gambit — but the c-pawn itself becomes a target; your …c6 guards d5 without blocking the bishop.', 'Las blancas atacan d5 con el gambito de dama, pero el propio peón c se vuelve objetivo: tu …c6 guarda d5 sin bloquear al alfil.'),
+  4: l('White exchanges, heading for a quiet symmetrical squeeze — it releases all central tension; your …cxd5 keeps a foothold.', 'Las blancas cambian, buscando una presión simétrica tranquila; liberan toda la tensión central: tu …cxd5 mantiene un punto de apoyo.'),
+  6: l('White develops, pressuring d5 mildly — symmetry needs activity, not copying; your …Nf6 develops toward the centre.', 'Las blancas desarrollan, presionando d5 levemente; la simetría exige actividad, no copia: tu …Cf6 desarrolla hacia el centro.'),
+  8: l('White posts the bishop actively outside the chain — slow-burn pressure; your …Nc6 piles onto d4 and completes queenside development.', 'Las blancas colocan el alfil activo fuera de la cadena; presión lenta: tu …Cc6 se amontona sobre d4 y completa el desarrollo de dama.'),
+  10: l('White solidifies quietly — no bite in it; your …Bf5 still escapes before …e6 shuts it in.', 'Las blancas se solidifican en calma; sin mordida: tu …Af5 aún escapa antes de que …e6 lo encierre.'),
+  12: l('White develops the last knight, controlling e5 — still no threat; your …e6 closes the wall and prepares …Bd6 or …Qb6.', 'Las blancas desarrollan el último caballo, controlando e5; aún sin amenazas: tu …e6 cierra el muro y prepara …Ad6 o …Db6.'),
+}
+
+const SLAV_QC2_THEIR_NOTES = {
+  0: l('White claims the centre and opens the dark bishop — solid but slow to attack; your …d5 meets it head-on.', 'Las blancas toman el centro y abren el alfil negro; sólido pero lento para atacar: tu …d5 le hace frente.'),
+  2: l('White attacks d5 with the queen’s gambit — but the c-pawn itself becomes a target; your …c6 guards d5 without blocking the bishop.', 'Las blancas atacan d5 con el gambito de dama, pero el propio peón c se vuelve objetivo: tu …c6 guarda d5 sin bloquear al alfil.'),
+  4: l('White develops and controls e5 — quiet, nothing threatened; your …Nf6 develops and keeps the central tension flexible.', 'Las blancas desarrollan y controlan e5; tranquilo, nada amenazado: tu …Cf6 desarrolla y mantiene flexible la tensión central.'),
+  6: l('White defends c4 with the queen to recapture actively — early queen moves cost time; your …dxc4 makes the idea prove itself.', 'Las blancas defienden c4 con la dama para recapturar activas; las salidas tempranas de dama cuestan tiempo: tu …dxc4 obliga a demostrar la idea.'),
+  8: l('White recaptures with the queen, centralised but exposed — your …Bf5 develops actively while the queen sits offside.', 'Las blancas recapturan con la dama, centralizada pero expuesta: tu …Af5 desarrolla activo mientras la dama está fuera de juego.'),
+  10: l('White solidifies and prepares the bishops — passive; your …e6 builds the wall, the bishop already out.', 'Las blancas se solidifican y preparan los alfiles; pasivas: tu …e6 construye el muro, con el alfil ya fuera.'),
+  12: l('White finally develops and pressures d5 — no real threat; your …Be7 chooses safety, since the queen makes …Bb4 pointless.', 'Las blancas por fin desarrollan y presionan d5; sin amenaza real: tu …Ae7 elige seguridad, pues la dama hace inútil …Ab4.'),
+  14: l('White completes development quietly — nothing forced; your …O-O castles and eyes the c-file for counterplay.', 'Las blancas completan el desarrollo en calma; nada forzado: tu …O-O enroca y mira la columna c para el contrajuego.'),
+}
+
+const SLAV_NF3_THEIR_NOTES = {
+  0: l('White claims the centre and opens the dark bishop — solid but slow to attack; your …d5 meets it head-on.', 'Las blancas toman el centro y abren el alfil negro; sólido pero lento para atacar: tu …d5 le hace frente.'),
+  2: l('White develops flexibly, postponing c4 — less immediate pressure; your …Nf6 develops and waits for White to commit.', 'Las blancas desarrollan flexible, posponiendo c4; menos presión inmediata: tu …Cf6 desarrolla y espera a que se comprometan.'),
+  4: l('White chooses a quiet wall instead of pressure on d5 — slow; your …Bf5 brings the bishop outside first.', 'Las blancas eligen un muro tranquilo en vez de presión sobre d5; lento: tu …Af5 saca primero al alfil.'),
+  6: l('White finally challenges d5 — but your bishop already escaped; your …c6 guards d5, the Slav bodyguard.', 'Las blancas por fin desafían d5, pero tu alfil ya escapó: tu …c6 guarda d5, el guardaespaldas eslavo.'),
+  8: l('White develops toward the centre — no threat to d5 yet; your …e6 closes the wall with the bishop already outside.', 'Las blancas desarrollan hacia el centro; aún sin amenaza sobre d5: tu …e6 cierra el muro con el alfil ya fuera.'),
+  10: l('White develops modestly, preparing to castle — passive; your …Bd6 posts the bishop actively, facing the centre.', 'Las blancas desarrollan modestamente, preparando el enroque; pasivas: tu …Ad6 coloca al alfil activo, mirando al centro.'),
+  12: l('White castles into a slow maneuvering game — nothing forced; your …O-O castles too, then …Nbd7 and a central break.', 'Las blancas enrocan hacia una partida lenta de maniobras; nada forzado: tu …O-O enroca también, luego …Cbd7 y una ruptura central.'),
+}
+
+const SLAV_QB3_THEIR_NOTES = {
+  0: l('White claims the centre and opens the dark bishop — solid but slow to attack; your …d5 meets it head-on.', 'Las blancas toman el centro y abren el alfil negro; sólido pero lento para atacar: tu …d5 le hace frente.'),
+  2: l('White attacks d5 with the queen’s gambit — but the c-pawn itself becomes a target; your …c6 guards d5 without blocking the bishop.', 'Las blancas atacan d5 con el gambito de dama, pero el propio peón c se vuelve objetivo: tu …c6 guarda d5 sin bloquear al alfil.'),
+  4: l('White develops and controls e5 — quiet, nothing threatened; your …Nf6 develops and keeps the central tension flexible.', 'Las blancas desarrollan y controlan e5; tranquilo, nada amenazado: tu …Cf6 desarrolla y mantiene flexible la tensión central.'),
+  6: l('White chooses a quiet wall instead of pressure on d5 — slow; your …Bf5 brings the bishop outside first.', 'Las blancas eligen un muro tranquilo en vez de presión sobre d5; lento: tu …Af5 saca primero al alfil.'),
+  8: l('White attacks b7 with an early queen sortie — development neglected; your answer hits back with counterpressure, never passive defence.', 'Las blancas atacan b7 con una salida temprana de dama; desarrollo descuidado: tu respuesta contraataca con contrapresión, nunca defensa pasiva.'),
+}
+
+const SLAV_GELLER_THEIR_NOTES = {
+  0: l('White claims the centre and opens the dark bishop — solid but slow to attack; your …d5 meets it head-on.', 'Las blancas toman el centro y abren el alfil negro; sólido pero lento para atacar: tu …d5 le hace frente.'),
+  2: l('White attacks d5 with the queen’s gambit — but the c-pawn itself becomes a target; your …c6 guards d5 without blocking the bishop.', 'Las blancas atacan d5 con el gambito de dama, pero el propio peón c se vuelve objetivo: tu …c6 guarda d5 sin bloquear al alfil.'),
+  4: l('White develops and controls e5 — quiet, nothing threatened; your …Nf6 develops and keeps the central tension flexible.', 'Las blancas desarrollan y controlan e5; tranquilo, nada amenazado: tu …Cf6 desarrolla y mantiene flexible la tensión central.'),
+  6: l('White adds pressure on d5 while developing — it invites the capture; your …dxc4 wins a pawn that costs White time to recover.', 'Las blancas añaden presión sobre d5 al desarrollar; invita a la captura: tu …dxc4 gana un peón que cuesta tiempo recuperar.'),
+  8: l('White seizes the whole centre at once — the Geller dream, but overextended; your …b5 shield asks it to prove itself.', 'Las blancas toman todo el centro de golpe; el sueño Geller, pero sobreextendido: tu escudo …b5 le exige demostrarse.'),
+}
+
+const SLAV_EXCHANGE_QB3_THEIR_NOTES = {
+  0: l('White claims the centre and opens the dark bishop — solid but slow to attack; your …d5 meets it head-on.', 'Las blancas toman el centro y abren el alfil negro; sólido pero lento para atacar: tu …d5 le hace frente.'),
+  2: l('White attacks d5 with the queen’s gambit — but the c-pawn itself becomes a target; your …c6 guards d5 without blocking the bishop.', 'Las blancas atacan d5 con el gambito de dama, pero el propio peón c se vuelve objetivo: tu …c6 guarda d5 sin bloquear al alfil.'),
+  4: l('White exchanges, heading for a quiet symmetrical squeeze — it releases all central tension; your …cxd5 keeps a foothold.', 'Las blancas cambian, buscando una presión simétrica tranquila; liberan toda la tensión central: tu …cxd5 mantiene un punto de apoyo.'),
+  6: l('White develops, pressuring d5 mildly — symmetry needs activity, not copying; your …Nf6 develops toward the centre.', 'Las blancas desarrollan, presionando d5 levemente; la simetría exige actividad, no copia: tu …Cf6 desarrolla hacia el centro.'),
+  8: l('White posts the bishop actively outside the chain — slow-burn pressure; your …Nc6 piles onto d4 and completes queenside development.', 'Las blancas colocan el alfil activo fuera de la cadena; presión lenta: tu …Cc6 se amontona sobre d4 y completa el desarrollo de dama.'),
+  10: l('White solidifies quietly — no bite in it; your …Bf5 still escapes before …e6 shuts it in.', 'Las blancas se solidifican en calma; sin mordida: tu …Af5 aún escapa antes de que …e6 lo encierre.'),
+  12: l('White attacks soft b7, stepping onto the c6 knight’s hunting ground — your …Na5 jumps at the queen before the pressure starts.', 'Las blancas atacan el blando b7, pisando el terreno de caza del caballo c6: tu …Ca5 salta sobre la dama antes de que empiece la presión.'),
+}
+
 export const SLAV_INFO: SystemInfo = {
   id: 'slav',
   side: 'b',
@@ -134,8 +212,8 @@ export const SLAV: Lesson[] = [
         arrows: [...arrows('route', 'c8f5'), ...arrows('key', 'd5c4')],
         marks: marks('key', 'c6 d5 f5 c4'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: SLAV_MAIN_LINE, notes: SLAV_MAIN_NOTES, text: l('Against the main Nc3 line, follow the arrows and build the Open Slav.', 'Contra la línea principal de Cc3, sigue las flechas y construye la Eslava Abierta.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_MAIN_LINE, notes: SLAV_MAIN_NOTES, text: l('Now rebuild the main Open Slav from memory.', 'Ahora reconstruye la Eslava Abierta principal de memoria.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: SLAV_MAIN_LINE, notes: SLAV_MAIN_NOTES, theirNotes: SLAV_MAIN_THEIR_NOTES, text: l('Against the main Nc3 line, follow the arrows and build the Open Slav.', 'Contra la línea principal de Cc3, sigue las flechas y construye la Eslava Abierta.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_MAIN_LINE, notes: SLAV_MAIN_NOTES, theirNotes: SLAV_MAIN_THEIR_NOTES, text: l('Now rebuild the main Open Slav from memory.', 'Ahora reconstruye la Eslava Abierta principal de memoria.') },
       {
         kind: 'quiz',
         fen: SLAV_QUIET,
@@ -152,11 +230,11 @@ export const SLAV: Lesson[] = [
         ),
         arrows: [...arrows('route', 'c8f5'), ...arrows('threat', 'e7e6')],
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: SLAV_QUIET_LINE, notes: SLAV_QUIET_NOTES, text: l('White chooses quiet e3. Follow the arrows: bishop outside, wall, active development.', 'Las blancas eligen la tranquila e3. Sigue las flechas: alfil fuera, muro y desarrollo activo.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_QUIET_LINE, notes: SLAV_QUIET_NOTES, text: l('The quiet e3 setup from memory.', 'La estructura contra la tranquila e3, de memoria.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_EXCHANGE_LINE, notes: SLAV_EXCHANGE_NOTES, text: l('White exchanges early. From memory: symmetry, but never passive.', 'Las blancas cambian pronto. De memoria: simetría, pero nunca pasividad.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_QC2_LINE, notes: SLAV_QC2_NOTES, text: l('White tries Qc2. From memory: make the queen spend time, then develop actively.', 'Las blancas prueban Dc2. De memoria: haz que la dama gaste tiempo y desarrolla activo.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_NF3_LINE, notes: SLAV_NF3_NOTES, text: l('White postpones c4. From memory: free the bishop, then answer c4 with …c6.', 'Las blancas posponen c4. De memoria: libera el alfil y responde a c4 con …c6.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: SLAV_QUIET_LINE, notes: SLAV_QUIET_NOTES, theirNotes: SLAV_QUIET_THEIR_NOTES, text: l('White chooses quiet e3. Follow the arrows: bishop outside, wall, active development.', 'Las blancas eligen la tranquila e3. Sigue las flechas: alfil fuera, muro y desarrollo activo.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_QUIET_LINE, notes: SLAV_QUIET_NOTES, theirNotes: SLAV_QUIET_THEIR_NOTES, text: l('The quiet e3 setup from memory.', 'La estructura contra la tranquila e3, de memoria.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_EXCHANGE_LINE, notes: SLAV_EXCHANGE_NOTES, theirNotes: SLAV_EXCHANGE_THEIR_NOTES, text: l('White exchanges early. From memory: symmetry, but never passive.', 'Las blancas cambian pronto. De memoria: simetría, pero nunca pasividad.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_QC2_LINE, notes: SLAV_QC2_NOTES, theirNotes: SLAV_QC2_THEIR_NOTES, text: l('White tries Qc2. From memory: make the queen spend time, then develop actively.', 'Las blancas prueban Dc2. De memoria: haz que la dama gaste tiempo y desarrolla activo.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_NF3_LINE, notes: SLAV_NF3_NOTES, theirNotes: SLAV_NF3_THEIR_NOTES, text: l('White postpones c4. From memory: free the bishop, then answer c4 with …c6.', 'Las blancas posponen c4. De memoria: libera el alfil y responde a c4 con …c6.') },
       {
         kind: 'concept',
         fen: after(SLAV_MAIN_LINE),
@@ -276,7 +354,7 @@ export const SLAV: Lesson[] = [
         arrows: [...arrows('route', 'c8f5'), ...arrows('threat', 'd8b6')],
         marks: marks('weak', 'b2 b7'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_QB3_WALK, notes: SLAV_QB3_NOTES, text: l('Rebuild the quiet Slav until White’s queen steps to b3.', 'Reconstruye la Eslava tranquila hasta que la dama blanca llegue a b3.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_QB3_WALK, notes: SLAV_QB3_NOTES, theirNotes: SLAV_QB3_THEIR_NOTES, text: l('Rebuild the quiet Slav until White’s queen steps to b3.', 'Reconstruye la Eslava tranquila hasta que la dama blanca llegue a b3.') },
       {
         kind: 'puzzle',
         fen: SLAV_QB3,
@@ -390,7 +468,7 @@ export const SLAV: Lesson[] = [
         arrows: [...arrows('key', 'b5b4'), ...arrows('route', 'c3b1')],
         marks: marks('key', 'b4 c4'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_GELLER_WALK, notes: SLAV_GELLER_NOTES, text: l('Rebuild the Open Slav until White’s Geller centre appears.', 'Reconstruye la Eslava Abierta hasta que aparezca el centro Geller blanco.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_GELLER_WALK, notes: SLAV_GELLER_NOTES, theirNotes: SLAV_GELLER_THEIR_NOTES, text: l('Rebuild the Open Slav until White’s Geller centre appears.', 'Reconstruye la Eslava Abierta hasta que aparezca el centro Geller blanco.') },
       {
         kind: 'puzzle',
         fen: GELLER,
@@ -502,7 +580,7 @@ export const SLAV: Lesson[] = [
         arrows: arrows('threat', 'b3b7 c4d5'),
         marks: marks('weak', 'b2 c3 c4'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_EXCHANGE_QB3_WALK, notes: SLAV_EXCHANGE_QB3_NOTES, text: l('Rebuild the Exchange Slav until Qb3 appears, then remember the counterpunch.', 'Reconstruye la Eslava de Cambio hasta que aparezca Db3 y recuerda el contragolpe.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_EXCHANGE_QB3_WALK, notes: SLAV_EXCHANGE_QB3_NOTES, theirNotes: SLAV_EXCHANGE_QB3_THEIR_NOTES, text: l('Rebuild the Exchange Slav until Qb3 appears, then remember the counterpunch.', 'Reconstruye la Eslava de Cambio hasta que aparezca Db3 y recuerda el contragolpe.') },
       {
         kind: 'puzzle',
         fen: EXCHANGE_QB3,
