@@ -80,6 +80,8 @@ export type LessonStep =
       kind: 'walk'
       /** the line's start position (usually the initial position: after('')) */
       fen: string
+      /** the move that led here, kept lit on the board */
+      before?: [string, string] | null
       text: L10n
       /** the whole line in SAN from fen, both sides' moves */
       line: string
