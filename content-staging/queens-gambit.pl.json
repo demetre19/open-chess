@@ -1,0 +1,112 @@
+{
+  "lessons": {
+    "queens-gambit-1": {
+      "title": "Gambit królowej: prawdziwa idea",
+      "intro": "Zrozum, dlaczego 2.c4 jest presją, a nie prawdziwą ofiarą, jak karać chciwość i które centralne przełamania decydują o Gambicie Królowej.",
+      "steps": [
+        "Białe atakują centralnego piona czarnych pionem skrzydłowym. Jeśli czarne zbiją, ich pion d opuszcza centrum; jeśli odmówią, presja na d5 nadal zadaje pytanie.",
+        "Dlatego to nie jest prawdziwy gambit. e3 otwiera gońca, pion c4 jest zwykle od razu odzyskiwany, a czarny pion d już opuścił centrum.",
+        "Wymarzona pozycja: piony d4 i e4 panują nad centrum. Czarne figury mają mniej pól, a białe mogą wybrać e5, d5 albo powolną presję.",
+        "Dlaczego Gambit Królowej nie jest naprawdę gambitem?",
+        "Przeciw …e6 rozwijaj się naturalnie: Nc3, Nf3, Bg5 i e3. Zauważ kolejność: ciemnopolowy goniec wychodzi, zanim pion e zamknie przekątną.",
+        "Dlaczego Bg5 zwykle poprzedza e3?",
+        "Wyzwalającym planem czarnych jest …c5. Jeśli to przełamanie nigdy nie nadejdzie, goniec c8 pozostaje senny, a centrum białych dalej dusi.",
+        "Czarne poczekały, aż twój goniec się ruszy, i zbiły na c4. Odzyskaj go czysto.",
+        "Jaka jest główna strategiczna nagroda białych, gdy czarne opuszczają centrum?"
+      ],
+      "why": {
+        "3": "Po e3 goniec odbiera c4. Bronienie go przez …b5 kosztuje tempa i tworzy cele na a6, b5 i c6; „prezent” to tylko tymczasowa pożyczka.",
+        "5": "Po e3 goniec c1 zostaje za murem. Najpierw Bg5 rozwija go aktywnie i wiąże f6, utrudniając czarnym przełamania.",
+        "7": "Bxc4 przywraca równowagę materialną i utrzymuje płynny rozwój. Czarne zyskały tempo, bo twój goniec ruszył się dwa razy; teraz użyj aktywnych figur.",
+        "8": "Dwa centralne piony ograniczają czarne i mogą ruszyć w dobrym momencie. Przewaga jest realna, ale wymaga dokładnej gry; mat nie przychodzi za darmo."
+      },
+      "options": {
+        "3": [
+          "Czarne nie mogą utrzymać dodatkowego piona bez zepsucia pozycji",
+          "Białe potajemnie atakują króla od początku",
+          "Pion c nigdy nie był ważny w otwarciu"
+        ],
+        "5": [
+          "Wiąże skoczka i trzyma gońca poza łańcuchem pionów",
+          "Grozi natychmiastowym matem na d8",
+          "Przygotowuje szybką długą roszadę"
+        ],
+        "8": [
+          "Więcej przestrzeni, łatwiejszy rozwój i centralne przełamania",
+          "Wymuszony mat w pięciu ruchach",
+          "Prawo do automatycznego wygrania hetmana"
+        ]
+      }
+    },
+    "queens-gambit-2": {
+      "title": "Plany Carlsbadu i przełamania",
+      "intro": "Gambit Królowej staje się groźny, gdy znasz strukturę: atak mniejszościowy, centralne przełamania i kompromis izolowanego piona.",
+      "steps": [
+        "Po cxd5 exd5 powstaje struktura Carlsbadu. Białe mają półotwartą linię c; czarne kontrują na linii e. Mapa pionów mówi, gdzie grać.",
+        "Atak mniejszościowy brzmi dziwnie: dwa piony atakują trzy. Wieże idą na b1/c1, a4 unieruchamia …a6, potem b4-b5 osłabia c6 i otwiera linie.",
+        "Rozpocznij atak mniejszościowy, zanim czarne skoczki się ustawią.",
+        "Dlaczego dwa piony mogą skutecznie atakować trzy?",
+        "Odpowiedź czarnych to aktywność: skoczek wchodzi na e4, a figury suną ku twojemu królowi. Nie panikuj: wyzwij posterunek i broń realnych zagrożeń.",
+        "Gdy czarne wymieniają na d4, odbicie pionem e oznacza izolowanego piona hetmańskiego. W zamian: aktywne figury, otwarte linie c i e oraz możliwe przełamanie d5.",
+        "Dlaczego białe miałyby świadomie zaakceptować izolowanego piona d?",
+        "Król czarnych wciąż jest w centrum, a twoje centrum jest gotowe. Uderz pierwszy."
+      ],
+      "why": {
+        "2": "b4 rozpoczyna marsz ku b5. Jeśli czarne wymienią, zostaje zacofany pion c6 albo otwarta linia jako długoterminowy cel.",
+        "3": "Nie musisz wygrywać wyścigu większości. Po bxc6 …bxc6, c6 staje się stałe, zacofane i atakowane przez wieże, hetmana i skoczka.",
+        "6": "Pion jest słaby w spokojnej końcówce, więc użyj jego dynamicznych zalet teraz: aktywności, presji na liniach c i e oraz przełamań przed uproszczeniem.",
+        "7": "e5 przegania skoczka f6, zanim czarne zroshają się albo uderzą …c5. Otwarcie centrum przy królu na e8 wzmacnia każdą rozwiniętą białą figurę."
+      },
+      "options": {
+        "3": [
+          "Wymuszają wymiany, które zostawiają izolowaną słabość",
+          "Piony cofające się nie mogą być nigdy zbite",
+          "Pion b zawsze jest wart więcej niż pion c"
+        ],
+        "6": [
+          "Kupuje aktywność, otwarte linie i centralną przestrzeń",
+          "Izolowane piony nigdy nie mogą zostać zbite",
+          "Gwarantuje lepszą końcówkę"
+        ]
+      }
+    },
+    "queens-gambit-3": {
+      "title": "Pułapki, chciwość i kara",
+      "intro": "Gambit Królowej karze tych, którzy łapią piony albo ślepo wierzą w wiązania. Poznaj pułapkę Słonia, ostrzeżenie Cambridge Springs i najszybsze kontry białych.",
+      "steps": [
+        "Wiązanie na f6 wygląda na absolutne, więc pion d5 wydaje się darmowy. To złudzenie: czarny skoczek może się ruszyć, bo hetman jest gotów do „ofiary”.",
+        "Dlaczego białe nie mogą zbić na d5 skoczkiem?",
+        "Białe wpadły w pułapkę Słonia. Zagraj raz karę czarnych, żeby jej nigdy nie zapomnieć.",
+        "Cambridge Springs: …Qa5 zdejmuje wiązanie z f6, wiąże twojego skoczka c3 i przygotowuje …Ne4 lub …Bb4. Uszanuj presję.",
+        "Jaka jest najzdrowsza reakcja na …Qa5?",
+        "Czarne połączyły piony na skrzydle hetmańskim, aby utrzymać łup. Przerwij łańcuch.",
+        "Czarny goniec pośpieszył na g4 dla wiązania. Zygzakuj ku słabościom, które porzucił."
+      ],
+      "why": {
+        "1": "Po …Nxd5! Bxd8 czarne grają …Bb4+, wygrywają hetmana na d2 i dopiero potem odbierają gońca na d8. „Związany” skoczek nigdy nie był sparaliżowany.",
+        "2": "Nxd5! oferuje hetmana. Jeśli Bxd8, …Bb4+ wymusza Qd2, …Bxd2+ i dopiero po Kxd2 czarne grają …Kxd8: wygrywają figurę.",
+        "4": "Ruchy jak Nd2 albo Qc2 odpowiadają na prawdziwe zagrożenie: presję na c3. Po zneutralizowaniu wiązania wczesne wyjście hetmana może stać się celem.",
+        "5": "axb5 wyrywa podporę. Jeśli czarne odbiją, b7 i c6 opuszczą długą przekątną, a Qf3 może przebić wieżę a8; chciwość staje się strukturalną katastrofą.",
+        "6": "Qb3! uderza w b7 i f7, gdy goniec jest z dala od skrzydła hetmańskiego. Czarne nie mogą jednocześnie przepędzić hetmana i obronić obu punktów."
+      },
+      "options": {
+        "1": [
+          "Wiązanie jest pułapką: …Nxd5 prowadzi do przegrywającej sekwencji hetmana i gońca",
+          "Skoczek na c3 nigdy nie może się ruszyć",
+          "Bicie pionów przed dziesiątym ruchem jest nielegalne"
+        ],
+        "4": [
+          "Spokojnie zdjąć wiązanie, obronić c3 i rozwijać się bez paniki",
+          "Atakować hetmana za wszelką cenę, nawet podstawiając figury",
+          "Ignorować wiązanie, bo nigdy nie ma znaczenia"
+        ]
+      }
+    }
+  },
+  "systems": {
+    "queens-gambit": {
+      "name": "Gambit Królowej",
+      "tagline": "Zdobądź centrum, potem dusz planami Carlsbadu"
+    }
+  }
+}

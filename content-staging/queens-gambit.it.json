@@ -1,0 +1,112 @@
+{
+  "lessons": {
+    "queens-gambit-1": {
+      "title": "Gambetto di Donna: la vera idea",
+      "intro": "Scopri perché 2.c4 è pressione e non un vero sacrificio, come punire l’avidità e quali rotture centrali decidono il Gambetto di Donna.",
+      "steps": [
+        "Il Bianco attacca il pedone centrale nero con un pedone di fascia. Se il Nero cattura, il pedone d lascia il centro; se rifiuta, la pressione su d5 continua a fare domande.",
+        "Ecco perché non è un vero gambetto. e3 apre l’alfiere, il pedone c4 viene di solito ripreso subito e il pedone d nero ha già lasciato il centro.",
+        "La posizione dei sogni: i pedoni d4 ed e4 dominano il centro. I pezzi neri hanno meno case, mentre il Bianco può scegliere e5, d5 oppure pressione lenta.",
+        "Perché il Gambetto di Donna non è davvero un gambetto?",
+        "Contro …e6 sviluppa naturalmente: Nc3, Nf3, Bg5 ed e3. Nota l’ordine: l’alfiere di case scure esce prima che il pedone e chiuda la diagonale.",
+        "Perché Bg5 viene di solito prima di e3?",
+        "L’idea liberatoria del Nero è …c5. Se questa rottura non arriva mai, l’alfiere c8 resta addormentato e il centro bianco continua a soffocare.",
+        "Il Nero ha aspettato che il tuo alfiere si muovesse e poi ha preso in c4. Riprendilo in modo pulito.",
+        "Qual è la principale ricompensa strategica quando il Nero abbandona il centro?"
+      ],
+      "why": {
+        "3": "Dopo e3 l’alfiere riprende c4. Difenderlo con …b5 costa tempi e crea bersagli in a6, b5 e c6; il “regalo” è solo un prestito temporaneo.",
+        "5": "Dopo e3 l’alfiere c1 resta dietro il muro. Bg5 prima lo sviluppa attivamente e inchioda f6, complicando le rotture nere.",
+        "7": "Bxc4 ripristina la parità materiale e mantiene fluido lo sviluppo. Il Nero ha guadagnato un tempo perché il tuo alfiere si è mosso due volte; ora usa i pezzi attivi.",
+        "8": "Due pedoni centrali limitano il Nero e possono avanzare al momento giusto. Il vantaggio è reale, ma serve gioco preciso; nessun matto è regalato."
+      },
+      "options": {
+        "3": [
+          "Il Nero non può tenere il pedone in più senza rovinare la posizione",
+          "Il Bianco attacca segretamente il re fin dall’inizio",
+          "Il pedone c non è mai importante in apertura"
+        ],
+        "5": [
+          "Inchioda un cavallo e tiene l’alfiere fuori dalla catena pedonale",
+          "Minaccia matto immediato in d8",
+          "Prepara un arrocco lungo rapido"
+        ],
+        "8": [
+          "Più spazio, sviluppo più facile e rotture centrali",
+          "Un matto forzato in cinque mosse",
+          "Il diritto di vincere automaticamente la donna"
+        ]
+      }
+    },
+    "queens-gambit-2": {
+      "title": "Piani di Carlsbad e rotture",
+      "intro": "Il Gambetto di Donna diventa pericoloso quando conosci la struttura: attacco di minoranza, rotture centrali e compromesso del pedone isolato.",
+      "steps": [
+        "Dopo cxd5 exd5 nasce la struttura di Carlsbad. Il Bianco possiede la colonna c semiaperta; il Nero controgioca sulla colonna e. La mappa pedonale indica dove giocare.",
+        "L’attacco di minoranza sembra assurdo: due pedoni ne attaccano tre. Le torri vanno in b1/c1, a4 fissa …a6, poi b4-b5 ammorbidisce c6 e apre linee.",
+        "Avvia l’attacco di minoranza prima che i cavalli neri si stabilizzino.",
+        "Perché due pedoni possono attaccarne tre con successo?",
+        "La risposta nera è l’attività: un cavallo entra in e4 e i pezzi scivolano verso il tuo re. Non farti prendere dal panico: sfida l’avamposto e difendi le minacce reali.",
+        "Quando il Nero cambia in d4, riprendere con il pedone e accetta un pedone donna isolato. In cambio: pezzi attivi, colonne c ed e aperte e possibile rottura d5.",
+        "Perché il Bianco dovrebbe accettare volontariamente un pedone d isolato?",
+        "Il re nero è ancora al centro e il tuo centro è pronto. Colpisci per primo."
+      ],
+      "why": {
+        "2": "b4 inizia la marcia verso b5. Se il Nero cambia lì, restano un pedone c6 arretrato o una colonna aperta come bersaglio a lungo termine.",
+        "3": "Non devi vincere la corsa delle maggioranze. Dopo bxc6 …bxc6, c6 diventa fisso, arretrato e attaccabile da torri, donna e cavallo.",
+        "6": "Il pedone è debole in un finale tranquillo, quindi usa subito i benefici dinamici: attività, pressione sulle colonne c ed e e rotture prima della semplificazione.",
+        "7": "e5 scaccia il cavallo f6 prima che il Nero arrocchi o colpisca con …c5. Aprire il centro con il re in e8 rafforza ogni pezzo bianco sviluppato."
+      },
+      "options": {
+        "3": [
+          "Provocano cambi che lasciano una debolezza isolata",
+          "I pedoni che indietreggiano non possono mai essere presi",
+          "Il pedone b vale sempre più del pedone c"
+        ],
+        "6": [
+          "Compra attività, colonne aperte e spazio centrale",
+          "I pedoni isolati non possono mai essere catturati",
+          "Garantisce un finale migliore"
+        ]
+      }
+    },
+    "queens-gambit-3": {
+      "title": "Trappole, avidità e punizione",
+      "intro": "Il Gambetto di Donna punisce chi prende pedoni o crede ciecamente alle inchiodature. Impara la trappola dell’Elefante, l’avviso di Cambridge Springs e i contrattacchi più rapidi.",
+      "steps": [
+        "L’inchiodatura su f6 sembra assoluta, quindi il pedone d5 pare gratuito. È un miraggio: il cavallo nero può muoversi perché la donna è pronta al “sacrificio”.",
+        "Perché il Bianco non deve prendere in d5 con il cavallo?",
+        "Il Bianco è caduto nella trappola dell’Elefante. Gioca una volta la punizione nera per non dimenticarla.",
+        "Cambridge Springs: …Qa5 libera il cavallo f6 dall’inchiodatura, inchioda il tuo cavallo c3 e prepara …Ne4 o …Bb4. Rispetta la pressione.",
+        "Qual è l’atteggiamento più sano contro …Qa5?",
+        "Il Nero ha concatenato i pedoni del lato di donna per tenere il bottino. Spezza la catena.",
+        "L’alfiere nero è corso in g4 per inchiodare. Zigzaga verso le debolezze che ha abbandonato."
+      ],
+      "why": {
+        "1": "Dopo …Nxd5! Bxd8, il Nero gioca …Bb4+, vince la donna in d2 e poi riprende l’alfiere in d8. Il cavallo “inchiodato” non era davvero paralizzato.",
+        "2": "Nxd5! offre la donna. Se Bxd8, …Bb4+ forza Qd2, …Bxd2+ e solo dopo Kxd2 il Nero gioca …Kxd8: vince un pezzo.",
+        "4": "Mosse come Nd2 o Qc2 rispondono alla vera minaccia: la pressione su c3. Neutralizzata l’inchiodatura, l’uscita precoce della donna può diventare un bersaglio.",
+        "5": "axb5 strappa il sostegno. Se il Nero riprende, b7 e c6 lasciano la lunga diagonale, e Qf3 può infilzare la torre a8; l’avidità diventa un disastro strutturale.",
+        "6": "Qb3! colpisce b7 e f7 mentre l’alfiere è lontano dal lato di donna. Il Nero non può cacciare la donna e difendere entrambi i punti deboli."
+      },
+      "options": {
+        "1": [
+          "L’inchiodatura è una trappola: …Nxd5 espone il Bianco a una sequenza perdente",
+          "Il cavallo in c3 non deve mai muoversi",
+          "Catturare pedoni prima della decima mossa è illegale"
+        ],
+        "4": [
+          "Liberarsi con calma, difendere c3 e continuare lo sviluppo senza panico",
+          "Attaccare la donna a ogni costo, anche lasciando pezzi",
+          "Ignorare l’inchiodatura perché non conta mai"
+        ]
+      }
+    }
+  },
+  "systems": {
+    "queens-gambit": {
+      "name": "Gambetto di Donna",
+      "tagline": "Conquista il centro, poi soffoca con i piani di Carlsbad"
+    }
+  }
+}

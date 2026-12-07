@@ -1,8 +1,11 @@
 import type { L10n, Lesson } from '../lessonData'
 import { LONDON, LONDON_INFO } from './london'
 import { STONEWALL, STONEWALL_INFO } from './stonewall'
+import { QUEENS_GAMBIT, QUEENS_GAMBIT_INFO } from './queens-gambit'
+import { CATALAN, CATALAN_INFO } from './catalan'
 import { ITALIAN, ITALIAN_INFO } from './italian'
 import { VIENNA, VIENNA_INFO } from './vienna'
+import { ENGLISH, ENGLISH_INFO } from './english'
 import { CARO_KANN, CARO_KANN_INFO } from './caro-kann'
 import { SICILIAN, SICILIAN_INFO } from './sicilian'
 import { FRENCH, FRENCH_INFO } from './french'
@@ -32,8 +35,11 @@ export interface SystemInfo {
 export const SYSTEMS: SystemInfo[] = [
   LONDON_INFO,
   STONEWALL_INFO,
+  QUEENS_GAMBIT_INFO,
+  CATALAN_INFO,
   ITALIAN_INFO,
   VIENNA_INFO,
+  ENGLISH_INFO,
   CARO_KANN_INFO,
   SICILIAN_INFO,
   FRENCH_INFO,
@@ -45,4 +51,4 @@ export const SYSTEMS: SystemInfo[] = [
   ANTI_LONDON_INFO,
 ]
 
-export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...STONEWALL, ...ITALIAN, ...VIENNA, ...CARO_KANN, ...SICILIAN, ...FRENCH, ...PIRC, ...SLAV, ...KINGS_INDIAN, ...NIMZO, ...DUTCH, ...ANTI_LONDON]
+export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...STONEWALL, ...QUEENS_GAMBIT, ...CATALAN, ...ITALIAN, ...VIENNA, ...ENGLISH, ...CARO_KANN, ...SICILIAN, ...FRENCH, ...PIRC, ...SLAV, ...KINGS_INDIAN, ...NIMZO, ...DUTCH, ...ANTI_LONDON]

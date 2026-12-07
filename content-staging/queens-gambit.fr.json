@@ -1,0 +1,112 @@
+{
+  "lessons": {
+    "queens-gambit-1": {
+      "title": "Gambit Dame : la vraie idée",
+      "intro": "Découvre pourquoi 2.c4 est une pression plutôt qu’un vrai sacrifice, comment punir la cupidité et quelles ruptures centrales décident du Gambit Dame.",
+      "steps": [
+        "Les Blancs attaquent le pion central noir avec un pion de flanc. Si les Noirs capturent, leur pion d quitte le centre ; s’ils déclinent, la pression sur d5 continue de poser une question.",
+        "Voilà pourquoi ce n’est pas un vrai gambit. e3 ouvre le fou, le pion c4 est généralement repris aussitôt, et le pion d noir a déjà quitté le centre.",
+        "La position rêvée : les pions d4 et e4 dominent le centre. Les pièces noires ont moins de cases, tandis que les Blancs peuvent choisir e5, d5 ou une pression lente.",
+        "Pourquoi le Gambit Dame n’est-il pas vraiment un gambit ?",
+        "Contre …e6, développe naturellement : Nc3, Nf3, Bg5 et e3. Remarque l’ordre : le fou de cases noires sort avant que le pion e ne ferme la diagonale.",
+        "Pourquoi Bg5 vient-il généralement avant e3 ?",
+        "L’idée libératrice des Noirs est …c5. Si cette rupture n’arrive jamais, le fou c8 reste endormi et le centre blanc continue d’étouffer. Tes pièces doivent surveiller d4 et c5.",
+        "Les Noirs ont attendu que ton fou bouge, puis ont pris en c4. Reprends-le proprement.",
+        "Quelle est la principale récompense stratégique quand les Noirs abandonnent le centre ?"
+      ],
+      "why": {
+        "3": "Après e3, le fou reprend c4. Le défendre avec …b5 coûte des temps et crée des cibles en a6, b5 et c6 ; le « cadeau » n’est qu’un prêt temporaire.",
+        "5": "Une fois e3 joué, le fou c1 est derrière le mur. Bg5 d’abord le développe activement et cloue f6, ce qui complique les ruptures noires.",
+        "7": "Bxc4 rétablit l’égalité matérielle et maintient le développement fluide. Les Noirs ont gagné un temps parce que ton fou a bougé deux fois ; utilise ensuite tes pièces actives.",
+        "8": "Deux pions centraux limitent les Noirs et peuvent avancer au bon moment. Cet avantage est réel, mais exige encore un jeu précis ; aucun mat n’est offert."
+      },
+      "options": {
+        "3": [
+          "Les Noirs ne peuvent pas garder le pion de plus sans abîmer leur position",
+          "Les Blancs attaquent secrètement le roi dès le début",
+          "Le pion c n’a jamais été important dans l’ouverture"
+        ],
+        "5": [
+          "Il cloue un cavalier et garde le fou hors de la chaîne de pions",
+          "Il menace un échec et mat immédiat en d8",
+          "Il prépare un grand roque rapide"
+        ],
+        "8": [
+          "Plus d’espace, développement plus facile et ruptures centrales",
+          "Un échec et mat forcé en cinq coups",
+          "Le droit de gagner automatiquement la dame"
+        ]
+      }
+    },
+    "queens-gambit-2": {
+      "title": "Plans de Carlsbad et ruptures",
+      "intro": "Le Gambit Dame devient dangereux quand tu connais la structure : attaque de minorité, ruptures centrales et compromis du pion isolé.",
+      "steps": [
+        "Après cxd5 exd5, la structure de Carlsbad apparaît. Les Blancs possèdent la colonne c semi-ouverte ; les Noirs contre-jouent sur la colonne e. Cette carte de pions indique où jouer.",
+        "L’attaque de minorité semble paradoxale : deux pions en attaquent trois. Les tours vont en b1/c1, a4 fixe …a6, puis b4-b5 ramollit c6 et ouvre des lignes.",
+        "Lance l’attaque de minorité avant que les cavaliers noirs ne s’installent.",
+        "Pourquoi deux pions peuvent-ils attaquer trois avec succès ?",
+        "La réponse noire est l’activité : un cavalier entre en e4 et les pièces glissent vers ton roi. Ne panique pas : conteste l’avant-poste et défends les menaces réelles.",
+        "Quand les Noirs échangent en d4, reprendre avec le pion e accepte un pion dame isolé. En échange : pièces actives, colonnes c et e ouvertes et rupture possible d5.",
+        "Pourquoi les Blancs accepteraient-ils volontairement un pion d isolé ?",
+        "Le roi noir est encore au centre et ton centre est prêt. Frappe le premier."
+      ],
+      "why": {
+        "2": "b4 commence la marche vers b5. Si les Noirs échangent là, un pion c6 arriéré ou une colonne ouverte reste comme cible à long terme.",
+        "3": "Tu n’as pas besoin de gagner la course des majorités. Après bxc6 …bxc6, c6 devient fixe, arriéré et attaquable par les tours, la dame et le cavalier.",
+        "6": "Le pion est faible dans une finale calme ; utilise donc ses avantages dynamiques maintenant : activité, pression sur les colonnes c et e, et ruptures avant la simplification.",
+        "7": "e5 chasse le cavalier f6 avant que les Noirs ne roquent ou ne frappent avec …c5. Ouvrir le centre pendant que le roi est en e8 renforce chaque pièce blanche développée."
+      },
+      "options": {
+        "3": [
+          "Ils provoquent des échanges qui laissent une faiblesse isolée",
+          "Les pions qui reculent ne peuvent jamais être pris",
+          "Le pion b vaut toujours plus que le pion c"
+        ],
+        "6": [
+          "Il achète activité, colonnes ouvertes et espace central",
+          "Les pions isolés ne peuvent jamais être capturés",
+          "Il garantit une meilleure finale"
+        ]
+      }
+    },
+    "queens-gambit-3": {
+      "title": "Pièges, cupidité et punition",
+      "intro": "Le Gambit Dame punit ceux qui prennent des pions ou croient aveuglément les clouages. Apprends le piège de l’Éléphant, l’avertissement de Cambridge Springs et les contres rapides des Blancs.",
+      "steps": [
+        "Le clouage en f6 semble absolu, donc le pion d5 paraît gratuit. C’est un mirage : le cavalier noir peut bouger parce que la dame est prête à être « sacrifiée ».",
+        "Pourquoi les Blancs ne doivent-ils pas prendre en d5 avec le cavalier ?",
+        "Les Blancs sont tombés dans le piège de l’Éléphant. Joue une fois la punition noire pour ne jamais l’oublier.",
+        "Cambridge Springs : …Qa5 décloue le cavalier f6, cloue ton cavalier c3 et prépare …Ne4 ou …Bb4. Respecte la pression ; ne fais pas comme si rien n’avait changé.",
+        "Quelle est l’attitude la plus saine contre …Qa5 ?",
+        "Les Noirs ont enchaîné les pions de l’aile dame pour garder le butin. Brise la chaîne.",
+        "Le fou noir s’est précipité en g4 pour clouer. Zigzague vers les faiblesses qu’il a abandonnées."
+      ],
+      "why": {
+        "1": "Après …Nxd5! Bxd8, les Noirs jouent …Bb4+, gagnent la dame en d2 puis reprennent le fou en d8. Le cavalier « cloué » n’était jamais vraiment paralysé.",
+        "2": "Nxd5! offre la dame. Si Bxd8, alors …Bb4+ force Qd2, …Bxd2+ et seulement après Kxd2 les Noirs jouent …Kxd8 : ils gagnent une pièce.",
+        "4": "Des coups comme Nd2 ou Qc2 répondent à la vraie menace : la pression sur c3. Une fois le clouage neutralisé, la sortie précoce de la dame peut devenir une cible.",
+        "5": "axb5 arrache le soutien. Si les Noirs reprennent, b7 et c6 quittent la longue diagonale, et Qf3 peut transpercer la tour a8 ; la cupidité devient un désastre structurel.",
+        "6": "Qb3! frappe b7 et f7 pendant que le fou est loin de l’aile dame. Les Noirs ne peuvent pas chasser la dame et défendre les deux points sensibles à la fois."
+      },
+      "options": {
+        "1": [
+          "Le clouage est un piège : …Nxd5 expose les Blancs à une séquence perdante de dame et fou",
+          "Le cavalier en c3 ne doit jamais bouger",
+          "Prendre un pion avant le dixième coup est illégal"
+        ],
+        "4": [
+          "Déclouer calmement, défendre c3 et continuer le développement sans paniquer",
+          "Attaquer la dame à tout prix, même en laissant des pièces en prise",
+          "Ignorer le clouage parce qu’il ne compte jamais"
+        ]
+      }
+    }
+  },
+  "systems": {
+    "queens-gambit": {
+      "name": "Gambit Dame",
+      "tagline": "Gagne le centre, puis étouffe avec les plans de Carlsbad"
+    }
+  }
+}
