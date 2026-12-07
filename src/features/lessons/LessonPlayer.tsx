@@ -27,6 +27,8 @@ import { useWalk } from './useWalk'
 import { kvGet, kvSet } from '../../db/db'
 import { lessonItems, markMissed } from './practice'
 import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
+import { BoardNote } from '../../board/BoardNote'
+import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
 import type { Arrow } from './lessonData'
 
 /**
@@ -525,26 +527,40 @@ export default function LessonPlayer() {
   return (
     <BoardLayout
       board={
-        <Board
-          key={`${stepIdx}-${attempt}`}
-          fen={board.fen}
-          orientation={step.kind === 'walk' ? step.side : step.kind === 'concept' || step.kind === 'quiz' ? (lesson.side ?? solver) : solver}
-          lastMove={board.lastMove}
-          highlights={boardHighlights}
-          shapes={shapes}
-          movable={
-            finished || state !== 'playing'
-              ? 'none'
-              : step.kind === 'walk'
-                ? wk.phase === 'user'
-                  ? step.side
-                  : 'none'
-                : step.kind === 'puzzle' || step.kind === 'practice'
-                  ? solver
-                  : 'none'
-          }
-          onMove={boardMove}
-        />
+        <div className="relative">
+          <Board
+            key={`${stepIdx}-${attempt}`}
+            fen={board.fen}
+            orientation={step.kind === 'walk' ? step.side : step.kind === 'concept' || step.kind === 'quiz' ? (lesson.side ?? solver) : solver}
+            lastMove={board.lastMove}
+            highlights={boardHighlights}
+            shapes={shapes}
+            movable={
+              finished || state !== 'playing'
+                ? 'none'
+                : step.kind === 'walk'
+                  ? wk.phase === 'user'
+                    ? step.side
+                    : 'none'
+                  : step.kind === 'puzzle' || step.kind === 'practice'
+                    ? solver
+                    : 'none'
+            }
+            onMove={boardMove}
+          />
+          {step.kind === 'walk' && wk.lastPly !== null && (
+            <BoardNote
+              square={wk.lastMove?.[1] ?? null}
+              orientation={step.side}
+              tone={step.notes?.[wk.lastPly] ? 'mine' : 'theirs'}
+              text={(() => {
+                const n = step.notes?.[wk.lastPly] ?? step.theirNotes?.[wk.lastPly]
+                const kind = step.notes?.[wk.lastPly] ? 'notes' : 'theirNotes'
+                return n ? localize(n, lang, `lessons.${lesson.id}.${kind}.${keyIdx}.${wk.lastPly}`) : null
+              })()}
+            />
+          )}
+        </div>
       }
       side={
         <Panel className="overflow-hidden">
@@ -648,6 +664,9 @@ export default function LessonPlayer() {
                     <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
                       <span className="rounded-full bg-accent/15 px-2.5 py-1 uppercase tracking-wide text-accent">{t(`lessons.walk.${step.mode}`)}</span>
                       <span className="tabular text-fg-3">{t('lessons.walk.progress', { done: wk.progress.done, total: wk.progress.total })}</span>
+                      <span className="ml-auto">
+                        <BoardNotesSwitch />
+                      </span>
                     </div>
                     {wk.run > 1 && (
                       <p className="pop mt-2 rounded-lg bg-danger/10 px-3 py-1.5 text-sm font-bold text-fg" data-testid="walk-again">
@@ -657,14 +676,14 @@ export default function LessonPlayer() {
                     {wk.theirPly !== null && step.theirNotes?.[wk.theirPly] && (
                       <div key={`their-${wk.theirPly}`} className="pop mt-2 rounded-xl border border-warn/60 bg-warn/10 px-3.5 py-2.5" data-testid="walk-their-note">
                         <p className="text-xs font-extrabold uppercase tracking-wide text-fg-3">{t(step.side === 'w' ? 'lessons.walk.theirIdeaBlack' : 'lessons.walk.theirIdeaWhite')}</p>
-                        <p className="text-ui font-semibold leading-snug text-fg">
+                        <p className="text-base font-semibold leading-snug text-fg lg:text-lg">
                           {localize(step.theirNotes[wk.theirPly], lang, `lessons.${lesson.id}.theirNotes.${keyIdx}.${wk.theirPly}`)}
                         </p>
                       </div>
                     )}
                     {wk.notePly !== null && step.notes?.[wk.notePly] && (
                       <div key={wk.notePly} className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="walk-note">
-                        <p className="text-ui font-semibold leading-snug text-fg">{localize(step.notes[wk.notePly], lang, `lessons.${lesson.id}.notes.${keyIdx}.${wk.notePly}`)}</p>
+                        <p className="text-base font-semibold leading-snug text-fg lg:text-lg">{localize(step.notes[wk.notePly], lang, `lessons.${lesson.id}.notes.${keyIdx}.${wk.notePly}`)}</p>
                       </div>
                     )}
                   </div>

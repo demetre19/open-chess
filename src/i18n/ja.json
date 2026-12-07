@@ -611,7 +611,8 @@
       "oppDid": "相手の手：{{what}}",
       "thePlan": "",
       "oppMistake": "ミスです——どう罰しますか？",
-      "oppConcession": "劣った一手——どう利用しますか？"
+      "oppConcession": "劣った一手——どう利用しますか？",
+      "whatFollows": "この後の展開"
     },
     "packs": {
       "added_other": "{{count}} 個の位置が追加されました",
@@ -1149,7 +1150,10 @@
     "backupSub": "プロフィールで、データをファイルに書き出したりバックアップを復元したりできます",
     "opponentModel": "ドリルの相手は",
     "bandMasters": "マスター",
-    "opponentModelHelp": "マスターはトークン不要で最善の指し手を再現します。レーティング帯は実際に対戦する相手を再現します——あなたのトークンで lichess エクスプローラーを使います。"
+    "opponentModelHelp": "マスターはトークン不要で最善の指し手を再現します。レーティング帯は実際に対戦する相手を再現します——あなたのトークンで lichess エクスプローラーを使います。",
+    "boardNotes": "盤上の解説",
+    "boardNotesHint": "各手の理由が盤上のその手のそばにも表示されます。サイドパネルには常に表示されます。",
+    "boardNotesShort": "盤上に表示"
   },
   "training": {
     "title": "あなたの弱点",

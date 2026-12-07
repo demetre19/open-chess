@@ -24,6 +24,9 @@ import { uciArrow } from '../../board/shapes'
 import type { DrawShape } from '@lichess-org/chessground/draw'
 import { SYSTEMS } from '../lessons/systems'
 import { SPLIT, addMiss, clearMiss, countRep, loadMisses, systemCards, type DrillPart } from '../lessons/systems/drill'
+import { systemNote, whatFollows } from '../lessons/systems/notes'
+import { BoardNote } from '../../board/BoardNote'
+import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
 import { useSettings } from '../../settings'
 
 /** XP gains float up next to the counter and fade — every correct move pays visibly. */
@@ -80,27 +83,32 @@ function PlanPanel({ fen }: { fen: string }) {
  * first exposures are teaching, not testing. Once the card is trained the note moves behind the
  * move and becomes reinforcement in WhyLine.
  */
-function PreMoveTeaching({ fen, uci }: { fen: string; uci: string }) {
+/** The written note for a move: the system's own lesson note in a system drill, else a starter-pack note. */
+function noteFor(system: string | null, fen: string, uci: string) {
+  return (system ? systemNote(system, fen, uci) : null) ?? packNote(fen, uci)
+}
+
+function PreMoveTeaching({ fen, uci, system }: { fen: string; uci: string; system: string | null }) {
   const { i18n } = useTranslation()
-  const note = useMemo(() => packNote(fen, uci), [fen, uci])
+  const note = useMemo(() => noteFor(system, fen, uci), [fen, uci, system])
   if (!note) return null
   return (
-    <div className="pop mt-2 flex items-start gap-2 rounded-xl border border-accent/40 bg-accent/5 p-3 text-sm" data-testid="pre-move-teaching">
-      <Book size={18} weight="fill" className="mt-0.5 shrink-0 text-accent" />
-      <p className="text-fg-2">{localize(note, i18n.language as Lang, note.path)}</p>
+    <div className="pop mt-2 flex items-start gap-2 rounded-xl border border-accent/40 bg-accent/5 p-3 text-base lg:text-lg" data-testid="pre-move-teaching">
+      <Book size={20} weight="fill" className="mt-1 shrink-0 text-accent" />
+      <p className="leading-snug text-fg">{localize(note, i18n.language as Lang, note.path)}</p>
     </div>
   )
 }
 
-function WhyLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
+function WhyLine({ fenBefore, uci, system }: { fenBefore: string; uci: string; system: string | null }) {
   const { t, i18n } = useTranslation()
   // authored teaching notes win over mechanistic explanations: a human wrote them for this exact move
-  const note = useMemo(() => packNote(fenBefore, uci), [fenBefore, uci])
+  const note = useMemo(() => noteFor(system, fenBefore, uci), [fenBefore, uci, system])
   const reasons = useMemo(() => whyMove(fenBefore, uci), [fenBefore, uci])
   return (
-    <div className="pop mt-3 flex items-start gap-2 rounded-xl bg-accent/10 p-3 text-sm">
-      <Lightbulb size={18} weight="fill" className="mt-0.5 shrink-0 text-accent" />
-      <p className="text-fg-2">{note ? localize(note, i18n.language as Lang, note.path) : reasons.map((w) => whyText(w, t)).join(' ')}</p>
+    <div className="pop mt-3 flex items-start gap-2 rounded-xl bg-accent/10 p-3 text-base lg:text-lg" data-testid="why-line">
+      <Lightbulb size={20} weight="fill" className="mt-1 shrink-0 text-accent" />
+      <p className="font-semibold leading-snug text-fg">{note ? localize(note, i18n.language as Lang, note.path) : reasons.map((w) => whyText(w, t)).join(' ')}</p>
     </div>
   )
 }
@@ -109,22 +117,39 @@ function WhyLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
  * What the opponent's reply just did, in one quiet line: understanding their move is half of
  * countering it — the user's own words. Shown while they think, never in the celebratory accent.
  */
-function OpponentLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
+function OpponentLine({ fenBefore, uci, system }: { fenBefore: string; uci: string; system: string | null }) {
   const { t, i18n } = useTranslation()
   // an authored note for their move — what they are trying, what it concedes — outranks the
   // mechanical reading: understanding their idea is what makes the reply findable
-  const note = useMemo(() => packNote(fenBefore, uci), [fenBefore, uci])
+  const note = useMemo(() => noteFor(system, fenBefore, uci), [fenBefore, uci, system])
   const reasons = useMemo(() => whyMove(fenBefore, uci), [fenBefore, uci])
   if (note) {
     return (
-      <div className="pop mt-1.5 flex items-start gap-2 rounded-xl border border-line bg-raise p-2.5 text-xs" data-testid="opponent-note">
-        <Book size={15} weight="fill" className="mt-0.5 shrink-0 text-fg-3" />
-        <p className="leading-snug text-fg-2">{localize(note, i18n.language as Lang, note.path)}</p>
+      <div className="pop mt-1.5 flex items-start gap-2 rounded-xl border border-warn/50 bg-warn/10 p-3 text-sm lg:text-base" data-testid="opponent-note">
+        <Book size={18} weight="fill" className="mt-0.5 shrink-0 text-warn" />
+        <p className="leading-snug text-fg">{localize(note, i18n.language as Lang, note.path)}</p>
       </div>
     )
   }
   if (!reasons.length) return null
-  return <p className="mt-1.5 text-xs italic text-fg-3">{t('openings.drill.oppDid', { what: reasons.map((w) => whyText(w, t)).join(' ') })}</p>
+  return <p className="mt-1.5 text-sm italic text-fg-2 lg:text-base">{t('openings.drill.oppDid', { what: reasons.map((w) => whyText(w, t)).join(' ') })}</p>
+}
+
+/**
+ * What comes next in the system's line from here — "we play this because this may follow": the
+ * next moves as on a score sheet, and the reason for your next one.
+ */
+function WhatFollows({ system, fen }: { system: string; fen: string }) {
+  const { t, i18n } = useTranslation()
+  const ahead = useMemo(() => whatFollows(system, fen), [system, fen])
+  if (!ahead) return null
+  return (
+    <div className="pop mt-1.5 rounded-xl border border-line bg-panel-2 p-3 text-sm lg:text-base" data-testid="what-follows">
+      <p className="text-xs font-extrabold uppercase tracking-wide text-fg-3">{t('openings.drill.whatFollows')}</p>
+      <p className="tabular mt-0.5 font-mono text-base font-bold text-fg lg:text-lg">{ahead.moves}</p>
+      {ahead.next && <p className="mt-0.5 leading-snug text-fg">{localize(ahead.next, i18n.language as Lang, ahead.next.path)}</p>}
+    </div>
+  )
 }
 
 /**
@@ -233,6 +258,17 @@ export default function DrillTrainer() {
     return [uciArrow(drill.correctArrow, 'green')]
   }, [drill.correctArrow, drill.phase])
 
+  // the written note of the move just played floats beside it — theirs after their reply, yours after yours
+  const boardNote = useMemo(() => {
+    const to = drill.lastMove?.[1]
+    if (!to) return null
+    const pick = (m: { fenBefore: string; uci: string } | null, tone: 'mine' | 'theirs') => {
+      if (!m || m.uci.slice(2, 4) !== to) return null
+      const n = noteFor(system, m.fenBefore, m.uci)
+      return n ? { square: to, text: localize(n, lang as Lang, n.path), tone } : null
+    }
+    return pick(drill.lastOpponent, 'theirs') ?? pick(drill.lastCorrect, 'mine')
+  }, [drill.lastMove, drill.lastOpponent, drill.lastCorrect, system, lang])
   const canMove = drill.phase === 'user'
   const { score } = drill
   const accuracy = score.corrects + score.misses ? Math.round((score.corrects / (score.corrects + score.misses)) * 100) : 100
@@ -240,15 +276,18 @@ export default function DrillTrainer() {
   return (
     <BoardLayout
       board={
-        <Board
-          fen={drill.fen}
-          orientation={side}
-          lastMove={drill.lastMove}
-          highlights={drill.highlights}
-          shapes={shapes}
-          movable={canMove ? side : 'none'}
-          onMove={drill.onMove}
-        />
+        <div className="relative">
+          <Board
+            fen={drill.fen}
+            orientation={side}
+            lastMove={drill.lastMove}
+            highlights={drill.highlights}
+            shapes={shapes}
+            movable={canMove ? side : 'none'}
+            onMove={drill.onMove}
+          />
+          <BoardNote square={boardNote?.square ?? null} orientation={side} text={boardNote?.text ?? null} tone={boardNote?.tone} />
+        </div>
       }
       side={
         <div data-drill-phase={drill.phase}>
@@ -296,7 +335,7 @@ export default function DrillTrainer() {
           <div className="min-h-[120px] p-4">
             {drill.phase === 'user' && (
               <div className="pop">
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <p className="text-lg font-bold">{t('openings.yourMove')}</p>
                   {drill.armed && hintFor !== drill.armed.uci && (
                     <button className="btn btn-ghost flex items-center gap-1 text-sm text-accent" onClick={() => setHintFor(drill.armed!.uci)}>
@@ -304,9 +343,12 @@ export default function DrillTrainer() {
                     </button>
                   )}
                 </div>
-                {drill.armed && hintFor === drill.armed.uci && <WhyLine fenBefore={drill.armed.fen} uci={drill.armed.uci} />}
+                <div className="mt-1.5">
+                  <BoardNotesSwitch />
+                </div>
+                {drill.armed && hintFor === drill.armed.uci && <WhyLine fenBefore={drill.armed.fen} uci={drill.armed.uci} system={system} />}
                 {drill.armed && drill.armed.reps < 2 && hintFor !== drill.armed.uci && (
-                  <PreMoveTeaching fen={drill.armed.fen} uci={drill.armed.uci} />
+                  <PreMoveTeaching fen={drill.armed.fen} uci={drill.armed.uci} system={system} />
                 )}
               </div>
             )}
@@ -322,9 +364,10 @@ export default function DrillTrainer() {
                 <p className="text-lg font-extrabold text-accent">{t('openings.drill.walkDone')}</p>
               </div>
             )}
-            {drill.lastCorrect && drill.phase !== 'session-done' && <WhyLine fenBefore={drill.lastCorrect.fenBefore} uci={drill.lastCorrect.uci} />}
+            {drill.lastCorrect && drill.phase !== 'session-done' && <WhyLine fenBefore={drill.lastCorrect.fenBefore} uci={drill.lastCorrect.uci} system={system} />}
             {drill.lastOpponent && drill.phase !== 'session-done' && <DeviationVerdict fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} />}
-            {drill.lastOpponent && drill.phase !== 'session-done' && <OpponentLine fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} />}
+            {drill.lastOpponent && drill.phase !== 'session-done' && <OpponentLine fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} system={system} />}
+            {system && drill.phase !== 'session-done' && drill.lastCorrect && <WhatFollows system={system} fen={drill.fen} />}
             {drill.phase === 'session-done' && (
               <div className="pop">
                 <p className="mb-3 flex items-center gap-2 text-lg font-extrabold text-accent">

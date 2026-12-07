@@ -29,6 +29,8 @@ export interface WalkBoard {
   notePly: number | null
   /** the ply of the opponent's last move — its idea is shown while the learner thinks */
   theirPly: number | null
+  /** the ply of the last move on the board, either side — its note floats on the board */
+  lastPly: number | null
   /** learner moves played / to play — the walk's own progress bar */
   progress: { done: number; total: number }
   /** which run this is: a run with any miss starts over from move one, until one is clean */
@@ -62,6 +64,7 @@ export function useWalk(
   const [lastPlayed, setLastPlayed] = useState<number | null>(null)
   const [run, setRun] = useState(1)
   const [theirPly, setTheirPly] = useState<number | null>(null)
+  const [lastPly, setLastPly] = useState<number | null>(null)
   const missedRun = useRef(false)
   const restart = useRef<() => void>(() => {})
   const timers = useRef<number[]>([])
@@ -100,6 +103,7 @@ export function useWalk(
           window.setTimeout(() => {
             const m = chess.current.move(sans[i])
             setTheirPly(i)
+            setLastPly(i)
             playMoveSound(m)
             setLastMove([m.from, m.to])
             setFen(chess.current.fen())
@@ -123,6 +127,7 @@ export function useWalk(
     setMissedHere(false)
     setLastPlayed(null)
     setTheirPly(null)
+    setLastPly(null)
     setPly(0)
     advance(0)
   }, [step, advance])
@@ -167,6 +172,7 @@ export function useWalk(
         timers.current.push(window.setTimeout(() => setHighlights(undefined), 500))
         setMissedHere(false)
         setLastPlayed(ply)
+        setLastPly(ply)
         advance(ply + 1)
         return
       }
@@ -197,6 +203,7 @@ export function useWalk(
     phase,
     notePly: step?.mode === 'guided' && phase === 'user' ? ply : lastPlayed,
     theirPly,
+    lastPly,
     progress: { done, total },
     run,
     onMove,

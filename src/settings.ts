@@ -61,6 +61,8 @@ export interface Settings {
   coach: 'off' | 'key' | 'full'
   /** read coach lines aloud with the device's speech synthesis */
   coachVoice: boolean
+  /** a move's written reason also floats on the board beside it (the side panel always has it) */
+  boardNotes: boolean
   /** opening sparring: bots steer the game into the user's repertoire lines */
   sparring: boolean
   /** whose replies the openings drill imitates: masters, or lichess players of a rating band */
@@ -98,6 +100,7 @@ export const useSettings = create<Settings>()(
       lichessToken: '',
       coach: 'full',
       coachVoice: false,
+      boardNotes: true,
       sparring: false,
       opponentBand: 'masters',
       set: (patch) => set(patch),
