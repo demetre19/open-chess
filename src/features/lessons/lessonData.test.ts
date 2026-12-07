@@ -100,6 +100,29 @@ describe('system drills', () => {
   })
 })
 
+describe('walk notes', () => {
+  // a note that opens with a move names the move it sits on, or the opponent's move it answers —
+  // never a move played earlier or later in the line (an off-by-one key shows the wrong reason)
+  const SAN = /^(?:O-O(?:-O)?|[KQRBN][a-h]?[1-8]?x?[a-h][1-8]|[a-h](?:x[a-h])?[1-8](?:=[QRBN])?)$/
+  const bare = (s: string) => s.replace(/[+#!?]/g, '').replace(/^(?:…|\.\.\.)/, '')
+  it('every note that names a move sits on that move or right after it', () => {
+    const off: string[] = []
+    for (const l of LESSONS)
+      for (const [i, st] of l.steps.entries()) {
+        if (st.kind !== 'walk') continue
+        const c = new Chess(st.fen)
+        const moves = st.line.split(/\s+/).filter(Boolean).map((t) => bare(c.move(t).san))
+        for (const map of [st.notes, st.theirNotes])
+          for (const [ply, note] of Object.entries(map ?? {})) {
+            const first = bare(note.en.split(/[\s:,—]/)[0])
+            if (!SAN.test(first)) continue
+            if (first !== moves[+ply] && first !== moves[+ply - 1]) off.push(`${l.id} step ${i + 1} ply ${ply}: "${first}" on ${moves[+ply]}`)
+          }
+      }
+    expect(off).toEqual([])
+  })
+})
+
 describe('walks and drills agree', () => {
   it('every move a walk makes the learner play is the move the system drill asks for there', async () => {
     const drills = (await import('./systems/drills.json')).default as Record<string, { side: 'w' | 'b'; lines: string[] }>

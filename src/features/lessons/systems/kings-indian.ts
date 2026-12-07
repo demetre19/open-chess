@@ -47,6 +47,9 @@ const KID_FOUR_PAWNS_NOTES = {
 }
 const KID_FIANCHETTO_NOTES = {
   ...KID_CORE_NOTES,
+  // against the fianchetto the king castles before ...d6
+  7: KID_CORE_NOTES[9],
+  9: KID_CORE_NOTES[7],
   11: l('Develop toward d4 and e5; the central break can wait until White reveals a target.', 'Desarrolla hacia d4 y e5; la ruptura central puede esperar a que las blancas muestren un blanco.'),
 }
 const KID_LONDON_NOTES = {
