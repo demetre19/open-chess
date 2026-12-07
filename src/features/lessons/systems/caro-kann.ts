@@ -23,6 +23,75 @@ const FANTASY = after('e4 c6 d4 d5 f3 dxe4 fxe4')
 const FANTASY_TAKE = after('e4 c6 d4 d5 f3 dxe4 fxe4 e5 dxe5')
 const FANTASY_G3 = after('e4 c6 d4 d5 f3 dxe4 fxe4 e5 dxe5 Qh4+ g3')
 const FANTASY_QE2 = after('e4 c6 d4 d5 f3 dxe4 fxe4 e5 dxe5 Qh4+ g3 Qxe4+ Qe2')
+const INITIAL = after('')
+const EXCHANGE_BISHOP_CHOICE = after('e4 c6 d4 d5 exd5 cxd5 Nf3 Nc6 Nc3 Nf6 Bf4')
+
+const CARO_CLASSICAL_LINE = 'e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 Bg6 Nf3 Nd7 Bd3 Bxd3 Qxd3 e6 O-O Ngf6'
+const CARO_CLASSICAL_NOTES = {
+  1: l('Support …d5 before White can attack it.', 'Apoya …d5 antes de que las blancas puedan atacarlo.'),
+  3: l('Take your share of the centre; c6 is the bodyguard.', 'Toma tu parte del centro; c6 es el guardaespaldas.'),
+  5: l('When the knight defends e4, exchange it instead of defending d5 forever.', 'Cuando el caballo defiende e4, cámbialo en vez de defender d5 para siempre.'),
+  7: l('The bishop escapes before …e6 closes its diagonal.', 'El alfil escapa antes de que …e6 cierre su diagonal.'),
+  9: l('The knight attacked f5: drop back while keeping the active diagonal.', 'El caballo atacó f5: retrocede manteniendo la diagonal activa.'),
+  11: l('Develop without blocking anything; from d7 the knight also supports f6.', 'Desarrolla sin bloquear nada; desde d7 el caballo también apoya f6.'),
+  13: l('Trade when White’s bishop is the more dangerous minor piece.', 'Cambia cuando el alfil blanco es la pieza menor más peligrosa.'),
+  15: l('Only now close the chain — the bishop already did its work outside.', 'Solo ahora cierra la cadena: el alfil ya trabajó fuera.'),
+  17: l('Finish development and challenge e4; castling comes next.', 'Termina el desarrollo y desafía e4; el enroque viene después.'),
+}
+const CARO_ADVANCE_LINE = 'e4 c6 d4 d5 e5 c5 c3 Nc6 Nf3 cxd4 cxd4 Bg4 Be2 e6 O-O Nge7 Na3 Nf5'
+const CARO_ADVANCE_NOTES = {
+  1: l('Support …d5 before White can attack it.', 'Apoya …d5 antes de que las blancas puedan atacarlo.'),
+  3: l('Claim the centre and make White’s space grab cost something.', 'Ocupa el centro y haz que la búsqueda de espacio blanca cueste algo.'),
+  5: l('Attack d4 immediately; the base matters more than the proud e5 pawn.', 'Ataca d4 de inmediato; la base importa más que el orgulloso peón e5.'),
+  7: l('Add a second attacker to d4 while developing.', 'Añade un segundo atacante contra d4 mientras desarrollas.'),
+  9: l('Remove the base before White completes its support.', 'Elimina la base antes de que las blancas completen su apoyo.'),
+  11: l('The bishop comes out before …e6 and pins a defender of d4.', 'El alfil sale antes de …e6 y clava a un defensor de d4.'),
+  13: l('Now build the solid wall; the bishop is already active.', 'Ahora construye el muro sólido; el alfil ya está activo.'),
+  15: l('The knight heads for f5, where it joins the attack on d4.', 'El caballo viaja a f5, donde se suma al ataque contra d4.'),
+  17: l('Land on f5 and pressure d4 with almost every piece.', 'Instálate en f5 y presiona d4 con casi todas las piezas.'),
+}
+const CARO_EXCHANGE_LINE = 'e4 c6 d4 d5 exd5 cxd5 Nf3 Nc6 Nc3 Nf6 Bf4 Bf5 Be2 e6 O-O Be7'
+const CARO_EXCHANGE_NOTES = {
+  1: l('Support …d5 before White can attack it.', 'Apoya …d5 antes de que las blancas puedan atacarlo.'),
+  3: l('Claim the centre; White must now decide the structure.', 'Ocupa el centro; las blancas deben decidir ahora la estructura.'),
+  5: l('Recapture with the pawn and keep a central strongpoint.', 'Recaptura con el peón y conserva un punto fuerte central.'),
+  7: l('Develop toward the centre and prepare pressure on d4.', 'Desarrolla hacia el centro y prepara presión sobre d4.'),
+  9: l('Develop the knight before deciding where the bishops belong.', 'Desarrolla el caballo antes de decidir dónde van los alfiles.'),
+  11: l('Bring the bishop outside before …e6 locks it in.', 'Saca el alfil antes de que …e6 lo encierre.'),
+  13: l('Now close the structure with a healthy, active bishop already outside.', 'Ahora cierra la estructura con un alfil sano ya fuera.'),
+  15: l('Finish the kingside simply; castling is the next move.', 'Termina el flanco de rey con sencillez; el enroque es la próxima jugada.'),
+}
+const CARO_PANOV_LINE = 'e4 c6 d4 d5 exd5 cxd5 c4 Nf6 Nc3 e6 Nf3 Be7 Bd3 dxc4 Bxc4 O-O'
+const CARO_PANOV_NOTES = {
+  1: l('Support …d5 before White can attack it.', 'Apoya …d5 antes de que las blancas puedan atacarlo.'),
+  3: l('Claim the centre; White must now decide the structure.', 'Ocupa el centro; las blancas deben decidir ahora la estructura.'),
+  5: l('Recapture with the pawn and keep a central strongpoint.', 'Recaptura con el peón y conserva un punto fuerte central.'),
+  7: l('Meet c4 with development and pressure on the centre, not panic.', 'Responde a c4 con desarrollo y presión central, no con pánico.'),
+  9: l('Support d5 while opening the dark bishop.', 'Apoya d5 mientras abres el alfil de casillas negras.'),
+  11: l('Develop the bishop and prepare to castle before touching the tension.', 'Desarrolla el alfil y prepara el enroque antes de tocar la tensión.'),
+  13: l('Capture only when Bxc4 costs White a tempo and leaves d4 isolated.', 'Captura solo cuando Axc4 cuesta un tiempo a las blancas y deja d4 aislado.'),
+  15: l('Castle, then blockade and attack the isolated d4 pawn.', 'Enrócate y luego bloquea y ataca el peón aislado de d4.'),
+}
+const CARO_TWO_KNIGHTS_LINE = 'e4 c6 Nc3 d5 Nf3 Bg4 h3 Bxf3 Qxf3 e6 d4 Nf6'
+const CARO_TWO_KNIGHTS_NOTES = {
+  1: l('Support …d5 before White can attack it.', 'Apoya …d5 antes de que las blancas puedan atacarlo.'),
+  3: l('Claim the centre even when White keeps the d-pawn at home.', 'Ocupa el centro aunque las blancas dejen el peón d en casa.'),
+  5: l('Pin the knight before it can jump into e4 or e5.', 'Clava al caballo antes de que pueda saltar a e4 o e5.'),
+  7: l('Exchange when challenged; your structure and development matter more than the bishop pair here.', 'Cambia cuando te desafíen; aquí tu estructura y desarrollo importan más que la pareja de alfiles.'),
+  9: l('Build the solid wall now that the bishop is already outside.', 'Construye ahora el muro sólido, con el alfil ya fuera.'),
+  11: l('Develop, attack the queen’s central ideas, and prepare to resolve e4.', 'Desarrolla, incomoda los planes centrales de la dama y prepara resolver e4.'),
+}
+const CARO_FANTASY_LINE = 'e4 c6 d4 d5 f3 dxe4 fxe4 e5 dxe5 Qh4+ g3 Qxe4+ Qe2 Qxh1'
+const CARO_FANTASY_NOTES = {
+  1: l('Support …d5 before White can attack it.', 'Apoya …d5 antes de que las blancas puedan atacarlo.'),
+  3: l('Claim the centre; White must now decide the structure.', 'Ocupa el centro; las blancas deben decidir ahora la estructura.'),
+  5: l('Take the centre pawn before f3 can support it for free.', 'Toma el peón central antes de que f3 lo sostenga gratis.'),
+  7: l('Counter in the centre while White’s king diagonal is loose.', 'Contraataca en el centro mientras la diagonal del rey blanco está floja.'),
+  9: l('Use the opened diagonal at once: the check is the whole point.', 'Usa la diagonal abierta de inmediato: el jaque es toda la clave.'),
+  11: l('Win the pawn back with check and keep White’s king in the centre.', 'Recupera el peón con jaque y mantén al rey blanco en el centro.'),
+  13: l('Collect the loose rook exposed by the queen diagonal.', 'Cobra la torre floja que expuso la diagonal de dama.'),
+}
+
 
 export const CARO_KANN_INFO: SystemInfo = {
   id: 'caro-kann',
@@ -37,10 +106,66 @@ export const CARO_KANN_INFO: SystemInfo = {
 
 export const CARO_KANN: Lesson[] = [
   {
-    id: 'caro-kann-1',
+    id: 'caro-kann-setup',
     category: 'systems',
     system: 'caro-kann',
     level: 1,
+    side: 'b',
+    title: l('Build the Caro from move one', 'Construye la Caro desde la primera jugada'),
+    intro: l(
+      'You will build the Caro-Kann with your own hands: guided first, then from memory, then against the five White tries you actually meet.',
+      'Construirás la Caro-Kann con tus propias manos: primero guiado, luego de memoria y después contra las cinco opciones blancas que realmente verás.',
+    ),
+    steps: [
+      {
+        kind: 'concept',
+        fen: after(CARO_CLASSICAL_LINE),
+        text: l(
+          'This is one finished Caro: the centre is exchanged, the light bishop escaped before …e6 and did its work, and the knights attack e4 behind a rock-solid wall. Now build it.',
+          'Esta es una Caro terminada: centro cambiado, el alfil claro escapó antes de …e6 e hizo su trabajo, y los caballos atacan e4 tras un muro sólido como roca. Ahora constrúyela.',
+        ),
+        arrows: arrows('route', 'c8f5 f5g6'),
+        marks: marks('key', 'e4 e6'),
+      },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: CARO_CLASSICAL_LINE, notes: CARO_CLASSICAL_NOTES, text: l('Against the Classical knight, follow the arrows and build the main Caro setup.', 'Contra el caballo clásico, sigue las flechas y construye la estructura principal de la Caro.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_CLASSICAL_LINE, notes: CARO_CLASSICAL_NOTES, text: l('Now build the Classical setup from memory.', 'Ahora construye la estructura clásica de memoria.') },
+      {
+        kind: 'quiz',
+        fen: CLASSICAL,
+        text: l('Why should …Bf5 come before …e6 in the Caro?', '¿Por qué …Af5 debe venir antes que …e6 en la Caro?'),
+        options: [
+          l('Because …e6 would lock the bishop behind its own pawn chain', 'Porque …e6 encerraría al alfil detrás de su propia cadena'),
+          l('Because …Bf5 wins the e4 pawn immediately', 'Porque …Af5 gana el peón e4 inmediatamente'),
+          l('Because …e6 is illegal until Black castles', 'Porque …e6 es ilegal hasta que las negras enrocan'),
+        ],
+        answer: 0,
+        why: l(
+          'The move order is the Caro’s luxury: bishop outside first, then the …e6 wall. Reverse it and you have voluntarily built the French bad bishop.',
+          'El orden es el lujo de la Caro: primero el alfil fuera, luego el muro …e6. Inviértelo y habrás construido voluntariamente el mal alfil francés.',
+        ),
+        arrows: [...arrows('route', 'c8f5'), ...arrows('threat', 'e7e6')],
+      },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: CARO_ADVANCE_LINE, notes: CARO_ADVANCE_NOTES, text: l('White grabs space with the Advance. Follow the arrows: attack the chain, then develop.', 'Las blancas ganan espacio con el Avance. Sigue las flechas: ataca la cadena y luego desarrolla.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_ADVANCE_LINE, notes: CARO_ADVANCE_NOTES, text: l('The Advance setup from memory: hit d4, bishop out, knight to f5.', 'La estructura contra el Avance de memoria: golpea d4, alfil fuera y caballo a f5.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_EXCHANGE_LINE, notes: CARO_EXCHANGE_NOTES, text: l('White chooses the Exchange. From memory: bishop outside first, then …e6.', 'Las blancas eligen el Cambio. De memoria: primero el alfil fuera, luego …e6.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_PANOV_LINE, notes: CARO_PANOV_NOTES, text: l('White tries the Panov. From memory: develop, then capture when it isolates d4.', 'Las blancas prueban el Panov. De memoria: desarrolla y captura cuando aisle d4.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_TWO_KNIGHTS_LINE, notes: CARO_TWO_KNIGHTS_NOTES, text: l('White uses the Two Knights. From memory: pin, exchange, then build the wall.', 'Las blancas usan los Dos Caballos. De memoria: clava, cambia y construye el muro.') },
+      {
+        kind: 'concept',
+        fen: after(CARO_CLASSICAL_LINE),
+        text: l(
+          'You have built the Caro five ways. …c6 and …d5 never change; against Nc3 exchange and develop, against e5 hit d4, against cxd5 keep the bishop free, and against Panov or the Two Knights use timing.',
+          'Construiste la Caro de cinco maneras. …c6 y …d5 no cambian nunca; contra Cc3 cambia y desarrolla, contra e5 golpea d4, contra cxd5 mantén libre el alfil, y contra Panov o Dos Caballos usa el momento justo.',
+        ),
+        marks: marks('key', 'c6 e4 e6'),
+      },
+    ],
+  },
+  {
+    id: 'caro-kann-1',
+    category: 'systems',
+    system: 'caro-kann',
+    level: 2,
     side: 'b',
     title: l('Caro-Kann: the c6 idea', 'Caro-Kann: la idea de c6'),
     intro: l(
@@ -142,13 +267,26 @@ export const CARO_KANN: Lesson[] = [
         arrows: [...arrows('plan', 'c5d4'), ...arrows('threat', 'f7f6')],
         marks: marks('weak', 'd4 e5'),
       },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_EXCHANGE_LINE, notes: CARO_EXCHANGE_NOTES, text: l('Rebuild the Exchange model from the first move, without arrows.', 'Reconstruye el modelo del Cambio desde la primera jugada, sin flechas.') },
+      {
+        kind: 'puzzle',
+        fen: EXCHANGE_BISHOP_CHOICE,
+        text: l('White has just developed Bf4. Use the Caro move order before the door closes.', 'Las blancas acaban de desarrollar Af4. Usa el orden de la Caro antes de que se cierre la puerta.'),
+        moves: uci(EXCHANGE_BISHOP_CHOICE, 'Bf5'),
+        why: l(
+          '…Bf5! is the whole point of the Caro: the bishop becomes active before …e6. Wait one move and the door can shut for the rest of the opening.',
+          '¡…Af5! es la clave de la Caro: el alfil se activa antes de …e6. Espera una jugada y la puerta puede cerrarse durante toda la apertura.',
+        ),
+        arrows: arrows('key', 'c8f5'),
+        marks: marks('key', 'f5'),
+      },
     ],
   },
   {
     id: 'caro-kann-2',
     category: 'systems',
     system: 'caro-kann',
-    level: 2,
+    level: 3,
     side: 'b',
     title: l('Caro-Kann middlegame plans', 'Planes de la Caro-Kann'),
     intro: l(
@@ -244,13 +382,26 @@ export const CARO_KANN: Lesson[] = [
         arrows: arrows('route', 'g6h7'),
         marks: marks('key', 'h6 h7'),
       },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_PANOV_LINE, notes: CARO_PANOV_NOTES, text: l('Rebuild the Panov path from move one until White recaptures on c4.', 'Reconstruye la ruta del Panov desde la primera jugada hasta que las blancas recapturan en c4.') },
+      {
+        kind: 'puzzle',
+        fen: PANOV_CAPTURED,
+        text: l('White has just spent a tempo recovering the pawn. Develop toward the isolani immediately.', 'Las blancas acaban de gastar un tiempo recuperando el peón. Desarrolla hacia el peón aislado de inmediato.'),
+        moves: uci(PANOV_CAPTURED, 'Nc6'),
+        why: l(
+          '…Nc6! attacks d4 before White can consolidate. In the Panov, every developing move should ask the isolated pawn a question.',
+          '¡…Cc6! ataca d4 antes de que las blancas consoliden. En el Panov, cada jugada de desarrollo debe hacerle una pregunta al peón aislado.',
+        ),
+        arrows: arrows('key', 'b8c6 c6d4'),
+        marks: marks('weak', 'd4'),
+      },
     ],
   },
   {
     id: 'caro-kann-3',
     category: 'systems',
     system: 'caro-kann',
-    level: 3,
+    level: 4,
     side: 'b',
     title: l('Caro-Kann traps and tactics', 'Trampas y táctica Caro-Kann'),
     intro: l(
@@ -349,6 +500,19 @@ export const CARO_KANN: Lesson[] = [
         ),
         arrows: arrows('threat', 'h4e1'),
         marks: marks('weak', 'e1'),
+      },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: CARO_FANTASY_LINE, notes: CARO_FANTASY_NOTES, text: l('Rehearse the Fantasy punishment from the first move until the rook falls.', 'Ensaya el castigo a la Fantasía desde la primera jugada hasta que cae la torre.') },
+      {
+        kind: 'puzzle',
+        fen: PRETRAP,
+        text: l('White’s queen is protecting the dangerous knight. Choose the knight move that survives and fights back.', 'La dama blanca protege al caballo peligroso. Elige la jugada de caballo que sobrevive y contraataca.'),
+        moves: uci(PRETRAP, 'Ndf6'),
+        why: l(
+          '…Ndf6! challenges e4 without walking into Nd6 mate. The natural-looking …Ngf6 loses because your own pieces become the walls of the mating net.',
+          '¡…Cdf6! desafía e4 sin caer en el mate de Cd6. La natural …Cgf6 pierde porque tus propias piezas se convierten en las paredes de la red de mate.',
+        ),
+        arrows: [...arrows('key', 'd7f6'), ...arrows('threat', 'e4d6')],
+        marks: marks('weak', 'd6 f7'),
       },
     ],
   },

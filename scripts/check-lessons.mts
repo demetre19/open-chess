@@ -177,10 +177,9 @@ if (engineOn) {
         const c = new Chess(st.fen)
         for (const [j, mv] of st.moves.entries()) {
           if (j % 2 === 0) {
-            const best = await cp(c.fen())
-            const mine = mv === best.best ? best : await cp(c.fen(), mv)
-            const lastAlt = j === st.moves.length - 1 && st.also?.includes(best.best)
-            if (best.v - mine.v > MARGIN && !lastAlt) bad(`${tag}: ${mv} is ${best.v - mine.v}cp worse than engine ${best.best}`)
+            const g = await gapOf(c.fen(), mv, MARGIN)
+            const lastAlt = j === st.moves.length - 1 && st.also?.includes(g.best)
+            if (g.gap > MARGIN && !lastAlt) bad(`${tag}: ${mv} is ${g.gap}cp worse than engine ${g.best}`)
           }
           c.move({ from: mv.slice(0, 2), to: mv.slice(2, 4), promotion: mv[4] })
         }

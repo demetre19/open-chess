@@ -21,6 +21,84 @@ const EXCHANGE_QB3 = after('d4 d5 c4 c6 cxd5 cxd5 Nc3 Nf6 Bf4 Nc6 e3 Bf5 Qb3')
 const NB1_POSITION = after('d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 e3 b5 a4 b4 Nb1')
 const GREEDY_BXC4 = after('d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 e3 b5 a4 b4 Nb1 Ba6 Bxc4')
 const CENTRAL_COMBO = after('d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4 Bf5 Ne5 e6 f3 Bb4 e4')
+const INITIAL = after('')
+
+const SLAV_MAIN_LINE = 'd4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4 Bf5 e3 e6 Bxc4 Bb4 O-O O-O'
+const SLAV_MAIN_NOTES = {
+  1: l('Take the centre first; every Slav decision starts here.', 'Ocupa primero el centro; toda decisión eslava empieza aquí.'),
+  3: l('Guard d5 without blocking your light bishop.', 'Defiende d5 sin bloquear tu alfil claro.'),
+  5: l('Develop the knight and keep the central tension flexible.', 'Desarrolla el caballo y mantén flexible la tensión central.'),
+  7: l('Release the tension when it costs White time to recover the pawn.', 'Libera la tensión cuando recuperar el peón cuesta tiempo a las blancas.'),
+  9: l('The bishop escapes before …e6 closes the door.', 'El alfil escapa antes de que …e6 cierre la puerta.'),
+  11: l('Now build the wall; the bishop is already active outside.', 'Ahora construye el muro; el alfil ya está activo fuera.'),
+  13: l('Pin the knight and finish development with pressure, not greed.', 'Clava al caballo y termina el desarrollo con presión, no con avaricia.'),
+  15: l('Castle: your king is safe and the queenside majority becomes a later plan.', 'Enroca: tu rey está seguro y la mayoría de dama será un plan posterior.'),
+}
+const SLAV_QUIET_LINE = 'd4 d5 c4 c6 Nf3 Nf6 e3 Bf5 Nc3 e6 Be2 Bd6 O-O O-O'
+const SLAV_QUIET_NOTES = {
+  1: l('Take the centre first; every Slav decision starts here.', 'Ocupa primero el centro; toda decisión eslava empieza aquí.'),
+  3: l('Guard d5 without blocking your light bishop.', 'Defiende d5 sin bloquear tu alfil claro.'),
+  5: l('Develop the knight and keep the central tension flexible.', 'Desarrolla el caballo y mantén flexible la tensión central.'),
+  7: l('Use White’s quiet move to bring the bishop outside first.', 'Usa la jugada tranquila blanca para sacar primero el alfil.'),
+  9: l('Now close the wall; the bishop is already outside.', 'Ahora cierra el muro; el alfil ya está fuera.'),
+  11: l('Develop the bishop actively, facing the centre instead of hiding on e7.', 'Desarrolla el alfil con actividad, mirando al centro en vez de esconderlo en e7.'),
+  13: l('Castle, then choose …Nbd7 and a central break.', 'Enroca y luego elige …Cbd7 y una ruptura central.'),
+}
+const SLAV_EXCHANGE_LINE = 'd4 d5 c4 c6 cxd5 cxd5 Nc3 Nf6 Bf4 Nc6 e3 Bf5 Nf3 e6'
+const SLAV_EXCHANGE_NOTES = {
+  1: l('Take the centre first; every Slav decision starts here.', 'Ocupa primero el centro; toda decisión eslava empieza aquí.'),
+  3: l('Guard d5 without blocking your light bishop.', 'Defiende d5 sin bloquear tu alfil claro.'),
+  5: l('Recapture with the pawn and keep a central foothold.', 'Recaptura con el peón y conserva una base central.'),
+  7: l('Develop toward the centre; symmetry does not mean passivity.', 'Desarrolla hacia el centro; la simetría no significa pasividad.'),
+  9: l('Add pressure to d4 while completing your queenside development.', 'Añade presión a d4 mientras completas el desarrollo de dama.'),
+  11: l('The bishop still escapes before …e6.', 'El alfil sigue escapando antes de …e6.'),
+  13: l('Only now close the wall and prepare …Bd6 or …Qb6.', 'Solo ahora cierra el muro y prepara …Ad6 o …Db6.'),
+}
+const SLAV_QC2_LINE = 'd4 d5 c4 c6 Nf3 Nf6 Qc2 dxc4 Qxc4 Bf5 e3 e6 Nc3 Be7 Be2 O-O'
+const SLAV_QC2_NOTES = {
+  1: l('Take the centre first; every Slav decision starts here.', 'Ocupa primero el centro; toda decisión eslava empieza aquí.'),
+  3: l('Guard d5 without blocking your light bishop.', 'Defiende d5 sin bloquear tu alfil claro.'),
+  5: l('Develop the knight and keep the central tension flexible.', 'Desarrolla el caballo y mantén flexible la tensión central.'),
+  7: l('Against Qc2, take when the queen must spend time recapturing.', 'Contra Dc2, toma cuando la dama debe gastar tiempo recapturando.'),
+  9: l('Develop the bishop actively while the queen is offside.', 'Desarrolla el alfil con actividad mientras la dama está desplazada.'),
+  11: l('Build the wall only after the bishop is out.', 'Construye el muro solo después de sacar el alfil.'),
+  13: l('Choose safety: the queen on c4 makes …Bb4 less useful.', 'Elige seguridad: la dama en c4 hace menos útil …Ab4.'),
+  15: l('Castle and use the open c-file for counterplay later.', 'Enroca y usa después la columna c para contrajuego.'),
+}
+const SLAV_NF3_LINE = 'd4 d5 Nf3 Nf6 e3 Bf5 c4 c6 Nc3 e6 Be2 Bd6 O-O O-O'
+const SLAV_NF3_NOTES = {
+  1: l('Take the centre first; every Slav decision starts here.', 'Ocupa primero el centro; toda decisión eslava empieza aquí.'),
+  3: l('Develop the knight when White postpones c4.', 'Desarrolla el caballo cuando las blancas posponen c4.'),
+  5: l('Quiet e3 again gives you time to free the bishop.', 'La tranquila e3 otra vez te da tiempo para liberar el alfil.'),
+  7: l('When c4 finally comes, answer with the Slav bodyguard.', 'Cuando por fin llega c4, responde con el guardaespaldas eslavo.'),
+  9: l('Now close the wall with the bishop already active.', 'Ahora cierra el muro con el alfil ya activo.'),
+  11: l('Develop the bishop actively toward the centre.', 'Desarrolla el alfil activamente hacia el centro.'),
+  13: l('Castle and only then look for …Nbd7 and central breaks.', 'Enroca y solo después busca …Cbd7 y rupturas centrales.'),
+}
+const SLAV_QB3_WALK = 'd4 d5 c4 c6 Nf3 Nf6 e3 Bf5 Qb3'
+const SLAV_QB3_NOTES = {
+  1: l('Take the centre first; every Slav decision starts here.', 'Ocupa primero el centro; toda decisión eslava empieza aquí.'),
+  3: l('Guard d5 without blocking your light bishop.', 'Defiende d5 sin bloquear tu alfil claro.'),
+  5: l('Develop the knight and keep the central tension flexible.', 'Desarrolla el caballo y mantén flexible la tensión central.'),
+  7: l('Use White’s quiet move to bring the bishop outside first.', 'Usa la jugada tranquila blanca para sacar primero el alfil.'),
+}
+const SLAV_GELLER_WALK = 'd4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 e4'
+const SLAV_GELLER_NOTES = {
+  1: l('Take the centre first; every Slav decision starts here.', 'Ocupa primero el centro; toda decisión eslava empieza aquí.'),
+  3: l('Guard d5 without blocking your light bishop.', 'Defiende d5 sin bloquear tu alfil claro.'),
+  5: l('Develop the knight and keep the central tension flexible.', 'Desarrolla el caballo y mantén flexible la tensión central.'),
+  7: l('Release the tension when it costs White time to recover the pawn.', 'Libera la tensión cuando recuperar el peón cuesta tiempo a las blancas.'),
+}
+const SLAV_EXCHANGE_QB3_WALK = 'd4 d5 c4 c6 cxd5 cxd5 Nc3 Nf6 Bf4 Nc6 e3 Bf5 Qb3'
+const SLAV_EXCHANGE_QB3_NOTES = {
+  1: l('Take the centre first; every Slav decision starts here.', 'Ocupa primero el centro; toda decisión eslava empieza aquí.'),
+  3: l('Guard d5 without blocking your light bishop.', 'Defiende d5 sin bloquear tu alfil claro.'),
+  5: l('Recapture with the pawn and keep a central foothold.', 'Recaptura con el peón y conserva una base central.'),
+  7: l('Develop toward the centre; symmetry does not mean passivity.', 'Desarrolla hacia el centro; la simetría no significa pasividad.'),
+  9: l('Add pressure to d4 while completing your queenside development.', 'Añade presión a d4 mientras completas el desarrollo de dama.'),
+  11: l('The bishop still escapes before …e6.', 'El alfil sigue escapando antes de …e6.'),
+}
+
 
 export const SLAV_INFO: SystemInfo = {
   id: 'slav',
@@ -35,10 +113,66 @@ export const SLAV_INFO: SystemInfo = {
 
 export const SLAV: Lesson[] = [
   {
-    id: 'slav-1',
+    id: 'slav-setup',
     category: 'systems',
     system: 'slav',
     level: 1,
+    side: 'b',
+    title: l('Build the Slav from move one', 'Construye la Eslava desde la primera jugada'),
+    intro: l(
+      'You will build the Slav with your own hands: guided first, then from memory, then against the five White setups you actually meet.',
+      'Construirás la Eslava con tus propias manos: primero guiado, luego de memoria y después contra las cinco estructuras blancas que realmente verás.',
+    ),
+    steps: [
+      {
+        kind: 'concept',
+        fen: after(SLAV_MAIN_LINE),
+        text: l(
+          'This is the Slav setup: d5 protected by c6, the light bishop outside, the c4 capture timed, pieces developed and the king safe. Now build it yourself.',
+          'Esta es la estructura Eslava: d5 protegido por c6, alfil claro fuera, captura en c4 en el momento justo, piezas desarrolladas y rey seguro. Ahora constrúyela tú.',
+        ),
+        arrows: [...arrows('route', 'c8f5'), ...arrows('key', 'd5c4')],
+        marks: marks('key', 'c6 d5 f5 c4'),
+      },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: SLAV_MAIN_LINE, notes: SLAV_MAIN_NOTES, text: l('Against the main Nc3 line, follow the arrows and build the Open Slav.', 'Contra la línea principal de Cc3, sigue las flechas y construye la Eslava Abierta.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_MAIN_LINE, notes: SLAV_MAIN_NOTES, text: l('Now rebuild the main Open Slav from memory.', 'Ahora reconstruye la Eslava Abierta principal de memoria.') },
+      {
+        kind: 'quiz',
+        fen: SLAV_QUIET,
+        text: l('Why does …Bf5 come before …e6 in the Slav?', '¿Por qué …Af5 viene antes que …e6 en la Eslava?'),
+        options: [
+          l('Because …e6 would trap the bishop behind its own pawns', 'Porque …e6 atraparía al alfil detrás de sus propios peones'),
+          l('Because …Bf5 captures the c4 pawn for free', 'Porque …Af5 captura gratis el peón de c4'),
+          l('Because Black is not allowed to play …e6 later', 'Porque las negras no pueden jugar …e6 después'),
+        ],
+        answer: 0,
+        why: l(
+          'This move order is the Slav’s reward. Develop the bishop actively first, then play …e6; reverse it and your best minor piece becomes a spectator.',
+          'Este orden es el premio de la Eslava. Desarrolla primero el alfil activo y luego juega …e6; inviértelo y tu mejor pieza menor se vuelve espectadora.',
+        ),
+        arrows: [...arrows('route', 'c8f5'), ...arrows('threat', 'e7e6')],
+      },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: SLAV_QUIET_LINE, notes: SLAV_QUIET_NOTES, text: l('White chooses quiet e3. Follow the arrows: bishop outside, wall, active development.', 'Las blancas eligen la tranquila e3. Sigue las flechas: alfil fuera, muro y desarrollo activo.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_QUIET_LINE, notes: SLAV_QUIET_NOTES, text: l('The quiet e3 setup from memory.', 'La estructura contra la tranquila e3, de memoria.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_EXCHANGE_LINE, notes: SLAV_EXCHANGE_NOTES, text: l('White exchanges early. From memory: symmetry, but never passive.', 'Las blancas cambian pronto. De memoria: simetría, pero nunca pasividad.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_QC2_LINE, notes: SLAV_QC2_NOTES, text: l('White tries Qc2. From memory: make the queen spend time, then develop actively.', 'Las blancas prueban Dc2. De memoria: haz que la dama gaste tiempo y desarrolla activo.') },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_NF3_LINE, notes: SLAV_NF3_NOTES, text: l('White postpones c4. From memory: free the bishop, then answer c4 with …c6.', 'Las blancas posponen c4. De memoria: libera el alfil y responde a c4 con …c6.') },
+      {
+        kind: 'concept',
+        fen: after(SLAV_MAIN_LINE),
+        text: l(
+          'You have built the Slav five ways. The constants are …d5, the c6 bodyguard and the bishop outside before …e6; the skill is choosing when …dxc4 is a timing weapon rather than greed.',
+          'Construiste la Eslava de cinco maneras. Las constantes son …d5, el guardaespaldas c6 y el alfil fuera antes de …e6; la habilidad es elegir cuándo …dxc4 es arma de tiempo y no avaricia.',
+        ),
+        marks: marks('key', 'c6 d5 f5'),
+      },
+    ],
+  },
+  {
+    id: 'slav-1',
+    category: 'systems',
+    system: 'slav',
+    level: 2,
     side: 'b',
     title: l('Slav: hold the centre', 'Eslava: sostén el centro'),
     intro: l(
@@ -142,13 +276,26 @@ export const SLAV: Lesson[] = [
         arrows: [...arrows('route', 'c8f5'), ...arrows('threat', 'd8b6')],
         marks: marks('weak', 'b2 b7'),
       },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_QB3_WALK, notes: SLAV_QB3_NOTES, text: l('Rebuild the quiet Slav until White’s queen steps to b3.', 'Reconstruye la Eslava tranquila hasta que la dama blanca llegue a b3.') },
+      {
+        kind: 'puzzle',
+        fen: SLAV_QB3,
+        text: l('White’s queen attacks b7 and central tension remains. Play the active defence by hand.', 'La dama blanca ataca b7 y la tensión central sigue. Juega la defensa activa con tu mano.'),
+        moves: uci(SLAV_QB3, 'Qb6'),
+        why: l(
+          '…Qb6! defends b7, challenges White’s queen and keeps d5 firm. The Slav answers pressure with counterpressure, not passivity.',
+          '¡…Db6! defiende b7, desafía a la dama blanca y mantiene firme d5. La Eslava responde a la presión con contrapresión, no con pasividad.',
+        ),
+        arrows: arrows('key', 'd8b6'),
+        marks: marks('key', 'b6'),
+      },
     ],
   },
   {
     id: 'slav-2',
     category: 'systems',
     system: 'slav',
-    level: 2,
+    level: 3,
     side: 'b',
     title: l('Slav pawn-break plans', 'Planes de ruptura Eslava'),
     intro: l(
@@ -243,13 +390,26 @@ export const SLAV: Lesson[] = [
         arrows: [...arrows('key', 'b5b4'), ...arrows('route', 'c3b1')],
         marks: marks('key', 'b4 c4'),
       },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_GELLER_WALK, notes: SLAV_GELLER_NOTES, text: l('Rebuild the Open Slav until White’s Geller centre appears.', 'Reconstruye la Eslava Abierta hasta que aparezca el centro Geller blanco.') },
+      {
+        kind: 'puzzle',
+        fen: GELLER,
+        text: l('White has just built the dream centre. Answer with the pawn shield you rehearsed.', 'Las blancas acaban de construir el centro soñado. Responde con el escudo de peones que ensayaste.'),
+        moves: uci(GELLER, 'b5'),
+        why: l(
+          '…b5! protects c4 and asks White to prove the centre. You are not grabbing material; you are buying time and queenside space.',
+          '¡…b5! protege c4 y exige a las blancas demostrar su centro. No estás acumulando material; compras tiempo y espacio en el ala de dama.',
+        ),
+        arrows: [...arrows('key', 'b7b5'), ...arrows('route', 'f6d5')],
+        marks: marks('key', 'b5 c4'),
+      },
     ],
   },
   {
     id: 'slav-3',
     category: 'systems',
     system: 'slav',
-    level: 3,
+    level: 4,
     side: 'b',
     title: l('Slav traps and tactics', 'Trampas y táctica Eslava'),
     intro: l(
@@ -341,6 +501,19 @@ export const SLAV: Lesson[] = [
         ),
         arrows: arrows('threat', 'b3b7 c4d5'),
         marks: marks('weak', 'b2 c3 c4'),
+      },
+      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: SLAV_EXCHANGE_QB3_WALK, notes: SLAV_EXCHANGE_QB3_NOTES, text: l('Rebuild the Exchange Slav until Qb3 appears, then remember the counterpunch.', 'Reconstruye la Eslava de Cambio hasta que aparezca Db3 y recuerda el contragolpe.') },
+      {
+        kind: 'puzzle',
+        fen: EXCHANGE_QB3,
+        text: l('The queen has just stepped onto b3 again. Practice the knight jump until it is automatic.', 'La dama acaba de pisar b3 otra vez. Practica el salto de caballo hasta que sea automático.'),
+        moves: uci(EXCHANGE_QB3, 'Na5'),
+        why: l(
+          '…Na5! is the active answer: hit the queen before b7 becomes a real problem. Counterpunching early is how the Slav punishes queen raids.',
+          '¡…Ca5! es la respuesta activa: golpea a la dama antes de que b7 sea un problema real. Contragolpear pronto es como la Eslava castiga las salidas de dama.',
+        ),
+        arrows: arrows('key', 'c6a5'),
+        marks: marks('key', 'a5 c4'),
       },
     ],
   },
