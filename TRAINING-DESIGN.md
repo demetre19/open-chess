@@ -96,7 +96,41 @@ machinery exists and the i18n test enforces coverage), `suggestLines`, opening e
 The gap: surfacing per-move explanations inside the drill UI at the moment the move is played or
 missed, and filling the content for the lines the user actually trains.
 
-## Non-negotiables when touching training surfaces
+## The audit (2026-12-07) and the build order — Lotus × Dr. Wolf for ADHD brains
+
+The target product in the user's words: "lotus and dr wolf's love child for ADHD people with full
+GAMIFICATION." Dr. Wolf's key mechanic they named: "makes a note of where you make mistakes and
+positions for me to train."
+
+### What already exists (verified in code)
+
+- openings drill: WhyLine (authored pack note wins, generic principle fallback), OpponentLine,
+  Lotus progress bar, XP pops, combos, in-session repetition of misses
+- endgames: generated positions, SM-2, strength ramp, undo/redo, redo-this-position, failureWhy
+- lessons: interactive teaching steps, undo/redo, stars, worst-move post-mortem, drill handoff
+- review: per-move classification + explainMove explanations of game blunders
+- drillAttempts table already logs every training answer (epd, correct, kind) — raw mistake data
+
+### The gaps, in build order
+
+1. **THE MISTAKE BOOK** (Dr. Wolf core — nothing surfaces it): mistakes anywhere must become
+   trainable positions. Sources: opening drill misses (correct move known free), game blunders
+   from review (best move known), puzzle failures. One SM-2 mistake-card deck, one trainer surface
+   that re-serves the position as a mini-puzzle until clean, full gamification. Cross-session,
+   cross-source — the single keystone that turns grading into teaching.
+2. **Opening logic depth** ("most of all during openings I need the LOGIC, the FINAL goal, WHY
+   this way and not that way"): only 29 authored notes across 4 packs. Expand notes to every
+   instructive move of the lines the user trains (Italian white first — their repertoire), plan
+   banner with the line's strategic goal visible through the walk, opponent-deviation logic
+   (what their move threatens, why our reply punishes it).
+3. **Puzzles teach why**: after solving/failing, name the pattern (fork/pin/skewer — detectors
+   already exist in chess/tactics) in one line, so vocabulary attaches to live positions.
+4. **Remaining mate lessons** get the KQ-vs-K treatment (kr-vs-k, two-rooks, kbbk…) —
+   tablebase-verified interactive steps.
+5. **Play-vs-bot coaching** deepened toward Dr. Wolf live commentary (Coach machinery exists,
+   audit depth later).
+
+### Non-negotiables when touching training surfaces
 
 - Chess correctness: every taught move must be verified (tablebase ≤7 pieces, engine otherwise).
   Never teach a move that is merely "fine" when a strictly-best one exists; when several moves are
