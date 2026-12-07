@@ -377,6 +377,13 @@
     "analyze": "分析",
     "hint": "提示",
     "puzzleRating": "谜题 {{rating}}",
+    "why": {
+      "fork": "捉双！{{san}}同时攻击{{targets}}——只能救回其中一个。",
+      "pin": "牵制！{{san}}之后，{{pinned}}一旦移动就会暴露{{behind}}。",
+      "trapped": "困子！{{san}}之后，{{piece}}再也没有安全的格子。",
+      "backRank": "底线杀——国王被自己的兵闷死在底线。",
+      "mate": "这道题的关键是将杀。"
+    },
     "noData": "此版本的应用不包含谜题。",
     "streak": "连续答对",
     "best": "最佳",

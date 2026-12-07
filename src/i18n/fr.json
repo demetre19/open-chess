@@ -377,6 +377,13 @@
     "analyze": "Analyser",
     "hint": "Indice",
     "puzzleRating": "Problème {{rating}}",
+    "why": {
+      "fork": "Une fourchette ! {{san}} attaque {{targets}} en même temps — une seule peut être sauvée.",
+      "pin": "Un clouage ! Après {{san}}, {{pinned}} ne peut pas bouger sans exposer {{behind}}.",
+      "trapped": "Un piège ! Après {{san}}, {{piece}} n’a plus aucune case sûre.",
+      "backRank": "Mat du couloir — le roi est étouffé par ses propres pions.",
+      "mate": "Le but était l’échec et mat."
+    },
     "noData": "Les puzzles ne sont pas inclus dans cette version de l'application.",
     "streak": "D’affilée",
     "best": "Record",

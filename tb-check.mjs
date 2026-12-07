@@ -1,5 +1,4 @@
 // verify candidate lesson positions: is the teaching move TB-optimal, and what alternatives count?
-import { Chess } from 'chess.js'
 
 async function tb(fen) {
   const res = await fetch(`https://tablebase.lichess.ovh/standard?fen=${encodeURIComponent(fen)}`)

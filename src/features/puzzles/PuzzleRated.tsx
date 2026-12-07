@@ -9,6 +9,7 @@ import { usePuzzle } from './usePuzzle'
 import { loadThemeProgress } from './curriculum'
 import { PuzzleStatus } from './TrainerStatus'
 import { AnalyzeButton, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
+import { PuzzleWhyCard } from './PuzzleWhyCard'
 
 export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
   const { t } = useTranslation()
@@ -149,6 +150,8 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
           <div className="flex min-h-[132px] items-center gap-3 p-4">
             <PuzzleStatus status={pz.status} color={pz.solverColor} />
           </div>
+
+          {puzzle && done && <PuzzleWhyCard puzzle={puzzle} />}
 
           {puzzle && done && (
             <p className="tabular px-4 pb-3 text-sm text-fg-3">
