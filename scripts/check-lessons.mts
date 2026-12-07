@@ -145,7 +145,7 @@ if (engineOn) {
   const send = (s: string) => sf.stdin.write(s + '\n')
   send('uci')
   send('setoption name Threads value 4')
-  const cp = (fen: string, only?: string) =>
+  const cp = (fen: string, only?: string, depth = DEPTH) =>
     new Promise<{ best: string; v: number }>((res) => {
       let v = 0
       waiters.push((line) => {
@@ -158,8 +158,18 @@ if (engineOn) {
         return false
       })
       send(`position fen ${fen}`)
-      send(`go depth ${DEPTH}${only ? ` searchmoves ${only}` : ''}`)
+      send(`go depth ${depth}${only ? ` searchmoves ${only}` : ''}`)
     })
+  /** the gap between the engine's best and `uci`; a gap over `limit` is re-measured deeper before it
+      counts — shallow searches swing by tens of centipawns right at the threshold */
+  const gapOf = async (fen: string, uci: string, limit: number) => {
+    const best = await cp(fen)
+    const mine = uci === best.best ? best : await cp(fen, uci)
+    if (best.v - mine.v <= limit) return { gap: best.v - mine.v, best: best.best }
+    const deepBest = await cp(fen, undefined, DEPTH + 4)
+    const deepMine = uci === deepBest.best ? deepBest : await cp(fen, uci, DEPTH + 4)
+    return { gap: deepBest.v - deepMine.v, best: deepBest.best }
+  }
   for (const l of lessons) {
     for (const [i, st] of l.steps.entries()) {
       const tag = `${l.id} step ${i + 1}`
@@ -183,9 +193,8 @@ if (engineOn) {
           const m = c.move(san)
           if (m.color !== st.side) continue
           const u = m.from + m.to + (m.promotion ?? '')
-          const best = await cp(fen)
-          const mine = u === best.best ? best : await cp(fen, u)
-          if (best.v - mine.v > WALK_MARGIN) bad(`${tag}: walk move ${m.san} is ${best.v - mine.v}cp worse than engine ${best.best}`)
+          const g = await gapOf(fen, u, WALK_MARGIN)
+          if (g.gap > WALK_MARGIN) bad(`${tag}: walk move ${m.san} is ${g.gap}cp worse than engine ${g.best}`)
         }
       }
       if (st.kind === 'quiz') {

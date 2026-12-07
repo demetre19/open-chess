@@ -1,0 +1,281 @@
+{
+  "lessons": {
+    "hanging-pieces": {
+      "title": "Bij niebronione figury",
+      "intro": "Przed każdym ruchem szukaj niebronionych figur przeciwnika. Zdobycie ich za darmo to najprostsza droga do wygranej.",
+      "steps": [
+        "Czarny hetman stoi na tej samej linii co Twoja wieża i nic go nie broni. Zbij go.",
+        "Twój skoczek może dotrzeć do niebronionej wieży.",
+        "Najpierw przeskanuj całą szachownicę: jedna figura przeciwnika nie jest broniona. Zbij ją.",
+        "Najpierw przeskanuj całą szachownicę: jedna figura przeciwnika nie jest broniona. Zbij ją.",
+        "Najpierw przeskanuj całą szachownicę: jedna figura przeciwnika nie jest broniona. Zbij ją.",
+        "Najpierw przeskanuj całą szachownicę: jedna figura przeciwnika nie jest broniona. Zbij ją."
+      ],
+      "why": {
+        "2": "Wisząca figura: nic nie broni celu, więc zbicie go zdobywa materiał — czasem nawet z matem.",
+        "3": "Wisząca figura: nic nie broni celu, więc zbicie go zdobywa materiał — czasem nawet z matem.",
+        "4": "Wisząca figura: nic nie broni celu, więc zbicie go zdobywa materiał — czasem nawet z matem.",
+        "5": "Wisząca figura: nic nie broni celu, więc zbicie go zdobywa materiał — czasem nawet z matem."
+      }
+    },
+    "mate-in-one": {
+      "title": "Mat w jednym ruchu",
+      "intro": "Mat: król jest atakowany i nie może uciec, zasłonić się ani zbić atakującej figury.",
+      "steps": [
+        "Czarny król jest zamknięty przez własne piony. To mat na ostatniej linii.",
+        "Pola f7 broni tylko król. Hetman i goniec atakują je razem.",
+        "Masz mata w jednym ruchu. Sprawdź wszystkie szachy i zakończ partię.",
+        "Masz mata w jednym ruchu. Sprawdź wszystkie szachy i zakończ partię.",
+        "Masz mata w jednym ruchu. Sprawdź wszystkie szachy i zakończ partię.",
+        "Masz mata w jednym ruchu. Sprawdź wszystkie szachy i zakończ partię."
+      ],
+      "why": {
+        "2": "Mat w jednym ruchu: szach nie pozostawia ucieczki, zasłony ani zbicia.",
+        "3": "Mat w jednym ruchu: szach nie pozostawia ucieczki, zasłony ani zbicia.",
+        "4": "Mat w jednym ruchu: szach nie pozostawia ucieczki, zasłony ani zbicia.",
+        "5": "Mat w jednym ruchu: szach nie pozostawia ucieczki, zasłony ani zbicia."
+      }
+    },
+    "smothered-mate": {
+      "title": "Mat zduszony",
+      "intro": "Gdy król jest otoczony własnymi figurami, sam skoczek może dać mata.",
+      "steps": [
+        "Król nie ma wolnych pól. Znajdź skok skoczka.",
+        "Król przeciwnika jest zamknięty przez własne figury. Znajdź skok skoczka, który daje mata.",
+        "Król przeciwnika jest zamknięty przez własne figury. Znajdź skok skoczka, który daje mata.",
+        "Król przeciwnika jest zamknięty przez własne figury. Znajdź skok skoczka, który daje mata.",
+        "Król przeciwnika jest zamknięty przez własne figury. Znajdź skok skoczka, który daje mata.",
+        "Król przeciwnika jest zamknięty przez własne figury. Znajdź skok skoczka, który daje mata."
+      ],
+      "why": {
+        "1": "Mat zduszony: skoczek szachuje króla, któremu własne figury blokują wszystkie pola ucieczki.",
+        "2": "Mat zduszony: skoczek szachuje króla, któremu własne figury blokują wszystkie pola ucieczki.",
+        "3": "Mat zduszony: skoczek szachuje króla, któremu własne figury blokują wszystkie pola ucieczki.",
+        "4": "Mat zduszony: skoczek szachuje króla, któremu własne figury blokują wszystkie pola ucieczki.",
+        "5": "Mat zduszony: skoczek szachuje króla, któremu własne figury blokują wszystkie pola ucieczki."
+      }
+    },
+    "arabian-mate": {
+      "title": "Mat arabski",
+      "intro": "Wieża i skoczek współpracują: skoczek broni wieży i odbiera królowi drogę ucieczki w rogu.",
+      "steps": [
+        "Ustaw wieżę obok króla. Skoczek jej broni.",
+        "Wieża i skoczek współpracują. Znajdź ruch wieżą, który matuje króla w rogu.",
+        "Wieża i skoczek współpracują. Znajdź ruch wieżą, który matuje króla w rogu.",
+        "Wieża i skoczek współpracują. Znajdź ruch wieżą, który matuje króla w rogu.",
+        "Wieża i skoczek współpracują. Znajdź ruch wieżą, który matuje króla w rogu.",
+        "Wieża i skoczek współpracują. Znajdź ruch wieżą, który matuje króla w rogu."
+      ],
+      "why": {
+        "1": "Mat arabski: skoczek broni wieży i kontroluje pola ucieczki króla.",
+        "2": "Mat arabski: skoczek broni wieży i kontroluje pola ucieczki króla.",
+        "3": "Mat arabski: skoczek broni wieży i kontroluje pola ucieczki króla.",
+        "4": "Mat arabski: skoczek broni wieży i kontroluje pola ucieczki króla.",
+        "5": "Mat arabski: skoczek broni wieży i kontroluje pola ucieczki króla."
+      }
+    },
+    "forks": {
+      "title": "Widełki",
+      "intro": "Figura atakująca jednocześnie dwa cele pozwala przeciwnikowi uratować tylko jeden z nich. Skoczek jest mistrzem widełek.",
+      "steps": [
+        "Daj szacha, atakując jednocześnie wieżę.",
+        "Kolejny szach skoczkiem wygrywa hetmana.",
+        "Zagraj widełki skoczkiem: daj szacha, atakując jednocześnie drugą figurę, a potem ją zdobądź.",
+        "Zagraj widełki skoczkiem: daj szacha, atakując jednocześnie drugą figurę, a potem ją zdobądź.",
+        "Zagraj widełki skoczkiem: daj szacha, atakując jednocześnie drugą figurę, a potem ją zdobądź.",
+        "Zagraj widełki skoczkiem: daj szacha, atakując jednocześnie drugą figurę, a potem ją zdobądź."
+      ],
+      "why": {
+        "2": "Widełki: jeden ruch atakuje dwa cele; król musi odejść, więc druga figura ginie.",
+        "3": "Widełki: jeden ruch atakuje dwa cele; król musi odejść, więc druga figura ginie.",
+        "4": "Widełki: jeden ruch atakuje dwa cele; król musi odejść, więc druga figura ginie.",
+        "5": "Widełki: jeden ruch atakuje dwa cele; król musi odejść, więc druga figura ginie."
+      }
+    },
+    "pin": {
+      "title": "Związanie",
+      "intro": "Związana figura nie może opuścić linii bez odsłonięcia cenniejszej figury stojącej za nią. Jeśli za nią stoi król, opuszczenie linii jest niedozwolone.",
+      "steps": [
+        "Ustaw wieżę na linii króla: hetman jest związany, a Twój król broni wieży.",
+        "Zwiąż hetmana na przekątnej króla. Pion b3 broni Twojego gońca.",
+        "Skoczek jest związany i nie może się ruszyć. Zaatakuj go pionem, a potem zbij.",
+        "Użyj związania: atakuj wzdłuż linii, aby obrońca nie mógł się ruszyć, a potem zdobądź związaną figurę.",
+        "Użyj związania: atakuj wzdłuż linii, aby obrońca nie mógł się ruszyć, a potem zdobądź związaną figurę.",
+        "Użyj związania: atakuj wzdłuż linii, aby obrońca nie mógł się ruszyć, a potem zdobądź związaną figurę."
+      ],
+      "why": {
+        "3": "Związanie: figura nie może opuścić linii bez odsłonięcia króla albo cenniejszej figury.",
+        "4": "Związanie: figura nie może opuścić linii bez odsłonięcia króla albo cenniejszej figury.",
+        "5": "Związanie: figura nie może opuścić linii bez odsłonięcia króla albo cenniejszej figury."
+      }
+    },
+    "skewer": {
+      "title": "Atak przez odsłonięcie",
+      "intro": "Zaatakuj cenną figurę tak, aby po jej odejściu odsłonić inną figurę stojącą za nią na tej samej linii.",
+      "steps": [
+        "Daj szacha na linii króla, a stojący za nim hetman zostanie odsłonięty.",
+        "Daj szacha w ataku przez odsłonięcie: gdy król odejdzie, zbij figurę za nim.",
+        "Daj szacha w ataku przez odsłonięcie: gdy król odejdzie, zbij figurę za nim.",
+        "Daj szacha w ataku przez odsłonięcie: gdy król odejdzie, zbij figurę za nim.",
+        "Daj szacha w ataku przez odsłonięcie: gdy król odejdzie, zbij figurę za nim.",
+        "Daj szacha w ataku przez odsłonięcie: gdy król odejdzie, zbij figurę za nim."
+      ],
+      "why": {
+        "1": "Atak przez odsłonięcie: cenna figura z przodu musi odejść, odsłaniając figurę za nią na tej samej linii.",
+        "2": "Atak przez odsłonięcie: cenna figura z przodu musi odejść, odsłaniając figurę za nią na tej samej linii.",
+        "3": "Atak przez odsłonięcie: cenna figura z przodu musi odejść, odsłaniając figurę za nią na tej samej linii.",
+        "4": "Atak przez odsłonięcie: cenna figura z przodu musi odejść, odsłaniając figurę za nią na tej samej linii.",
+        "5": "Atak przez odsłonięcie: cenna figura z przodu musi odejść, odsłaniając figurę za nią na tej samej linii."
+      }
+    },
+    "discovered-attack": {
+      "title": "Atak z odsłony",
+      "intro": "Ruch jednej figury otwiera linię innej, stojącej za nią. Jeśli poruszona figura również atakuje, przeciwnik nie może odeprzeć obu gróźb.",
+      "steps": [
+        "Przesuń gońca, aby odsłonić szacha wieżą i zdobyć hetmana.",
+        "Rusz przednią figurę z maksymalnym efektem i odsłoń atak figury za nią.",
+        "Rusz przednią figurę z maksymalnym efektem i odsłoń atak figury za nią.",
+        "Rusz przednią figurę z maksymalnym efektem i odsłoń atak figury za nią.",
+        "Rusz przednią figurę z maksymalnym efektem i odsłoń atak figury za nią.",
+        "Rusz przednią figurę z maksymalnym efektem i odsłoń atak figury za nią."
+      ],
+      "why": {
+        "1": "Atak z odsłony: ruch przedniej figury otwiera linię, więc przeciwnik nie może odpowiedzieć na obie groźby.",
+        "2": "Atak z odsłony: ruch przedniej figury otwiera linię, więc przeciwnik nie może odpowiedzieć na obie groźby.",
+        "3": "Atak z odsłony: ruch przedniej figury otwiera linię, więc przeciwnik nie może odpowiedzieć na obie groźby.",
+        "4": "Atak z odsłony: ruch przedniej figury otwiera linię, więc przeciwnik nie może odpowiedzieć na obie groźby.",
+        "5": "Atak z odsłony: ruch przedniej figury otwiera linię, więc przeciwnik nie może odpowiedzieć na obie groźby."
+      }
+    },
+    "kq-vs-k": {
+      "title": "Król i hetman przeciw królowi",
+      "intro": "Metoda pudełka: hetman buduje mur, zmniejsza go bez szacha, twój król podchodzi dopiero gdy pudełko jest małe — i uważaj na pat w rogu. Najpierw uczysz się krok po kroku, potem wykonujesz to przeciw silnikowi.",
+      "steps": [
+        "Hetman to mur, nie maszyna do szachów. Nie szachuj — odetnij go! Znajdź ruch, który zamyka króla w pułapce — nigdy więcej nie przekroczy szóstej linii. (Szach Qe4+ lub Qd5+ wygląda aktywnie, ale król po prostu go bierze.)",
+        "Teraz zmniejsz pudełko — znowu bez szacha. Hetman sunie do centrum i zacieśnia ściany. Szach tutaj (Qd6+) jest wolniejszy: szach tylko popycha króla, mur go więzi.",
+        "Pudełko jest już małe i hetman nie może go dalej zmniejszać sam. Kolej twojego króla: idź w stronę walki, dwa kroki z rzędu. Hetman nie może dać mata sama — potrzebuje swojego króla.",
+        "Hetman tańczy w odległości skoku konia od wrogiego króla: wystarczająco blisko by ścisnąć, wystarczająco daleko by nie zostać zbitym ani zapatować. Zmniejsz pudełko jeszcze raz.",
+        "Uwaga! Król jest prawie w rogu. Qf5 wygląda naturalnie — ale nie zostawia mu pól i nie daje szacha: pat, remis. Zamiast tego podprowadź swojego króla. Hetman czeka z daleka, aż przyjdzie twój król.",
+        "Wrogi król jest na krawędzi, a twój król stoi naprzeciw. Dokończ.",
+        "Teraz sam: zamknij go, zmniejszaj, podprowadź króla i daj mata. Bez zbędnych szachów — każdy szach, który nie zmniejsza pudełka, to stracony czas.",
+        "Jeszcze jedna powtórka z innej strony: zbuduj pudełko, zmniejszaj je bez szachów, przyprowadź króla i zamatuj."
+      ]
+    },
+    "kr-vs-k": {
+      "title": "Król i wieża przeciw królowi",
+      "intro": "Wieża nie potrafi otoczyć króla murem po cichu jak hetman — ale nie musi: jej mur przychodzi z szachem. Odetnij go, ruszaj królem od pierwszego ruchu, przesuwaj wieżę wzdłuż muru, gdy jest atakowana, i zakończ opozycją. Najpierw krok po kroku, potem przeciw silnikowi.",
+      "steps": [
+        "Wieża jest zbyt słaba, by otoczyć króla murem po cichu — ale jej mur jest szachem. Odetnij go! Zamknij króla poniżej piątego rzędu: nigdy go nie przekroczy.",
+        "Sama wieża nigdy nie zmatuje — nie potrafi nawet zmniejszyć własnego muru. Twój król zaczyna marsz TERAZ, prosto do walki. Każdy krok króla to zyskany ruch.",
+        "On odszedł od muru — więc mur idzie za nim. Wieża schodzi rząd niżej i pudełko się zacieśnia: teraz jest zamknięty poniżej czwartego rzędu. (Nadchodzi po wieżę — świetnie, patrz co będzie dalej.)",
+        "Atakuje wieżę — ale uciekanie wzdłuż muru nic nie kosztuje. Przesuń ją na drugi koniec: ten sam mur, to samo odcięcie, a do tego trzy kolumny dystansu. Wieża nigdy nie walczy wręcz.",
+        "Twój król przeszedł przez całą szachownicę (ten marsz to nudna część — ale to on wygrywa). Teraz finał: jest przyciśnięty do krawędzi, a twój król staje z nim twarzą w twarz. Opuść wieżę o rząd niżej — pudełko staje się klatką.",
+        "Patrz — ruch finałowy nie jest nawet szachem. Wieża staje przed nim, a wszystkie ucieczki są już pokryte: zostaje tylko krawędź. Potem twój król staje twarzą w twarz — opozycja — a jego król musi cofnąć się do rogu. Dwa ruchy.",
+        "Jest w narożnej dziurze, a twój król pilnuje wszystkich wyjść. Zakończ.",
+        "Teraz samodzielnie: odetnij go szachem, rusz króla, przesuwaj wieżę wzdłuż muru i zakończ opozycją.",
+        "Jeszcze jedna powtórka z wieżą: odetnij króla, maszeruj własnym królem, odsuwaj wieżę, gdy jest atakowana, i zamatuj."
+      ]
+    },
+    "two-rooks": {
+      "title": "Mat schodkowy",
+      "intro": "Dwie wieże na zmianę szachują i odcinają króla, jakby wspinały się po schodach do brzegu szachownicy.",
+      "steps": [
+        "Daj mata dwiema wieżami.",
+        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec.",
+        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec.",
+        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec.",
+        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec.",
+        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec."
+      ],
+      "why": {
+        "1": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć.",
+        "2": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć.",
+        "3": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć.",
+        "4": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć.",
+        "5": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć."
+      }
+    },
+    "promote-pawn": {
+      "title": "Promocja piona",
+      "intro": "Gdy Twój król stoi na szóstej linii przed pionem, wygrana jest pewna. Zdobądź opozycję i eskortuj piona do pola promocji.",
+      "steps": [
+        "Promuj piona i wygraj partię.",
+        "Znajdź ruch, który kontynuuje wygrywający plan piona.",
+        "Znajdź ruch, który kontynuuje wygrywający plan piona.",
+        "Znajdź ruch, który kontynuuje wygrywający plan piona.",
+        "Znajdź ruch, który kontynuuje wygrywający plan piona.",
+        "Jeszcze jedna powtórka: użyj króla, aby otworzyć drogę, popchnij piona, promuj go i wygraj."
+      ],
+      "why": {
+        "1": "Technika promocji: najpierw Twój król kontroluje drogę, a potem pion idzie do przemiany.",
+        "2": "Technika promocji: najpierw Twój król kontroluje drogę, a potem pion idzie do przemiany.",
+        "3": "Technika promocji: najpierw Twój król kontroluje drogę, a potem pion idzie do przemiany.",
+        "4": "Technika promocji: najpierw Twój król kontroluje drogę, a potem pion idzie do przemiany."
+      }
+    },
+    "opposition": {
+      "title": "Opozycja",
+      "intro": "Gdy królowie stoją naprzeciw siebie, a między nimi jest jedno pole, opozycję ma strona, która nie musi wykonać ruchu. Drugi król musi ustąpić. Atakujący zmierza do kluczowych pól przed pionem, a broniący zastępuje mu drogę.",
+      "steps": [
+        "Kluczowe pola piona e4 to d6, e6 i f6. Gdy Twój król stanie na jednym z nich, partia będzie wygrana. Zajmij takie pole.",
+        "Stań naprzeciw czarnego króla, zostawiając między wami jedno pole. Teraz czarne będą musiały ustąpić Ci drogi.",
+        "Teraz bronisz się czarnymi. Zdobądź opozycję, aby biały król nie mógł się posunąć.",
+        "Broń się czarnymi: pozostań przed pionem i odzyskuj opozycję, gdy biały król się zbliży. Wytrzymaj 12 ruchów, nie przepuszczając go.",
+        "Znajdź ruch królem, który wygrywa walkę o opozycję.",
+        "Znajdź ruch królem, który wygrywa walkę o opozycję."
+      ],
+      "why": {
+        "4": "Opozycja: strona, która zmusza drugiego króla do ustąpienia, zdobywa kluczowe pola przed pionem.",
+        "5": "Opozycja: strona, która zmusza drugiego króla do ustąpienia, zdobywa kluczowe pola przed pionem."
+      }
+    },
+    "rule-of-the-square": {
+      "title": "Reguła kwadratu",
+      "intro": "Czy Twój król zdąży dogonić samotnego piona? Wyobraź sobie kwadrat, którego bok biegnie od piona do pola promocji. Jeśli król może wejść do kwadratu w swoim ruchu, dogoni piona; w przeciwnym razie pion promuje na hetmana.",
+      "steps": [
+        "Grasz czarnymi. Pion a4 potrzebuje czterech ruchów do promocji, więc jego kwadrat rozciąga się od a4 do e8. Wejdź do niego.",
+        "Czarny król jest poza kwadratem. Nie trać ani jednego tempa: posuń piona, a nic go nie dogoni.",
+        "Grając czarnymi, dogoń piona królem i go zbij.",
+        "Użyj reguły kwadratu: jeśli bronisz, wejdź do niego; jeśli król przeciwnika jest poza nim, popchnij piona.",
+        "Użyj reguły kwadratu: jeśli bronisz, wejdź do niego; jeśli król przeciwnika jest poza nim, popchnij piona.",
+        "Jeszcze jedna powtórka czarnymi: wejdź do kwadratu, dogoń piona i utrzymaj remis."
+      ],
+      "why": {
+        "3": "Reguła kwadratu: król dogoni piona tylko wtedy, gdy może wejść do kwadratu biegnącego od piona do promocji.",
+        "4": "Reguła kwadratu: król dogoni piona tylko wtedy, gdy może wejść do kwadratu biegnącego od piona do promocji."
+      }
+    },
+    "lucena": {
+      "title": "Pozycja Luceny",
+      "intro": "Wieża i pion przeciwko wieży, pion na siódmej linii, a król przed nim: wygrywasz, budując most. Szachem odsuń króla przeciwnika, ustaw wieżę na czwartej linii i wyprowadź króla. Gdy przeciwnik zacznie szachować wieżą, zasłoń się swoją wieżą.",
+      "steps": [
+        "Najpierw daj szacha wieżą, aby odsunąć czarnego króla o jeszcze jedną linię.",
+        "Przesuń wieżę na czwartą linię. To most, który ochroni Twojego króla przed szachami.",
+        "Wyprowadź króla sprzed piona. Gdy czarna wieża da szacha, idź dalej w stronę swojej wieży.",
+        "Teraz wykonaj cały plan przeciwko silnikowi i promuj piona.",
+        "Znajdź kolejny ruch planu budowy mostu w pozycji Luceny.",
+        "Znajdź kolejny ruch planu budowy mostu w pozycji Luceny."
+      ],
+      "why": {
+        "4": "Lucena: wieża wchodzi na czwartą linię, a potem zasłania szachy, dzięki czemu król może wyjść, a pion się promować.",
+        "5": "Lucena: wieża wchodzi na czwartą linię, a potem zasłania szachy, dzięki czemu król może wyjść, a pion się promować."
+      }
+    },
+    "philidor": {
+      "title": "Obrona Philidora",
+      "intro": "W końcówce wieża przeciwko wieży i pionowi obrona Philidora pozwala utrzymać remis. Dopóki pion nie dotarł do Twojej trzeciej linii, wieża pozostaje na niej i nie przepuszcza króla. Gdy pion ruszy dalej, król przeciwnika traci schronienie: wieża schodzi na tył i szachuje od tyłu.",
+      "steps": [
+        "Grasz czarnymi. Ustaw wieżę na swojej trzeciej linii (szóstej), aby biały król nie mógł przejść.",
+        "Pion się posunął. Przestaw wieżę na pierwszą linię: stamtąd będziesz szachować od tyłu, a biały król nie znajdzie schronienia.",
+        "Broń się czarnymi: znajdź ruch wieżą, który utrzymuje twierdzę Philidora.",
+        "Broń się czarnymi: znajdź ruch wieżą, który utrzymuje twierdzę Philidora.",
+        "Teraz obronisz całą pozycję Philidora przeciwko silnikowi: trzymaj linię, a potem przejdź do szachów od tyłu.",
+        "Utrzymaj też odbitą pozycję Philidora: ta sama twierdza w nowej orientacji."
+      ],
+      "why": {
+        "2": "Obrona Philidora: trzymaj trzecią linię, aż pion ruszy, potem zejdź za niego i szachuj od tyłu.",
+        "3": "Obrona Philidora: trzymaj trzecią linię, aż pion ruszy, potem zejdź za niego i szachuj od tyłu."
+      }
+    }
+  }
+}
