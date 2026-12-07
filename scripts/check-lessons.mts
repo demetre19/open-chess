@@ -43,6 +43,8 @@ for (const l of lessons) {
   for (const f of ['title', 'intro'] as const) if (!l[f]?.en || !l[f]?.es) bad(`${l.id} ${f} needs en+es`)
   if (l.category === 'systems') {
     if (!l.system || !l.level || !l.side) bad(`${l.id}: systems lessons need system, level, side`)
+    // a system file's lessons all belong to the system it is checked as (copy-paste guard)
+    if (systemIds.length && !systemIds.includes(l.system!)) bad(`${l.id}: system "${l.system}" is not ${systemIds.join('/')}`)
     levels.set(l.system!, [...(levels.get(l.system!) ?? []), l.level!])
   }
   if (l.steps.length < 3) bad(`${l.id}: only ${l.steps.length} steps`)

@@ -18,7 +18,7 @@ export const BEAT_STONEWALL_INFO: SystemInfo = {
 const BEAT_STONEWALL_SETUP: Lesson = {
     id: "beat-stonewall-setup",
     category: 'systems',
-    system: "beat-catalan",
+    system: "beat-stonewall",
     level: 1,
     side: 'b',
     title: l("Break the Stonewall from move one", "Rompe el muro de piedra desde el primer movimiento."),
@@ -39,7 +39,7 @@ const BEAT_STONEWALL_SETUP: Lesson = {
 const BEAT_STONEWALL_1: Lesson = {
     id: "beat-stonewall-1",
     category: 'systems',
-    system: "beat-catalan",
+    system: "beat-stonewall",
     level: 2,
     side: 'b',
     title: l("The e4 hole and the c-file", "El agujero e4 y la columna c"),
@@ -58,7 +58,7 @@ const BEAT_STONEWALL_1: Lesson = {
 const BEAT_STONEWALL_2: Lesson = {
     id: "beat-stonewall-2",
     category: 'systems',
-    system: "beat-catalan",
+    system: "beat-stonewall",
     level: 3,
     side: 'b',
     title: l("Stonewall traps: the Greek gift and the g4 storm", "Trampas de Stonewall: el regalo griego y la tormenta g4"),
