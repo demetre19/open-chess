@@ -2067,6 +2067,188 @@
           "Ignorować wiązanie, bo nigdy nie ma znaczenia"
         ]
       }
+    },
+    "endgame-minority-attack": {
+      "title": "Końcówka ataku mniejszości",
+      "intro": "Dwa piony mogą zranić trzy. W strukturze Carlsbadu atak mniejszości nie jest sztuczką ze środkowej gry: tworzy słabości, które wiele ruchów później nadal rozstrzygają końcówkę.",
+      "steps": [
+        "To jest szkielet Carlsbadu. Białe mają na skrzydle hetmańskim dwa piony przeciwko trzem czarnych, ale mniejsza grupa nadal może atakować: a4 i b4 przygotowują dźwignię b5 przeciwko c6.",
+        "Białe piony stoją na a4 i b4. Dlaczego pion a musiał dołączyć do ataku mniejszości?",
+        "Ruch białych. Rozpocznij atak mniejszości i kontynuuj go, jeśli czarne zbiją pion.",
+        "Dźwignia się skończyła, ale lekcja nie. Czarne nie mają już pion c6; pozostały zacofany pion b7 i unieruchomiony a7. Najpierw wygrywaj pozycję: zajmij kolumny i pola wejścia, zanim cokolwiek zabierzesz.",
+        "Ruch białych. Użyj otwartej kolumny, zanim czarne zorganizują obronę na nowo.",
+        "Co atak mniejszości naprawdę zyskał na tym etapie?"
+      ],
+      "why": {
+        "1": "Po b5 cxb5 kluczowe jest axb5. Białe wymieniają jeden mały pion, zostawiają czarnym zacofane piony i otwierają kolumny dla wież.",
+        "2": "b5 wymusza decyzję. Po cxb5 axb5 pion c6 zniknął, ale b7 jest zacofany, a a7 unieruchomiony: stałe cele w końcówce.",
+        "4": "Wa5 wiąże się z a7, przygotowuje podwojenie w kolumnie a i utrzymuje czarne w pasywności. Słabość nie ucieknie; aktywność sprawia, że nie da się jej obronić.",
+        "5": "To atak pozycyjny. Nie musi od razu zdobywać materiału; tworzy piony, których trzeba pilnować, oraz wieże aktywniejsze od obrońców."
+      },
+      "options": {
+        "1": [
+          "Może odbić na b5 i utrzymać dźwignię przy życiu",
+          "Atakuje pion a7 natychmiast",
+          "Powstrzymuje czarnego króla przed przejściem przez planszę"
+        ],
+        "5": [
+          "Stałe cele i lepsza aktywność wież",
+          "Natychmiastowy dodatkowy pion",
+          "Wymuszony atak matujący"
+        ]
+      }
+    },
+    "endgame-knight-vs-bad-bishop": {
+      "title": "Skoczek kontra zły goniec",
+      "intro": "Zły goniec nie jest zły przez etykietę. Jest zły, gdy jego własne unieruchomione piony blokują wszystkie przekątne, a skoczek włada polami, których one nie kontrolują.",
+      "steps": [
+        "Czarny goniec jasnopolowy jest uwięziony. c6, d5 i e6 stoją na jasnych polach, więc goniec może się przemieścić, ale nigdy naprawdę nie wejdzie do gry. Skoczkowi wystarczą ciemne pola.",
+        "Dlaczego skoczek jest lepszą figurą lekką w tej konkretnej końcówce?",
+        "Nie spiesz skoczka naprzód. Najpierw popraw króla, a potem zadaj pytanie unieruchomionemu łańcuchowi pionów.",
+        "Jak białe powinny kontynuować zaciskanie?",
+        "Gdy król i piony kontrolują jasne pola, skoczek przeskakuje przez ciemne dziury. Goniec nie może konkurować o żadne z nich.",
+        "Ruch białych. Wyślij skoczka w ciemne pola-dziury."
+      ],
+      "why": {
+        "1": "Porównanie jest konkretne, nie religią. Tutaj każdy czarny pion unieruchomiony na jasnym polu jest zamkniętymi drzwiami dla gońca i ciemnym zaproszeniem dla skoczka.",
+        "2": "Kf2 centralizuje króla, gdy nic nie może uciec. Potem c4 atakuje samą strukturę; gdy unieruchomione piony się ruszą, ciemne pola otworzą się szerzej.",
+        "3": "Struktura na skrzydle hetmańskim jest murem więzienia gońca, więc atakuj ją. Posuwanie pionów na skrzydle królewskim nie zmienia tego, co ważne, i daje czarnym czas na reorganizację obrony.",
+        "5": "Sd6 wdziera się do pozycji i atakuje f7. Czarny goniec żyje w przeciwnym kompleksie kolorystycznym, więc może tylko patrzeć, jak skoczek ląduje."
+      },
+      "options": {
+        "1": [
+          "Zamknięta plansza daje mu ciemne drogi, których goniec nie może kwestionować",
+          "Skoczki są zawsze silniejsze od gońców w końcówkach",
+          "Goniec w ogóle nie może się ruszyć"
+        ],
+        "3": [
+          "c4 — zakwestionować unieruchomiony łańcuch pionów",
+          "h4 — zdobyć trochę przestrzeni na skrzydle królewskim",
+          "g4 — rozpocząć bezpośredni szturm pionów"
+        ]
+      }
+    },
+    "endgame-good-bishop": {
+      "title": "Zmuś dobrego gońca do pracy",
+      "intro": "Goniec jest dobry, gdy ma przestrzeń, cele i wpływ na oba skrzydła. Kolor twoich pionów ma znaczenie, ale aktywność jest prawdziwym werdyktem.",
+      "steps": [
+        "Białe mają nawet pion mniej, a mimo to czarne są związane. Większość ich pionów stoi na kolorze własnego gońca, podczas gdy biały goniec naciska h5 wzdłuż długiej przekątnej.",
+        "Co czyni białego gońca tutaj dobrym?",
+        "Ruch białych. Popraw gońca, nie luzując żadnej defensywnej śruby.",
+        "Przeciwko skoczkowi supermocą gońca jest dystans. Jeden goniec atakuje b7 i h5 na przeciwnych skrzydłach, a wszystkie białe piony stoją na ciemnych polach i zostawiają otwartą jasną przekątną.",
+        "Ruch białych. Goniec już panuje nad oboma skrzydłami. Wykorzystaj to odwrócenie uwagi, by wejść królem.",
+        "Kiedy warto rozważyć wymianę swojego dobrego gońca?"
+      ],
+      "why": {
+        "1": "„Dobry” to opis pracy, nie kolor. Ten goniec atakuje h5, panuje nad długą przekątną i jednocześnie zajmuje wszystkie czarne figury.",
+        "2": "Ge2 utrzymuje presję na h5 i osłania również c4. Goniec nie traci wpływu, podczas gdy białe przygotowują oddanie ruchu czarnym.",
+        "4": "Kd4 i Kc5 korzystają z ciemnego korytarza, gdy skoczek traci ruch na szacha. Goniec nadal atakuje oba skrzydła, więc czarne nie mogą uwolnić skoczka bez porzucenia piona.",
+        "5": "Nawet dominująca figura jest środkiem, nie trofeum. Wymieniaj ją tylko wtedy, gdy transformacja daje królowi lub pionom coś konkretnego."
+      },
+      "options": {
+        "1": [
+          "Ma otwarte przekątne, realne cele i kontrolę obronną",
+          "Jasnopolowe gońce są zawsze dobre",
+          "Białe mają więcej pionów niż czarne"
+        ],
+        "5": [
+          "Tylko gdy wymiana zdobywa konkretne wejście, cel albo wolnego piona",
+          "Nigdy: dobry goniec musi zawsze zostać",
+          "Gdy tylko przeciwnik zaproponuje wymianę"
+        ]
+      }
+    },
+    "endgame-rook-activity": {
+      "title": "Aktywność wieży rozstrzyga",
+      "intro": "W końcówkach wieżowych materiał się liczy, ale aktywność często liczy się bardziej. Wejście na siódmą linię albo właściwe miejsce za wolnym pionem może być warte pion.",
+      "steps": [
+        "Otwarta kolumna to tylko droga. Potrzebujesz jeszcze pola wejścia. Tutaj kolumna e prowadzi prosto na e7, gdzie wieża atakuje bokiem i zamyka czarnego króla.",
+        "Ruch białych. Zamień otwartą kolumnę w prawdziwą aktywność wieży.",
+        "Co czyni siódmą linię tak potężną?",
+        "Wieże należą za wolnymi pionami. Biała wieża wspiera pion a, nie blokując go; czarna stoi przed nim, zredukowana do zwykłej przeszkody.",
+        "Twoja wieża zajmuje już idealne miejsce. Użyj atutu, którego pilnuje.",
+        "Dlaczego czarna wieża jest pasywna, mimo że blokuje pion?"
+      ],
+      "why": {
+        "1": "We7 atakuje nieruszone piony na siódmej linii i ogranicza czarnego króla. Wieża na siódmej często jest warta więcej niż pion, bo wszystko staje się luźne.",
+        "2": "Większość pionów zaczyna na tej linii. Gdy wieża tam dociera, atakuje kilka celów naraz, a król ma prawie żadne ruchy.",
+        "4": "Wieża nie musi się ruszać: już jest aktywna za wolnym pionem. Posunięcie a6 przykuwa czarną wieżę do a8 i przybliża promocję.",
+        "5": "Blokada też może być więzieniem. Wieża musi siedzieć i patrzeć; tymczasem biały król może swobodnie atakować drugie skrzydło."
+      },
+      "options": {
+        "2": [
+          "Wieża bije piony z boku, a król przeciwnika jest ograniczony",
+          "Wieża nigdy nie może być tam atakowana",
+          "Za każdym razem automatycznie zdobywa figurę"
+        ],
+        "5": [
+          "Niemal nie ma ruchów i nie może stworzyć kontrgry gdzie indziej",
+          "Wieża jest zawsze pasywna na ostatniej linii",
+          "Atakuje pion zbyt daleko"
+        ]
+      }
+    },
+    "endgame-two-weaknesses": {
+      "title": "Dwie słabości, bez pośpiechu",
+      "intro": "Jedną słabość zwykle da się obronić. Zwycięska metoda to unieruchomić ją, stworzyć lub odsłonić drugą słabość i poprawić każdą figurę przed spieniężeniem.",
+      "steps": [
+        "Wolny pion a5 jest pierwszą słabością w pozycji czarnych: nie słabym pionem, lecz stałym zadaniem dla ich króla. Sam nie wystarcza. Białe potrzebują drugiego frontu.",
+        "Czarny król pilnuje wolnego piona. Jak białe powinny zwiększyć presję?",
+        "Czarny król jest związany z pionem a. Teraz otwórz drugi front.",
+        "Kilka małych słabości może utworzyć sieć. Czarne muszą pilnować pionów i pól wejścia przy bardzo małej liczbie ruchów. Gdy każda odpowiedź pogarsza coś, pozycja jest zugzwangiem.",
+        "Ruch białych. Trianguluj królem i oddaj ruch czarnym.",
+        "Dlaczego silni gracze czasem „marnują” tempo w wygrywanej końcówce?"
+      ],
+      "why": {
+        "1": "Bez pośpiechu. a6 pozwala czarnym zablokować lub zbić w lepszych warunkach, a Kf4 najpierw atakuje drugą słabość. Wolny pion jest łańcuchem, nie losiem na loterię.",
+        "2": "Czarny król nie może być w dwóch miejscach. Gdy goni pion a5, biały król zjada skrzydło królewskie: druga słabość zapada się pierwsza.",
+        "4": "Król chodzi c3-d2-c2, aby wrócić na c3 przy ruchu czarnych. Nic jeszcze nie jest wygrane; obrońca po prostu kończy sobie akceptowalne ruchy.",
+        "5": "Zugzwang jest bronią. Jeśli każdy ruch obronny porzuca pion, pole wejścia albo blokadę, strata tempa może być najdokładniejszym sposobem wygrania."
+      },
+      "options": {
+        "1": [
+          "Kf4 — aktywować króla bez spieszenia wolnego piona",
+          "a6 — natychmiast popchnąć wolnego piona",
+          "g4 — od razu zaatakować skrzydło królewskie"
+        ],
+        "5": [
+          "Aby oddać ruch i zmusić obrońcę do zugzwangu",
+          "Ponieważ czekają na błąd przeciwnika",
+          "Ponieważ poprawianie pozycji już się nie liczy"
+        ]
+      }
+    },
+    "endgame-king-majority": {
+      "title": "Król i większości pionów",
+      "intro": "Król staje się figurą bojową, a większość pionów fabryką wolnych pionów. Najpierw aktywuj króla, potem użyj większości z konkretnym celem.",
+      "steps": [
+        "W środkowej grze król się ukrywa. W końcówce musi walczyć. Centralizacja daje mu dostęp do obu skrzydeł, pozwala atakować piony i wspierać te, które staną się wolne.",
+        "Ruch białych. Aktywuj króla, zanim dotkniesz pionów.",
+        "Dlaczego aktywność króla zwykle poprzedza posuwanie pionów?",
+        "Białe mają większość dwa na jednego na skrzydle hetmańskim. To nie ozdoba: wymiana jednego piona zostawia zewnętrznego wolnego piona, który odciąga wrogiego króla daleko.",
+        "Ruch białych. Zamień większość w zewnętrznego wolnego piona.",
+        "Dlaczego zewnętrzny wolny pion jest tak cenny?",
+        "Twoja większość trzy na dwa jest gotowa. Teraz stwórz wolnego piona."
+      ],
+      "why": {
+        "1": "Ke4 centralizuje i utrzymuje otwarte oba kierunki. Stąd król może atakować skrzydło hetmańskie albo skręcić ku skrzydłu królewskiemu, zależnie od odpowiedzi czarnych.",
+        "2": "Posunięcie piona jest zobowiązaniem. Najpierw postaw króla tam, gdzie może atakować, bronić i eskortować; wtedy posunięcie ma wsparcie i cel.",
+        "4": "b5 wymienia przedniego piona. Po axb5 pozostały biały pion b jest wolny i daleko od skrzydła królewskiego, więc czarny król musi daleko odejść, by go zatrzymać.",
+        "5": "Wolny pion często jest najpierw odwróceniem uwagi, a dopiero potem hetmanem. Gdy obrońca przechodzi przez planszę, by go zatrzymać, twój król atakuje wszystko pozostawione z tyłu.",
+        "6": "f5+ jest dźwignią. Jeśli czarne zbiją, białe odbiją i pojawi się wolny pion; jeśli odmówią, król zostanie odepchnięty, a większość potoczy się dalej."
+      },
+      "options": {
+        "2": [
+          "Król zwielokrotnia siłę pionów i wykorzystuje słabości, które tworzą",
+          "Król musi ukrywać się jeszcze głębiej w końcówce",
+          "Piony nigdy nie powinny ruszać się przed trzydziestym ruchem"
+        ],
+        "5": [
+          "Odciąga broniącego króla i otwiera drugie skrzydło",
+          "Zawsze promuje, zanim obrońca zdąży się ruszyć",
+          "Nigdy nie może być zablokowany"
+        ]
+      }
     }
   },
   "bots": {

@@ -15,7 +15,7 @@ const NB_AFTER_KING = '2b5/p4pkp/1pp1p1p1/3pP3/3P1P2/P1P5/1P1N1KPP/8 w - - 2 2'
 const NB_INVASION = '8/p2b1pkp/1pp1p1p1/3pP3/2NP1P2/P1PK4/1P4PP/8 w - - 0 1'
 
 const GOOD_BISHOP = '2k5/5b2/p7/P1p2p1p/P4P1P/2K2B2/8/8 w - - 0 1'
-const BISHOP_VS_KNIGHT = '6k1/8/1p4p1/p3Kp2/P3BP2/2P3P1/8/6n1 w - - 0 1'
+const BISHOP_VS_KNIGHT = '8/1pk1np2/p5p1/P6p/1P5P/2K2BP1/5P2/8 w - - 0 1'
 
 const ROOK_SEVENTH = 'r5k1/pp3ppp/8/8/P7/1P4P1/5PKP/4R3 w - - 0 1'
 const ROOK_SEVENTH_AFTER = 'r5k1/pp2Rppp/8/8/P7/1P4P1/5PKP/8 b - - 1 1'
@@ -45,7 +45,7 @@ export const ENDGAME_LESSONS: Lesson[] = [
         fen: MINORITY_START,
         text: l(
           'This is the Carlsbad skeleton. White has two queenside pawns against Black’s three, but the smaller group can still attack: a4 and b4 prepare the b5 lever against c6.',
-          'Este es el esqueleto de Carlsbad. Las blancas tienen dos peones de dama contra tres, pero el grupo menor aún puede atacar: a4 y b4 preparan la palanca b5 contra c6.',
+          'Este es el esqueleto de Carlsbad. Las blancas tienen dos peones en el flanco de dama contra tres, pero el grupo menor aún puede atacar: a4 y b4 preparan la palanca b5 contra c6.',
         ),
         arrows: [...arrows('route', 'a2a4 b2b4'), ...arrows('plan', 'b4b5')],
         marks: marks('key', 'c6 b7'),
@@ -90,7 +90,7 @@ export const ENDGAME_LESSONS: Lesson[] = [
         fen: MINORITY_AFTER,
         text: l(
           'The lever is over, but the lesson is not. Black has no c6 pawn anymore; the backward b7 and fixed a7 remain. Win the position first: occupy files and entry squares before grabbing anything.',
-          'La palanca terminó, pero la lección no. Las negras ya no tienen peón c6; quedan el retrasado b7 y el fijado a7. Primero gana la posición: ocupa columnas y casillas de entrada antes de capturar.',
+          'La palanca terminó, pero la lección no. Las negras ya no tienen peón c6; quedan el peón b7 retrasado y el a7 fijado. Primero gana la posición: ocupa columnas y casillas de entrada antes de capturar.',
         ),
         arrows: arrows('route', 'a1a5 f1c1'),
         marks: marks('weak', 'a7 b7'),
@@ -100,7 +100,7 @@ export const ENDGAME_LESSONS: Lesson[] = [
         fen: MINORITY_AFTER,
         text: l(
           'White to move. Use the open file before Black can reorganize the defence.',
-          'Juegan las blancas. Usa la columna abierta antes de que las negras reorganice la defensa.',
+          'Juegan las blancas. Usa la columna abierta antes de que las negras reorganicen la defensa.',
         ),
         moves: uci(MINORITY_AFTER, 'Ra5'),
         why: l(
@@ -197,8 +197,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         ],
         answer: 0,
         why: l(
-          'The queenside structure is the bishop’s prison wall, so attack it. Kingside pawn moves are slow decoration here: they give the bishop air without changing what matters.',
-          'La estructura de dama es la pared de la prisión del alfil, así que atácala. Los avances de rey son decoración lenta: dan aire al alfil sin cambiar lo importante.',
+          'The queenside structure is the bishop’s prison wall, so attack it. Kingside pawn moves do not change what matters and give Black time to reorganize the defence.',
+          'La estructura de dama es la pared de la prisión del alfil, así que atácala. Los avances de rey no cambian lo importante y dan tiempo a las negras para reorganizar la defensa.',
         ),
         arrows: arrows('plan', 'c3c4'),
         marks: marks('weak', 'd5'),
@@ -240,10 +240,10 @@ export const ENDGAME_LESSONS: Lesson[] = [
         kind: 'concept',
         fen: GOOD_BISHOP,
         text: l(
-          'White is even a pawn down, yet Black is tied hand and foot. Most black pawns sit on the bishop’s own colour, while White’s bishop presses h5 and guards the entry squares.',
-          'Las blancas incluso tienen un peón menos, pero las negras están atadas de pies y manos. La mayoría de sus peones ocupan el color de su alfil, mientras el alfil blanco presiona h5 y vigila las entradas.',
+          'White is even a pawn down, yet Black is tied hand and foot. Most black pawns sit on the bishop’s own colour, while White’s bishop presses h5 along the long diagonal.',
+          'Las blancas incluso tienen un peón menos, pero las negras están atadas de pies y manos. La mayoría de sus peones ocupan el color de su alfil, mientras el alfil blanco presiona h5 por la gran diagonal.',
         ),
-        arrows: arrows('plan', 'f3h5 e2c4'),
+        arrows: [...arrows('threat', 'f3h5'), ...arrows('route', 'f3e2 e2c4')],
         marks: [...marks('weak', 'h5 f5 a6'), ...marks('key', 'c4')],
       },
       {
@@ -257,8 +257,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         ],
         answer: 0,
         why: l(
-          'Good is a job description, not a colour. This bishop attacks weaknesses, covers c4 and keeps every black piece busy at the same time.',
-          'Bueno es una descripción de trabajo, no un color. Este alfil ataca debilidades, cubre c4 y mantiene ocupadas a todas las piezas negras a la vez.',
+          'Good is a job description, not a colour. This bishop attacks h5, owns the long diagonal and keeps every black piece busy at the same time.',
+          'Bueno es una descripción de trabajo, no un color. Este alfil ataca h5, domina la gran diagonal y mantiene ocupadas a todas las piezas negras a la vez.',
         ),
         arrows: arrows('plan', 'f3h5'),
         marks: marks('key', 'c4'),
@@ -282,26 +282,26 @@ export const ENDGAME_LESSONS: Lesson[] = [
         kind: 'concept',
         fen: BISHOP_VS_KNIGHT,
         text: l(
-          'Against a knight, the bishop’s superpower is distance. One diagonal can watch f5, the queenside and the knight’s escape squares while the knight needs several moves to cross the board.',
-          'Contra un caballo, el superpoder del alfil es la distancia. Una diagonal puede vigilar f5, el flanco de dama y las salidas del caballo mientras este necesita varias jugadas para cruzar.',
+          'Against a knight, the bishop’s superpower is distance. One bishop attacks b7 and h5 on opposite wings, while every white pawn sits on a dark square and leaves the light diagonal open.',
+          'Contra un caballo, el superpoder del alfil es la distancia. Un solo alfil ataca b7 y h5 en flancos opuestos, mientras todos los peones blancos ocupan casillas oscuras y dejan libre la diagonal clara.',
         ),
-        arrows: arrows('plan', 'e4f5 e4c6'),
-        marks: marks('weak', 'f5'),
+        arrows: arrows('threat', 'f3b7 f3h5'),
+        marks: [...marks('weak', 'b7 h5'), ...marks('key', 'f3')],
       },
       {
         kind: 'puzzle',
         fen: BISHOP_VS_KNIGHT,
         text: l(
-          'White to move. Keep the bishop on its long diagonal, then bring the king through the centre.',
-          'Juegan las blancas. Mantén el alfil en la gran diagonal y luego entra con el rey por el centro.',
+          'White to move. The bishop already holds both wings. Use that distraction to enter with your king.',
+          'Juegan las blancas. El alfil ya domina ambos flancos. Usa esa distracción para entrar con tu rey.',
         ),
-        moves: uci(BISHOP_VS_KNIGHT, 'Bd3 Nh3 Kd5'),
+        moves: uci(BISHOP_VS_KNIGHT, 'Kd4 Nc6+ Kc5'),
         why: l(
-          'Bd3 keeps the pressure on f5 and clears the central lane. When the knight spends a move escaping, the white king steps in; the bishop is already working from far away.',
-          'Bd3 mantiene la presión sobre f5 y despeja el centro. Cuando el caballo gasta una jugada para escapar, el rey blanco entra; el alfil ya trabaja desde lejos.',
+          'Kd4 and Kc5 use the dark corridor while the knight spends a move checking. The bishop still attacks both wings, so Black cannot free the knight without abandoning a pawn.',
+          'Kd4 y Kc5 usan el corredor oscuro mientras el caballo gasta una jugada dando jaque. El alfil sigue atacando ambos flancos, así que las negras no pueden liberar el caballo sin abandonar un peón.',
         ),
-        arrows: arrows('route', 'e4d3 e5d5'),
-        marks: marks('weak', 'f5'),
+        arrows: arrows('route', 'c3d4 d4c5'),
+        marks: [...marks('key', 'c5'), ...marks('weak', 'b7 h5')],
       },
       {
         kind: 'quiz',
@@ -317,8 +317,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
           'Even a dominant piece is a means, not a trophy. Exchange it only when the transformation gives the king or pawns something concrete.',
           'Incluso una pieza dominante es un medio, no un trofeo. Cámbiala solo cuando la transformación dé al rey o a los peones algo concreto.',
         ),
-        arrows: arrows('route', 'e5d5'),
-        marks: marks('key', 'c6 d5'),
+        arrows: arrows('route', 'c3d4 d4c5'),
+        marks: [...marks('key', 'c5'), ...marks('weak', 'b7 h5')],
       },
     ],
   },
@@ -516,8 +516,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         kind: 'concept',
         fen: KING_ACTIVATION,
         text: l(
-          'In the middlegame the king hides. In the endgame it must fight. Centralizing gives it access to both wings, attacks pawns and supports your own passer before any pawn move is needed.',
-          'En el medio juego el rey se esconde. En el final debe luchar. Centralizar le da acceso a ambos flancos, ataca peones y apoya tu peón pasado antes de cualquier avance.',
+          'In the middlegame the king hides. In the endgame it must fight. Centralizing gives it access to both wings, attacks pawns and supports the pawns that will become passers.',
+          'En el medio juego el rey se esconde. En el final debe luchar. Centralizar le da acceso a ambos flancos, ataca peones y apoya a los peones que serán pasados.',
         ),
         arrows: arrows('route', 'e3e4 e4d5'),
         marks: marks('key', 'e4 d5'),
@@ -556,7 +556,7 @@ export const ENDGAME_LESSONS: Lesson[] = [
         fen: OUTSIDE_PASSER,
         text: l(
           'White has a two-against-one queenside majority. Its purpose is not decoration: exchange one pawn and leave an outside passed pawn that drags the enemy king away.',
-          'Las blancas tienen mayoría de dos contra uno en el flanco de dama. No es decoración: cambian un peón y dejan un peón pasado exterior que arrastra al rey rival.',
+          'Las blancas tienen mayoría de dos contra uno en el flanco de dama. No es decoración: cambiar un peón deja un peón pasado exterior que arrastra al rey rival.',
         ),
         arrows: arrows('plan', 'b4b5'),
         marks: marks('key', 'b5 a6'),
