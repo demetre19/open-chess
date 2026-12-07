@@ -41,6 +41,25 @@ export default function LessonPlayer() {
   const idx = LESSONS.findIndex((l) => l.id === id)
   const lesson = LESSONS[idx]
   const [stepIdx, setStepIdx] = useState(0)
+  // stepsDone is already written after every step — reading it back is what makes a reload,
+  // a phone call or a week away cost nothing: an unfinished lesson resumes at its step
+  const [resumed, setResumed] = useState(false)
+  useEffect(() => {
+    if (!lesson) return
+    let live = true
+    void db.lessonProgress
+      .where('lessonId')
+      .equals(lesson.id)
+      .first()
+      .then((row) => {
+        if (!live) return
+        if (row && !row.completed) setStepIdx(Math.min(row.stepsDone, lesson.steps.length - 1))
+        setResumed(true)
+      })
+    return () => {
+      live = false
+    }
+  }, [lesson])
   const [finished, setFinished] = useState(false)
   const step: LessonStep | undefined = lesson?.steps[stepIdx]
   const [attempt, setAttempt] = useState(0)
@@ -311,6 +330,9 @@ export default function LessonPlayer() {
         .catch(() => undefined)
     }
   }
+
+  // the resume read is one IndexedDB hop; rendering step one before it lands would flash and re-initialize
+  if (lesson && !resumed) return null
 
   if (!lesson || !step) {
     return (
