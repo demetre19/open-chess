@@ -84,6 +84,8 @@ export interface LessonProgressRow extends SyncRow {
   completed: boolean
   /** best star rating ever earned (1-3) — replaying for a perfect run is always worth it */
   stars?: number
+  /** the step the learner is on: reopening the lesson returns there */
+  currentStep?: number
 }
 
 /** How often a player errs in one phase of the game, counted over their moves. */

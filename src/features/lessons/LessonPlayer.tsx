@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
-import { ArrowRight, ArrowUUpLeft, ArrowUUpRight, CheckCircle, GraduationCap, Question, Star } from '@phosphor-icons/react'
+import { ArrowRight, ArrowUUpLeft, ArrowUUpRight, CaretLeft, CaretRight, CheckCircle, FastForward, GraduationCap, Question, Star } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, toast } from '../../ui/kit'
@@ -23,6 +23,27 @@ import { unlock } from '../achievements/achievements'
 import { describeWhy } from '../review/Coach'
 import { uciArrow } from '../../board/shapes'
 import type { Arrow } from './lessonData'
+
+/**
+ * Every progress write is a read-modify-write inside one IndexedDB transaction: Dexie runs
+ * transactions on a table one after another, so a step save and a completion landing at the
+ * same moment can never overwrite each other (the race that un-completed a skipped lesson).
+ */
+function updateProgress(lessonId: string, change: (row: LessonProgressRow | undefined) => Partial<LessonProgressRow> | null) {
+  return db.transaction('rw', db.lessonProgress, async () => {
+    const existing = await db.lessonProgress.where('lessonId').equals(lessonId).first()
+    const patch = change(existing)
+    if (!patch) return existing
+    return put<LessonProgressRow>('lessonProgress', {
+      stepsDone: 0,
+      completed: false,
+      ...existing,
+      id: existing?.id ?? lessonId,
+      lessonId,
+      ...patch,
+    })
+  })
+}
 
 type State = 'playing' | 'wrong' | 'stepDone' | 'failed' | 'thinking'
 /** teaching arrows in chessground's brushes: plans green, threats red, routes blue, the key idea yellow */
@@ -47,7 +68,10 @@ export default function LessonPlayer() {
   const [stepIdx, setStepIdx] = useState(0)
   // stepsDone is already written after every step — reading it back is what makes a reload,
   // a phone call or a week away cost nothing: an unfinished lesson resumes at its step
-  const [resumed, setResumed] = useState(false)
+  // which lesson's saved step has been read back: tied to the id, so moving to the next lesson
+  // can never save step 0 over that lesson's place before its own read lands
+  const [resumedId, setResumedId] = useState<string | null>(null)
+  const resumed = !!lesson && resumedId === lesson.id
   useEffect(() => {
     if (!lesson) return
     let live = true
@@ -57,8 +81,10 @@ export default function LessonPlayer() {
       .first()
       .then((row) => {
         if (!live) return
-        if (row && !row.completed) setStepIdx(Math.min(row.stepsDone, lesson.steps.length - 1))
-        setResumed(true)
+        // the step you were on, wherever that was — forward or back, finished lesson or not
+        const at = row?.currentStep ?? (row && !row.completed ? row.stepsDone : 0)
+        setStepIdx(at >= 0 && at < lesson.steps.length ? at : 0)
+        setResumedId(lesson.id)
       })
     return () => {
       live = false
@@ -115,18 +141,17 @@ export default function LessonPlayer() {
   }, [step, attempt])
 
   const saveProgress = useCallback(
-    async (stepsDone: number, completed: boolean) => {
+    async (stepsDone: number, completed: boolean, skipped = false) => {
       if (!lesson) return
-      const existing = await db.lessonProgress.where('lessonId').equals(lesson.id).first()
-      await put<LessonProgressRow>('lessonProgress', {
-        id: existing?.id ?? lesson.id,
-        lessonId: lesson.id,
+      await updateProgress(lesson.id, (existing) => ({
         stepsDone: Math.max(stepsDone, existing?.stepsDone ?? 0),
         completed: completed || !!existing?.completed,
-        // the best run ever counts — a perfect replay always improves the record
-        stars: completed ? Math.max(starsRef.current, existing?.stars ?? 0) : existing?.stars,
-      })
-      if (completed) {
+        // the best run ever counts — a perfect replay always improves the record; a skip earns none
+        stars: completed && !skipped ? Math.max(starsRef.current, existing?.stars ?? 0) : existing?.stars,
+        // a finished lesson reopens at its start, for review
+        ...(completed ? { currentStep: 0 } : {}),
+      }))
+      if (completed && !skipped) {
         if (starsRef.current >= 3) void unlock('first-3star-lesson')
         const doneCount = await db.lessonProgress.filter((l) => !l.deleted && l.completed).count()
         if (doneCount >= 5) void unlock('lessons-5')
@@ -136,6 +161,14 @@ export default function LessonPlayer() {
   )
 
   const saveStep = () => void saveProgress(stepIdx + 1, stepIdx === lesson!.steps.length - 1)
+
+  // where the learner is, saved on every step change: leaving, reloading or switching screens
+  // returns you to this exact step. A finished lesson reopens at its start, for review.
+  useEffect(() => {
+    if (!lesson || !resumed) return
+    const at = finished ? 0 : stepIdx
+    void updateProgress(lesson.id, (existing) => (existing?.currentStep === at ? null : { currentStep: at }))
+  }, [lesson, resumed, stepIdx, finished])
 
   const stepComplete = () => {
     play('correct')
@@ -385,6 +418,26 @@ export default function LessonPlayer() {
     else setFinished(true)
   }
   const nextLesson = LESSONS[idx + 1]
+  /** jump to any step, forward or back — no gate: progress lives on one device, so knowing it is enough */
+  const goTo = (i: number) => {
+    setFinished(false)
+    setStepIdx(Math.max(0, Math.min(i, lesson.steps.length - 1)))
+  }
+  const skip = () => {
+    if (stepIdx < lesson.steps.length - 1) goTo(stepIdx + 1)
+    else {
+      void saveProgress(lesson.steps.length, true, true)
+      setFinished(true)
+    }
+  }
+  /** "I know this one": the lesson counts as done (without stars) and the next one opens */
+  const skipLesson = () => {
+    void saveProgress(lesson.steps.length, true, true)
+    if (nextLesson) {
+      setFinished(false)
+      nav(`/lessons/${nextLesson.id}`)
+    } else nav('/lessons')
+  }
 
   return (
     <BoardLayout
@@ -403,7 +456,10 @@ export default function LessonPlayer() {
       side={
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
-            <GraduationCap size={22} weight="fill" className="text-[#3d8fd1]" />
+            <Link to="/lessons" className="btn btn-ghost -ml-2 min-h-11 shrink-0 px-2" aria-label={t('lessons.toList')} title={t('lessons.toList')} data-testid="lesson-back">
+              <CaretLeft size={22} weight="bold" />
+            </Link>
+            <GraduationCap size={22} weight="fill" className="shrink-0 text-[#3d8fd1]" />
             <h1 className="min-w-0 flex-1 text-lg font-extrabold leading-tight">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
             <span className="tabular text-sm text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
             <span className="flex shrink-0" aria-label={t('lessons.stars', { count: starsNow })}>
@@ -412,9 +468,14 @@ export default function LessonPlayer() {
               ))}
             </span>
           </div>
-          <div className="flex gap-1 px-4 pt-3" aria-hidden>
+          {/* each bar is a button: jump to any step, back to re-read or ahead to skip */}
+          <div className="flex gap-1 px-4 pt-1">
             {lesson.steps.map((_, i) => (
-              <span key={i} className={`h-1.5 flex-1 rounded-full ${i < stepIdx || (i === stepIdx && (state === 'stepDone' || finished)) ? 'bg-accent' : 'bg-raise'}`} />
+              <button key={i} className="flex-1 py-2" onClick={() => goTo(i)} aria-label={t('lessons.goToStep', { n: i + 1 })} aria-current={i === stepIdx ? 'step' : undefined}>
+                <span
+                  className={`block h-1.5 rounded-full ${i === stepIdx && !finished ? 'outline-2 outline-offset-1 outline-accent' : ''} ${i < stepIdx || (i === stepIdx && (state === 'stepDone' || finished)) ? 'bg-accent' : 'bg-raise'}`}
+                />
+              </button>
             ))}
           </div>
           <div className="p-4">
@@ -516,6 +577,19 @@ export default function LessonPlayer() {
               </>
             )}
           </div>
+          {!finished && (
+            <div className="flex items-center gap-2 px-4 pb-3" data-testid="lesson-nav">
+              <button className="btn min-h-11 px-3" onClick={() => goTo(stepIdx - 1)} disabled={stepIdx === 0}>
+                <CaretLeft size={18} weight="bold" /> {t('lessons.prevStep')}
+              </button>
+              <button className="btn min-h-11 px-3" onClick={skip}>
+                {t('lessons.skip')} <CaretRight size={18} weight="bold" />
+              </button>
+              <button className="btn btn-ghost ml-auto min-h-11 px-3 text-sm text-fg-2" onClick={skipLesson}>
+                <FastForward size={18} weight="bold" /> {t('lessons.skipLesson')}
+              </button>
+            </div>
+          )}
           {!finished && (state === 'stepDone' || step.kind === 'puzzle' || step.kind === 'practice') && (
             <ActionGrid>
               {state === 'stepDone' ? (
