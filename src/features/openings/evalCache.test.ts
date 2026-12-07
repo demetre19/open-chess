@@ -1,45 +1,54 @@
 import { describe, expect, it } from 'vitest'
 import { loadEvalData, measureDeviation } from './evalCache'
 
-// a position with black to move (after 1.e4): black's best is the lowest cp, and a move far
-// above it concedes real centipawns
-const AFTER_E4 = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -'
-const AFTER_E4E5 = 'rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -'
+// real positions so the moves are legal. the evals are synthetic but plausible:
+// white is a bit better out of the italian; a passive reply lets the edge grow.
+const ITALIAN_BEFORE = 'r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq -'
+// after the passive ...a6 — the positions the verdict compares
+const AFTER_A6 = 'r1bqkbnr/1ppp1ppp/p1n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -'
+// white to move in the italian: testing the other side of the arithmetic
+const WHITE_TO_MOVE = 'r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -'
+const AFTER_C3 = 'r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R b KQkq -'
+const AFTER_H3 = 'r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N1P/PPPP1PP1/RNBQK2R b KQkq -'
 
 describe('measureDeviation', () => {
   loadEvalData({
-    [AFTER_E4]: { e7e5: 22, c7c5: 32, a7a5: 150, _: 60 },
-    [AFTER_E4E5]: { g1f3: 25, a2a3: -40, _: 55 },
-    // a position lichess could not evaluate is negative-cached as null: no verdicts there
+    [ITALIAN_BEFORE]: { f8c5: 22, g8f6: 25, a7a6: 60, _: 50 },
+    [AFTER_A6]: { c2c3: 100, _: 45 },
+    [WHITE_TO_MOVE]: { c2c3: 24, e1g1: 20, _: 48 },  // same square as after ...Bc5
+    [AFTER_C3]: { g8f6: 26, _: 40 },
+    [AFTER_H3]: { g8f6: -30, _: 40 },
     '8/8/8/8/8/8/8/8 w - -': null,
   })
 
-  it('returns null for positions it has no evals for', () => {
-    expect(measureDeviation('8/8/8/8/8/8/8/8 w - - 0 1', 'a2a3')).toBeNull()
-  })
-
-  it('a black sideline measures its drop in centipawns against black’s best', () => {
-    // black plays a7a5 (cp 150 for white) where e7e5 keeps it to 22 — a 128cp concession
-    const d = measureDeviation(`${AFTER_E4} 0 1`, 'a7a5')
+  it('a main-line move measures no meaningful drop — best play is never a mistake', () => {
+    // ...Bc5 holds the eval roughly steady: 22 before, 24 after — noise, not a concession
+    const d = measureDeviation(`${ITALIAN_BEFORE} 0 1`, 'f8c5')
     expect(d).not.toBeNull()
-    expect(d!.evalDrop).toBe(128)
-    expect(d!.bestUci).toBe('e7e5')
+    expect(Math.abs(d!.evalDrop)).toBeLessThanOrEqual(10)
   })
 
-  it('a best move measures zero drop — the main line is never a mistake', () => {
-    const d = measureDeviation(`${AFTER_E4} 0 1`, 'e7e5')
-    expect(d!.evalDrop).toBe(0)
+  it('a passive move measures the concession across the move boundary', () => {
+    // ...a6: black drifts and white's edge jumps from 22 to 100 — a 78cp concession
+    const d = measureDeviation(`${ITALIAN_BEFORE} 0 1`, 'a7a6')
+    expect(d).not.toBeNull()
+    expect(d!.evalDrop).toBe(78)
+    expect(d!.bestUci).toBe('f8c5')
   })
 
-  it('a white concession measures against white’s best, not black’s', () => {
-    // white to move: a2a3 (cp -40) versus the best g1f3 (cp 25) — 65cp given away
-    const d = measureDeviation(`${AFTER_E4E5} 0 1`, 'g1f3')
-    expect(d!.evalDrop).toBe(0)
-    const bad = measureDeviation(`${AFTER_E4E5} 0 1`, 'a2a3')
-    expect(bad!.evalDrop).toBe(65)
+  it('white concessions fall, black concessions rise — the signs are pinned both ways', () => {
+    // white plays the pointless h3: the eval swings from 24 for white to -30 — a 54cp gift
+    const d = measureDeviation(`${WHITE_TO_MOVE} 0 1`, 'h2h3')
+    expect(d).not.toBeNull()
+    expect(d!.evalDrop).toBe(54)
+    const good = measureDeviation(`${WHITE_TO_MOVE} 0 1`, 'c2c3')
+    expect(Math.abs(good!.evalDrop)).toBeLessThanOrEqual(10)
   })
 
-  it('a move the evals do not know gives no verdict', () => {
-    expect(measureDeviation(`${AFTER_E4} 0 1`, 'h2h4')).toBeNull()
+  it('returns null when either position is unknown — never a verdict the data cannot back', () => {
+    expect(measureDeviation('8/8/8/8/8/8/8/8 w - - 0 1', 'a2a3')).toBeNull()
+    // after ...Bc5 the position is known, but a move landing somewhere unevaluated stays silent
+    const d = measureDeviation(`${ITALIAN_BEFORE} 0 1`, 'g8f6')
+    expect(d).toBeNull()
   })
 })
