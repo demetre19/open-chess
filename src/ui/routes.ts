@@ -25,6 +25,7 @@ const DrillTrainer = lazy(() => import('../features/openings/DrillTrainer'))
 const Endgames = lazy(() => import('../features/endgames/Endgames'))
 const EndgameTrainer = lazy(() => import('../features/endgames/EndgameTrainer'))
 const Lessons = lazy(() => import('../features/lessons/Lessons'))
+const NotationGym = lazy(() => import('../features/notation/NotationGym'))
 const LessonPlayer = lazy(() => import('../features/lessons/LessonPlayer'))
 const Analysis = lazy(() => import('../features/analysis/Analysis'))
 const Games = lazy(() => import('../features/profile/Games'))
@@ -110,6 +111,7 @@ export const APP_ROUTES: AppRoute[] = [
   { path: 'openings/trainer/:color', element: page(DrillTrainer), title: 'openings.trainer', section: '/openings', skeleton: 'board' },
   { path: 'endgames/train/:patternId', element: page(EndgameTrainer), title: (p) => `endgames.patterns.${p.patternId}.name`, section: '/endgames', skeleton: 'board' },
   // the lesson's name is in lessonData, which stays in the lesson chunk: the shell reads it from the h1
+  { path: 'lessons/notation', element: page(NotationGym), title: 'notation.title', section: '/lessons', skeleton: 'hub' },
   { path: 'lessons/:id', element: page(LessonRoute), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },
   { path: '*', element: page(NotFound), skeleton: 'hub' },
 ]

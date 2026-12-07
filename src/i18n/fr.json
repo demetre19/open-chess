@@ -1359,5 +1359,33 @@
       "level": "Niveau",
       "streak": "Série de jours"
     }
+  },
+  "notation": {
+    "title": "Salle de notation",
+    "mode": {
+      "squares": "Sprint des cases",
+      "notation": "Jouez la notation"
+    },
+    "sprint": {
+      "score": "{{count}} cases !",
+      "newBest": "Nouveau record !",
+      "best": "Record : {{count}}",
+      "again": "Encore",
+      "start": "Lancer le sprint",
+      "how": "Touchez la case nommée. 30 secondes. Le plateau pivote à chaque manche.",
+      "playingAs": "vous jouez les {{side}}"
+    },
+    "play": {
+      "score": "{{count}} coups !",
+      "newBest": "Nouveau record !",
+      "best": "Record : {{count}}",
+      "again": "Encore",
+      "start": "Lancer la manche",
+      "how": "Jouez le coup écrit sur le plateau. 60 secondes, positions réelles."
+    },
+    "card": {
+      "title": "Salle de notation",
+      "blurb": "Vision de l'échiquier et algèbre en manches d'une minute : touchez la case, jouez le coup écrit."
+    }
   }
 }
