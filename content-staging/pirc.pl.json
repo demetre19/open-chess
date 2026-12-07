@@ -12,12 +12,15 @@
         "Białe postawiły gońca na c4, jakby czarne nie miały już żadnego ciosu. Wysadź centrum w powietrze.",
         "Przeciwko spokojnej, klasycznej grze …Bg4 i …Nc6 wywierają presję na d4; potem …e5 to kontra w centrum. Nigdy nie próbujesz trzymać centrum wiecznie — wybierasz moment, by je rozbić.",
         "Gdy białe grają Be3 i Qd2, goniec c8 może poczekać. …c6 i …b5 przygotowują …b4, uderzając w skoczka na c3, i rozpoczynają kontrę na skrzydle hetmańskim zanim zacznie się plan wymiany przez Bh6.",
-        "Na czym polega centralny układ w obronie Pirc?"
+        "Na czym polega centralny układ w obronie Pirc?",
+        "Odbuduj klasycznego Pirca aż do kontrataku …e5. Wypowiadaj każdy powód podczas gry.",
+        "Białe są spokojnie rozwinięte. Rozpocznij presję na d4 swoim gońcem."
       ],
       "why": {
         "2": "Kolejność ruchów ma znaczenie. Po …Nf6 białe muszą bronić e4, a Nc3 blokuje c2-c4. Szybkie …g6 bez …Nf6 może pozwolić na c4, gdy białe wybierają zupełnie inną przewagę przestrzeni.",
         "5": "…b5! to austriacka sztuczka. …Nxe4 niszczy centralnego piona, …Qa5+ atakuje b5 z szachem, a …Bxc3+ i następnie …Qxb5 kończy likwidację. Materiał jest wyrównany, ale szerokie centrum białych zniknęło.",
-        "8": "Pirc to otwarcie kontratakujące. Jeśli białe utrzymają szerokie centrum w zdrowiu, stoją lepiej; całe twoje zadanie to zmusić to centrum do ruchu, rozluźnić je i zamienić w cel, zanim cię zmiażdży."
+        "8": "Pirc to otwarcie kontratakujące. Jeśli białe utrzymają szerokie centrum w zdrowiu, stoją lepiej; całe twoje zadanie to zmusić to centrum do ruchu, rozluźnić je i zamienić w cel, zanim cię zmiażdży.",
+        "10": "…Bg4! wiąże skoczka na f3. Razem z …Nc6 zamienia solidnego piona d4 białych w cel, wokół którego zbudowany jest cały Pirc."
       },
       "options": {
         "2": [
@@ -30,6 +33,18 @@
           "Czarne są po prostu bierne i mają nadzieję przetrwać",
           "Czarne zawsze wygrywają piona e4 siłą"
         ]
+      },
+      "notes": {
+        "9": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Zrób roszadę wcześnie w wariancie klasycznym; bezpieczny król pozwala uderzyć w centrum.",
+          "11": "Zwiąż skoczka i zwiększ presję na d4.",
+          "13": "Dodaj drugiego napastnika na d4; centrum staje się celem, a nie pomnikiem.",
+          "15": "Skwestionuj centrum, gdy twoje figury są już rozwinięte. To jest kontratak Pirca."
+        }
       }
     },
     "pirc-2": {
@@ -44,13 +59,16 @@
         "Plan …c6/…b5 to nie przypadkowe pchanie na skrzydle. Grozi …b4, co rzuca wyzwanie skoczkowi c3, zyskuje miejsce dla …Nbd7 i …Qc7 oraz pyta białe, czy prawdziwym celem jest centrum, czy skrzydło hetmańskie.",
         "Dlaczego …b5 jest w tej pozycji trafne czasowo?",
         "Gdy białe zamykają przez d5, gra zmienia kształt. Teraz kontra przez …c6, …f5 lub …b5 na skrzydle hetmańskim liczy się bardziej niż sam pion. Zamknięte centrum daje ci czas na przegrupowanie.",
-        "Ten sam mózg 1…d6 działa po 1.d4. Jeśli białe zajmują centrum przez c4 i d4, …e5 to bezpośrednie pytanie. Możesz przejść do niezależnej gry w typie angielskim zamiast biernej obrony."
+        "Ten sam mózg 1…d6 działa po 1.d4. Jeśli białe zajmują centrum przez c4 i d4, …e5 to bezpośrednie pytanie. Możesz przejść do niezależnej gry w typie angielskim zamiast biernej obrony.",
+        "Powtórz austriacki kontratak, aż każda czarna figura dołączy do presji na d4.",
+        "Białe zbiły twojego piona c. Odzyskaj go z aktywnością zamiast panikować."
       ],
       "why": {
         "1": "…Bxf3! to nie oddawanie „dobrego” gońca za darmo. Usuwa obrońcę d4 i e5, zanim g4 go uwięzi, a potem czarne roszują z zachowaną presją. Pirc to kontrola, nie cześć dla figur.",
         "2": "Goniec nie jest zły, ale jest narażony na g4 i mniej ważny niż skoczek trzymający centrum białych w ryzach. Wymień figurę, której białe potrzebują, a nie tę, do której jesteś emocjonalnie przywiązany.",
         "4": "…c5! atakuje d4, zanim białe umocnią e5. Bierne ruchy zostawiają piona e4 i przestrzeń białych nietknięte; to uderzenie zamienia centrum białych w pole bitwy.",
-        "6": "…b5 grozi b4, odciągając skoczka c3 od obrony e4. Ruch działa, bo czarne pozostają elastyczne: król nie jest związany, a goniec czarnych pól może jeszcze wybrać swoje stanowisko."
+        "6": "…b5 grozi b4, odciągając skoczka c3 od obrony e4. Ruch działa, bo czarne pozostają elastyczne: król nie jest związany, a goniec czarnych pól może jeszcze wybrać swoje stanowisko.",
+        "10": "…Qa5! atakuje piona c5 i utrzymuje hetmana aktywnego. Pirc często oddaje materiał natychmiast w zamian za presję figur."
       },
       "options": {
         "2": [
@@ -63,6 +81,20 @@
           "To mat w czterech",
           "Jest dobre, bo piony skrzydłowe nigdy nie tworzą słabości"
         ]
+      },
+      "notes": {
+        "9": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Uderz w podstawę łańcucha pionów, zanim f4–f5 i e4–e5 staną się trwałe.",
+          "11": "Atakuj c5 i zwiąż odbicie; nie panikuj z powodu piona.",
+          "13": "Odzyskaj piona z aktywnością; twój hetman jest centralny, ale trudny do przepędzenia.",
+          "15": "Zwiąż kolejnego obrońcę centrum i zadawaj dalej pytania.",
+          "17": "Wycofaj się z celem: hetman pozostaje aktywny i utrzymuje presję na centrum.",
+          "19": "Znów zaatakuj d4 i dokończ rozwój; aktywność to twoja rekompensata."
+        }
       }
     },
     "pirc-3": {
@@ -76,7 +108,9 @@
         "Czasem wybicie …e5 likwiduje wszystko. Nie mierz pozycji samą strukturą pionową: aktywność wieży, gońca i skoczka czarnych może w pełni zrekompensować nieco luźne ustawienie.",
         "Białe właśnie zbiły na e5 w środkowej grze bez hetmanów. Użyj podwójnego bicia.",
         "Białe pospieszyły z Bh6 przed zabezpieczeniem skoczka c3. Przepędź go, a potem zabierz to, czego pilnował.",
-        "Białe mogą teraz wymienić hetmany. Dlaczego czarne nie stoją automatycznie gorzej?"
+        "Białe mogą teraz wymienić hetmany. Dlaczego czarne nie stoją automatycznie gorzej?",
+        "Odbuduj austriackie wycofanie: uratuj skoczka, potem uderz w podstawę przez …c5.",
+        "Białe poświęciły ruchy na skrzydła. Skwestionuj centrum, zanim się utwardzi."
       ],
       "why": {
         "1": "…Nfd7! to odwrót z celem. …c5! następuje natychmiast, bo pion e5 jest silny tylko wtedy, gdy d4 jest bronione. Nigdy nie pozwól, by lawina białych stała się trwała.",
@@ -84,7 +118,8 @@
         "3": "…dxe5! najpierw usuwa wysuniętego piona. Po fxe5 hetman zbiera luźnego piona na e5. Białe pchnęły centrum bez wystarczającej liczby obrońców — austriacka lawina wyparowuje.",
         "5": "…Nxe4! bierze piona centralnego. Jeśli białe odbiją skoczka, …Bxe5 wygrywa skoczka na e5. Sekwencja wymienia skoczka za skoczka, ale zostawia czarne z czystym pionem więcej.",
         "6": "…b4! uderza w jedynego obrońcę e4. Po Nd1 …Nxe4 wygrywa piona, bo skoczek, który go pilnował, został przepędzony. Pchnięcie na skrzydle hetmańskim było taktyczne, nie tylko pozycyjne.",
-        "7": "Po Qxd8 czarne mogą odbić wieżą i grać dalej aktywnie. Prawdziwe zagrożenie to nie sama wymiana hetmanów, lecz leniwe zbieranie materiału — jak pokazuje trik …Nxe4/…Bxe5."
+        "7": "Po Qxd8 czarne mogą odbić wieżą i grać dalej aktywnie. Prawdziwe zagrożenie to nie sama wymiana hetmanów, lecz leniwe zbieranie materiału — jak pokazuje trik …Nxe4/…Bxe5.",
+        "9": "…d5! to bezpośrednie pytanie. Ponieważ białe zainwestowały w h3 i a4, centrum jest słabiej wsparte, niż wygląda."
       },
       "options": {
         "7": [
@@ -92,6 +127,109 @@
           "Czarne już matują białe",
           "Wymiana hetmanów zawsze sprzyja grającemu czarnymi"
         ]
+      },
+      "notes": {
+        "8": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Wycofaj się bez wstydu; wysunięty pion e jest teraz stałym celem.",
+          "11": "Zaatakuj podstawę, zanim białe się umocnią. Lawina przetrwa tylko, dopóki d4 jest bezpieczne."
+        }
+      }
+    },
+    "pirc-setup": {
+      "title": "Zbuduj Pirca od pierwszego ruchu",
+      "intro": "Pirc działa tylko wtedy, gdy ustawienie jest automatyczne. Zagrywaj jeden spójny repertuar …d6, …Nf6 i …g6 na pamięć: najpierw z prowadzeniem, potem z pamięci, a na końcu przeciwko pięciu głównym atakującym konfiguracjom białych.",
+      "steps": [
+        "To jest maszyna Pirca: goniec na g7, król bezpieczny, figury naciskają d4, a potem …e5 kwestionuje centrum. Zbuduj tę maszynę sam.",
+        "Zagraj ustawienie klasyczne — podążaj za strzałkami i czytaj, dlaczego każdy ruch czarnych ma znaczenie.",
+        "Teraz zbuduj klasycznego Pirca z pamięci.",
+        "Dlaczego w tym repertuarze …Nf6 musi nastąpić przed …g6?",
+        "Białe wybierają atak austriacki. Podążaj za strzałkami: uderz w łańcuch pionów przez …c5.",
+        "Austriacki kontratak z pamięci.",
+        "Białe budują atak 150 z Be3 i Qd2. Z pamięci: użyj …c6 i …b5.",
+        "Białe też grają fianchetto. Z pamięci: dokończ rozwój, potem uderz …e5.",
+        "Białe tracą czas na h3 i a4. Z pamięci: zostań zwarty, potem uderz …d5.",
+        "Poznałeś pięć konfiguracji białych. Pierwsze trzy ruchy nigdy się nie zmieniają; potem atakuj dokładnie to centrum, które białe zbudowały. Przestrzeń jest silna tylko wtedy, gdy nie da się w nią uderzyć."
+      ],
+      "why": {
+        "3": "Kolejność ruchów to klucz. …Nf6 zmusza białe do poświęcenia ruchu na obronę e4; po Nc3 pion c jest zablokowany, więc najbardziej duszące struktury z c4 znikają."
+      },
+      "options": {
+        "3": [
+          "Atakuje e4 i zwykle prowokuje Nc3, blokując piona c białych",
+          "Wygrywa figurę z musu",
+          "Uniemożliwia białym roszadę"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Zrób roszadę wcześnie w wariancie klasycznym; bezpieczny król pozwala uderzyć w centrum.",
+          "11": "Zwiąż skoczka i zwiększ presję na d4.",
+          "13": "Dodaj drugiego napastnika na d4; centrum staje się celem, a nie pomnikiem.",
+          "15": "Skwestionuj centrum, gdy twoje figury są już rozwinięte. To jest kontratak Pirca."
+        },
+        "2": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Zrób roszadę wcześnie w wariancie klasycznym; bezpieczny król pozwala uderzyć w centrum.",
+          "11": "Zwiąż skoczka i zwiększ presję na d4.",
+          "13": "Dodaj drugiego napastnika na d4; centrum staje się celem, a nie pomnikiem.",
+          "15": "Skwestionuj centrum, gdy twoje figury są już rozwinięte. To jest kontratak Pirca."
+        },
+        "4": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Uderz w podstawę łańcucha pionów, zanim f4–f5 i e4–e5 staną się trwałe.",
+          "11": "Atakuj c5 i zwiąż odbicie; nie panikuj z powodu piona.",
+          "13": "Odzyskaj piona z aktywnością; twój hetman jest centralny, ale trudny do przepędzenia.",
+          "15": "Zwiąż kolejnego obrońcę centrum i zadawaj dalej pytania."
+        },
+        "5": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Uderz w podstawę łańcucha pionów, zanim f4–f5 i e4–e5 staną się trwałe.",
+          "11": "Atakuj c5 i zwiąż odbicie; nie panikuj z powodu piona.",
+          "13": "Odzyskaj piona z aktywnością; twój hetman jest centralny, ale trudny do przepędzenia.",
+          "15": "Zwiąż kolejnego obrońcę centrum i zadawaj dalej pytania."
+        },
+        "6": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Utrzymaj elastyczne centrum i przygotuj …b5, zanim zdecydujesz o pozycji króla.",
+          "9": "Rozszerzaj się z ideami tempowymi: …b4 przepędzi skoczka broniącego e4.",
+          "11": "Dokończ fianchetto, zanim zroszujesz w stronę ataku białych."
+        },
+        "7": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Zroszuj przed kontrogry; przeciw fianchetto najważniejsze jest tempo rozwoju.",
+          "11": "Uderz w centrum, gdy skoczki białych nie mają swojego zwykłego pola f3."
+        },
+        "8": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Zachowaj punkt zaczepienia dla …d5 lub …b5, gdy białe tracą czas na h3 i a4.",
+          "11": "Najpierw roszada; kontratak jest silniejszy, gdy twój król jest bezpieczny.",
+          "13": "Skwestionuj centrum, zanim spokojna przewaga przestrzeni białych stanie się trwała."
+        }
       }
     }
   },

@@ -25,12 +25,164 @@ const OVERPUSH = after('e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 c5 dxc5 Qa5 Bd3 Qxc5 Qe2 
 const ENDGAME_TRICK = after('e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be3 O-O Qd2 e5 dxe5 dxe5 Qxd8 Rxd8 Nxe5')
 const BH6_TRAP = after('e4 d6 d4 Nf6 Nc3 g6 Be3 c6 Qd2 b5 Bh6')
 
+const GAME_START = after('')
+
+const CLASSICAL_WALK = 'e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be2 O-O O-O Bg4 Be3 Nc6 Qd2 e5'
+const AUSTRIAN_WALK = 'e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 c5 dxc5 Qa5 Bd3 Qxc5 Qe2 Bg4'
+const FIANCHETTO_WALK = 'e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 e5'
+const H3_WALK = 'e4 d6 d4 Nf6 Nc3 g6 h3 Bg7 Be3 c6 a4 O-O Nf3 d5'
+const ATTACK150_WALK = 'e4 d6 d4 Nf6 Nc3 g6 Be3 c6 Qd2 b5 f3 Bg7'
+const LEVEL3_WALK = 'e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 e5 Nfd7 Nf3 c5'
+const CLASSICAL_CHOICE = after('e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be2 O-O O-O')
+const AUSTRIAN_QA5 = after('e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 c5 dxc5')
+const H3_CHOICE = after('e4 d6 d4 Nf6 Nc3 g6 h3 Bg7 Be3 c6 a4 O-O Nf3')
+
+const D6_NOTE = l(
+  'Keep the first move flexible. You will counter White’s centre after it shows its shape.',
+  'Mantén flexible la primera jugada. Contraatacarás el centro blanco cuando muestre su forma.',
+)
+const NF6_NOTE = l(
+  'Attack e4 immediately and make White defend it before building freely.',
+  'Ataca e4 de inmediato y obliga a las blancas a defenderlo antes de construir libremente.',
+)
+const G6_NOTE = l(
+  'Prepare the fianchetto; your bishop will pressure the dark squares and the centre.',
+  'Prepara el fianchetto; tu alfil presionará las casillas negras y el centro.',
+)
+const BG7_NOTE = l(
+  'Put the bishop on the long diagonal before committing your central pawns.',
+  'Coloca el alfil en la gran diagonal antes de comprometer tus peones centrales.',
+)
+
+const CLASSICAL_NOTES = {
+  1: D6_NOTE,
+  3: NF6_NOTE,
+  5: G6_NOTE,
+  7: BG7_NOTE,
+  9: l('Castle early in the Classical line; a safe king lets you strike the centre.', 'Enroca pronto en la línea clásica; un rey seguro te permite golpear el centro.'),
+  11: l('Pin the knight and increase the pressure on d4.', 'Clava al caballo y aumenta la presión sobre d4.'),
+  13: l('Add a second attacker to d4; the centre becomes a target, not a monument.', 'Añade un segundo atacante a d4; el centro se vuelve objetivo, no monumento.'),
+  15: l('Challenge the centre now that your pieces are developed. This is the Pirc counterpunch.', 'Desafía el centro ahora que tus piezas están desarrolladas. Este es el contragolpe de la Pirc.'),
+}
+const AUSTRIAN_NOTES = {
+  1: D6_NOTE,
+  3: NF6_NOTE,
+  5: G6_NOTE,
+  7: BG7_NOTE,
+  9: l('Hit the base of the pawn chain before f4–f5 and e4–e5 become permanent.', 'Golpea la base de la cadena antes de que f4–f5 y e4–e5 se vuelvan permanentes.'),
+  11: l('Attack c5 and pin the recapture; do not panic about the pawn.', 'Ataca c5 y clava la recaptura; no entres en pánico por el peón.'),
+  13: l('Recover the pawn with activity; your queen is central but hard to chase.', 'Recupera el peón con actividad; tu dama está central pero es difícil de expulsar.'),
+  15: l('Pin another defender of the centre and keep asking questions.', 'Clava otro defensor del centro y sigue haciendo preguntas.'),
+}
+const ATTACK150_NOTES = {
+  1: D6_NOTE,
+  3: NF6_NOTE,
+  5: G6_NOTE,
+  7: l('Keep the centre flexible and prepare …b5 before committing the king.', 'Mantén flexible el centro y prepara …b5 antes de comprometer al rey.'),
+  9: l('Expand with tempo ideas: …b4 will chase the knight defending e4.', 'Expándete con ideas de tempo: …b4 expulsará al caballo que defiende e4.'),
+  11: l('Finish the fianchetto before castling into White’s attacking setup.', 'Completa el fianchetto antes de enrocar dentro del esquema de ataque blanco.'),
+}
+const FIANCHETTO_NOTES = {
+  1: D6_NOTE,
+  3: NF6_NOTE,
+  5: G6_NOTE,
+  7: BG7_NOTE,
+  9: l('Castle before counterplay; against a fianchetto, development speed matters most.', 'Enroca antes del contrajuego; contra un fianchetto, la velocidad de desarrollo es lo principal.'),
+  11: l('Strike the centre while White’s knights lack their usual f3 square.', 'Golpea el centro mientras los caballos blancos carecen de su casilla habitual f3.'),
+}
+const H3_NOTES = {
+  1: D6_NOTE,
+  3: NF6_NOTE,
+  5: G6_NOTE,
+  7: BG7_NOTE,
+  9: l('Keep a foothold for …d5 or …b5 while White spends time on h3 and a4.', 'Mantén apoyo para …d5 o …b5 mientras las blancas gastan tiempos en h3 y a4.'),
+  11: l('Castle first; the counterstrike is stronger when your king is safe.', 'Enroca primero; el contragolpe es más fuerte cuando tu rey está seguro.'),
+  13: l('Challenge the centre before White’s quiet space advantage becomes permanent.', 'Desafía el centro antes de que la tranquila ventaja de espacio blanca se vuelva permanente.'),
+}
+const LEVEL2_NOTES = {
+  1: AUSTRIAN_NOTES[1],
+  3: AUSTRIAN_NOTES[3],
+  5: AUSTRIAN_NOTES[5],
+  7: AUSTRIAN_NOTES[7],
+  9: AUSTRIAN_NOTES[9],
+  11: AUSTRIAN_NOTES[11],
+  13: AUSTRIAN_NOTES[13],
+  15: AUSTRIAN_NOTES[15],
+  17: l('Retreat with purpose: the queen stays active and keeps central pressure.', 'Retírate con propósito: la dama sigue activa y mantiene presión central.'),
+  19: l('Attack d4 again and finish development; activity is your compensation.', 'Ataca d4 otra vez y termina el desarrollo; la actividad es tu compensación.'),
+}
+const LEVEL3_NOTES = {
+  1: D6_NOTE,
+  3: NF6_NOTE,
+  5: G6_NOTE,
+  7: BG7_NOTE,
+  9: l('Retreat without shame; the advanced e-pawn is now a fixed target.', 'Retírate sin vergüenza; el peón e avanzado ahora es un objetivo fijo.'),
+  11: l('Attack the base before White consolidates. The avalanche survives only while d4 is safe.', 'Ataca la base antes de que las blancas consoliden. La avalancha solo vive mientras d4 esté segura.'),
+}
+
+const PIRC_SETUP_LESSON: Lesson = {
+  id: 'pirc-setup',
+  category: 'systems',
+  system: 'pirc',
+  level: 1,
+  side: 'b',
+  title: l('Build the Pirc from move one', 'Construye la Pirc desde la primera jugada'),
+  intro: l(
+    'The Pirc only works when the setup is automatic. Play one consistent …d6, …Nf6 and …g6 repertoire by hand: guided first, then from memory, then against White’s five main attacking frames.',
+    'La Pirc solo funciona cuando la estructura es automática. Juega a mano un repertorio coherente con …d6, …Cf6 y …g6: primero guiado, luego de memoria y después contra los cinco marcos principales de ataque blancos.',
+  ),
+  steps: [
+    {
+      kind: 'concept',
+      fen: after(CLASSICAL_WALK),
+      text: l(
+        'This is the Pirc machine: bishop on g7, king safe, pieces pressuring d4, then …e5 challenging the centre. Build the machine yourself.',
+        'Esta es la máquina de la Pirc: alfil en g7, rey seguro, piezas presionando d4 y luego …e5 desafiando el centro. Construye la máquina tú mismo.',
+      ),
+      marks: marks('key', 'g7 d4 e5'),
+    },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: CLASSICAL_WALK, notes: CLASSICAL_NOTES, text: l('Play the Classical setup — follow the arrows and read why every black move matters.', 'Juega la estructura clásica: sigue las flechas y lee por qué importa cada jugada negra.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: CLASSICAL_WALK, notes: CLASSICAL_NOTES, text: l('Now build the Classical Pirc from memory.', 'Ahora construye la Pirc clásica de memoria.') },
+    {
+      kind: 'quiz',
+      fen: after('e4 d6 d4'),
+      text: l('Why must …Nf6 come before …g6 in this repertoire?', '¿Por qué …Cf6 debe ir antes que …g6 en este repertorio?'),
+      options: [
+        l('It attacks e4 and usually provokes Nc3, blocking White’s c-pawn', 'Ataca e4 y normalmente provoca Cc3, bloqueando el peón c blanco'),
+        l('It wins a piece by force', 'Gana una pieza por fuerza'),
+        l('It prevents White from castling', 'Impide que las blancas enroquen'),
+      ],
+      answer: 0,
+      why: l(
+        'The move order is the trick. …Nf6 forces White to spend a move defending e4; after Nc3 the c-pawn is blocked, so the most suffocating c4 structures disappear.',
+        'El orden es el truco. …Cf6 obliga a las blancas a gastar una jugada defendiendo e4; tras Cc3 el peón c queda bloqueado y desaparecen las estructuras más sofocantes con c4.',
+      ),
+      arrows: arrows('key', 'g8f6'),
+    },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: AUSTRIAN_WALK, notes: AUSTRIAN_NOTES, text: l('White chooses the Austrian Attack. Follow the arrows: strike the chain with …c5.', 'Las blancas eligen el Ataque Austriaco. Sigue las flechas: golpea la cadena con …c5.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: AUSTRIAN_WALK, notes: AUSTRIAN_NOTES, text: l('The Austrian counterstrike from memory.', 'El contragolpe contra la Austriaca de memoria.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: ATTACK150_WALK, notes: ATTACK150_NOTES, text: l('White builds the 150 Attack with Be3 and Qd2. From memory: use …c6 and …b5.', 'Las blancas construyen el Ataque 150 con Ae3 y Dd2. De memoria: usa …c6 y …b5.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: FIANCHETTO_WALK, notes: FIANCHETTO_NOTES, text: l('White fianchettoes too. From memory: finish development, then hit with …e5.', 'Las blancas también fianchettan. De memoria: termina el desarrollo y golpea con …e5.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: H3_WALK, notes: H3_NOTES, text: l('White spends time on h3 and a4. From memory: stay compact, then strike …d5.', 'Las blancas gastan tiempo en h3 y a4. De memoria: mantén la compactitud y golpea …d5.') },
+    {
+      kind: 'concept',
+      fen: after(CLASSICAL_WALK),
+      text: l(
+        'You have met five White frames. The first three moves never change; after that, attack the exact centre White built. Space is only strong while it cannot be hit.',
+        'Enfrentaste cinco marcos blancos. Las tres primeras jugadas no cambian; después ataca exactamente el centro que construyeron. El espacio solo es fuerte mientras no pueda golpearse.',
+      ),
+      marks: marks('key', 'g7 d4 e5'),
+    },
+  ],
+}
+
 export const PIRC: Lesson[] = [
+  PIRC_SETUP_LESSON,
   {
     id: 'pirc-1',
     category: 'systems',
     system: 'pirc',
-    level: 1,
+    level: 2,
     side: 'b',
     title: l('The Pirc dare', 'El desafío de la Pirc'),
     intro: l(
@@ -142,13 +294,34 @@ export const PIRC: Lesson[] = [
         ),
         marks: [marks('key', 'd4')[0], marks('key', 'e4')[0]],
       },
+      {
+        kind: 'walk',
+        fen: GAME_START,
+        side: 'b',
+        mode: 'recall',
+        line: CLASSICAL_WALK,
+        notes: CLASSICAL_NOTES,
+        text: l('Rebuild the Classical Pirc until the …e5 counterpunch. Say each reason as you play.', 'Reconstruye la Pirc clásica hasta el contragolpe …e5. Di cada razón mientras juegas.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: CLASSICAL_CHOICE,
+        text: l('White is calmly developed. Start the pressure on d4 with your bishop.', 'Las blancas están desarrolladas con calma. Inicia la presión sobre d4 con tu alfil.'),
+        moves: uci(CLASSICAL_CHOICE, 'Bg4'),
+        why: l(
+          '…Bg4! pins the knight on f3. Together with …Nc6, it turns White’s solid d4 pawn into the target the whole Pirc is built around.',
+          '¡…Ag4! clava al caballo de f3. Junto con …Cc6, convierte el sólido peón d4 blanco en el objetivo alrededor del cual se construye toda la Pirc.',
+        ),
+        arrows: arrows('key', 'c8g4'),
+        marks: marks('key', 'd4'),
+      },
     ],
   },
   {
     id: 'pirc-2',
     category: 'systems',
     system: 'pirc',
-    level: 2,
+    level: 3,
     side: 'b',
     title: l('Counterplay blueprints', 'Planos de contrajuego'),
     intro: l(
@@ -262,13 +435,34 @@ export const PIRC: Lesson[] = [
         arrows: [...arrows('key', 'e7e5'), ...arrows('threat', 'e5d4')],
         marks: marks('key', 'd4'),
       },
+      {
+        kind: 'walk',
+        fen: GAME_START,
+        side: 'b',
+        mode: 'recall',
+        line: 'e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 c5 dxc5 Qa5 Bd3 Qxc5 Qe2 Bg4 Be3 Qa5 O-O Nc6',
+        notes: LEVEL2_NOTES,
+        text: l('Replay the Austrian counterstrike until every black piece joins the pressure on d4.', 'Repite el contragolpe contra la Austriaca hasta que cada pieza negra se una a la presión sobre d4.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: AUSTRIAN_QA5,
+        text: l('White captured your c-pawn. Recover it with activity instead of panic.', 'Las blancas capturaron tu peón c. Recupéralo con actividad en vez de pánico.'),
+        moves: uci(AUSTRIAN_QA5, 'Qa5'),
+        why: l(
+          '…Qa5! attacks the c5 pawn and keeps the queen active. The Pirc often returns material immediately in exchange for piece pressure.',
+          '¡…Da5! ataca el peón de c5 y mantiene activa a la dama. La Pirc suele recuperar material de inmediato a cambio de presión de piezas.',
+        ),
+        arrows: arrows('key', 'd8a5'),
+        marks: marks('weak', 'c5'),
+      },
     ],
   },
   {
     id: 'pirc-3',
     category: 'systems',
     system: 'pirc',
-    level: 3,
+    level: 4,
     side: 'b',
     title: l('Burn the big center', 'Incendia el gran centro'),
     intro: l(
@@ -371,6 +565,27 @@ export const PIRC: Lesson[] = [
           'Tras Dxd8, las negras pueden recapturar con una torre y seguir jugando activamente. El verdadero peligro no es el cambio de damas, sino capturar material con pereza, como muestra el truco …Cxe4/…Axe5.',
         ),
         arrows: arrows('key', 'f8d8'),
+      },
+      {
+        kind: 'walk',
+        fen: GAME_START,
+        side: 'b',
+        mode: 'recall',
+        line: LEVEL3_WALK,
+        notes: LEVEL3_NOTES,
+        text: l('Rebuild the Austrian retreat: save the knight, then hit the base with …c5.', 'Reconstruye la retirada contra la Austriaca: salva el caballo y golpea la base con …c5.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: H3_CHOICE,
+        text: l('White has spent moves on the flanks. Challenge the centre before it hardens.', 'Las blancas gastaron jugadas en los flancos. Desafía el centro antes de que se endurezca.'),
+        moves: uci(H3_CHOICE, 'd5'),
+        why: l(
+          '…d5! is the direct question. Because White invested in h3 and a4, the centre is less supported than it looks.',
+          '¡…d5! es la pregunta directa. Como las blancas invirtieron en h3 y a4, el centro está menos apoyado de lo que parece.',
+        ),
+        arrows: arrows('key', 'd6d5'),
+        marks: marks('key', 'd5'),
       },
     ],
   },

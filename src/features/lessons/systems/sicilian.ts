@@ -34,12 +34,167 @@ export const SICILIAN_INFO: SystemInfo = {
   },
 }
 
+const GAME_START = after('')
+
+const OPEN_LINE = 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7 O-O O-O'
+const ALAPIN_LINE = 'e4 c5 c3 d5 exd5 Qxd5 d4 cxd4 cxd4 Nc6 Nf3 Bg4 Be2 e6 O-O Nf6'
+const CLOSED_LINE = 'e4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6'
+const GRAND_PRIX_LINE = 'e4 c5 f4 Nc6 Nf3 g6 Bb5 Bg7 O-O d6'
+const MORRA_LINE = 'e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 d6 Bc4 e6 O-O Nf6 Qe2 Be7'
+const MOSCOW_LINE = 'e4 c5 Nf3 d6 Bb5+ Bd7 Bxd7+ Qxd7 O-O Nc6 Re1 Nf6 c3 e6'
+const LEVEL1_WALK = 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3'
+const LEVEL2_WALK = 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7 O-O O-O Kh1 Be6 f4 exf4 Bxf4 Nc6 Qd2'
+const LEVEL3_WALK = 'e4 c5 c3 d5 exd5 Qxd5 d4 cxd4 cxd4 Nc6 Nf3 Bg4 Nc3'
+const E5_CHOICE = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2')
+
+const C5_NOTE = l(
+  'Attack d4 sideways instead of copying e4. Counterplay begins immediately.',
+  'Atacas d4 desde el flanco en vez de copiar e4. El contrajuego empieza de inmediato.',
+)
+const D6_NOTE = l(
+  'd6 guards e5 and keeps your position compact before you commit the central pawns.',
+  'd6 protege e5 y mantiene tu posición compacta antes de comprometer los peones centrales.',
+)
+
+const OPEN_NOTES = {
+  1: C5_NOTE,
+  3: D6_NOTE,
+  5: l('Trade the flank pawn for White’s centre pawn. That bargain is the Sicilian.', 'Cambia el peón lateral por el peón central blanco. Ese trueque es la Siciliana.'),
+  7: l('Develop with tempo: the knight attacks e4 and forces White to defend it.', 'Desarrolla con tempo: el caballo ataca e4 y obliga a las blancas a defenderlo.'),
+  9: l('a6 keeps pieces off b5 and prepares …b5. This is the Najdorf move.', 'a6 aleja las piezas de b5 y prepara …b5. Esta es la jugada de la Najdorf.'),
+  11: l('Kick the d4 knight now. You accept the d5 hole because your pieces become active.', 'Expulsa ya al caballo de d4. Aceptas el hueco de d5 porque tus piezas se activan.'),
+  13: l('Develop the bishop and prepare castling; the king must leave the centre.', 'Desarrolla el alfil y prepara el enroque; el rey debe salir del centro.'),
+  15: l('Castle before opening tactics. Your rook is ready for the c- or e-file.', 'Enroca antes de abrir la táctica. Tu torre queda lista para la columna c o e.'),
+}
+const ALAPIN_NOTES = {
+  1: C5_NOTE,
+  3: l('Strike the centre before c3 and d4 become White’s ideal pawn pair.', 'Golpea el centro antes de que c3 y d4 se conviertan en la pareja ideal blanca.'),
+  5: l('Recapture centrally. Your queen is exposed, but White must first develop around it.', 'Recaptura en el centro. Tu dama queda expuesta, pero las blancas primero deben desarrollarse alrededor.'),
+  7: l('Remove White’s central pawn before it gives White a space clamp.', 'Elimina el peón central blanco antes de que dé a las blancas una pinza de espacio.'),
+  9: l('Develop toward d4 and e5; pressure, not passivity, answers the Alapin.', 'Desarrolla hacia d4 y e5; la respuesta a la Alapin es presión, no pasividad.'),
+  11: l('Pin the knight that defends d4. Every piece joins the central fight.', 'Clava al caballo que defiende d4. Cada pieza se une a la lucha central.'),
+  13: l('Open the bishop and solidify the centre; your compact structure is healthy.', 'Abre el alfil y solidifica el centro; tu estructura compacta está sana.'),
+  15: l('Finish development and add another attacker to the central squares.', 'Termina el desarrollo y añade otro atacante a las casillas centrales.'),
+}
+const CLOSED_NOTES = {
+  1: C5_NOTE,
+  3: l('Develop naturally. Without an open c-file yet, piece pressure comes first.', 'Desarrolla con naturalidad. Sin columna c abierta todavía, primero manda la presión de piezas.'),
+  5: l('Fianchetto: the bishop will pressure the centre along the long diagonal.', 'Fianchetta: el alfil presionará el centro por la gran diagonal.'),
+  7: l('Complete the dark-square setup before choosing a pawn break.', 'Completa la estructura de casillas negras antes de elegir una ruptura de peones.'),
+  9: l('Keep the centre compact and prepare …e6, …Nge7 or queenside expansion.', 'Mantén el centro compacto y prepara …e6, …Cge7 o expansión en el flanco de dama.'),
+}
+const GRAND_PRIX_NOTES = {
+  1: C5_NOTE,
+  3: l('Develop naturally and cover d4; do not panic because f4 looks aggressive.', 'Desarrolla con naturalidad y controla d4; no entres en pánico porque f4 parezca agresiva.'),
+  5: l('Fianchetto before the attack starts. The bishop becomes your defensive backbone.', 'Fianchetta antes de que empiece el ataque. El alfil se vuelve tu columna defensiva.'),
+  7: l('Finish the dark-square wall. White’s bishop pin cannot hurt your king yet.', 'Completa el muro de casillas negras. La clavada del alfil aún no daña a tu rey.'),
+  9: l('Keep e5 guarded and the centre compact before choosing counterplay.', 'Mantén e5 defendida y el centro compacto antes de elegir el contrajuego.'),
+}
+const MORRA_NOTES = {
+  1: C5_NOTE,
+  3: l('Trade the flank pawn for White’s centre pawn. That bargain is the Sicilian.', 'Cambia el peón lateral por el peón central blanco. Ese trueque es la Siciliana.'),
+  5: l('Take the pawn, but remember the price: your next moves must be disciplined defence.', 'Toma el peón, pero recuerda el precio: tus próximas jugadas deben ser defensa disciplinada.'),
+  7: l('Develop and cover e5; never grab more pawns while White leads in development.', 'Desarrolla y cubre e5; nunca tomes más peones mientras las blancas lideran el desarrollo.'),
+  9: l('Build a small centre wall: d6 and …e6 keep White’s pieces out.', 'Construye una pequeña muralla central: d6 y …e6 mantienen fuera a las piezas blancas.'),
+  11: l('Complete the wall and open the bishop; development beats greed.', 'Completa la muralla y abre el alfil; el desarrollo vence a la avaricia.'),
+  13: l('Attack e4 and bring the king one step closer to castling.', 'Ataca e4 y acerca al rey un paso más al enroque.'),
+  15: l('Prepare to castle. Once your king is safe, the extra pawn can matter.', 'Prepara el enroque. Cuando tu rey esté seguro, el peón extra puede importar.'),
+}
+const MOSCOW_NOTES = {
+  1: C5_NOTE,
+  3: D6_NOTE,
+  5: l('Block the check and invite the bishop trade; development matters more than keeping both bishops.', 'Bloquea el jaque e invita al cambio de alfiles; el desarrollo importa más que conservar ambos alfiles.'),
+  7: l('Recapture with the queen: it stays active and does not block your pieces.', 'Recaptura con la dama: queda activa y no bloquea a tus piezas.'),
+  9: l('Develop toward d4; the open Sicilian may still arrive on your terms.', 'Desarrolla hacia d4; la Siciliana abierta aún puede llegar en tus términos.'),
+  11: l('Attack e4 and finish kingside development before opening the game.', 'Ataca e4 y completa el desarrollo de rey antes de abrir la partida.'),
+  13: l('Support a later …d5 and keep the position compact.', 'Apoya un posterior …d5 y mantén la posición compacta.'),
+}
+const LEVEL2_NOTES = {
+  1: OPEN_NOTES[1],
+  3: OPEN_NOTES[3],
+  5: OPEN_NOTES[5],
+  7: OPEN_NOTES[7],
+  9: OPEN_NOTES[9],
+  11: OPEN_NOTES[11],
+  13: OPEN_NOTES[13],
+  15: OPEN_NOTES[15],
+  17: l('Develop the last bishop and connect the rooks; every piece must join before the break.', 'Desarrolla el último alfil y conecta las torres; cada pieza debe participar antes de la ruptura.'),
+  19: l('Trade when it opens your pieces; central squares matter more than symmetry.', 'Cambia cuando abra tus piezas; las casillas centrales importan más que la simetría.'),
+  21: l('Add pressure to d4 and e5. Now …d5 is a real threat, not a hope.', 'Añade presión a d4 y e5. Ahora …d5 es una amenaza real, no una esperanza.'),
+}
+const LEVEL3_NOTES = {
+  1: ALAPIN_NOTES[1],
+  3: ALAPIN_NOTES[3],
+  5: ALAPIN_NOTES[5],
+  7: ALAPIN_NOTES[7],
+  9: ALAPIN_NOTES[9],
+  11: ALAPIN_NOTES[11],
+}
+
+const SICILIAN_SETUP: Lesson = {
+  id: 'sicilian-setup',
+  category: 'systems',
+  system: 'sicilian',
+  level: 1,
+  side: 'b',
+  title: l('Build the Sicilian from move one', 'Construye la Siciliana desde la primera jugada'),
+  intro: l(
+    'The Sicilian is not one memorised branch. You will play one consistent …d6 and Najdorf-flavoured repertoire by hand: first guided, then from memory, then against every common anti-Sicilian.',
+    'La Siciliana no es una sola variante memorizada. Jugarás a mano un repertorio coherente con …d6 y sabor Najdorf: primero guiado, luego de memoria y después contra cada antisiciliana común.',
+  ),
+  steps: [
+    {
+      kind: 'concept',
+      fen: after(OPEN_LINE),
+      text: l(
+        'This is your Open Sicilian home: compact centre, knight on f6, bishop on e7, king safe, and the half-open c-file waiting. Build it yourself first.',
+        'Esta es tu casa en la Siciliana abierta: centro compacto, caballo en f6, alfil en e7, rey seguro y la columna c semiabierta esperando. Primero constrúyela tú.',
+      ),
+      marks: marks('key', 'd6 e5 c5'),
+    },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: OPEN_LINE, notes: OPEN_NOTES, text: l('Play the Open Sicilian setup — follow the arrows and read why Black’s moves work.', 'Juega la estructura de la Siciliana abierta: sigue las flechas y lee por qué funcionan las jugadas negras.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: OPEN_LINE, notes: OPEN_NOTES, text: l('Now the same Open Sicilian from memory.', 'Ahora la misma Siciliana abierta de memoria.') },
+    {
+      kind: 'quiz',
+      fen: after('e4 c5 Nf3'),
+      text: l('Why does this repertoire choose 2…d6 before …a6 or …g6?', '¿Por qué este repertorio elige 2…d6 antes que …a6 o …g6?'),
+      options: [
+        l('It keeps the centre compact, guards e5, and leaves every flavour available for one more move', 'Mantiene el centro compacto, protege e5 y deja todos los sabores disponibles una jugada más'),
+        l('It wins the e4 pawn immediately', 'Gana el peón e4 de inmediato'),
+        l('It prevents White from ever playing d4', 'Impide que las blancas jueguen d4 alguna vez'),
+      ],
+      answer: 0,
+      why: l(
+        '…d6 is the flexible backbone. White must declare a plan first; then you can choose the Najdorf structure here without giving away extra information.',
+        '…d6 es la espina dorsal flexible. Las blancas deben declarar primero un plan; luego puedes elegir aquí la estructura Najdorf sin revelar información extra.',
+      ),
+      arrows: arrows('key', 'd7d6'),
+    },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: ALAPIN_LINE, notes: ALAPIN_NOTES, text: l('White chooses the Alapin. Follow the arrows: hit the centre before c3–d4 appears.', 'Las blancas eligen la Alapin. Sigue las flechas: golpea el centro antes de que aparezca c3–d4.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: ALAPIN_LINE, notes: ALAPIN_NOTES, text: l('The Alapin answer from memory.', 'La respuesta a la Alapin de memoria.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: CLOSED_LINE, notes: CLOSED_NOTES, text: l('White closes the Sicilian with 2.Nc3. From memory: develop, fianchetto, stay compact.', 'Las blancas cierran la Siciliana con 2.Cc3. De memoria: desarrolla, fianchetta y mantén la compactitud.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: GRAND_PRIX_LINE, notes: GRAND_PRIX_NOTES, text: l('White plays the Grand Prix with f4. From memory: build the dark-square wall.', 'Las blancas juegan el Gran Prix con f4. De memoria: construye el muro de casillas negras.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: MORRA_LINE, notes: MORRA_NOTES, text: l('White gambits a pawn with the Smith-Morra. From memory: accept carefully, then build the wall.', 'Las blancas gambetan un peón con la Smith-Morra. De memoria: acepta con cuidado y construye la muralla.') },
+    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: MOSCOW_LINE, notes: MOSCOW_NOTES, text: l('White checks with the Moscow. From memory: trade the bishop, develop, stay solid.', 'Las blancas dan jaque con la Moscú. De memoria: cambia el alfil, desarrolla y mantén la solidez.') },
+    {
+      kind: 'concept',
+      fen: after(OPEN_LINE),
+      text: l(
+        'You have answered six White tries. The core never changes: compact centre, fast development, pressure on d4, and no greedy pawn hunting before your king is safe.',
+        'Respondiste a seis intentos blancos. El núcleo no cambia: centro compacto, desarrollo rápido, presión sobre d4 y nada de cazar peones con avaricia antes de poner seguro al rey.',
+      ),
+      marks: marks('key', 'd6 e5 c5'),
+    },
+  ],
+}
+
 export const SICILIAN: Lesson[] = [
+  SICILIAN_SETUP,
   {
     id: 'sicilian-1',
     category: 'systems',
     system: 'sicilian',
-    level: 1,
+    level: 2,
     side: 'b',
     title: l('Sicilian: fight without copying', 'Siciliana: luchar sin copiar'),
     intro: l(
@@ -156,13 +311,39 @@ export const SICILIAN: Lesson[] = [
         ),
         arrows: arrows('plan', 'a7a6 g7g6 b8c6'),
       },
+      {
+        kind: 'walk',
+        fen: GAME_START,
+        side: 'b',
+        mode: 'recall',
+        line: LEVEL1_WALK,
+        notes: {
+          1: OPEN_NOTES[1],
+          3: OPEN_NOTES[3],
+          5: OPEN_NOTES[5],
+          7: OPEN_NOTES[7],
+        },
+        text: l('Rebuild the Open Sicilian from move one, stopping when White has developed the knight.', 'Reconstruye la Siciliana abierta desde la primera jugada, hasta que las blancas desarrollan el caballo.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: OPEN_TRADE,
+        text: l('Develop with tempo. Attack the pawn White must now defend.', 'Desarrolla con tempo. Ataca el peón que las blancas ahora deben defender.'),
+        moves: uci(OPEN_TRADE, 'Nf6'),
+        why: l(
+          '…Nf6! develops a piece and attacks e4. White’s lead in development shrinks because the next move is spent defending, not attacking.',
+          '¡…Cf6! desarrolla una pieza y ataca e4. La ventaja de desarrollo blanca se reduce porque la próxima jugada se gasta defendiendo, no atacando.',
+        ),
+        arrows: arrows('threat', 'f6e4'),
+        marks: marks('key', 'e4'),
+      },
     ],
   },
   {
     id: 'sicilian-2',
     category: 'systems',
     system: 'sicilian',
-    level: 2,
+    level: 3,
     side: 'b',
     title: l('Sicilian: the freeing break', 'Siciliana: la ruptura liberadora'),
     intro: l(
@@ -266,13 +447,34 @@ export const SICILIAN: Lesson[] = [
         arrows: arrows('plan', 'a7a6 b7b5 d7d5'),
         marks: marks('key', 'd5 b5'),
       },
+      {
+        kind: 'walk',
+        fen: GAME_START,
+        side: 'b',
+        mode: 'recall',
+        line: LEVEL2_WALK,
+        notes: LEVEL2_NOTES,
+        text: l('Replay the whole Najdorf road until the …d5 break is ready. Stop and look at the key position.', 'Repite todo el camino Najdorf hasta que la ruptura …d5 esté lista. Detente y observa la posición clave.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: E5_CHOICE,
+        text: l('The knight dominates the centre. Kick it before it settles forever.', 'El caballo domina el centro. Expúlsalo antes de que se instale para siempre.'),
+        moves: uci(E5_CHOICE, 'e5'),
+        why: l(
+          '…e5! drives the knight away and gives your pieces room. The d5 hole is real, but active play and the later …d5 break are the compensation.',
+          '¡…e5! expulsa al caballo y da espacio a tus piezas. El hueco de d5 es real, pero el juego activo y la posterior ruptura …d5 son la compensación.',
+        ),
+        arrows: arrows('key', 'e7e5'),
+        marks: marks('weak', 'd5'),
+      },
     ],
   },
   {
     id: 'sicilian-3',
     category: 'systems',
     system: 'sicilian',
-    level: 3,
+    level: 4,
     side: 'b',
     title: l('Sicilian traps and counterpunches', 'Trampas y contragolpes sicilianos'),
     intro: l(
@@ -363,6 +565,27 @@ export const SICILIAN: Lesson[] = [
           'The Sicilian’s imbalance is fuel. When White spends time grabbing, your half-open files, active bishops and central breaks become tactical weapons.',
           'El desequilibrio siciliano es combustible. Cuando las blancas gastan tiempo tomando, tus columnas semiabiertas, alfiles activos y rupturas centrales se vuelven armas tácticas.',
         ),
+      },
+      {
+        kind: 'walk',
+        fen: GAME_START,
+        side: 'b',
+        mode: 'recall',
+        line: LEVEL3_WALK,
+        notes: LEVEL3_NOTES,
+        text: l('Rebuild the Alapin line until White attacks your queen. This is where the loose-piece trap begins.', 'Reconstruye la línea Alapin hasta que las blancas atacan tu dama. Aquí empieza la trampa de la pieza floja.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bc4 e6 O-O Be7 Bg5'),
+        text: l('White’s bishop on c4 is exposed. Expand with tempo before castling.', 'El alfil blanco de c4 está expuesto. Expándete con tempo antes de enrocar.'),
+        moves: uci(after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bc4 e6 O-O Be7 Bg5'), 'b5'),
+        why: l(
+          '…b5! gains space and hits the bishop before White completes the attacking setup. In the Sicilian, queenside expansion is often a tactical move.',
+          '¡…b5! gana espacio y golpea al alfil antes de que las blancas completen el ataque. En la Siciliana, la expansión de dama suele ser una jugada táctica.',
+        ),
+        arrows: arrows('key', 'b7b5'),
+        marks: marks('key', 'b5'),
       },
     ],
   },

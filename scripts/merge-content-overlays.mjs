@@ -9,6 +9,9 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs'
 const LANGS = ['fr', 'it', 'zh', 'ja', 'pl']
 const DIR = 'content-staging'
 const dry = process.argv.includes('--dry')
+// --only a,b: merge just these authors' fragments (others may be mid-edit in the same tree)
+const onlyArg = process.argv.indexOf('--only')
+const only = onlyArg > 0 ? new Set(process.argv[onlyArg + 1].split(',')) : null
 // only fragments of modules the integrator has verified (scripts/verified-lessons.txt) are merged;
 const verified = new Set(readFileSync('scripts/verified-lessons.txt', 'utf8').split(/\s+/).filter(Boolean).map((x) => x.split('/').pop()))
 
@@ -24,7 +27,7 @@ if (!existsSync(DIR)) {
   process.exit(0)
 }
 for (const lang of LANGS) {
-  const files = readdirSync(DIR).filter((f) => f.endsWith(`.${lang}.json`) && verified.has(f.slice(0, -`.${lang}.json`.length)))
+  const files = readdirSync(DIR).filter((f) => f.endsWith(`.${lang}.json`) && verified.has(f.slice(0, -`.${lang}.json`.length)) && (!only || only.has(f.slice(0, -`.${lang}.json`.length))))
   if (!files.length) continue
   const path = `src/i18n/content/${lang}.json`
   const overlay = JSON.parse(readFileSync(path, 'utf8'))

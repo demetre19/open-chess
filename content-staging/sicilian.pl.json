@@ -12,13 +12,16 @@
         "Co czyni półotwartą linię c cenną?",
         "2.c3 to wariant Alapina: białe chcą zagrać d4 z odbiciem pionem, unikając twojej otwartej Sycylii. Ale c3 nie rozwija figury i blokuje najlepsze pole dla skoczka.",
         "Dlaczego na Alapina odpowiada się szybkim …d5?",
-        "Teraz wybierz smak. …a6 to elastyczny Najdorf, …g6 to Smok z gońcem na długiej przekątnej, a …Nc6 to droga klasyczna. Pierwsze ruchy są wspólne; plany już nie."
+        "Teraz wybierz smak. …a6 to elastyczny Najdorf, …g6 to Smok z gońcem na długiej przekątnej, a …Nc6 to droga klasyczna. Pierwsze ruchy są wspólne; plany już nie.",
+        "Odbuduj otwartą Sycylię od pierwszego ruchu, zatrzymując się, gdy biały rozwinie skoczka.",
+        "Rozwijaj z tempem. Atakuj piona, którego biały musi teraz bronić."
       ],
       "why": {
         "1": "Układ sycylijski to asymetria. Twój pion c jest mniej centralny niż pion d białych, więc gdy dojdzie do wymiany, zachowujesz większy wpływ na centrum i zyskujesz półotwartą linię.",
         "2": "Oto układ: twój pion c znika, ale znika też pion d białych. Zyskujesz półotwartą linię c i zachowujesz dwa piony centralne przeciwko jednemu białych.",
         "5": "Twoja wieża i hetman później żyją na c8, c7 lub b6. Jeśli białe zrobią długą roszadę, ta sama linia staje się taranem wymierzonym w c3 i króla za nim.",
-        "7": "Warianty antysycylijskie to nie magia. Jeśli białe tracą czas na ustawianie pionów zamiast rozwijać figury, musisz wykorzystać to tempo, by samemu uderzyć w centrum."
+        "7": "Warianty antysycylijskie to nie magia. Jeśli białe tracą czas na ustawianie pionów zamiast rozwijać figury, musisz wykorzystać to tempo, by samemu uderzyć w centrum.",
+        "10": "…Nf6! rozwija figurę i atakuje e4. Przewaga białego w rozwoju maleje, bo następny ruch poświęci na obronę, a nie na atak."
       },
       "options": {
         "1": [
@@ -36,6 +39,14 @@
           "Od razu matuje białe",
           "Trzyma wszystkie figury na ostatniej linii"
         ]
+      },
+      "notes": {
+        "9": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "d6 pilnuje e5 i utrzymuje zwartą pozycję, zanim zdecydujesz się na piony w centrum.",
+          "5": "Wymień piona skrzydłowego za piona centralnego przeciwnika. To jest esencja Sycylii.",
+          "7": "Rozwijaj z tempem: skoczek atakuje e4 i zmusza białego do obrony."
+        }
       }
     },
     "sicilian-2": {
@@ -49,13 +60,16 @@
         "Dlaczego pasywna obrona zwykle przegrywa przy roszadach na przeciwne skrzydła?",
         "Twoje figury są rozwinięte, a cofnięty pion jest gotowy zniknąć. Znajdź ucieczkę z więzienia.",
         "Skoczek i pion b białych są jednocześnie niebronione. Użyj hetmana, by zaatakować oba.",
-        "Jeśli białe odmawiają d4, grając Zamkniętą Sycylię, nie graj schematami. Nie ma jeszcze otwartej linii c. Rozszerz się przez …a6 i …b5 albo przygotuj centralne uderzenie …d5."
+        "Jeśli białe odmawiają d4, grając Zamkniętą Sycylię, nie graj schematami. Nie ma jeszcze otwartej linii c. Rozszerz się przez …a6 i …b5 albo przygotuj centralne uderzenie …d5.",
+        "Powtórz całą drogę Najdorfa aż do przygotowania przebicia …d5. Zatrzymaj się i przyjrzyj kluczowej pozycji.",
+        "Skoczek dominuje w centrum. Przepędź go, zanim osiądzie na stałe."
       ],
       "why": {
         "1": "…a6 to zarazem tarcza i włócznia. Figury białych nie mogą łatwo używać b5, a …b5 może zdobywać przestrzeń i przepędzać skoczka, który broni centrum białych.",
         "4": "Nie zbudujesz muru przeciwko nawałnicy pionów na zawsze. Potrzebujesz własnych groźb na linii c i w centrum, by białe też musiały tracić ruchy na obronę.",
         "5": "…d5! usuwa cofniętego piona, otwiera twoje gońce i kwestionuje e4, zanim białe zdążą zablokować d5. Wyczucie czasu to wszystko: za wcześnie i ten sam ruch po prostu traci piona.",
-        "6": "…Qb6! atakuje d4 i b2. To nie jest sam w sobie tani trik: zmusza białe do rozwiązania dwóch problemów i często kosztuje ruch Nb3 lub inne tempo."
+        "6": "…Qb6! atakuje d4 i b2. To nie jest sam w sobie tani trik: zmusza białe do rozwiązania dwóch problemów i często kosztuje ruch Nb3 lub inne tempo.",
+        "9": "…e5! przepędza skoczka i daje twoim figurom przestrzeń. Luka na d5 jest realna, ale aktywna gra i późniejsze przebicie …d5 to rekompensata."
       },
       "options": {
         "1": [
@@ -68,6 +82,21 @@
           "Roszada na skrzydle hetmańskim jest nielegalna w Sycylii",
           "Czarne muszą natychmiast wymienić hetmany"
         ]
+      },
+      "notes": {
+        "8": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "d6 pilnuje e5 i utrzymuje zwartą pozycję, zanim zdecydujesz się na piony w centrum.",
+          "5": "Wymień piona skrzydłowego za piona centralnego przeciwnika. To jest esencja Sycylii.",
+          "7": "Rozwijaj z tempem: skoczek atakuje e4 i zmusza białego do obrony.",
+          "9": "a6 trzyma figury z dala od b5 i przygotowuje …b5. To jest ruch Najdorfa.",
+          "11": "Przepędź skoczka z d4 już teraz. Akceptujesz lukę na d5, bo twoje figury stają się aktywne.",
+          "13": "Rozwiń gońca i przygotuj roszadę; król musi opuścić centrum.",
+          "15": "Zrób roszadę przed otwarciem taktyki. Twoja wieża jest gotowa na linię c lub e.",
+          "17": "Rozwiń ostatniego gońca i połącz wieże; każda figura musi dołączyć przed przebiciem.",
+          "19": "Wymieniaj, gdy otwiera to twoje figury; pola centralne są ważniejsze niż symetria.",
+          "21": "Dodaj presję na d4 i e5. Teraz …d5 to realna groźba, a nie nadzieja."
+        }
       }
     },
     "sicilian-3": {
@@ -80,7 +109,9 @@
         "Gambit skrzydłowy odciąga twojego piona na bok. Na grę skrzydłem odpowiadaj centrum.",
         "Król białych chowa się za skoczkiem na c3. Rozerwij mur smoczą ofiarą wymienną.",
         "Białe mogą zbić twojego skoczka na d7. Najpierw zbij gońca, potem przepędź chciwego hetmana.",
-        "Co łączy te sycylijskie pułapki?"
+        "Co łączy te sycylijskie pułapki?",
+        "Odbuduj linię Alapina aż do momentu, gdy biały zaatakuje twojego hetmana. Tu zaczyna się pułapka na luźną figurę.",
+        "Goniec białego na c4 jest odsłonięty. Zdobądź przestrzeń z tempem przed roszadą."
       ],
       "why": {
         "1": "Bxf3! usuwa skoczka. Jeśli białe chciwie zbiją twojego hetmana, Bxd1 zbija ich hetmana pierwszy; czarne wychodzą z dodatkową lekką figurą. Luźne hetmany wymagają czujności na luźne figury.",
@@ -88,7 +119,8 @@
         "3": "…d5! to kara. Białe tracą ruchy na krańcu planszy, więc otwierasz centrum, zanim piony skrzydła hetmańskiego staną się prawdziwym atakiem.",
         "4": "Rxc3! oddaje wieżę za skoczka, ale bxc3 zostawia króla białych twarzą w twarz z twoim hetmanem i wieżami na zrujnowanych pionach. W Smoku to plan, nie przypadkowa ofiara.",
         "5": "Bxf6! to pułapka na hetmana. Jeśli Qxd7, Rfd8 wiąże hetmana z linią d; pola ucieczki są kontrolowane przez figury czarnych i białe muszą drogo zapłacić za jej ratunek.",
-        "6": "Niesymetria Sycylii to paliwo. Gdy białe tracą czas na łapanie materiału, twoje półotwarte linie, aktywne gońce i centralne przełamania stają się bronią taktyczną."
+        "6": "Niesymetria Sycylii to paliwo. Gdy białe tracą czas na łapanie materiału, twoje półotwarte linie, aktywne gońce i centralne przełamania stają się bronią taktyczną.",
+        "8": "…b5! zdobywa przestrzeń i uderza w gońca, zanim biały dokończy atakujące ustawienie. W Sycylii ekspansja na skrzydle hetmańskim to często ruch taktyczny."
       },
       "options": {
         "6": [
@@ -96,6 +128,118 @@
           "Czarne uczą się na pamięć dwudziestu ruchów komputera",
           "Pion c zawsze wraca na c5"
         ]
+      },
+      "notes": {
+        "7": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "Uderz w centrum, zanim c3 i d4 staną się idealną parą pionów białego.",
+          "5": "Odbij centralnie. Twój hetman jest odsłonięty, ale biały musi najpierw rozwijać się wokół niego.",
+          "7": "Zdejmij centralnego piona białego, zanim da mu przewagę przestrzeni.",
+          "9": "Rozwijaj w stronę d4 i e5; na Alapina odpowiada się presją, nie pasywnością.",
+          "11": "Zwiąż skoczka, który broni d4. Każda figura dołącza do walki o centrum."
+        }
+      }
+    },
+    "sicilian-setup": {
+      "title": "Zbuduj Sycylię od pierwszego ruchu",
+      "intro": "Sycylia to nie jedna wyuczona linia. Sam zbudujesz spójny repertuar z …d6 w stylu Najdorf: najpierw prowadzony, potem z pamięci, a na końcu przeciwko każdej popularnej antysycylii.",
+      "steps": [
+        "To jest twój dom w otwartej Sycylii: zwarte centrum, skoczek na f6, goniec na e7, bezpieczny król i półotwarta linia c w zanadrzu. Najpierw zbuduj to sam.",
+        "Zagraj ustawienie otwartej Sycylii — podążaj za strzałkami i przeczytaj, dlaczego ruchy czarnego działają.",
+        "Teraz ta sama otwarta Sycylia z pamięci.",
+        "Dlaczego ten repertuar wybiera 2…d6 przed …a6 lub …g6?",
+        "Biały wybiera wariant Alapina. Podążaj za strzałkami: uderz w centrum, zanim pojawi się c3–d4.",
+        "Odpowiedź na Alapina z pamięci.",
+        "Biały zamyka Sycylię przez 2.Nc3. Z pamięci: rozwijaj, fianchettuj, zostań zwarty.",
+        "Biały gra Grand Prix z f4. Z pamięci: zbuduj mur na czarnych polach.",
+        "Biały poświęca piona w gambicie Smith-Morra. Z pamięci: przyjmij ostrożnie, potem zbuduj mur.",
+        "Biały szachuje w wariancie moskiewskim. Z pamięci: wymień gońca, rozwijaj, graj solidnie.",
+        "Odpowiedziałeś na sześć prób białego. Rdzeń się nie zmienia: zwarte centrum, szybki rozwój, presja na d4 i żadnego chciwego polowania na piony, zanim król będzie bezpieczny."
+      ],
+      "why": {
+        "3": "…d6 to elastyczny fundament. Biały musi najpierw ujawnić plan, a wtedy możesz wybrać strukturę Najdorfa bez zdradzania dodatkowych informacji."
+      },
+      "options": {
+        "3": [
+          "Utrzymuje zwarte centrum, pilnuje e5 i zostawia wszystkie warianty otwarte jeszcze przez jeden ruch",
+          "Natychmiast wygrywa piona e4",
+          "Uniemożliwia białemu zagranie d4 na zawsze"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "d6 pilnuje e5 i utrzymuje zwartą pozycję, zanim zdecydujesz się na piony w centrum.",
+          "5": "Wymień piona skrzydłowego za piona centralnego przeciwnika. To jest esencja Sycylii.",
+          "7": "Rozwijaj z tempem: skoczek atakuje e4 i zmusza białego do obrony.",
+          "9": "a6 trzyma figury z dala od b5 i przygotowuje …b5. To jest ruch Najdorfa.",
+          "11": "Przepędź skoczka z d4 już teraz. Akceptujesz lukę na d5, bo twoje figury stają się aktywne.",
+          "13": "Rozwiń gońca i przygotuj roszadę; król musi opuścić centrum.",
+          "15": "Zrób roszadę przed otwarciem taktyki. Twoja wieża jest gotowa na linię c lub e."
+        },
+        "2": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "d6 pilnuje e5 i utrzymuje zwartą pozycję, zanim zdecydujesz się na piony w centrum.",
+          "5": "Wymień piona skrzydłowego za piona centralnego przeciwnika. To jest esencja Sycylii.",
+          "7": "Rozwijaj z tempem: skoczek atakuje e4 i zmusza białego do obrony.",
+          "9": "a6 trzyma figury z dala od b5 i przygotowuje …b5. To jest ruch Najdorfa.",
+          "11": "Przepędź skoczka z d4 już teraz. Akceptujesz lukę na d5, bo twoje figury stają się aktywne.",
+          "13": "Rozwiń gońca i przygotuj roszadę; król musi opuścić centrum.",
+          "15": "Zrób roszadę przed otwarciem taktyki. Twoja wieża jest gotowa na linię c lub e."
+        },
+        "4": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "Uderz w centrum, zanim c3 i d4 staną się idealną parą pionów białego.",
+          "5": "Odbij centralnie. Twój hetman jest odsłonięty, ale biały musi najpierw rozwijać się wokół niego.",
+          "7": "Zdejmij centralnego piona białego, zanim da mu przewagę przestrzeni.",
+          "9": "Rozwijaj w stronę d4 i e5; na Alapina odpowiada się presją, nie pasywnością.",
+          "11": "Zwiąż skoczka, który broni d4. Każda figura dołącza do walki o centrum.",
+          "13": "Otwórz gońca i umocnij centrum; twoja zwarta struktura jest zdrowa.",
+          "15": "Dokończ rozwój i dodaj kolejnego atakującego do walki o pola centralne."
+        },
+        "5": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "Uderz w centrum, zanim c3 i d4 staną się idealną parą pionów białego.",
+          "5": "Odbij centralnie. Twój hetman jest odsłonięty, ale biały musi najpierw rozwijać się wokół niego.",
+          "7": "Zdejmij centralnego piona białego, zanim da mu przewagę przestrzeni.",
+          "9": "Rozwijaj w stronę d4 i e5; na Alapina odpowiada się presją, nie pasywnością.",
+          "11": "Zwiąż skoczka, który broni d4. Każda figura dołącza do walki o centrum.",
+          "13": "Otwórz gońca i umocnij centrum; twoja zwarta struktura jest zdrowa.",
+          "15": "Dokończ rozwój i dodaj kolejnego atakującego do walki o pola centralne."
+        },
+        "6": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "Rozwijaj naturalnie. Bez otwartej linii c najpierw liczy się presja figur.",
+          "5": "Fianchetto: goniec będzie naciskał centrum wzdłuż długiej przekątnej.",
+          "7": "Dokończ ustawienie na czarnych polach, zanim wybierzesz przebicie pionem.",
+          "9": "Utrzymaj zwarte centrum i przygotuj …e6, …Nge7 albo ekspansję na skrzydle hetmańskim."
+        },
+        "7": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "Rozwijaj naturalnie i pilnuj d4; nie panikuj, bo f4 wygląda agresywnie.",
+          "5": "Fianchetto zanim zacznie się atak. Goniec stanie się twoim fundamentem obronnym.",
+          "7": "Dokończ mur na czarnych polach. Wiązanie gońcem białego nie zagrozi jeszcze twojemu królowi.",
+          "9": "Pilnuj e5 i utrzymuj zwarte centrum przed wyborem kontrgry."
+        },
+        "8": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "Wymień piona skrzydłowego za piona centralnego przeciwnika. To jest esencja Sycylii.",
+          "5": "Weź piona, ale pamiętaj cenę: kolejne ruchy muszą być zdyscyplinowaną obroną.",
+          "7": "Rozwijaj i pilnuj e5; nigdy nie łap więcej pionów, gdy biały ma przewagę w rozwoju.",
+          "9": "Zbuduj mały mur w centrum: d6 i …e6 trzymają figury białego z daleka.",
+          "11": "Dokończ mur i otwórz gońca; rozwój bije chciwość.",
+          "13": "Atakuj e4 i zbliżaj króla do roszady.",
+          "15": "Przygotuj roszadę. Gdy król będzie bezpieczny, dodatkowy pion może się liczyć."
+        },
+        "9": {
+          "1": "Atakuj d4 z boku zamiast kopiować e4. Kontrgra zaczyna się natychmiast.",
+          "3": "d6 pilnuje e5 i utrzymuje zwartą pozycję, zanim zdecydujesz się na piony w centrum.",
+          "5": "Zasłoń szacha i zaproś wymianę gońców; rozwój jest ważniejszy niż zatrzymanie obu gońców.",
+          "7": "Odbij hetmanem: pozostaje aktywny i nie blokuje twoich figur.",
+          "9": "Rozwijaj w stronę d4; otwarta Sycylia wciąż może nadejść na twoich warunkach.",
+          "11": "Atakuj e4 i dokończ rozwój królewskiego skrzydła przed otwarciem gry.",
+          "13": "Wspieraj późniejsze …d5 i utrzymuj zwartą pozycję."
+        }
       }
     }
   },
