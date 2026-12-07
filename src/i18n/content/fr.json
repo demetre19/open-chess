@@ -2249,6 +2249,81 @@
           "Il ne peut jamais être bloqué"
         ]
       }
+    },
+    "london-setup": {
+      "title": "Construis le Londres dès le premier coup",
+      "intro": "Avant tout plan, la structure doit être dans tes mains. Tu vas la jouer toi-même dès le premier coup : d’abord en suivant les flèches, puis de mémoire, puis contre les réponses qui la changent.",
+      "steps": [
+        "Voici où tu vas : la pyramide c3–d4–e3, les deux fous sortis, les cavaliers en f3 et d2. Huit coups. Maintenant construis-la toi-même.",
+        "Joue toute la structure — suis les flèches et lis pourquoi chaque coup est joué.",
+        "Maintenant de mémoire. Même structure, sans flèches.",
+        "Pourquoi Ff4 vient-il avant e3 dans le Londres ?",
+        "Les Noirs jouent …g6. Suis les flèches : le Londres devient agressif.",
+        "La ligne avec …g6 de mémoire.",
+        "Les Noirs frappent tôt avec …c5 et …Db6. De mémoire — garde la pyramide.",
+        "Les Noirs copient avec …Ff5. De mémoire — punis le b7 non défendu.",
+        "Tu l’as construite de quatre façons. Les deux premiers coups toujours identiques ; puis la pyramide contre le jeu calme, Cc3–e4 contre …g6, Db3 contre …Db6, c4 contre …Ff5. Ensuite : les plans."
+      ],
+      "why": {
+        "3": "e3 ferme la diagonale c1–h6. Sors d’abord le fou et il reste actif toute la partie ; joue e3 avant et tu obtiens un Colle passif."
+      },
+      "options": {
+        "3": [
+          "Après e3, le fou serait enfermé derrière ses propres pions",
+          "Ff4 attaque la dame noire",
+          "e3 est un coup faible dans toute ouverture"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 prend le centre et ouvre la route au fou de cases noires.",
+          "2": "Le fou sort maintenant — avant que e3 ne lui ferme la porte. Cet ordre de coups, c’est le Londres.",
+          "4": "e3 soutient d4 et ouvre la diagonale du fou de cases blanches.",
+          "6": "Le cavalier protège d4 et vise e5 — la case pour laquelle tout le système se bat.",
+          "8": "Les Noirs proposent l’échange des fous : recule en g3. S’ils prennent, hxg3 t’ouvre la colonne h.",
+          "10": "Le second fou vise h7 — droit sur le roi roqué.",
+          "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
+          "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3."
+        },
+        "2": {
+          "0": "d4 prend le centre et ouvre la route au fou de cases noires.",
+          "2": "Le fou sort maintenant — avant que e3 ne lui ferme la porte. Cet ordre de coups, c’est le Londres.",
+          "4": "e3 soutient d4 et ouvre la diagonale du fou de cases blanches.",
+          "6": "Le cavalier protège d4 et vise e5 — la case pour laquelle tout le système se bat.",
+          "8": "Les Noirs proposent l’échange des fous : recule en g3. S’ils prennent, hxg3 t’ouvre la colonne h.",
+          "10": "Le second fou vise h7 — droit sur le roi roqué.",
+          "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
+          "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3."
+        },
+        "4": {
+          "0": "Même premier coup : d4.",
+          "2": "Contre …Cf6, le fou sort quand même en premier.",
+          "4": "Les Noirs font un fianchetto — change de plan : Cc3 prépare e4 pour un grand centre.",
+          "6": "e4 : les deux pions centraux côte à côte, le fou déjà sorti.",
+          "8": "Dd2 relie dame et fou — Fh6 échangera ensuite le meilleur défenseur noir.",
+          "10": "Roque long, puis h4–h5 contre le roi en fianchetto."
+        },
+        "5": {
+          "0": "Même premier coup : d4.",
+          "2": "Contre …Cf6, le fou sort quand même en premier.",
+          "4": "Les Noirs font un fianchetto — change de plan : Cc3 prépare e4 pour un grand centre.",
+          "6": "e4 : les deux pions centraux côte à côte, le fou déjà sorti.",
+          "8": "Dd2 relie dame et fou — Fh6 échangera ensuite le meilleur défenseur noir.",
+          "10": "Roque long, puis h4–h5 contre le roi en fianchetto."
+        },
+        "6": {
+          "0": "d4 — le début ne change jamais.",
+          "2": "Ff4, même contre un …c5 précoce.",
+          "4": "Ne prends pas en c5 — e3 garde d4 solide et développe.",
+          "6": "c3 : encore la pyramide, ainsi …cxd4 ne gagne rien.",
+          "8": "…Db6 attaque b2 : Db3 le couvre et propose l’échange des dames."
+        },
+        "7": {
+          "0": "d4.",
+          "2": "Ff4 — les Noirs te copient avec …Ff5.",
+          "4": "Le fou noir a laissé b7 derrière lui : passe à c4 — Db3 attaquera le pion b7 non défendu."
+        }
+      }
     }
   },
   "bots": {

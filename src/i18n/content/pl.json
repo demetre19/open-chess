@@ -2249,6 +2249,81 @@
           "Nigdy nie może być zablokowany"
         ]
       }
+    },
+    "london-setup": {
+      "title": "Zbuduj system londyński od pierwszego ruchu",
+      "intro": "Zanim pojawi się jakikolwiek plan, ustawienie musi siedzieć w twoich rękach. Zagrasz je sam od pierwszego ruchu: najpierw za strzałkami, potem z pamięci, a potem przeciw odpowiedziom, które je zmieniają.",
+      "steps": [
+        "Tu zmierzasz: piramida c3–d4–e3, oba gońce wyprowadzone, skoczki na f3 i d2. Osiem ruchów. Teraz zbuduj to sam.",
+        "Zagraj całe ustawienie — podążaj za strzałkami i czytaj, dlaczego gra się każdy ruch.",
+        "Teraz z pamięci. To samo ustawienie, bez strzałek.",
+        "Dlaczego w systemie londyńskim Gf4 przychodzi przed e3?",
+        "Czarne grają …g6. Podążaj za strzałkami: system londyński staje się agresywny.",
+        "Wariant z …g6 z pamięci.",
+        "Czarne uderzają wcześnie przez …c5 i …Hb6. Z pamięci — utrzymaj piramidę.",
+        "Czarne naśladują cię przez …Gf5. Z pamięci — ukarz niebroniony b7.",
+        "Zbudowałeś to na cztery sposoby. Pierwsze dwa ruchy zawsze takie same; potem piramida przeciw spokojnej grze, Sc3–e4 przeciw …g6, Hb3 przeciw …Hb6, c4 przeciw …Gf5. Dalej: plany."
+      ],
+      "why": {
+        "3": "e3 zamyka przekątną c1–h6. Wyprowadź najpierw gońca, a będzie aktywny przez całą partię; zagraj najpierw e3, a dostaniesz pasywnego Colle."
+      },
+      "options": {
+        "3": [
+          "Po e3 goniec zostałby zamknięty za własnymi pionami",
+          "Gf4 atakuje czarnego hetmana",
+          "e3 jest słabym ruchem w każdym debiucie"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 zajmuje centrum i otwiera drogę gońcowi czarnopolowemu.",
+          "2": "Goniec wychodzi teraz — zanim e3 zamknie mu drzwi. Ta kolejność ruchów to system londyński.",
+          "4": "e3 wspiera d4 i otwiera przekątną gońca białopolowego.",
+          "6": "Skoczek broni d4 i celuje w e5 — pole, o które walczy cały system.",
+          "8": "Czarne proponują wymianę gońców: cofnij się na g3. Jeśli wezmą, hxg3 otworzy ci linię h.",
+          "10": "Drugi goniec celuje w h7 — prosto w zroszowanego króla.",
+          "12": "c3 domyka piramidę c3–d4–e3: d4 nie da się już podkopać.",
+          "14": "Skoczek idzie na d2, nie na c3 — c3 należy do piona, a z d2 wspiera e4 i f3."
+        },
+        "2": {
+          "0": "d4 zajmuje centrum i otwiera drogę gońcowi czarnopolowemu.",
+          "2": "Goniec wychodzi teraz — zanim e3 zamknie mu drzwi. Ta kolejność ruchów to system londyński.",
+          "4": "e3 wspiera d4 i otwiera przekątną gońca białopolowego.",
+          "6": "Skoczek broni d4 i celuje w e5 — pole, o które walczy cały system.",
+          "8": "Czarne proponują wymianę gońców: cofnij się na g3. Jeśli wezmą, hxg3 otworzy ci linię h.",
+          "10": "Drugi goniec celuje w h7 — prosto w zroszowanego króla.",
+          "12": "c3 domyka piramidę c3–d4–e3: d4 nie da się już podkopać.",
+          "14": "Skoczek idzie na d2, nie na c3 — c3 należy do piona, a z d2 wspiera e4 i f3."
+        },
+        "4": {
+          "0": "Ten sam pierwszy ruch: d4.",
+          "2": "Przeciw …Sf6 goniec i tak wychodzi pierwszy.",
+          "4": "Czarne robią fianchetto — zmień plan: Sc3 przygotowuje e4 do wielkiego centrum.",
+          "6": "e4: oba piony centralne obok siebie, goniec już wyprowadzony.",
+          "8": "Hd2 łączy hetmana z gońcem — potem Gh6 wymieni najlepszego obrońcę czarnych.",
+          "10": "Długa roszada, a potem h4–h5 przeciw królowi za fianchetto."
+        },
+        "5": {
+          "0": "Ten sam pierwszy ruch: d4.",
+          "2": "Przeciw …Sf6 goniec i tak wychodzi pierwszy.",
+          "4": "Czarne robią fianchetto — zmień plan: Sc3 przygotowuje e4 do wielkiego centrum.",
+          "6": "e4: oba piony centralne obok siebie, goniec już wyprowadzony.",
+          "8": "Hd2 łączy hetmana z gońcem — potem Gh6 wymieni najlepszego obrońcę czarnych.",
+          "10": "Długa roszada, a potem h4–h5 przeciw królowi za fianchetto."
+        },
+        "6": {
+          "0": "d4 — początek nigdy się nie zmienia.",
+          "2": "Gf4, nawet przeciw wczesnemu …c5.",
+          "4": "Nie bij na c5 — e3 trzyma d4 mocno i rozwija.",
+          "6": "c3: znów piramida, więc …cxd4 nic nie zyskuje.",
+          "8": "…Hb6 atakuje b2: Hb3 go broni i proponuje wymianę hetmanów."
+        },
+        "7": {
+          "0": "d4.",
+          "2": "Gf4 — czarne naśladują cię przez …Gf5.",
+          "4": "Czarny goniec zostawił b7 za sobą: przejdź na c4 — Hb3 zaatakuje niebronionego piona b7."
+        }
+      }
     }
   },
   "bots": {

@@ -23,6 +23,8 @@ import { unlock } from '../achievements/achievements'
 import { describeWhy } from '../review/Coach'
 import { uciArrow } from '../../board/shapes'
 import { hasDrill, partAvailable } from './systems/drill'
+import { useWalk } from './useWalk'
+import { kvGet, kvSet } from '../../db/db'
 import type { Arrow } from './lessonData'
 
 /**
@@ -45,6 +47,20 @@ function updateProgress(lessonId: string, change: (row: LessonProgressRow | unde
     })
   })
 }
+
+/**
+ * A mistake waiting in the lesson's fix round — the Lotus loop: after the last step only the
+ * mistakes are replayed, a wrong redo goes back in the queue, and unfixed ones are kept per
+ * lesson so the next visit opens with them. Either a whole step (a puzzle, a quiz) or one
+ * position of a walk (the right move, asked again on its own).
+ */
+interface FixItem {
+  src: number
+  fen?: string
+  uci?: string
+  ply?: number
+}
+const mistakesKey = (lessonId: string) => `lessonMistakes:${lessonId}`
 
 type State = 'playing' | 'wrong' | 'stepDone' | 'failed' | 'thinking'
 /** teaching arrows in chessground's brushes: plans green, threats red, routes blue, the key idea yellow */
@@ -92,7 +108,61 @@ export default function LessonPlayer() {
     }
   }, [lesson])
   const [finished, setFinished] = useState(false)
-  const step: LessonStep | undefined = lesson?.steps[stepIdx]
+  const [mistakes, setMistakes] = useState<FixItem[]>([])
+  const [fixQueue, setFixQueue] = useState<FixItem[] | null>(null)
+  const fixItem = fixQueue?.length ? fixQueue[0] : null
+  const fixing = !!fixItem
+  const fixingRef = useRef(false)
+  fixingRef.current = fixing
+  /** a wrong answer while redoing the current fix item: it goes back in the queue */
+  const fixMissed = useRef(false)
+  const baseStep: LessonStep | undefined = lesson?.steps[fixItem ? fixItem.src : stepIdx]
+  // a walk position redone on its own is a one-move puzzle, its reason the walk's note for that move
+  const step: LessonStep | undefined = useMemo(
+    () =>
+      fixItem?.fen && fixItem.uci && baseStep?.kind === 'walk'
+        ? { kind: 'puzzle', fen: fixItem.fen, text: { en: '', es: '' }, moves: [fixItem.uci], why: baseStep.notes?.[fixItem.ply ?? -1] }
+        : baseStep,
+    [fixItem, baseStep],
+  )
+  /** the index the step's texts are keyed by: the original step, also while redoing it */
+  const keyIdx = fixItem ? fixItem.src : stepIdx
+
+  // stored mistakes of this lesson: those that still match its steps
+  useEffect(() => {
+    setFixQueue(null)
+    setMistakes([])
+    if (!lesson) return
+    let live = true
+    void kvGet<FixItem[]>(mistakesKey(lesson.id), []).then((items) => {
+      if (!live) return
+      setMistakes(
+        items.filter((it) => {
+          const st = lesson.steps[it.src]
+          if (!st) return false
+          if (!it.fen) return st.kind === 'puzzle' || st.kind === 'quiz'
+          if (st.kind !== 'walk' || !it.uci) return false
+          return !!playUci(new Chess(it.fen), it.uci)
+        }),
+      )
+    })
+    return () => {
+      live = false
+    }
+  }, [lesson])
+  const storeMistakes = (items: FixItem[]) => {
+    setMistakes(items)
+    if (lesson) void kvSet(mistakesKey(lesson.id), items)
+  }
+  const sameItem = (a: FixItem, b: FixItem) => a.src === b.src && (a.fen ?? '') === (b.fen ?? '')
+  const addMistake = (item: FixItem) => {
+    if (fixingRef.current) return
+    setMistakes((cur) => {
+      const next = cur.some((m) => sameItem(m, item)) ? cur : [...cur, item]
+      if (lesson && next !== cur) void kvSet(mistakesKey(lesson.id), next)
+      return next
+    })
+  }
   const [attempt, setAttempt] = useState(0)
   /** bumped with each try, so an engine reply still on its way is dropped */
   const round = useRef(0)
@@ -114,6 +184,10 @@ export default function LessonPlayer() {
   const starsRef = useRef(3)
   starsRef.current = starsNow
   const penalty = (kind: 'mistakes' | 'hints') => {
+    if (fixingRef.current) {
+      fixMissed.current = true
+      return
+    }
     errors.current[kind]++
     const lost = errors.current.mistakes * 2 + errors.current.hints
     setStarsNow(lost === 0 ? 3 : lost <= 2 ? 2 : 1)
@@ -161,7 +235,10 @@ export default function LessonPlayer() {
     [lesson],
   )
 
-  const saveStep = () => void saveProgress(stepIdx + 1, stepIdx === lesson!.steps.length - 1)
+  const saveStep = () => {
+    if (fixingRef.current) return
+    void saveProgress(stepIdx + 1, stepIdx === lesson!.steps.length - 1)
+  }
 
   // where the learner is, saved on every step change: leaving, reloading or switching screens
   // returns you to this exact step. A finished lesson reopens at its start, for review.
@@ -189,11 +266,20 @@ export default function LessonPlayer() {
     if (pz.status === 'wrong' && !wrongSeen.current) {
       wrongSeen.current = true
       penalty('mistakes')
+      addMistake({ src: stepIdx })
     } else if (pz.status !== 'wrong') wrongSeen.current = false
     // eslint-disable-next-line react-hooks/exhaustive-deps -- penalty is stable scoring logic
   }, [pz.status, line])
+  const walkStep = step?.kind === 'walk' ? step : null
+  const wk = useWalk(walkStep, attempt, {
+    onMiss: (m) => {
+      penalty('mistakes')
+      addMistake({ src: stepIdx, fen: m.fen, uci: m.uci, ply: m.ply })
+    },
+    onDone: () => stepComplete(),
+  })
   const state: State = line ? puzzleState(pz.status) : practiceState
-  const board = line ? pz : { fen, lastMove, highlights }
+  const board = line ? pz : walkStep ? { fen: wk.fen, lastMove: wk.lastMove, highlights: wk.highlights } : { fen, lastMove, highlights }
 
   // quiz: one tap answers; right or wrong, the reason is shown — a wrong pick costs a star, never the lesson
   const [quizPick, setQuizPick] = useState<number | null>(null)
@@ -204,6 +290,7 @@ export default function LessonPlayer() {
     else {
       play('wrong')
       penalty('mistakes')
+      addMistake({ src: stepIdx })
     }
     setState('stepDone')
     saveStep()
@@ -211,7 +298,7 @@ export default function LessonPlayer() {
 
   // the board's teaching layer: concept and quiz steps draw at once, a puzzle once its move is found
   const drawn = step && (step.kind === 'concept' || step.kind === 'quiz' || (step.kind === 'puzzle' && state === 'stepDone')) ? step : null
-  const shapes = useMemo(() => drawn?.arrows?.map((a) => uciArrow(a.uci, BRUSH[a.tone])), [drawn])
+  const shapes = useMemo(() => (walkStep ? wk.shapes : drawn?.arrows?.map((a) => uciArrow(a.uci, BRUSH[a.tone]))), [walkStep, wk.shapes, drawn])
   const boardHighlights = useMemo(() => {
     if (!drawn?.marks?.length) return board.highlights
     const out = new Map(board.highlights)
@@ -349,6 +436,7 @@ export default function LessonPlayer() {
   const onMove = (from: string, to: string, promotion?: string) => {
     if (!step || state !== 'playing') return
     if (step.kind === 'puzzle') return pz.onMove(from, to, promotion)
+    if (step.kind === 'walk') return wk.onMove(from, to, promotion)
     if (step.kind !== 'practice') return
     // practice against the engine
     const fenBefore = chess.current.fen()
@@ -412,15 +500,42 @@ export default function LessonPlayer() {
     )
   }
 
+  const startFix = (items: FixItem[]) => {
+    fixMissed.current = false
+    setFinished(false)
+    setFixQueue(items)
+    setAttempt((a) => a + 1)
+  }
+  /** one fix item answered: right drops it for good, wrong sends it to the back of the queue */
+  const fixNext = () => {
+    if (!fixQueue?.length) return
+    const [head, ...rest] = fixQueue
+    const ok = !fixMissed.current
+    fixMissed.current = false
+    if (ok) storeMistakes(mistakes.filter((m) => !sameItem(m, head)))
+    const queue = ok ? rest : [...rest, head]
+    if (queue.length) {
+      setFixQueue(queue)
+      setAttempt((a) => a + 1)
+    } else {
+      setFixQueue(null)
+      play('correct')
+      setFinished(true)
+    }
+  }
   const next = () => {
+    if (fixing) return fixNext()
     // a concept has no move to complete it: reading it and moving on is the completion
     if (step.kind === 'concept') saveStep()
     if (stepIdx < lesson.steps.length - 1) setStepIdx((s) => s + 1)
+    // the lesson is done; its mistakes are not — they are replayed, and only they, until right
+    else if (mistakes.length) startFix(mistakes)
     else setFinished(true)
   }
   const nextLesson = LESSONS[idx + 1]
   /** jump to any step, forward or back — no gate: progress lives on one device, so knowing it is enough */
   const goTo = (i: number) => {
+    setFixQueue(null)
     setFinished(false)
     setStepIdx(Math.max(0, Math.min(i, lesson.steps.length - 1)))
   }
@@ -446,11 +561,21 @@ export default function LessonPlayer() {
         <Board
           key={`${stepIdx}-${attempt}`}
           fen={board.fen}
-          orientation={step.kind === 'concept' || step.kind === 'quiz' ? (lesson.side ?? solver) : solver}
+          orientation={step.kind === 'walk' ? step.side : step.kind === 'concept' || step.kind === 'quiz' ? (lesson.side ?? solver) : solver}
           lastMove={board.lastMove}
           highlights={boardHighlights}
           shapes={shapes}
-          movable={state === 'playing' && !finished && (step.kind === 'puzzle' || step.kind === 'practice') ? solver : 'none'}
+          movable={
+            finished || state !== 'playing'
+              ? 'none'
+              : step.kind === 'walk'
+                ? wk.phase === 'user'
+                  ? step.side
+                  : 'none'
+                : step.kind === 'puzzle' || step.kind === 'practice'
+                  ? solver
+                  : 'none'
+          }
           onMove={boardMove}
         />
       }
@@ -490,6 +615,11 @@ export default function LessonPlayer() {
                   ))}
                 </div>
                 <div className="mt-4 grid gap-2">
+                  {mistakes.length > 0 && (
+                    <button className="btn btn-lg border-2 border-danger/50 bg-danger/10 font-bold" onClick={() => startFix(mistakes)} data-testid="fix-again">
+                      {t('lessons.fix.waiting', { count: mistakes.length })} · {t('lessons.fix.start')}
+                    </button>
+                  )}
                   {nextLesson && (
                     <button
                       className="btn btn-primary btn-lg"
@@ -506,7 +636,9 @@ export default function LessonPlayer() {
                     <button
                       className="btn btn-primary btn-lg"
                       onClick={() => {
-                        const part = lesson.level === 1 && partAvailable(lesson.system!, '1') ? '1' : lesson.level === 2 && partAvailable(lesson.system!, '2') ? '2' : 'full'
+                        // the setup and the first ideas drill the opening moves; the plans level the rest; traps the whole line
+                        const lv = lesson.level ?? 1
+                        const part = lv <= 2 && partAvailable(lesson.system!, '1') ? '1' : lv === 3 && partAvailable(lesson.system!, '2') ? '2' : 'full'
                         nav(`/openings/trainer/${lesson.side}?system=${lesson.system}&part=${part}`)
                       }}
                       data-testid="drill-system"
@@ -533,7 +665,36 @@ export default function LessonPlayer() {
                     {t('lessons.question')}
                   </span>
                 )}
-                <p className="text-lg font-bold">{localize(step.text, lang, `lessons.${lesson.id}.steps.${stepIdx}`)}</p>
+                {fixing && (
+                  <div className="pop mb-3 rounded-xl border border-danger/40 bg-danger/10 px-3 py-2" data-testid="fix-banner">
+                    <p className="font-extrabold">{t('lessons.fix.title', { count: fixQueue!.length })}</p>
+                    <p className="text-sm text-fg-2">{t('lessons.fix.sub')}</p>
+                  </div>
+                )}
+                {!fixing && mistakes.length > 0 && stepIdx === 0 && (
+                  <div className="mb-3 flex flex-wrap items-center gap-2 rounded-xl border border-warn/50 bg-warn/10 px-3 py-2" data-testid="fix-offer">
+                    <p className="min-w-0 flex-1 text-sm font-bold">{t('lessons.fix.waiting', { count: mistakes.length })}</p>
+                    <button className="btn btn-primary min-h-10 px-3 text-sm" onClick={() => startFix(mistakes)}>
+                      {t('lessons.fix.start')}
+                    </button>
+                  </div>
+                )}
+                <p className="text-lg font-bold">
+                  {fixItem?.fen ? t('lessons.fix.movePrompt') : localize(step.text, lang, `lessons.${lesson.id}.steps.${keyIdx}`)}
+                </p>
+                {step.kind === 'walk' && (
+                  <div className="mt-2" data-testid="walk-panel">
+                    <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
+                      <span className="rounded-full bg-accent/15 px-2.5 py-1 uppercase tracking-wide text-accent">{t(`lessons.walk.${step.mode}`)}</span>
+                      <span className="tabular text-fg-3">{t('lessons.walk.progress', { done: wk.progress.done, total: wk.progress.total })}</span>
+                    </div>
+                    {wk.notePly !== null && step.notes?.[wk.notePly] && (
+                      <div key={wk.notePly} className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="walk-note">
+                        <p className="text-ui font-semibold leading-snug text-fg">{localize(step.notes[wk.notePly], lang, `lessons.${lesson.id}.notes.${keyIdx}.${wk.notePly}`)}</p>
+                      </div>
+                    )}
+                  </div>
+                )}
                 {step.kind === 'practice' && (
                   <p className="mt-1 text-sm text-fg-3">
                     {t('lessons.practice')} · {t('lessons.practiceGoal', { goal: t(`lessons.goal.${step.goal}`) })}
@@ -549,7 +710,7 @@ export default function LessonPlayer() {
                       </p>
                     )}
                     <div className="mt-2 grid gap-2" data-testid="quiz-options">
-                      {localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `lessons.${lesson.id}.options.${stepIdx}`).map((label, i) => {
+                      {localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `lessons.${lesson.id}.options.${keyIdx}`).map((label, i) => {
                         const picked = quizPick !== null
                         const tone = !picked ? 'border-line bg-panel-2 hover:bg-raise' : i === step.answer ? 'border-success-strong bg-success-strong/15' : i === quizPick ? 'border-danger bg-danger/10' : 'border-line bg-panel-2 opacity-60'
                         const badge = !picked ? 'bg-raise-2 text-fg' : i === step.answer ? 'bg-success-strong text-white' : i === quizPick ? 'bg-danger text-white' : 'bg-raise text-fg-3'
@@ -571,13 +732,15 @@ export default function LessonPlayer() {
                   {state === 'stepDone' && step.kind === 'quiz' && quizPick !== null && (
                     <TrainerStatus size="sm" tone={quizPick === step.answer ? 'right' : 'wrong'} title={quizPick === step.answer ? t('lessons.quizRight') : t('lessons.quizWrong')} />
                   )}
-                  {state === 'stepDone' && (step.kind === 'puzzle' || step.kind === 'practice') && (
+                  {state === 'stepDone' && (step.kind === 'puzzle' || step.kind === 'practice' || step.kind === 'walk') && (
                     <TrainerStatus size="sm" tone="right" title={step.kind === 'practice' ? t('lessons.success') : t('lessons.wellDone')} />
                   )}
                   {state === 'failed' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.failure')} />}
                   {state === 'stepDone' && (step.kind === 'quiz' || (step.kind === 'puzzle' && step.why)) && (
                     <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="lesson-why">
-                      <p className="text-ui font-semibold leading-snug text-fg">{localize(step.why!, lang, `lessons.${lesson.id}.why.${stepIdx}`)}</p>
+                      <p className="text-ui font-semibold leading-snug text-fg">
+                        {localize(step.why!, lang, fixItem?.fen ? `lessons.${lesson.id}.notes.${keyIdx}.${fixItem.ply}` : `lessons.${lesson.id}.why.${keyIdx}`)}
+                      </p>
                     </div>
                   )}
                   {state === 'failed' && failureWhy && (
@@ -590,7 +753,20 @@ export default function LessonPlayer() {
               </>
             )}
           </div>
-          {!finished && (
+          {fixing && (
+            <div className="flex items-center gap-2 px-4 pb-3">
+              <button
+                className="btn btn-ghost ml-auto min-h-11 px-3 text-sm text-fg-2"
+                onClick={() => {
+                  setFixQueue(null)
+                  setFinished(true)
+                }}
+              >
+                {t('lessons.fix.later')}
+              </button>
+            </div>
+          )}
+          {!finished && !fixing && (
             <div className="flex items-center gap-2 px-4 pb-3" data-testid="lesson-nav">
               <button className="btn min-h-11 px-3" onClick={() => goTo(stepIdx - 1)} disabled={stepIdx === 0}>
                 <CaretLeft size={18} weight="bold" /> {t('lessons.prevStep')}

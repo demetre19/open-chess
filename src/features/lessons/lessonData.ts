@@ -64,6 +64,23 @@ export type LessonStep =
       arrows?: Arrow[]
       marks?: Mark[]
     }
+  | {
+      /**
+       * Play a line by hand from its start — the system's setup from move one. The learner plays
+       * every move of `side`, the other side answers by itself. Guided shows each move first
+       * (arrow + reason); recall asks for it from memory. Misses go to the lesson's fix round.
+       */
+      kind: 'walk'
+      /** the line's start position (usually the initial position: after('')) */
+      fen: string
+      text: L10n
+      /** the whole line in SAN from fen, both sides' moves */
+      line: string
+      side: 'w' | 'b'
+      mode: 'guided' | 'recall'
+      /** why each of the learner's moves is played, keyed by its ply index in the line */
+      notes?: Record<number, L10n>
+    }
 
 export interface Lesson {
   id: string

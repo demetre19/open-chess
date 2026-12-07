@@ -23,6 +23,8 @@ const systemIds = sysArg > 0 ? process.argv[sysArg + 1].split(',') : []
 const DEPTH = Number(process.env.DEPTH ?? 18)
 const MARGIN = Number(process.env.MARGIN ?? 40)
 const GAP = Number(process.env.GAP ?? 25)
+/** opening moves the learner rehearses by hand may trail the engine's best by this much */
+const WALK_MARGIN = Number(process.env.WALK_MARGIN ?? 60)
 
 const mod = await import(resolve(file))
 const lessons: Lesson[] = Object.values(mod).filter(Array.isArray).flat() as Lesson[]
@@ -51,7 +53,25 @@ for (const l of lessons) {
       continue
     }
     if (!st.text?.en || !st.text?.es) bad(`${tag}: text needs en+es`)
-    if (st.kind !== 'practice') {
+    if (st.kind === 'walk') {
+      const w = new Chess(st.fen)
+      const mine = new Set<number>()
+      for (const [k, san] of st.line.split(/\s+/).filter(Boolean).entries()) {
+        if (w.turn() === st.side) mine.add(k)
+        try {
+          w.move(san)
+        } catch {
+          bad(`${tag}: illegal ${san} in ${w.fen()}`)
+          break
+        }
+      }
+      if (!mine.size) bad(`${tag}: walk has no moves for ${st.side}`)
+      for (const [k, n] of Object.entries(st.notes ?? {})) {
+        if (!mine.has(Number(k))) bad(`${tag}: note ${k} is not on a ${st.side} move`)
+        if (!n.en || !n.es) bad(`${tag}: note ${k} needs en+es`)
+      }
+    }
+    if (st.kind !== 'practice' && st.kind !== 'walk') {
       for (const a of st.arrows ?? []) if (!/^[a-h][1-8][a-h][1-8]$/.test(a.uci)) bad(`${tag}: arrow ${a.uci}`)
       for (const m of st.marks ?? []) if (!/^[a-h][1-8]$/.test(m.square)) bad(`${tag}: mark ${m.square}`)
     }
@@ -102,6 +122,7 @@ for (const lang of LANGS) {
       if (needWhy && typeof o.why?.[i] !== 'string') bad(`${tag}: why.${i} missing`)
       if (!needWhy && o.why?.[i] !== undefined) bad(`${tag}: why.${i} has no source`)
       if (st.kind === 'quiz' && o.options?.[i]?.length !== st.options.length) bad(`${tag}: options.${i}`)
+      if (st.kind === 'walk') for (const k of Object.keys(st.notes ?? {})) if (typeof o.notes?.[i]?.[k] !== 'string') bad(`${tag}: notes.${i}.${k} missing`)
     }
   }
   for (const s of systemIds) if (typeof merged.systems[s]?.name !== 'string' || typeof merged.systems[s]?.tagline !== 'string') bad(`${lang} systems.${s} name/tagline`)
@@ -152,6 +173,19 @@ if (engineOn) {
             if (best.v - mine.v > MARGIN && !lastAlt) bad(`${tag}: ${mv} is ${best.v - mine.v}cp worse than engine ${best.best}`)
           }
           c.move({ from: mv.slice(0, 2), to: mv.slice(2, 4), promotion: mv[4] })
+        }
+      }
+      if (st.kind === 'walk') {
+        // every move the learner is made to play must be sound: a drill never rehearses a mistake
+        const c = new Chess(st.fen)
+        for (const san of st.line.split(/\s+/).filter(Boolean)) {
+          const fen = c.fen()
+          const m = c.move(san)
+          if (m.color !== st.side) continue
+          const u = m.from + m.to + (m.promotion ?? '')
+          const best = await cp(fen)
+          const mine = u === best.best ? best : await cp(fen, u)
+          if (best.v - mine.v > WALK_MARGIN) bad(`${tag}: walk move ${m.san} is ${best.v - mine.v}cp worse than engine ${best.best}`)
         }
       }
       if (st.kind === 'quiz') {

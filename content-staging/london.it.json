@@ -96,6 +96,81 @@
           "L’alfiere f4 può catturare subito la donna"
         ]
       }
+    },
+    "london-setup": {
+      "title": "Costruisci il Londra dalla prima mossa",
+      "intro": "Prima di qualsiasi piano, la struttura deve stare nelle tue mani. La giocherai tu dalla prima mossa: prima seguendo le frecce, poi a memoria, poi contro le risposte che la cambiano.",
+      "steps": [
+        "Ecco dove stai andando: la piramide c3–d4–e3, entrambi gli alfieri fuori, cavalli in f3 e d2. Otto mosse. Ora costruiscila tu.",
+        "Gioca tutta la struttura — segui le frecce e leggi perché si gioca ogni mossa.",
+        "Ora a memoria. Stessa struttura, senza frecce.",
+        "Perché Af4 viene prima di e3 nel Londra?",
+        "Il Nero gioca …g6. Segui le frecce: il Londra diventa aggressivo.",
+        "La linea con …g6 a memoria.",
+        "Il Nero colpisce presto con …c5 e …Db6. A memoria — tieni la piramide.",
+        "Il Nero copia con …Af5. A memoria — punisci il b7 indifeso.",
+        "L’hai costruita in quattro modi. Le prime due mosse sempre uguali; poi la piramide contro il gioco tranquillo, Cc3–e4 contro …g6, Db3 contro …Db6, c4 contro …Af5. Poi: i piani."
+      ],
+      "why": {
+        "3": "e3 chiude la diagonale c1–h6. Fai uscire prima l’alfiere e resterà attivo per tutta la partita; gioca prima e3 e avrai un Colle passivo."
+      },
+      "options": {
+        "3": [
+          "Dopo e3 l’alfiere resterebbe chiuso dietro i suoi pedoni",
+          "Af4 attacca la donna nera",
+          "e3 è una mossa debole in ogni apertura"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 occupa il centro e apre la strada all’alfiere camposcuro.",
+          "2": "L’alfiere esce ora — prima che e3 gli chiuda la porta. Questo ordine di mosse è il Londra.",
+          "4": "e3 sostiene d4 e apre la diagonale dell’alfiere campochiaro.",
+          "6": "Il cavallo protegge d4 e guarda e5 — la casa per cui lotta tutto il sistema.",
+          "8": "Il Nero offre il cambio degli alfieri: torna in g3. Se cambia, hxg3 ti apre la colonna h.",
+          "10": "Il secondo alfiere punta su h7 — dritto verso il re arroccato.",
+          "12": "c3 completa la piramide c3–d4–e3: d4 non potrà mai essere minato.",
+          "14": "Il cavallo va in d2, non in c3 — c3 è del pedone, e da d2 sostiene e4 e f3."
+        },
+        "2": {
+          "0": "d4 occupa il centro e apre la strada all’alfiere camposcuro.",
+          "2": "L’alfiere esce ora — prima che e3 gli chiuda la porta. Questo ordine di mosse è il Londra.",
+          "4": "e3 sostiene d4 e apre la diagonale dell’alfiere campochiaro.",
+          "6": "Il cavallo protegge d4 e guarda e5 — la casa per cui lotta tutto il sistema.",
+          "8": "Il Nero offre il cambio degli alfieri: torna in g3. Se cambia, hxg3 ti apre la colonna h.",
+          "10": "Il secondo alfiere punta su h7 — dritto verso il re arroccato.",
+          "12": "c3 completa la piramide c3–d4–e3: d4 non potrà mai essere minato.",
+          "14": "Il cavallo va in d2, non in c3 — c3 è del pedone, e da d2 sostiene e4 e f3."
+        },
+        "4": {
+          "0": "Stessa prima mossa: d4.",
+          "2": "Contro …Cf6 l’alfiere esce comunque per primo.",
+          "4": "Il Nero fa il fianchetto — cambia piano: Cc3 prepara e4 per un grande centro.",
+          "6": "e4: i due pedoni centrali affiancati, l’alfiere già fuori.",
+          "8": "Dd2 unisce donna e alfiere — poi Ah6 cambia il miglior difensore nero.",
+          "10": "Arrocca lungo, poi h4–h5 contro il re in fianchetto."
+        },
+        "5": {
+          "0": "Stessa prima mossa: d4.",
+          "2": "Contro …Cf6 l’alfiere esce comunque per primo.",
+          "4": "Il Nero fa il fianchetto — cambia piano: Cc3 prepara e4 per un grande centro.",
+          "6": "e4: i due pedoni centrali affiancati, l’alfiere già fuori.",
+          "8": "Dd2 unisce donna e alfiere — poi Ah6 cambia il miglior difensore nero.",
+          "10": "Arrocca lungo, poi h4–h5 contro il re in fianchetto."
+        },
+        "6": {
+          "0": "d4 — l’inizio non cambia mai.",
+          "2": "Af4, anche contro un …c5 precoce.",
+          "4": "Non prendere in c5 — e3 tiene solido d4 e sviluppa.",
+          "6": "c3: di nuovo la piramide, così …cxd4 non guadagna nulla.",
+          "8": "…Db6 attacca b2: Db3 lo copre e offre il cambio di donne."
+        },
+        "7": {
+          "0": "d4.",
+          "2": "Af4 — il Nero ti copia con …Af5.",
+          "4": "L’alfiere nero ha lasciato indietro b7: passa a c4 — Db3 attaccherà il pedone b7 indifeso."
+        }
+      }
     }
   },
   "systems": {

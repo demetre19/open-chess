@@ -23,12 +23,107 @@ const L3_FORK = after('d4 d5 Bf4 c5 e3 Nc6 Nc3 Nf6 Nb5 e6')
 const L3_OVERLOAD = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Re8 Ne5 Nd7')
 const L3_HFILE = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 Bxg3 hxg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 Nxe5 dxe5 Nd7')
 
+
+// the setup from move one — played by hand, guided first, then from memory, then against the
+// replies that change it. Every line here is also what the London drill walks.
+const MAIN = 'd4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2'
+const MAIN_NOTES = {
+  0: l('d4 claims the centre and opens the road for the dark-squared bishop.', 'd4 ocupa el centro y abre el camino al alfil de casillas negras.'),
+  2: l('The bishop leaves now — before e3 shuts its door. This move order is the London.', 'El alfil sale ya, antes de que e3 le cierre la puerta. Este orden es el London.'),
+  4: l('e3 backs up d4 and opens the light-squared bishop’s diagonal.', 'e3 sostiene d4 y abre la diagonal del alfil de casillas blancas.'),
+  6: l('The knight guards d4 and eyes e5 — the square the whole system fights for.', 'El caballo protege d4 y mira a e5, la casilla por la que lucha todo el sistema.'),
+  8: l('Black offers a bishop trade: slide back to g3. If Black takes, hxg3 opens your h-file.', 'Las negras ofrecen cambiar alfiles: retrocede a g3. Si cambian, hxg3 te abre la columna h.'),
+  10: l('The second bishop aims at h7 — straight at the castled king.', 'El segundo alfil apunta a h7, directo al rey enrocado.'),
+  12: l('c3 completes the pyramid c3–d4–e3: d4 can never be undermined.', 'c3 completa la pirámide c3–d4–e3: d4 ya no se puede socavar.'),
+  14: l('The knight goes to d2, not c3 — c3 belongs to the pawn, and from d2 it backs e4 and f3.', 'El caballo va a d2, no a c3: c3 es del peón, y desde d2 apoya e4 y f3.'),
+}
+const G6 = 'd4 Nf6 Bf4 g6 Nc3 Bg7 e4 d6 Qd2 O-O O-O-O'
+const G6_NOTES = {
+  0: l('Same first move: d4.', 'La misma primera jugada: d4.'),
+  2: l('Against …Nf6 the bishop still comes out first.', 'Contra …Cf6 el alfil sigue saliendo primero.'),
+  4: l('Black fianchettoes — switch plans: Nc3 prepares e4 for a big centre.', 'Las negras fianchettan: cambia de plan. Cc3 prepara e4 para un gran centro.'),
+  6: l('e4: both centre pawns side by side, the bishop already out.', 'e4: los dos peones centrales juntos, con el alfil ya fuera.'),
+  8: l('Qd2 joins queen and bishop — Bh6 next trades Black’s best defender.', 'Dd2 une dama y alfil: Ah6 cambiará al mejor defensor negro.'),
+  10: l('Castle long, then h4–h5 against the fianchettoed king.', 'Enroca largo y luego h4–h5 contra el rey fianchettado.'),
+}
+const C5 = 'd4 d5 Bf4 c5 e3 Nc6 c3 Qb6 Qb3'
+const C5_NOTES = {
+  0: l('d4 — the start never changes.', 'd4: el inicio no cambia nunca.'),
+  2: l('Bf4, even against an early …c5.', 'Af4, incluso contra un …c5 temprano.'),
+  4: l('Do not take on c5 — e3 keeps d4 solid and develops.', 'No captures en c5: e3 mantiene d4 sólido y desarrolla.'),
+  6: l('c3: the pyramid again, so …cxd4 never wins anything.', 'c3: otra vez la pirámide, así …cxd4 no gana nada.'),
+  8: l('…Qb6 hits b2: Qb3 covers it and offers the queen trade.', '…Db6 ataca b2: Db3 lo cubre y ofrece el cambio de damas.'),
+}
+const BF5 = 'd4 d5 Bf4 Bf5 c4'
+const BF5_NOTES = {
+  0: l('d4.', 'd4.'),
+  2: l('Bf4 — Black copies you with …Bf5.', 'Af4: las negras te copian con …Af5.'),
+  4: l('Black’s bishop left b7 behind: switch to c4 — Qb3 will hit the loose b7 pawn.', 'El alfil negro dejó b7 atrás: cambia a c4; Db3 atacará el peón suelto de b7.'),
+}
+const START = after('')
+
+const LONDON_SETUP: Lesson = {
+  id: 'london-setup',
+  category: 'systems',
+  system: 'london',
+  level: 1,
+  side: 'w',
+  title: l('Build the London from move one', 'Construye el London desde la primera jugada'),
+  intro: l(
+    'Before any plan, the setup has to live in your hands. You will play it yourself from the very first move: first following the arrows, then from memory, then against the replies that change it.',
+    'Antes de cualquier plan, la estructura tiene que estar en tus manos. La jugarás tú desde la primera jugada: primero siguiendo las flechas, luego de memoria y después contra las respuestas que la cambian.',
+  ),
+  steps: [
+    {
+      kind: 'concept',
+      fen: after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2'),
+      text: l(
+        'This is where you are going: the pyramid c3–d4–e3, both bishops out, knights on f3 and d2. Eight moves. Now build it yourself.',
+        'Aquí es adonde vas: la pirámide c3–d4–e3, los dos alfiles fuera, caballos en f3 y d2. Ocho jugadas. Ahora constrúyela tú.',
+      ),
+      marks: marks('key', 'c3 d4 e3'),
+    },
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN, notes: MAIN_NOTES, text: l('Play the whole setup — follow the arrows and read why each move is played.', 'Juega toda la estructura: sigue las flechas y lee por qué se juega cada jugada.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: MAIN, notes: MAIN_NOTES, text: l('Now from memory. Same setup, no arrows.', 'Ahora de memoria. La misma estructura, sin flechas.') },
+    {
+      kind: 'quiz',
+      fen: after('d4 d5'),
+      text: l('Why does Bf4 come before e3 in the London?', '¿Por qué Af4 va antes que e3 en el London?'),
+      options: [
+        l('After e3 the bishop would be locked behind its own pawns', 'Después de e3 el alfil quedaría encerrado tras sus propios peones'),
+        l('Bf4 attacks Black’s queen', 'Af4 ataca a la dama negra'),
+        l('e3 is a weak move in every opening', 'e3 es una jugada débil en toda apertura'),
+      ],
+      answer: 0,
+      why: l(
+        'e3 closes the c1–h6 diagonal. Get the bishop out first and it stays active for the whole game; play e3 first and you have a passive Colle.',
+        'e3 cierra la diagonal c1–h6. Saca primero el alfil y estará activo toda la partida; juega antes e3 y tendrás un Colle pasivo.',
+      ),
+      arrows: arrows('route', 'c1f4'),
+    },
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: G6, notes: G6_NOTES, text: l('Black plays …g6 instead. Follow the arrows: the London turns aggressive.', 'Las negras juegan …g6. Sigue las flechas: el London se vuelve agresivo.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: G6, notes: G6_NOTES, text: l('The …g6 line from memory.', 'La línea con …g6 de memoria.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: C5, notes: C5_NOTES, text: l('Black hits early with …c5 and …Qb6. From memory — keep the pyramid.', 'Las negras golpean pronto con …c5 y …Db6. De memoria: mantén la pirámide.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: BF5, notes: BF5_NOTES, text: l('Black copies with …Bf5. From memory — punish the loose b7.', 'Las negras copian con …Af5. De memoria: castiga el b7 suelto.') },
+    {
+      kind: 'concept',
+      fen: after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2'),
+      text: l(
+        'You have built it four ways. Same first two moves every time; then the pyramid against quiet play, Nc3–e4 against …g6, Qb3 against …Qb6, c4 against …Bf5. Next: the plans.',
+        'La construiste de cuatro maneras. Las dos primeras jugadas siempre iguales; luego la pirámide contra el juego tranquilo, Cc3–e4 contra …g6, Db3 contra …Db6 y c4 contra …Af5. Siguiente: los planes.',
+      ),
+      marks: marks('key', 'c3 d4 e3'),
+    },
+  ],
+}
+
 export const LONDON: Lesson[] = [
+  LONDON_SETUP,
   {
     id: 'london-1',
     category: 'systems',
     system: 'london',
-    level: 1,
+    level: 2,
     side: 'w',
     title: l('The London: the setup and its point', 'El London: la estructura y su sentido'),
     intro: l(
@@ -143,7 +238,7 @@ export const LONDON: Lesson[] = [
     id: 'london-2',
     category: 'systems',
     system: 'london',
-    level: 2,
+    level: 3,
     side: 'w',
     title: l('London plans: squeeze then strike', 'Planes del London: ahoga y golpea'),
     intro: l(
@@ -264,7 +359,7 @@ export const LONDON: Lesson[] = [
     id: 'london-3',
     category: 'systems',
     system: 'london',
-    level: 3,
+    level: 4,
     side: 'w',
     title: l('London traps and tactical venom', 'Trampas y veneno táctico del London'),
     intro: l(

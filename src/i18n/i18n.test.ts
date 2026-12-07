@@ -68,6 +68,7 @@ describe('content translations', () => {
     for (const [i, st] of l.steps.entries()) {
       if ((st.kind === 'puzzle' || st.kind === 'quiz') && st.why) expected.set(`lessons.${l.id}.why.${i}`, 'string')
       if (st.kind === 'quiz') expected.set(`lessons.${l.id}.options.${i}`, st.options.length)
+      if (st.kind === 'walk') for (const ply of Object.keys(st.notes ?? {})) expected.set(`lessons.${l.id}.notes.${i}.${ply}`, 'string')
     }
   }
   for (const s of SYSTEMS) {

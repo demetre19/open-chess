@@ -19,6 +19,20 @@ describe('lessons content', () => {
           else expect(mine).toBeGreaterThan(theirs)
           return
         }
+        if (step.kind === 'walk') {
+          const w = new Chess(step.fen)
+          const mineAt = new Set<number>()
+          for (const [k, san] of step.line.split(/\s+/).filter(Boolean).entries()) {
+            if (w.turn() === step.side) mineAt.add(k)
+            expect(() => w.move(san), `${san} legal in ${w.fen()}`).not.toThrow()
+          }
+          expect(mineAt.size, 'the learner has moves to play').toBeGreaterThan(0)
+          for (const [k, note] of Object.entries(step.notes ?? {})) {
+            expect(mineAt.has(Number(k)), `note ${k} is on one of the learner's moves`).toBe(true)
+            expect(note.en && note.es).toBeTruthy()
+          }
+          return
+        }
         const sq = /^[a-h][1-8]$/
         for (const a of step.arrows ?? []) expect(a.uci, `arrow ${a.uci}`).toMatch(/^[a-h][1-8][a-h][1-8]$/)
         for (const m of step.marks ?? []) expect(m.square, `mark ${m.square}`).toMatch(sq)
