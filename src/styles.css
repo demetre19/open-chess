@@ -285,6 +285,15 @@ h1[tabindex='-1']:focus,
 
 /* The one scroll container of every route. The bottom bar covers its last 56px on phones:
    the padding keeps content above it and scroll-padding keeps focused controls out from under it. */
+/* an open board is immersive: the bottom navigation steps aside and every layout that
+   budgeted for it through --bottom-nav gets the space back at once */
+html.board-open {
+  --bottom-nav: 0px;
+}
+html.board-open .mobile-nav {
+  display: none;
+}
+
 .app-main {
   scrollbar-gutter: stable;
   padding-bottom: calc(var(--bottom-nav) + var(--inset-bottom));

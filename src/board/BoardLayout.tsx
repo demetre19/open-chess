@@ -1,4 +1,8 @@
-import type { CSSProperties, ReactNode } from 'react'
+import { useEffect, type CSSProperties, type ReactNode } from 'react'
+
+// an open board claims the whole screen: the bottom navigation hides and its space comes back.
+// counted because a puzzle or lesson can nest boards — the last unmount releases the mode
+let boardOpenCount = 0
 
 /**
  * Board screen: player bars above and below the board, optional eval bar,
@@ -24,6 +28,14 @@ export function BoardLayout({
   /** mobile-only strip above the board (e.g. horizontal eval) */
   above?: ReactNode
 }) {
+  useEffect(() => {
+    boardOpenCount++
+    document.documentElement.classList.add('board-open')
+    return () => {
+      if (!--boardOpenCount) document.documentElement.classList.remove('board-open')
+    }
+  }, [])
+
   const vars = { '--bars': (top ? 1 : 0) + (bottom ? 1 : 0), '--evalw': evalBar ? '30px' : '0px' } as CSSProperties
   return (
     <div className="board-layout" style={vars}>

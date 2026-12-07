@@ -213,7 +213,8 @@
     "sparring": "Practice my openings",
     "sparringHint": "The bot steers the game into your repertoire lines — drill them in real play.",
     "hintsUsed": "Hints: {{count}}",
-    "undosUsed": "Undos: {{count}}"
+    "undosUsed": "Undos: {{count}}",
+    "reasonUndoSpent": "No takebacks left this game"
   },
   "bots": {
     "group": {
@@ -546,7 +547,9 @@
       "hint": "Hint",
       "sumLifetime": "Lifetime accuracy",
       "oppDid": "Their move: {{what}}",
-      "thePlan": "The plan"
+      "thePlan": "The plan",
+      "oppMistake": "A mistake — how do you punish it?",
+      "oppConcession": "Second-rate — how do you take advantage?"
     },
     "packs": {
       "title": "Starter repertoires",

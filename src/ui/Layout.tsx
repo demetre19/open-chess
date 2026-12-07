@@ -94,7 +94,7 @@ export function Layout() {
 
       {/* Mobile bottom bar */}
       <nav
-        className="fixed inset-x-0 bottom-0 z-(--z-nav) grid grid-cols-5 border-t border-line bg-rail pb-[var(--inset-bottom)] lg:hidden"
+        className="mobile-nav fixed inset-x-0 bottom-0 z-(--z-nav) grid grid-cols-5 border-t border-line bg-rail pb-[var(--inset-bottom)] lg:hidden"
         aria-label={t('nav.main')}
       >
         {mobileMain.map((i) => {

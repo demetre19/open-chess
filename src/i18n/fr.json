@@ -213,7 +213,8 @@
     "sparring": "Travailler mes ouvertures",
     "sparringHint": "Le bot dirige la partie vers les lignes de votre répertoire — travaillez-les en vraie partie.",
     "hintsUsed": "Indices : {{count}}",
-    "undosUsed": "Annulations : {{count}}"
+    "undosUsed": "Annulations : {{count}}",
+    "reasonUndoSpent": "Plus de retours en arrière dans cette partie"
   },
   "bots": {
     "group": {
@@ -546,7 +547,9 @@
       "hint": "Indice",
       "sumLifetime": "Précision globale",
       "oppDid": "Leur coup : {{what}}",
-      "thePlan": "Le plan"
+      "thePlan": "Le plan",
+      "oppMistake": "Une erreur — comment la punissez-vous ?",
+      "oppConcession": "Inférieur — comment en profitez-vous ?"
     },
     "packs": {
       "title": "Répertoires de départ",
