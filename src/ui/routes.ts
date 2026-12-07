@@ -28,6 +28,7 @@ const Lessons = lazy(() => import('../features/lessons/Lessons'))
 const NotationGym = lazy(() => import('../features/notation/NotationGym'))
 const LessonPlayer = lazy(() => import('../features/lessons/LessonPlayer'))
 const PracticeRunner = lazy(() => import('../features/lessons/PracticeRunner'))
+const Glossary = lazy(() => import('../features/glossary/Glossary'))
 const Analysis = lazy(() => import('../features/analysis/Analysis'))
 const Games = lazy(() => import('../features/profile/Games'))
 const Import = lazy(() => import('../features/import/Import'))
@@ -119,6 +120,7 @@ export const APP_ROUTES: AppRoute[] = [
   { path: 'endgames/train/:patternId', element: page(EndgameTrainer), title: (p) => `endgames.patterns.${p.patternId}.name`, section: '/endgames', skeleton: 'board' },
   // the lesson's name is in lessonData, which stays in the lesson chunk: the shell reads it from the h1
   { path: 'lessons/notation', element: page(NotationGym), title: 'notation.title', section: '/lessons', skeleton: 'hub' },
+  { path: 'lessons/glossary', element: page(Glossary), title: 'glossary.title', section: '/lessons', skeleton: 'hub' },
   { path: 'lessons/:id', element: page(LessonRoute), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },
   // practice rounds after a lesson, a system's final exam, and the daily spaced review
   { path: 'practice/lesson/:id', element: () => createElement(PracticeRoute, { kind: 'lesson' }), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },

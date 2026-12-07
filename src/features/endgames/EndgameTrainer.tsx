@@ -1,4 +1,5 @@
 import { useMemo } from 'react'
+import { TurnBadge } from '../../board/TurnBadge'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Crown, Fire, Lightning, ArrowCounterClockwise, ArrowLeft, ArrowUUpLeft, ArrowUUpRight, Repeat } from '@phosphor-icons/react'
@@ -96,6 +97,9 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
                   <Fire size={16} weight="fill" /> ×{drill.score.combo}
                 </span>
               )}
+            </div>
+            <div className="px-4 pt-3">
+              <TurnBadge fen={drill.fen} />
             </div>
 
             <div className="border-b border-line px-4 py-2.5 text-sm text-fg-3">

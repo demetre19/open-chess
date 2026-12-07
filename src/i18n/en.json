@@ -64,7 +64,9 @@
     "reload": "Reload",
     "level": "Level {{level}}",
     "levelUp": "Level up! You reached level {{level}}",
-    "redo": "Redo"
+    "redo": "Redo",
+    "whiteToMove": "White to move",
+    "blackToMove": "Black to move"
   },
   "home": {
     "greeting": "What are we training today?",
@@ -382,8 +384,6 @@
     "rush": "Puzzle sprint",
     "daily": "Daily puzzle",
     "themes": "By theme",
-    "yourTurn": "White to move",
-    "yourTurnBlack": "Black to move",
     "findBest": "Find the best move",
     "keepGoing": "Keep going",
     "incorrect": "Incorrect",
@@ -1649,5 +1649,26 @@
     "due_other": "{{count}} reviews due",
     "start": "Start",
     "best": "Best {{score}}%"
+  },
+  "glossary": {
+    "title": "Glossary",
+    "card": "Every chess term and system A to Z — what it is and why it matters",
+    "sub": "Every term the lessons use, and every system: what it is, why it matters, how it is set up. Terms are underlined in the lessons too — hover or tap one.",
+    "search": "Search terms…",
+    "none": "No term matches.",
+    "whyItMatters": "Why it matters",
+    "features": "How it is set up",
+    "more": "Open in the glossary",
+    "learnIt": "Learn it",
+    "topic": {
+      "system": "Systems",
+      "opening": "Openings",
+      "strategy": "Strategy",
+      "tactics": "Tactics",
+      "endgame": "Endgames",
+      "notation": "Notation",
+      "general": "General"
+    },
+    "see": "See also"
   }
 }

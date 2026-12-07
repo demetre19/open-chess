@@ -30,6 +30,8 @@ import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
 import { LogicTrain, moveLabel, type LogicStep } from '../../board/LogicTrain'
 import { Chess } from 'chess.js'
 import { useSettings } from '../../settings'
+import { TurnBadge } from '../../board/TurnBadge'
+import { GlossaryText } from '../glossary/GlossaryText'
 
 /** XP gains float up next to the counter and fade — every correct move pays visibly. */
 function XpPops({ pops }: { pops: { id: number; amount: number }[] }) {
@@ -97,7 +99,9 @@ function PreMoveTeaching({ fen, uci, system }: { fen: string; uci: string; syste
   return (
     <div className="pop mt-2 flex items-start gap-2 rounded-xl border border-accent/40 bg-accent/5 p-3 text-base lg:text-lg" data-testid="pre-move-teaching">
       <Book size={20} weight="fill" className="mt-1 shrink-0 text-accent" />
-      <p className="leading-snug text-fg">{localize(note, i18n.language as Lang, note.path)}</p>
+      <p className="leading-snug text-fg">
+        <GlossaryText text={localize(note, i18n.language as Lang, note.path)} />
+      </p>
     </div>
   )
 }
@@ -110,7 +114,9 @@ function WhyLine({ fenBefore, uci, system }: { fenBefore: string; uci: string; s
   return (
     <div className="pop mt-3 flex items-start gap-2 rounded-xl bg-accent/10 p-3 text-base lg:text-lg" data-testid="why-line">
       <Lightbulb size={20} weight="fill" className="mt-1 shrink-0 text-accent" />
-      <p className="font-semibold leading-snug text-fg">{note ? localize(note, i18n.language as Lang, note.path) : reasons.map((w) => whyText(w, t)).join(' ')}</p>
+      <p className="font-semibold leading-snug text-fg">
+        <GlossaryText text={note ? localize(note, i18n.language as Lang, note.path) : reasons.map((w) => whyText(w, t)).join(' ')} />
+      </p>
     </div>
   )
 }
@@ -127,7 +133,11 @@ function WhatFollows({ system, fen }: { system: string; fen: string }) {
     <div className="pop mt-1.5 rounded-xl border border-line bg-panel-2 p-3 text-sm lg:text-base" data-testid="what-follows">
       <p className="text-xs font-extrabold uppercase tracking-wide text-fg-3">{t('openings.drill.whatFollows')}</p>
       <p className="tabular mt-0.5 font-mono text-base font-bold text-fg lg:text-lg">{ahead.moves}</p>
-      {ahead.next && <p className="mt-0.5 leading-snug text-fg">{localize(ahead.next, i18n.language as Lang, ahead.next.path)}</p>}
+      {ahead.next && (
+        <p className="mt-0.5 leading-snug text-fg">
+          <GlossaryText text={localize(ahead.next, i18n.language as Lang, ahead.next.path)} />
+        </p>
+      )}
     </div>
   )
 }
@@ -330,6 +340,7 @@ export default function DrillTrainer() {
               />
             </div>
             <p className="tabular mt-1 text-xs text-fg-3">{t('openings.drill.walkProgress', { done: score.cleanWalks, target: drill.target })}</p>
+            {drill.phase !== 'session-done' && <TurnBadge fen={drill.fen} className="mt-2" />}
           </div>
 
           {/* the interactive prompt comes first: on mobile it must sit next to the board without

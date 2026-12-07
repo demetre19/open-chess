@@ -64,7 +64,9 @@
     "reload": "重新加载",
     "level": "等级 {{level}}",
     "levelUp": "升级！达到 {{level}} 级",
-    "redo": ""
+    "redo": "",
+    "whiteToMove": "白方走棋",
+    "blackToMove": "黑方走棋"
   },
   "home": {
     "greeting": "今天练什么？",
@@ -382,8 +384,6 @@
     "rush": "谜题冲刺",
     "daily": "每日谜题",
     "themes": "按主题",
-    "yourTurn": "白方走棋",
-    "yourTurnBlack": "黑方走棋",
     "findBest": "找出最佳着法",
     "keepGoing": "继续",
     "incorrect": "错误",
@@ -1649,5 +1649,26 @@
     "due_other": "{{count}} 个待复习",
     "start": "开始",
     "best": "最佳 {{score}}%"
+  },
+  "glossary": {
+    "title": "术语表",
+    "card": "从 A 到 Z 的每个国际象棋术语和体系——是什么、为什么重要",
+    "sub": "课程中用到的每个术语和每个体系：是什么、为什么重要、如何布局。课程中的术语也会加下划线——悬停或点按即可查看。",
+    "search": "搜索术语…",
+    "none": "没有匹配的术语。",
+    "whyItMatters": "为什么重要",
+    "features": "如何布局",
+    "more": "在术语表中打开",
+    "learnIt": "学习",
+    "topic": {
+      "system": "体系",
+      "opening": "开局",
+      "strategy": "战略",
+      "tactics": "战术",
+      "endgame": "残局",
+      "notation": "记谱",
+      "general": "通用"
+    },
+    "see": "另见"
   }
 }

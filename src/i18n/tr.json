@@ -64,7 +64,9 @@
     "reload": "Yenile",
     "level": "Seviye {{level}}",
     "levelUp": "Seviye atladın! Seviye {{level}}",
-    "redo": "Yinele"
+    "redo": "Yinele",
+    "whiteToMove": "Hamle beyazda",
+    "blackToMove": "Hamle siyahta"
   },
   "home": {
     "greeting": "Bugün ne çalışıyoruz?",
@@ -382,8 +384,6 @@
     "rush": "Bulmaca Sprinti",
     "daily": "Günün bulmacası",
     "themes": "Temaya göre",
-    "yourTurn": "Hamle beyazda",
-    "yourTurnBlack": "Hamle siyahta",
     "findBest": "En iyi hamleyi bulun",
     "keepGoing": "Devam et",
     "incorrect": "Yanlış",
@@ -1649,5 +1649,26 @@
     "due_other": "{{count}} tekrar bekliyor",
     "start": "Başla",
     "best": "En iyi %{{score}}"
+  },
+  "glossary": {
+    "title": "Sözlük",
+    "card": "A’dan Z’ye her satranç terimi ve sistemi — ne olduğu ve neden önemli olduğu",
+    "sub": "Derslerde geçen her terim ve her sistem: ne olduğu, neden önemli olduğu, nasıl kurulduğu. Terimler derslerde de altı çizili — üzerine gel ya da dokun.",
+    "search": "Terim ara…",
+    "none": "Eşleşen terim yok.",
+    "whyItMatters": "Neden önemli",
+    "features": "Nasıl kurulur",
+    "more": "Sözlükte aç",
+    "learnIt": "Öğren",
+    "topic": {
+      "system": "Sistemler",
+      "opening": "Açılışlar",
+      "strategy": "Strateji",
+      "tactics": "Taktik",
+      "endgame": "Oyun sonları",
+      "notation": "Notasyon",
+      "general": "Genel"
+    },
+    "see": "Ayrıca bak"
   }
 }

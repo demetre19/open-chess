@@ -17,6 +17,7 @@ import { polishPlurals } from './polishPlurals'
 import { detectLang } from '../settings'
 import { localize, localizeList } from './content'
 import { STARTER_PACKS } from '../features/openings/starterPacks'
+import { TERMS } from '../features/glossary/terms'
 import { LESSONS } from '../features/lessons/lessonData'
 import { SYSTEMS } from '../features/lessons/systems'
 import { BOTS } from '../features/play/bots'
@@ -83,12 +84,17 @@ describe('content translations', () => {
   }
   for (const [style, pool] of Object.entries(POOLS)) for (const [ev, lines] of Object.entries(pool)) expected.set(`chat.${style}.${ev}`, lines.en.length)
   for (const pack of STARTER_PACKS) for (const n of [...(pack.notes ?? []), ...(pack.theirNotes ?? [])]) expected.set(`packs.${pack.id}.${n.line}x${n.ply}`, 'string')
+  for (const term of TERMS) {
+    for (const f of ['term', 'what', 'why', ...(term.features ? ['features'] : [])]) expected.set(`glossary.${term.id}.${f}`, 'string')
+    expected.set(`glossary.${term.id}.match`, 'words')
+  }
 
   for (const [lang, json] of Object.entries({ fr: contentFr, it: contentIt, zh: contentZh, ja: contentJa, pl: contentPl })) {
     it(`${lang} covers every lesson and bot line`, () => {
       const l = leaves(json)
       expect([...l.keys()].sort()).toEqual([...expected.keys()].sort())
-      for (const [k, v] of expected) expect(v === 'string' ? typeof l.get(k) : l.get(k), k).toBe(v)
+      // match words differ per language: any non-empty list
+      for (const [k, v] of expected) expect(v === 'string' ? typeof l.get(k) : v === 'words' ? (l.get(k) as number) > 0 && 'words' : l.get(k), k).toBe(v)
     })
   }
 

@@ -2,6 +2,7 @@ import type { TFunction } from 'i18next'
 import { useTranslation } from 'react-i18next'
 import { puzzleWhy, type PuzzleWhy } from './puzzleWhy'
 import type { Puzzle } from './puzzlesData'
+import { GlossaryText } from '../glossary/GlossaryText'
 
 /** The teaching sentence for a finished puzzle, with pieces named as "the knight on c6" in each language. */
 export function whySentence(why: PuzzleWhy, t: TFunction, lang: string): string {
@@ -49,7 +50,7 @@ export function PuzzleWhyCard({ puzzle }: { puzzle: Puzzle }) {
   if (!text) return null
   return (
     <div className="pop mx-4 mb-3 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5 text-sm font-semibold leading-snug text-fg">
-      {text}
+      <GlossaryText text={text} />
     </div>
   )
 }

@@ -64,7 +64,9 @@
     "reload": "Odśwież",
     "level": "Poziom {{level}}",
     "levelUp": "Awans! Poziom {{level}}",
-    "redo": "Ponów"
+    "redo": "Ponów",
+    "whiteToMove": "Ruch białych",
+    "blackToMove": "Ruch czarnych"
   },
   "home": {
     "greeting": "Co dziś trenujemy?",
@@ -382,8 +384,6 @@
     "rush": "Sprint zadań",
     "daily": "Zadanie dnia",
     "themes": "Według motywu",
-    "yourTurn": "Ruch białych",
-    "yourTurnBlack": "Ruch czarnych",
     "findBest": "Znajdź najlepszy ruch",
     "keepGoing": "Kontynuuj",
     "incorrect": "Nieprawidłowo",
@@ -1649,5 +1649,26 @@
     "due_other": "Powtórki do zrobienia: {{count}}",
     "start": "Start",
     "best": "Najlepiej {{score}}%"
+  },
+  "glossary": {
+    "title": "Słowniczek",
+    "card": "Każdy termin i system szachowy od A do Z — co to jest i dlaczego ważne",
+    "sub": "Każdy termin z lekcji i każdy system: co to jest, dlaczego ważne, jak się go ustawia. Terminy są też podkreślone w lekcjach — najedź lub dotknij.",
+    "search": "Szukaj terminów…",
+    "none": "Brak pasującego terminu.",
+    "whyItMatters": "Dlaczego to ważne",
+    "features": "Jak się ustawia",
+    "more": "Otwórz w słowniczku",
+    "learnIt": "Naucz się",
+    "topic": {
+      "system": "Systemy",
+      "opening": "Debiuty",
+      "strategy": "Strategia",
+      "tactics": "Taktyka",
+      "endgame": "Końcówki",
+      "notation": "Notacja",
+      "general": "Ogólne"
+    },
+    "see": "Zobacz też"
   }
 }

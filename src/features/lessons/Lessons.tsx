@@ -77,6 +77,16 @@ export default function Lessons() {
             </Panel>
           </Link>
         )}
+        <Link to="/lessons/glossary" className="group mb-3 block" data-testid="glossary-card">
+          <Panel className="flex items-center gap-4 p-4 transition-colors duration-150 group-hover:bg-raise">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-ui-lg bg-accent/15 text-xl font-black text-accent">A–Z</div>
+            <div className="min-w-0 flex-1">
+              <div className="text-base font-extrabold">{t('glossary.title')}</div>
+              <p className="text-sm text-fg-2">{t('glossary.card')}</p>
+            </div>
+            <CaretRight size={20} weight="bold" className="shrink-0 text-fg-3" />
+          </Panel>
+        </Link>
         <Link to="/lessons/notation" className="group mb-5 block">
           <Panel className="flex items-center gap-4 p-4 transition-colors duration-150 group-hover:bg-raise">
             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-ui-lg bg-accent/15 text-2xl font-black text-accent">e4</div>

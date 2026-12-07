@@ -64,7 +64,9 @@
     "reload": "Ricarica",
     "level": "Livello {{level}}",
     "levelUp": "Livello superiore! Livello {{level}}",
-    "redo": "Ripeti"
+    "redo": "Ripeti",
+    "whiteToMove": "Muove il Bianco",
+    "blackToMove": "Muove il Nero"
   },
   "home": {
     "greeting": "Cosa alleniamo oggi?",
@@ -382,8 +384,6 @@
     "rush": "Sprint di puzzle",
     "daily": "Problema del giorno",
     "themes": "Per tema",
-    "yourTurn": "Muove il Bianco",
-    "yourTurnBlack": "Muove il Nero",
     "findBest": "Trova la mossa migliore",
     "keepGoing": "Continua",
     "incorrect": "Sbagliato",
@@ -1649,5 +1649,26 @@
     "due_other": "{{count}} ripassi da fare",
     "start": "Inizia",
     "best": "Migliore {{score}}%"
+  },
+  "glossary": {
+    "title": "Glossario",
+    "card": "Ogni termine e sistema scacchistico dalla A alla Z: cos’è e perché conta",
+    "sub": "Ogni termine usato nelle lezioni e ogni sistema: cos’è, perché conta, come si imposta. I termini sono sottolineati anche nelle lezioni: passaci sopra o toccali.",
+    "search": "Cerca termini…",
+    "none": "Nessun termine corrisponde.",
+    "whyItMatters": "Perché conta",
+    "features": "Come si imposta",
+    "more": "Apri nel glossario",
+    "learnIt": "Imparalo",
+    "topic": {
+      "system": "Sistemi",
+      "opening": "Aperture",
+      "strategy": "Strategia",
+      "tactics": "Tattica",
+      "endgame": "Finali",
+      "notation": "Notazione",
+      "general": "Generale"
+    },
+    "see": "Vedi anche"
   }
 }

@@ -64,7 +64,9 @@
     "reload": "Recharger",
     "level": "Niveau {{level}}",
     "levelUp": "Niveau supérieur ! Niveau {{level}}",
-    "redo": "Rétablir"
+    "redo": "Rétablir",
+    "whiteToMove": "Trait aux Blancs",
+    "blackToMove": "Trait aux Noirs"
   },
   "home": {
     "greeting": "On s’entraîne à quoi aujourd’hui ?",
@@ -382,8 +384,6 @@
     "rush": "Sprint de puzzles",
     "daily": "Problème du jour",
     "themes": "Par thème",
-    "yourTurn": "Trait aux Blancs",
-    "yourTurnBlack": "Trait aux Noirs",
     "findBest": "Trouvez le meilleur coup",
     "keepGoing": "Continuer",
     "incorrect": "Incorrect",
@@ -1649,5 +1649,26 @@
     "due_other": "{{count}} révisions à faire",
     "start": "Commencer",
     "best": "Meilleur {{score}} %"
+  },
+  "glossary": {
+    "title": "Glossaire",
+    "card": "Chaque terme et système d’échecs de A à Z — ce que c’est et pourquoi c’est important",
+    "sub": "Chaque terme des leçons et chaque système : ce que c’est, pourquoi c’est important, comment il se met en place. Les termes sont aussi soulignés dans les leçons — survole ou touche-en un.",
+    "search": "Rechercher un terme…",
+    "none": "Aucun terme ne correspond.",
+    "whyItMatters": "Pourquoi c’est important",
+    "features": "Comment il se met en place",
+    "more": "Ouvrir dans le glossaire",
+    "learnIt": "L’apprendre",
+    "topic": {
+      "system": "Systèmes",
+      "opening": "Ouvertures",
+      "strategy": "Stratégie",
+      "tactics": "Tactique",
+      "endgame": "Finales",
+      "notation": "Notation",
+      "general": "Général"
+    },
+    "see": "Voir aussi"
   }
 }

@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
+import { GlossaryText } from '../features/glossary/GlossaryText'
 
 export interface LogicStep {
   /** unique per move in the line */
@@ -31,7 +32,9 @@ export function LogicTrain({ steps }: { steps: LogicStep[] }) {
           // the newest reason stands out: it is the one about the move just played
           <li key={s.key} className={`flex gap-2 py-1 leading-snug ${i === steps.length - 1 ? 'pop text-base font-semibold lg:text-lg' : 'text-sm text-fg-2 lg:text-base'}`}>
             <span className={`tabular shrink-0 font-mono font-extrabold ${s.tone === 'mine' ? 'text-accent' : 'text-warn'}`}>{s.label}</span>
-            <span className="text-fg">{s.text}</span>
+            <span className="text-fg">
+              <GlossaryText text={s.text} />
+            </span>
           </li>
         ))}
       </ol>

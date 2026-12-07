@@ -8,6 +8,7 @@ import { explainMove, whyBad } from '../review/explain'
 import { coachSentence, describeWhy } from '../review/Coach'
 import { qualityText } from '../review/qualityText'
 import type { Score } from '../../engine/engine'
+import { GlossaryText } from '../glossary/GlossaryText'
 
 export interface CoachEntry {
   review: MoveReview
@@ -120,7 +121,9 @@ export function WhyBad({ entry, onShow }: { entry: CoachEntry | null; onShow: (s
             {reasons.map((r, i) => (
               <li key={r.key} className="flex gap-2 text-ui leading-snug text-fg">
                 <span className="tabular grid h-6 w-6 shrink-0 place-items-center rounded-full bg-danger/15 text-xs font-extrabold text-danger">{i + 1}</span>
-                <span>{describeWhy(r, t, i18n.language)}</span>
+                <span>
+                  <GlossaryText text={describeWhy(r, t, i18n.language)} />
+                </span>
               </li>
             ))}
           </ol>

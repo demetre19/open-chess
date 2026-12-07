@@ -31,6 +31,8 @@ import { BoardNote } from '../../board/BoardNote'
 import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
 import { LogicTrain, moveLabel, type LogicStep } from '../../board/LogicTrain'
 import type { Arrow } from './lessonData'
+import { TurnBadge } from '../../board/TurnBadge'
+import { GlossaryText } from '../glossary/GlossaryText'
 
 /**
  * Every progress write is a read-modify-write inside one IndexedDB transaction: Dexie runs
@@ -675,8 +677,9 @@ export default function LessonPlayer() {
                     </button>
                   </div>
                 )}
+                {step.kind !== 'concept' && <TurnBadge fen={board.fen} className="mb-2" />}
                 <p className="text-lg font-bold">
-                  {localize(step.text, lang, `lessons.${lesson.id}.steps.${keyIdx}`)}
+                  <GlossaryText text={localize(step.text, lang, `lessons.${lesson.id}.steps.${keyIdx}`)} />
                 </p>
                 {step.kind === 'walk' && (
                   <div className="mt-2" data-testid="walk-panel">
@@ -696,14 +699,14 @@ export default function LessonPlayer() {
                       <div key={`their-${wk.theirPly}`} className="pop mt-2 rounded-xl border border-warn/60 bg-warn/10 px-3.5 py-2.5" data-testid="walk-their-note">
                         <p className="text-xs font-extrabold uppercase tracking-wide text-fg-3">{t(step.side === 'w' ? 'lessons.walk.theirIdeaBlack' : 'lessons.walk.theirIdeaWhite')}</p>
                         <p className="text-base font-semibold leading-snug text-fg lg:text-lg">
-                          {localize(step.theirNotes[wk.theirPly], lang, `lessons.${lesson.id}.theirNotes.${keyIdx}.${wk.theirPly}`)}
+                          <GlossaryText text={localize(step.theirNotes[wk.theirPly], lang, `lessons.${lesson.id}.theirNotes.${keyIdx}.${wk.theirPly}`)} />
                         </p>
                       </div>
                     )}
                     <LogicTrain steps={train} />
                     {wk.notePly !== null && step.notes?.[wk.notePly] && (
                       <div key={wk.notePly} className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="walk-note">
-                        <p className="text-base font-semibold leading-snug text-fg lg:text-lg">{localize(step.notes[wk.notePly], lang, `lessons.${lesson.id}.notes.${keyIdx}.${wk.notePly}`)}</p>
+                        <p className="text-base font-semibold leading-snug text-fg lg:text-lg"><GlossaryText text={localize(step.notes[wk.notePly], lang, `lessons.${lesson.id}.notes.${keyIdx}.${wk.notePly}`)} /></p>
                       </div>
                     )}
                   </div>
@@ -754,7 +757,7 @@ export default function LessonPlayer() {
                   {state === 'stepDone' && (step.kind === 'quiz' || (step.kind === 'puzzle' && step.why)) && (
                     <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="lesson-why">
                       <p className="text-ui font-semibold leading-snug text-fg">
-                        {localize(step.why!, lang, `lessons.${lesson.id}.why.${keyIdx}`)}
+                        <GlossaryText text={localize(step.why!, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
                       </p>
                     </div>
                   )}

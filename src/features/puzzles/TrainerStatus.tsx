@@ -99,7 +99,7 @@ export function PuzzleStatus({ status, color }: { status: Status; color: 'w' | '
         <PieceIcon piece="k" color={color} size={34} />
       </span>
       <div>
-        <div className="text-lg font-extrabold">{color === 'w' ? t('puzzles.yourTurn') : t('puzzles.yourTurnBlack')}</div>
+        <div className="text-lg font-extrabold">{color === 'w' ? t('common.whiteToMove') : t('common.blackToMove')}</div>
         <div className="text-ui text-fg-3">{t('puzzles.findBest')}</div>
       </div>
     </div>

@@ -64,7 +64,9 @@
     "reload": "再読み込み",
     "level": "レベル {{level}}",
     "levelUp": "レベルアップ！レベル {{level}}",
-    "redo": ""
+    "redo": "",
+    "whiteToMove": "白番",
+    "blackToMove": "黒番"
   },
   "home": {
     "greeting": "今日は何を練習しますか？",
@@ -382,8 +384,6 @@
     "rush": "パズルスプリント",
     "daily": "今日のパズル",
     "themes": "テーマ別",
-    "yourTurn": "白番",
-    "yourTurnBlack": "黒番",
     "findBest": "最善手を見つけよう",
     "keepGoing": "続ける",
     "incorrect": "不正解",
@@ -1649,5 +1649,26 @@
     "due_other": "復習 {{count}} 件",
     "start": "始める",
     "best": "最高 {{score}}%"
+  },
+  "glossary": {
+    "title": "用語集",
+    "card": "チェス用語とシステムを A から Z まで——意味と大切な理由",
+    "sub": "レッスンで使うすべての用語とシステム：意味、大切な理由、組み方。レッスン中の用語にも下線があります——マウスを重ねるかタップしてください。",
+    "search": "用語を検索…",
+    "none": "一致する用語はありません。",
+    "whyItMatters": "大切な理由",
+    "features": "組み方",
+    "more": "用語集で開く",
+    "learnIt": "学ぶ",
+    "topic": {
+      "system": "システム",
+      "opening": "オープニング",
+      "strategy": "戦略",
+      "tactics": "戦術",
+      "endgame": "エンドゲーム",
+      "notation": "棋譜",
+      "general": "一般"
+    },
+    "see": "関連"
   }
 }

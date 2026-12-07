@@ -19,6 +19,8 @@ import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
 import { LESSONS } from './lessonData'
 import { SYSTEMS } from './systems'
 import { hasDrill } from './systems/drill'
+import { TurnBadge } from '../../board/TurnBadge'
+import { GlossaryText } from '../glossary/GlossaryText'
 import {
   LESSON_BY_ID,
   buildExam,
@@ -304,11 +306,16 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                     <Question size={16} weight="bold" /> {t('lessons.question')}
                   </span>
                 )}
-                <p className="text-lg font-bold">{prompt}</p>
+                {board.fen && <TurnBadge fen={board.fen} className="mb-2" />}
+                <p className="text-lg font-bold">
+                  <GlossaryText text={prompt} />
+                </p>
                 {theirIdea && (
                   <div className="mt-2 rounded-xl border border-warn/60 bg-warn/10 px-3 py-2" data-testid="practice-their-idea">
                     <p className="text-xs font-extrabold uppercase tracking-wide text-fg-3">{t(itemSide === 'w' ? 'lessons.walk.theirIdeaBlack' : 'lessons.walk.theirIdeaWhite')}</p>
-                    <p className="text-sm font-semibold leading-snug text-fg">{theirIdea}</p>
+                    <p className="text-sm font-semibold leading-snug text-fg">
+                      <GlossaryText text={theirIdea} />
+                    </p>
                   </div>
                 )}
                 {step.kind === 'walk' && (
@@ -334,7 +341,9 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                   {done && <TrainerStatus size="sm" tone={wrong ? 'wrong' : 'right'} title={wrong ? t('practice.comesAgain') : t('lessons.quizRight')} />}
                   {done && why && (
                     <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5">
-                      <p className="text-ui font-semibold leading-snug text-fg">{why}</p>
+                      <p className="text-ui font-semibold leading-snug text-fg">
+                        <GlossaryText text={why} />
+                      </p>
                     </div>
                   )}
                 </div>

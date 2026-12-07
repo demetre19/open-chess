@@ -64,7 +64,9 @@
     "reload": "Recargar",
     "level": "Nivel {{level}}",
     "levelUp": "¡Subes de nivel! Nivel {{level}}",
-    "redo": "Rehacer"
+    "redo": "Rehacer",
+    "whiteToMove": "Juegan blancas",
+    "blackToMove": "Juegan negras"
   },
   "home": {
     "greeting": "¿Qué entrenamos hoy?",
@@ -382,8 +384,6 @@
     "rush": "Sprint de puzzles",
     "daily": "Puzzle del día",
     "themes": "Por temas",
-    "yourTurn": "Juegan blancas",
-    "yourTurnBlack": "Juegan negras",
     "findBest": "Encuentra la mejor jugada",
     "keepGoing": "Seguir",
     "incorrect": "Incorrecto",
@@ -1649,5 +1649,26 @@
     "due_other": "{{count}} repasos pendientes",
     "start": "Empezar",
     "best": "Mejor {{score}}%"
+  },
+  "glossary": {
+    "title": "Glosario",
+    "card": "Cada término y sistema de ajedrez de la A a la Z: qué es y por qué importa",
+    "sub": "Cada término que usan las lecciones y cada sistema: qué es, por qué importa y cómo se plantea. Los términos también aparecen subrayados en las lecciones: pasa el ratón o toca uno.",
+    "search": "Buscar términos…",
+    "none": "Ningún término coincide.",
+    "whyItMatters": "Por qué importa",
+    "features": "Cómo se plantea",
+    "more": "Abrir en el glosario",
+    "learnIt": "Aprenderlo",
+    "topic": {
+      "system": "Sistemas",
+      "opening": "Aperturas",
+      "strategy": "Estrategia",
+      "tactics": "Táctica",
+      "endgame": "Finales",
+      "notation": "Notación",
+      "general": "General"
+    },
+    "see": "Ver también"
   }
 }
