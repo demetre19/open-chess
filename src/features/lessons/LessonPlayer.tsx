@@ -13,7 +13,7 @@ import { fenTurn, parseUci, playUci } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
 import { sharedEngine } from '../../engine/engine'
 import { db, put, type LessonProgressRow } from '../../db/db'
-import { localize } from '../../i18n/content'
+import { localize, localizeList } from '../../i18n/content'
 import { usePuzzle, type PuzzleStatus } from '../puzzles/usePuzzle'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
 import { ActionGrid, HintButton, NextButton, RetryButton } from '../puzzles/PuzzleBoard'
@@ -21,8 +21,12 @@ import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
 import { analyzeEndgameFailure, type FailureWhy, type TryMove } from '../endgames/failureWhy'
 import { unlock } from '../achievements/achievements'
 import { describeWhy } from '../review/Coach'
+import { uciArrow } from '../../board/shapes'
+import type { Arrow } from './lessonData'
 
 type State = 'playing' | 'wrong' | 'stepDone' | 'failed' | 'thinking'
+/** teaching arrows in chessground's brushes: plans green, threats red, routes blue, the key idea yellow */
+const BRUSH: Record<Arrow['tone'], string> = { plan: 'green', threat: 'red', route: 'blue', key: 'yellow' }
 /** An engine score below this (centipawns, for the attacker) means a held draw is really held. */
 const HOLD_MARGIN = 150
 
@@ -102,7 +106,9 @@ export default function LessonPlayer() {
     setFen(step.fen)
     setLastMove(null)
     setHighlights(undefined)
-    setState('playing')
+    // a concept is read, not solved: it opens finished, with Next waiting
+    setState(step.kind === 'concept' ? 'stepDone' : 'playing')
+    setQuizPick(null)
     setStacks({ canUndo: false, canRedo: false })
     if (step.kind === 'practice') void sharedEngine().newGame()
     // eslint-disable-next-line react-hooks/exhaustive-deps -- redoStack/setStacks are stable refs
@@ -154,6 +160,30 @@ export default function LessonPlayer() {
   }, [pz.status, line])
   const state: State = line ? puzzleState(pz.status) : practiceState
   const board = line ? pz : { fen, lastMove, highlights }
+
+  // quiz: one tap answers; right or wrong, the reason is shown — a wrong pick costs a star, never the lesson
+  const [quizPick, setQuizPick] = useState<number | null>(null)
+  const answerQuiz = (i: number) => {
+    if (!step || step.kind !== 'quiz' || quizPick !== null) return
+    setQuizPick(i)
+    if (i === step.answer) play('correct')
+    else {
+      play('wrong')
+      penalty('mistakes')
+    }
+    setState('stepDone')
+    saveStep()
+  }
+
+  // the board's teaching layer: concept and quiz steps draw at once, a puzzle once its move is found
+  const drawn = step && (step.kind === 'concept' || step.kind === 'quiz' || (step.kind === 'puzzle' && state === 'stepDone')) ? step : null
+  const shapes = useMemo(() => drawn?.arrows?.map((a) => uciArrow(a.uci, BRUSH[a.tone])), [drawn])
+  const boardHighlights = useMemo(() => {
+    if (!drawn?.marks?.length) return board.highlights
+    const out = new Map(board.highlights)
+    for (const m of drawn.marks) out.set(m.square, m.tone === 'key' ? 'mark-key' : 'mark-weak')
+    return out
+  }, [drawn, board.highlights])
 
   const engineReply = async () => {
     if (!step || step.kind !== 'practice') return
@@ -285,6 +315,7 @@ export default function LessonPlayer() {
   const onMove = (from: string, to: string, promotion?: string) => {
     if (!step || state !== 'playing') return
     if (step.kind === 'puzzle') return pz.onMove(from, to, promotion)
+    if (step.kind !== 'practice') return
     // practice against the engine
     const fenBefore = chess.current.fen()
     const m = playUci(chess.current, from + to + (promotion ?? ''))
@@ -348,6 +379,8 @@ export default function LessonPlayer() {
   }
 
   const next = () => {
+    // a concept has no move to complete it: reading it and moving on is the completion
+    if (step.kind === 'concept') saveStep()
     if (stepIdx < lesson.steps.length - 1) setStepIdx((s) => s + 1)
     else setFinished(true)
   }
@@ -359,10 +392,11 @@ export default function LessonPlayer() {
         <Board
           key={`${stepIdx}-${attempt}`}
           fen={board.fen}
-          orientation={solver}
+          orientation={step.kind === 'concept' || step.kind === 'quiz' ? (lesson.side ?? solver) : solver}
           lastMove={board.lastMove}
-          highlights={board.highlights}
-          movable={state === 'playing' && !finished ? solver : 'none'}
+          highlights={boardHighlights}
+          shapes={shapes}
+          movable={state === 'playing' && !finished && (step.kind === 'puzzle' || step.kind === 'practice') ? solver : 'none'}
           onMove={boardMove}
         />
       }
@@ -370,7 +404,7 @@ export default function LessonPlayer() {
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
             <GraduationCap size={22} weight="fill" className="text-[#3d8fd1]" />
-            <h1 className="min-w-0 flex-1 truncate text-lg font-extrabold">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
+            <h1 className="min-w-0 flex-1 text-lg font-extrabold leading-tight">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
             <span className="tabular text-sm text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
             <span className="flex shrink-0" aria-label={t('lessons.stars', { count: starsNow })}>
               {[1, 2, 3].map((i) => (
@@ -425,10 +459,33 @@ export default function LessonPlayer() {
                     {t('lessons.practice')} · {t('lessons.practiceGoal', { goal: t(`lessons.goal.${step.goal}`) })}
                   </p>
                 )}
+                {step.kind === 'quiz' && (
+                  <div className="mt-3 grid gap-2" data-testid="quiz-options">
+                    {localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `lessons.${lesson.id}.options.${stepIdx}`).map((label, i) => {
+                      const picked = quizPick !== null
+                      const tone = !picked ? 'border-line bg-panel-2 hover:bg-raise' : i === step.answer ? 'border-success-strong bg-success-strong/15' : i === quizPick ? 'border-danger bg-danger/10' : 'border-line bg-panel-2 opacity-60'
+                      return (
+                        <button key={i} className={`rounded-ui-lg border-2 px-3.5 py-2.5 text-left text-ui font-semibold transition-colors duration-150 ${tone}`} onClick={() => answerQuiz(i)} disabled={picked}>
+                          {label}
+                        </button>
+                      )
+                    })}
+                  </div>
+                )}
                 <div className="mt-4 min-h-10">
                   {state === 'wrong' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.tryAgain')} />}
-                  {state === 'stepDone' && <TrainerStatus size="sm" tone="right" title={step.kind === 'practice' ? t('lessons.success') : t('lessons.wellDone')} />}
+                  {state === 'stepDone' && step.kind === 'quiz' && quizPick !== null && (
+                    <TrainerStatus size="sm" tone={quizPick === step.answer ? 'right' : 'wrong'} title={quizPick === step.answer ? t('lessons.quizRight') : t('lessons.quizWrong')} />
+                  )}
+                  {state === 'stepDone' && (step.kind === 'puzzle' || step.kind === 'practice') && (
+                    <TrainerStatus size="sm" tone="right" title={step.kind === 'practice' ? t('lessons.success') : t('lessons.wellDone')} />
+                  )}
                   {state === 'failed' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.failure')} />}
+                  {state === 'stepDone' && (step.kind === 'quiz' || (step.kind === 'puzzle' && step.why)) && (
+                    <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="lesson-why">
+                      <p className="text-ui font-semibold leading-snug text-fg">{localize(step.why!, lang, `lessons.${lesson.id}.why.${stepIdx}`)}</p>
+                    </div>
+                  )}
                   {state === 'failed' && failureWhy && (
                     <div className="pop mt-2 rounded-xl border border-danger/40 bg-danger/10 p-3">
                       <p className="text-ui font-semibold text-fg">{describeWhy(failureWhy.explanation, t, i18n.language)}</p>
@@ -439,7 +496,7 @@ export default function LessonPlayer() {
               </>
             )}
           </div>
-          {!finished && (
+          {!finished && (state === 'stepDone' || step.kind === 'puzzle' || step.kind === 'practice') && (
             <ActionGrid>
               {state === 'stepDone' ? (
                 <NextButton onClick={next}>{t('common.next')}</NextButton>

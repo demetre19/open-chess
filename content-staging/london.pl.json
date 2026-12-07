@@ -1,0 +1,47 @@
+{
+  "lessons": {
+    "london-1": {
+      "title": "System londyński: ustawienie i jego sens",
+      "intro": "System londyński to system, nie wykuty wariant: to samo ustawienie przeciw niemal wszystkiemu, co zagrają czarne. Poznaj ustawienie, pole, o które walczy, i jedyny słaby punkt, którego musi pilnować.",
+      "steps": [
+        "d4, a potem od razu goniec na f4. Kolejność to sedno: goniec wychodzi ZANIM e3 zamknie mu drzwi. Zagraj najpierw e3, a ten goniec zostanie zakopany za własnymi pionami na całą partię.",
+        "Gotowe ustawienie. Piony c3, d4 i e3 tworzą piramidę, której nic nie skruszy. Skoczki na f3 i d2, gońce na g3 i d3 celują w czarnego króla. Dochodzisz do tego przeciw prawie każdej obronie — uczysz się planów, nie wariantów.",
+        "Czarne proponują wymianę gońców ruchem …Gd6. Co robi gracz systemu londyńskiego?",
+        "Cały plan czarnych przeciw systemowi londyńskiemu to jeden ruch: …e5. Gdy ten pion bezpiecznie stanie, czarne wyrównują. Dlatego e5 to pole za milion: kto je trzyma, ten trzyma grę środkową.",
+        "Czarny hetman wspiera teraz …e5. Zajmij pole za milion pierwszy.",
+        "Co sprawia, że system londyński jest tak popularny — od początkującego po arcymistrza?",
+        "Słaby punkt systemu londyńskiego. Goniec opuścił c1, więc pion b2 stracił obrońcę — a czarny hetman na b6 atakuje b2 i jednocześnie naciska na d4. Każdy gracz londyńskiego to spotyka; niewielu zna czystą odpowiedź.",
+        "Czarne atakują b2. Jaka jest czysta odpowiedź?"
+      ],
+      "why": {
+        "2": "Gg3! Jeśli czarne wezmą, hxg3 otwiera linię h dla twojej wieży, a twoje piony zostają zdrowe. Branie na d6 samemu tylko sprowadza czarnego hetmana do centrum — dokładnie tam, gdzie pomaga pchnąć …e5.",
+        "4": "Skoczek zajmuje e5 przed pionem. Bronią go d4 i goniec z g3, a f4 w następnym ruchu zamienia go w skałę: czarne nie mogą już zagrać …e5 bez straty materiału.",
+        "5": "Budujesz tę samą piramidę i tych samych gońców przeciw niemal każdej obronie, więc grasz gry środkowe, które już rozumiesz. Cena: system nie walczy o przewagę w debiucie — grę musisz stworzyć sam, inaczej naprawdę zrobi się nudno.",
+        "7": "Hb3! Broni b2 i od razu zadaje hetmanowi pytanie. Jeśli czarne wymienią, axb3 daje twojej wieży półotwartą linię a. b3 osłabiłoby na zawsze c3 i długą przekątną — a zwykły rozwój Sf3 po prostu oddaje piona b2."
+      },
+      "options": {
+        "2": [
+          "Gxd6 — wziąć pierwszy",
+          "Gg3 — cofnąć się o jedno pole",
+          "Ge5 — stawić czoła gońcowi"
+        ],
+        "5": [
+          "Wygrywa materiał siłą w debiucie",
+          "Jedno ustawienie przeciw prawie wszystkiemu — plany zamiast wykutej teorii",
+          "Zawsze wymusza wczesną wymianę hetmanów"
+        ],
+        "7": [
+          "Hb3 — zaproponować wymianę hetmanów",
+          "b3 — po prostu bronić piona",
+          "Sf3 — zignorować i dalej się rozwijać"
+        ]
+      }
+    }
+  },
+  "systems": {
+    "london": {
+      "name": "System londyński",
+      "tagline": "Jedno solidne ustawienie przeciw wszystkiemu — i walka o e5"
+    }
+  }
+}

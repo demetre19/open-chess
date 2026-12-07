@@ -836,13 +836,24 @@
       "checkmates": "基本のチェックメイト",
       "tactics": "タクティクス",
       "endgames": "エンドゲーム",
-      "strategy": "戦略"
+      "strategy": "戦略",
+      "systems": "オープニング・システム"
     },
     "undo": "",
     "redo": "",
     "stars_one": "{{count}}",
     "stars_other": "{{count}}",
-    "drillNow": ""
+    "drillNow": "",
+    "quizRight": "正解——その理由は",
+    "quizWrong": "惜しい——その理由は",
+    "level": "レベル {{n}}",
+    "systems": {
+      "title": "オープニング・システム",
+      "sub": "コーチが教えるようにシステムを学ぼう：形、一手一手の理由、プラン、そして罠。",
+      "white": "白番で使う",
+      "black": "黒番で使う",
+      "levels": "{{done}}/{{total}} レベル"
+    }
   },
   "analysis": {
     "title": "解析ボード",

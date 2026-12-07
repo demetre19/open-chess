@@ -138,6 +138,43 @@
         "Il re nemico è sul bordo e il tuo re gli è di fronte. Finiscilo.",
         "Ora da solo: intrappolalo, restringi, porta il re e dai matto. Niente scacchi inutili — ogni scacco che non restringe la scatola è tempo perso."
       ]
+    },
+    "london-1": {
+      "title": "Il Londra: la struttura e il suo senso",
+      "intro": "Il Londra è un sistema, non una linea imparata a memoria: la stessa struttura contro quasi tutto ciò che gioca il Nero. Impara la struttura, la casa per cui lotta e l’unico punto debole che deve sorvegliare.",
+      "steps": [
+        "d4, poi subito l’alfiere in f4. L’ordine è il punto: l’alfiere esce PRIMA che e3 gli chiuda la porta. Gioca prima e3 e questo alfiere resta sepolto dietro i suoi pedoni per tutta la partita.",
+        "La struttura completa. I pedoni c3, d4 ed e3 formano una piramide che nulla può spezzare. Cavalli in f3 e d2, alfieri in g3 e d3 puntati sul re nero. Ci arrivi contro quasi ogni difesa: impari piani, non linee.",
+        "Il Nero offre il cambio degli alfieri con …Ad6. Cosa fa il giocatore del Londra?",
+        "Tutto il piano del Nero contro il Londra è una mossa: …e5. Appena quel pedone arriva al sicuro, il Nero pareggia. Per questo e5 è la casa da un milione: chi la controlla controlla il mediogioco.",
+        "Ora la donna nera sostiene …e5. Occupa per primo la casa da un milione.",
+        "Cosa rende il Londra così popolare, dal principiante al grande maestro?",
+        "Il punto debole del Londra. L’alfiere ha lasciato c1, quindi il pedone b2 ha perso il suo difensore — e la donna nera in b6 attacca b2 mentre preme su d4. Ogni giocatore del Londra lo incontra; pochi conoscono la risposta pulita.",
+        "Il Nero attacca b2. Qual è la risposta pulita?"
+      ],
+      "why": {
+        "2": "Ag3! Se il Nero cambia, hxg3 apre la colonna h per la tua torre e i tuoi pedoni restano sani. Cambiare tu in d6 porta solo la donna nera al centro — proprio dove aiuta a spingere …e5.",
+        "4": "Il cavallo occupa e5 prima del pedone. d4 e l’alfiere in g3 lo difendono, e f4 poi lo trasforma in una roccia: il Nero non può più giocare …e5 senza perdere materiale.",
+        "5": "Costruisci la stessa piramide e gli stessi alfieri contro quasi ogni difesa, quindi giochi mediogiochi che già capisci. Il prezzo: non lotta per un vantaggio d’apertura — devi creare tu il gioco, o diventa davvero noioso.",
+        "7": "Db3! Copre b2 e fa subito una domanda alla donna. Se il Nero cambia, axb3 regala alla tua torre la colonna a semiaperta. b3 indebolirebbe c3 e la grande diagonale per sempre — e sviluppare semplicemente con Cf3 regala il pedone b2."
+      },
+      "options": {
+        "2": [
+          "Axd6 — cambiare per primo",
+          "Ag3 — tornare indietro di una casa",
+          "Ae5 — affrontare l’alfiere"
+        ],
+        "5": [
+          "Vince materiale per forza in apertura",
+          "Una struttura contro quasi tutto — piani invece di teoria a memoria",
+          "Forza sempre un cambio di donne precoce"
+        ],
+        "7": [
+          "Db3 — offrire il cambio di donne",
+          "b3 — proteggere semplicemente il pedone",
+          "Cf3 — ignorarlo e continuare a sviluppare"
+        ]
+      }
     }
   },
   "bots": {
@@ -668,6 +705,12 @@
       "1x9": "Catturate ora, quando a3 pone la domanda: i pedoni raddoppiati in c sono permanenti — la struttura bianca non guarirà mai.",
       "2x5": "Niente cavallo in c3, niente inchiodatura — combattete il centro alla maniera classica: ...d5, la struttura del Gambetto di Donna rifiutato.",
       "3x7": "Contro il Londinese, offrite il cambio degli alfieri: il vostro in d6 è l’alfiere cattivo, rinchiuso dietro e6 — cambiatelo volentieri."
+    }
+  },
+  "systems": {
+    "london": {
+      "name": "Sistema Londra",
+      "tagline": "Una struttura solida contro tutto — e la lotta per e5"
     }
   }
 }

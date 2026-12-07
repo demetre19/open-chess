@@ -836,13 +836,24 @@
       "checkmates": "基本杀法",
       "tactics": "战术",
       "endgames": "残局",
-      "strategy": "战略"
+      "strategy": "战略",
+      "systems": "开局体系"
     },
     "undo": "",
     "redo": "",
     "stars_one": "{{count}} ",
     "stars_other": "{{count}} ",
-    "drillNow": ""
+    "drillNow": "",
+    "quizRight": "正确——原因如下",
+    "quizWrong": "不太对——原因如下",
+    "level": "第 {{n}} 级",
+    "systems": {
+      "title": "开局体系",
+      "sub": "像教练那样学习一个体系：先学阵型，再学每一步背后的道理，然后是计划，最后是陷阱。",
+      "white": "执白",
+      "black": "执黑",
+      "levels": "{{done}}/{{total}} 级"
+    }
   },
   "analysis": {
     "title": "分析棋盘",

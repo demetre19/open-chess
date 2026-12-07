@@ -18,6 +18,7 @@ import { detectLang } from '../settings'
 import { localize, localizeList } from './content'
 import { STARTER_PACKS } from '../features/openings/starterPacks'
 import { LESSONS } from '../features/lessons/lessonData'
+import { SYSTEMS } from '../features/lessons/systems'
 import { BOTS } from '../features/play/bots'
 import { POOLS } from '../features/play/botChat'
 
@@ -64,6 +65,14 @@ describe('content translations', () => {
     expected.set(`lessons.${l.id}.title`, 'string')
     expected.set(`lessons.${l.id}.intro`, 'string')
     expected.set(`lessons.${l.id}.steps`, l.steps.length)
+    for (const [i, st] of l.steps.entries()) {
+      if ((st.kind === 'puzzle' || st.kind === 'quiz') && st.why) expected.set(`lessons.${l.id}.why.${i}`, 'string')
+      if (st.kind === 'quiz') expected.set(`lessons.${l.id}.options.${i}`, st.options.length)
+    }
+  }
+  for (const s of SYSTEMS) {
+    expected.set(`systems.${s.id}.name`, 'string')
+    expected.set(`systems.${s.id}.tagline`, 'string')
   }
   for (const b of BOTS) {
     expected.set(`bots.${b.id}.bio`, 'string')

@@ -1,0 +1,30 @@
+import type { L10n, Lesson } from '../lessonData'
+import { LONDON } from './london'
+
+/**
+ * Opening systems taught as paths of levels: level 1 is the setup and the WHY behind every
+ * move, level 2 the middlegame plans, level 3 the traps and tactics the system breeds. Each
+ * system is one file exporting its lessons; register it here and in SYSTEMS below.
+ */
+export interface SystemInfo {
+  id: string
+  /** who plays it */
+  side: 'w' | 'b'
+  /** what it is played against: 1.e4 or 1.d4 defences, or White's own first move */
+  family: 'white-d4' | 'white-e4' | 'white-flank' | 'vs-e4' | 'vs-d4'
+  name: L10n
+  /** one line: the system's point, shown on its card */
+  tagline: L10n
+}
+
+export const SYSTEMS: SystemInfo[] = [
+  {
+    id: 'london',
+    side: 'w',
+    family: 'white-d4',
+    name: { en: 'London System', es: 'Sistema Londres' },
+    tagline: { en: 'One rock-solid setup against everything — and the fight for e5', es: 'Una estructura sólida contra todo, y la lucha por e5' },
+  },
+]
+
+export const SYSTEM_LESSONS: Lesson[] = [...LONDON]

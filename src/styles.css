@@ -683,6 +683,20 @@ cg-board square.wrong {
 cg-board square.right {
   background-color: rgba(129, 182, 76, 0.6);
 }
+/* lesson teaching marks: a ring that reads on every board theme, hatched vintage included —
+   green for the key square a side fights for, red for the weakness it aims at or must guard */
+/* thumbnail boards are pictures, not playing surfaces: labels at that size are noise that spills over the frame */
+.board-thumb coords {
+  display: none;
+}
+cg-board square.mark-key {
+  box-shadow: inset 0 0 0 3px rgba(46, 140, 64, 0.9);
+  background-color: rgba(76, 175, 80, 0.22);
+}
+cg-board square.mark-weak {
+  box-shadow: inset 0 0 0 3px rgba(200, 45, 35, 0.9);
+  background-color: rgba(220, 60, 40, 0.2);
+}
 .cg-wrap coords {
   font-family: var(--font-sans);
   font-weight: 700;
