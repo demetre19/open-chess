@@ -59,13 +59,13 @@ function harvest(src: string): string[][] {
   const consts = new Map<string, string>()
   for (const m of src.matchAll(/const (\w+) = after\((['"])([^'"]+)\2\)/g)) consts.set(m[1], m[3])
   for (const m of src.matchAll(/after\((['"])([^'"]+)\1\)/g)) lines.push(m[2].split(/\s+/).filter((s) => s && !/^\d+\.+$/.test(s)))
-  // setup walks are the canonical move order: three votes each, so where a lesson illustrates
-  // a sideline the drill still rehearses the setup the learner built by hand
+  // setup walks are the canonical move order the learner builds by hand: they outvote any lesson
+  // position that reaches the same place another way, so the drill never contradicts the walk
   const walkConsts = new Map<string, string>()
   for (const m of src.matchAll(/const (\w+) = (['"])([^'"]+)\2\n/g)) walkConsts.set(m[1], m[3])
   for (const m of src.matchAll(/line: (?:(['"])([^'"]+)\1|(\w+))/g)) {
     const text = m[2] ?? walkConsts.get(m[3] ?? '')
-    if (text) for (let k = 0; k < 3; k++) lines.push(text.split(/\s+/).filter(Boolean))
+    if (text) for (let k = 0; k < 10; k++) lines.push(text.split(/\s+/).filter(Boolean))
   }
   // puzzle solutions: uci(CONST, 'Ne5 …') or uci(after('…'), '…') extend their position's line
   for (const m of src.matchAll(/uci\((\w+), (['"])([^'"]+)\2\)/g)) {

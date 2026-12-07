@@ -93,3 +93,32 @@ describe('system drills', () => {
     }
   })
 })
+
+describe('walks and drills agree', () => {
+  it('every move a walk makes the learner play is the move the system drill asks for there', async () => {
+    const drills = (await import('./systems/drills.json')).default as Record<string, { side: 'w' | 'b'; lines: string[] }>
+    for (const lesson of LESSONS.filter((l) => l.system)) {
+      const d = drills[lesson.system!]
+      const answer = new Map<string, string>()
+      for (const line of d.lines) {
+        const c = new Chess()
+        for (const san of line.split(' ')) {
+          const key = c.fen().split(' ').slice(0, 4).join(' ')
+          const m = c.move(san)
+          if (m.color === d.side) answer.set(key, m.san)
+        }
+      }
+      for (const [i, st] of lesson.steps.entries()) {
+        if (st.kind !== 'walk') continue
+        const c = new Chess(st.fen)
+        for (const san of st.line.split(/\s+/).filter(Boolean)) {
+          const key = c.fen().split(' ').slice(0, 4).join(' ')
+          const m = c.move(san)
+          if (m.color !== st.side) continue
+          const drilled = answer.get(key)
+          if (drilled) expect(m.san, `${lesson.id} step ${i + 1}: walk plays ${m.san}, the drill asks ${drilled}`).toBe(drilled)
+        }
+      }
+    }
+  })
+})
