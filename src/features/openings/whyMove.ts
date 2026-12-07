@@ -1,6 +1,8 @@
 import { Chess, type PieceSymbol, type Square } from 'chess.js'
 import { parseUci } from '../../chess/util'
 import { forkAfter, pinAfter, type Target } from '../../chess/tactics'
+import { ROLE_BY_LETTER } from '../../chess/pieces'
+import type { TFunction } from 'i18next'
 
 /**
  * Why a repertoire move is the move, in one or two concrete reasons read off the position.
@@ -78,4 +80,33 @@ export function whyMove(fenBefore: string, uci: string): Why[] {
   }
 
   return out.length ? out.slice(0, 2) : [{ key: 'solidMove' }]
+}
+
+/** One reason in principle language, at the exact moment it matters — shared by drill and hint surfaces. */
+export function whyText(w: Why, t: TFunction): string {
+  const piece = (p: keyof typeof ROLE_BY_LETTER) => t(`common.piece.${ROLE_BY_LETTER[p]}`)
+  switch (w.key) {
+    case 'castleKing':
+      return t('openings.why.castleKing')
+    case 'castleQueen':
+      return t('openings.why.castleQueen')
+    case 'capture':
+      return t('openings.why.capture', { piece: piece(w.piece) })
+    case 'fork':
+      return t('openings.why.fork')
+    case 'pin':
+      return t('openings.why.pin', { piece: piece(w.pinned.piece) })
+    case 'attacks':
+      return t('openings.why.attacks', { piece: piece(w.piece) })
+    case 'develops':
+      return t('openings.why.develops', { piece: piece(w.piece) })
+    case 'centerPawn':
+      return t('openings.why.centerPawn')
+    case 'fianchetto':
+      return t('openings.why.fianchetto')
+    case 'fightsCenter':
+      return t('openings.why.fightsCenter')
+    default:
+      return t('openings.why.solidMove')
+  }
 }
