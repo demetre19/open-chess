@@ -1,0 +1,103 @@
+{
+  "lessons": {
+    "anti-london-1": {
+      "title": "Frapper le centre du Londres",
+      "intro": "Le Londres veut une pyramide tranquille. Ne l’admire pas : attaque d4 avec …c5, presse le faible b2 avec …Db6 et garde une rupture centrale prête.",
+      "steps": [
+        "Réponds à la sortie du fou par …c5 tout de suite. Le fou du Londres a quitté l’aile dame, donc d4 n’est plus un roc tranquille : c’est ta première cible.",
+        "…Cc6, …Cf6 et …Db6 créent un tir croisé. La dame attaque b2, tandis que le cavalier et le pion c interrogent d4. Les Blancs doivent défendre avant de finir la pyramide.",
+        "Pourquoi …Db6 est-il si agaçant ici ?",
+        "Quand Db3 apparaît, …c4 peut chasser la dame et fixer l’aile dame. Ensuite …Ff5 est le truc — mais seulement si ton cavalier en f6 défend d5. Le timing bat l’habitude.",
+        "Utilise l’ordre exact. Développe le fou, puis commence la chasse au fou blanc.",
+        "Un ordre plus tranchant retarde …Cf6 et joue …f6. Le pion n’est pas le but : il maintient …e5 en vie, afin que les Noirs prennent le centre au lieu de quémander l’égalité.",
+        "Le fianchetto est l’antidote calme. Le fou de g7 protège le roi et vise le centre ; …c5, …b6 et …Cc6 suivent. Tu ne donnes aux Blancs aucune cible facile.",
+        "Les Blancs viennent de fixer leur cavalier en d2. Pourquoi …Ch5 est-il attrayant maintenant ?",
+        "Propose l’échange des fous de cases noires avec …Fd6, mais ne précipite pas …Fxg3. Prendre trop tôt ouvre la colonne h aux Blancs. Laisse-les choisir entre reculer, échanger ou vivre avec la tension."
+      ],
+      "why": {
+        "2": "Le fou en f4 ne défend plus b2, donc les Blancs doivent perdre un temps avec Db3, Tb1 ou un coup de cavalier. Tu ne prends pas b2 automatiquement ; tu rends leurs coups « automatiques » impossibles.",
+        "4": "…Bf5 ! fonctionne parce que Qxd5 est accueilli par …Nxd5. Après la retraite blanche, …Nh5 attaque le fou de f4. Les Blancs doivent l’abandonner ou reculer encore : le Londres perd sa pièce favorite.",
+        "7": "…Ch5 est un coup de timing. Trop tôt, Fe5 peut gêner et les pièces blanches restent flexibles. Une fois Cbd2 ou c3 joué, la chasse est bien plus difficile à contrer et enlève souvent le meilleur fou blanc."
+      },
+      "options": {
+        "2": [
+          "Il gagne toujours le pion b2 immédiatement",
+          "Il attaque la case abandonnée par le fou du Londres et ralentit le développement blanc",
+          "Il prépare le grand roque"
+        ],
+        "7": [
+          "Il gagne le fou de f4 immédiatement et par force",
+          "Les Blancs ne peuvent plus utiliser ce cavalier activement, donc la chasse coûte peu de temps",
+          "C’est toujours correct au premier coup"
+        ]
+      }
+    },
+    "anti-london-2": {
+      "title": "Pression, tension, contre-jeu",
+      "intro": "Transforme maintenant les coups d’ouverture en plans de milieu de partie : quand jouer …Db6, quand choisir …Dd7, comment utiliser le clamp de …c4 et répondre aux ruptures blanches.",
+      "steps": [
+        "La structure classique : dame en sécurité, fous sortis, tour en c8. La couche suivante est …Dd8, …Fd6 et …b5. Les Blancs ont une belle pyramide, mais pas d’attaque gratuite.",
+        "Contre le Londres accéléré, la règle change. …Dd7 ou …Dc8 protège b7 tout en gardant le pion c5 vivant. Un …Db6 prématuré peut devenir une cible au lieu d’une arme.",
+        "Pourquoi Georgiev préfère-t-il …Dd7 ici au lieu de copier …Db6 ?",
+        "Le clamp de …c4 ne gagne pas tout seul. Il achète de l’espace et fixe b2, puis …b5-b4 est la suite. Souvent …Fd6 d’abord est juste : échange la pièce qui attaquerait ton roi.",
+        "Les Blancs ont sauté en e5 trop tôt. Lance le contre-attaque contre le cavalier et le fou.",
+        "Quand les Blancs ferment avec e4-e5, ton mauvais fou devient un héros : …Fb7, …Dc8 et …Fa6 l’échangent. Ensuite seulement pense à …c4 ou à ouvrir la colonne f avec …f6.",
+        "Les Blancs viennent de rompre avec e4. Choisis la réponse précise des Noirs.",
+        "Les Blancs ont retardé Cbd2. Frappe l’aile dame sans protection, puis repousse la dame.",
+        "Dans le fianchetto, défends c5 avec …b6 et garde la tension. Ne claque pas …c4 sans raison. Si les Blancs dérivent ou affaiblissent leur roi, …Cd7 et …e5 peuvent soudain prendre le centre."
+      ],
+      "why": {
+        "2": "La dame est défenseur et pièce d’attente en d7. Tu gardes …c4 en réserve et évites les lignes où Dxb6 suivi de Fc7 ou dxc5 transforme ta sortie de dame en problème structurel.",
+        "4": "…Ch5 ! attaque le fou du Londres, et …f6 chasse le cavalier de e5. Le poste « fort » blanc ne l’était que si les Noirs dormaient. Sape-le avant qu’il ne devienne permanent.",
+        "6": "…Fe7 ! semble passif mais est l’antidote moderne. Il garde la tension centrale et prépare …Ch5 après e5. Prendre tôt laisse les pièces blanches envahir le centre gratuitement.",
+        "7": "…Db6 ! frappe b2 au moment exact où les Blancs n’ont pas Cb1-d2. Après Db3, …c4 ! gagne de l’espace avec tempo. La même sortie de dame est forte seulement parce que l’ordre blanc l’a permise."
+      },
+      "options": {
+        "2": [
+          "Il défend b7 sans relâcher la tension de l’aile dame",
+          "Il attaque le fou de f4",
+          "Il empêche les Blancs de roquer"
+        ],
+        "6": [
+          "Fe7 — garder la tension",
+          "dxe4 — relâcher le centre",
+          "cxd4 — prendre d’abord de l’espace"
+        ]
+      }
+    },
+    "anti-london-3": {
+      "title": "Punir le pilote automatique",
+      "intro": "Les joueurs du Londres répètent souvent leurs coups sans lire l’échiquier. Ces pièges punissent les pions gourmands, les chasses prématurées et la paresse dans l’ordre des coups.",
+      "steps": [
+        "L’idée …c4, …Ff5 a une batterie cachée : le cavalier en f6 doit déjà défendre d5. Sans ce détail, les Blancs peuvent prendre en f5 puis capturer d5.",
+        "Aucun cavalier ne défend encore d5. Que doivent jouer les Noirs d’abord ?",
+        "Les Blancs ont chassé ton fou avec f3, mais le cavalier de h4 n’a pas de retraite. Exploite-le.",
+        "Les Blancs ont joué c3 et Cd2 comme un robot. Prends le centre, puis lance le rouleau de pions.",
+        "Les Blancs ont pris c5 et essayé de le garder avec b4. Punis le pion surextendu.",
+        "Les Blancs ont copié une idée Albin avec e4. Accepte le défi et finis le développement.",
+        "La dame blanche vient de manger a7 alors que son roi est encore au centre. Punis l’incursion immédiatement."
+      ],
+      "why": {
+        "1": "D’abord …Cf6 ! Alors …Ff5 est sûr parce que Dxd5 reçoit …Cxd5. Jouer …Ff5 immédiatement est l’erreur classique d’ordre : Dxf5 puis Dxd5 gagne du matériel.",
+        "2": "…Bd3 ! est une déflexion. Après Bxd3, …cxd3 plante un pion dans le camp blanc pendant que le cavalier h4 est piégé : f3 lui a volé sa retraite et …g5 arrive.",
+        "3": "…e5 ! est protégé par le cavalier de c6, donc Fxe5 échoue. …h5 suit avec les idées …g5 ou …h4 : le fou du Londres est chassé par les pions pendant que les Noirs dominent le centre.",
+        "4": "…Cb4 ! exploite les trous derrière b4. Le cavalier vise c2 et d5, et le chasser avec a3 peut mener à une fourchette. La gourmandise a créé des trous de cases noires avant le développement.",
+        "5": "…dxe4 ! prend le pion sans peur. Après d5, …Cf6 développe en attaquant le pion avancé. Les Blancs ont de l’espace, mais aussi une cible ; les Noirs ne sont pas en retard de développement.",
+        "6": "…Bd3 ! plante le fou au centre pendant que la dame blanche est loin de chez elle. Le roi blanc ne peut pas roquer, la dame doit perdre du temps à s’échapper et les pièces noires prennent l’initiative."
+      },
+      "options": {
+        "1": [
+          "Cf6 — préparer correctement le truc",
+          "Ff5 — jouer le truc quand même",
+          "h6 — donner de l’air au fou"
+        ]
+      }
+    }
+  },
+  "systems": {
+    "anti-london": {
+      "name": "Combattre le Londres",
+      "tagline": "Frapper b2 et d4, chasser le fou, garder …e5 en vie"
+    }
+  }
+}

@@ -2,9 +2,11 @@ import type { L10n, Lesson } from '../lessonData'
 import { LONDON } from './london'
 import { ITALIAN, ITALIAN_INFO } from './italian'
 import { VIENNA, VIENNA_INFO } from './vienna'
+import { PIRC, PIRC_INFO } from './pirc'
 import { KINGS_INDIAN, KINGS_INDIAN_INFO } from './kings-indian'
 import { NIMZO, NIMZO_INFO } from './nimzo'
 import { DUTCH, DUTCH_INFO } from './dutch'
+import { ANTI_LONDON, ANTI_LONDON_INFO } from './anti-london'
 
 /**
  * Opening systems taught as paths of levels: level 1 is the setup and the WHY behind every
@@ -32,9 +34,11 @@ export const SYSTEMS: SystemInfo[] = [
   },
   ITALIAN_INFO,
   VIENNA_INFO,
+  PIRC_INFO,
   KINGS_INDIAN_INFO,
   NIMZO_INFO,
   DUTCH_INFO,
+  ANTI_LONDON_INFO,
 ]
 
-export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...ITALIAN, ...VIENNA, ...KINGS_INDIAN, ...NIMZO, ...DUTCH]
+export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...ITALIAN, ...VIENNA, ...PIRC, ...KINGS_INDIAN, ...NIMZO, ...DUTCH, ...ANTI_LONDON]

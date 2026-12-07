@@ -1058,6 +1058,193 @@
           "Zdobywa piona przed rozpoczęciem ataku"
         ]
       }
+    },
+    "anti-london-1": {
+      "title": "Uderz w centrum londyńskie",
+      "intro": "Londyńczyk chce spokojnej piramidy. Nie podziwiaj jej: atakuj d4 przez …c5, uderzaj w luźnego b2 przez …Qb6 i miej w gotowości centralny przełom.",
+      "steps": [
+        "Odpowiedz na wypad gońca natychmiastowym …c5. Londyński goniec opuścił skrzydło hetmańskie, więc d4 nie jest już spokojną skałą: to twój pierwszy cel.",
+        "…Nc6, …Nf6 i …Qb6 tworzą krzyżowy ogień. Hetman uderza w b2, a skoczek i pion c wciąż zadają pytania o d4. Biały musi bronić, zanim dokończy piramidę.",
+        "Dlaczego …Qb6 jest tu tak uciążliwe?",
+        "Gdy pojawi się Qb3, …c4 może odpędzić hetmana i zamrozić skrzydło hetmańskie. Potem …Bf5 to cały numer — ale tylko gdy twój skoczek na f6 pilnuje d5. Timing wygrywa z przyzwyczajeniem.",
+        "Stosuj dokładną kolejność ruchów. Wyprowadź gońca, a potem zacznij polowanie na białego gońca.",
+        "Ostrzejsza kolejność odkłada …Nf6 i gra …f6. Chodzi nie o samego piona: utrzymuje …e5 przy życiu, więc czarne mogą zagarnąć centrum zamiast błagać o równowagę.",
+        "Fianketto to spokojny antidotum. Goniec g7 chroni króla i spogląda na centrum; potem …c5, …b6 i …Nc6. Nie dajesz białemu łatwego celu ataku.",
+        "Biały właśnie związał skoczka na d2. Dlaczego …Nh5 jest teraz atrakcyjne?",
+        "Zaproponuj wymianę gońców ciemnopolowych przez …Bd6, ale nie spiesz się z …Bxg3. Zbyt wczesne bicie otworzy białemu linię h. Niech biały decyduje: wycofać się, wymienić czy żyć z napięciem."
+      ],
+      "why": {
+        "2": "Goniec na f4 nie pilnuje już b2, więc biały musi poświęcić tempo na Qb3, Rb1 albo ruch skoczkiem. Nie zgarniasz automatycznie b2; czynisz niemożliwymi „automatyczne” ruchy białego.",
+        "4": "…Bf5! działa, ponieważ na Qxd5 następuje …Nxd5. Po wycofaniu się białych …Nh5 atakuje gońca f4. Białe muszą go oddać albo znów się wycofać — Londyn traci ulubioną figurę.",
+        "7": "…Nh5 to ruch timingowy. Zbyt wcześnie Be5 bywa uciążliwe, a figury białego pozostają elastyczne. Gdy Nbd2 lub c3 są już zagrane, polowanie na gońca jest znacznie trudniejsze do zatrzymania i często usuwa najlepszą lekką figurę białego."
+      },
+      "options": {
+        "2": [
+          "Zawsze wygrywa od razu piona b2",
+          "Atakuje pole opuszczone przez londyńskiego gońca i spowalnia ustawienie białego",
+          "Przygotowuje roszadę na skrzydle hetmańskim"
+        ],
+        "7": [
+          "Od razu wygrywa siłą gońca f4",
+          "Biały nie może już aktywnie użyć skoczka, więc polowanie na gońca niewiele kosztuje",
+          "Zawsze jest poprawne w pierwszym ruchu"
+        ]
+      }
+    },
+    "anti-london-2": {
+      "title": "Presja, napięcie, kontrgra",
+      "intro": "Teraz zamień otwarcie w plany środkowej gry: kiedy grać …Qb6, kiedy wybrać …Qd7, jak działa klucz …c4 i jak odpowiadać na centralne przełomy białego.",
+      "steps": [
+        "Klasyczne ustawienie: hetman bezpieczny, gońce rozwinięte, wieża na c8. Twój następny krok to …Qd8, …Bd6 i …b5. Biały ma ładną piramidę, ale żadnego darmowego ataku.",
+        "Przeciwko przyspieszonemu londyńczykowi zasada się zmienia. …Qd7 lub …Qc8 bronią b7, utrzymując piona c5 przy życiu. Przedwczesne …Qb6 może stać się celem zamiast bronią.",
+        "Dlaczego Georgiev woli tu …Qd7 zamiast kopiować …Qb6?",
+        "Klucz …c4 sam nie wygrywa. Zdobywa przestrzeń i unieruchamia b2, a potem następuje …b5-b4. Często najpierw …Bd6 jest właściwe: wymień figurę, która atakowałaby twojego króla.",
+        "Biały za wcześnie wskoczył na e5. Rozpocznij kontratak przeciwko skoczkowi i gońcowi.",
+        "Gdy biały zamyka pozycję e4-e5, twój zły goniec staje się bohaterem: …Bb7, …Qc8 i …Ba6 go wymieniają. Dopiero potem myśl o …c4 albo otwarciu linii f przez …f6.",
+        "Biały właśnie przełamał e4. Wybierz dokładną odpowiedź czarnych.",
+        "Biały opóźnił Nbd2. Uderz w nieosłonięte skrzydło hetmańskie, a potem odpędź hetmana.",
+        "W fiankettu broń c5 przez …b6 i utrzymuj napięcie. Nie wbijaj …c4 bez powodu. Jeśli biały zbacza z planu albo osłabia skrzydło królewskie, …Nd7 i …e5 mogą nagle przejąć centrum."
+      ],
+      "why": {
+        "2": "Hetman na d7 to obrońca i figura wyczekująca. Trzymasz …c4 w rezerwie i unikasz wariantów, gdzie Qxb6 plus Bc7 albo dxc5 zamieniają wypad hetmana w problem strukturalny.",
+        "4": "…Nh5! atakuje londyńskiego gońca, a …f6 spędza skoczka z e5. „Silny” przyczółek białego był silny tylko, gdy czarne spały. Podkop go, zanim stanie się stały.",
+        "6": "…Be7! wygląda pasywnie, ale to nowoczesne antidotum. Utrzymuje napięcie w centrum i przygotowuje …Nh5 po e5. Wczesne bicie pozwala figurom białego za darmo wlać się do centrum.",
+        "7": "…Qb6! uderza w b2 dokładnie wtedy, gdy białemu brakuje Nb1-d2. Po Qb3 następuje …c4! zdobywające przestrzeń z tempem. Ten sam ruch hetmanem jest silny tylko dzięki kolejności ruchów białego."
+      },
+      "options": {
+        "2": [
+          "Broni b7 bez zwalniania napięcia na skrzydle hetmańskim",
+          "Atakuje gońca f4",
+          "Uniemożliwia białemu roszadę"
+        ],
+        "6": [
+          "Be7 — utrzymaj napięcie",
+          "dxe4 — rozładuj centrum",
+          "cxd4 — najpierw zdobądź przestrzeń"
+        ]
+      }
+    },
+    "anti-london-3": {
+      "title": "Ukarz autopilota londyńczyka",
+      "intro": "Gracze londyńskim systemem często powtarzają ruchy bez patrzenia na szachownicę. Te pułapki karzą chciwość na piony, przedwczesne polowanie na hetmana i lenistwo w kolejności ruchów.",
+      "steps": [
+        "Idea …c4, …Bf5 ma jedną ukrytą baterię: skoczek na f6 musi już pilnować d5. Bez tego szczegółu biały po prostu bije na f5, a potem zgarnia d5.",
+        "Żaden skoczek nie pilnuje jeszcze d5. Co czarne powinny zagrać najpierw?",
+        "Biały odpędził twojego gońca ruchem f3, ale skoczek h4 nie ma dokąd się wycofać. Wykorzystaj to.",
+        "Biały zagrał c3 i Nd2 jak robot. Zajmij centrum, a potem odpal pionowy walec.",
+        "Biały zgarnął c5 i próbował to utrzymać przez b4. Ukarz przesuniętego piona.",
+        "Biały skopiował ideę z Albina przez e4. Przyjmij wyzwanie i dokończ rozwój.",
+        "Hetman białych właśnie zjadł a7, a król wciąż jest w centrum. Natychmiast ukarz ten najazd."
+      ],
+      "why": {
+        "1": "Najpierw …Nf6! Wtedy …Bf5 jest bezpieczne, bo na Qxd5 odpowiada …Nxd5. Natychmiastowe …Bf5 to klasyczny błąd kolejności: Qxf5 i Qxd5 wygrywa materiał.",
+        "2": "…Bd3! to odciągnięcie. Po Bxd3 ruch …cxd3 osadza piona w obozie białych, a skoczek h4 jest uwięziony: f3 odebrało mu ucieczkę i nadchodzi …g5.",
+        "3": "…e5! jest chronione przez skoczka na c6, więc Bxe5 nie działa. Potem …h5 z ideami …g5 lub …h4: londyński goniec jest ścigany przez piony, podczas gdy czarne władają centrum.",
+        "4": "…Nb4! wykorzystuje dziury za b4. Skoczek patrzy na c2 i d5, a przegonienie go przez a3 może wpaść w widełki. Chciwość stworzyła ciemnopolowe dziury, zanim biały się rozwinął.",
+        "5": "…dxe4! bierze piona bez strachu. Po d5 ruch …Nf6 rozwija figurę, atakując jednocześnie dalekiego piona. Biały ma przestrzeń, ale też cel; czarne nie zostają w tyle w rozwoju.",
+        "6": "…Bd3! osadza gońca w centrum, gdy hetman białych jest daleko od domu. Król białych nie może zroszować, hetman musi tracić czas na ucieczkę, a czarne figury przejmują inicjatywę."
+      },
+      "options": {
+        "1": [
+          "Nf6 — przygotuj fortel porządnie",
+          "Bf5 — zagraj fortel mimo wszystko",
+          "h6 — zrób okienko dla gońca"
+        ]
+      }
+    },
+    "pirc-1": {
+      "title": "Pirc — zuchwałe wyzwanie",
+      "intro": "Pirc pozwala białym zbudować szerokie centrum, a potem atakuje je presją figur, …c5 lub …e5 oraz kontrą na skrzydle hetmańskim. Przestrzeń jest siłą tylko wtedy, gdy przetrwa.",
+      "steps": [
+        "…d6 wygląda skromnie, ale to elastyczny pierwszy ruch. Nie zajmujesz jeszcze centrum; obserwujesz, jaką strukturę pionową wybiorą białe, zanim zdecydujesz się na kontratak.",
+        "…Nf6 atakuje e4 i zwykle wymusza Nc3. To małe zwycięstwo: skoczek blokuje piona c białych, więc najbardziej duszące struktury z obrony królewskoindyjskiej znikają z planszy. Potem …g6 domyka siatkę ciemnych pól.",
+        "Dlaczego ten repertuar wybiera 2…Nf6 przed …g6?",
+        "To atak austriacki: najniebezpieczniejsza odpowiedź białych. Piony na e4, d4 i f4 chcą zagrać e4-e5, lawinę na skrzydle królewskim i ciasnotę. Musisz uderzyć w łańcuch teraz, a nie po roszadzie.",
+        "Yrjölä i Tella wybierają 5…c5. Atakuje to podstawę austriackiego centrum, gdy król białych wciąż jest w centrum. Wariant jest wąski, forsowny i łatwiejszy do kontrolowania niż główna dżungla z …O-O.",
+        "Białe postawiły gońca na c4, jakby czarne nie miały już żadnego ciosu. Wysadź centrum w powietrze.",
+        "Przeciwko spokojnej, klasycznej grze …Bg4 i …Nc6 wywierają presję na d4; potem …e5 to kontra w centrum. Nigdy nie próbujesz trzymać centrum wiecznie — wybierasz moment, by je rozbić.",
+        "Gdy białe grają Be3 i Qd2, goniec c8 może poczekać. …c6 i …b5 przygotowują …b4, uderzając w skoczka na c3, i rozpoczynają kontrę na skrzydle hetmańskim zanim zacznie się plan wymiany przez Bh6.",
+        "Na czym polega centralny układ w obronie Pirc?"
+      ],
+      "why": {
+        "2": "Kolejność ruchów ma znaczenie. Po …Nf6 białe muszą bronić e4, a Nc3 blokuje c2-c4. Szybkie …g6 bez …Nf6 może pozwolić na c4, gdy białe wybierają zupełnie inną przewagę przestrzeni.",
+        "5": "…b5! to austriacka sztuczka. …Nxe4 niszczy centralnego piona, …Qa5+ atakuje b5 z szachem, a …Bxc3+ i następnie …Qxb5 kończy likwidację. Materiał jest wyrównany, ale szerokie centrum białych zniknęło.",
+        "8": "Pirc to otwarcie kontratakujące. Jeśli białe utrzymają szerokie centrum w zdrowiu, stoją lepiej; całe twoje zadanie to zmusić to centrum do ruchu, rozluźnić je i zamienić w cel, zanim cię zmiażdży."
+      },
+      "options": {
+        "2": [
+          "Atakuje e4 i wabi Nc3, blokując piona c białych",
+          "Przygotowuje roszadę w następnym ruchu",
+          "Wygrywa piona e4 natychmiast"
+        ],
+        "8": [
+          "Czarne tymczasowo oddają białym przestrzeń, a potem atakują centrum jako cel",
+          "Czarne są po prostu bierne i mają nadzieję przetrwać",
+          "Czarne zawsze wygrywają piona e4 siłą"
+        ]
+      }
+    },
+    "pirc-2": {
+      "title": "Plany kontrgry",
+      "intro": "Poznaj trzy silniki obrony Pirc: austriacki kontratak …c5, elastyczne wybicie …e5 oraz ekspansję …c6/…b5 na skrzydle hetmańskim.",
+      "steps": [
+        "Po dxc5 nie panikuj z powodu piona. …Qa5 atakuje go i odzyskuje, a potem …Bg4 i …Nc6 naciskają na d4. Figury czarnych stają się aktywne, podczas gdy białe wciąż muszą bronić szerokiego centrum.",
+        "Białe zadają twojemu gońcowi pytanie. Udziel odpowiedzi, która utrzyma ciemne pola przy życiu.",
+        "Dlaczego czarne mogą tu chętnie wymienić gońca na f3?",
+        "Jeśli białe rzucą się do e5, skoczek cofa się bez wstydu. Wysunięty pion staje się haczykiem: …c5 atakuje d4, a …dxe5 lub …f6 mogą sprawić, że cały austriacki łańcuch zniknie.",
+        "Białe przepędziły skoczka i wysunęły wszystko. Znajdź kontratak, który utrzyma czarne przy życiu.",
+        "Plan …c6/…b5 to nie przypadkowe pchanie na skrzydle. Grozi …b4, co rzuca wyzwanie skoczkowi c3, zyskuje miejsce dla …Nbd7 i …Qc7 oraz pyta białe, czy prawdziwym celem jest centrum, czy skrzydło hetmańskie.",
+        "Dlaczego …b5 jest w tej pozycji trafne czasowo?",
+        "Gdy białe zamykają przez d5, gra zmienia kształt. Teraz kontra przez …c6, …f5 lub …b5 na skrzydle hetmańskim liczy się bardziej niż sam pion. Zamknięte centrum daje ci czas na przegrupowanie.",
+        "Ten sam mózg 1…d6 działa po 1.d4. Jeśli białe zajmują centrum przez c4 i d4, …e5 to bezpośrednie pytanie. Możesz przejść do niezależnej gry w typie angielskim zamiast biernej obrony."
+      ],
+      "why": {
+        "1": "…Bxf3! to nie oddawanie „dobrego” gońca za darmo. Usuwa obrońcę d4 i e5, zanim g4 go uwięzi, a potem czarne roszują z zachowaną presją. Pirc to kontrola, nie cześć dla figur.",
+        "2": "Goniec nie jest zły, ale jest narażony na g4 i mniej ważny niż skoczek trzymający centrum białych w ryzach. Wymień figurę, której białe potrzebują, a nie tę, do której jesteś emocjonalnie przywiązany.",
+        "4": "…c5! atakuje d4, zanim białe umocnią e5. Bierne ruchy zostawiają piona e4 i przestrzeń białych nietknięte; to uderzenie zamienia centrum białych w pole bitwy.",
+        "6": "…b5 grozi b4, odciągając skoczka c3 od obrony e4. Ruch działa, bo czarne pozostają elastyczne: król nie jest związany, a goniec czarnych pól może jeszcze wybrać swoje stanowisko."
+      },
+      "options": {
+        "2": [
+          "Skoczek był kluczowym obrońcą centrum, a goniec nie miał dobrego odwrotu",
+          "Gońce są zawsze gorsze od skoczków",
+          "Uniemożliwia to białym roszadę na zawsze"
+        ],
+        "6": [
+          "Grozi …b4, odpędzając obrońcę e4, zanim białe się skoordynują",
+          "To mat w czterech",
+          "Jest dobre, bo piony skrzydłowe nigdy nie tworzą słabości"
+        ]
+      }
+    },
+    "pirc-3": {
+      "title": "Spal wielkie centrum",
+      "intro": "Taktyka obrony Pirc karze chciwość i nadmierne rozpasanie. Naucz się wycofywać w porę, uderzać w podstawę i zbierać materiał, który białe zostawiają.",
+      "steps": [
+        "Austriackie centrum wygląda przerażająco, ale każdy wysunięty pion to także haczyk. Gdy czarne zagrają …c5, białe muszą liczyć każde bicie; „więcej przestrzeni” stało się „więcej celów”.",
+        "Białe pchają przed rozwojem. Uratuj skoczka, a potem natychmiast uderz w łańcuch pionowy.",
+        "Figury białych roią się wszędzie, ale goniec na b5 jest luźny. Rozpocznij forsowną sekwencję.",
+        "Białe właśnie pchnęły e5 o ruch za późno. Usuń łańcuch i zbierz to, co spadnie.",
+        "Czasem wybicie …e5 likwiduje wszystko. Nie mierz pozycji samą strukturą pionową: aktywność wieży, gońca i skoczka czarnych może w pełni zrekompensować nieco luźne ustawienie.",
+        "Białe właśnie zbiły na e5 w środkowej grze bez hetmanów. Użyj podwójnego bicia.",
+        "Białe pospieszyły z Bh6 przed zabezpieczeniem skoczka c3. Przepędź go, a potem zabierz to, czego pilnował.",
+        "Białe mogą teraz wymienić hetmany. Dlaczego czarne nie stoją automatycznie gorzej?"
+      ],
+      "why": {
+        "1": "…Nfd7! to odwrót z celem. …c5! następuje natychmiast, bo pion e5 jest silny tylko wtedy, gdy d4 jest bronione. Nigdy nie pozwól, by lawina białych stała się trwała.",
+        "2": "…Bxb5! wabi skoczka na b5, gdzie …Qa5+ atakuje go z szachem. Po c3 …Qxb5 zbiera figurę. Czarne wciąż muszą szanować skoczki białych, ale pierwszy punkt to materiał.",
+        "3": "…dxe5! najpierw usuwa wysuniętego piona. Po fxe5 hetman zbiera luźnego piona na e5. Białe pchnęły centrum bez wystarczającej liczby obrońców — austriacka lawina wyparowuje.",
+        "5": "…Nxe4! bierze piona centralnego. Jeśli białe odbiją skoczka, …Bxe5 wygrywa skoczka na e5. Sekwencja wymienia skoczka za skoczka, ale zostawia czarne z czystym pionem więcej.",
+        "6": "…b4! uderza w jedynego obrońcę e4. Po Nd1 …Nxe4 wygrywa piona, bo skoczek, który go pilnował, został przepędzony. Pchnięcie na skrzydle hetmańskim było taktyczne, nie tylko pozycyjne.",
+        "7": "Po Qxd8 czarne mogą odbić wieżą i grać dalej aktywnie. Prawdziwe zagrożenie to nie sama wymiana hetmanów, lecz leniwe zbieranie materiału — jak pokazuje trik …Nxe4/…Bxe5."
+      },
+      "options": {
+        "7": [
+          "Wieża może odbić, a aktywne figury czarnych liczą się bardziej niż rozluźniona struktura",
+          "Czarne już matują białe",
+          "Wymiana hetmanów zawsze sprzyja grającemu czarnymi"
+        ]
+      }
     }
   },
   "bots": {
@@ -1614,6 +1801,14 @@
     "nimzo": {
       "name": "Obrona nimzoindyjska",
       "tagline": "Wiąż, wywołuj podwojone piony, potem blokuj i atakuj je"
+    },
+    "anti-london": {
+      "name": "Walka z londyńczykiem",
+      "tagline": "Uderz w b2 i d4, poluj na gońca, utrzymuj …e5 przy życiu"
+    },
+    "pirc": {
+      "name": "Obrona Pirca",
+      "tagline": "Oddaj białym centrum — a potem je spal"
     }
   }
 }
