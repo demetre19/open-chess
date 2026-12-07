@@ -1401,6 +1401,202 @@
           "Elles marchent même si les Noirs peuvent bloquer le fou avec …f5"
         ]
       }
+    },
+    "french-1": {
+      "title": "Française : solide mais étriquée",
+      "intro": "La Française construit un mur central solide, puis attaque la base de la chaîne des Blancs. Apprends le mur, les ruptures et le prix que paient les Noirs : le fameux mauvais fou.",
+      "steps": [
+        "…e6 semble tranquille, mais c'est une pierre de construction : le pion e défend d5 avant que les Noirs n'y placent un pion. Tu acceptes moins d'espace maintenant pour un centre qui ne s'effondre pas.",
+        "Pourquoi soutenir …d5 avec le pion e au lieu de copier …e5 ?",
+        "La variante d'avance. Le pion e5 des Blancs est une lance dans ta position, mais toute chaîne de pions a une base. Ici, d4 nourrit e5 — attaque d4 et la lance commence à manquer de vivres.",
+        "Les Blancs ont pris de l'espace. Frappe la base de la chaîne immédiatement.",
+        "La pression vient par couches : …c5 attaque le pion, …Nc6 l'attaque encore, et …Qb6 ajoute la dame tout en visant b2. C'est pourquoi les Blancs dépensent généralement un tempo pour défendre d4.",
+        "Pourquoi attaquer d4 avant de s'inquiéter du pion e5 lui-même ?",
+        "Le coût de la Française, c'est le fou en c8. Tes propres pions e6 et d5 bloquent sa diagonale. S'il reste derrière la chaîne pour toujours, les Noirs jouent presque sans une pièce.",
+        "Quelle est la bonne attitude face au « mauvais » fou de la Française ?"
+      ],
+      "why": {
+        "1": "La Française est une défense par construction : d'abord soutenir, ensuite occuper. Elle est solide, mais la diagonale c8-h3 se ferme, donc la contre-attaque doit commencer vite.",
+        "3": "…c5 ! attaque d4, le pion qui nourrit e5. Si la base disparaît ou s'affaiblit, l'avantage d'espace des Blancs se transforme en cible.",
+        "5": "Attaque la base d'une chaîne de pions, pas seulement sa tête. Le pion e5 est fort parce que d4 le protège ; sape les fondations et toute la structure tremble.",
+        "7": "Une mauvaise pièce a besoin d'un plan de réparation. Dans la Française, cela signifie un échange de fous, …b6 et …Bb7, ou la longue route …Bd7-e8-g6. Les pièces passives perdent des positions par ailleurs égales."
+      },
+      "options": {
+        "1": [
+          "Les Noirs gardent une présence centrale tout en préparant la contre-attaque au lieu de copier les Blancs",
+          "Parce que …e5 est illégal après 1.e4",
+          "Parce que le pion e6 attaque la dame blanche"
+        ],
+        "5": [
+          "d4 est la base ; supprime son soutien et e5 devient faible ou surextendu",
+          "d4 est toujours sans défense dans toutes les positions",
+          "Les règles obligent les Blancs à bouger le pion d"
+        ],
+        "7": [
+          "Échange-le, sors-le de la chaîne ou réachemine-le — n'accepte jamais qu'il soit un spectateur permanent",
+          "Cache-le derrière les pions pour toute la partie",
+          "Sacrifie-le immédiatement pour rien"
+        ]
+      }
+    },
+    "french-2": {
+      "title": "Française : pression et réparation",
+      "intro": "La Française n'est pas une défense passive. Apprends la route du cavalier qui étrangle d4, la deuxième rupture …f6, et comment les structures Winawer et Échange transforment le combat.",
+      "steps": [
+        "Le cavalier en h6 n'est pas perdu au bord. Il voyage vers f5, où il rejoint l'attaque sur d4 et bloque l'espace central des Blancs. Dans la Française, les pièces travaillent en équipe.",
+        "Envoie le cavalier de bord à son vrai poste de travail.",
+        "Pourquoi les Noirs peuvent-ils accepter Bxh6 doublant les pions h dans certaines positions de Française ?",
+        "La base est sous pression. Maintenant, arrache la pointe de la chaîne.",
+        "La rupture de la chaîne française est un plan à deux branches : …c5 scie la base d4, puis …f6 attaque la tête e5. Utilise les deux seulement quand tes pièces sont prêtes — le relâchement coupe dans les deux sens.",
+        "Dans la Winawer, pourquoi les Noirs échangent-ils le fou en c3 ?",
+        "La Winawer est un champ de bataille divisé. Les Blancs attaquent g7 et l'aile roi ; les Noirs attaquent c3, les cases de la colonne c et le centre. Ton plan est la contre-pression, pas le comptage passif des pions.",
+        "Dans la Française d'échange, les pions se reflètent, mais les plans n'ont pas à le faire. Développe activement, choisis l'aile opposée pour ton roi, ou utilise la pression des pièces — ne copie jamais indéfiniment."
+      ],
+      "why": {
+        "1": "…Nf5 ! ajoute un troisième attaquant sur d4 et vise e3 et h4. Le cavalier ne décorait pas h6 — il utilisait un escalier.",
+        "2": "Les pions doublés sont un coût, pas un désastre automatique. Si les Blancs dépensent un fou et deux tempos pendant que ta pression et tes lignes ouvertes grandissent, l'échange peut favoriser les Noirs.",
+        "3": "…f6 ! attaque e5 directement. Même si les Blancs capturent, les pièces étriquées des Noirs gagnent de l'air, la colonne f s'ouvre, et le fier avantage d'espace commence à s'évaporer.",
+        "5": "La Winawer est un marché : les Noirs abandonnent la paire de fous et laissent souvent g7 exposé, tandis que les Blancs restent avec des pions c doublés, des trous sur les cases noires et aucun cavalier contrôlant e4 ou d5."
+      },
+      "options": {
+        "2": [
+          "Les Blancs perdent du temps et abandonnent le fou de cases noires, tandis que la colonne g ouverte et la pression sur les cases noires peuvent compenser",
+          "Les pions doublés sont toujours bons",
+          "Le cavalier en h6 était inutile pour toujours"
+        ],
+        "5": [
+          "Cela double les pions c des Blancs et crée des cibles fixes, tandis que les pièces restantes attaquent les cases noires",
+          "Parce que les fous ne valent rien dans la Française",
+          "Cela gagne une dame immédiatement"
+        ]
+      }
+    },
+    "french-3": {
+      "title": "Pièges et tactiques de la Française",
+      "intro": "Les tactiques de la Française punissent ceux qui gobent des pions, attaquent le roi trop tôt ou laissent des pièces en l'air dans la tension de la chaîne. Calcule d'abord ; ensuite le mur solide mord en retour.",
+      "steps": [
+        "Les pièges de la Française viennent généralement de la tension que tu crées. Le centre blanc semble fort, mais chaque défenseur a un travail. Quand une pièce oublie son travail, la chaîne s'effondre.",
+        "Les Noirs sont prêts et le fou de cases noires ne peut pas sauver d4. Gagne le pion central.",
+        "Les deux cavaliers centraux des Blancs sont en prise. Utilise ta dame avec tempo, puis frappe les deux.",
+        "La dame blanche s'apprête à piller g7 pendant que le roi reste au centre. Punis la gourmandise.",
+        "Le cavalier blanc a erré profondément dans ta position. Inflige le mat que le clouage a créé.",
+        "C'est le danger du sacrifice grec. Le fou d3 voit déjà h7 ; si les Blancs ajoutent Qh5 et Ng5, Bxh7+ peut déchirer ton roi. Ne laisse jamais cette batterie se construire gratuitement.",
+        "Construis le pare-feu avant que l'attaque de l'aile roi des Blancs ne commence.",
+        "Quel est le fil conducteur des pièges de la Française ?"
+      ],
+      "why": {
+        "1": "Nxd4 ! fonctionne parce que …Bd7 empêche le tour de passe-passe Bb5+. Si les Blancs reprennent, Qxd4 laisse les Noirs avec un pion net de plus — la récompense d'avoir d'abord pressé la base.",
+        "2": "Qa5+ force le fou à battre en retraite, puis Qe5 ! attaque les deux cavaliers. Le centre blanc semblait grand, mais il était fait de pièces sans assez de défenseurs.",
+        "3": "Nxd4 ! gagne le pion et amène le cavalier en c2 avec échec. Pendant que la dame blanche mange g7, Qd3 est mat parce que le roi n'a jamais quitté le centre.",
+        "4": "Bb4 est mat. Les Blancs ont gobé des pions et des pièces avec les cavaliers pendant que le roi restait non développé ; l'échec du fou ne peut être ni bloqué ni paré.",
+        "6": "…f5 ! bloque la route du fou vers h7 et attaque e5. Même après la prise en passant, les Noirs ouvrent des lignes pour leurs pièces étriquées et gardent assez de couverture autour du roi.",
+        "7": "Le mur de la Française n'est pas passif. Il crée de la tension ; quand les Blancs dépensent des tempos à gober, ta pression sur d4, e5, c3 et h7 devient soudainement tactique."
+      },
+      "options": {
+        "7": [
+          "Les Blancs gobent ou attaquent avant le développement, et la tension de la chaîne se transforme en pièces en prise et lignes ouvertes",
+          "Les Noirs peuvent ignorer le centre indéfiniment",
+          "Le mauvais fou gagne chaque partie tout seul"
+        ]
+      }
+    },
+    "sicilian-1": {
+      "title": "Sicilienne : combattre sans copier",
+      "intro": "La Sicilienne lance une lutte déséquilibrée dès le premier coup. Apprends ce que le pion c rapporte vraiment, ce que signifie la Sicilienne ouverte, et comment répondre aux anti-Siciliennes plus calmes des Blancs.",
+      "steps": [
+        "…c5 ne copie pas les Blancs. Il attaque d4 depuis l'aile et annonce une partie déséquilibrée : tu ne défends pas passivement, tu échanges la symétrie contre du contre-jeu.",
+        "Pourquoi un pion d'aile est-il une arme de combat si puissante ici ?",
+        "Les Blancs proposent l'échange central qui définit la Sicilienne ouverte. Accepte-le.",
+        "Regarde le centre après l'échange. Les Noirs gardent leurs pions d et e ; les Blancs n'ont plus que le pion e. Le prix à payer, c'est le temps : les Blancs développent plus vite et le cavalier en d4 est actif.",
+        "La récompense des Blancs, c'est l'activité des pièces. Le cavalier trône au centre et les Noirs ont du retard de développement. Ta réponse n'est pas la panique : …Nf6 attaque e4 et force les Blancs à perdre du temps à le défendre.",
+        "Qu'est-ce qui rend la colonne c semi-ouverte précieuse ?",
+        "2.c3, c'est l'Alapine : les Blancs veulent jouer d4 avec une reprise par le pion, évitant ta Sicilienne ouverte. Mais c3 ne développe aucune pièce et bloque la meilleure case du cavalier.",
+        "Pourquoi répondre à l'Alapine par un …d5 rapide ?",
+        "Choisis maintenant une saveur. …a6, c'est la Najdorf flexible, …g6, c'est le Dragon avec son fou de grande diagonale, et …Nc6, la voie Classique. Les premiers coups sont communs ; les plans ne le sont pas."
+      ],
+      "why": {
+        "1": "Le marché sicilien, c'est l'asymétrie. Ton pion c est moins central que le pion d des Blancs, donc quand ils s'échangent, tu conserves plus d'influence centrale et tu gagnes une colonne semi-ouverte.",
+        "2": "Voilà le marché : ton pion c disparaît, mais le pion d des Blancs aussi. Tu obtiens une colonne c semi-ouverte et tu gardes deux pions centraux contre un seul pour les Blancs.",
+        "5": "Ta tour et ta dame vivront plus tard en c8, c7 ou b6. Si les Blancs roquent long, cette même colonne devient un bélier pointé sur c3 et le roi derrière.",
+        "7": "Les anti-Siciliennes ne sont pas magiques. Si les Blancs passent du temps à arranger leurs pions au lieu de développer, tu dois utiliser ce tempo pour frapper le centre toi-même."
+      },
+      "options": {
+        "1": [
+          "Il est déjà proche du roi blanc",
+          "S'il s'échange contre le pion d des Blancs, un pion d'aile a éliminé un pion central et ouvert la colonne c",
+          "Il défend le roi noir avant le roque"
+        ],
+        "5": [
+          "Elle donne à ta dame et à tes tours une route vers l'aile dame des Blancs et la case c3",
+          "Elle prouve que le pion c est encore vivant",
+          "Elle empêche les Blancs de roquer petit"
+        ],
+        "7": [
+          "Les Blancs ont dépensé un tempo pour c3, donc les Noirs peuvent lutter pour le centre avant que la paire de pions idéale n'apparaisse",
+          "Cela mate immédiatement les Blancs",
+          "Cela garde toutes les pièces sur la première rangée"
+        ]
+      }
+    },
+    "sicilian-2": {
+      "title": "Sicilienne : la poussée libératrice",
+      "intro": "Les milieux de partie siciliens sont une question de timing. Apprends ce que …a6 et …e5 font vraiment, pourquoi la colonne c devient une arme de course, et quand la poussée …d5 change tout.",
+      "steps": [
+        "Le petit …a6 de la Najdorf semble lent. Il contrôle b5, prépare …b5 et tient cavaliers et fous éloignés du pion d6 arriéré. Petit pion, énorme travail.",
+        "Quel est le vrai but de …a6 ?",
+        "…e5 chasse le cavalier fort, mais laisse derrière la case d5. Les joueurs de Sicilienne acceptent ce trou quand des pièces actives et une poussée …d5 ultérieure peuvent effacer les dégâts.",
+        "Les Blancs ont roqué long dans le Dragon. C'est une course, pas un siège : ta dame et tes tours se ruent sur la colonne c pendant que les Blancs lancent leurs pions sur ton roi. Le contre-jeu, c'est la survie.",
+        "Pourquoi la défense passive est-elle généralement perdante avec roques opposés ?",
+        "Tes pièces sont développées et le pion arriéré est prêt à disparaître. Trouve l'évasion.",
+        "Le cavalier et le pion b des Blancs sont tous deux en prise. Utilise la dame pour attaquer les deux.",
+        "Si les Blancs refusent d4 avec la Sicilienne fermée, ne joue pas mécaniquement. Il n'y a pas encore de colonne c ouverte. Étends-toi avec …a6 et …b5, ou prépare une frappe centrale …d5."
+      ],
+      "why": {
+        "1": "…a6 est à la fois bouclier et lance. Les pièces blanches ne peuvent pas utiliser b5 facilement, tandis que …b5 peut gagner de l'espace et chasser le cavalier qui défend le centre blanc.",
+        "4": "Tu ne peux pas construire un mur éternel contre une charge de pions. Tu as besoin de tes propres menaces sur la colonne c et au centre pour que les Blancs doivent aussi passer des coups à défendre.",
+        "5": "…d5! efface le pion arriéré, ouvre tes fous et conteste e4 avant que les Blancs puissent verrouiller d5. Le timing est primordial : trop tôt, le même coup perd simplement un pion.",
+        "6": "…Qb6! attaque d4 et b2. Ce n'est pas un simple petit truc : cela force les Blancs à résoudre deux problèmes et coûte souvent le coup Nb3 ou un autre tempo."
+      },
+      "options": {
+        "1": [
+          "Il contrôle b5 et prépare l'expansion à l'aile dame",
+          "Il attaque directement le roi blanc",
+          "C'est seulement un coup d'attente"
+        ],
+        "4": [
+          "Les attaques sont des courses de pions ; le camp qui ne fait que défendre arrive trop tard",
+          "Roquer côté dame est illégal dans la Sicilienne",
+          "Les Noirs doivent échanger les dames immédiatement"
+        ]
+      }
+    },
+    "sicilian-3": {
+      "title": "Pièges siciliens et contrecoups",
+      "intro": "La Sicilienne punit la gourmandise à toute vitesse. Ces tactiques viennent directement de ses structures : cavaliers en prise, pion e4, colonne c et roi blanc derrière c3.",
+      "steps": [
+        "La plupart des pièges siciliens punissent la gourmandise. Les Blancs avalent un pion, une dame ou une pièce avant de finir leur développement, et tes lignes ouvertes prennent soudain de l'importance. Cherche les cavaliers en prise et le roi derrière c3.",
+        "Les Blancs attaquent ta dame mais oublient le clouage. Prends d'abord le cavalier en prise.",
+        "Les Blancs viennent d'avaler le pion e5 avec le cavalier. Montre pourquoi la gourmandise perd.",
+        "Le gambit d'aile tire ton pion sur le côté. Réponds au jeu d'aile par le centre.",
+        "Le roi blanc se cache derrière le cavalier c3. Déchire le mur avec le sacrifice d'échange du Dragon.",
+        "Les Blancs peuvent prendre ton cavalier en d7. Prends d'abord le fou, puis chasse la dame gourmande.",
+        "Qu'ont ces pièges siciliens en commun ?"
+      ],
+      "why": {
+        "1": "Bxf3! élimine le cavalier. Si les Blancs prennent goulûment ta dame, Bxd1 prend la leur d'abord ; les Noirs sortent avec une pièce mineure de plus. Les dames en l'air exigent de l'attention aux pièces en prise.",
+        "2": "Le fou en fianchetto surveillait déjà e5. Le cavalier blanc a capturé un pion mais n'avait aucun défenseur, donc les Noirs gagnent simplement une pièce.",
+        "3": "…d5! est la punition. Les Blancs passent des coups sur le bord de l'échiquier, donc tu ouvres le centre avant que les pions de l'aile dame ne deviennent une vraie attaque.",
+        "4": "Rxc3! donne une tour contre un cavalier, mais après bxc3 le roi blanc fait face à ta dame et tes tours sur des pions brisés. Dans le Dragon, c'est un plan, pas un sacrifice au hasard.",
+        "5": "Bxf6! est un piège à dame. Si Qxd7, Rfd8 cloue la dame sur la colonne d ; les cases de fuite sont couvertes par les pièces noires, et les Blancs doivent payer très cher pour la sauver.",
+        "6": "Le déséquilibre de la Sicilienne est du carburant. Quand les Blancs passent du temps à avaler du matériel, tes colonnes semi-ouvertes, tes fous actifs et tes poussées centrales deviennent des armes tactiques."
+      },
+      "options": {
+        "6": [
+          "Les Blancs avalent du matériel ou de l'espace avant de développer, et les Noirs répondent par les lignes ouvertes",
+          "Les Noirs mémorisent vingt coups d'ordinateur",
+          "Le pion c revient toujours en c5"
+        ]
+      }
     }
   },
   "bots": {
@@ -1969,6 +2165,14 @@
     "stonewall": {
       "name": "Attaque Stonewall",
       "tagline": "Construis un mur de cases noires, plante le cavalier et monte la tour"
+    },
+    "french": {
+      "name": "Défense française",
+      "tagline": "Une chaîne solide, un mauvais fou — et deux ruptures libératrices"
+    },
+    "sicilian": {
+      "name": "Défense sicilienne",
+      "tagline": "Échange un pion d'aile contre le centre — puis contre-attaque"
     }
   }
 }

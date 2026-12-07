@@ -1,0 +1,364 @@
+import type { Lesson } from '../lessonData'
+import type { SystemInfo } from './index'
+import { after, arrows, l, marks, uci } from './build'
+
+// Sources studied: GothamChess "Learn the French Defense", Rozman "How to Win at Chess"
+// (building-block openings and the Advance structure), Silman "Reassess Your Chess"
+// (pawn chains and bad bishops), and "Openings for Beginners". All teaching text is original.
+
+const START = after('e4 e6 d4 d5')
+const ADVANCE = after('e4 e6 d4 d5 e5')
+const PRESSURE = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6')
+const KNIGHT_ROUTE = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 O-O Be7 Na3')
+const F6_BREAK = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 O-O Be7 Re1 O-O Kh1')
+const WINAWER = after('e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7')
+const WINAWER_QG4 = after('e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Qg4 Qc7')
+const EXCHANGE = after('e4 e6 d4 d5 exd5 exd5 Nf3 Nc6 Bd3 Bd6 O-O Nge7')
+const ADVANCE_TRAP = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 cxd4 cxd4 Bd7 O-O')
+const TARRASCH_TRAP = after('e4 e6 d4 d5 Nd2 c5 Ngf3 cxd4 Nxd4 dxe4 Nxe4 Nf6 Bg5')
+const WINAWER_MATE = after('e4 e6 d4 d5 Nc3 Bb4 Ne2 dxe4 a3 Bxc3+ Nxc3 Nc6 Qg4')
+const RUBINSTEIN_MATE = after('e4 e6 d4 d5 Nc3 dxe4 Nxe4 Nd7 Nf3 Ngf6 Nfg5 Be7 Nxf7 Kxf7 Ng5+ Kg8 Nxe6 Qe8 Nxc7')
+const GREEK = after('e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Qg4 O-O Bd3')
+
+export const FRENCH_INFO: SystemInfo = {
+  id: 'french',
+  side: 'b',
+  family: 'vs-e4',
+  name: { en: 'French Defense', es: 'Defensa Francesa' },
+  tagline: {
+    en: 'A solid chain, a bad bishop — and two freeing breaks',
+    es: 'Una cadena sólida, un alfil malo y dos rupturas liberadoras',
+  },
+}
+
+export const FRENCH: Lesson[] = [
+  {
+    id: 'french-1',
+    category: 'systems',
+    system: 'french',
+    level: 1,
+    side: 'b',
+    title: l('French: solid but cramped', 'Francesa: sólida pero estrecha'),
+    intro: l(
+      'The French builds a hard central wall, then attacks the base of White’s chain. Learn the wall, the breaks, and the price Black pays: the famous bad bishop.',
+      'La Francesa construye un muro central duro y luego ataca la base de la cadena blanca. Aprende el muro, las rupturas y el precio que pagan las negras: el famoso alfil malo.',
+    ),
+    steps: [
+      {
+        kind: 'concept',
+        fen: START,
+        text: l(
+          '…e6 looks quiet, but it is a building block: the e-pawn guards d5 before Black puts a pawn there. You accept less space now for a centre that does not collapse.',
+          '…e6 parece tranquilo, pero es un bloque de construcción: el peón e defiende d5 antes de que las negras pongan ahí un peón. Aceptas menos espacio por un centro que no se derrumba.',
+        ),
+        arrows: arrows('key', 'e6d5'),
+        marks: marks('key', 'd5'),
+      },
+      {
+        kind: 'quiz',
+        fen: START,
+        text: l('Why support …d5 with the e-pawn instead of copying …e5?', '¿Por qué apoyar …d5 con el peón e en vez de copiar …e5?'),
+        options: [
+          l('Black keeps a central presence while preparing counterattack instead of mirroring White', 'Las negras mantienen presencia central y preparan contragolpe en vez de copiar a las blancas'),
+          l('Because …e5 is illegal after 1.e4', 'Porque …e5 es ilegal tras 1.e4'),
+          l('Because the e6-pawn attacks White’s queen', 'Porque el peón e6 ataca a la dama blanca'),
+        ],
+        answer: 0,
+        why: l(
+          'The French is a building-block defence: first support, then occupy. It is solid, but the diagonal c8-h3 closes, so the counterattack must start quickly.',
+          'La Francesa es una defensa de bloques: primero apoya, luego ocupa. Es sólida, pero la diagonal c8-h3 se cierra, así que el contragolpe debe empezar rápido.',
+        ),
+      },
+      {
+        kind: 'concept',
+        fen: ADVANCE,
+        text: l(
+          'The Advance variation. White’s e5-pawn is a spear in your position, but every pawn chain has a base. Here d4 feeds e5 — attack d4 and the spear starts starving.',
+          'La variante de avance. El peón e5 blanco es una lanza en tu posición, pero toda cadena tiene una base. Aquí d4 alimenta e5: ataca d4 y la lanza empieza a debilitarse.',
+        ),
+        marks: [...marks('weak', 'd4'), ...marks('key', 'e5')],
+        arrows: arrows('threat', 'c7c5'),
+      },
+      {
+        kind: 'puzzle',
+        fen: ADVANCE,
+        text: l('White has grabbed space. Hit the base of the chain immediately.', 'Las blancas han ganado espacio. Golpea la base de la cadena de inmediato.'),
+        moves: uci(ADVANCE, 'c5'),
+        why: l(
+          '…c5! attacks d4, the pawn feeding e5. If the base disappears or becomes weak, White’s space advantage turns into a target.',
+          '¡…c5! ataca d4, el peón que alimenta e5. Si la base desaparece o se debilita, la ventaja de espacio blanca se convierte en un objetivo.',
+        ),
+        arrows: arrows('key', 'c7c5'),
+        marks: marks('weak', 'd4'),
+      },
+      {
+        kind: 'concept',
+        fen: PRESSURE,
+        text: l(
+          'Pressure comes in layers: …c5 attacks the pawn, …Nc6 attacks it again, and …Qb6 adds the queen while also eyeing b2. This is why White usually spends a tempo defending d4.',
+          'La presión llega por capas: …c5 ataca el peón, …Cc6 lo ataca otra vez y …Db6 suma la dama mientras mira b2. Por eso las blancas suelen gastar un tiempo defendiendo d4.',
+        ),
+        arrows: arrows('threat', 'c5d4 c6d4 b6d4 b6b2'),
+        marks: marks('weak', 'd4 b2'),
+      },
+      {
+        kind: 'quiz',
+        fen: PRESSURE,
+        text: l('Why attack d4 before worrying about the e5-pawn itself?', '¿Por qué atacar d4 antes de preocuparse por el propio peón e5?'),
+        options: [
+          l('d4 is the base; remove its support and e5 becomes weak or overextended', 'd4 es la base; sin ese apoyo, e5 queda débil o demasiado avanzado'),
+          l('d4 is always undefended in every position', 'd4 siempre está indefenso en toda posición'),
+          l('The rules force White to move the d-pawn', 'Las reglas obligan a las blancas a mover el peón d'),
+        ],
+        answer: 0,
+        why: l(
+          'Attack the bottom of a pawn chain, not only the head. The e5-pawn is strong because d4 protects it; undermine the foundation and the whole structure shakes.',
+          'Ataca la base de una cadena, no solo la cabeza. El peón e5 es fuerte porque d4 lo protege; socava los cimientos y toda la estructura tiembla.',
+        ),
+        arrows: arrows('key', 'd4e5'),
+      },
+      {
+        kind: 'concept',
+        fen: PRESSURE,
+        text: l(
+          'The cost of the French is the bishop on c8. Your own e6- and d5-pawns block its diagonal. If it stays behind the chain forever, Black is almost playing without a piece.',
+          'El coste de la Francesa es el alfil de c8. Tus propios peones e6 y d5 bloquean su diagonal. Si se queda detrás de la cadena para siempre, las negras casi juegan sin una pieza.',
+        ),
+        marks: marks('weak', 'c8'),
+        arrows: arrows('route', 'c8d7 d7e8 e8g6'),
+      },
+      {
+        kind: 'quiz',
+        fen: PRESSURE,
+        text: l('What is the correct attitude toward the “bad” French bishop?', '¿Cuál es la actitud correcta hacia el alfil francés “malo”?'),
+        options: [
+          l('Trade it, bring it outside the chain, or reroute it — never accept it as a permanent spectator', 'Cámbialo, sácalo de la cadena o reencamínalo; nunca lo aceptes como espectador permanente'),
+          l('Hide it behind the pawns for the whole game', 'Escóndelo detrás de los peones toda la partida'),
+          l('Sacrifice it immediately for nothing', 'Sacrifícalo inmediatamente por nada'),
+        ],
+        answer: 0,
+        why: l(
+          'A bad piece needs a repair plan. In the French that means a bishop trade, …b6 and …Bb7, or the long route …Bd7-e8-g6. Passive pieces lose otherwise equal positions.',
+          'Una pieza mala necesita un plan de reparación. En la Francesa eso significa cambiar el alfil, jugar …b6 y …Ab7, o la ruta larga …Ad7-e8-g6. Las piezas pasivas pierden posiciones por lo demás iguales.',
+        ),
+        arrows: arrows('route', 'c8d7 d7e8 e8g6'),
+      },
+    ],
+  },
+  {
+    id: 'french-2',
+    category: 'systems',
+    system: 'french',
+    level: 2,
+    side: 'b',
+    title: l('French: pressure and repair', 'Francesa: presión y reparación'),
+    intro: l(
+      'The French is not passive defence. Learn the knight route that strangles d4, the second break …f6, and how the Winawer and Exchange structures change the fight.',
+      'La Francesa no es defensa pasiva. Aprende la ruta del caballo que estrangula d4, la segunda ruptura …f6 y cómo las estructuras Winawer y de cambio transforman la lucha.',
+    ),
+    steps: [
+      {
+        kind: 'concept',
+        fen: KNIGHT_ROUTE,
+        text: l(
+          'The knight on h6 is not lost on the rim. It is travelling to f5, where it joins the attack on d4 and blocks White’s central space. French pieces work as a team.',
+          'El caballo de h6 no está perdido en el borde. Viaja a f5, donde se suma al ataque contra d4 y bloquea el espacio central blanco. Las piezas francesas trabajan en equipo.',
+        ),
+        arrows: arrows('route', 'h6f5'),
+        marks: marks('key', 'f5 d4'),
+      },
+      {
+        kind: 'puzzle',
+        fen: KNIGHT_ROUTE,
+        text: l('Send the edge knight to its real workplace.', 'Envía el caballo del borde a su verdadero lugar de trabajo.'),
+        moves: uci(KNIGHT_ROUTE, 'Nf5'),
+        why: l(
+          '…Nf5! adds a third attacker to d4 and points at e3 and h4. The knight was not decorating h6 — it was using a staircase.',
+          '¡…Cf5! añade un tercer atacante contra d4 y apunta a e3 y h4. El caballo no decoraba h6: estaba usando una escalera.',
+        ),
+        arrows: arrows('key', 'h6f5 f5d4'),
+      },
+      {
+        kind: 'quiz',
+        fen: KNIGHT_ROUTE,
+        text: l('Why can Black accept Bxh6 doubling the h-pawns in some French positions?', '¿Por qué pueden las negras aceptar que Axh6 doble los peones h en algunas posiciones francesas?'),
+        options: [
+          l('White spends time and gives up the dark bishop, while the open g-file and pressure on dark squares can compensate', 'Las blancas gastan tiempo y entregan el alfil de casillas negras, mientras la columna g abierta y la presión en casillas oscuras compensan'),
+          l('Doubled pawns are always good', 'Los peones doblados siempre son buenos'),
+          l('The knight on h6 was useless forever', 'El caballo de h6 era inútil para siempre'),
+        ],
+        answer: 0,
+        why: l(
+          'Doubled pawns are a cost, not an automatic disaster. If White spends a bishop and two tempos while your pressure and open lines grow, the trade can favour Black.',
+          'Los peones doblados cuestan, pero no son un desastre automático. Si las blancas gastan un alfil y dos tiempos mientras crecen tu presión y tus líneas abiertas, el cambio puede favorecer a las negras.',
+        ),
+      },
+      {
+        kind: 'puzzle',
+        fen: F6_BREAK,
+        text: l('The base is under pressure. Now pry off the spearhead of the chain.', 'La base está bajo presión. Ahora desprende la punta de lanza de la cadena.'),
+        moves: uci(F6_BREAK, 'f6'),
+        why: l(
+          '…f6! attacks e5 directly. Even if White captures, Black’s cramped pieces gain air, the f-file opens, and the proud space advantage starts evaporating.',
+          '¡…f6! ataca e5 directamente. Aunque las blancas capturen, tus piezas estrechas respiran, la columna f se abre y la orgullosa ventaja espacial empieza a evaporarse.',
+        ),
+        arrows: arrows('key', 'f7f6'),
+        marks: marks('weak', 'e5'),
+      },
+      {
+        kind: 'concept',
+        fen: F6_BREAK,
+        text: l(
+          'The French chain break is a two-pronged plan: …c5 saws at the base d4, then …f6 attacks the head e5. Use both only when your pieces are ready — looseness cuts both ways.',
+          'La ruptura francesa es un plan de dos puntas: …c5 serrucha la base d4 y luego …f6 ataca la cabeza e5. Usa ambas solo cuando tus piezas están listas: la apertura corta en ambos sentidos.',
+        ),
+        arrows: arrows('key', 'c5d4 f7f6'),
+        marks: marks('weak', 'd4 e5'),
+      },
+      {
+        kind: 'quiz',
+        fen: WINAWER,
+        text: l('In the Winawer, why does Black exchange the bishop on c3?', 'En la Winawer, ¿por qué cambian las negras el alfil en c3?'),
+        options: [
+          l('It doubles White’s c-pawns and creates fixed targets, while the remaining pieces attack dark squares', 'Dobla los peones c blancos y crea objetivos fijos, mientras las piezas restantes atacan casillas oscuras'),
+          l('Because bishops are worthless in the French', 'Porque los alfiles no valen nada en la Francesa'),
+          l('It wins a queen immediately', 'Gana una dama inmediatamente'),
+        ],
+        answer: 0,
+        why: l(
+          'The Winawer is a bargain: Black gives up the bishop pair and often leaves g7 exposed, while White is left with doubled c-pawns, dark-square holes, and no knight controlling e4 or d5.',
+          'La Winawer es un trato: las negras ceden la pareja de alfiles y a menudo dejan g7 expuesto, mientras las blancas quedan con peones c doblados, huecos oscuros y ningún caballo que controle e4 o d5.',
+        ),
+        marks: marks('weak', 'c3 c2'),
+      },
+      {
+        kind: 'concept',
+        fen: WINAWER_QG4,
+        text: l(
+          'The Winawer is a split battlefield. White attacks g7 and the kingside; Black attacks c3, c-file squares and the centre. Your plan is counterpressure, not passive pawn counting.',
+          'La Winawer divide el campo de batalla. Las blancas atacan g7 y el flanco de rey; las negras atacan c3, la columna c y el centro. Tu plan es contrapresión, no contar peones pasivamente.',
+        ),
+        arrows: [...arrows('threat', 'g4g7'), ...arrows('plan', 'c7c3 d8a5')],
+        marks: marks('weak', 'g7 c3'),
+      },
+      {
+        kind: 'concept',
+        fen: EXCHANGE,
+        text: l(
+          'In the Exchange French the pawns mirror each other, but plans do not have to. Develop actively, choose the opposite wing for your king, or use piece pressure — never mirror forever.',
+          'En la Francesa de cambio los peones se reflejan, pero los planes no tienen que hacerlo. Desarrolla activamente, elige el flanco opuesto para tu rey o usa presión de piezas: nunca copies para siempre.',
+        ),
+        arrows: arrows('plan', 'e8c8 h7h5 g7g5'),
+        marks: marks('key', 'd4 d5'),
+      },
+    ],
+  },
+  {
+    id: 'french-3',
+    category: 'systems',
+    system: 'french',
+    level: 3,
+    side: 'b',
+    title: l('French traps and tactics', 'Trampas y táctica francesas'),
+    intro: l(
+      'French tactics punish players who grab pawns, attack the king too early, or leave pieces loose inside the chain tension. Calculate first; then the solid wall bites back.',
+      'La táctica francesa castiga a quienes toman peones, atacan al rey demasiado pronto o dejan piezas flojas dentro de la tensión de la cadena. Calcula primero; luego el muro sólido muerde.',
+    ),
+    steps: [
+      {
+        kind: 'concept',
+        fen: ADVANCE_TRAP,
+        text: l(
+          'French traps usually come from the same tension you create. White’s centre looks strong, but every defender has a job. When one piece forgets its job, the chain collapses.',
+          'Las trampas francesas suelen nacer de la misma tensión que creas. El centro blanco parece fuerte, pero cada defensor tiene un trabajo. Cuando una pieza lo olvida, la cadena se derrumba.',
+        ),
+        marks: marks('weak', 'd4 e5'),
+        arrows: arrows('threat', 'c6d4 b6d4'),
+      },
+      {
+        kind: 'puzzle',
+        fen: ADVANCE_TRAP,
+        text: l('Black is ready and the dark bishop cannot save d4. Win the centre pawn.', 'Las negras están listas y el alfil de casillas oscuras no puede salvar d4. Gana el peón central.'),
+        moves: uci(ADVANCE_TRAP, 'Nxd4 Nxd4 Qxd4'),
+        why: l(
+          'Nxd4! works because …Bd7 prevents the Bb5+ trick. If White recaptures, Qxd4 leaves Black a clean pawn up — the reward for pressuring the base first.',
+          '¡Cxd4! funciona porque …Ad7 evita el truco de Ab5+. Si las blancas recapturan, Dxd4 deja a las negras con un peón limpio de más: premio por presionar primero la base.',
+        ),
+        arrows: arrows('key', 'c6d4 b6d4'),
+        marks: marks('weak', 'd4'),
+      },
+      {
+        kind: 'puzzle',
+        fen: TARRASCH_TRAP,
+        text: l('White’s two central knights are loose. Use your queen with tempo, then hit both.', 'Los dos caballos centrales blancos están flojos. Usa tu dama con tiempo y luego golpea ambos.'),
+        moves: uci(TARRASCH_TRAP, 'Qa5+ Bd2 Qe5'),
+        why: l(
+          'Qa5+ forces the bishop to retreat, then Qe5! attacks both knights. White’s centre looked big, but it was made of pieces without enough defenders.',
+          '¡Da5+! obliga al alfil a retroceder y luego ¡De5! ataca ambos caballos. El centro blanco parecía grande, pero estaba hecho de piezas sin suficientes defensores.',
+        ),
+        arrows: arrows('key', 'd8a5 a5e5'),
+        marks: marks('weak', 'd4 e4'),
+      },
+      {
+        kind: 'puzzle',
+        fen: WINAWER_MATE,
+        text: l('White’s queen is about to raid g7 while the king sits in the centre. Punish the greed.', 'La dama blanca está a punto de saquear g7 con el rey en el centro. Castiga la avaricia.'),
+        moves: uci(WINAWER_MATE, 'Nxd4 Qxg7 Nxc2+ Ke2 Qd3'),
+        why: l(
+          'Nxd4! wins the pawn and lands the knight on c2 with check. While White’s queen eats g7, Qd3 is mate because the king never escaped the centre.',
+          '¡Cxd4! gana el peón y coloca el caballo en c2 con jaque. Mientras la dama blanca se come g7, Dd3 es mate porque el rey nunca escapó del centro.',
+        ),
+        arrows: arrows('key', 'c6d4 d4c2 d8d3'),
+        marks: marks('weak', 'e1 c2'),
+      },
+      {
+        kind: 'puzzle',
+        fen: RUBINSTEIN_MATE,
+        text: l('White’s knight has wandered deep into your position. Deliver the mate the pin created.', 'El caballo blanco se internó en tu posición. Da el mate que creó la clavada.'),
+        moves: uci(RUBINSTEIN_MATE, 'Bb4'),
+        why: l(
+          'Bb4 is mate. White grabbed pawns and pieces with the knights while the king stayed undeveloped; the bishop check cannot be blocked or met.',
+          'Ab4 es mate. Las blancas tomaron peones y piezas con los caballos mientras el rey seguía sin desarrollar; el jaque del alfil no puede taparse ni responderse.',
+        ),
+        arrows: arrows('key', 'e7b4'),
+      },
+      {
+        kind: 'concept',
+        fen: GREEK,
+        text: l(
+          'This is the Greek gift danger. Bishop d3 already sees h7; if White adds Qh5 and Ng5, Bxh7+ can tear open your king. Never let that battery build for free.',
+          'Este es el peligro del regalo griego. El alfil de d3 ya ve h7; si las blancas añaden Dh5 y Cg5, Axh7+ puede abrir a tu rey. Nunca dejes construir gratis esa batería.',
+        ),
+        arrows: [...arrows('threat', 'd3h7 g4h5'), ...arrows('threat', 'g1f3')],
+        marks: marks('weak', 'h7'),
+      },
+      {
+        kind: 'puzzle',
+        fen: GREEK,
+        text: l('Build the firewall before White’s kingside attack starts.', 'Construye el cortafuegos antes de que empiece el ataque blanco.'),
+        moves: uci(GREEK, 'f5'),
+        why: l(
+          '…f5! blocks the bishop’s road to h7 and attacks e5. Even after en passant, Black opens lines for the cramped pieces and keeps enough cover around the king.',
+          '¡…f5! bloquea el camino del alfil a h7 y ataca e5. Incluso tras la captura al paso, las negras abren líneas para sus piezas estrechas y mantienen suficiente cobertura alrededor del rey.',
+        ),
+        arrows: arrows('key', 'f7f5'),
+        marks: marks('key', 'f5 h7'),
+      },
+      {
+        kind: 'quiz',
+        fen: GREEK,
+        text: l('What is the common thread in French traps?', '¿Cuál es el hilo común de las trampas francesas?'),
+        options: [
+          l('White grabs or attacks before development, and the chain tension turns into loose pieces and open lines', 'Las blancas toman o atacan antes del desarrollo, y la tensión de la cadena se convierte en piezas flojas y líneas abiertas'),
+          l('Black can ignore the centre forever', 'Las negras pueden ignorar el centro para siempre'),
+          l('The bad bishop wins every game by itself', 'El alfil malo gana solo todas las partidas'),
+        ],
+        answer: 0,
+        why: l(
+          'The French wall is not passive. It creates tension; when White spends tempos grabbing, your pressure on d4, e5, c3 and h7 suddenly becomes tactical.',
+          'El muro francés no es pasivo. Crea tensión; cuando las blancas gastan tiempos tomando, tu presión sobre d4, e5, c3 y h7 se vuelve táctica de repente.',
+        ),
+      },
+    ],
+  },
+]
