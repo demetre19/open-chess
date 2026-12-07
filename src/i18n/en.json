@@ -1521,12 +1521,24 @@
           "text": "One fact orients you instantly on any board: a1 is always a dark square — and so is h8. The other two corners, a8 and h1, are always light.\n\nThe dark corners are lit. Tap them."
         },
         "notation": {
-          "title": "How moves are written",
-          "text": "A move is a piece letter plus the square it lands on: Nf3 means the knight goes to f3. (N is for knight — K is the king.)\n\nPawns get no letter — e4 means a pawn steps to e4. Captures insert an x: exd5. Checks add +, mate adds #. Castling is written O-O (short) or O-O-O (long).\n\nThat is the whole language. Everything in chess is written in it."
+          "title": "The last few marks",
+          "text": "Three small marks finish the language. A check adds a plus: Bb5+. Mate adds a hash: Qh7#. And castling is written O-O (short) or O-O-O (long).\n\nThat is the whole language. Everything in chess is written in it."
         },
         "ready": {
           "title": "Ready",
           "text": "You know the alphabet now. The drills turn it into reflexes: Square sprint trains you to find squares instantly — play it from both sides. Play the notation trains you to read moves.\n\nShort rounds, every day. That is how the board disappears."
+        },
+        "pieces": {
+          "title": "Every piece has a letter",
+          "text": "Moves are written with letters: K is the king, Q the queen, R the rook, B the bishop — and N is the knight, because K is taken.\n\nPawns get no letter at all.\n\nTap the piece each letter names."
+        },
+        "piecemoves": {
+          "title": "Letter plus square is a move",
+          "text": "A piece’s move is its letter plus the square it lands on: Nf3 means the knight goes to f3.\n\nA pawn has no letter, so e4 is just a pawn stepping to e4.\n\nRead the move and tap where the piece lands."
+        },
+        "captures": {
+          "title": "Takes is written with an x",
+          "text": "When a piece captures, an x goes between the letter and the square: Rxb7 means the rook takes whatever stands on b7.\n\nA pawn captures with its file letter: exf5 means the e-file pawn takes on f5.\n\nRead the capture and tap where it happens."
         }
       }
     }

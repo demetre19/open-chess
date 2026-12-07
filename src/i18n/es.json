@@ -1521,12 +1521,24 @@
           "text": "Un solo dato te orienta al instante en cualquier tablero: a1 es siempre una casilla oscura — y h8 también. Las otras dos esquinas, a8 y h1, son siempre claras.\n\nLas esquinas oscuras están iluminadas. Tócalas."
         },
         "notation": {
-          "title": "Cómo se escriben los movimientos",
-          "text": "Un movimiento es la letra de la pieza más la casilla a la que llega: Cf3 significa que el caballo va a f3. (C de caballo — la R no, el rey es R.)\n\nLos peones no llevan letra — e4 significa que un peón avanza a e4. Las capturas insertan una x: exd5. Los jaques añaden +, el mate añade #. El enroque se escribe O-O (corto) u O-O-O (largo).\n\nEse es todo el idioma. Todo el ajedrez se escribe en él."
+          "title": "Las últimas marcas",
+          "text": "Tres pequeñas marcas terminan el idioma. El jaque añade un más: Bb5+. El mate añade una almohadilla: Qh7#. Y el enroque se escribe O-O (corto) u O-O-O (largo).\n\nEse es todo el idioma. Todo en ajedrez se escribe con él."
         },
         "ready": {
           "title": "Listo",
           "text": "Ya conoces el alfabeto. Los ejercicios lo convierten en reflejos: el sprint de casillas te enseña a encontrarlas al instante — juégalo desde ambos lados. Juega la notación te enseña a leer movimientos.\n\nRondas cortas, cada día. Así es como el tablero desaparece."
+        },
+        "pieces": {
+          "title": "Cada pieza tiene una letra",
+          "text": "Las jugadas se escriben con letras: K es el rey, Q la dama, R la torre, B el alfil — y N es el caballo, porque la K ya está ocupada.\n\nLos peones no llevan ninguna letra.\n\nToca la pieza que nombra cada letra."
+        },
+        "piecemoves": {
+          "title": "Letra más casilla es una jugada",
+          "text": "La jugada de una pieza es su letra más la casilla donde cae: Nf3 significa que el caballo va a f3.\n\nEl peón no tiene letra, así que e4 es simplemente un peón que avanza a e4.\n\nLee la jugada y toca donde cae la pieza."
+        },
+        "captures": {
+          "title": "Capturar se escribe con una x",
+          "text": "Cuando una pieza captura, una x va entre la letra y la casilla: Rxb7 significa que la torre captura lo que hay en b7.\n\nEl peón captura con la letra de su columna: exf5 significa que el peón de la columna e captura en f5.\n\nLee la captura y toca donde ocurre."
         }
       }
     }

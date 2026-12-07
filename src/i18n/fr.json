@@ -1521,12 +1521,24 @@
           "text": "Un seul fait vous oriente instantanément sur n’importe quel plateau : a1 est toujours une case foncée — et h8 aussi. Les deux autres coins, a8 et h1, sont toujours clairs.\n\nLes coins foncés sont allumés. Touchez-les."
         },
         "notation": {
-          "title": "Comment les coups s’écrivent",
-          "text": "Un coup est la lettre de la pièce plus la case où elle arrive : Cf3 signifie que le cavalier va en f3. (C pour cavalier — le roi est R.)\n\nLes pions n’ont pas de lettre — e4 signifie qu’un pion avance en e4. Les captures insèrent un x : exd5. Les échecs ajoutent +, le mat ajoute #. Le roque s’écrit O-O (petit) ou O-O-O (grand).\n\nC’est toute la langue. Tout aux échecs s’écrit ainsi."
+          "title": "Les dernières marques",
+          "text": "Trois petites marques achèvent la langue. L’échec ajoute un plus : Bb5+. Le mat ajoute un dièse : Qh7#. Et le roque s’écrit O-O (petit) ou O-O-O (grand).\n\nC’est toute la langue. Tout aux échecs s’écrit avec elle."
         },
         "ready": {
           "title": "Prêt",
           "text": "Vous connaissez l’alphabet maintenant. Les exercices le transforment en réflexes : le sprint des cases vous apprend à les trouver instantanément — jouez-le des deux côtés. Jouez la notation vous apprend à lire les coups.\n\nManches courtes, chaque jour. C’est ainsi que le plateau disparaît."
+        },
+        "pieces": {
+          "title": "Chaque pièce a une lettre",
+          "text": "Les coups s’écrivent avec des lettres : K est le roi, Q la dame, R la tour, B le fou — et N est le cavalier, parce que le K est déjà pris.\n\nLes pions n’ont pas de lettre du tout.\n\nTouche la pièce que chaque lettre nomme."
+        },
+        "piecemoves": {
+          "title": "Lettre plus case est un coup",
+          "text": "Le coup d’une pièce est sa lettre plus la case où elle arrive : Nf3 signifie que le cavalier va en f3.\n\nLe pion n’a pas de lettre, donc e4 est simplement un pion qui avance en e4.\n\nLis le coup et touche la case où la pièce arrive."
+        },
+        "captures": {
+          "title": "Prendre s’écrit avec un x",
+          "text": "Quand une pièce capture, un x se met entre la lettre et la case : Rxb7 signifie que la tour prend ce qui se trouve en b7.\n\nLe pion capture avec la lettre de sa colonne : exf5 signifie que le pion de la colonne e prend en f5.\n\nLis la capture et touche la case où elle se produit."
         }
       }
     }

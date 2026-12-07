@@ -1521,12 +1521,24 @@
           "text": "Jeden fakt orientuje cię natychmiast na każdej szachownicy: a1 to zawsze pole ciemne — i h8 także. Pozostałe dwa rogi, a8 i h1, są zawsze jasne.\n\nCiemne rogi są podświetlone. Dotknij ich."
         },
         "notation": {
-          "title": "Jak zapisuje się ruchy",
-          "text": "Ruch to litera figury plus pole, na które wchodzi: Sf3 znaczy, że skoczek idzie na f3. (S jak skoczek — król to K.)\n\nPiony nie mają litery — e4 znaczy, że pion wchodzi na e4. Bicia wstawiają x: exd5. Szachy dodają +, mat dodaje #. Roszadę zapisuje się O-O (krótka) lub O-O-O (długa).\n\nTo cały język. Wszystko w szachach zapisuje się właśnie tak."
+          "title": "Ostatnie znaczki",
+          "text": "Trzy małe znaczki domykają język. Szach dostaje plus: Bb5+. Mat dostaje krzyżyk: Qh7#. A roszadę zapisuje się O-O (krótka) lub O-O-O (długa).\n\nTo cały język. Wszystko w szachach zapisuje się nim."
         },
         "ready": {
           "title": "Gotowe",
           "text": "Znasz już alfabet. Treningi zamienią go w odruchy: sprint pól uczy natychmiastowego odnajdywania pól — graj z obu stron. Zagraj notację uczy czytania ruchów.\n\nKrótkie rundy, każdego dnia. Tak szachownica znika."
+        },
+        "pieces": {
+          "title": "Każda figura ma literę",
+          "text": "Ruchy zapisuje się literami: K to król, Q to hetman, R to wieża, B to goniec — a N to skoczek, bo K jest już zajęte.\n\nPiony nie mają żadnej litery.\n\nDotknij figury, którą nazywa każda litera."
+        },
+        "piecemoves": {
+          "title": "Litera plus pole to ruch",
+          "text": "Ruch figury to jej litera plus pole, na które wchodzi: Nf3 oznacza, że skoczek idzie na f3.\n\nPion nie ma litery, więc e4 to po prostu pion idący na e4.\n\nPrzeczytaj ruch i dotknij pola, na które wchodzi figura."
+        },
+        "captures": {
+          "title": "Bicie zapisuje się z x",
+          "text": "Gdy figura bije, między literę a pole wchodzi x: Rxb7 oznacza, że wieża bije to, co stoi na b7.\n\nPion bije literą swojej linii: exf5 oznacza, że pion z linii e bije na f5.\n\nPrzeczytaj bicie i dotknij pola, na którym się dzieje."
         }
       }
     }

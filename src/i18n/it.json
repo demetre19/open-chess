@@ -1521,12 +1521,24 @@
           "text": "Un solo fatto ti orienta all’istante su qualsiasi scacchiera: a1 è sempre una casa scura — e anche h8. Gli altri due angoli, a8 e h1, sono sempre chiari.\n\nGli angoli scuri sono illuminati. Toccali."
         },
         "notation": {
-          "title": "Come si scrivono le mosse",
-          "text": "Una mossa è la lettera del pezzo più la casa dove arriva: Cf3 significa che il cavallo va in f3. (C per cavallo — il re è R.)\n\nI pedoni non hanno lettera — e4 significa che un pedone avanza in e4. Le catture inseriscono una x: exd5. Gli scacchi aggiungono +, il matto aggiunge #. L’arrocco si scrive O-O (corto) o O-O-O (lungo).\n\nQuesto è tutto il linguaggio. Tutto negli scacchi si scrive così."
+          "title": "Le ultime marche",
+          "text": "Tre piccoli segni completano la lingua. Lo scacco aggiunge un più: Bb5+. Il matto aggiunge un cancelletto: Qh7#. E l’arrocco si scrive O-O (corto) o O-O-O (lungo).\n\nQuesta è tutta la lingua. Tutto negli scacchi si scrive con essa."
         },
         "ready": {
           "title": "Pronto",
           "text": "Ora conosci l’alfabeto. Gli esercizi lo trasformano in riflessi: lo sprint delle case ti insegna a trovarle all’istante — giocalo da entrambi i lati. Gioca la notazione ti insegna a leggere le mosse.\n\nRound brevi, ogni giorno. È così che la scacchiera scompare."
+        },
+        "pieces": {
+          "title": "Ogni pezzo ha una lettera",
+          "text": "Le mosse si scrivono con le lettere: K è il re, Q la donna, R la torre, B l’alfiere — e N è il cavallo, perché la K è già presa.\n\nI pedoni non hanno nessuna lettera.\n\nTocca il pezzo che ogni lettera nomina."
+        },
+        "piecemoves": {
+          "title": "Lettera più casa è una mossa",
+          "text": "La mossa di un pezzo è la sua lettera più la casa dove arriva: Nf3 significa che il cavallo va in f3.\n\nIl pedone non ha lettera, quindi e4 è semplicemente un pedone che avanza in e4.\n\nLeggi la mossa e tocca dove arriva il pezzo."
+        },
+        "captures": {
+          "title": "Catturare si scrive con una x",
+          "text": "Quando un pezzo cattura, una x va tra la lettera e la casa: Rxb7 significa che la torre cattura ciò che si trova in b7.\n\nIl pedone cattura con la lettera della sua colonna: exf5 significa che il pedone della colonna e cattura in f5.\n\nLeggi la cattura e tocca dove avviene."
         }
       }
     }

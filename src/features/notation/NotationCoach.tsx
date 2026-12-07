@@ -26,7 +26,9 @@ type Task =
   | { kind: 'explore'; count: number }
   | { kind: 'file'; file: string; count: number }
   | { kind: 'rank'; rank: number; count: number }
-  | { kind: 'squares'; squares: string[] }
+  /** tap these squares in order; when `display` is given the big target shows it instead of the bare square —
+      that is how a letter or a whole move ("Nf3", "Rxb7") becomes the thing the tap decodes */
+  | { kind: 'squares'; squares: string[]; display?: string[] }
 
 interface Step {
   id: string
@@ -34,8 +36,17 @@ interface Step {
   coordinates: boolean
   /** persistent teaching overlays: full files/ranks/single squares lit up while the step explains */
   highlight?: { files?: string[]; ranks?: number[]; squares?: string[] }
+  /** pieces on the board for this step — the empty board unless the step teaches with pieces */
+  fen?: string
   task?: Task
 }
+
+const EMPTY = '8/8/8/8/8/8/8/8 w - - 0 1'
+const STARTPOS = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'
+/** one of each piece, spread out so no shape hides behind another */
+const PIECES_FEN = '8/8/3q4/8/2b1n3/r6K/4p3/8 w - - 0 1'
+/** white attackers with black victims on b7, c6, d5, f5 — every scripted capture here is geometrically true */
+const CAPTURES_FEN = '8/1p5p/2n5/3p1p2/B3P3/2N5/8/1R1Q4 w - - 0 1'
 
 const STEPS: Step[] = [
   { id: 'names', orientation: 'white', coordinates: true, task: { kind: 'explore', count: 3 } },
@@ -46,7 +57,40 @@ const STEPS: Step[] = [
   { id: 'black', orientation: 'black', coordinates: true, task: { kind: 'squares', squares: ['e4', 'h8'] } },
   { id: 'blackoff', orientation: 'black', coordinates: false, task: { kind: 'squares', squares: ['c7', 'f2', 'h1'] } },
   { id: 'corners', orientation: 'white', coordinates: true, highlight: { squares: ['a1', 'h8'] }, task: { kind: 'squares', squares: ['a1', 'h8'] } },
-  { id: 'notation', orientation: 'white', coordinates: true },
+  {
+    id: 'pieces',
+    orientation: 'white',
+    coordinates: true,
+    fen: PIECES_FEN,
+    task: {
+      kind: 'squares',
+      squares: ['a3', 'c5', 'e4', 'd6', 'h3'],
+      display: ['R', 'B', 'N', 'Q', 'K'],
+    },
+  },
+  {
+    id: 'piecemoves',
+    orientation: 'white',
+    coordinates: true,
+    fen: STARTPOS,
+    task: {
+      kind: 'squares',
+      squares: ['f3', 'e4', 'b5', 'a4', 'd4', 'e2'],
+      display: ['Nf3', 'e4', 'Bb5', 'Ra4', 'Qd4', 'Ke2'],
+    },
+  },
+  {
+    id: 'captures',
+    orientation: 'white',
+    coordinates: true,
+    fen: CAPTURES_FEN,
+    task: {
+      kind: 'squares',
+      squares: ['b7', 'd5', 'f5', 'c6'],
+      display: ['Rxb7', 'Nxd5', 'exf5', 'Bxc6'],
+    },
+  },
+  { id: 'notation', orientation: 'white', coordinates: true, fen: STARTPOS },
   { id: 'ready', orientation: 'white', coordinates: true },
 ]
 
@@ -100,7 +144,7 @@ export default function NotationCoach({ tabs, onDone }: { tabs?: ReactNode; onDo
 
   // steps drive the board's orientation and coordinates live — the flip is part of the lesson
   useEffect(() => {
-    api.current?.set({ orientation: step.orientation })
+    api.current?.set({ orientation: step.orientation, fen: step.fen ?? EMPTY })
     applyCoords(el.current, step.coordinates)
   }, [step])
 
@@ -181,7 +225,11 @@ export default function NotationCoach({ tabs, onDone }: { tabs?: ReactNode; onDo
   const isLast = stepIx === STEPS.length - 1
 
   const liveTarget =
-    step.task?.kind === 'squares' ? (taskDone ? bonusTarget || null : step.task.squares[targetIx]) : null
+    step.task?.kind === 'squares'
+      ? taskDone
+        ? bonusTarget || null
+        : (step.task.display?.[targetIx] ?? step.task.squares[targetIx])
+      : null
 
   const board = (
     <div
