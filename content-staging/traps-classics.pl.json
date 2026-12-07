@@ -1,0 +1,882 @@
+{
+ "lessons": {
+  "traps-classics-classic-a": {
+   "title": "Szybkie maty i jak je powstrzymać",
+   "intro": "Pięć tanich sztuczek, które każdy początkujący próbuje lub odbiera: mat szkolny, mat głupca, zbyt wczesna hetmana, atak Parhama i obrona Damiano. Rozegraj każdą własnymi rękami, poznaj sygnał ostrzegawczy, karę i bezpieczną drogę.",
+   "steps": [
+    "Mat szkolny — zagraj jak zastawiający pułapkę. Wyprowadź hetmana wcześnie i zobacz, co naprawdę poluje.",
+    "Ruch czarnych. Zanim zagrają, co powinno je najbardziej zaalarmować?",
+    "Czarne przepłoszyły twojego hetmana i zapomniały o sednie. Zakończ.",
+    "Teraz fotel ofiary — zapamiętaj, jak czarne gasią tani mat i zachowują dobrą partię.",
+    "Mat głupca — jesteś czarnymi i karzesz dwa najgorsze ruchy piona w szachach.",
+    "Białe zamierzają pchnąć g4. Dlaczego jest to dla nich takie niebezpieczne?",
+    "Białe właśnie pchnęły piona g. Ukarz najgorszą otwarcie w szachach.",
+    "Droga ofiary — lubisz piony skrzydłowe? Dobrze: oto jak Bird osłania króla.",
+    "Niesforny hetman wciąż się przemieszcza zamiast rozwijać figur — jesteś czarnymi i zyskujesz tempa, aż rajd hetmana się zawali.",
+    "Białe chcą zagrać jeszcze jeden ruch hetmanem, Qb3. Dlaczego hetman już powinien się martwić?",
+    "Ukarbuj ostatnie zagrabienie hetmana pod pozorem aktywności.",
+    "Jako białe bezpieczna droga jest żenująco prosta: rozwijaj figury i zostaw hetmana w domu.",
+    "Atak Parhama: białe wyprowadzają hetmana w drugim ruchu. Przeciw nieuważnemu …Nf6 wraca ta sama słabość f7.",
+    "Biały hetman stoi na f3, a czarne właśnie zagrały …Nf6. Co jest złego w tym ruchu?",
+    "Hetman Parhama czekał dokładnie na to. Daj mata.",
+    "Jako ofiara: czarne nigdy nie grają …Nf6, gdy f7 wisi. Oto solidny sposób na stępienie Parhama.",
+    "Obrona Damiano: czarne bronią e5 przez …f6 — ruch, który otwiera przekątną h5–e8. Grasz białymi: bierzesz piona i wieżę za nim.",
+    "Czarne zagrały …f6, by bronić e5. Dlaczego to klasyczny błąd?",
+    "Czarne zablokowały i obroniły, co mogły. Zbierz wieżę.",
+    "Teraz ofiara: grasz czarnymi i odrzucasz …f6. Oto spokojna struktura włoska, która chroni króla."
+   ],
+   "why": {
+    "1": "f7 to słaby punkt każdej pozycji początkowej: broni go tylko król. Gdy dwie figury wroga na niego celują, zajmij się tym przed wszystkim innym.",
+    "2": "Qxf7 to mat: goniec broni hetmana, a król nie ma pola ani bicia. Jedno nieostrożne …Nf6?? skończyło partię w czwartym ruchu.",
+    "5": "Piony f2, g2 i h2 tworzą tarczę króla. Wcześnie rusz piony f i g, a przekątna do króla będzie naga — hetman na h4 daje natychmiastowego mata.",
+    "6": "…Qh4 to szach-mat w drugim ruchu: nic nie kryje h4, nic nie może zasłonić na g3 ani zbić hetmana. Nigdy nie łącz f3 z g4.",
+    "9": "Białe spędziły debiut na ruszaniu jedną figurą. Spokojny rozwój czarnych oznacza, że każdy kolejny ruch hetmanem można spotkać z zyskiem tempa, zaczynając od Nd4.",
+    "10": "Nd4 atakuje jednocześnie hetmana i pole c2. Białe tracą więcej czasu — często także piona — a przewaga czarnych w rozwoju staje się decydująca.",
+    "13": "Hetman na f3 i goniec na c4 celują w f7. Skoczek na f6 nic nie zmienia: Qxf7 to mat, bo król jest jedynym obrońcą, a goniec kryje ucieczki.",
+    "14": "Qxf7#: goniec c4 broni hetmana i kryje g8, a biały hetman kryje też e8 i g7 — czarny król nie ma gdzie uciec.",
+    "17": "Pion f to ochroniarz króla. Wczesne pchnięcie robi dziurę na przekątnej h5–e8, a każdy szach hetmana tam staje się zabójczy. Obrona Damiano to podręcznikowy przykład.",
+    "18": "Qxh8: wieża h8 nigdy nie miała obrońcy. Białe mają czystą wieżę więcej, a król czarnych wciąż jest dziurawy — …f6 to po prostu przegrywający ruch."
+   },
+   "options": {
+    "1": [
+     "Dwie białe figury już celują w f7, bronione tylko przez króla",
+     "Biały hetman jest odsłonięty i straci czas",
+     "Pion e5 zaraz padnie"
+    ],
+    "5": [
+     "f3 i g4 zdejmują wszystkich obrońców z przekątnej e1–h4 do ich króla",
+     "Pion g4 można zbić za darmo",
+     "Kosztuje to białe prawo do roszady"
+    ],
+    "9": [
+     "Hetman jest odsłonięty, a Nd4 może uderzyć zarówno w niego, jak i w piona c2",
+     "Białe wygrywają, bo hetman kontroluje całą szachownicę",
+     "Czarne powinny panikować, bo f7 będzie matem w następnym ruchu"
+    ],
+    "13": [
+     "Atakuje hetmana, ale zostawia f7 bronione tylko przez króla — Qxf7#",
+     "Skoczek powinien iść na e7, nie f6",
+     "…Nf6 pozwala hetmanowi zbić b7"
+    ],
+    "17": [
+     "Otwiera przekątną h5–e8 ku królowi i osłabia e6 oraz g6",
+     "Kosztuje czarne prawo do roszady",
+     "Blokuje gońca f8 na zawsze"
+    ]
+   },
+   "notes": {
+    "0": {
+     "0": "Zajmujesz centrum i otwierasz linie hetmana i gońca f1.",
+     "2": "Qh5 atakuje e5 i już celuje w f7 — tanie, ale to jest przynęta.",
+     "4": "Bc4 współgra z hetmanem: dwie figury celują w najsłabsze pole f7.",
+     "6": "Czarne właśnie popełniły błąd — skoczek niczego nie blokuje. Bierzesz f7: mat, bo tylko król bronił tego pola."
+    },
+    "3": {
+     "1": "Na e4 odpowiedz e5 — równy podział centrum, zawsze zdrowy.",
+     "3": "…Nc6 broni e5 i rozwija figurę. Nigdy nie panikuj przed rajdem hetmana — bronić tego, co atakuje.",
+     "5": "…g6 przepędza hetmana z przekątnej f7 i przygotowuje fianchetto — spokojnie i silnie.",
+     "7": "…Nf6 teraz: rozwija, znów atakuje hetmana, a f7 nadal broni twoja hetmana. Jesteś już lepszy."
+    },
+    "4": {
+     "1": "…e5 zajmuje centrum i — co ważniejsze — otwiera drogę hetmanowi na h4.",
+     "3": "…Qh4 to mat: przekątna króla jest szeroko otwarta, nic nie może zasłonić ani zbić."
+    },
+    "7": {
+     "0": "f4 to prawdziwe otwarcie — ale zauważ: nigdy nie odsłania twojego króla; piony g i h zostają w domu.",
+     "2": "Nf3 broni h4 — dokładnie pola potrzebnego hetmanowi z matu głupca — jednocześnie rozwijając się.",
+     "4": "e3 otwiera gońca i utrzymuje zwarty dom: żadna przekątna do twojego króla się nie otwiera."
+    },
+    "8": {
+     "1": "…e5 zajmuje centrum bez obawy przed wczesnym hetmanem.",
+     "3": "…Nc6 broni e5 i zyskuje tempo, gdy białe dalej polują na piony.",
+     "5": "…g6 przepędza hetmana, a każdy ruch czarnych pozostaje zdrowy.",
+     "7": "…Nf6 rozwija z kolejnym atakiem: białe już zużyły trzy ruchy na hetmana."
+    },
+    "11": {
+     "0": "e4 to normalne roszczenie do centrum.",
+     "2": "Nf3 rozwija i atakuje e5: żaden rajd hetmanem nie jest potrzebny.",
+     "4": "Bc4 rozwija drugą figurę i trzyma hetmana w domu."
+    },
+    "12": {
+     "0": "e4 jak zawsze — Parham to wypad hetmana doczepiony do normalnego początku.",
+     "2": "Qh5 to Parham — tania presja na e5 i f7 przed rozwojem.",
+     "4": "Bc4 ustawia znane celowanie dwóch figur na f7 — ta sama siatka co w macie szkolnym.",
+     "6": "…Nf6?? atakuje hetmana, ale zostawia f7 samemu królowi: Qxf7 to mat."
+    },
+    "15": {
+     "3": "Znów …Nc6: skoczek rozwija się i kryje e5 — bez paniki i słabości.",
+     "5": "…g6 przed …Nf6: goniec ma dom, a f7 zyskuje drugiego obrońcę.",
+     "7": "…Nf6 teraz — z gońcem w fianchetto f7 broni hetman, a król nie jest sam.",
+     "9": "…Nd4! to kluczowy ruch: atakuje hetmana i kryje f7 — żadnego taniego mata."
+    },
+    "16": {
+     "2": "Nf3 atakuje e5 od razu — czarne muszą zdecydować, jak go bronić.",
+     "4": "Nxe5! bierze przynętę: pion był „broniony” przez piona, który teraz otwiera przekątną do króla.",
+     "6": "Qh5+! Sedno: pion f odsłonił h5–e8, hetman daje szacha i celuje w e5.",
+     "8": "Qxe5+ widełki król-wieża: wieża h8 nie ma obrońcy ani kryjówki.",
+     "10": "Qxh8 wygrywa wieżę — pułapka dała całą wieżę."
+    },
+    "19": {
+     "1": "…e5 — normalnie, bez tworzenia słabości.",
+     "3": "…Nc6 broni e5 figurą — nigdy pionem f.",
+     "5": "…Bc5 rozwija się i celuje w twoje f2 — kontrgra zamiast słabości.",
+     "7": "…Nf6 kończy rozwój: król może roszować, a pion f nigdy nie ruszył."
+    }
+   },
+   "theirNotes": {
+    "0": {
+     "1": "Czarne cię naśladują, zajmując swoją część centrum — zupełnie naturalne.",
+     "3": "…Nc6 broni e5 i rozwija figury — oczywista i dobra odpowiedź.",
+     "5": "…Nf6?? atakuje hetmana, ale zapomina o f7 — błąd, na którym zbudowana jest cała pułapka."
+    },
+    "3": {
+     "0": "Białe chcą centrum i otwartych linii dla hetmana i gońca.",
+     "2": "Rajd hetmana uderza w e5 i f7 jednocześnie — liczą, że zapanikujesz lub się pomylisz.",
+     "4": "Goniec dołącza: f7 jest podwójnie celowane. Są o jeden potknięcie typu …Nf6?? od mata.",
+     "6": "Hetman cofa się, ale wciąż uderza w f7 — wciąż marzą o twoim …Nf6?? w złym momencie."
+    },
+    "4": {
+     "0": "f3 osłabia przekątną e1–h4 i nic nie rozwija — bezużyteczny ruch, ale jeszcze nie fatalny.",
+     "2": "g4?? rusza piona skrzydłowego, gdy przekątna już była miękka — sam przegrywający błąd."
+    },
+    "7": {
+     "1": "Czarne zajmują centrum — przeciwnik gra normalnie, nie ma się czego bać.",
+     "3": "Skoczek rozwija się ku centrum — obserwuj, co mierzy, ale twój dom jest solidny."
+    },
+    "8": {
+     "0": "e4 jest normalne; podejrzany jest tylko wypad hetmana.",
+     "2": "Qh5 uderza w e5 i f7, zanim białe cokolwiek rozwinęły.",
+     "4": "Bc4 podtrzymuje marzenie o tanich mate.",
+     "6": "Qf3 wycofuje się, ale hetman wciąż jest odsłonięty.",
+     "8": "Qb3 to jeden ruch hetmanem za dużo: hetman opuszcza centrum i traci pole c2."
+    },
+    "11": {
+     "1": "…e5 lustrzanie zajmuje centrum.",
+     "3": "…Nc6 broni i rozwija.",
+     "5": "…Bc5 rozwija aktywnie."
+    },
+    "12": {
+     "1": "…e5 jest normalne i dobre — czarne nie mają jeszcze powodu bać się wczesnego hetmana.",
+     "3": "…Nc6 rozwija i broni e5 — spokojna, poprawna odpowiedź.",
+     "5": "…Nf6?? wygląda jak naturalny rozwój, ale ignoruje f7 — fatalny nawyk."
+    },
+    "15": {
+     "2": "Biały hetman wychodzi w drugim ruchu — znak firmowy Parhama, celuje w f7.",
+     "4": "Bc4 dodaje drugiego atakującego na f7 — siatka szkolna znów się tworzy.",
+     "6": "Qf3 utrzymuje cel na f7 — białe wciąż liczą na nieuważne …Nf6.",
+     "8": "Qb3 porzuca tani mat i zaczyna prawdziwą grę — dokładnie tego chcesz."
+    },
+    "16": {
+     "1": "…e5 jest normalne — partia wciąż jest całkowicie zdrowa.",
+     "3": "…f6?? „broni” e5, ale zdejmuje jedynego strażnika z przekątnej h5–e8 — fatalna wada.",
+     "5": "…fxe5 bierze skoczka — naturalna chciwość, a teraz hetman przychodzi z szachem.",
+     "7": "…g6 blokuje szacha, ale osłabia f6 i e6 — hetman ma więcej celów.",
+     "9": "…Qe7 broni e5 i proponuje wymianę — najlepsza próba, ale traci wieżę."
+    },
+    "19": {
+     "0": "Białe zaczynają e4 i chcą szybkiej inicjatywy.",
+     "2": "Nf3 od razu uderza w e5 — musisz bronić, nie luzując osłony króla.",
+     "4": "Bc4 celuje w twoje f2 — lustrzana słabość. Pilnuj własnego miękkiego pola.",
+     "6": "c3 przygotowuje d4 — białe budują centrum i zachowują elastyczność króla.",
+     "8": "d3 to spokojny ruch konsolidujący — pozycja równa, żadnych tanich sztuczek."
+    }
+   }
+  },
+  "traps-classics-classic-b": {
+   "title": "Maty ukryte na widoku",
+   "intro": "Pięć wzorców, które co tydzień łapią graczy klubowych: mat fianchettowy, ostatnia linia, przełamanie pinu Legala, zatrute b2 i mat duszony na f7. Dostrzeż znak, odpal i poznaj bezpieczną drogę.",
+   "steps": [
+    "Fianchetto wydaje się bezpieczny, dopóki nie dojdzie do wymiany czarnopolnego gońca. Zagraj białymi i postaw Bh6.",
+    "Czarne muszą odpowiedzieć na Bh6. Dlaczego bicie …Bxh6 przegrywa?",
+    "Czarne wzięły gońca. Ukarz ciemne pola.",
+    "Jako czarne: nie roszuj w stronę Bh6. Najpierw uderz w centrum …e5, a ciemne pola pozostaną kryte.",
+    "Mat na ostatniej linii w debiucie: obie strony roszują, ale czarna ostatnia linia trzyma się tylko jedną wieżą. Poznaj wzorzec, zanim ci się przydarzy.",
+    "Biały hetman i wieża stoją naprzeciw czarnego króla po roszadzie. Jaki jest sygnał ostrzegawczy?",
+    "Daj mata na ostatniej linii.",
+    "Jako czarne: roszuj, potem daj królowi powietrze …h6, zanim ostatnia linia stanie się celem.",
+    "Schemat Legala: czarne wiążą twojego skoczka f3 przez …Bg4. Ty przerywasz wiązanie, oddając hetmana.",
+    "Czarne związały skoczka f3 i zmarnowały tempo. Dlaczego Nxe5! jest silne?",
+    "Przerwij wiązanie i daj mata Legala, jeśli czarne złapią hetmana.",
+    "Jako czarne: nigdy nie przypinaj …Bg4 we wzorcu Legala. …Be7 rozwija spokojnie i chroni hetmana.",
+    "Zatrute b2: hetman czarnych bierze piona, a Nc3 zamyka klatkę.",
+    "Czarne właśnie wzięły b2. Dlaczego ten pion to pułapka, a nie darmowy posiłek?",
+    "Zamknij klatkę. Który ruch więzi czarnego hetmana?",
+    "Jako czarne: po …Qb4+ nie bierz b2. …Qb6 cofa się i chroni hetmana.",
+    "Mat zaduszony: ta sama linia Legala, ale teraz obejrzyj końcowy obraz — czarny król pogrzebany pod własnymi figurami.",
+    "Czarne zabrały hetmana, a król jest na e7. Jaka jest idea matowa?",
+    "Wykonaj mata zaduszonego.",
+    "Jako czarne: nigdy nie bierz hetmana w tym wzorcu. Najpierw …Be7, a mat duszony nie powstanie."
+   ],
+   "why": {
+    "1": "Król w fianchetto nie ma już obrońców ciemnych pól. Po …Bxh6 Qxh6 białe grożą Qg7# i czarne muszą oddać materiał albo króla — wymiana gońców to pułapka, nie lekarstwo.",
+    "2": "Qxh6! grozi Qg7#. Czarne muszą to zatrzymać przez …Ng4 lub …e5, ale ciemne pola są już fatalnie słabe — goniec z fianchetto był jedynym strażnikiem.",
+    "5": "Król po roszadzie bez luftu i tylko jedna wieża na ostatniej linii to cel mata. Qd8+! Rxd8 Rxd8# — wieża odciągnięta, król bez ucieczki.",
+    "6": "Qd8+! zmusza wieżę do opuszczenia f8. Po Rxd8, Rxd8# to mat: król nie ma ucieczki, a wieża kontroluje całą ostatnią linię.",
+    "9": "Wiązanie do hetmana nie jest wiązaniem absolutnym. Nxe5! przerywa je, a jeśli czarne zabierają hetmana, Bxf7+ i Nd5# dają mata. „Darmowy hetman” to przynęta.",
+    "10": "Nxe5! oferuje hetmana. Jeśli czarne przyjmą, Bxf7+ Ke7 Nd5# jest matem; odmowa i tak zostawia białe z lepszą pozycją.",
+    "13": "b2 wygląda na darmowe, bo białe na to pozwoliły. Po Nc3! skoczek kryje d5 i b5, wieża uderza na b1, a hetman nie ma bezpiecznego pola — pion był przynętą.",
+    "14": "Nc3! to klatka: kryje d5 i b5, przygotowuje Rb1, a hetman nie ma bezpiecznego pola. Pion b2 nigdy nie był darmowy.",
+    "17": "Czarny król jest zamknięty w pudle przez własnego hetmana, gońca i piony. Nd5# nie potrzebuje szacha na polu króla — każda ucieczka jest zajęta albo kryta.",
+    "18": "Nd5#: skoczek atakuje króla, a każde pole ucieczki jest zablokowane przez własne figury czarnych. Ofiara hetmana była kluczem, który otworzył klatkę."
+   },
+   "options": {
+    "1": [
+     "Następuje Qxh6, wygrywa gońca i zostawia ciemne pola fatalnie słabe",
+     "Traci gońca za darmo",
+     "Otwiera linię h dla białych"
+    ],
+    "5": [
+     "Ostatnią linię trzyma tylko wieża — Qd8+! ją odciąga i Rxd8 mat",
+     "Hetman na d5 wisi",
+     "Czarne mają piona mniej i powinny wymienić wieże"
+    ],
+    "9": [
+     "Wiązanie jest tylko do hetmana: Nxe5! działa, a po …Bxd1 Bxf7+ Ke7 Nd5# daje mata",
+     "Skoczek może się ruszyć, bo skoczki nigdy nie są związane",
+     "Goniec czarnych na g4 wisi"
+    ],
+    "13": [
+     "Nc3! następuje i hetman nie ma ucieczki — b2 było przynętą",
+     "Pion był broniony przez gońca",
+     "Białe mogą wygrać hetmana przez Qb1"
+    ],
+    "17": [
+     "Nd5# — skoczek kryje każdą ucieczkę, a król jest zaduszony przez własne figury",
+     "Qd5 odbiera skoczka z powrotem",
+     "Bxf7 już jest matem"
+    ]
+   },
+   "notes": {
+    "0": {
+     "0": "e4 zajmuje centrum i otwiera oba gońce.",
+     "2": "d4 buduje wielkie centrum — gracz Pirca odpowie fianchettem.",
+     "4": "Nc3 wspiera e4 i przygotowuje d5 na …e5.",
+     "6": "Be3 rozwija i patrzy na długą przekątną — goniec zostanie wymieniony.",
+     "8": "Qd2 łączy wieże i celuje w h6 — pole mata.",
+     "10": "Bh6! oddaje gońca: po …Bxh6 Qxh6 i Qg7 to mat."
+    },
+    "3": {
+     "1": "…d6 — normalny rozwój Pirca.",
+     "3": "…Nf6 kontroluje e4.",
+     "5": "…g6 przygotowuje fianchetto.",
+     "7": "…Bg7 kończy.",
+     "9": "…e5! to kluczowy ruch: uderz d4 przed roszadą, a Bh6 nie ma celu."
+    },
+    "4": {
+     "0": "e4 i Nf3 zajmują centrum.",
+     "2": "Bc4 celuje w f7 — normalny rozwój włoski.",
+     "4": "O-O chroni króla, zanim centrum się otworzy.",
+     "6": "d3 wspiera e4 i otwiera gońca c1 — spokojny Włoski."
+    },
+    "7": {
+     "1": "…e5 — normalnie.",
+     "3": "…Nc6 rozwija.",
+     "5": "…Bc5 rozwija.",
+     "7": "…Nf6 rozwija.",
+     "9": "…h6! to kluczowy ruch: daje królowi luft i zabija każdy pomysł na ostatniej linii."
+    },
+    "8": {
+     "0": "e4 zajmuje centrum.",
+     "2": "Nf3 rozwija i atakuje e5.",
+     "4": "Bc4 celuje w f7 — wciąż ten sam miękki punkt.",
+     "6": "Nc3 rozwija i po cichu przygotowuje ofiarę hetmana."
+    },
+    "11": {
+     "1": "…e5 — normalnie.",
+     "3": "…Nc6 rozwija.",
+     "5": "…Be7! to kluczowy ruch: rozwijaj bez pinu …Bg4.",
+     "7": "…d6 jest solidne."
+    },
+    "12": {
+     "0": "d4 zajmuje centrum — czarne spróbują Englunda.",
+     "2": "dxe5 przyjmuje piona — przynęta zastawiona.",
+     "4": "Nf3 rozwija i pilnuje hetmana.",
+     "6": "Bf4 rozwija i na razie kryje b2.",
+     "8": "Bd2 blokuje szacha i zostawia b2 jako jedynego luźnego piona — pułapka.",
+     "10": "Nc3! zamyka klatkę: hetman na b2 nie ma bezpiecznego pola."
+    },
+    "15": {
+     "1": "…e5 — gambit.",
+     "3": "…Nc6 rozwija.",
+     "5": "…Qe7 celuje w e5.",
+     "7": "…Qb4+ to szach.",
+     "9": "…Qb6! to kluczowy ruch: cofnij się, zanim Nc3 uwięzi hetmana."
+    },
+    "16": {
+     "0": "e4 zajmuje centrum.",
+     "2": "Nf3 rozwija i atakuje e5.",
+     "4": "Bc4 celuje w f7.",
+     "6": "Nc3 rozwija.",
+     "8": "Nxe5! ignoruje wiązanie — ceną jest hetman.",
+     "10": "Bxf7+! wyciąga króla; skoczek wyląduje na d5.",
+     "12": "Nd5# — mat zaduszony: król nie ma pola ani bicia."
+    },
+    "19": {
+     "1": "…e5 — normalnie.",
+     "3": "…Nc6 rozwija.",
+     "5": "…Be7! to kluczowy ruch: bez pinu, bez bicia hetmana, bez mata.",
+     "7": "…d6 jest solidne."
+    }
+   },
+   "theirNotes": {
+    "0": {
+     "1": "…d6 przygotowuje …g6 i …Bg7 — plan hipernowoczesny.",
+     "3": "…Nf6 rozwija i kontroluje e4 — naturalne, ale król roszuje w stronę ciemnych pól.",
+     "5": "…g6 zaczyna fianchetto — goniec wpatrzy się w długą przekątną.",
+     "7": "…Bg7 kończy fianchetto — król wygląda bezpiecznie, ale g7 i h6 są miękkie.",
+     "9": "…O-O roszuje w stronę nadchodzącego Bh6 — najbardziej naturalny i najgroźniejszy ruch."
+    },
+    "3": {
+     "0": "Białe zajmują centrum i celują w twojego króla.",
+     "2": "d4 buduje wielkie centrum — twój fianchetto zostanie sprawdzony.",
+     "4": "Nc3 wspiera e4 — centrum rośnie.",
+     "6": "Be3 patrzy na długą przekątną — goniec chce wymiany.",
+     "8": "Qd2 celuje w h6 — pole mata. Nie roszuj w jego stronę."
+    },
+    "4": {
+     "1": "…e5 — normalnie.",
+     "3": "…Nc6 rozwija.",
+     "5": "…Bc5 rozwija i celuje w f2 — lustrzana słabość.",
+     "7": "…Nf6 rozwija.",
+     "9": "…O-O roszuje — ale ostatnia linia ma teraz tylko jednego obrońcę."
+    },
+    "7": {
+     "0": "Białe zajmują centrum.",
+     "2": "Bc4 celuje w f7.",
+     "4": "O-O chroni białego króla.",
+     "6": "d3 to spokojny ruch włoski.",
+     "8": "Białe są gotowe napierać na linię d — ostatnia linia to twój słaby punkt."
+    },
+    "8": {
+     "1": "…e5 jest normalne.",
+     "3": "…d6 jest solidne, ale pasywne.",
+     "5": "…Bg4 wiąże skoczka f3 — to przynęta.",
+     "7": "…h6 traci tempo zamiast rozwijać, a wiązanie staje się fatalne."
+    },
+    "11": {
+     "0": "Białe zajmują centrum.",
+     "2": "Bc4 celuje w f7.",
+     "4": "Nc3 rozwija.",
+     "6": "d4 buduje centrum — na razie bez tanich taktyk."
+    },
+    "12": {
+     "1": "…e5 to gambit Englund — pion za aktywność.",
+     "3": "…Nc6 rozwija i celuje w d4.",
+     "5": "…Qe7 celuje w piona e5 i przygotowuje …Qb4+.",
+     "7": "…Qb4+ daje szacha i uderza w b2 — chciwe bicie o krok.",
+     "9": "…Qxb2 bierze zatrutego piona — hetman jest teraz głęboko na wrogim terenie."
+    },
+    "15": {
+     "0": "Białe zajmują centrum.",
+     "2": "dxe5 przyjmuje gambit.",
+     "4": "Nf3 rozwija.",
+     "6": "Bf4 rozwija i pilnuje b2.",
+     "8": "Bd2 blokuje szacha."
+    },
+    "16": {
+     "1": "…e5 jest normalne.",
+     "3": "…d6 przygotowuje …Bg4.",
+     "5": "…Bg4 wiąże i liczy na hetmana.",
+     "7": "…h6 marnuje tempo potrzebne czarnym do rozwoju.",
+     "9": "…Bxd1 zagrabia hetmana — przynęta zostaje połknięta w całości.",
+     "11": "…Ke7 jest zmuszony wejść w sieć skoczka."
+    },
+    "19": {
+     "0": "Białe zajmują centrum.",
+     "2": "Bc4 celuje w f7.",
+     "4": "Nc3 rozwija.",
+     "6": "d4 buduje centrum."
+    }
+   }
+  },
+  "traps-classics-flank": {
+   "title": "Pułapki w debiutach flankowych",
+   "intro": "Debiut Birda, debiut Groba, partia angielska, atak królewsko-indyjski i debiut Larsena kryją podstępne taktyczne ugryzienia za spokojnymi ruchami na flance. Zagraj przynętę, dostrzeż sygnał ostrzegawczy, zatrzaśnij pułapkę, a potem przećwicz bezpieczną drogę.",
+   "steps": [
+    "Zagraj ruchy zastawiającego pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą taktyczną słabość.",
+    "Białe chcą zagrać naturalne Nc3. Co powinno zapalić lampkę alarmową?",
+    "Białe rozwinęły niewłaściwego skoczka. Ukontuj odsłoniętą przekątną.",
+    "Teraz z pamięci przetrwaj jako Białe: najpierw Nf3, bo kontrola h4 jest ważniejsza niż utrzymanie obu pionków.",
+    "Zagraj ruchy zastawiającego pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą taktyczną słabość.",
+    "Czarne mogą zdobyć drugiego pionka przez dxc4. Dlaczego to bicie jest podejrzane?",
+    "Czarne opróżniły długą przekątną. Ograb skrzydło hetmańskie.",
+    "Jako Czarne pamiętaj o zatyczce: c6 zamyka b7 i zostawia Białe ze złą pozycją z debiutu Groba.",
+    "Zagraj ruchy zastawiającego pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą taktyczną słabość.",
+    "Białe widzą wolnego pionka e5. Jaka ukryta cecha czyni go zatrutym?",
+    "Białe zabrały pionka e5. Zwiąż chciwego skoczka.",
+    "Teraz broń się jako Białe: skoczka z d4 zneutralizuj wymianą i nigdy nie bierz pionka e5.",
+    "Zagraj ruchy zastawiającego pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą taktyczną słabość.",
+    "Czarne mogą zbić pionka e4 skoczkiem. Dlaczego powinno to je zaniepokoić?",
+    "Czarne połknęły pionka e4. Wykorzystaj związanie na długiej przekątnej.",
+    "Jako Czarne zapamiętaj zasadę ataku królewsko-indyjskiego: przeciwko fianchetto najpierw zrób roszadę i nigdy nie łap pionka e4.",
+    "Zagraj ruchy zastawiającego pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą taktyczną słabość.",
+    "Czarne chcą automatycznie odbić przez Nxd5. Jaki jest taktyczny sygnał ostrzegawczy?",
+    "Czarne odbiły na d5. Rozpocznij matowy atak Larsena.",
+    "Teraz uratuj Czarne: Qxd5 to jedyne odbicie, które respektuje ukrytą sieć matową Białych."
+   ],
+   "why": {
+    "1": "Po 1.f4 przekątna e1–h4 decyduje o całej pozycji. Jeśli Nf3 nie kontroluje h4, szach hetmanem i goniec z d6 zamieniają dodatkowe pionki w przymusowego mata.",
+    "2": "Qh4+ wymusza g3, Bxg3+ rozrywa zasłonę, a Qxg3 jest matem. Gambit Froma to bezpośredni atak na sam ruch f4.",
+    "5": "Debiut Groba to przynęta. Gdy goniec opuszcza c8, pola b7 i a8 pozostają bez obrony; bicie na c4 usuwa też jedynego pionka blokującego gońca z g2.",
+    "6": "Bxb7 atakuje wieżę z a8 przez część szachownicy, której Czarne zapomniały obronić. Darmowy pionek g kosztował je całe skrzydło hetmańskie.",
+    "9": "Po Qe7 skoczek na e5 jest związany na otwartej linii e. Nie ma bezpiecznego odwrotu, a jedno chciwe bicie zamienia aktywny plan Białych z Nd5 w utratę figury.",
+    "10": "Qe7 wiąże skoczka z królem wzdłuż linii e. Skoczek nie może legalnie się ruszyć, a Czarne odzyskują go z pozycją zdruzgocącą.",
+    "13": "Po Nxe4 skoczek staje między gońcami z g2 i b7. Ne5 otwiera drogę, pogłębia związanie, a Czarne nie mogą uratować obu figur.",
+    "14": "Ne5 zwalnia przekątną z tempem. Skoczek na e4 nie może się ruszyć bez podstawienia gońca z b7, więc Czarne tracą materiał.",
+    "17": "Po Nxd5 hetman może wskoczyć na g4. Czarne nie mogą jednocześnie bronić g7 i poradzić sobie z matem przez Nh6, więc odbicie przegrywa na siłę.",
+    "18": "Qg4 uderza w g7, a po wymuszonym g6 skoczek ląduje na h6 z matem. Pozornie niewinne odbicie usunęło ostatniego użytecznego obrońcę."
+   },
+   "options": {
+    "1": [
+     "Przekątna wiodąca do króla jest odsłonięta, więc Qh4+ wymusza katastrofalne rozpadnięcie się zasłony pionków",
+     "Białe mają zaległości w rozwoju i muszą natychmiast zrobić roszadę",
+     "Goniec na d6 jest po prostu złą figurą"
+    ],
+    "5": [
+     "Otwiera drogę gońcowi z g2 do b7 i niebronionej wieży z a8",
+     "Daje Białym dodatkową przewagę pionków w centrum",
+     "Blokuje drogę czarnego hetmana na a5"
+    ],
+    "9": [
+     "Skoczek na d4 jest gotowy do Qe7, wiążąc skoczka z e5 z królem",
+     "Goniec z b4 może w następnym ruchu bić na e5",
+     "Hetman czarnych już atakuje pionka c4"
+    ],
+    "13": [
+     "Goniec z g2 celuje przez e4 w luźnego gońca z b7",
+     "Białe mogą natychmiast przemienić pionka e",
+     "Po zbiciu skoczek na f6 zostaje uwięziony"
+    ],
+    "17": [
+     "Skoczek na f5 i hetman na g4 mogą stworzyć niepowstrzymanego mata na g7",
+     "Biały goniec z b2 atakuje wieżę z h8",
+     "Czarny hetman nie będzie mógł się ruszyć do końca partii"
+    ]
+   },
+   "notes": {
+    "0": {
+     "1": "Zaoferuj pionka e, aby rozszarpać przekątną wiodącą do króla.",
+     "3": "Zaoferuj drugiego pionka, tak by goniec wszedł do gry z tempem.",
+     "5": "Wyceluj gońca w g3, póki h4 jest wciąż odsłonięte."
+    },
+    "3": {
+     "6": "Kontroluj h4 skoczkiem przed jakimkolwiek innym rozwojem.",
+     "8": "Przyjmij natarcie pionków zwartym ustawieniem; przekątna króla pozostaje zamknięta."
+    },
+    "4": {
+     "0": "Poświęć pionka g, aby ściągnąć gońca ze skrzydła hetmańskiego.",
+     "2": "Fianchettuj gońca na przekątną prowadzącą do b7 i a8.",
+     "4": "Zaatakuj d5 – ostatnią zatyczkę długiej przekątnej."
+    },
+    "7": {
+     "5": "Zatkaj długą przekątną przez c6, zanim cokolwiek zbijesz."
+    },
+    "8": {
+     "1": "Zajmij centrum i zaproś Białe do jego gonienia.",
+     "7": "Zwiąż skoczka i zwab skok na d5.",
+     "11": "Wyląduj na d4, skąd skoczek czyni e5 zatrutym."
+    },
+    "11": {
+     "12": "Zbierz skoczka zamiast zatrutego pionka e5."
+    },
+    "12": {
+     "0": "Rozwiń się elastycznie, zanim ujawnisz plan w centrum.",
+     "2": "Fianchettuj gońca w kierunku skrzydła hetmańskiego.",
+     "12": "Zaoferuj pionka e jako przynętę, otwierając jednocześnie długą przekątną.",
+     "14": "Zwolnij f3, tak by goniec z g2 wiązał wszystko, co stanie na e4."
+    },
+    "15": {
+     "15": "Zrób roszadę i zostaw e4 w spokoju; pionek jest zatruty."
+    },
+    "16": {
+     "0": "Najpierw fianchettuj i wywieraj presję na centrum z flanki.",
+     "4": "Użyj pionka c do walki o d5, nie zajmując jeszcze tego pola.",
+     "8": "Scentralizuj skoczka i przygotuj skok na f5.",
+     "12": "Wspieraj centrum i utrzymuj hetmana w gotowości do wejścia na g4.",
+     "14": "Otwórz pozycję dopiero wtedy, gdy sieć matowa będzie gotowa."
+    },
+    "19": {
+     "15": "Odbij hetmanem, utrzymując figurę skierowaną na skrzydło królewskie."
+    }
+   },
+   "theirNotes": {
+    "0": {
+     "0": "f4 zdobywa przestrzeń, ale obnaża przekątną e1–h4.",
+     "4": "Białe zbierają ponownie, zadowolone z przewagi dwóch pionków.",
+     "6": "Nc3 wygląda naturalnie, ale nic nie daje w sprawie h4."
+    },
+    "3": {
+     "7": "g5 goni skoczka, ale twój skoczek już pilnuje kluczowego pola h4."
+    },
+    "4": {
+     "1": "d5 zajmuje centrum i otwiera gońcowi drogę na g4.",
+     "3": "Goniec zdobywa pionka, ale porzuca b7 i a8.",
+     "5": "dxc4 usuwa ostatnią blokadę z przekątnej twojego gońca."
+    },
+    "7": {
+     "4": "c4 to prawdziwe zagrożenie debiutu Groba: każe ci odczorkować gońca z g2."
+    },
+    "8": {
+     "8": "Nd5 atakuje gońca i centralizuje skoczka.",
+     "10": "cxd5 otwiera długą przekątną i pozornie zdobywa tempo.",
+     "12": "Nxe5 zabiera pionka i przeocza związanie wzdłuż linii e."
+    },
+    "11": {
+     "13": "exd4 wymienia skoczki, ale pozbawia czarne decydującego związania."
+    },
+    "12": {
+     "3": "b6 przygotowuje odpowiedź na gońca z g2 na długiej przekątnej.",
+     "5": "Goniec na b7 wygląda na bezpiecznego za skoczkiem.",
+     "13": "Czarne otwierają centrum i widzą pionka na e4.",
+     "15": "Nxe4 łapie przynętę i wchodzi w ukryte związanie."
+    },
+    "15": {
+     "14": "Odbicie sprawia, że pionek e4 wygląda na wolny; to przynęta."
+    },
+    "16": {
+     "7": "Pionek e goni skoczka, ale pozostawia skrzydło królewskie luźne.",
+     "11": "Czarne robią roszadę, lecz skoczek na f5 już wpatruje się w g7.",
+     "13": "d5 próbuje uwolnić pozycję.",
+     "15": "Nxd5 to naturalne odbicie, które usuwa obrońcę hetmana."
+    },
+    "19": {
+     "14": "Białe otwierają centrum, ponieważ odbicie skoczkiem przegrałoby na Qg4."
+    }
+   }
+  },
+  "traps-classics-gambits-a": {
+   "title": "Internetowe pułapki gambitowe I",
+   "intro": "Pięć nowoczesnych gambitów z filmów: Orthoschnapp, Więzień, ICBM, Wampir i Monkey's Bum. To ryzykowne debiuty, ale ich pułapki karzą bardzo ludzkie posunięcia.",
+   "steps": [
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwyczajne odpowiedzi tworzą taktyczne słabości.",
+    "Czarni chcą rozwijać się przez Nc6. Dlaczego f7 wciąż jest problemem?",
+    "Czarne rozwijały się nieostrożnie. Uderz w wrażliwe pole f7.",
+    "Jako czarne możesz zbić pionka, jeśli chcesz, ale natychmiast odpowiedz na baterię posunięciem Qe7.",
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwyczajne odpowiedzi tworzą taktyczne słabości.",
+    "Czarne mogą zabrać b2. Dlaczego hetman wchodzi do więzienia?",
+    "Czarne zjadły pionka b2. Zamknij drzwi więzienia.",
+    "Jako czarne zignoruj kuszącego pionka b2. Rozwiń się przez Nf6, a Więzienie nigdy się nie zamknie.",
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwyczajne odpowiedzi tworzą taktyczne słabości.",
+    "Czarne chcą przepędzić skoczka przez h6. Dlaczego skoczek nie musi się wycofywać?",
+    "Czarne przepędziły skoczka. Wystrzel pocisk.",
+    "Jako czarne rozwijaj figury. Nc6 sprawia, że skoczek na g5 wygląda głośno, ale niegroźnie.",
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwyczajne odpowiedzi tworzą taktyczne słabości.",
+    "Czarne widzą słabą przekątną i chcą zagrać Qh4+. Co czarne powinny najpierw zauważyć?",
+    "Czarne dały szacha na pilnowane pole. Odbierz hetmana.",
+    "Jako czarne zabierz pionka, jeśli chcesz, a potem spokojnie się rozwijaj. Szach hetmanem to pułapka, a nie obalenie gambitu.",
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwyczajne odpowiedzi tworzą taktyczne słabości.",
+    "Czarne chcą rozwinąć Nc6. Co powinna im powiedzieć bateria hetmana i gońca?",
+    "Czarne zignorowały prymitywną groźbę. Dokończ miniaturkę.",
+    "Jako czarne jedno posunięcie pionkiem rozbraja cały system: najpierw e6, potem uderzenie w centrum."
+   ],
+   "why": {
+    "1": "Baterię Orthoschnappa łatwo zlekceważyć. Ponieważ hetman wspiera Bxf7+, czarne nie mogą po prostu zbić gońca królem.",
+    "2": "Bxf7+ jest osłaniany przez hetmana na b3, więc król nie może go zbić. Król czarnych zostaje wypchnięty na otwarte pole, a białe odzyskują materiał z atakiem.",
+    "5": "Gambit Więźnia nie chodzi o pionka. Gdy Nc3 zablokuje pola ucieczki, białe zyskują tempo przez Rb1, a hetman nie ma prawie żadnego legalnego schronienia.",
+    "6": "Nc3 niczego nie atakuje, lecz kontroluje wszystko: b5, d5 i wyjścia hetmana. Następnie przyjdzie Rb1, a czarnemu hetmanowi zabraknie pól.",
+    "9": "ICBM to poświęcenie łańcuchowe: Nxf7 wyciąga króla do przodu, Bg6+ poświęca gońca, a biały hetman leci na d8.",
+    "10": "Skoczek i goniec są przynętą na króla. Po obu zbiciach Qxd8 zdobywa hetmana czarnych i daje białym całkowicie wygraną pozycję.",
+    "13": "Ugryzienie Wampira jest psychologiczne: f4 sprawia, że przekątna wygląda na wolną, ale Nf3 stoi dokładnie na polu, na które hetman chce wejść.",
+    "14": "Nxh4 po prostu usuwa hetmana. Szach nie jest magią, gdy szachującą figurę można zbić.",
+    "17": "Monkey's Bum to mat szkolny wymierzony w obronę modern. Czarne muszą zablokować przekątną przez e6, zanim normalny rozwój będzie bezpieczny.",
+    "18": "Qxf7 to mat, ponieważ goniec na c4 osłania hetmana, a figury czarnych blokują pola ucieczki króla."
+   },
+   "options": {
+    "1": [
+     "Hetman na b3 po kryjomu pilnuje f7 przez przekątną gońca",
+     "Skoczek na c6 na zawsze blokuje własnego gońca czarnych",
+     "Białe mogą od razu zdobyć pionka b7"
+    ],
+    "5": [
+     "Nc3 kontroluje wyjścia, a Rb1 i Bb5+ polują na hetmana z tempem",
+     "Pionek b2 jest broniony przez białego hetmana",
+     "Hetman czarnych musi natychmiast wrócić na d8"
+    ],
+    "9": [
+     "Nxf7 poświęca go, bo następnie Bg6+ odsłania czarnego hetmana",
+     "Skoczek jest osłaniany przez gońca na c1",
+     "h6 pozbawia czarne możliwości roszady na skrzydle hetmańskim"
+    ],
+    "13": [
+     "Skoczek na f3 już pilnuje h4, więc ruch hetmanem to błąd",
+     "Pionek c4 kontroluje całe centrum",
+     "Białe już zrobiły roszadę do bezpiecznej pozycji"
+    ],
+    "17": [
+     "f7 wciąż broni tylko król, więc powolny rozwój może od razu przegrać",
+     "Skoczek musi zawsze iść najpierw na e7, zanim na c6",
+     "Białe grożą zbiciem gońca g7"
+    ]
+   },
+   "notes": {
+    "0": {
+     "0": "Zajmij centrum, zanim zaproponujesz nietypowego pionka c.",
+     "2": "Zachęć czarne do zdobycia pionka c i rozluźnienia centrum.",
+     "4": "Wymień, by twój hetman mógł z siłą wejść na b3.",
+     "6": "Zbuduj baterię hetmana i gońca przeciwko f7.",
+     "8": "Dokończ baterię; zwykły rozwój kosztuje teraz czarne czas."
+    },
+    "3": {
+     "9": "Zasłoń f7 przez Qe7, zanim rozwiniesz jakąkolwiek figurę."
+    },
+    "4": {
+     "0": "Zacznij elastycznie i uniemożliw czarnym zajęcie e5.",
+     "2": "Przygotuj gońca, zostawiając e4 jako niespodziewany dźwignię.",
+     "4": "Zaoferuj pionka e, by od razu otworzyć centrum.",
+     "6": "Scentralizuj skoczka i celuj w c6 oraz g6.",
+     "8": "Pozwól hetmanowi zabrać b2; drzwi więzienia zaraz się zamkną."
+    },
+    "7": {
+     "7": "Rozwiń Nf6 i odmów przygody hetmanem."
+    },
+    "8": {
+     "0": "Zacznij skoczkiem, by gambit mógł pojawić się bez ostrzeżenia.",
+     "2": "Poświęć pionka e dla szybkości i otwartych linii.",
+     "4": "Natychmiast wyceluj skoczkiem w f7.",
+     "6": "Zaoferuj drugiego pionka, by przyspieszyć gońca.",
+     "8": "Rozwiń się na d3 i czekaj na naturalne przepędzenie."
+    },
+    "11": {
+     "9": "Rozwiń Nc6 zamiast dotykać pionka h."
+    },
+    "12": {
+     "0": "Zacznij na skrzydle i zachęć czarne do pchnięcia centralnego pionka.",
+     "2": "Zaoferuj pionka f i odsłoń przekątną jako przynętę.",
+     "4": "Zasłoń h4, zanim hetman w ogóle pomyśli o szachu."
+    },
+    "15": {
+     "5": "Rozwiń Be7 i zapomnij o tanim szachu hetmanem.",
+     "7": "Utrzymaj zwarte centrum, zanim otworzysz kolejne linie."
+    },
+    "16": {
+     "0": "Zajmij centrum, podczas gdy czarne przygotowują fianchetto.",
+     "2": "Wyceluj gońca w f7, zanim czarne się zorganizują.",
+     "4": "Dodaj hetmana do ataku na f7; ta prymitywna bateria to Monkey's Bum."
+    },
+    "19": {
+     "5": "Zablokuj przekątną f7 przez e6 przed rozwojem.",
+     "7": "Kontruj w centrum, gdy tani mat stanie się niemożliwy."
+    }
+   },
+   "theirNotes": {
+    "0": {
+     "7": "Czarne przyjmują pionka i spodziewają się łatwego rozwoju.",
+     "9": "Nc6 to naturalny rozwój, ale zapomina, jak odsłonięte pozostaje f7."
+    },
+    "3": {
+     "6": "Hetman na b3 to pierwsza połowa baterii na f7.",
+     "8": "Goniec dopełnia baterię i wymaga natychmiastowej odpowiedzi."
+    },
+    "4": {
+     "5": "Czarne zdobywają pionka i atakują twojego skoczka.",
+     "7": "Qd4 widlicy skoczka i wieżę, więc rajd hetmanem wygląda nieodparcie.",
+     "9": "Qxb2 zabiera drugiego pionka i wchodzi do klatki."
+    },
+    "7": {
+     "4": "Białe oferują pionka e, by wyciągnąć twojego hetmana do przodu.",
+     "6": "Wycofanie skoczka to prowokacja Qd4, a potem Qxb2."
+    },
+    "8": {
+     "3": "Czarne przyjmują pionka, choć niczego jeszcze nie atakują.",
+     "5": "Nf6 rozwija i osłania króla.",
+     "7": "Zbicie na d3 zdobywa kolejnego pionka, ale otwiera gońca.",
+     "9": "h6 prosi skoczka o ruch i przeocza poświęcenie."
+    },
+    "11": {
+     "6": "Białe oferują drugiego pionka, by przyspieszyć atak.",
+     "8": "Goniec jest gotowy do poświęcenia ICBM, jeśli przepędzisz skoczka."
+    },
+    "12": {
+     "3": "Czarne przyjmują i marzą o wykorzystaniu osłabionego króla.",
+     "5": "Qh4+ wygląda na oczywistą karę, ale skoczek po prostu zjada hetmana."
+    },
+    "15": {
+     "4": "Biały pionek f to przynęta; skoczek czeka na twojego hetmana.",
+     "6": "Białe wreszcie zajmują centrum po twoim spokojnym rozwoju."
+    },
+    "16": {
+     "3": "Fianchetto wygląda solidnie, bo pilnuje ciemnych pól króla.",
+     "5": "Nc6 to naturalny rozwój, ale zapomina o gołym pionku f7."
+    },
+    "19": {
+     "4": "Hetman i goniec białych zbudowani są tylko do taniego uderzenia na f7.",
+     "6": "Białe poświęcają przestrzeń w centrum dla szybkiej gry figurami."
+    }
+   }
+  },
+  "traps-classics-gambits-b": {
+   "title": "Internetowe pułapki gambitowe II",
+   "intro": "Rousseau, Hipopotam, rajd hetmana w gambicie Englunda, Wilkes-Barre i Max Lange: pięć ostrych debiutów, w których jeden automatyczny ruch decyduje o partii.",
+   "steps": [
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą słabość taktyczną.",
+    "Białe mogą zdobyć skoczka przez Qxc2. Dlaczego zdobycie go hetmanem jest niebezpieczne?",
+    "Białe zabrały skoczka. Uruchom mechanizm szacha odsłoniętego z gambitu Rousseau.",
+    "Teraz brón białymi: rozwiń skoczka przez Nc3 i powstrzymaj się od kuszącego przebicia d3.",
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą słabość taktyczną.",
+    "Czarne chcą kontynuować budowę pancerza przez b6. Jakiego kluczowego ruchu obronnego pominęły?",
+    "Czarne zbudowały Hipopotama w złej kolejności. Rozbij pancerz.",
+    "Grając czarnymi, ustawienie Hipopotama ma sens tylko we właściwej kolejności: najpierw e6, a potem drugie fianchetto.",
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą słabość taktyczną.",
+    "Białe mogą odbić gońca przez Qxc3. Dlaczego ten ruch jest fatalny?",
+    "Białe odbiły gońca. Zadaj mata w gambicie Englunda.",
+    "Teraz obal ten pomysł białymi: Qd5 broni piona i nie pozwala na rajd hetmana.",
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą słabość taktyczną.",
+    "Odsłonięty król białych może wycofać się na e1. Dlaczego ten pozornie naturalny ruch jest błędem?",
+    "Białe uciekły z powrotem na e1. Ogołóc pierwszą linię.",
+    "Grając białymi, zapamiętaj obronne pole: Kg1, a nie automatyczne Ke1.",
+    "Wykonuj ruchy strony zastawiającej pułapkę. Obserwuj, jak pozornie zwykłe odpowiedzi tworzą słabość taktyczną.",
+    "Czarne mogą zbić piona f6 hetmanem. Dlaczego to bicie powinno budzić niepokój?",
+    "Czarne zabrały piona f6. Odsłoń luźnego gońca.",
+    "Teraz brón czarnymi: Qd5 jest kołem ratunkowym w ataku Maxa Langego — pozwala utrzymać rozwój i odrzuca zatrutego piona."
+   ],
+   "why": {
+    "1": "Skoczek jest wabikiem. Gdy hetman go zbije, exd3+ otwiera linię e z szachem, a pion będzie mógł zbić hetmana białych.",
+    "2": "exd3+ wykorzystuje hetmana czarnych na linii e. Jeśli białe zasłonią szacha hetmanem, pion po prostu go zbije.",
+    "5": "Hipopotam działa tylko przy dokładnym porządku ruchów. Bez e6 pion f7 pozostaje klasycznym celem ofiary.",
+    "6": "Bxf7+ wyciąga króla na zewnątrz, a Ng5+ utrzymuje go pod ogniem. Pasywne ustawienie zapada się, gdy f7 pozostaje bez obrony.",
+    "9": "Wszystkie białe figury zostały ściągnięte na złe pola. Po Qxc3 Qc1 daje mata, ponieważ hetman nie może opuścić obrony swojego króla.",
+    "10": "Qc1 jest matem: biały hetman jest związany koniecznością osłaniania c1 i żadna figura nie może się zasłonić ani zbić. Pion b2 był zatruty.",
+    "13": "Atak Wilkes-Barre polega na tempach. Z pola e1 król zasłania obronę h1 przez hetmana, więc seria szachów czarnych zbiera wieżę.",
+    "14": "Szach hetmanem wymusza g3, skoczek poświęca się na g3, a hetman ląduje na h1 z szachem. Czarne zdobywają wieżę i kontynuują atak.",
+    "17": "W ataku Maxa Langego goniec na c5 jest długoterminowym celem. Qxf6 wpada na Nxe6, po którym szach hetmanem pozwala go zdobyć.",
+    "18": "Nxe6 niszczy obrońcę, Qh5+ wymusza odpowiedź, a Qxc5 zbiera gońca. Taktyka w ataku Maxa Langego zawsze dotyczy luźnych figur."
+   },
+   "options": {
+    "1": [
+     "exd3+ jest szachem odsłoniętym, więc pion może w następnym ruchu zbić hetmana",
+     "Skoczek na c2 bronił hetmana czarnych",
+     "Białe są już zmatowane przed tym biciem"
+    ],
+    "5": [
+     "e6, ponieważ w przeciwnym razie Bxf7+ wyciąga króla na otwartą pozycję",
+     "h6, ponieważ pole g5 natychmiast rozstrzyga partię",
+     "a6, ponieważ pole b5 jest jedyną prawdziwą słabością"
+    ],
+    "9": [
+     "Hetman jest związany obroną ostatniej linii, a Qc1 jest matem",
+     "Goniec na c3 był nietykalny",
+     "Czarne po prostu zdobywają piona e5 i mają niewielką przewagę"
+    ],
+    "13": [
+     "Qh4+ wymusza g3, po czym Nxg3 zdobywa wieżę na h1 z szachem",
+     "Skoczka na e4 i tak nie da się zbić",
+     "Wieża czarnych już kontroluje całą pierwszą linię"
+    ],
+    "17": [
+     "Nxe6 usuwa obrońcę, po czym Qh5+ zbiera luźnego gońca z c5",
+     "Pion f6 był broniony przez króla czarnych",
+     "Białe mogą natychmiast awansować piona linii f"
+    ]
+   },
+   "notes": {
+    "0": {
+     "1": "Najpierw normalnie odpowiedz w centrum, a dopiero potem zastosuj kontrgambit.",
+     "5": "Zaoferuj piona f, by wciągnąć białe w nieznaną im taktykę.",
+     "7": "Odepchnij skoczka do tyłu i przejmij inicjatywę.",
+     "9": "Odwiąż piona linii e i ustaw się na linii e.",
+     "11": "Rozwijaj figury, utrzymując centralny klin przy życiu.",
+     "13": "Skocz na d4 i zaatakuj zarówno hetmana, jak i c2.",
+     "15": "Poświęć na c2; prawdziwy sens tkwi w szachu odsłoniętym."
+    },
+    "3": {
+     "12": "Rozwiń skoczka przez Nc3 zamiast dotykać niebezpiecznego piona linii d."
+    },
+    "4": {
+     "0": "Zajmij centrum, które Hipopotam chętnie ci oddaje.",
+     "2": "Zbuduj szerokie centrum pionowe, zanim czarne skontratakują.",
+     "4": "Rozwijaj się naturalnie wokół centralnego muru.",
+     "6": "Rozwiń skoczka i zachowaj wszystkie możliwości przełamania w centrum.",
+     "8": "Celuj w f7 i poczekaj, aż b6 nastąpi przed e6."
+    },
+    "7": {
+     "9": "Zagraj e6 przed b6, blokując każdą ofiarę Bxf7."
+    },
+    "8": {
+     "1": "Poświęć piona e, by natychmiast otworzyć linie.",
+     "3": "Rozwijaj się, celując w piona, którego białe próbują utrzymać.",
+     "5": "Przygotuj rajd hetmana po przekątnej e1–b4.",
+     "7": "Najpierw zaszachuj i zmuś gońca do zasłonięcia.",
+     "9": "Zbierz piona b2 i zaatakuj wieżę.",
+     "11": "Zwiąż gońca, który miał uratować wieżę.",
+     "13": "Wymień gońca i spraw, że hetman białych pozostanie przeciążony."
+    },
+    "11": {
+     "6": "Scentralizuj hetmana przez Qd5 i unikaj wszystkich sztuczek związanych z b2."
+    },
+    "12": {
+     "1": "Wejdź w obronę dwóch skoczków, rozwijając się normalnie.",
+     "7": "Zignoruj f7 i skontratakuj jeszcze słabsze pole f2.",
+     "9": "Poświęć gońca, by wyciągnąć króla białych do przodu.",
+     "11": "Poświęć także skoczka; król musi wybrać pole."
+    },
+    "15": {
+     "12": "Przejdź na g1, jedyne pole króla, które zachowuje spójną obronę."
+    },
+    "16": {
+     "0": "Zajmij centrum i zaproś do normalnej partii otwartej.",
+     "6": "Natychmiast otwórz centrum, by figury działały jak najszybciej.",
+     "8": "Roszuj zamiast zbierać materiał — to duch ataku Maxa Langego.",
+     "10": "Przepędź skoczka i otwórz linie dla taktyki.",
+     "12": "Rozbij strukturę pionową czarnych i zaproś figury na luźne pola.",
+     "14": "Zwiąż wszystko wzdłuż linii e.",
+     "16": "Zaatakuj f7 i sprowokuj czarne do zabrania piona."
+    },
+    "19": {
+     "17": "Scentralizuj hetmana na d5 zamiast zabierać piona na f6."
+    }
+   },
+   "theirNotes": {
+    "0": {
+     "6": "Białe przyjmują piona i aktywują atak czarnych.",
+     "8": "Qe2 wiąże piona, ale staje na niebezpiecznej linii e.",
+     "10": "Skoczek wraca na pozycję wyjściową, tracąc cenny czas.",
+     "12": "d3 wygląda na naturalny sposób usunięcia klina.",
+     "14": "Hetman się wycofuje i pozornie wszystko osłania.",
+     "16": "Qxc2 zdobywa skoczka, ale wystawia hetmana na atak piona."
+    },
+    "3": {
+     "13": "Nd4 nadal atakuje hetmana, ale bez wabika na c2 pułapka zniknęła."
+    },
+    "4": {
+     "3": "Fianchetto jest pierwszym elementem pancerza Hipopotama.",
+     "7": "Skoczek ukrywa się na d7 zamiast walczyć o centrum.",
+     "9": "b6 przygotowuje drugie fianchetto, ale zapomina o gońcu na c4."
+    },
+    "7": {
+     "6": "Białe rozwijają się naturalnie, czekając na błąd w kolejności ruchów.",
+     "8": "Goniec jest wycelowany w f7 — ukryty słaby punkt Hipopotama."
+    },
+    "8": {
+     "2": "Białe przyjmują piona i muszą bronić go dokładnie.",
+     "6": "Bf4 broni e5, ale blokuje pola odwrotu hetmana.",
+     "8": "Bd2 jest poprawnym zasłonięciem, ale b2 staje się luźne.",
+     "10": "Bc3 wygląda sprytnie, ponieważ osłania wieżę.",
+     "12": "Białe zachowują materiał i nie dostrzegają sieci matowej.",
+     "14": "Qxc3 odbija gońca i wpada w decydujące związanie."
+    },
+    "11": {
+     "5": "Rajd hetmana czarnych zaczyna się od Qe7; białe omijają go przez Qd5."
+    },
+    "12": {
+     "6": "Ng5 poluje na f7, ale zostawia f2 bez obrony.",
+     "8": "Nxf7 zbiera materiał i przyjmuje wyzwanie Wilkes-Barre.",
+     "10": "Po Kxf2 król trafia na otwartą pozycję.",
+     "12": "Ke1 wygląda jak powrót do domu, ale wpada w atak, który zdobywa wieżę."
+    },
+    "15": {
+     "13": "Qh4 wciąż jest niebezpieczne, ale teraz białe mają środki obrony i nie tracą wieży."
+    },
+    "16": {
+     "7": "Czarne przyjmują centralnego piona.",
+     "11": "d5 kontratakuje gońca.",
+     "13": "Czarne zdobywają gońca, ale ich figury pozostają nieskoordynowane.",
+     "15": "Be6 zasłania szacha i wygląda solidnie.",
+     "17": "Qxf6 zdobywa piona i zapomina o luźnym gońcu na c5."
+    },
+    "19": {
+     "16": "Skok skoczkiem białych jest przynętą, która ma sprowadzić twojego hetmana na wrażliwe pole f6."
+    }
+   }
+  }
+ }
+}
