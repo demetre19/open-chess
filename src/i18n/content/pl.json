@@ -156,7 +156,7 @@
         "2": "Gg3! Jeśli czarne wezmą, hxg3 otwiera linię h dla twojej wieży, a twoje piony zostają zdrowe. Branie na d6 samemu tylko sprowadza czarnego hetmana do centrum — dokładnie tam, gdzie pomaga pchnąć …e5.",
         "4": "Skoczek zajmuje e5 przed pionem. Bronią go d4 i goniec z g3, a f4 w następnym ruchu zamienia go w skałę: czarne nie mogą już zagrać …e5 bez straty materiału.",
         "5": "Budujesz tę samą piramidę i tych samych gońców przeciw niemal każdej obronie, więc grasz gry środkowe, które już rozumiesz. Cena: system nie walczy o przewagę w debiucie — grę musisz stworzyć sam, inaczej naprawdę zrobi się nudno.",
-        "7": "Hb3! Broni b2 i od razu zadaje hetmanowi pytanie. Jeśli czarne wymienią, axb3 daje twojej wieży półotwartą linię a. Hd2 broni d4, ale zostawia b2 bez obrony, a zwykły rozwój Sf3 też oddaje piona b2."
+        "7": "Qb3! Osłania b2 i od razu zadaje hetmanowi pytanie. Jeśli czarne wymienią, axb3 daje twojej wieży półotwartą linię a. Bicie na c5 rozluźnia silne centrum i zostawia b2 na pastwę losu; samo rozwinięcie przez Nf3 też oddaje pion."
       },
       "options": {
         "2": [
@@ -171,7 +171,7 @@
         ],
         "7": [
           "Hb3 — zaproponować wymianę hetmanów",
-          "Hd2 — zamiast tego bronić d4",
+          "dxc5 — rozluźnić silne centrum",
           "Sf3 — zignorować i dalej się rozwijać"
         ]
       }
@@ -1245,6 +1245,162 @@
           "Wymiana hetmanów zawsze sprzyja grającemu czarnymi"
         ]
       }
+    },
+    "london-2": {
+      "title": "Plany Londynu: zaciśnij i uderz",
+      "intro": "Ustawienie to tylko rampa startowa. Teraz poznaj prawdziwą grę środkową: unieruchom czarne przez Ne5 i f4, skieruj figury na króla i zmieniaj plan, gdy pojawią się c5, …Bf5 albo …g6.",
+      "steps": [
+        "Ne5 plus f4 to ucisk, nie tylko ładny skoczek. Żaden pion nie może go przepędzić, f4 go podpiera, a wyzwalające …e5 jest prawie niemożliwe. Czarne są duszone, zanim zacznie się atak.",
+        "Dlaczego f4 zamienia Ne5 w prawdziwy ucisk?",
+        "Trójkąt ataku: hetman na f3 lub h5, wieża na f3 i potem h3, goniec już celuje w h7. Nie potrzebujesz wszystkich figur — dwa lub trzy wejścia przeciążają obronę h7.",
+        "Czarny skoczek opuścił f6. Znajdź klasyczną ofiarę.",
+        "Gdy czarne biją na g3, hxg3 nie jest stratą — to broń. Twoja wieża już włada linią h. W razie potrzeby opóźnij roszadę: Rh5, Qh5 i goniec z d3 zbiegną się przed pomocą.",
+        "Czarne zabrały c4 i próbowały utrzymać go przez b5. Ukarcz luźne skrzydło hetmańskie.",
+        "Głęboką odpowiedzią na …Qb6 jest spokój. Qb3 osłania b2; jeśli czarne zagrają c4, cofnij się do c2 zamiast wymieniać. Ich łańcuch jest rozciągnięty, a przełamanie e4 mocno uderza w centrum.",
+        "Czarne wcześnie rozwijają gońca przez …Bf5. Dlaczego przejść na c4 i Qb3?",
+        "Przeciw …g6 nie buduj sennej piramidy. Nc3, e4, Qd2, Bh6 i długa roszada tworzą wyścig. Potem h4-h5 próbuje rozszarpać fianchetto, zanim dojdzie kontrgra na skrzydle hetmańskim."
+      ],
+      "why": {
+        "1": "Skoczek jest korkiem, a f4 drugą ręką, która go trzyma. Jeśli czarne go wymienią, pion często odbija i ucisk trwa. Tymczasem …e5, ich główne wyzwolenie, pozostaje niemożliwe.",
+        "3": "Bxh7+! wyciąga króla. Hetman szachuje z h5, a skoczek ląduje na g6, atakując hetmana i zamykając sieć. Motyw działa, bo obrońca z f6 zniknął.",
+        "5": "e4! uderza w odsłoniętego gońca i zdobywa centrum, zanim czarne się ustawią. Po odwrocie gońca a4 piłuje b5: „dodatkowy” pion c4 staje się słabością kosztującą czas.",
+        "7": "Goniec na f5 nie strzeże już skrzydła hetmańskiego. c4 otwiera hetmanowi drogę na b3, skąd bije b7 i naciska d5. Karzesz wadę posunięcia zamiast automatycznie budować piramidę."
+      },
+      "options": {
+        "1": [
+          "Atakuje hetmana i zyskuje tempo",
+          "Daje skoczkowi drugiego pionowego obrońcę i zamyka …e5",
+          "Otwiera linię f dla natychmiastowego mata"
+        ],
+        "7": [
+          "Bo tego gońca zawsze trzeba natychmiast wymienić",
+          "Bo goniec porzucił b7, więc białe kopiują pomysł …Qb6",
+          "Bo piramidy Londynu nie da się już zbudować"
+        ]
+      }
+    },
+    "london-3": {
+      "title": "Pułapki i taktyczny jad Londynu",
+      "intro": "Taktyka Londynu nie jest przypadkowym szczęściem. Pojawia się, gdy czarne zabierają b2, blokują obronę hetmana albo pozwalają zniknąć skoczkowi z f6. Poznaj sygnały i kary.",
+      "steps": [
+        "Nc3 wygląda nieostrożnie, bo b2 wisi. To naprawdę przynęta: po …Qxb2 hetman jest daleko od domu, ma mało pól, a twój skoczek skacze na skrzydło hetmańskie z zyskiem tempa.",
+        "Czarne zjadły zatruty pion b2. Rozpocznij polowanie na hetmana.",
+        "Dlaczego …Qxb2 jest tu tak niebezpieczne dla czarnych?",
+        "Czarne zignorowały skok skoczka na b5. Zbierz łup na skrzydle hetmańskim.",
+        "Wycofanie czarnego skoczka zasłania hetmanowi pole d6. Wykorzystaj przeciążenie.",
+        "Linia h jest otwarta, a obrońca z f6 zniknął. Poświęć, a potem znajdź ciche ukłucie.",
+        "Zapamiętaj sygnały, nie tylko ruchy: luźne c7, hetman daleko od domu, zablokowany obrońca, brak skoczka na f6. Gdy dwa sygnały są razem, najpierw licz — taktyka odbierze nagrodę."
+      ],
+      "why": {
+        "1": "Nd5! atakuje c7, zanim czarne się zorganizują. Rb1 dalej goni hetmana, a gdy bierze a2, widły Nc7+ wygrywają wieżę. Dwa piony kosztują czarne wieżę i zrujnowaną pozycję.",
+        "2": "Materiał liczy się tylko wtedy, gdy hetman wraca do domu. Tu każde bicie kosztuje tempo, podczas gdy Nd5, Rb1 i Nc7+ atakują z zyskiem tempa. Pułapka dotyczy rozwoju i pól, nie magii.",
+        "3": "Nc7+ daje widły na króla i wieżę. Król musi się ruszyć, potem Nxa8 wygrywa jakość. Dlatego gracz grający …c5 musi szanować londyńskiego skoczka na c3, gdy b5 jest dostępne.",
+        "4": "Nxc6! usuwa jedną lekką figurę. Jeśli pion b odbije, Bxd6 usuwa drugą, bo skoczek na d7 zasłania teraz hetmana. Jedna sekwencja zamienia posterunek e5 w zdobycz.",
+        "5": "Bxh7+ zmusza króla do rogu. Cofnięcie Bb1! jest sednem: Qh5 jest matem, więc czarny hetman zasłania na h4 — a twoja wieża z otwartej linii po prostu go zjada."
+      },
+      "options": {
+        "2": [
+          "Hetman zyskuje piona, ale traci czas, pola i punkt c7",
+          "Pion b2 jest zawsze nietknięty w każdym otwarciu",
+          "Goniec f4 może natychmiast zbić hetmana"
+        ]
+      }
+    },
+    "stonewall-1": {
+      "title": "Stonewall: zbuduj mur",
+      "intro": "Stonewall to mur na czarnych polach: d4, e3, f4, a potem c3. Łatwo się go nauczyć, ale każdy ruch ma zadanie — zwłaszcza cichy skoczek na d2.",
+      "steps": [
+        "d4 i e3 wyglądają skromnie. Potem Bd3 celuje w króla, zanim f4 zamknie mur. Tak, e3 na razie zamyka gońca c1; to cena za centrum, którego czarne nie przepędzą łatwo.",
+        "Mur jest kompletny na czarnych polach: c3, d4, e3 i f4. Te piony kontrolują e5, więc twój skoczek marzy o życiu tam. Mur jest silny, bo atakuje pola, nie dlatego, że ładnie wygląda.",
+        "Dlaczego skoczek hetmański idzie na d2 przed ukończeniem muru?",
+        "Wymarzona pozycja. Skoczki stoją na d2 i f3, goniec z d3 widzi h7, a białe zroszały. Potem przychodzi Ne5, a wieża i hetman bujają się w stronę czarnego króla.",
+        "Gdy czarne uderzają w mur przez c5, odpowiedz c3 — bez paniki i bez zbijania bez powodu. Chodzi o utrzymanie d4. Jeśli wymiana nastąpi później, odbij pionem e, kiedy możesz.",
+        "Czarne skoczyły na e4 zbyt wcześnie. Pokaż, dlaczego twój mur był strzeżony.",
+        "Jaki jest największy koszt pozycyjny Stonewalla?",
+        "Kontrgra czarnych jest logiczna: uderzyć d4 przez c5, zająć e4, wymienić dobrego gońca d3 albo zamknąć cię przez …f5. Antidotum to cierpliwość: pilnuj e4, zachowaj d4 i poprawiaj powoli przed ofiarą."
+      ],
+      "why": {
+        "2": "e4 jest dziurą w murze. Nd2 osłania ją, zanim czarne jej użyją; bez tej ochrony …Ne4 staje się trwałym przeciwwagą. Cichy ruch chroni równowagę całego systemu.",
+        "5": "Nxe4! zaczyna właściwą sekwencję. Po …dxe4, Bxe4 odzyskuje piona i białe zachowują czystego dodatkowego piona centralnego. Skoczek d2 nie był bierny — pilnował drzwi systemu.",
+        "6": "Mur stoi na czarnych polach, więc goniec jasnych pól ma mało miejsca, a e4 nie ma pionowej ochrony. Akceptujesz obie wady, bo e5, atak na króla i solidne centrum rekompensują."
+      },
+      "options": {
+        "2": [
+          "Chowa się przed czarnym gońcem",
+          "Pilnuje e4, więc czarne nie postawią tam skoczka za darmo",
+          "Przygotowuje natychmiastowy atak na skrzydle hetmańskim"
+        ],
+        "6": [
+          "Król nigdy nie może bezpiecznie zroszać",
+          "Goniec c1 jest zły, a e4 trwałą dziurą",
+          "Białe tracą pion d4 siłą"
+        ]
+      }
+    },
+    "stonewall-2": {
+      "title": "Plany Stonewall: podnieś i przełam",
+      "intro": "Gdy mur stoi, partia staje się ćwiczeniem timingu. Podnieś wieżę, osadź skoczka, wybierz właściwe bicie i poznaj moment, gdy przełamanie e4 wygrywa z wolnym atakiem.",
+      "steps": [
+        "Pierwsza stacja ataku to Ne5. Atakuje f7, c6 i g6, ale jego prawdziwą wartością jest przestrzeń: czarne figury muszą się wokół niego wykręcać. Nie bój się wymiany — odbicie często przekształca mur na twoją korzyść.",
+        "Dlaczego bicie na e5 może pomóc atakowi białych?",
+        "Podniesienie wieży to podpis Stonewalla. Ponieważ pion f wyszedł naprzód, wieża może wejść na f3 i zjechać na h3. Nagle h7 jest bite przez wieżę, gońca i wkrótce hetmana.",
+        "Czarne osłabiły króla przez …g6. Przełam centrum w idealnym momencie.",
+        "Czarne właśnie rzuciły wyzwanie d4 przez …c5. Daj muru brakującą cegłę.",
+        "Dlaczego c3 jest zwykle lepsze niż bicie na c5?",
+        "Jeśli czarne nigdy nie stawiają piona na d5, mur nie ma się o co oprzeć. Zmień bieg: c3 podpiera centrum, potem e4 i e5 zdobywają przestrzeń. System jest strukturą, nie religią.",
+        "Co powinieneś zrobić przed rozpoczęciem ofiary Stonewall?"
+      ],
+      "why": {
+        "1": "Po fxe5 pion nie jest już z tyłu na f4: to klin wbity w obóz czarnych. Jeśli skoczek musi odejść z f6, h7 traci najlepszego strażnika, a atak hetmana i gońca staje się realny.",
+        "3": "e4! jest ukrytym drugim planem. Gdy czarne tracą czas na łatanie króla, centrum jest słabo bronione. Otwarcie aktywuje ciche figury za murem, zanim czarne się zorganizują.",
+        "4": "c3! wzmacnia d4 zamiast rozładowywać napięcie. Stonewall działa tylko wtedy, gdy centralna cegła stoi; potem rozwijasz się spokojnie i wybierasz właściwe odbicie później.",
+        "5": "Twój pion d4 jest sercem muru. Wymiana bez potrzeby pozwala czarnym odbić figurą rozwijającą się i otwiera grę, gdy twoje figury atakujące wciąż są w domu.",
+        "7": "Atak Stonewall działa, gdy obrońcy znikają, zwykle skoczek f6, oraz gdy ciężkie figury naprawdę mogą dotrzeć do linii h. Bez tych faktów ofiara tylko oddaje materiał."
+      },
+      "options": {
+        "1": [
+          "Pion f odbija, przepędza obrońców z f6 i zostawia klin na e5",
+          "Białe natychmiast wygrywają wieżę po każdej wymianie",
+          "Dowodzi, że goniec Stonewall jest już aktywny"
+        ],
+        "5": [
+          "Bicie daje czarnym darmowy rozwój i usuwa kontrolę centrum białych",
+          "c3 natychmiast zdobywa piona c5",
+          "Zasady nie pozwalają tu na dxc5"
+        ],
+        "7": [
+          "Sprawdzić, czy h7 naprawdę ma mało obrońców i czy hetman lub wieża mogą dołączyć",
+          "Zawsze poświęcać na h7, gdy czarne roszują",
+          "Najpierw wymienić gońca d3, bo przeszkadza atakowi"
+        ]
+      }
+    },
+    "stonewall-3": {
+      "title": "Pułapki i polowania na króla Stonewall",
+      "intro": "Taktyki Stonewall karzą wciąż ten sam błąd: czarne usuwają obrońcę z f6, gdy goniec, skoczek, hetman lub wieża patrzą na h7. Poznaj zakończenia.",
+      "steps": [
+        "Alarmy brzmią: biały skoczek jest na g5, goniec widzi h7, czarny pion f się ruszył, a skoczek z f6 zniknął. Król wygląda na zroszowanego, ale jego mur jest pełen pęknięć.",
+        "Otwórz króla. Uruchom mechanizm greckiego daru.",
+        "Dokończ rachunek. Czarne próbują zyskać czas pionem d.",
+        "Twoja wieża już jest na h3, a czarne zabrały piona e5. Ukarcz pustą linię h.",
+        "Czarne próbowały zamknąć hetmana przez …g6 i …f6. Zburz ten mur.",
+        "Co łączy zwycięskie taktyki Stonewall?",
+        "Nie zakochuj się w ofierze. Jeśli czarne trzymają skoczka na f6, kontrolują h7 albo blokują gońca, najpierw popraw najsłabszą figurę — często gońca c1 — i czekaj na sygnał."
+      ],
+      "why": {
+        "1": "Bxh7+! usuwa ostatniego piona przed królem. Czarne nie mogą go zbić, bo skoczek g5 broni h7, więc król musi cofnąć się do rogu — dokładnie tam, gdzie chce go zakończenie.",
+        "2": "Qh5! ignoruje dywersję, bo mat jest szybszy. Bg6+ ściąga króla z powrotem, a Qh7 kończy: hetmana osłania skoczek na g5.",
+        "3": "Goniec nie musi przeżyć. Bxh7+ i Bg6+ czyszczą drogę hetmanowi, podczas gdy wieża czeka na h3. Gdy goniec zasłania na g5, Qh7 nadal jest matem, bo cała linia h należy do ciebie.",
+        "4": "Nxg6! rozrywa czarne pola wokół króla. Czarne wolą Rf7 od zbicia skoczka, ale teraz Rf3 dodaje ciężką artylerię. Atak trwa, bo wszystkie figury już tam celowały.",
+        "5": "Wzór to koordynacja plus brak obrony. Jeśli skoczek wciąż broni h7 z f6 albo …f5 może zablokować gońca, zwolnij. Jeśli ci obrońcy znikają, policz ofiarę."
+      },
+      "options": {
+        "5": [
+          "Obrońca z f6 znika, a kilka białych figur już celuje w króla",
+          "Białe zawsze wygrywają, bo zły goniec jest skrycie silny",
+          "Działają nawet wtedy, gdy czarne mogą zablokować gońca przez …f5"
+        ]
+      }
     }
   },
   "bots": {
@@ -1809,6 +1965,10 @@
     "pirc": {
       "name": "Obrona Pirca",
       "tagline": "Oddaj białym centrum — a potem je spal"
+    },
+    "stonewall": {
+      "name": "Atak Stonewall",
+      "tagline": "Zbuduj mur na czarnych polach, osadź skoczka i podnieś wieżę"
     }
   }
 }

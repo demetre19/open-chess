@@ -1,0 +1,106 @@
+{
+  "lessons": {
+    "stonewall-1": {
+      "title": "Le Stonewall : construire le mur",
+      "intro": "Le Stonewall est un mur de cases noires : d4, e3, f4 puis c3. Il est simple à apprendre, mais chaque coup a une fonction — surtout le discret cavalier en d2.",
+      "steps": [
+        "d4 et e3 semblent modestes. Puis Fd3 vise le roi avant que f4 ne verrouille le mur. Oui, e3 enferme le fou c1 pour l’instant ; c’est le prix d’un centre que les Noirs ne chassent pas facilement.",
+        "Le mur est complet sur les cases noires : c3, d4, e3 et f4. Ces pions contrôlent e5, donc ton cavalier rêve d’y vivre. Le mur est fort parce qu’il attaque des cases, pas parce qu’il est joli.",
+        "Pourquoi le cavalier de dame va-t-il en d2 avant que le mur soit terminé ?",
+        "La position rêvée. Les cavaliers sont en d2 et f3, le fou en d3 voit h7 et les Blancs ont roqué. Viennent ensuite Ce5, puis la tour et la dame se balancent vers le roi noir.",
+        "Quand les Noirs frappent le mur avec c5, réponds c3 — pas de panique ni de capture sans raison. Le but est de garder d4 debout. Si l’échange vient plus tard, reprends du pion e quand tu peux.",
+        "Les Noirs ont sauté en e4 trop tôt. Montre pourquoi ton mur était gardé.",
+        "Quel est le plus grand coût positionnel du Stonewall ?",
+        "Le contre-jeu noir est logique : frapper d4 avec c5, occuper e4, échanger ton bon fou d3 ou te fermer avec …f5. L’antidote est la patience : garde e4, conserve d4 et améliore-toi lentement avant de sacrifier."
+      ],
+      "why": {
+        "2": "e4 est le trou de ton mur. Cd2 le couvre avant que les Noirs ne l’utilisent ; sans cette garde, …Ce4 devient un contrepoids permanent. Ce coup discret protège l’équilibre de tout le système.",
+        "5": "Cxe4 ! commence la bonne séquence. Après …dxe4, Fxe4 regagne le pion et les Blancs gardent un propre pion central de plus. Le cavalier d2 n’était pas passif — il surveillait la porte du système.",
+        "6": "Le mur occupe les cases noires, donc le fou de cases claires a peu d’espace et e4 n’a pas de pion gardien. Tu acceptes ces deux défauts car e5, l’attaque royale et le centre solide compensent."
+      },
+      "options": {
+        "2": [
+          "Il se cache du fou noir",
+          "Il garde e4, donc les Noirs ne peuvent pas y poser un cavalier gratuitement",
+          "Il prépare une attaque immédiate de l’aile dame"
+        ],
+        "6": [
+          "Le roi ne pourra jamais roquer en sécurité",
+          "Le fou c1 est mauvais et e4 reste un trou durable",
+          "Les Blancs perdent le pion d4 de force"
+        ]
+      }
+    },
+    "stonewall-2": {
+      "title": "Plans Stonewall : lever et briser",
+      "intro": "Quand le mur est debout, la partie devient un exercice de timing. Monte la tour, plante le cavalier, choisis la bonne capture de pion et apprends quand la rupture e4 bat l’attaque lente.",
+      "steps": [
+        "La première station d’attaque est Ce5. Il attaque f7, c6 et g6, mais sa vraie valeur est l’espace : les pièces noires doivent se tordre autour. Ne crains pas l’échange — la reprise transforme souvent le mur en ta faveur.",
+        "Pourquoi une capture en e5 peut-elle aider l’attaque blanche ?",
+        "La montée de tour est la signature du Stonewall. Comme le pion f a avancé, la tour peut monter en f3 puis glisser en h3. Soudain h7 est attaqué par la tour, le fou et bientôt la dame.",
+        "Les Noirs ont affaibli le roi avec …g6. Brise le centre au moment parfait.",
+        "Les Noirs viennent de défier d4 avec …c5. Donne au mur la brique qui manque.",
+        "Pourquoi c3 vaut-il souvent mieux que prendre en c5 ?",
+        "Si les Noirs ne mettent jamais un pion en d5, le mur n’a rien sur quoi s’appuyer. Change de vitesse : c3 soutient le centre, puis e4 et e5 prennent de l’espace. Le système est une structure, pas une religion.",
+        "Que faut-il faire avant de lancer un sacrifice Stonewall ?"
+      ],
+      "why": {
+        "1": "Après fxe5, le pion n’est plus en arrière en f4 : c’est un coin planté dans le camp noir. Si le cavalier noir doit quitter f6, h7 perd son meilleur garde et l’attaque dame-fou devient réelle.",
+        "3": "e4 ! est le second plan caché. Quand les Noirs passent du temps à réparer leur roi, le centre est mal défendu. L’ouvrir active les pièces calmes derrière le mur avant leur réorganisation.",
+        "4": "c3 ! renforce d4 au lieu de relâcher la tension. Le Stonewall ne fonctionne que si sa brique centrale reste debout ; ensuite tu développes calmement et choisis la bonne reprise plus tard.",
+        "5": "Ton pion d4 est le cœur du mur. L’échanger sans besoin permet aux Noirs de reprendre en développant une pièce et ouvre la partie pendant que tes pièces d’attaque sont encore à la maison.",
+        "7": "L’attaque Stonewall marche quand les défenseurs disparaissent, surtout le cavalier f6, et quand tes pièces lourdes peuvent vraiment atteindre la colonne h. Sans ces faits, le sacrifice ne fait que donner du matériel."
+      },
+      "options": {
+        "1": [
+          "Le pion f reprend, chasse les défenseurs de f6 et garde un coin en e5",
+          "Les Blancs gagnent une tour immédiatement après chaque échange",
+          "Cela prouve que le fou du Stonewall est déjà actif"
+        ],
+        "5": [
+          "Prendre donne du développement gratuit aux Noirs et retire le contrôle central blanc",
+          "c3 gagne immédiatement le pion c5",
+          "Les règles ne permettent pas dxc5 ici"
+        ],
+        "7": [
+          "Vérifier que h7 manque vraiment de défenseurs et que ta dame ou ta tour peut rejoindre",
+          "Toujours sacrifier en h7 quand les Noirs roquent",
+          "Échanger d’abord le fou d3 parce qu’il gêne l’attaque"
+        ]
+      }
+    },
+    "stonewall-3": {
+      "title": "Pièges et chasses royales Stonewall",
+      "intro": "Les tactiques Stonewall punissent sans cesse la même erreur : les Noirs retirent le défenseur de f6 pendant que fou, cavalier, dame ou tour regardent h7. Apprends les finales.",
+      "steps": [
+        "Les alarmes sonnent : le cavalier blanc est en g5, le fou voit h7, le pion f noir a bougé et le cavalier de f6 a disparu. Le roi semble roqué, mais son mur est plein de fissures.",
+        "Ouvre le roi. Lance le mécanisme du sacrifice grec.",
+        "Termine le calcul. Les Noirs essaient de gagner du temps avec le pion d.",
+        "Ta tour est déjà en h3 et les Noirs ont pris le pion e5. Punis la colonne h vide.",
+        "Les Noirs ont essayé de fermer la dame avec …g6 et …f6. Démolis ce mur.",
+        "Qu’ont en commun les tactiques gagnantes du Stonewall ?",
+        "Ne tombe pas amoureux du sacrifice. Si les Noirs gardent le cavalier en f6, contrôlent h7 ou bloquent le fou, améliore d’abord la pire pièce — souvent le fou c1 — et attends le déclencheur."
+      ],
+      "why": {
+        "1": "Fxh7+ ! retire le dernier pion devant le roi. Les Noirs ne peuvent pas le prendre car le cavalier g5 garde h7 ; le roi doit donc reculer dans le coin, exactement là où la finale le veut.",
+        "2": "Dh5 ! ignore la diversion car le mate est plus rapide. Fg6+ ramène le roi et Dh7 termine : la dame est protégée par le cavalier en g5.",
+        "3": "Le fou n’a pas besoin de vivre. Fxh7+ et Fg6+ nettoient la route de la dame pendant que la tour attend en h3. Quand le fou bloque en g5, Dh7 reste mate car toute la colonne h est à toi.",
+        "4": "Cxg6 ! déchire les cases noires autour du roi. Les Noirs préfèrent Tf7 à la capture du cavalier, mais Tf3 ajoute maintenant l’artillerie lourde. L’attaque continue car toutes les pièces visaient déjà cette zone.",
+        "5": "Le motif est coordination plus absence de défense. Si le cavalier garde encore h7 depuis f6, ou si …f5 peut bloquer le fou, ralentis. Si ces défenseurs disparaissent, calcule le sacrifice."
+      },
+      "options": {
+        "5": [
+          "Le défenseur de f6 disparaît et plusieurs pièces blanches visent déjà le roi",
+          "Les Blancs gagnent toujours parce que le mauvais fou est secrètement fort",
+          "Elles marchent même si les Noirs peuvent bloquer le fou avec …f5"
+        ]
+      }
+    }
+  },
+  "systems": {
+    "stonewall": {
+      "name": "Attaque Stonewall",
+      "tagline": "Construis un mur de cases noires, plante le cavalier et monte la tour"
+    }
+  }
+}

@@ -156,7 +156,7 @@
         "2": "Ag3! Se il Nero cambia, hxg3 apre la colonna h per la tua torre e i tuoi pedoni restano sani. Cambiare tu in d6 porta solo la donna nera al centro — proprio dove aiuta a spingere …e5.",
         "4": "Il cavallo occupa e5 prima del pedone. d4 e l’alfiere in g3 lo difendono, e f4 poi lo trasforma in una roccia: il Nero non può più giocare …e5 senza perdere materiale.",
         "5": "Costruisci la stessa piramide e gli stessi alfieri contro quasi ogni difesa, quindi giochi mediogiochi che già capisci. Il prezzo: non lotta per un vantaggio d’apertura — devi creare tu il gioco, o diventa davvero noioso.",
-        "7": "Db3! Copre b2 e fa subito una domanda alla donna. Se il Nero cambia, axb3 regala alla tua torre la colonna a semiaperta. Dd2 difende d4 ma lascia b2 in presa, e sviluppare semplicemente con Cf3 regala anch’esso il pedone b2."
+        "7": "Db3! Copre b2 e pone subito una domanda alla donna. Se il Nero cambia, axb3 regala alla tua torre la colonna a semiaperta. Prendere in c5 rilascia il tuo forte centro e abbandona b2 al suo destino; sviluppare semplicemente con Cf3 perde anch’esso il pedone."
       },
       "options": {
         "2": [
@@ -171,7 +171,7 @@
         ],
         "7": [
           "Db3 — offrire il cambio di donne",
-          "Dd2 — difendere invece d4",
+          "dxc5 — rilasciare il centro forte",
           "Cf3 — ignorarlo e continuare a sviluppare"
         ]
       }
@@ -1245,6 +1245,162 @@
           "I cambi di donna favoriscono sempre il secondo giocatore"
         ]
       }
+    },
+    "london-2": {
+      "title": "Piani del London: stringi e colpisci",
+      "intro": "La struttura è solo la rampa di lancio. Ora impara il vero mediogioco: blocca il Nero con Ce5 e f4, porta i pezzi contro il re e cambia piano quando compaiono c5, …Af5 o …g6.",
+      "steps": [
+        "Ce5 più f4 è una morsa, non solo un bel cavallo. Nessun pedone può cacciarlo, f4 lo sostiene e la liberazione …e5 diventa quasi impossibile. Il Nero è strangolato prima ancora dell’attacco.",
+        "Perché f4 trasforma Ce5 in una vera morsa?",
+        "Il triangolo d’attacco: donna in f3 o h5, torre in f3 e poi in h3, alfiere già puntato su h7. Non servono tutti i pezzi: due o tre arrivi bastano per sovraccaricare la difesa di h7.",
+        "Il cavallo nero ha abbandonato f6. Trova il sacrificio classico.",
+        "Quando il Nero cattura in g3, hxg3 non è un danno — è un’arma. La tua torre possiede già la colonna h. Ritarda l’arrocco se utile: Th5, Dh5 e l’alfiere in d3 convergono prima dell’aiuto.",
+        "Il Nero ha preso c4 e ha cercato di conservarlo con b5. Punisci il lato di donna slegato.",
+        "La risposta profonda a …Db6 è la calma. Db3 copre b2; se il Nero spinge c4, scivola in c2 invece di cambiare. La sua catena è troppo estesa e la spinta e4 colpisce forte il centro.",
+        "Il Nero sviluppa presto l’alfiere con …Af5. Perché passare a c4 e Db3?",
+        "Contro …g6 non costruire una piramide addormentata. Cc3, e4, Dd2, Ah6 e arrocco lungo creano una corsa. Poi h4-h5 cerca di aprire il fianchetto prima che arrivi il controgioco."
+      ],
+      "why": {
+        "1": "Il cavallo è il tappo e f4 la seconda mano che lo sostiene. Se il Nero lo cambia, un pedone riprende spesso e la morsa resta. Intanto …e5, la sua principale liberazione, rimane impossibile.",
+        "3": "Axh7+! trascina fuori il re. La donna dà scacco da h5 e il cavallo arriva in g6, colpendo la donna nera e chiudendo la rete. Il motivo funziona perché il difensore di f6 è sparito.",
+        "5": "e4! colpisce l’alfiere esposto e prende il centro prima che il Nero si sistemi. Dopo la ritirata dell’alfiere, a4 sega b5: il pedone c4 “in più” diventa una debolezza costosa da difendere.",
+        "7": "L’alfiere in f5 non protegge più il lato di donna. c4 apre alla donna la strada verso b3, da cui colpisce b7 e pressa d5. Punisci il difetto della mossa invece di costruire la piramide in automatico."
+      },
+      "options": {
+        "1": [
+          "Attacca la donna e guadagna un tempo",
+          "Dà al cavallo un secondo pedone difensore e chiude …e5",
+          "Apre la colonna f per un matto immediato"
+        ],
+        "7": [
+          "Perché quell’alfiere deve sempre essere cambiato subito",
+          "Perché l’alfiere ha abbandonato b7, quindi il Bianco copia l’idea di …Db6",
+          "Perché la piramide del London non può più essere costruita"
+        ]
+      }
+    },
+    "london-3": {
+      "title": "Trappole e veleno tattico del London",
+      "intro": "Le tattiche del London non sono colpi di fortuna. Appaiono quando il Nero prende b2, blocca la difesa della donna o lascia sparire il cavallo da f6. Impara i segnali e le punizioni.",
+      "steps": [
+        "Cc3 sembra incauto perché b2 resta in presa. In realtà è un’esca: dopo …Dxb2 la donna è lontana da casa, con poche case, mentre il tuo cavallo salta sul lato di donna guadagnando tempi.",
+        "Il Nero ha mangiato il pedone avvelenato b2. Inizia la caccia alla donna.",
+        "Perché …Dxb2 è così pericolosa per il Nero qui?",
+        "Il Nero ha ignorato il salto del cavallo in b5. Raccogli il bottino del lato di donna.",
+        "La ritirata del cavallo nero blocca la vista della donna verso d6. Sfrutta il sovraccarico.",
+        "La colonna h è aperta e il difensore di f6 è sparito. Sacrifica, poi trova la mossa silenziosa decisiva.",
+        "Ricorda i segnali, non solo le mosse: c7 debole, donna lontana da casa, difensore bloccato, nessun cavallo in f6. Quando due segnali appaiono insieme, calcola prima — poi la tattica riscuote."
+      ],
+      "why": {
+        "1": "Cd5! attacca c7 prima che il Nero si organizzi. Tb1 continua a cacciare la donna, e quando prende a2 la forchetta Cc7+ vince la torre. I due pedoni costano una torre e una posizione rovinata.",
+        "2": "Il materiale conta solo se la donna torna a casa. Qui ogni cattura costa un tempo mentre Cd5, Tb1 e Cc7+ attaccano guadagnando tempi. La trappola riguarda sviluppo e case, non magia.",
+        "3": "Cc7+ dà forchetta a re e torre. Il re deve muoversi, poi Cxa8 vince la qualità. Perciò chi gioca …c5 deve rispettare il cavallo del London in c3 quando b5 diventa disponibile.",
+        "4": "Cxc6! elimina un pezzo minore. Se il pedone b riprende, Axd6 ne elimina un secondo perché il cavallo in d7 ora blocca la donna nera. Una sequenza trasforma l’avamposto e5 in un pezzo.",
+        "5": "Axh7+ costringe il re nell’angolo. La ritirata Ab1! è la chiave: Dh5 è matto, quindi la donna nera si interpone in h4 — e la torre della colonna aperta semplicemente la mangia."
+      },
+      "options": {
+        "2": [
+          "La donna vince un pedone ma perde tempo, case e il punto c7",
+          "Il pedone b2 è sempre intoccabile in ogni apertura",
+          "L’alfiere f4 può catturare subito la donna"
+        ]
+      }
+    },
+    "stonewall-1": {
+      "title": "Lo Stonewall: costruisci il muro",
+      "intro": "Lo Stonewall è un muro di case nere: d4, e3, f4 e poi c3. È facile da imparare, ma ogni mossa ha un compito — specialmente il tranquillo cavallo in d2.",
+      "steps": [
+        "d4 ed e3 sembrano modesti. Poi Ad3 punta al re prima che f4 chiuda il muro. Sì, e3 ingabbia per ora l’alfiere c1; è il prezzo di un centro che il Nero non può scacciare facilmente.",
+        "Il muro è completo sulle case nere: c3, d4, e3 e f4. Quei pedoni controllano e5, quindi il tuo cavallo sogna di viverci. Il muro è forte perché attacca case, non perché è bello.",
+        "Perché il cavallo di donna va in d2 prima di completare il muro?",
+        "La posizione dei sogni. I cavalli sono in d2 e f3, l’alfiere in d3 vede h7 e il Bianco ha arrocato. Poi arriva Ce5, mentre torre e donna oscillano verso il re nero.",
+        "Quando il Nero colpisce il muro con c5, rispondi c3 — niente panico e niente catture senza motivo. Lo scopo è tenere d4 in piedi. Se il cambio arriva dopo, riprendi con il pedone e quando puoi.",
+        "Il Nero è saltato in e4 troppo presto. Mostra perché il tuo muro era sorvegliato.",
+        "Qual è il maggiore costo posizionale dello Stonewall?",
+        "Il controgioco nero è logico: colpire d4 con c5, occupare e4, cambiare il tuo buon alfiere d3 o chiuderti con …f5. L’antidoto è la pazienza: guarda e4, conserva d4 e migliora lentamente prima di sacrificare."
+      ],
+      "why": {
+        "2": "e4 è il buco del tuo muro. Cd2 lo copre prima che il Nero lo usi; senza questa guardia, …Ce4 diventa un contrappeso permanente. La mossa tranquilla protegge l’equilibrio di tutto il sistema.",
+        "5": "Cxe4! inizia la sequenza corretta. Dopo …dxe4, Axe4 riconquista il pedone e il Bianco conserva un pulito pedone centrale in più. Il cavallo d2 non era passivo: sorvegliava la porta del sistema.",
+        "6": "Il muro occupa case nere, quindi l’alfiere di case chiare ha poco spazio ed e4 non ha un pedone che lo protegga. Accetti entrambi i difetti perché e5, l’attacco al re e il centro solido compensano."
+      },
+      "options": {
+        "2": [
+          "Si nasconde dall’alfiere nero",
+          "Protegge e4, così il Nero non può piantarci un cavallo gratis",
+          "Prepara un attacco immediato sul lato di donna"
+        ],
+        "6": [
+          "Il re non potrà mai arrocare in sicurezza",
+          "L’alfiere c1 è cattivo ed e4 è un buco duraturo",
+          "Il Bianco perde il pedone d4 in modo forzato"
+        ]
+      }
+    },
+    "stonewall-2": {
+      "title": "Piani Stonewall: solleva e rompi",
+      "intro": "Quando il muro è in piedi, la partita diventa un esercizio di tempismo. Solleva la torre, pianta il cavallo, scegli la cattura giusta e impara quando la rottura e4 batte l’attacco lento.",
+      "steps": [
+        "La prima stazione d’attacco è Ce5. Attacca f7, c6 e g6, ma il suo vero valore è lo spazio: i pezzi neri devono contorcersi intorno. Non temere il cambio — la ripresa spesso trasforma il muro a tuo favore.",
+        "Perché una cattura in e5 può aiutare l’attacco bianco?",
+        "Il sollevamento della torre è la firma dello Stonewall. Poiché il pedone f è avanzato, la torre può salire in f3 e scivolare in h3. All’improvviso h7 è colpito da torre, alfiere e presto donna.",
+        "Il Nero ha indebolito il re con …g6. Rompi il centro nel momento perfetto.",
+        "Il Nero ha appena sfidato d4 con …c5. Dai al muro il mattone mancante.",
+        "Perché c3 è spesso meglio che catturare in c5?",
+        "Se il Nero non mette mai un pedone in d5, il muro non ha nulla su cui appoggiarsi. Cambia marcia: c3 sostiene il centro, poi e4 ed e5 prendono spazio. Il sistema è una struttura, non una religione.",
+        "Che cosa devi fare prima di lanciare un sacrificio Stonewall?"
+      ],
+      "why": {
+        "1": "Dopo fxe5 il pedone non è più indietro in f4: è un cuneo nel campo nemico. Se il cavallo nero deve lasciare f6, h7 perde il suo miglior guardiano e l’attacco donna-alfiere diventa reale.",
+        "3": "e4! è il secondo piano nascosto. Quando il Nero passa tempo a riparare il re, il centro è mal difeso. Aprirlo attiva i pezzi tranquilli dietro il muro prima della riorganizzazione.",
+        "4": "c3! rinforza d4 invece di sciogliere la tensione. Lo Stonewall funziona solo finché il mattone centrale resta in piedi; poi puoi sviluppare con calma e scegliere la ripresa giusta più tardi.",
+        "5": "Il tuo pedone d4 è il cuore del muro. Cambiarlo senza bisogno permette al Nero di riprendere sviluppando un pezzo e apre la partita mentre i tuoi pezzi d’attacco sono ancora a casa.",
+        "7": "L’attacco Stonewall funziona quando i difensori spariscono, di solito il cavallo f6, e quando i tuoi pezzi pesanti possono davvero raggiungere la colonna h. Senza questi fatti, il sacrificio regala solo materiale."
+      },
+      "options": {
+        "1": [
+          "Il pedone f riprende, scaccia i difensori di f6 e mantiene un cuneo in e5",
+          "Il Bianco vince subito una torre dopo ogni cambio",
+          "Dimostra che l’alfiere dello Stonewall è già attivo"
+        ],
+        "5": [
+          "Catturare regala sviluppo al Nero e toglie al Bianco il controllo centrale",
+          "c3 vince subito il pedone c5",
+          "Le regole non permettono dxc5 qui"
+        ],
+        "7": [
+          "Controllare che h7 abbia davvero pochi difensori e che donna o torre possano unirsi",
+          "Sacrificare sempre in h7 quando il Nero arrocca",
+          "Cambiare prima l’alfiere d3 perché ostacola l’attacco"
+        ]
+      }
+    },
+    "stonewall-3": {
+      "title": "Trappole e cacce al re dello Stonewall",
+      "intro": "Le tattiche dello Stonewall puniscono sempre lo stesso errore: il Nero toglie il difensore di f6 mentre alfiere, cavallo, donna o torre guardano h7. Impara i finali.",
+      "steps": [
+        "Gli allarmi suonano: il cavallo bianco è in g5, l’alfiere vede h7, il pedone f nero si è mosso e il cavallo di f6 è sparito. Il re sembra arroccato, ma il suo muro è pieno di crepe.",
+        "Apri il re. Avvia il meccanismo del regalo greco.",
+        "Finisci il calcolo. Il Nero cerca di guadagnare tempo con il pedone d.",
+        "La tua torre è già in h3 e il Nero ha preso il pedone e5. Punisci la colonna h vuota.",
+        "Il Nero ha provato a chiudere fuori la donna con …g6 e …f6. Demolisci quel muro.",
+        "Che cosa hanno in comune le tattiche vincenti dello Stonewall?",
+        "Non innamorarti del sacrificio. Se il Nero mantiene il cavallo in f6, controlla h7 o blocca l’alfiere, migliora prima il pezzo peggiore — spesso l’alfiere c1 — e aspetta il segnale."
+      ],
+      "why": {
+        "1": "Axh7+! elimina l’ultimo pedone davanti al re. Il Nero non può catturarlo perché il cavallo g5 protegge h7, quindi il re deve ritirarsi nell’angolo — esattamente dove il finale lo vuole.",
+        "2": "Dh5! ignora la distrazione perché il matto è più rapido. Ag6+ trascina indietro il re e Dh7 conclude: la donna è protetta dal cavallo in g5.",
+        "3": "L’alfiere non deve sopravvivere. Axh7+ e Ag6+ liberano la strada della donna mentre la torre attende in h3. Quando l’alfiere si interpone in g5, Dh7 resta matto perché tutta la colonna h è tua.",
+        "4": "Cxg6! squarcia le case nere intorno al re. Il Nero preferisce Tf7 a catturare il cavallo, ma ora Tf3 aggiunge il peso massimo. L’attacco continua perché tutti i pezzi erano già rivolti lì.",
+        "5": "Il motivo è coordinazione più assenza di difesa. Se il cavallo protegge ancora h7 da f6, o …f5 può bloccare l’alfiere, rallenta. Se quei difensori spariscono, calcola il sacrificio."
+      },
+      "options": {
+        "5": [
+          "Il difensore di f6 sparisce e diversi pezzi bianchi mirano già al re",
+          "Il Bianco vince sempre perché l’alfiere cattivo è segretamente forte",
+          "Funzionano anche quando il Nero può bloccare l’alfiere con …f5"
+        ]
+      }
     }
   },
   "bots": {
@@ -1809,6 +1965,10 @@
     "pirc": {
       "name": "Difesa Pirc",
       "tagline": "Dai il centro al Bianco — poi incendialo"
+    },
+    "stonewall": {
+      "name": "Attacco Stonewall",
+      "tagline": "Costruisci un muro di case nere, pianta il cavallo e solleva la torre"
     }
   }
 }

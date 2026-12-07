@@ -1,5 +1,6 @@
 import type { L10n, Lesson } from '../lessonData'
-import { LONDON } from './london'
+import { LONDON, LONDON_INFO } from './london'
+import { STONEWALL, STONEWALL_INFO } from './stonewall'
 import { ITALIAN, ITALIAN_INFO } from './italian'
 import { VIENNA, VIENNA_INFO } from './vienna'
 import { PIRC, PIRC_INFO } from './pirc'
@@ -25,13 +26,8 @@ export interface SystemInfo {
 }
 
 export const SYSTEMS: SystemInfo[] = [
-  {
-    id: 'london',
-    side: 'w',
-    family: 'white-d4',
-    name: { en: 'London System', es: 'Sistema Londres' },
-    tagline: { en: 'One rock-solid setup against everything — and the fight for e5', es: 'Una estructura sólida contra todo, y la lucha por e5' },
-  },
+  LONDON_INFO,
+  STONEWALL_INFO,
   ITALIAN_INFO,
   VIENNA_INFO,
   PIRC_INFO,
@@ -41,4 +37,4 @@ export const SYSTEMS: SystemInfo[] = [
   ANTI_LONDON_INFO,
 ]
 
-export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...ITALIAN, ...VIENNA, ...PIRC, ...KINGS_INDIAN, ...NIMZO, ...DUTCH, ...ANTI_LONDON]
+export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...STONEWALL, ...ITALIAN, ...VIENNA, ...PIRC, ...KINGS_INDIAN, ...NIMZO, ...DUTCH, ...ANTI_LONDON]

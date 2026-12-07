@@ -1,4 +1,5 @@
 import type { Lesson } from '../lessonData'
+import type { SystemInfo } from './index'
 import { after, arrows, l, marks, uci } from './build'
 
 // Sources studied: GothamChess "Learn the London System" + "How to WIN with the London System",
@@ -9,6 +10,18 @@ const SETUP = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6')
 const PYRAMID = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2')
 const E5_FIGHT = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7')
 const QB6 = after('d4 d5 Bf4 c5 e3 Nc6 c3 Qb6')
+const L2_BIND = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 Bd7 f4')
+const L2_ATTACK = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 cxd4 exd4 Ne8 f4 f6')
+const L2_HFILE = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 Bxg3 hxg3 O-O Bd3 c5 c3 Nc6 Nbd2')
+const L2_QB6_DEEP = after('d4 d5 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2')
+const L2_BF5 = after('d4 d5 Bf4 Bf5 c4 e6 Qb3 b6 Nc3 Nf6')
+const L2_BF5_TRAP = after('d4 d5 Bf4 Bf5 c4 dxc4 Nc3 b5')
+const L2_G6 = after('d4 Nf6 Bf4 g6 Nc3 Bg7 e4 d6 Qd2 O-O O-O-O c5 Bh6')
+const L3_BAIT = after('d4 d5 Bf4 c5 e3 Nc6 Nc3 Qb6 Nf3')
+const L3_POISON = after('d4 d5 Bf4 c5 e3 Nc6 Nc3 Qb6 Nf3 Qxb2')
+const L3_FORK = after('d4 d5 Bf4 c5 e3 Nc6 Nc3 Nf6 Nb5 e6')
+const L3_OVERLOAD = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Re8 Ne5 Nd7')
+const L3_HFILE = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 Bxg3 hxg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 Nxe5 dxe5 Nd7')
 
 export const LONDON: Lesson[] = [
   {
@@ -114,16 +127,243 @@ export const LONDON: Lesson[] = [
         text: l('Black attacks b2. What is the clean answer?', 'Las negras atacan b2. ¿Cuál es la respuesta limpia?'),
         options: [
           l('Qb3 — offer the queen trade', 'Db3 — ofrecer el cambio de damas'),
-          l('Qd2 — guard d4 instead', 'Dd2 — defender d4 en su lugar'),
+          l('dxc5 — release the strong centre', 'dxc5 — soltar el centro fuerte'),
           l('Nf3 — ignore it and keep developing', 'Cf3 — ignorarlo y seguir desarrollando'),
         ],
         answer: 0,
         why: l(
-          'Qb3! It covers b2 and asks the queen a question at once. If Black trades, axb3 hands your rook the half-open a-file. Qd2 guards d4 but leaves b2 hanging, and simply developing with Nf3 drops the b2 pawn too.',
-          '¡Db3! Cubre b2 y le hace una pregunta a la dama de inmediato. Si las negras cambian, axb3 regala a tu torre la columna a semiabierta. Dd2 defiende d4 pero deja b2 colgando, y desarrollar sin más con Cf3 también regala el peón de b2.',
+          'Qb3! It covers b2 and asks the queen a question at once. If Black trades, axb3 hands your rook the half-open a-file. Taking on c5 releases your strong centre and still leaves b2 to its fate; simply developing with Nf3 drops the pawn too.',
+          '¡Db3! Cubre b2 y le hace una pregunta a la dama de inmediato. Si las negras cambian, axb3 regala a tu torre la columna a semiabierta. Tomar en c5 suelta tu centro fuerte y además abandona b2 a su suerte; desarrollar sin más con Cf3 también regala el peón.',
         ),
         arrows: arrows('key', 'd1b3'),
       },
     ],
   },
+  {
+    id: 'london-2',
+    category: 'systems',
+    system: 'london',
+    level: 2,
+    side: 'w',
+    title: l('London plans: squeeze then strike', 'Planes del London: ahoga y golpea'),
+    intro: l(
+      'The setup is only the launch pad. Now learn the real middlegame: freeze Black with Ne5 and f4, swing pieces at the king, and change plans when Black shows c5, …Bf5 or …g6.',
+      'La estructura solo es la plataforma. Ahora aprende el medio juego real: congela a las negras con Ce5 y f4, lleva piezas contra el rey y cambia de plan cuando aparezcan c5, …Af5 o …g6.',
+    ),
+    steps: [
+      {
+        kind: 'concept',
+        fen: L2_BIND,
+        text: l(
+          'Ne5 plus f4 is a bind, not just a pretty knight. The knight cannot be chased by a pawn, f4 feeds it, and Black’s freeing …e5 break is almost impossible. Black is squeezed before the attack even starts.',
+          'Ce5 más f4 es una camisa de fuerza, no solo un caballo bonito. Ningún peón puede expulsarlo, f4 lo alimenta y la liberadora …e5 negra es casi imposible. Las negras están ahogadas antes incluso del ataque.',
+        ),
+        marks: marks('key', 'e5'),
+        arrows: arrows('key', 'f4e5 d4e5'),
+      },
+      {
+        kind: 'quiz',
+        fen: L2_BIND,
+        text: l('Why is f4 the move that turns Ne5 into a real bind?', '¿Por qué f4 convierte Ce5 en una camisa de fuerza real?'),
+        options: [
+          l('It attacks the queen and wins a tempo', 'Ataca a la dama y gana un tiempo'),
+          l('It gives the knight a second pawn defender and keeps …e5 shut', 'Da al caballo un segundo peón defensor y mantiene …e5 cerrado'),
+          l('It opens the f-file for an immediate mate', 'Abre la columna f para un mate inmediato'),
+        ],
+        answer: 1,
+        why: l(
+          'The knight is the cork and f4 is the second hand holding it. If Black trades the knight away, a pawn often recaptures and the bind remains. Meanwhile …e5, Black’s main freeing break, stays impossible.',
+          'El caballo es el corcho y f4 la segunda mano que lo sostiene. Si las negras lo cambian, un peón suele recapturar y la presión continúa. Mientras tanto, …e5, su ruptura liberadora, sigue imposible.',
+        ),
+        marks: marks('key', 'e5'),
+      },
+      {
+        kind: 'concept',
+        fen: L2_BIND,
+        text: l(
+          'The attacking triangle: queen to f3 or h5, rook up to f3 and across to h3, bishop already staring at h7. You do not need every piece — two or three arrivals can overload the thin h7 defence.',
+          'El triángulo de ataque: dama a f3 u h5, torre sube a f3 y cruza a h3, alfil ya apuntando a h7. No necesitas todas las piezas: dos o tres llegadas bastan para sobrecargar la frágil defensa de h7.',
+        ),
+        arrows: [...arrows('route', 'd1f3 f1f3 f3h3'), ...arrows('threat', 'd3h7')],
+        marks: marks('key', 'h7'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L2_ATTACK,
+        text: l('Black’s knight has deserted f6. Find the classical sacrifice.', 'El caballo negro abandonó f6. Encuentra el sacrificio clásico.'),
+        moves: uci(L2_ATTACK, 'Bxh7+ Kxh7 Qh5+ Kg8 Ng6'),
+        why: l(
+          'Bxh7+! drags the king out. The queen checks from h5 and the knight lands on g6, hitting Black’s queen and sealing the net. The pattern works because the defender on f6 disappeared.',
+          '¡Axh7+! saca al rey. La dama da jaque desde h5 y el caballo aterriza en g6, atacando a la dama negra y cerrando la red. El patrón funciona porque el defensor de f6 desapareció.',
+        ),
+        arrows: arrows('threat', 'd3h7 d1h5 e5g6'),
+        marks: marks('key', 'h7'),
+      },
+      {
+        kind: 'concept',
+        fen: L2_HFILE,
+        text: l(
+          'When Black takes on g3, hxg3 is not damage — it is a weapon. Your rook already owns the h-file. Delay castling when useful: Rh5, Qh5 and a bishop on d3 can converge before Black’s king gets help.',
+          'Cuando las negras toman en g3, hxg3 no es un daño: es un arma. Tu torre ya domina la columna h. Retrasa el enroque si sirve: Th5, Dh5 y un alfil en d3 pueden converger antes de que llegue ayuda al rey.',
+        ),
+        arrows: [...arrows('route', 'h1h5 d1h5'), ...arrows('threat', 'd3h7')],
+        marks: marks('key', 'h7'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L2_BF5_TRAP,
+        text: l('Black grabbed c4 and tried to keep it with b5. Punish the loose queenside.', 'Las negras tomaron c4 y trataron de conservarlo con b5. Castiga el flanco de dama suelto.'),
+        moves: uci(L2_BF5_TRAP, 'e4 Bd7 a4'),
+        why: l(
+          'e4! hits the exposed bishop and grabs the centre before Black settles. After the bishop retreats, a4 saws at b5: the “extra” c4 pawn becomes a weakness Black must spend moves defending.',
+          '¡e4! golpea al alfil expuesto y conquista el centro antes de que las negras se acomoden. Cuando el alfil retrocede, a4 sierra b5: el peón “extra” de c4 se vuelve una debilidad que cuesta tiempos defender.',
+        ),
+        arrows: [...arrows('key', 'e2e4 a2a4'), ...arrows('threat', 'e4f5 a4b5')],
+        marks: marks('weak', 'b5 c4'),
+      },
+      {
+        kind: 'concept',
+        fen: L2_QB6_DEEP,
+        text: l(
+          'The deep answer to …Qb6 is calm. Qb3 covers b2; if Black pushes c4, slide to c2 instead of trading. Black’s pawn chain is overextended, and the e4 break now hits the centre with power.',
+          'La respuesta profunda a …Db6 es la calma. Db3 cubre b2; si las negras empujan c4, retira a c2 en vez de cambiar. Su cadena está extendida y ahora la ruptura e4 golpea el centro con fuerza.',
+        ),
+        marks: marks('weak', 'c4 d5'),
+        arrows: arrows('plan', 'e3e4'),
+      },
+      {
+        kind: 'quiz',
+        fen: L2_BF5,
+        text: l('Black develops the bishop early with …Bf5. Why switch to c4 and Qb3?', 'Las negras desarrollan pronto el alfil con …Af5. ¿Por qué cambiar a c4 y Db3?'),
+        options: [
+          l('Because the bishop must always be exchanged at once', 'Porque ese alfil debe cambiarse siempre de inmediato'),
+          l('Because the bishop abandoned b7, so White mirrors Black’s own …Qb6 idea', 'Porque el alfil abandonó b7, así que las blancas copian la idea de …Db6'),
+          l('Because the London pyramid cannot be built any more', 'Porque ya no se puede construir la pirámide del London'),
+        ],
+        answer: 1,
+        why: l(
+          'The bishop on f5 no longer guards the queenside. c4 opens the queen’s road to b3, where it hits b7 and pressures d5. You punish the move’s drawback instead of autopiloting the pyramid.',
+          'El alfil en f5 ya no protege el flanco de dama. c4 abre el camino de la dama a b3, desde donde golpea b7 y presiona d5. Castigas el defecto de la jugada en vez de seguir con la pirámide en piloto automático.',
+        ),
+        arrows: arrows('key', 'c2c4 d1b3'),
+        marks: marks('weak', 'b7'),
+      },
+      {
+        kind: 'concept',
+        fen: L2_G6,
+        text: l(
+          'Against …g6, do not build a sleepy pyramid. Nc3, e4, Qd2, Bh6 and long castling turn it into a race. Then h4-h5 tries to rip the fianchetto open before Black’s queenside play lands.',
+          'Contra …g6 no construyas una pirámide dormida. Cc3, e4, Dd2, Ah6 y enroque largo lo convierten en una carrera. Luego h4-h5 intenta romper el fianchetto antes de que llegue el contrajuego de dama.',
+        ),
+        arrows: [...arrows('route', 'c1h6'), ...arrows('plan', 'h2h4 h4h5')],
+        marks: marks('key', 'h6 g7'),
+      },
+    ],
+  },
+  {
+    id: 'london-3',
+    category: 'systems',
+    system: 'london',
+    level: 3,
+    side: 'w',
+    title: l('London traps and tactical venom', 'Trampas y veneno táctico del London'),
+    intro: l(
+      'London tactics are not random cheap shots. They appear when Black grabs b2, blocks the queen’s defence, or lets the f6 knight vanish. Learn the triggers and the punishments.',
+      'Las tácticas del London no son golpes de suerte. Aparecen cuando las negras toman b2, bloquean la defensa de su dama o dejan desaparecer al caballo de f6. Aprende los detonantes y los castigos.',
+    ),
+    steps: [
+      {
+        kind: 'concept',
+        fen: L3_BAIT,
+        text: l(
+          'Nc3 looks careless because b2 is hanging. It is actually bait: after …Qxb2 the queen stands far from home, short of squares, while your knight can jump into the queenside with tempo.',
+          'Cc3 parece descuidado porque b2 queda en prise. En realidad es un cebo: tras …Dxb2 la dama queda lejos de casa, con pocas casillas, mientras tu caballo puede saltar al flanco de dama ganando tiempo.',
+        ),
+        arrows: [...arrows('threat', 'b6b2'), ...arrows('route', 'c3d5 c3b5')],
+        marks: marks('weak', 'b2'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L3_POISON,
+        text: l('Black ate the poisoned b2 pawn. Start the queen hunt.', 'Las negras comieron el peón envenenado de b2. Comienza la caza de la dama.'),
+        moves: uci(L3_POISON, 'Nd5 Bf5 Rb1 Qxa2 Nc7+ Kd8 Nxa8'),
+        why: l(
+          'Nd5! attacks c7 before Black can organise. Rb1 keeps chasing the queen, and when it grabs a2 the knight fork on c7 wins the rook. The two pawns cost Black a rook and a wrecked position.',
+          '¡Cd5! ataca c7 antes de que las negras se organicen. Tb1 sigue persiguiendo a la dama, y cuando toma a2 la horquilla de caballo en c7 gana la torre. Los dos peones le cuestan una torre y una posición destrozada.',
+        ),
+        arrows: arrows('key', 'c3d5 a1b1 d5c7'),
+        marks: marks('key', 'c7 a8'),
+      },
+      {
+        kind: 'quiz',
+        fen: L3_POISON,
+        text: l('Why is …Qxb2 so dangerous for Black here?', '¿Por qué …Dxb2 es tan peligrosa para las negras aquí?'),
+        options: [
+          l('The queen wins a pawn but loses time, squares, and the c7 point', 'La dama gana un peón pero pierde tiempo, casillas y el punto c7'),
+          l('The b2 pawn is always untouchable in every opening', 'El peón b2 siempre es intocable en toda apertura'),
+          l('White’s bishop on f4 can capture the queen immediately', 'El alfil de f4 puede capturar la dama de inmediato'),
+        ],
+        answer: 0,
+        why: l(
+          'Material matters only if the queen comes home. Here every capture costs another tempo while Nd5, Rb1 and Nc7+ attack with gain of time. The trap is about development and squares, not magic.',
+          'El material importa solo si la dama vuelve a casa. Aquí cada captura cuesta otro tiempo mientras Cd5, Tb1 y Cc7+ atacan ganando tiempos. La trampa trata de desarrollo y casillas, no de magia.',
+        ),
+        marks: marks('weak', 'c7 b2'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L3_FORK,
+        text: l('Black ignored the knight’s jump to b5. Collect the queenside loot.', 'Las negras ignoraron el salto del caballo a b5. Recoge el botín del flanco de dama.'),
+        moves: uci(L3_FORK, 'Nc7+ Kd7 Nxa8'),
+        why: l(
+          'Nc7+ forks king and rook. Black must move the king, then Nxa8 wins the exchange. This is why …c5 players must respect a London knight on c3 when b5 becomes available.',
+          'Cc7+ da horquilla a rey y torre. Las negras deben mover el rey y luego Cxa8 gana la calidad. Por eso quien juega …c5 debe respetar al caballo londinense en c3 cuando b5 queda disponible.',
+        ),
+        arrows: arrows('key', 'b5c7 c7a8'),
+        marks: marks('key', 'c7 a8'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L3_OVERLOAD,
+        text: l('Black’s knight retreat blocks the queen’s view of d6. Exploit the overload.', 'La retirada del caballo negro bloquea la vista de la dama hacia d6. Aprovecha la sobrecarga.'),
+        moves: uci(L3_OVERLOAD, 'Nxc6 bxc6 Bxd6'),
+        why: l(
+          'Nxc6! removes one minor piece. If the b-pawn recaptures, Bxd6 removes a second because the knight on d7 now blocks Black’s queen. One tactical sequence turns the e5 outpost into a piece.',
+          '¡Cxc6! elimina una pieza menor. Si el peón b recaptura, Axd6 elimina una segunda porque el caballo de d7 ahora bloquea a la dama negra. Una secuencia táctica convierte el puesto de e5 en pieza.',
+        ),
+        arrows: arrows('key', 'e5c6 g3d6'),
+        marks: marks('weak', 'd6 c6'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L3_HFILE,
+        text: l('The h-file is open and the f6 defender is gone. Sacrifice, then find the quiet sting.', 'La columna h está abierta y el defensor de f6 se fue. Sacrifica y halla el aguijón silencioso.'),
+        moves: uci(L3_HFILE, 'Bxh7+ Kh8 Bb1 Qh4 Rxh4'),
+        why: l(
+          'Bxh7+ forces the king into the corner. The retreat Bb1! is the point: Qh5 is mate, so Black’s queen blocks on h4 — and your open-file rook simply eats it.',
+          'Axh7+ obliga al rey a la esquina. La retirada ¡Ab1! es la clave: Dh5 es mate, así que la dama negra se interpone en h4, y tu torre de la columna abierta simplemente la devora.',
+        ),
+        arrows: arrows('key', 'd3h7 h7b1 h1h4'),
+        marks: marks('key', 'h7 h4'),
+      },
+      {
+        kind: 'concept',
+        fen: L3_OVERLOAD,
+        text: l(
+          'Remember the triggers, not just the moves: loose c7, a queen far from home, a blocked defender, and no knight on f6. When two triggers appear together, calculate first — then let the tactics collect the reward.',
+          'Recuerda los detonantes, no solo las jugadas: c7 suelto, dama lejos de casa, defensor bloqueado y ningún caballo en f6. Cuando aparecen dos a la vez, calcula primero; luego la táctica recoge la recompensa.',
+        ),
+        marks: marks('key', 'c7 f6 h7'),
+        arrows: arrows('threat', 'e5c6 d3h7'),
+      },
+    ],
+  },
 ]
+
+export const LONDON_INFO: SystemInfo = {
+  id: 'london',
+  side: 'w',
+  family: 'white-d4',
+  name: { en: 'London System', es: 'Sistema Londres' },
+  tagline: { en: 'One rock-solid setup against everything — and the fight for e5', es: 'Una estructura sólida contra todo, y la lucha por e5' },
+}
