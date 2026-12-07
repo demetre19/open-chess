@@ -6123,6 +6123,1618 @@
           "12": "Les blancs roquent vers une partie lente de manœuvres — rien de forcé ; ton …O-O roque aussi, puis …Cbd7 et une rupture centrale."
         }
       }
+    },
+    "beat-catalan-setup": {
+      "title": "Rencontrez le Catalan du premier coup",
+      "intro": "Le Catalan est un système fianchetto : les Blancs abandonnent c4 pour ouvrir la longue diagonale. Votre réponse : prenez le pion, rendez-le selon vos conditions et échangez le fou g2 avec ...Bc6.",
+      "steps": [
+        "La position catalane modèle : vous avez accepté c4, développé en toute sécurité, et votre fou en c6 combat le fou g2 des Blancs. Le blanc a de l'espace ; vous avez la structure la plus saine et la pause ...c5.",
+        "Jouez la ligne principale de l’Open Catalan. Suivez les raisons : acceptez c4, roquez, puis combattez la longue diagonale.",
+        "L'Open Catalan de mémoire.",
+        "Pourquoi les Noirs jouent-ils ...a6 avant ...b5 ?",
+        "Les blancs jouent Cf3 en premier. La même recette fonctionne : ...d5, ...Be7, château, puis ...dxc4.",
+        "Le Nf3-premier catalan de mémoire.",
+        "Les blancs jouent a4 pour arrêter ...b5. De mémoire : frappez plutôt le centre avec ...c5.",
+        "Les blancs passent en e5. De mémoire : ...Cc6, et le fichier b est votre compensation.",
+        "Quatre façons, une règle : accepter c4, développer et combattre la longue diagonale. Si les Blancs arrêtent ...b5, frappez le centre avec ...c5. Si les Blancs passent en e5, échangez et utilisez le fichier b."
+      ],
+      "why": {
+        "3": "...a6 soutient ...b5 et donne au pion c4 une case vers laquelle se retirer si l'a4 des Blancs le mine. Sans ...a6, ...b5 peut être rencontré par a4 et la chaîne de pions s'effondre."
+      },
+      "options": {
+        "3": [
+          "Il prépare ...b5 et donne au pion c4 une case de retraite",
+          "Il attaque la reine des Blancs",
+          "Cela empêche les blancs de roquer"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Développer et maintenir la flexibilité du centre. Contre les Catalans, vous devez décider tôt : prendre c4 ou rester solide.",
+          "3": "Ouvrez le fou f8 et préparez ...d5. La longue diagonale catalane est le véritable champ de bataille.",
+          "5": "Réclamez le centre. La configuration g3 et Bg2 des Blancs est destinée à cette chaîne de pions, alors rendez-la concrète.",
+          "7": "Acceptez le pion. Les blancs le récupéreront, mais la reconquête coûte du temps et ouvre vos plans ...b5 et ...c5.",
+          "9": "Solide et flexible. ...Fb4+ est plus net, mais ...Be7 maintient le roi en sécurité et soutient ...c5.",
+          "11": "King coffre-fort avant l'ouverture du centre. La dame blanche se dirige vers c2, alors ne tardez pas.",
+          "13": "Préparez ...b5 et donnez une retraite au pion c4. Il s’agit du plan standard de l’Open Catalan.",
+          "15": "Le fou se dirige vers c6 pour combattre le fou g2. Ne le laissez pas passif sur c8.",
+          "17": "Échangez le fou à longue diagonale. La pièce d'attaque principale des Blancs disparaît et votre ...c5 break gagne en force."
+        },
+        "2": {
+          "1": "Développer et maintenir la flexibilité du centre. Contre les Catalans, vous devez décider tôt : prendre c4 ou rester solide.",
+          "3": "Ouvrez le fou f8 et préparez ...d5. La longue diagonale catalane est le véritable champ de bataille.",
+          "5": "Réclamez le centre. La configuration g3 et Bg2 des Blancs est destinée à cette chaîne de pions, alors rendez-la concrète.",
+          "7": "Acceptez le pion. Les blancs le récupéreront, mais la reconquête coûte du temps et ouvre vos plans ...b5 et ...c5.",
+          "9": "Solide et flexible. ...Fb4+ est plus net, mais ...Be7 maintient le roi en sécurité et soutient ...c5.",
+          "11": "King coffre-fort avant l'ouverture du centre. La dame blanche se dirige vers c2, alors ne tardez pas.",
+          "13": "Préparez ...b5 et donnez une retraite au pion c4. Il s’agit du plan standard de l’Open Catalan.",
+          "15": "Le fou se dirige vers c6 pour combattre le fou g2. Ne le laissez pas passif sur c8.",
+          "17": "Échangez le fou à longue diagonale. La pièce d'attaque principale des Blancs disparaît et votre ...c5 break gagne en force."
+        },
+        "4": {
+          "1": "Développer et maintenir la flexibilité du centre.",
+          "3": "Réclamez le centre. Les blancs n'ont pas encore fianchetto, donc ...d5 est en sécurité.",
+          "5": "Ouvrez le fou f8 et préparez ...c5.",
+          "7": "Le fou soutient ...c5 et protège le roi.",
+          "9": "Château avant l'ouverture du centre.",
+          "11": "Acceptez le pion maintenant : le fou blanc est déjà engagé en g2, donc la reprise coûte un tempo.",
+          "13": "Préparez ...b5 et donnez une retraite au pion.",
+          "15": "Le fou se dirige vers c6.",
+          "17": "Échangez le fou à longue diagonale."
+        },
+        "5": {
+          "1": "Développer et maintenir la flexibilité du centre.",
+          "3": "Réclamez le centre. Les blancs n'ont pas encore fianchetto, donc ...d5 est en sécurité.",
+          "5": "Ouvrez le fou f8 et préparez ...c5.",
+          "7": "Le fou soutient ...c5 et protège le roi.",
+          "9": "Château avant l'ouverture du centre.",
+          "11": "Acceptez le pion maintenant : le fou blanc est déjà engagé en g2, donc la reprise coûte un tempo.",
+          "13": "Préparez ...b5 et donnez une retraite au pion.",
+          "15": "Le fou se dirige vers c6.",
+          "17": "Échangez le fou à longue diagonale."
+        },
+        "6": {
+          "1": "Développer et maintenir la flexibilité du centre.",
+          "3": "Ouvrez le fou f8 et préparez ...d5.",
+          "5": "Réclamez le centre.",
+          "7": "Acceptez le pion.",
+          "9": "L'évêque soutient ...c5.",
+          "11": "Château avant l'ouverture du centre.",
+          "13": "Les blancs s'arrêtent ...b5, alors frappez plutôt le centre : ...c5 !",
+          "15": "Recapturez en c5. Votre fou est actif et le pion d4 des Blancs est fixe."
+        },
+        "7": {
+          "1": "Développer et maintenir la flexibilité du centre.",
+          "3": "Ouvrez le fou f8 et préparez ...d5.",
+          "5": "Réclamez le centre.",
+          "7": "Acceptez le pion.",
+          "9": "L'évêque soutient ...c5.",
+          "11": "Château avant l'ouverture du centre.",
+          "13": "Les blancs passent en e5. Défiez-le immédiatement avec ...Cc6.",
+          "15": "Reprise vers le centre. Le fichier B ouvert est votre compensation.",
+          "17": "La tour entre en b8. Le pion supplémentaire des Blancs coûte du tempi et vos pièces sont actives."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "L'offre de pion catalane.",
+          "4": "Le blanc se développe avant le fianchetto.",
+          "6": "Fianchettos blancs — l'évêque contrôlera la longue diagonale.",
+          "8": "Le blanc complète la longue diagonale.",
+          "10": "Châteaux blancs.",
+          "12": "Les blancs préparent a4 et Qxc4 — le pion revient.",
+          "14": "Les blancs arrêtent ...b5 et fixent l'aile dame.",
+          "16": "Les blancs récupèrent le pion et regardent votre côté roi."
+        },
+        "2": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "L'offre de pion catalane.",
+          "4": "Le blanc se développe avant le fianchetto.",
+          "6": "Fianchettos blancs — l'évêque contrôlera la longue diagonale.",
+          "8": "Le blanc complète la longue diagonale.",
+          "10": "Châteaux blancs.",
+          "12": "Les blancs préparent a4 et Qxc4 — le pion revient.",
+          "14": "Les blancs arrêtent ...b5 et fixent l'aile dame.",
+          "16": "Les blancs récupèrent le pion et regardent votre côté roi."
+        },
+        "4": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "Les blancs se développent avant c4.",
+          "4": "Fianchettos blancs.",
+          "6": "Le blanc complète la longue diagonale.",
+          "8": "Châteaux blancs.",
+          "10": "Les blancs offrent le pion Queen's Gambit.",
+          "12": "Les blancs se préparent à regagner c4.",
+          "14": "Les blancs s'arrêtent ...b5.",
+          "16": "Les blancs récupèrent le pion."
+        },
+        "5": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "Les blancs se développent avant c4.",
+          "4": "Fianchettos blancs.",
+          "6": "Le blanc complète la longue diagonale.",
+          "8": "Châteaux blancs.",
+          "10": "Les blancs offrent le pion Queen's Gambit.",
+          "12": "Les blancs se préparent à regagner c4.",
+          "14": "Les blancs s'arrêtent ...b5.",
+          "16": "Les blancs récupèrent le pion."
+        },
+        "6": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "L'offre de pion catalane.",
+          "4": "Le blanc se développe.",
+          "6": "Fianchettos blancs.",
+          "8": "Le blanc complète la longue diagonale.",
+          "10": "Châteaux blancs.",
+          "12": "Les blancs s'arrêtent ...b5 avec a4.",
+          "14": "Les blancs prennent c5."
+        },
+        "7": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "L'offre de pion catalane.",
+          "4": "Le blanc se développe.",
+          "6": "Fianchettos blancs.",
+          "8": "Le blanc complète la longue diagonale.",
+          "10": "Châteaux blancs.",
+          "12": "Les blancs sautent en e5, lorgnant c6 et d7.",
+          "14": "Les blancs échangent sur c6.",
+          "16": "Les blancs reprennent sur c6, saisissant un pion."
+        }
+      }
+    },
+    "beat-catalan-1": {
+      "title": "La longue diagonale et la cassure c5",
+      "intro": "La force du Catalan est le fou g2. Vos plans : échangez-le avec ...Bc6, frappez d4 avec ...c5 et utilisez les trous du pion a4 du côté dame.",
+      "steps": [
+        "Le fou g2 des Blancs est l'âme du système. ...Bc6 propose l'échange ; si les Blancs refusent, le fou est passif et votre ...c5 break gagne en force. Si les Blancs acceptent, la longue diagonale vous appartient.",
+        "Pourquoi ...Bc6 est-il le coup clé ?",
+        "Le chevalier blanc est actif et le fou est en c6. Échangez le fou à longue diagonale, puis frappez le centre.",
+        "Le a4 des Blancs s'arrête ... b5 mais laisse des trous sur b4 et b3. Votre réponse n'est pas de défendre l'aile reine - c'est ...c5, frapper d4 et ouvrir la position pour vos pièces actives.",
+        "Pourquoi ...c5 est-il la bonne réponse à a4 ?",
+        "Raids blancs avec Qa4+. De mémoire : bloquez, échangez le fou g2 et développez-vous sereinement.",
+        "Votre milieu de jeu catalan : le fou a échangé sur c6, ... c5 frappant d4, les tours sur c8 et d8. L'espace des Blancs est réel, mais la longue diagonale et le pion d4 sont à vous d'attaquer."
+      ],
+      "why": {
+        "1": "L'attaque catalane parcourt la longue diagonale. Échanger cet évêque supprime l'arme principale des Blancs et rend ... c5 plus sûr. Un fou passif sur c8 vous laisserait en défense pour toujours.",
+        "2": "Bxg2 ! supprime l'évêque catalan. Après Rxg2, ...c5 frappe d4 et libère votre partie. L'espace blanc ne signifie rien si la longue diagonale a disparu et que le centre est sous le feu.",
+        "4": "Les blancs ont dépensé un coup sur a4 pour arrêter ...b5. Ce tempo est votre chance : ... c5 frappe d4, ouvre la colonne c et donne à votre fou sur c5 une belle diagonale. Ne jouez pas dans le plan de l'aile-dame des Blancs."
+      },
+      "options": {
+        "1": [
+          "Il échange la pièce d'attaque la plus puissante des Blancs, le fou g2",
+          "Il gagne le pion d4",
+          "Il prépare ...e5"
+        ],
+        "4": [
+          "Il frappe d4 et utilise la position ouverte pour vos pièces actives",
+          "Il gagne le pion a4",
+          "Ça prépare ...b5 quand même"
+        ]
+      },
+      "notes": {
+        "5": {
+          "1": "Développer et maintenir la flexibilité du centre.",
+          "3": "Ouvrez le fou f8 et préparez ...d5.",
+          "5": "Réclamez le centre.",
+          "7": "Acceptez le pion.",
+          "9": "Bloquez le chèque et préparez ...Bc6. L'évêque n'a pas peur de la reine.",
+          "11": "Proposez l'échange : le fou g2 est la véritable cible.",
+          "13": "Le fou est en sécurité sur d5 et regarde g2.",
+          "15": "Développer et faire pression d4.",
+          "17": "Le fou soutient ...c5 et ...b5."
+        }
+      },
+      "theirNotes": {
+        "5": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "L'offre de pion catalane.",
+          "4": "Fianchettos blancs.",
+          "6": "Le blanc complète la longue diagonale.",
+          "8": "Les blancs vérifient, en espérant retrouver c4 avec du tempo.",
+          "10": "Les blancs reprennent sur c4.",
+          "12": "Le blanc se développe.",
+          "14": "Les blancs font reculer la reine.",
+          "16": "Le blanc se développe.",
+          "18": "Les blancs développent le fou."
+        }
+      }
+    },
+    "beat-catalan-2": {
+      "title": "Pièges catalans : le grab b5 et le trick Ne5",
+      "intro": "Les joueurs catalans ont lancé deux appâts : saisir c4 et s'y accrocher avec ...b5, et le sacrifice d'échange Ce5/Cxc6. Voyez-les arriver et retournez-les.",
+      "steps": [
+        "Les blancs récupèrent le pion avec la reine et les yeux b5. Si vous vous accrochez maintenant au pion avec ...b5, le a4 des Blancs mine la chaîne et vos pions du côté dame deviennent des cibles.",
+        "Quel est le signe avant-coureur que ...b5 serait risqué ?",
+        "Évitez le piège b5 de mémoire : rencontrez a4 avec ...c5, pas ...b5.",
+        "Le tour Ne5/Cxc6 des Blancs fait gagner un pion, mais la colonne B ouverte et votre tour active constituent une compensation totale. Le piège n'est un piège que si vous essayez de tenir le pion avec ...Rxb2.",
+        "Les blancs ont attrapé le pion c6. Amenez la tour dans le jeu et rendez le pion supplémentaire inutile.",
+        "La reine des Blancs a saisi c4. Gagnez de l'espace avec le tempo et développez le fou jusqu'à sa meilleure diagonale.",
+        "Pourquoi ...Rxb2 est-il une erreur ?"
+      ],
+      "why": {
+        "1": "Avec la reine en c4 et a4 disponibles, les Blancs peuvent jeter en b5 à la fois. La chaîne de pions b5-c6 devient alors une cible et non un gain d'espace. Mieux vaut se développer et frapper le centre.",
+        "4": "Rb8 ! frappe b2 et active la tour sur le fichier ouvert. Le pion supplémentaire des Blancs est loin ; vos pièces sont déjà en jeu. La cupidité avec ...Txb2 ferait perdre la tour au profit de Bf3.",
+        "5": "b5! donne un coup de pied à la reine et gagne de l'espace. Après Dc2, ...Bb7 se développe vers la grande diagonale. Ce n'est pas une prise risquée ...b5 : votre reine et votre fou sont prêts à la soutenir.",
+        "6": "...Txb2 entre dans Bf3, piégeant la tour contre la colonne b. Tout l'intérêt de ... Rb8 est la pression, pas l'accaparement de pions. Les pièces actives battent ici un pion supplémentaire."
+      },
+      "options": {
+        "1": [
+          "La reine des Blancs est en c4 et le pion a est prêt à saper b5",
+          "Les blancs n'ont pas roqué",
+          "Le fou des noirs est toujours en c8"
+        ],
+        "6": [
+          "Bf3 piège la tour, donc le pion n'en vaut pas la peine",
+          "Le pion b2 est défendu par la reine",
+          "Cela permet aux Blancs de roquer longtemps"
+        ]
+      },
+      "notes": {
+        "2": {
+          "1": "Développer et maintenir la flexibilité du centre.",
+          "3": "Ouvrez le fou f8 et préparez ...d5.",
+          "5": "Réclamez le centre.",
+          "7": "Acceptez le pion.",
+          "9": "L'évêque soutient ...c5.",
+          "11": "Château avant l'ouverture du centre.",
+          "13": "Les blancs s'arrêtent ...b5. Ne forcez pas : frappez le centre avec ...c5.",
+          "15": "Reprenez en c5 et gardez le fou actif."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "L'offre de pion catalane.",
+          "4": "Le blanc se développe.",
+          "6": "Fianchettos blancs.",
+          "8": "Le blanc complète la longue diagonale.",
+          "10": "Châteaux blancs.",
+          "12": "Les blancs s'arrêtent ...b5 avec a4.",
+          "14": "Les blancs prennent c5."
+        }
+      }
+    },
+    "beat-english-setup": {
+      "title": "Affronte l’Anglaise dès le premier coup",
+      "intro": "Tu vas répondre à 1.c4 par ...e5 et jouer toi-même la sicilienne inversée : le coup principal ...d5, le clouage ...Fb4 et les branches à fianchetto lent.",
+      "steps": [
+        "Voici le tableau anti-Anglaise : les Blancs ont échangé un pion de flanc contre votre pion central, mais votre cavalier est actif, le développement est facile et la dame est restée à la maison.",
+        "Jouez la réponse principale de la Sicilienne inversée, guidé coup par coup.",
+        "Répétez de mémoire la réponse principale ...d5.",
+        "Pourquoi ...e5 répond-il si directement à l'Anglaise ?",
+        "Les Blancs développent les deux cavaliers. Parcourez le clouage ...Bb4 et la poussée ...e4 au bon moment.",
+        "Répétez de mémoire la réponse des quatre cavaliers à l'Anglaise.",
+        "Les Blancs gardent un petit centre avec d3. De mémoire, frappez quand même avec ...d5.",
+        "Les Blancs fianchettent immédiatement. Apprenez la réponse centrale directe.",
+        "Répétez de mémoire la réponse au fianchetto précoce.",
+        "Quatre formes, une seule logique : ne copiez pas l'Anglaise. Frappez le centre avec ...d5, reprenez activement, et n'utilisez clouages ou poussées de pions que lorsqu'ils gagnent du temps réel."
+      ],
+      "why": {
+        "3": "L'Anglaise est une structure sicilienne aux couleurs inversées. ...e5 revendique l'espace central et force les Blancs à prouver que le tempo supplémentaire compte."
+      },
+      "options": {
+        "3": [
+          "Cela donne aux Noirs une Sicilienne inversée et empêche les Blancs de cacher le centre pour toujours",
+          "Cela attaque immédiatement le pion c4",
+          "Cela empêche tout fianchetto pour le reste de la partie"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
+          "5": "Frappez immédiatement et faites échanger aux Blancs un pion de flanc contre votre pion central.",
+          "7": "Reprenez du cavalier, pas de la dame, pour ne pas perdre de tempo.",
+          "9": "Gardez le cavalier actif, évitez les échanges et surveillez c4 et d5.",
+          "11": "Développez le dernier cavalier et pressionnez d4 avant l'expansion blanche.",
+          "13": "Préparez le roque et gardez le fou souple face à la grande diagonale."
+        },
+        "2": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
+          "5": "Frappez immédiatement et faites échanger aux Blancs un pion de flanc contre votre pion central.",
+          "7": "Reprenez du cavalier, pas de la dame, pour ne pas perdre de tempo.",
+          "9": "Gardez le cavalier actif, évitez les échanges et surveillez c4 et d5.",
+          "11": "Développez le dernier cavalier et pressionnez d4 avant l'expansion blanche.",
+          "13": "Préparez le roque et gardez le fou souple face à la grande diagonale."
+        },
+        "4": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
+          "5": "Développez et disputez d4 ; ne copiez pas passivement.",
+          "7": "Clouez le cavalier qui contrôle e4 et d5.",
+          "9": "Roquez avant que la tension centrale n'ouvre les lignes.",
+          "11": "Avancez seulement maintenant : cette poussée attaque le cavalier en f3 et prend de l'espace au centre.",
+          "13": "Échangez au bon moment et laissez aux Blancs des pions d'aile dame endommagés."
+        },
+        "5": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
+          "5": "Développez et disputez d4 ; ne copiez pas passivement.",
+          "7": "Clouez le cavalier qui contrôle e4 et d5.",
+          "9": "Roquez avant que la tension centrale n'ouvre les lignes.",
+          "11": "Avancez seulement maintenant : cette poussée attaque le cavalier en f3 et prend de l'espace au centre.",
+          "13": "Échangez au bon moment et laissez aux Blancs des pions d'aile dame endommagés."
+        },
+        "6": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
+          "5": "Frappez immédiatement et faites échanger aux Blancs un pion de flanc contre votre pion central.",
+          "7": "Reprenez du cavalier, pas de la dame, pour ne pas perdre de tempo.",
+          "9": "Gardez le cavalier actif, évitez les échanges et surveillez c4 et d5.",
+          "11": "Développez le dernier cavalier et pressionnez d4 avant l'expansion blanche."
+        },
+        "7": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Frappez avant que le fianchetto ne soit confortable ; l'espace central est votre compensation.",
+          "5": "Développez avec tempo, en attaquant le pion d5 tout en gardant la dame à la maison.",
+          "7": "Reprenez du cavalier et centralisez-le sans exposer la dame.",
+          "9": "Gardez le cavalier actif et surveillez les cases claires affaiblies autour de c4."
+        },
+        "8": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Frappez avant que le fianchetto ne soit confortable ; l'espace central est votre compensation.",
+          "5": "Développez avec tempo, en attaquant le pion d5 tout en gardant la dame à la maison.",
+          "7": "Reprenez du cavalier et centralisez-le sans exposer la dame.",
+          "9": "Gardez le cavalier actif et surveillez les cases claires affaiblies autour de c4."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
+          "4": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
+          "6": "Les Blancs échangent le pion de flanc contre votre pion central et espèrent une reprise maladroite.",
+          "8": "Les Blancs placent le fou sur la grande diagonale et pressent votre cavalier.",
+          "10": "Les Blancs développent, contrôlent e5 et préparent le roque.",
+          "12": "Les Blancs sécurisent le roi avant l'expansion à l'aile dame."
+        },
+        "2": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
+          "4": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
+          "6": "Les Blancs échangent le pion de flanc contre votre pion central et espèrent une reprise maladroite.",
+          "8": "Les Blancs placent le fou sur la grande diagonale et pressent votre cavalier.",
+          "10": "Les Blancs développent, contrôlent e5 et préparent le roque.",
+          "12": "Les Blancs sécurisent le roi avant l'expansion à l'aile dame."
+        },
+        "4": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
+          "4": "Les Blancs développent directement et tentent de contrôler e4 avant votre avancée.",
+          "6": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
+          "8": "Les Blancs complètent le fianchetto et surveillent vos pions centraux.",
+          "10": "Les Blancs roquent avant d'utiliser les pions de l'aile dame.",
+          "12": "Les Blancs avancent, attaquant e4 et espérant que votre pion devienne surchargé."
+        },
+        "5": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
+          "4": "Les Blancs développent directement et tentent de contrôler e4 avant votre avancée.",
+          "6": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
+          "8": "Les Blancs complètent le fianchetto et surveillent vos pions centraux.",
+          "10": "Les Blancs roquent avant d'utiliser les pions de l'aile dame.",
+          "12": "Les Blancs avancent, attaquant e4 et espérant que votre pion devienne surchargé."
+        },
+        "6": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
+          "4": "Les Blancs gardent un petit centre et attendent votre plan avant de s'engager.",
+          "6": "Les Blancs échangent le pion de flanc contre votre pion central et espèrent une reprise maladroite.",
+          "8": "Les Blancs préparent le fou de la grande diagonale sans affaiblir le roi.",
+          "10": "Les Blancs complètent le fianchetto et pressent votre cavalier centralisé."
+        },
+        "7": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs fianchettent immédiatement et veulent que le fou règne sur la grande diagonale.",
+          "4": "Les Blancs échangent le pion de flanc contre votre pion central et invitent une reprise de dame.",
+          "6": "Les Blancs complètent le fianchetto et pressent votre cavalier centralisé.",
+          "8": "Les Blancs développent et attaquent le cavalier avant qu'il ne s'installe."
+        },
+        "8": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs fianchettent immédiatement et veulent que le fou règne sur la grande diagonale.",
+          "4": "Les Blancs échangent le pion de flanc contre votre pion central et invitent une reprise de dame.",
+          "6": "Les Blancs complètent le fianchetto et pressent votre cavalier centralisé.",
+          "8": "Les Blancs développent et attaquent le cavalier avant qu'il ne s'installe."
+        }
+      }
+    },
+    "beat-english-1": {
+      "title": "Utilise la sicilienne inversée",
+      "intro": "L’Anglaise veut le contrôle sans engagement. Ta réponse est un engagement utile : échange son pion d’aile contre le centre, presse c3 et pousse e4 seulement quand la tactique le soutient.",
+      "steps": [
+        "Une Sicilienne inversée n'est pas une copie passive. Les Blancs ont un tempo de plus, vous devez donc utiliser l'espace central et un développement rapide avant que la grande diagonale ne devienne puissante.",
+        "Pourquoi les Noirs doivent-ils reprendre en d5 avec le cavalier plutôt qu'avec la dame ?",
+        "Les Blancs viennent d'échanger le pion c. Choisissez la reprise propre.",
+        "Le fou en b4 attaque c3, le cavalier est donc cloué. Maintenant ...e4 frappe le cavalier en f3 et prend de l'espace au centre ; le timing est primordial.",
+        "Utilisez la pression sur c3 et lancez la contre-attaque centrale.",
+        "Reconstruisez de mémoire la Sicilienne inversée principale avec ...d5.",
+        "Lorsque le fou attaque d'abord c3, la poussée de pion gagne en force ; sans cette pression, ...e4 n'est qu'une cible. Cette distinction est au cœur de la victoire contre l'Anglaise flexible."
+      ],
+      "why": {
+        "1": "Qxd5 sort la dame trop tôt et invite Nxd5 ou Nc3 à gagner des tempi. Nxd5 garde un développement fluide et laisse l'échange du pion d'aile blanc sans cible.",
+        "2": "...Nxd5 ! centralise une pièce et garde la dame en sécurité. Les Blancs doivent maintenant prouver que la grande diagonale compte avant que les Noirs ne terminent leur développement.",
+        "4": "...e4 ! est fort car ce coup attaque le cavalier en f3 et prend de l'espace au centre avant que le fianchetto des Blancs ne contrôle l'échiquier."
+      },
+      "options": {
+        "1": [
+          "Le cavalier se centralise sans offrir de tempi de développement gratuits aux Blancs",
+          "La dame ne peut pas légalement capturer en d5",
+          "Le cavalier reprend immédiatement le pion c4"
+        ]
+      },
+      "notes": {
+        "5": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
+          "5": "Frappez immédiatement et faites échanger aux Blancs un pion de flanc contre votre pion central.",
+          "7": "Reprenez du cavalier, pas de la dame, pour ne pas perdre de tempo.",
+          "9": "Gardez le cavalier actif, évitez les échanges et surveillez c4 et d5.",
+          "11": "Développez le dernier cavalier et pressionnez d4 avant l'expansion blanche.",
+          "13": "Préparez le roque et gardez le fou souple face à la grande diagonale."
+        }
+      },
+      "theirNotes": {
+        "5": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
+          "4": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
+          "6": "Les Blancs échangent le pion de flanc contre votre pion central et espèrent une reprise maladroite.",
+          "8": "Les Blancs placent le fou sur la grande diagonale et pressent votre cavalier.",
+          "10": "Les Blancs développent, contrôlent e5 et préparent le roque.",
+          "12": "Les Blancs sécurisent le roi avant l'expansion à l'aile dame."
+        }
+      }
+    },
+    "beat-english-2": {
+      "title": "Les pièges de l’Anglaise retournés",
+      "intro": "Les joueurs d’Anglaise tendent des pièges avec les reprises de dame, les poussées de pion prématurées et la copie passive. Apprends leurs déclencheurs, garde la sicilienne inversée active et punis les sauts de cavalier mal supportés.",
+      "steps": [
+        "Le premier piège est la reprise de la dame. Les Blancs veulent Qxd5 pour que la dame devienne une cible des coups de développement. Votre reprise du cavalier élimine le piège.",
+        "Parcourez de mémoire la voie sûre du fianchetto précoce et remarquez le piège de la dame.",
+        "Quel est le signal d'alarme après cxd5 des Blancs ?",
+        "Un Nd5 prématuré semble effrayant, mais le cavalier n'a aucun soutien. Les Noirs peuvent le frapper en avançant d'abord e4, transformant le saut blanc en cible tactique.",
+        "Les Blancs ont sauté en d5 trop tôt. Poursuivez les cavaliers et récupérez la pièce en l'air.",
+        "Le piège de la surextension joue dans les deux sens. ...e4 est fort car il attaque le cavalier en f3 et prend de l'espace ; ensuite ...Bxc3 affaiblit l'aile dame des Blancs avant que le pion ne puisse être encerclé.",
+        "Parcourez de mémoire la ligne ...Bb4 et ...e4, y compris l'échange au bon moment.",
+        "Le cavalier s'est enfui en g5. Abîmez la structure de défense avant que les Blancs n'encerclent e4.",
+        "La règle anti-Anglaise est l'exactitude active. Reprenez avec des pièces, frappez d5 avant que le fianchetto ne domine, et poussez les pions seulement quand ils gagnent du temps. Alors la flexibilité blanche devient de la dérive."
+      ],
+      "why": {
+        "2": "L'échange lui-même est normal, mais la reprise compte. Une dame en d5 donne aux Blancs des tempi de développement gratuits ; un cavalier en d5 est simplement bien placé.",
+        "4": "...e4 ! attaque le cavalier. Si l'autre cavalier blanc saute en g5, ...Nxd5 élimine l'intrus ; après cxd5, ...Qxg5 gagne le cavalier en g5.",
+        "7": "...Bxc3 ! affaiblit l'aile dame des Blancs. Les Blancs reprennent en créant des pions séparés, et le pion e4 gagne du temps pour devenir une force plutôt qu'une cible."
+      },
+      "options": {
+        "2": [
+          "Les Blancs invitent une reprise de dame qui perd du temps",
+          "Les Blancs ont mat en un",
+          "Le cavalier noir doit battre en retraite immédiatement"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Frappez avant que le fianchetto ne soit confortable ; l'espace central est votre compensation.",
+          "5": "Développez avec tempo, en attaquant le pion d5 tout en gardant la dame à la maison.",
+          "7": "Reprenez du cavalier et centralisez-le sans exposer la dame.",
+          "9": "Gardez le cavalier actif et surveillez les cases claires affaiblies autour de c4."
+        },
+        "6": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
+          "5": "Développez et disputez d4 ; ne copiez pas passivement.",
+          "7": "Clouez le cavalier qui contrôle e4 et d5.",
+          "9": "Roquez avant que la tension centrale n'ouvre les lignes.",
+          "11": "Avancez seulement maintenant : cette poussée attaque le cavalier en f3 et prend de l'espace au centre.",
+          "13": "Échangez au bon moment et laissez aux Blancs des pions d'aile dame endommagés."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs fianchettent immédiatement et veulent que le fou règne sur la grande diagonale.",
+          "4": "Les Blancs échangent le pion de flanc contre votre pion central et invitent une reprise de dame.",
+          "6": "Les Blancs complètent le fianchetto et pressent votre cavalier centralisé.",
+          "8": "Les Blancs développent et attaquent le cavalier avant qu'il ne s'installe."
+        },
+        "6": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
+          "4": "Les Blancs développent directement et tentent de contrôler e4 avant votre avancée.",
+          "6": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
+          "8": "Les Blancs complètent le fianchetto et surveillent vos pions centraux.",
+          "10": "Les Blancs roquent avant d'utiliser les pions de l'aile dame.",
+          "12": "Les Blancs avancent, attaquant e4 et espérant que votre pion devienne surchargé."
+        }
+      }
+    },
+    "beat-italian-setup": {
+      "title": "Affronte l’Italienne dès le premier coup",
+      "intro": "Tu vas répondre à l’Italienne de tes propres mains : d’abord les Deux Cavaliers, puis les branches Giuoco et Evans, puis les essais centraux les plus incisifs des Blancs.",
+      "steps": [
+        "Votre image par défaut : pièces noires développées, roi roqué, e5 solide et centre prêt à s'ouvrir. Le joueur italien charge encore c3-d4.",
+        "Jouez l'Italien tranquille avec les Noirs. Suivez les flèches et écoutez ce que les Blancs veulent.",
+        "Répétez maintenant de mémoire la défense italienne tranquille.",
+        "Pourquoi Nf6 est-il le coup clé anti-italien ici ?",
+        "Les Blancs utilisent l'ordre de coups fou d'abord. Répondez au plan Giuoco par un jeu central actif.",
+        "Répétez de mémoire la réponse au Giuoco, surtout l'échec et la capture centrale.",
+        "Affrontez maintenant le gambit Evans. Prenez le pion, puis contre-attaquez le centre au lieu de vous cacher.",
+        "Répétez de mémoire la réponse à l'Evans.",
+        "Les Blancs attaquent f7 immédiatement. Suivez l'antidote sûr des Deux Cavaliers.",
+        "Répétez de mémoire l'antidote au Fegatello.",
+        "Les Blancs frappent par d4 immédiat. De mémoire, ouvrez le centre et contre-attaquez.",
+        "Vous avez maintenant cinq réponses : le développement tranquille, les contre-attaques centrales, l'antidote à l'Evans et la route sûre des Deux Cavaliers. La logique commune est l'activité avant que les Blancs terminent leur développement."
+      ],
+      "why": {
+        "3": "Nf6 développe tout en attaquant e4. Comme vous n'avez pas encore joué Bc5, les Blancs ne peuvent pas entrer de la même façon dans l'ordre de coups habituel du Giuoco ou de l'Evans."
+      },
+      "options": {
+        "3": [
+          "Il attaque e4 et évite l'ordre de coups exact du Giuoco et de l'Evans",
+          "Il empêche Ng5 pour le reste de la partie",
+          "Il gagne immédiatement le fou c4"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
+          "7": "Développez-vous vers f2 et gardez le fou en dehors de la chaîne de pions.",
+          "9": "Verrouillez e5 et ouvrez c8 pour le fou ; le roque viendra ensuite.",
+          "11": "Mettez d'abord le roi à l'abri ; ensuite seulement ouvrez le centre sans crainte."
+        },
+        "2": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
+          "7": "Développez-vous vers f2 et gardez le fou en dehors de la chaîne de pions.",
+          "9": "Verrouillez e5 et ouvrez c8 pour le fou ; le roque viendra ensuite.",
+          "11": "Mettez d'abord le roi à l'abri ; ensuite seulement ouvrez le centre sans crainte."
+        },
+        "4": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
+          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "7": "Développez-vous avec tempo : attaquez e4 avant que le centre d4 des Blancs ne soit sûr.",
+          "9": "Ouvrez le centre pendant que le roi blanc y est encore.",
+          "11": "Échec d'abord : forcez le cavalier blanc en c3 et interrompez un développement fluide.",
+          "13": "Prenez le pion central ; l'avance blanche est la justification, pas seulement la gourmandise."
+        },
+        "5": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
+          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "7": "Développez-vous avec tempo : attaquez e4 avant que le centre d4 des Blancs ne soit sûr.",
+          "9": "Ouvrez le centre pendant que le roi blanc y est encore.",
+          "11": "Échec d'abord : forcez le cavalier blanc en c3 et interrompez un développement fluide.",
+          "13": "Prenez le pion central ; l'avance blanche est la justification, pas seulement la gourmandise."
+        },
+        "6": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
+          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "7": "Acceptez le pion et obligez les Blancs à prouver que le développement vaut le matériel.",
+          "9": "Gardez le fou actif en dehors de la chaîne de pions et laissez c6 libre pour le cavalier.",
+          "11": "Ouvrez le centre pendant que le roi blanc y est encore.",
+          "13": "Contre-attaquez immédiatement par e4 ; la défense passive est exactement ce que souhaite l'Evans.",
+          "15": "Répondez à la poussée de pion par une contre-attaque centrale, libérant votre jeu avec tempo."
+        },
+        "7": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
+          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "7": "Acceptez le pion et obligez les Blancs à prouver que le développement vaut le matériel.",
+          "9": "Gardez le fou actif en dehors de la chaîne de pions et laissez c6 libre pour le cavalier.",
+          "11": "Ouvrez le centre pendant que le roi blanc y est encore.",
+          "13": "Contre-attaquez immédiatement par e4 ; la défense passive est exactement ce que souhaite l'Evans.",
+          "15": "Répondez à la poussée de pion par une contre-attaque centrale, libérant votre jeu avec tempo."
+        },
+        "8": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
+          "7": "Répondez à l'attaque sur f7 en frappant le centre ; ne défendez jamais passivement.",
+          "9": "Chassez le fou et acceptez un déficit de pion ; cela évite la route du Fegatello.",
+          "11": "Ouvrez les lignes et contestez d5 avant que les Blancs n'achèvent leur développement.",
+          "13": "Reprenez vers le centre ; les pions abîmés achètent l'activité et la paire de fous."
+        },
+        "9": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
+          "7": "Répondez à l'attaque sur f7 en frappant le centre ; ne défendez jamais passivement.",
+          "9": "Chassez le fou et acceptez un déficit de pion ; cela évite la route du Fegatello.",
+          "11": "Ouvrez les lignes et contestez d5 avant que les Blancs n'achèvent leur développement.",
+          "13": "Reprenez vers le centre ; les pions abîmés achètent l'activité et la paire de fous."
+        },
+        "10": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
+          "7": "Ouvrez le centre avant que l'avance de développement des Blancs ne devienne dangereuse.",
+          "9": "Contre-attaquez le fou au lieu de reculer le cavalier sans combat.",
+          "11": "Centralisez le cavalier en e4 ; les Blancs doivent prouver que le clouage est réel."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
+          "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
+          "6": "Les Blancs gardent le centre compact et espèrent préparer d4 sans danger.",
+          "8": "Les Blancs chargent d4 et acceptent un cavalier dame bloqué comme prix à payer.",
+          "10": "Les Blancs mettent le roi à l'abri avant d'ouvrir le centre."
+        },
+        "2": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
+          "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
+          "6": "Les Blancs gardent le centre compact et espèrent préparer d4 sans danger.",
+          "8": "Les Blancs chargent d4 et acceptent un cavalier dame bloqué comme prix à payer.",
+          "10": "Les Blancs mettent le roi à l'abri avant d'ouvrir le centre."
+        },
+        "4": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
+          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
+          "6": "Les Blancs chargent d4 et acceptent un cavalier dame bloqué comme prix à payer.",
+          "8": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
+          "10": "Les Blancs reprennent vers le centre et ouvrent la colonne e pour la pression.",
+          "12": "Les Blancs offrent e4 temporairement, en pari que le développement et les colonnes ouvertes comptent plus."
+        },
+        "5": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
+          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
+          "6": "Les Blancs chargent d4 et acceptent un cavalier dame bloqué comme prix à payer.",
+          "8": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
+          "10": "Les Blancs reprennent vers le centre et ouvrent la colonne e pour la pression.",
+          "12": "Les Blancs offrent e4 temporairement, en pari que le développement et les colonnes ouvertes comptent plus."
+        },
+        "6": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
+          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
+          "6": "Les Blancs offrent un pion d'aile pour dévier votre fou et obtenir c3-d4 avec tempo.",
+          "8": "Les Blancs attaquent le fou et préparent la percée centrale d4.",
+          "10": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
+          "12": "Les Blancs roquent dans l'attaque et laissent le pion c3 comme appât.",
+          "14": "Les Blancs chassent le cavalier et espèrent vous maintenir sur la défensive."
+        },
+        "7": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
+          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
+          "6": "Les Blancs offrent un pion d'aile pour dévier votre fou et obtenir c3-d4 avec tempo.",
+          "8": "Les Blancs attaquent le fou et préparent la percée centrale d4.",
+          "10": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
+          "12": "Les Blancs roquent dans l'attaque et laissent le pion c3 comme appât.",
+          "14": "Les Blancs chassent le cavalier et espèrent vous maintenir sur la défensive."
+        },
+        "8": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
+          "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
+          "6": "Les Blancs attaquent f7 et espèrent que vous reprendrez négligemment vers le Fegatello.",
+          "8": "Les Blancs ouvrent le centre et invitent Nxd5, le coup dont le Fegatello a besoin.",
+          "10": "Les Blancs utilisent l'échec pour garder l'initiative et perturber votre aile dame.",
+          "12": "Les Blancs capturent dans votre position, en comptant garder un pion de plus."
+        },
+        "9": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
+          "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
+          "6": "Les Blancs attaquent f7 et espèrent que vous reprendrez négligemment vers le Fegatello.",
+          "8": "Les Blancs ouvrent le centre et invitent Nxd5, le coup dont le Fegatello a besoin.",
+          "10": "Les Blancs utilisent l'échec pour garder l'initiative et perturber votre aile dame.",
+          "12": "Les Blancs capturent dans votre position, en comptant garder un pion de plus."
+        },
+        "10": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
+          "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
+          "6": "Les Blancs frappent immédiatement, en comptant sur un développement rapide plutôt que sur un lent c3.",
+          "8": "Les Blancs chassent votre cavalier et tentent de figer le centre avant votre contre-attaque.",
+          "10": "Les Blancs clouent c6 et veulent que vous perdiez du temps à résoudre le clouage."
+        }
+      }
+    },
+    "beat-italian-1": {
+      "title": "Attaque le centre de l’Italienne",
+      "intro": "L’Italienne paraît classique, mais son centre coûte du temps et son fou peut devenir une cible. Apprends quand prendre e4, quand rendre le matériel et pourquoi l’activité centrale bat la défense passive.",
+      "steps": [
+        "L'Italien lent a un coût caché : c3 bloque le cavalier dame et d4 demande encore préparation. Pendant que les Blancs chargent le centre, vous terminez votre développement et préparez une contre-attaque.",
+        "Pourquoi les Noirs doivent-ils se battre au centre avant que les Blancs achèvent c3-d4 ?",
+        "Les Blancs viennent d'offrir le pion e pour la vitesse. Prenez-le avec la bonne pièce.",
+        "L'Evans est un échange : les Blancs donnent un pion pour la vitesse. Votre tâche n'est pas de garder chaque pion. C'est de riposter avant que l'avance de développement ne devienne une attaque.",
+        "Les Blancs ont roqué et veulent faire avancer le centre. Lancez la contre-attaque Evans.",
+        "Reconstruisez de mémoire la lutte du Giuoco et terminez sur la capture centrale.",
+        "Rappelez-vous le schéma anti-italien : pression sur e4, ouvrez le centre tant que les Blancs ne sont pas roqués, et utilisez d5 ou Na5 pour chasser le fou. La défense passive est ce que le système veut."
+      ],
+      "why": {
+        "1": "c3-d4 est le rêve italien. Si cela reste sans opposition, les Blancs gagnent de l'espace, des diagonales ouvertes et un développement facile. Contrez tôt et le fou en c4 devient une cible au lieu d'un héros.",
+        "2": "Nxe4 ! est la contre-attaque centrale. Les Noirs gagnent le pion parce que les Blancs ont dépensé des coups sur c3 et d4 au lieu de roquer ; l'activité, et non la gourmandise, justifie la capture.",
+        "4": "Nf6 ! attaque e4 avant que les Blancs soient prêts. Si e5 chasse le cavalier, d5 ! contre-attaque le fou et ouvre la partie alors que les Blancs sont en retard de développement."
+      },
+      "options": {
+        "1": [
+          "Le centre italien est le plus fort avant que l'un ou l'autre camp ne se développe",
+          "Une fois d4 consolidé, les Blancs gagnent de l'espace et libèrent toutes leurs pièces",
+          "Les Noirs doivent toujours attaquer f2 avant le dixième coup"
+        ]
+      },
+      "notes": {
+        "5": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
+          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "7": "Développez-vous avec tempo : attaquez e4 avant que le centre d4 des Blancs ne soit sûr.",
+          "9": "Ouvrez le centre pendant que le roi blanc y est encore.",
+          "11": "Échec d'abord : forcez le cavalier blanc en c3 et interrompez un développement fluide.",
+          "13": "Prenez le pion central ; l'avance blanche est la justification, pas seulement la gourmandise."
+        }
+      },
+      "theirNotes": {
+        "5": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
+          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
+          "6": "Les Blancs chargent d4 et acceptent un cavalier dame bloqué comme prix à payer.",
+          "8": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
+          "10": "Les Blancs reprennent vers le centre et ouvrent la colonne e pour la pression.",
+          "12": "Les Blancs offrent e4 temporairement, en pari que le développement et les colonnes ouvertes comptent plus."
+        }
+      }
+    },
+    "beat-italian-2": {
+      "title": "Les pièges de l’Italienne retournés",
+      "intro": "Les joueurs d’Italienne vivent des trucs sur f7, de la vitesse de l’Evans et de l’espoir que tu prendras le matériel au mauvais moment. Apprends les signaux, les routes sûres et le contre-punch à la Traxler.",
+      "steps": [
+        "Le Fegatello commence quand les Blancs invitent Nxd5. Cette reprise marche dans Nxf7 ou la pression d4. La route sûre est Na5 : chassez le fou et acceptez un jeu de pions dynamique.",
+        "Suivez de mémoire la route sûre anti-Fegatello. Remarquez chaque piège tendu par les Blancs.",
+        "Qu'est-ce qui doit alarmer les Noirs après exd5 dans les Deux Cavaliers ?",
+        "Le jeu à la Traxler est une contre-attaque pratique : après que les Blancs prennent f7, f2 devient la vraie faiblesse. Le coup d'ouverture est un pari, mais le motif tactique est essentiel.",
+        "Les Blancs ont pris le pion f7. Retourne l'attaque contre f2.",
+        "Le piège Evans, c'est la passivité. Si tu défends le pion de plus coup après coup, l'avance de développement des Blancs devient réelle. Contre-attaque e4 et utilise d5 pour rendre le pion à tes conditions.",
+        "Répète de mémoire la voie sûre Evans, y compris la contre-attaque centrale.",
+        "Le signal d'alarme commun, c'est la vitesse. Quand les Blancs offrent du matériel pour ouvrir les lignes, demande-toi si tu peux frapper le centre, rendre le matériel ou attaquer f2. Ne réponds jamais à un gambit dynamique par une défense passive."
+      ],
+      "why": {
+        "2": "Après exd5 la position est ouverte et f7 est faible. Une reprise routinière peut marcher dans le Fegatello. Le contre-jeu et la chasse au fou comptent plus que la restitution immédiate du matériel.",
+        "4": "Bxf2+ ! entraîne le roi vers l'avant. Après Kxf2, Nxe4+ regagne le matériel avec échec tandis que le roi blanc reste au centre. C'est le motif de contre-attaque Traxler."
+      },
+      "options": {
+        "2": [
+          "Les Blancs ont rendu f7 et la colonne e ouverte plus importants que le pion",
+          "Le cavalier en f6 est attaqué par deux pions",
+          "Les Blancs menacent un échange de dames immédiat"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
+          "7": "Répondez à l'attaque sur f7 en frappant le centre ; ne défendez jamais passivement.",
+          "9": "Chassez le fou et acceptez un déficit de pion ; cela évite la route du Fegatello.",
+          "11": "Ouvrez les lignes et contestez d5 avant que les Blancs n'achèvent leur développement.",
+          "13": "Reprenez vers le centre ; les pions abîmés achètent l'activité et la paire de fous."
+        },
+        "6": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
+          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "7": "Acceptez le pion et obligez les Blancs à prouver que le développement vaut le matériel.",
+          "9": "Gardez le fou actif en dehors de la chaîne de pions et laissez c6 libre pour le cavalier.",
+          "11": "Ouvrez le centre pendant que le roi blanc y est encore.",
+          "13": "Contre-attaquez immédiatement par e4 ; la défense passive est exactement ce que souhaite l'Evans.",
+          "15": "Répondez à la poussée de pion par une contre-attaque centrale, libérant votre jeu avec tempo."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
+          "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
+          "6": "Les Blancs attaquent f7 et espèrent que vous reprendrez négligemment vers le Fegatello.",
+          "8": "Les Blancs ouvrent le centre et invitent Nxd5, le coup dont le Fegatello a besoin.",
+          "10": "Les Blancs utilisent l'échec pour garder l'initiative et perturber votre aile dame.",
+          "12": "Les Blancs capturent dans votre position, en comptant garder un pion de plus."
+        },
+        "6": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
+          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
+          "6": "Les Blancs offrent un pion d'aile pour dévier votre fou et obtenir c3-d4 avec tempo.",
+          "8": "Les Blancs attaquent le fou et préparent la percée centrale d4.",
+          "10": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
+          "12": "Les Blancs roquent dans l'attaque et laissent le pion c3 comme appât.",
+          "14": "Les Blancs chassent le cavalier et espèrent vous maintenir sur la défensive."
+        }
+      }
+    },
+    "beat-queens-gambit-setup": {
+      "title": "Découvrez le Queen's Gambit dès le premier coup",
+      "intro": "Les blancs proposent le pion c4 pour acheter le centre. Ne défendez pas passivement : prenez le pion, rendez-le selon vos conditions et frappez d4 avec ...c5. Vous jouerez chaque antidote à la main.",
+      "steps": [
+        "Il s'agit de votre position modèle du Queen's Gambit : les pions sur d5 et c6, le fou libre sur la longue diagonale et le pion c4 des Blancs échangés. Le plan est toujours le même : développer, roquer, puis frapper d4 avec ...c5 ou ...dxc4.",
+        "Jouez à la configuration orthodoxe principale. Suivez les raisons : chaque mouvement des Noirs développe ou prépare la frappe ...c5/...dxc4.",
+        "Maintenant de mémoire. Même configuration, même timing, pas de flèches.",
+        "Les blancs viennent de jouer Bd3. Pourquoi est-ce le moment idéal pour ...dxc4 ?",
+        "Les blancs jouent h3 au lieu de Rc1. Utilisez l'idée de Lasker : échangez des pièces dans une position exiguë et libérez votre partie.",
+        "La ligne Lasker de mémoire.",
+        "La structure Exchange/Carlsbad de mémoire : le même antidote ...Ne4 arrive.",
+        "Les blancs jouent e3 tranquillement. De mémoire : développer, roquer, puis préparer...dxc4 et ...c5.",
+        "Vous avez une règle et plusieurs visages : l'Orthodoxe lorsque les Blancs évitent ... c5, le Lasker échange lorsque les Blancs engagent h3, le Carlsbad lorsque les Blancs échangent et la configuration silencieuse e3. Tous disputent d4 avant que les Blancs ne terminent leur développement."
+      ],
+      "why": {
+        "3": "Le fou a mis deux mouvements pour atteindre c4. Si vous prenez maintenant, les Blancs doivent passer un autre mouvement pour reconquérir, tandis que votre ...b5 suit avec le tempo. Prendre plus tôt permet aux Blancs de reprendre en une seule fois."
+      },
+      "options": {
+        "3": [
+          "Parce que le fou blanc doit bouger à nouveau, perdant un tempo",
+          "Parce que le pion c4 n'est pas défendu",
+          "Parce que ça empêche les Blancs de roquer"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Réclamez le centre immédiatement. Le pion sur d5 est l'ancre à chaque fois que ...c5 ou ...e5 break se dresse.",
+          "3": "Solidifiez d5 et ouvrez le fou f8. Le prix est un fou c8 verrouillé, le plan doit donc le libérer plus tard.",
+          "5": "Développez et appuyez sur c4. Les blancs doivent décider s'ils doivent défendre le pion ou vous laisser le garder.",
+          "7": "Le fou appartient ici aux orthodoxes : il garde l'aile roi et soutient ...dxc4 sans bloquer la reine.",
+          "9": "King coffre-fort avant l'ouverture du centre. Ne commencez jamais ...c5 ou ...dxc4 avec le roi au milieu.",
+          "11": "Le chevalier soutient ...c5 et ...e5 et libère f6 pour l'autre chevalier. C'est le regroupement standard.",
+          "13": "Préparez ...dxc4 et ...b5. c6 donne également à la reine un chemin vers a5 ou b6.",
+          "15": "Prenez maintenant : le fou des Blancs a déjà dépensé un coup pour atteindre c4, donc la reprise coûte un tempo aux Blancs.",
+          "17": "Gagnez de l'espace et donnez un coup de pied à l'évêque. La chaîne c6-b5 resserre l'aile dame des Blancs et prépare ... a6, ... Bb7."
+        },
+        "2": {
+          "1": "Réclamez le centre immédiatement. Le pion sur d5 est l'ancre à chaque fois que ...c5 ou ...e5 break se dresse.",
+          "3": "Solidifiez d5 et ouvrez le fou f8. Le prix est un fou c8 verrouillé, le plan doit donc le libérer plus tard.",
+          "5": "Développez et appuyez sur c4. Les blancs doivent décider s'ils doivent défendre le pion ou vous laisser le garder.",
+          "7": "Le fou appartient ici aux orthodoxes : il garde l'aile roi et soutient ...dxc4 sans bloquer la reine.",
+          "9": "King coffre-fort avant l'ouverture du centre. Ne commencez jamais ...c5 ou ...dxc4 avec le roi au milieu.",
+          "11": "Le chevalier soutient ...c5 et ...e5 et libère f6 pour l'autre chevalier. C'est le regroupement standard.",
+          "13": "Préparez ...dxc4 et ...b5. c6 donne également à la reine un chemin vers a5 ou b6.",
+          "15": "Prenez maintenant : le fou des Blancs a déjà dépensé un coup pour atteindre c4, donc la reprise coûte un tempo aux Blancs.",
+          "17": "Gagnez de l'espace et donnez un coup de pied à l'évêque. La chaîne c6-b5 resserre l'aile dame des Blancs et prépare ... a6, ... Bb7."
+        },
+        "4": {
+          "1": "Réclamez le centre.",
+          "3": "Ouvrez le fou f8 et préparez ...d5.",
+          "5": "Développez et appuyez sur c4.",
+          "7": "Le fou soutient ...dxc4 et assure la sécurité du roi.",
+          "9": "Château avant l'ouverture du centre.",
+          "11": "Posez une question à l'évêque. S'il recule, vous avez gagné un tempo pour ... Ce4.",
+          "13": "L'idée Lasker : échanger des pièces dans une position exiguë. ...Cxe7 supprime ensuite le meilleur fou des Blancs.",
+          "15": "Reprise vers le centre. La reine en e7 supporte ...c5 et ...e5 et est difficile à attaquer.",
+          "17": "Donnez une retraite à la reine et préparez...dxc4. La tour blanche en c3 n'est pas vraiment une menace.",
+          "19": "Échangez le chevalier contre le challenger de la paire de fous. La reprise des Blancs avec la tour laisse le pion a faible.",
+          "21": "Prenez le pion maintenant : le fou blanc doit bouger à nouveau, et votre ...b5 suit avec le tempo."
+        },
+        "5": {
+          "1": "Réclamez le centre.",
+          "3": "Ouvrez le fou f8 et préparez ...d5.",
+          "5": "Développez et appuyez sur c4.",
+          "7": "Le fou soutient ...dxc4 et assure la sécurité du roi.",
+          "9": "Château avant l'ouverture du centre.",
+          "11": "Posez une question à l'évêque. S'il recule, vous avez gagné un tempo pour ... Ce4.",
+          "13": "L'idée Lasker : échanger des pièces dans une position exiguë. ...Cxe7 supprime ensuite le meilleur fou des Blancs.",
+          "15": "Reprise vers le centre. La reine en e7 supporte ...c5 et ...e5 et est difficile à attaquer.",
+          "17": "Donnez une retraite à la reine et préparez...dxc4. La tour blanche en c3 n'est pas vraiment une menace.",
+          "19": "Échangez le chevalier contre le challenger de la paire de fous. La reprise des Blancs avec la tour laisse le pion a faible.",
+          "21": "Prenez le pion maintenant : le fou blanc doit bouger à nouveau, et votre ...b5 suit avec le tempo."
+        },
+        "6": {
+          "1": "Réclamez le centre.",
+          "3": "Ouvrez l'évêque f8.",
+          "5": "Reprise vers le centre. Le pion d5 est votre avantage spatial.",
+          "7": "Développer et contrôler e4.",
+          "9": "Préparez ...dxc4 et ...b5 ; le pion c6 couvre également d5.",
+          "11": "Le fou soutient ...c5 et ...dxc4.",
+          "13": "Le chevalier soutient ...e5 et libère f6.",
+          "15": "King coffre-fort avant l'ouverture du centre.",
+          "17": "La tour regarde le fichier électronique et soutient ...Ce4."
+        },
+        "7": {
+          "1": "Réclamez le centre.",
+          "3": "Ouvrez l'évêque f8.",
+          "5": "Développer et contrôler e4.",
+          "7": "Le fou soutient ...c5 et ...dxc4.",
+          "9": "King coffre-fort avant l'ouverture du centre.",
+          "11": "Le chevalier soutient ...e5 et ...c5.",
+          "13": "Préparez ...dxc4 et ...b5. La configuration silencieuse de White vous laisse le temps de vous organiser."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les blancs revendiquent le centre. Vous répondez avec le ...d5 symétrique, pas une haie passive.",
+          "2": "Le Gambit de la Dame : les Blancs proposent c4 pour éloigner votre pion d. Ne vous accrochez pas au pion.",
+          "4": "Dos blanc c4 et yeux d5. Votre ...e6 garde le centre solide.",
+          "6": "L'épingle sur votre chevalier. Cela a l'air agressif, mais votre ...Be7 le casse tout simplement.",
+          "8": "Les blancs libèrent le fou f1 et solidifient d4. Le prix : le fou c1 est enfermé pour l'instant.",
+          "10": "Développement normal. Les blancs n'ont pas engagé la reine, donc votre ...Cbd7 est en sécurité.",
+          "12": "Les blancs placent la tour sur la colonne c, en visant votre c6/c7. Votre ...c6 doit être chronométré avec soin.",
+          "14": "Le blanc se développe et les yeux h7. C'est le moment : ...dxc4 fait bouger à nouveau le fou.",
+          "16": "Les blancs reprennent et pointent en f7. Votre ...b5 gagne de l'espace et pose une question au fou."
+        },
+        "2": {
+          "0": "Les blancs revendiquent le centre. Vous répondez avec le ...d5 symétrique, pas une haie passive.",
+          "2": "Le Gambit de la Dame : les Blancs proposent c4 pour éloigner votre pion d. Ne vous accrochez pas au pion.",
+          "4": "Dos blanc c4 et yeux d5. Votre ...e6 garde le centre solide.",
+          "6": "L'épingle sur votre chevalier. Cela a l'air agressif, mais votre ...Be7 le casse tout simplement.",
+          "8": "Les blancs libèrent le fou f1 et solidifient d4. Le prix : le fou c1 est enfermé pour l'instant.",
+          "10": "Développement normal. Les blancs n'ont pas engagé la reine, donc votre ...Cbd7 est en sécurité.",
+          "12": "Les blancs placent la tour sur la colonne c, en visant votre c6/c7. Votre ...c6 doit être chronométré avec soin.",
+          "14": "Le blanc se développe et les yeux h7. C'est le moment : ...dxc4 fait bouger à nouveau le fou.",
+          "16": "Les blancs reprennent et pointent en f7. Votre ...b5 gagne de l'espace et pose une question au fou."
+        },
+        "4": {
+          "0": "Le blanc se développe avant Cc3 — flexible.",
+          "2": "L'offre de pions Queen's Gambit.",
+          "4": "Les blancs développent et préparent Cc3.",
+          "6": "Les blancs soutiennent c4 et se développent.",
+          "8": "Le blanc se développe et s'épingle.",
+          "10": "Les blancs solidifient d4 et libèrent le fou f1.",
+          "12": "L'évêque recule pour garder l'épingle.",
+          "14": "Les Blancs échangent pour émousser votre idée ...Ne4.",
+          "16": "Les blancs placent la tour sur la colonne C.",
+          "18": "Le blanc se développe et les yeux h7.",
+          "20": "Les blancs reprennent avec la tour, laissant b2 et a2 libres.",
+          "22": "Les blancs récupèrent le pion, mais votre ...b5 vient avec le tempo."
+        },
+        "5": {
+          "0": "Le blanc se développe avant Cc3 — flexible.",
+          "2": "L'offre de pions Queen's Gambit.",
+          "4": "Les blancs développent et préparent Cc3.",
+          "6": "Les blancs soutiennent c4 et se développent.",
+          "8": "Le blanc se développe et s'épingle.",
+          "10": "Les blancs solidifient d4 et libèrent le fou f1.",
+          "12": "L'évêque recule pour garder l'épingle.",
+          "14": "Les Blancs échangent pour émousser votre idée ...Ne4.",
+          "16": "Les blancs placent la tour sur la colonne C.",
+          "18": "Le blanc se développe et les yeux h7.",
+          "20": "Les blancs reprennent avec la tour, laissant b2 et a2 libres.",
+          "22": "Les blancs récupèrent le pion, mais votre ...b5 vient avec le tempo."
+        },
+        "6": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "Le Gambit de la Dame.",
+          "4": "Les blancs échangent en d5, se dirigeant vers la structure de Carlsbad.",
+          "6": "Le blanc se développe et s'épingle.",
+          "8": "Les blancs solidifient d4.",
+          "10": "Le blanc se développe et les yeux h7.",
+          "12": "White termine son développement.",
+          "14": "Châteaux blancs.",
+          "16": "Les blancs doivent décider comment rencontrer le chevalier en e4."
+        },
+        "7": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "Le Gambit de la Dame.",
+          "4": "Les blancs soutiennent c4 et se développent.",
+          "6": "White choisit la configuration silencieuse e3.",
+          "8": "Les blancs développent le fou.",
+          "10": "White termine son développement.",
+          "12": "Châteaux blancs."
+        }
+      }
+    },
+    "beat-queens-gambit-1": {
+      "title": "Hit d4 : le break ...c5 et l'attaque minoritaire",
+      "intro": "Le joueur du Queen's Gambit veut avoir les mains libres du côté du roi. Vos plans suppriment cela : frappez d4 avec ... c5, échangez les bonnes pièces et affrontez l'attaque minoritaire avec ... Ce4.",
+      "steps": [
+        "Le pion c4 a disparu et le fou blanc a passé deux coups pour atteindre c4. Le pion d4 est maintenant la cible : ... c5 l'atteint, et chaque échange sur d4 laisse aux Blancs un pion fixe et exposé.",
+        "Pourquoi ...c5 est-il le bon plan maintenant ?",
+        "Les blancs lancent l'attaque minoritaire. Posez le chevalier sur le trou et forcez l'échange.",
+        "La structure de Carlsbad. Le plan des Blancs est l'attaque minoritaire : b4-b5, ouvrant la colonne c contre votre pion c6. Votre antidote est ...Ce4 : le chevalier atterrit sur le trou, échange des pièces et bloque l'attaque avant qu'elle ne commence.",
+        "Pourquoi ...Ce4 est-il la bonne réponse à l'attaque minoritaire des Blancs ?",
+        "Rappelez-vous l'antidote de Carlsbad : affrontez l'attaque minoritaire avec ...Ce4 avant qu'elle ne commence.",
+        "Vos plans forment une seule famille : échangez en d4 pour réparer le pion blanc, occupez e4 avec un chevalier et placez les tours sur les colonnes c et e. L'espace des Blancs est réel, mais ce sont vos pièces qui ont des cibles."
+      ],
+      "why": {
+        "1": "...c5 défie le centre. Si les Blancs prennent, votre chevalier ou votre fou reprend et d4 est corrigé ; si les Blancs avancent, le pion devient une cible. Quoi qu'il en soit, l'espace blanc cesse d'être libre.",
+        "2": "Ne4 ! occupe le trou e4 et force les échanges. Après Dc2, ...a5 gagne de l'espace et prépare ...b5. L'attaque b4-b5 des Blancs perd ses pièces avant de commencer.",
+        "4": "L'attaque b4-b5 des Blancs a besoin de pièces pour suivre les pions. ...Ne4 force les échanges, occupe la faible case e4 et vous donne votre mot à dire au milieu de partie au lieu de vous défendre passivement du côté dame."
+      },
+      "options": {
+        "1": [
+          "Il frappe d4 et ouvre la position alors que les pièces blanches ne sont toujours pas coordonnées.",
+          "Il gagne le fou c4",
+          "Cela oblige les Blancs à échanger des reines"
+        ],
+        "4": [
+          "Il échange des pièces et plante un chevalier sur le trou que les pions blancs ne peuvent pas contester.",
+          "Il gagne immédiatement le pion b2",
+          "Il prépare ...g5 contre le roi blanc"
+        ]
+      },
+      "notes": {
+        "5": {
+          "1": "Réclamez le centre.",
+          "3": "Ouvrez l'évêque f8.",
+          "5": "Reprise vers le centre. Le pion d5 est votre avantage spatial.",
+          "7": "Développer et contrôler e4.",
+          "9": "Préparez ...dxc4 et ...b5 ; le pion c6 couvre également d5.",
+          "11": "Le fou soutient ...c5 et ...dxc4.",
+          "13": "Le chevalier soutient ...e5 et libère f6.",
+          "15": "King coffre-fort avant l'ouverture du centre.",
+          "17": "La tour regarde le fichier électronique et soutient ...Ce4.",
+          "19": "L’antidote : occuper le trou, forcer les échanges et bloquer l’attaque minoritaire."
+        }
+      },
+      "theirNotes": {
+        "5": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "Le Gambit de la Dame.",
+          "4": "Les blancs échangent en d5, se dirigeant vers la structure de Carlsbad.",
+          "6": "Le blanc se développe et s'épingle.",
+          "8": "Les blancs solidifient d4.",
+          "10": "Le blanc se développe et les yeux h7.",
+          "12": "White termine son développement.",
+          "14": "Châteaux blancs.",
+          "16": "Les blancs préparent l'attaque minoritaire avec Rab1.",
+          "18": "Les blancs doivent maintenant décider comment rencontrer le chevalier en e4."
+        }
+      }
+    },
+    "beat-queens-gambit-2": {
+      "title": "Pièges du Queen's Gambit : le grab b5 et le tour e4",
+      "intro": "Les joueurs du système blanc posent également des appâts : saisissant le pion b5 et prenant le chevalier e4 trop tôt. Apprenez à les voir, à les éviter et à retourner les mêmes idées contre les Blancs.",
+      "steps": [
+        "Les blancs voient un pion libre en b5. C'est l'appât : b5 est défendu par c6, et le saisir avec le fou fait perdre une pièce au profit de ...cxb5. La chaîne de pions est un piège, pas une faiblesse.",
+        "Qu'est-ce qui devrait empêcher les Blancs de saisir b5 ?",
+        "Punissez de mémoire le grab b5 : la chaîne se défend, et ...cxb5 gagne une pièce.",
+        "Les blancs ont immédiatement pris votre chevalier e4. C'est ça le piège à l'envers : la capture n'est pas gratuite car votre fou en g5 est suspendu et l'intermezzo vient en premier.",
+        "Blanc attrapa le chevalier. Prenez d'abord le fou libre, puis reprenez-le avec la reine.",
+        "Les blancs lancent l'attaque minoritaire avec Rab1. N'attendez pas b4-b5 : ...Ce4 force désormais l'échange qui retire l'aiguillon aux pions.",
+        "Les blancs sont prêts pour b4-b5. Quel est votre meilleur antidote pratique ?"
+      ],
+      "why": {
+        "1": "b5 n'est pas libre : le pion c6 le garde. Fxb5 cxb5 gagne une pièce entière pour un pion. Le gain de place ...b5 est sûr précisément parce que la chaîne se soutient.",
+        "4": "Bxg5 ! d'abord. Après Cxg5, Qxg5 remporte le fou et laisse nues les cases sombres du côté roi des Blancs. Prendre e4 immédiatement permettrait aux Blancs de reprendre avec le chevalier et de garder le fou.",
+        "6": "...Ce4 ! échange une paire de pièces, bloque les plans du fichier b et donne une cible à votre tour en e8. ...b5 ne fait qu'affaiblir c5 et invite a4 ; ...g6 ne fait rien contre l'attaque minoritaire."
+      },
+      "options": {
+        "1": [
+          "Le pion b5 est défendu par c6, donc ...cxb5 remporte le fou",
+          "Le pion b5 est empoisonné par un partenaire de rang inférieur",
+          "Le fou des Blancs est épinglé à la reine"
+        ],
+        "6": [
+          "...Ne4 — occupe le trou et force les échanges",
+          "...b5 — prendre de l'espace du côté reine",
+          "...g6 — préparer une attaque du côté du roi"
+        ]
+      },
+      "notes": {
+        "2": {
+          "1": "Réclamez le centre.",
+          "3": "Ouvrez l'évêque f8.",
+          "5": "Développez et appuyez sur c4.",
+          "7": "L'évêque soutient ...dxc4.",
+          "9": "Roi en sécurité.",
+          "11": "Le chevalier soutient ...c5 et libère f6.",
+          "13": "Préparez ...dxc4 et ...b5.",
+          "15": "Prenez maintenant : la reconquête coûte un certain temps aux Blancs.",
+          "17": "Offrez le pion b5 comme appât. Le pion c6 le défend.",
+          "19": "Le fou prend la longue diagonale et attend.",
+          "21": "White attrapa l'hameçon. ...cxb5 gagne le fou."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "Le Gambit de la Dame.",
+          "4": "Dos blanc c4.",
+          "6": "Épingles blanches.",
+          "8": "Les blancs solidifient d4.",
+          "10": "Le blanc se développe.",
+          "12": "Les blancs placent la tour sur la colonne C.",
+          "14": "Les blancs développent le fou.",
+          "16": "Les blancs reprennent sur c4.",
+          "18": "Les blancs font reculer le fou.",
+          "20": "Les blancs attrapent b5 – l'appât."
+        }
+      }
+    },
+    "beat-stonewall-setup": {
+      "title": "Briser le mur de pierre dès le premier coup",
+      "intro": "Les blancs construisent un mur sur e3 et f4 pour lancer une attaque côté roi. Votre réponse : frappez d4 avec ...c5, défiez le fou attaquant avec ...Bd6 et utilisez le trou e4 laissé par les pions blancs.",
+      "steps": [
+        "La configuration anti-Stonewall : des pions en d5 et c5, le fou en d6 défiant le meilleur attaquant blanc, et ...b6 préparant ...Fb7. Le mur blanc contrôle e5 mais laisse e4 faible – cette case est votre maison à long terme.",
+        "Jouez la ligne principale anti-Stonewall. Suivez les raisons : ...c5 d'abord, puis ...Bd6, puis ...b6.",
+        "La ligne principale de mémoire.",
+        "Pourquoi ...Fd6 vient-il avant le roque ?",
+        "Les blancs jouent f4 en même temps. Frappez avec ...c5, puis libérez le fou c8 avec ...Ff5.",
+        "La première ligne f4 de mémoire.",
+        "Les blancs retardent Cf3. De mémoire : la même recette ...c5, ...Bd6, ...b6.",
+        "Les blancs développent le cavalier avant c3. De mémoire : ...b6 et ...Bb7 se battent pour la longue diagonale.",
+        "Le schéma est toujours le même : ...c5 frappe d4, ...Bd6 ou ...Ff5 s'occupe du fou attaquant, et le trou e4 reste. Le mur des Blancs est solide mais lent : vos pièces prennent le dessus."
+      ],
+      "why": {
+        "3": "Toute l'attaque des Blancs est construite autour de Fd3 visant h7. ...Bd6 propose l'échange ; si les Blancs prennent, votre reine reprend et l'attaque perd sa pièce principale. Le roque peut attendre un coup."
+      },
+      "options": {
+        "3": [
+          "Il défie le meilleur fou attaquant des Blancs et contrôle e5",
+          "Il prépare ...e5 immédiatement",
+          "Il gagne le pion f4"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Prenez le centre. Le Stonewall est également un système noir : le même mur fonctionne avec des couleurs inversées.",
+          "3": "Développer et regarder l'e4. Le mur e3/f4 des Blancs laissera e4 faible – c'est votre futur avant-poste.",
+          "5": "Supportez d5 et ouvrez le fou f8. Le fou c8 est la pièce problématique, alors planifiez son itinéraire maintenant.",
+          "7": "Appuyez immédiatement sur d4. Les blancs veulent avoir les mains libres pour l'attaque du côté roi ; posez d'abord la question centrale.",
+          "9": "Appuyez sur d4 et préparez...cxd4. Chaque échange qui laisse les Blancs avec un pion isolé vous aide.",
+          "11": "Défiez le fou attaquant des Blancs. Si les Blancs échangent, votre reine reprend et l'attaque perd son fer de lance.",
+          "13": "King coffre-fort avant l'ouverture du centre. Le pion f4 des Blancs rend le fichier e dangereux.",
+          "15": "Commencez la route des évêques. ...Fb7 ou ...Ba6 se battront pour les commandes Bd3 des Blancs en longue diagonale."
+        },
+        "2": {
+          "1": "Prenez le centre. Le Stonewall est également un système noir : le même mur fonctionne avec des couleurs inversées.",
+          "3": "Développer et regarder l'e4. Le mur e3/f4 des Blancs laissera e4 faible – c'est votre futur avant-poste.",
+          "5": "Supportez d5 et ouvrez le fou f8. Le fou c8 est la pièce problématique, alors planifiez son itinéraire maintenant.",
+          "7": "Appuyez immédiatement sur d4. Les blancs veulent avoir les mains libres pour l'attaque du côté roi ; posez d'abord la question centrale.",
+          "9": "Appuyez sur d4 et préparez...cxd4. Chaque échange qui laisse les Blancs avec un pion isolé vous aide.",
+          "11": "Défiez le fou attaquant des Blancs. Si les Blancs échangent, votre reine reprend et l'attaque perd son fer de lance.",
+          "13": "King coffre-fort avant l'ouverture du centre. Le pion f4 des Blancs rend le fichier e dangereux.",
+          "15": "Commencez la route des évêques. ...Fb7 ou ...Ba6 se battront pour les commandes Bd3 des Blancs en longue diagonale."
+        },
+        "4": {
+          "1": "Prenez le centre.",
+          "3": "Développer et regarder l'e4.",
+          "5": "Frappez avant que les Blancs ne terminent le mur. Si vous attendez, ...e5 devient impossible et vous êtes coincé.",
+          "7": "Développer avec pression. Les blancs doivent décider s'ils doivent prendre c5 ou conserver le centre.",
+          "9": "Échangez en d4. Le pion c des Blancs reprend et le pion d4 devient une cible à long terme.",
+          "11": "Libérez le mauvais fou avant que ...e6 ne le verrouille. C'est tout l'intérêt de retarder ...e6.",
+          "13": "Échangez les fous aux carrés clairs. Le fou attaquant des Blancs disparaît et votre reine reprend.",
+          "15": "Maintenant ...e6 est en sécurité : le fou est déjà en dehors de la chaîne de pions."
+        },
+        "5": {
+          "1": "Prenez le centre.",
+          "3": "Développer et regarder l'e4.",
+          "5": "Frappez avant que les Blancs ne terminent le mur. Si vous attendez, ...e5 devient impossible et vous êtes coincé.",
+          "7": "Développer avec pression. Les blancs doivent décider s'ils doivent prendre c5 ou conserver le centre.",
+          "9": "Échangez en d4. Le pion c des Blancs reprend et le pion d4 devient une cible à long terme.",
+          "11": "Libérez le mauvais fou avant que ...e6 ne le verrouille. C'est tout l'intérêt de retarder ...e6.",
+          "13": "Échangez les fous aux carrés clairs. Le fou attaquant des Blancs disparaît et votre reine reprend.",
+          "15": "Maintenant ...e6 est en sécurité : le fou est déjà en dehors de la chaîne de pions."
+        },
+        "6": {
+          "1": "Prenez le centre.",
+          "3": "Développer et regarder l'e4.",
+          "5": "Supportez d5 et ouvrez le fou f8.",
+          "7": "Frappez d4 avant que les Blancs ne terminent le mur.",
+          "9": "Appuyez sur d4 et préparez...cxd4.",
+          "11": "Défiez l’évêque attaquant.",
+          "13": "Roi en sécurité.",
+          "15": "Commencez la route des évêques."
+        },
+        "7": {
+          "1": "Prenez le centre.",
+          "3": "Développer et regarder l'e4.",
+          "5": "Supportez d5 et ouvrez le fou f8.",
+          "7": "Frappez d4 avant que le mur ne soit terminé.",
+          "9": "Développer et soutenir e5. Le f4 des Blancs est déjà apparu, donc votre ...c5 est à l'heure.",
+          "11": "Fianchetto, évêque de la reine. ...Fb7 se bat pour les commandes Bd3 des Blancs en longue diagonale.",
+          "13": "Les blancs solidifient d4. Votre fou en e7 soutient ...cxd4 et protège le roi.",
+          "15": "Roi en sécurité. La configuration est terminée et le trou e4 reste."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les blancs choisissent le Stonewall : e3 soutient d4 et prépare Bd3.",
+          "2": "Le fou vise h7 – toute l’attaque blanche pointe ici.",
+          "4": "Le mur est terminé : e3 et f4 contrôlent e5 et préparent Ce5.",
+          "6": "Les blancs solidifient d4 et préparent Cbd2.",
+          "8": "White développe et prend en charge e5.",
+          "10": "Châteaux blancs.",
+          "12": "Le chevalier se dirige vers e5 — l'avant-poste que vos ...Bd6 et ...c5 doivent contester.",
+          "14": "Les blancs sont prêts pour Ce5 et la tour."
+        },
+        "2": {
+          "0": "Les blancs choisissent le Stonewall : e3 soutient d4 et prépare Bd3.",
+          "2": "Le fou vise h7 – toute l’attaque blanche pointe ici.",
+          "4": "Le mur est terminé : e3 et f4 contrôlent e5 et préparent Ce5.",
+          "6": "Les blancs solidifient d4 et préparent Cbd2.",
+          "8": "White développe et prend en charge e5.",
+          "10": "Châteaux blancs.",
+          "12": "Le chevalier se dirige vers e5 — l'avant-poste que vos ...Bd6 et ...c5 doivent contester.",
+          "14": "Les blancs sont prêts pour Ce5 et la tour."
+        },
+        "4": {
+          "0": "Les blancs choisissent le Stonewall.",
+          "2": "Les blancs se précipitent sur le mur – votre ...c5 doit arriver immédiatement.",
+          "4": "Le mur est terminé.",
+          "6": "Les blancs solidifient d4.",
+          "8": "Le blanc se développe.",
+          "10": "Les blancs reprennent avec le pion c, laissant d4 isolé.",
+          "12": "Les blancs développent le fou attaquant.",
+          "14": "Les blancs reprennent avec la reine ; l'attaque a perdu son évêque."
+        },
+        "5": {
+          "0": "Les blancs choisissent le Stonewall.",
+          "2": "Les blancs se précipitent sur le mur – votre ...c5 doit arriver immédiatement.",
+          "4": "Le mur est terminé.",
+          "6": "Les blancs solidifient d4.",
+          "8": "Le blanc se développe.",
+          "10": "Les blancs reprennent avec le pion c, laissant d4 isolé.",
+          "12": "Les blancs développent le fou attaquant.",
+          "14": "Les blancs reprennent avec la reine ; l'attaque a perdu son évêque."
+        },
+        "6": {
+          "0": "Les blancs choisissent le Stonewall.",
+          "2": "Les blancs développent le fou en premier.",
+          "4": "Les blancs retardent Cf3 et maintiennent le chevalier en d2.",
+          "6": "Les blancs solidifient d4.",
+          "8": "Le blanc complète le mur.",
+          "10": "Le blanc se développe.",
+          "12": "Châteaux blancs.",
+          "14": "Les blancs sont prêts pour Ce5."
+        },
+        "7": {
+          "0": "Les blancs revendiquent le centre.",
+          "2": "Les blancs se développent avant e3.",
+          "4": "Blanc construit le Stonewall.",
+          "6": "Les blancs développent le fou attaquant.",
+          "8": "Les blancs complètent le mur et développent le chevalier.",
+          "10": "Les blancs solidifient d4.",
+          "12": "Châteaux blancs.",
+          "14": "Les blancs sont prêts pour Ce5."
+        }
+      }
+    },
+    "beat-stonewall-1": {
+      "title": "Le trou e4 et la lime c",
+      "intro": "Le mur blanc contrôle e5 mais ne peut pas couvrir e4. Vos projets : plantez-y un chevalier, échangez en d4 pour réparer le pion blanc et ouvrez la colonne C pour les tours.",
+      "steps": [
+        "Comptez les carrés. Les pions blancs en c3, d4, e3 et f4 contrôlent e5 — mais rien ne contrôle e4. Un chevalier noir en e4 ne peut pas être expulsé par un pion et il attaque d2, f2 et c5.",
+        "Pourquoi e4 est-il un carré si fort pour les Noirs ?",
+        "Les blancs ont doublé leurs chevaliers et aucun pion ne peut toucher e4. Faites atterrir le chevalier et commencez le jeu à l'aile-dame.",
+        "Échanger sur d4 n'est pas une simplification pour les Blancs : cela crée un pion d4 isolé. Réparez-le, bloquez-le et le fichier C devient le vôtre.",
+        "Pourquoi ...cxd4 est-il un bon échange pour les Noirs ?",
+        "Rappelez-vous le plan : échangez en d4, libérez le fou et réparez les isolani.",
+        "Votre liste de contrôle du milieu de partie : le chevalier en e4, les tours en c8 et e8 et la pression sur d4. L'attaque des Blancs a besoin de pièces proches du roi – vos échanges les enlèvent."
+      ],
+      "why": {
+        "1": "Les pions Stonewall en c3, d4, e3 et f4 pointent tous en e5. e4 est le trou derrière eux : un chevalier y est à l'abri des pions et touche d2, f2 et c5.",
+        "2": "Ne4 ! occupe le trou. Les blancs ne peuvent pas le défier avec un pion, et ...a5 suit pour réparer l'aile dame. Le chevalier en e4 vaut ici plus qu'un pion.",
+        "4": "Après cxd4, le pion d4 des Blancs n'a plus de pion voisin pour le défendre. Vos pièces peuvent s'y empiler et la colonne C s'ouvre pour vos tours. C’est un plus à long terme, pas une simplification."
+      },
+      "options": {
+        "1": [
+          "Les pions blancs contrôlent e5 mais aucun d'entre eux ne peut attaquer e4.",
+          "C'est la seule case que le chevalier noir peut atteindre",
+          "Il gagne un pion de force"
+        ],
+        "4": [
+          "Il laisse les Blancs avec un pion d4 isolé et ouvre la file c",
+          "Il gagne un pion",
+          "Cela libère la case e4 pour les Blancs"
+        ]
+      },
+      "notes": {
+        "5": {
+          "1": "Prenez le centre.",
+          "3": "Développer et regarder l'e4.",
+          "5": "Frappez d4 avant que le mur ne soit terminé.",
+          "7": "Développer avec pression.",
+          "9": "Échange en d4 : le pion c des Blancs reprend et d4 devient isolé.",
+          "11": "Libérez le mauvais évêque.",
+          "13": "Échangez les fous aux carrés clairs.",
+          "15": "Soutenez le centre et préparez...e5."
+        }
+      },
+      "theirNotes": {
+        "5": {
+          "0": "Les blancs choisissent le Stonewall.",
+          "2": "Les blancs se précipitent sur le mur.",
+          "4": "Le mur est terminé.",
+          "6": "Les blancs solidifient d4.",
+          "8": "Le blanc se développe.",
+          "10": "Les blancs reprennent avec le pion c.",
+          "12": "Les blancs développent le fou attaquant.",
+          "14": "Les blancs reprennent avec la reine."
+        }
+      }
+    },
+    "beat-stonewall-2": {
+      "title": "Pièges Stonewall : le cadeau grec et la tempête g4",
+      "intro": "Les joueurs de Stonewall adorent le cadeau grec et la tempête de pions g4. Ce sont deux pièges que vous pouvez voir venir, éviter et transformer en contre-jeu sur le trou e4.",
+      "steps": [
+        "Les blancs sacrifient en h7. Le don grec ne fonctionne qu'avec un chevalier prêt à sauter en g5 et une reine venant en file h. Ici, les Blancs n'ont ni l'un ni l'autre — le fou est tout simplement perdu.",
+        "Pourquoi Bxh7+ échoue-t-il ici ?",
+        "Voyez le cadeau grec arriver et réfutez-le : ...Cxh7, et l'attaque est terminée.",
+        "Les blancs poussent g4 pour faire exploser votre roi. Le pion est lâche et la case e4 est soudainement disponible : prenez d'abord, puis frappez le centre.",
+        "Le pion g4 des Blancs n'est pas soutenu. Prenez-le et rencontrez la poussée centrale.",
+        "Les blancs ont doublé leurs chevaliers et aucun pion ne peut toucher e4. C'est le signal : ... Ce4 plante une pièce que les Blancs ne peuvent pas contester et commence le jeu à l'aile dame.",
+        "Le trou e4 est ouvert. Faites atterrir le chevalier, puis réparez l'aile reine."
+      ],
+      "why": {
+        "1": "Le cadeau grec a besoin de Cg5+ après ... Kxh7. Le chevalier blanc est en f3 et ne peut pas atteindre g5 en un seul coup, donc ... Cxh7 gagne un fou entier pour un pion. Ne paniquez pas, comptez les attaquants.",
+        "4": "Cxg4 ! remporte le pion. Après Qe2, ...f6 tient le centre et prépare ...e5. L'attaque des Blancs s'est essoufflée et vos pièces sont libres.",
+        "6": "Ne4 ! ne peut pas être frappé par un pion. Après Dc2, ...a5 gagne de l'espace et prépare ...b5. Le mur des Blancs est devenu une cage pour leurs propres pièces."
+      },
+      "options": {
+        "1": [
+          "Il n'y a pas de cavalier pour suivre g5, donc ... Cxh7 gagne simplement le fou.",
+          "Le pion h7 est défendu par la tour",
+          "La reine des blancs n'est pas de la bonne couleur"
+        ]
+      },
+      "notes": {
+        "2": {
+          "1": "Prenez le centre.",
+          "3": "Développer et regarder l'e4.",
+          "5": "Supportez d5 et ouvrez le fou f8.",
+          "7": "Appuyez sur d4.",
+          "9": "Pression d4.",
+          "11": "Défiez l’évêque attaquant.",
+          "13": "Roi en sécurité.",
+          "15": "Commencez la route des évêques.",
+          "17": "Sacs blancs sur h7. Prenez l’évêque : il n’y a pas de suite."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Les blancs choisissent le Stonewall.",
+          "2": "Les blancs développent le fou.",
+          "4": "Le blanc complète le mur.",
+          "6": "Les blancs solidifient d4.",
+          "8": "Le blanc se développe.",
+          "10": "Châteaux blancs.",
+          "12": "Les blancs sont prêts pour Ce5.",
+          "14": "Les blancs préparent la levée de la tour.",
+          "16": "Les blancs jouent le don grec — mais il n'est pas là."
+        }
+      }
+    },
+    "beat-vienna-setup": {
+      "title": "Affronte la Viennoise dès le premier coup",
+      "intro": "Tu vas répondre à la Viennoise à la main : contrer le gambit avec ...d5, utiliser la capture Frankenstein-Dracula contre Fc4 et rester actif contre les versions calmes.",
+      "steps": [
+        "Voici l'image de l'anti-gambit : votre cavalier est solide en e4, votre roi est en sécurité, et les Blancs doivent encore justifier l'affaiblissement f4. Construisez la route vous-même.",
+        "Jouez la réponse principale au gambit de Vienne, guidé coup par coup.",
+        "Répétez de mémoire l'antidote au gambit de Vienne.",
+        "Pourquoi ...d5 est-il la réponse clé au gambit de Vienne ?",
+        "Les Blancs choisissent Bc4. Parcourez soigneusement la contre-attaque Frankenstein-Dracula.",
+        "Répétez de mémoire la défense Frankenstein-Dracula.",
+        "Les Blancs jouent la Vienne calme. De mémoire, clouez le cavalier important et terminez le développement.",
+        "Les Blancs fianchettent. De mémoire, frappez au centre avant que le fou ne devienne fort.",
+        "Vous maîtrisez maintenant quatre réponses à la Vienne. La règle est simple : répondez à f4 par ...d5, à Bc4 par une capture tactique, et au jeu lent par un développement actif."
+      ],
+      "why": {
+        "3": "Le gambit veut ...exf4, quand e5 chasse votre cavalier et que les Blancs bâtissent un large centre. ...d5 contre-attaque immédiatement, pour que le cavalier arrive ensuite en e4 avec un but."
+      },
+      "options": {
+        "3": [
+          "Il conteste le centre avant que les Blancs ne puissent chasser le cavalier par e5",
+          "Il gagne immédiatement le pion f4",
+          "Il empêche les Blancs de développer un jour la dame"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Contre au centre ; accepter f4 ne fait qu'aider les Blancs à chasser ton cavalier.",
+          "7": "Regagne le pion et place le cavalier là où les Blancs devront y consacrer du temps.",
+          "9": "Nourris le cavalier au lieu de le reculer ; ton large centre est l'antidote.",
+          "11": "Développe et couvre le roi avant d'ouvrir la colonne e.",
+          "13": "Roque hors du centre avec matériel égal et pièces actives."
+        },
+        "2": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Contre au centre ; accepter f4 ne fait qu'aider les Blancs à chasser ton cavalier.",
+          "7": "Regagne le pion et place le cavalier là où les Blancs devront y consacrer du temps.",
+          "9": "Nourris le cavalier au lieu de le reculer ; ton large centre est l'antidote.",
+          "11": "Développe et couvre le roi avant d'ouvrir la colonne e.",
+          "13": "Roque hors du centre avec matériel égal et pièces actives."
+        },
+        "4": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Prends le pion : si les Blancs le regagnent, ...d5 fourche fou et cavalier.",
+          "7": "Reculez en gagnant du temps, en attaquant le fou c4 et en couvrant f7.",
+          "9": "Développe le fou et prépare le roque ; des coups calmes désamorcent Qh5.",
+          "11": "Développe vers le centre et augmente la pression sur la position lâche des Blancs."
+        },
+        "5": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Prends le pion : si les Blancs le regagnent, ...d5 fourche fou et cavalier.",
+          "7": "Reculez en gagnant du temps, en attaquant le fou c4 et en couvrant f7.",
+          "9": "Développe le fou et prépare le roque ; des coups calmes désamorcent Qh5.",
+          "11": "Développe vers le centre et augmente la pression sur la position lâche des Blancs."
+        },
+        "6": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Développe symétriquement et contrôle d4 ; maintenant les Blancs doivent déclarer un plan.",
+          "7": "Cloue le cavalier qui garde e4 et prépare à défaire la coordination des Blancs.",
+          "9": "Roque avant que la tension centrale n'ouvre le jeu.",
+          "11": "Sécurise e5 et ouvre le fou des cases claires sans affaiblir le roi."
+        },
+        "7": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Frappe avant que le fianchetto ne se stabilise ; le centre compte plus que la symétrie.",
+          "7": "Reprends activement et centralise le cavalier au lieu de cacher la dame.",
+          "9": "Échange au bon moment, laissant les Blancs avec des pions séparés à l'aile dame.",
+          "11": "Développe activement et vise f2 pendant que les Blancs reconstruisent le centre."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs offrent le pion f, espérant que l'acceptation permette à e5 de chasser ton cavalier.",
+          "6": "Les Blancs éliminent votre pion central et ouvrent la colonne f avant de développer.",
+          "8": "Les Blancs attaquent e4 rapidement, mais la dame bloque désormais le cavalier roi.",
+          "10": "Les Blancs construisent le large centre que le gambit était censé acheter.",
+          "12": "Les Blancs se développent autour de la dame et préparent un rattrapage sûr."
+        },
+        "2": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs offrent le pion f, espérant que l'acceptation permette à e5 de chasser ton cavalier.",
+          "6": "Les Blancs éliminent votre pion central et ouvrent la colonne f avant de développer.",
+          "8": "Les Blancs attaquent e4 rapidement, mais la dame bloque désormais le cavalier roi.",
+          "10": "Les Blancs construisent le large centre que le gambit était censé acheter.",
+          "12": "Les Blancs se développent autour de la dame et préparent un rattrapage sûr."
+        },
+        "4": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs visent f7 et espèrent que ta capture du cavalier n'est que de la gourmandise.",
+          "6": "Les Blancs attaquent e5 et visent f7, cherchant à transformer la position en piège.",
+          "8": "Les Blancs gardent le fou pointé sur f7 pour un futur coup à découvert.",
+          "10": "Les Blancs se développent enfin et cherchent Nb5 ou la pression sur e5."
+        },
+        "5": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs visent f7 et espèrent que ta capture du cavalier n'est que de la gourmandise.",
+          "6": "Les Blancs attaquent e5 et visent f7, cherchant à transformer la position en piège.",
+          "8": "Les Blancs gardent le fou pointé sur f7 pour un futur coup à découvert.",
+          "10": "Les Blancs se développent enfin et cherchent Nb5 ou la pression sur e5."
+        },
+        "6": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs se développent normalement et peuvent transposer vers des structures italiennes plus calmes.",
+          "6": "Les Blancs visent f7 mais n'ont plus le même saut de dame précoce.",
+          "8": "Les Blancs sortent le roi du centre avant que la tension ne se brise.",
+          "10": "Les Blancs gardent le centre compact et attendent que ton fou se décide."
+        },
+        "7": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs choisissent un fianchetto lent et espèrent contrôler le centre à distance.",
+          "6": "Les Blancs échangent au centre et tentent de forcer votre cavalier à se déclarer.",
+          "8": "Les Blancs placent le fou sur la grande diagonale et font pression sur votre cavalier.",
+          "10": "Les Blancs acceptent des pions séparés pour conserver une large structure centrale."
+        }
+      }
+    },
+    "beat-vienna-1": {
+      "title": "Exploite le relâchement de la Viennoise",
+      "intro": "La Viennoise cache son agression derrière Cc3, mais f4 affaiblit le roi et Df3 peut bloquer le propre cavalier blanc. Apprends comment les Noirs transforment ces coûts en contre-jeu central.",
+      "steps": [
+        "La position du gambit est un reçu. Les Blancs ont ouvert la colonne f et bâti d4-e5, mais le roi est plus exposé et la dame a dépensé un coup en f3. Vos pièces sont naturelles et sûres.",
+        "Pourquoi prendre le pion f4 est-il généralement une erreur pour les Noirs ?",
+        "Les Blancs viennent de pousser f4. Choisissez le coup qui ôte au gambit son point.",
+        "Bc4 ressemble à un coup de développement normal, mais Nc3 bloque le pion c et f2 est fragile. ...Nxe4 teste si les Blancs comprennent les tactiques Frankenstein-Dracula.",
+        "Utilisez l'ordre de coups relâché. Prenez le pion central, puis revenez par une fourchette.",
+        "Reconstruisez de mémoire l'antidote au gambit, en terminant avec le cavalier solide et le roi roqué.",
+        "Qf3 est rapide mais coûteux. La dame bloque le cavalier roi, si bien que les Blancs ont souvent besoin d'un développement maladroit par Nge2. Les Noirs peuvent renforcer e4 au lieu de fuir."
+      ],
+      "why": {
+        "1": "Après ...exf4 les Blancs jouent e5 et le cavalier n'a plus de case vers l'avant. Le pion du gambit coûte peu aux Blancs car les Noirs paient en temps, en contrôle du centre et en sécurité du roi.",
+        "2": "...d5 ! contre-attaque avant que e5 ne puisse chasser le cavalier. Le centre devient un combat que les Noirs accueillent, non un piège qu'ils acceptent.",
+        "4": "...Nxe4 ! fonctionne car ...d5 fait fourchette sur fou et cavalier après la reprise des Blancs. Les Noirs investissent temporairement une pièce et la récupèrent avec le contrôle du centre."
+      },
+      "options": {
+        "1": [
+          "Les Blancs chassent le cavalier par e5 et gagnent le centre avec tempo",
+          "Le pion f est immédiatement défendu par la dame",
+          "Les Noirs perdent aussitôt le droit de roquer"
+        ]
+      },
+      "notes": {
+        "5": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Contre au centre ; accepter f4 ne fait qu'aider les Blancs à chasser ton cavalier.",
+          "7": "Regagne le pion et place le cavalier là où les Blancs devront y consacrer du temps.",
+          "9": "Nourris le cavalier au lieu de le reculer ; ton large centre est l'antidote.",
+          "11": "Développe et couvre le roi avant d'ouvrir la colonne e.",
+          "13": "Roque hors du centre avec matériel égal et pièces actives."
+        }
+      },
+      "theirNotes": {
+        "5": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs offrent le pion f, espérant que l'acceptation permette à e5 de chasser ton cavalier.",
+          "6": "Les Blancs éliminent votre pion central et ouvrent la colonne f avant de développer.",
+          "8": "Les Blancs attaquent e4 rapidement, mais la dame bloque désormais le cavalier roi.",
+          "10": "Les Blancs construisent le large centre que le gambit était censé acheter.",
+          "12": "Les Blancs se développent autour de la dame et préparent un rattrapage sûr."
+        }
+      }
+    },
+    "beat-vienna-2": {
+      "title": "Les pièges de la Viennoise retournés",
+      "intro": "Les joueurs de Viennoise comptent sur la vitesse : l’appât du pion f4, l’attaque Dh5 et les trucs tactiques autour de f7. Apprends ce qu’ils veulent, puis retourne les mêmes trucs d’ordre de coups contre eux.",
+      "steps": [
+        "Le premier piège de la Vienne est l'acceptation. Le pion f semble libre, mais e5 attend et votre cavalier recule. Contrer par ...d5 supprime le piège avant qu'il ne commence.",
+        "Parcourez de mémoire la route sûre du gambit de Vienne et repérez chaque appât de pion.",
+        "Quel est le signe d'alerte quand les Blancs jouent f4 aussi tôt ?",
+        "Le piège Frankenstein-Dracula commence par Qh5. Les Blancs attaquent e5 et visent f7, espérant que vous paniquiez. Le calme repli ...Nd6 attaque le fou et maintient toutes les cases couvertes.",
+        "Répétez de mémoire la route sûre Frankenstein-Dracula.",
+        "La dame des Blancs s'est avancée. Trouvez le retrait calme du cavalier qui désamorce le piège.",
+        "Les Blancs ont copié la structure italienne sans le bon soutien. Punissez l'ordre de coups relâché.",
+        "La Viennoise n'est dangereuse que si vous acceptez son cadre. Contrez le gambit au centre, répondez calmement aux sorties de dame et utilisez les lignes lentes pour clouer ou échanger les défenseurs clés des Blancs."
+      ],
+      "why": {
+        "2": "f4 précoce est une offre tactique, pas un pion gratuit. Le point est e5 avec tempo et un large centre. Reconnaissez l'appât et répondez au centre.",
+        "5": "...Nd6 ! recule en gagnant du temps. Il attaque le fou c4, couvre f7 et laisse la dame blanche exposée.",
+        "6": "...Nxe4 ! est le contre-piège. Si les Blancs reprennent, ...d5 fourche les pièces et les Noirs gagnent le débat central."
+      },
+      "options": {
+        "2": [
+          "Les Blancs utilisent une poussée de pion comme appât avant de développer le cavalier roi",
+          "Les Blancs ont déjà piégé la dame noire",
+          "Le pion f4 ne pourra plus jamais être défendu"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Contre au centre ; accepter f4 ne fait qu'aider les Blancs à chasser ton cavalier.",
+          "7": "Regagne le pion et place le cavalier là où les Blancs devront y consacrer du temps.",
+          "9": "Nourris le cavalier au lieu de le reculer ; ton large centre est l'antidote.",
+          "11": "Développe et couvre le roi avant d'ouvrir la colonne e.",
+          "13": "Roque hors du centre avec matériel égal et pièces actives."
+        },
+        "4": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Prends le pion : si les Blancs le regagnent, ...d5 fourche fou et cavalier.",
+          "7": "Reculez en gagnant du temps, en attaquant le fou c4 et en couvrant f7.",
+          "9": "Développe le fou et prépare le roque ; des coups calmes désamorcent Qh5.",
+          "11": "Développe vers le centre et augmente la pression sur la position lâche des Blancs."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs offrent le pion f, espérant que l'acceptation permette à e5 de chasser ton cavalier.",
+          "6": "Les Blancs éliminent votre pion central et ouvrent la colonne f avant de développer.",
+          "8": "Les Blancs attaquent e4 rapidement, mais la dame bloque désormais le cavalier roi.",
+          "10": "Les Blancs construisent le large centre que le gambit était censé acheter.",
+          "12": "Les Blancs se développent autour de la dame et préparent un rattrapage sûr."
+        },
+        "4": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs visent f7 et espèrent que ta capture du cavalier n'est que de la gourmandise.",
+          "6": "Les Blancs attaquent e5 et visent f7, cherchant à transformer la position en piège.",
+          "8": "Les Blancs gardent le fou pointé sur f7 pour un futur coup à découvert.",
+          "10": "Les Blancs se développent enfin et cherchent Nb5 ou la pression sur e5."
+        }
+      }
     }
   },
   "bots": {
@@ -6719,6 +8331,30 @@
     "queens-gambit": {
       "name": "Gambit Dame",
       "tagline": "Gagne le centre, puis étouffe avec les plans de Carlsbad"
+    },
+    "beat-catalan": {
+      "name": "Battre le Catalan",
+      "tagline": "Acceptez c4, échangez le fou g2 avec ...Bc6 et rompez avec ...c5"
+    },
+    "beat-english": {
+      "name": "Battre l’Anglaise",
+      "tagline": "Une réponse de sicilienne inversée : frappe vite avec d5, cloue c3 et punis le fianchetto lent"
+    },
+    "beat-italian": {
+      "name": "Battre l’Italienne",
+      "tagline": "Contre-jeu des Deux Cavaliers, réponses à l’Evans et lutte contre c3-d4"
+    },
+    "beat-queens-gambit": {
+      "name": "Battre le Queen's Gambit",
+      "tagline": "Prenez c4, frappez d4 et affrontez l'attaque minoritaire avec ... Ce4"
+    },
+    "beat-stonewall": {
+      "name": "Battre le mur de pierre",
+      "tagline": "Frappez d4 avec ...c5, échangez le fou attaquant et utilisez le trou e4"
+    },
+    "beat-vienna": {
+      "name": "Battre la Viennoise",
+      "tagline": "Réponds à f4 par d5, désamorce Qh5 et utilise le contre Frankenstein-Dracula"
     }
   },
   "glossary": {

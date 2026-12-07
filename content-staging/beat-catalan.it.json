@@ -1,0 +1,281 @@
+{
+ "lessons": {
+  "beat-catalan-setup": {
+   "title": "Incontra il catalano della prima mossa",
+   "intro": "Il catalano è un sistema di fianchetto: il Bianco rinuncia a c4 per aprire la diagonale lunga. La tua risposta: prendi il pedone, restituiscilo alle tue condizioni e scambia l'alfiere g2 con ...Ac6.",
+   "steps": [
+    "La posizione catalana modello: hai accettato c4, sviluppato in sicurezza, e il tuo alfiere in c6 combatte l'alfiere g2 del Bianco. Il bianco ha spazio; hai la struttura più sana e la pausa ...c5.",
+    "Gioca alla linea principale Open Catalan. Seguite le ragioni: accettate c4, arroccate, poi combattete la lunga diagonale.",
+    "L'Open catalano a memoria.",
+    "Perché il Nero gioca...a6 prima di...b5?",
+    "Il bianco gioca per primo Cf3. Funziona la stessa ricetta: ...d5, ...Be7, castello, poi ...dxc4.",
+    "Il primo catalano di Cf3 a memoria.",
+    "Il bianco gioca a4 per fermare...b5. A memoria: colpisci invece il centro con ...c5.",
+    "Il bianco salta in e5. Dalla memoria: ...Cc6, e la cartella b è il tuo compenso.",
+    "Quattro modi, una regola: accettare c4, sviluppare e combattere la lunga diagonale. Se il Bianco si ferma...b5, colpisci il centro con...c5. Se il Bianco salta in e5, scambia e usa la colonna b."
+   ],
+   "why": {
+    "3": "...a6 supporta ...b5 e dà al pedone c4 una casa in cui ritirarsi se a4 del Bianco lo indebolisce. Senza ...a6, ...b5 può essere soddisfatto da a4 e la catena dei pedoni cade a pezzi."
+   },
+   "options": {
+    "3": [
+     "Prepara ...b5 e dà al pedone c4 una casa di ritirata",
+     "Attacca la Donna del Bianco",
+     "Impedisce al Bianco di arroccare"
+    ]
+   },
+   "notes": {
+    "1": {
+     "1": "Sviluppare e mantenere il centro flessibile. Contro il catalano bisogna decidere presto: prendere c4 o restare solidi.",
+     "3": "Apri l'alfiere f8 e prepara ...d5. Il lungo diagonale del catalano è il vero campo di battaglia.",
+     "5": "Rivendica il centro. La configurazione g3 e Bg2 del Bianco è mirata a questa catena di pedoni, quindi rendila concreta.",
+     "7": "Accetta il pedone. Il bianco lo riconquisterà, ma la riconquista costerà tempo e aprirà i tuoi piani ...b5 e ...c5.",
+     "9": "Solido e flessibile. ...Bb4+ è più acuto, ma ...Be7 mantiene il re al sicuro e supporta ...c5.",
+     "11": "Re salvo prima dell'apertura del centro. La Donna del Bianco si sta dirigendo in c2, quindi non ritardare.",
+     "13": "Prepara ...b5 e dai una ritirata al pedone c4. Questo è il piano standard di Open Catalan.",
+     "15": "L'alfiere si sta dirigendo in c6 per combattere l'alfiere g2. Non lasciarlo passivo in c8.",
+     "17": "Scambia l'alfiere lungo in diagonale. Il principale pezzo d'attacco del Bianco scompare e la tua rottura ...c5 acquista forza."
+    },
+    "2": {
+     "1": "Sviluppare e mantenere il centro flessibile. Contro il catalano bisogna decidere presto: prendere c4 o restare solidi.",
+     "3": "Apri l'alfiere f8 e prepara ...d5. Il lungo diagonale del catalano è il vero campo di battaglia.",
+     "5": "Rivendica il centro. La configurazione g3 e Bg2 del Bianco è mirata a questa catena di pedoni, quindi rendila concreta.",
+     "7": "Accetta il pedone. Il bianco lo riconquisterà, ma la riconquista costerà tempo e aprirà i tuoi piani ...b5 e ...c5.",
+     "9": "Solido e flessibile. ...Bb4+ è più acuto, ma ...Be7 mantiene il re al sicuro e supporta ...c5.",
+     "11": "Re salvo prima dell'apertura del centro. La Donna del Bianco si sta dirigendo in c2, quindi non ritardare.",
+     "13": "Prepara ...b5 e dai una ritirata al pedone c4. Questo è il piano standard di Open Catalan.",
+     "15": "L'alfiere si sta dirigendo in c6 per combattere l'alfiere g2. Non lasciarlo passivo in c8.",
+     "17": "Scambia l'alfiere lungo in diagonale. Il principale pezzo d'attacco del Bianco scompare e la tua rottura ...c5 acquista forza."
+    },
+    "4": {
+     "1": "Sviluppare e mantenere il centro flessibile.",
+     "3": "Rivendica il centro. Il bianco non ha ancora fiancheggiato, quindi ...d5 è salvo.",
+     "5": "Apri l'alfiere f8 e prepara ...c5.",
+     "7": "L'alfiere sostiene ...c5 e mantiene il re al sicuro.",
+     "9": "Castello prima dell'apertura del centro.",
+     "11": "Accetta ora il pedone: l'alfiere del Bianco è già impegnato in g2, quindi la riconquista costa un tempo.",
+     "13": "Preparate ...b5 e date una ritirata al pedone.",
+     "15": "L'alfiere si dirige in c6.",
+     "17": "Scambia l'alfiere lungo in diagonale."
+    },
+    "5": {
+     "1": "Sviluppare e mantenere il centro flessibile.",
+     "3": "Rivendica il centro. Il bianco non ha ancora fiancheggiato, quindi ...d5 è salvo.",
+     "5": "Apri l'alfiere f8 e prepara ...c5.",
+     "7": "L'alfiere sostiene ...c5 e mantiene il re al sicuro.",
+     "9": "Castello prima dell'apertura del centro.",
+     "11": "Accetta ora il pedone: l'alfiere del Bianco è già impegnato in g2, quindi la riconquista costa un tempo.",
+     "13": "Preparate ...b5 e date una ritirata al pedone.",
+     "15": "L'alfiere si dirige in c6.",
+     "17": "Scambia l'alfiere lungo in diagonale."
+    },
+    "6": {
+     "1": "Sviluppare e mantenere il centro flessibile.",
+     "3": "Apri l'alfiere f8 e prepara ...d5.",
+     "5": "Rivendica il centro.",
+     "7": "Accetta il pedone.",
+     "9": "Il vescovo sostiene...c5.",
+     "11": "Castello prima dell'apertura del centro.",
+     "13": "Il bianco si è fermato ...b5, quindi colpisci invece il centro: ...c5!",
+     "15": "Riconquista in c5. Il tuo alfiere è attivo e il pedone d4 del Bianco è fisso."
+    },
+    "7": {
+     "1": "Sviluppare e mantenere il centro flessibile.",
+     "3": "Apri l'alfiere f8 e prepara ...d5.",
+     "5": "Rivendica il centro.",
+     "7": "Accetta il pedone.",
+     "9": "Il vescovo sostiene...c5.",
+     "11": "Castello prima dell'apertura del centro.",
+     "13": "Il bianco salta in e5. Sfidalo subito con ...Nc6.",
+     "15": "Ripresa verso il centro. Il file b aperto è il tuo compenso.",
+     "17": "La torre entra in b8. Il pedone extra del Bianco costa tempi e i tuoi pezzi sono attivi."
+    }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Il bianco rivendica il centro.",
+     "2": "L'offerta del pedone catalano.",
+     "4": "Il bianco si sviluppa prima del fidanzamento.",
+     "6": "Fianchetti bianchi: l'alfiere controllerà la lunga diagonale.",
+     "8": "Il bianco completa la lunga diagonale.",
+     "10": "Castelli bianchi.",
+     "12": "Il bianco prepara a4 e Dxc4: il pedone ritorna.",
+     "14": "Il bianco ferma ...b5 e fissa il lato di Donna.",
+     "16": "Il bianco riconquista il pedone e guarda il tuo lato di re."
+    },
+    "2": {
+     "0": "Il bianco rivendica il centro.",
+     "2": "L'offerta del pedone catalano.",
+     "4": "Il bianco si sviluppa prima del fidanzamento.",
+     "6": "Fianchetti bianchi: l'alfiere controllerà la lunga diagonale.",
+     "8": "Il bianco completa la lunga diagonale.",
+     "10": "Castelli bianchi.",
+     "12": "Il bianco prepara a4 e Dxc4: il pedone ritorna.",
+     "14": "Il bianco ferma ...b5 e fissa il lato di Donna.",
+     "16": "Il bianco riconquista il pedone e guarda il tuo lato di re."
+    },
+    "4": {
+     "0": "Il bianco rivendica il centro.",
+     "2": "Il bianco si sviluppa prima di c4.",
+     "4": "Fianchetti bianchi.",
+     "6": "Il bianco completa la lunga diagonale.",
+     "8": "Castelli bianchi.",
+     "10": "Il bianco offre il pedone del Gambetto di Donna.",
+     "12": "Il bianco si prepara a riconquistare c4.",
+     "14": "Il bianco si ferma...b5.",
+     "16": "Il bianco riconquista il pedone."
+    },
+    "5": {
+     "0": "Il bianco rivendica il centro.",
+     "2": "Il bianco si sviluppa prima di c4.",
+     "4": "Fianchetti bianchi.",
+     "6": "Il bianco completa la lunga diagonale.",
+     "8": "Castelli bianchi.",
+     "10": "Il bianco offre il pedone del Gambetto di Donna.",
+     "12": "Il bianco si prepara a riconquistare c4.",
+     "14": "Il bianco si ferma...b5.",
+     "16": "Il bianco riconquista il pedone."
+    },
+    "6": {
+     "0": "Il bianco rivendica il centro.",
+     "2": "L'offerta del pedone catalano.",
+     "4": "Si sviluppa il bianco.",
+     "6": "Fianchetti bianchi.",
+     "8": "Il bianco completa la lunga diagonale.",
+     "10": "Castelli bianchi.",
+     "12": "Il bianco ferma...b5 con a4.",
+     "14": "Il bianco assume c5."
+    },
+    "7": {
+     "0": "Il bianco rivendica il centro.",
+     "2": "L'offerta del pedone catalano.",
+     "4": "Si sviluppa il bianco.",
+     "6": "Fianchetti bianchi.",
+     "8": "Il bianco completa la lunga diagonale.",
+     "10": "Castelli bianchi.",
+     "12": "Il bianco salta in e5, guardando c6 e d7.",
+     "14": "Il bianco commercia in c6.",
+     "16": "Il bianco riprende in c6, afferrando un pedone."
+    }
+   }
+  },
+  "beat-catalan-1": {
+   "title": "La lunga diagonale e la c5 si rompono",
+   "intro": "La forza del catalano è l'alfiere g2. I tuoi piani: scambialo con ...Ac6, colpisci d4 con ...c5 e usa le buche del pedone a4 sul lato di Donna.",
+   "steps": [
+    "L'alfiere g2 del Bianco è l'anima del sistema. ...Ac6 offre lo scambio; se il Bianco rifiuta, l'alfiere è passivo e la tua rottura ...c5 acquista forza. Se il Bianco accetta, la diagonale lunga è tua.",
+    "Perché...Ac6 è la mossa chiave?",
+    "Il Cavallo del Bianco è attivo e l'Alfiere è in c6. Scambia l'alfiere lungo in diagonale, poi colpisci il centro.",
+    "A4 del Bianco si ferma...b5 ma lascia buchi in b4 e b3. La tua risposta non è difendere il lato di Donna: è...c5, colpendo d4 e aprendo la posizione per i tuoi pezzi attivi.",
+    "Perché ...c5 è la risposta giusta ad a4?",
+    "Il bianco fa raid con Da4+. A memoria: blocca, scambia l'alfiere g2 e sviluppa con calma.",
+    "Il tuo mediogioco catalano: l'alfiere ha scambiato in c6, ...c5 colpendo d4, torri in c8 e d8. Lo spazio del Bianco è reale, ma la lunga diagonale e il pedone d4 sono tuoi per attaccare."
+   ],
+   "why": {
+    "1": "L'attacco catalano percorre la lunga diagonale. Scambiare quell'alfiere rimuove l'arma principale del Bianco e rende ...c5 più sicura. Un alfiere passivo in c8 ti lascerebbe difendere per sempre.",
+    "2": "Bxg2! rimuove il vescovo catalano. Dopo Kxg2, ...c5 colpisce d4 e libera il gioco. Lo spazio del Bianco non significa nulla se la lunga diagonale è scomparsa e il centro è sotto tiro.",
+    "4": "Il bianco ha speso una mossa in a4 per fermarsi ...b5. Quel tempo è la tua occasione: ...c5 colpisce d4, apre la colonna c e dà al tuo alfiere in c5 una bella diagonale. Non giocare nel piano di Donna del Bianco."
+   },
+   "options": {
+    "1": [
+     "Scambia il pezzo d'attacco più forte del Bianco, l'alfiere g2",
+     "Vince il pedone d4",
+     "Prepara...e5"
+    ],
+    "4": [
+     "Colpisce d4 e usa la posizione aperta per i tuoi pezzi attivi",
+     "Vince il pedone a4",
+     "Si prepara comunque...b5"
+    ]
+   },
+   "notes": {
+    "5": {
+     "1": "Sviluppare e mantenere il centro flessibile.",
+     "3": "Apri l'alfiere f8 e prepara ...d5.",
+     "5": "Rivendica il centro.",
+     "7": "Accetta il pedone.",
+     "9": "Blocca l'assegno e prepara ...Bc6. Il vescovo non ha paura della regina.",
+     "11": "Offri lo scambio: l'alfiere g2 è il vero obiettivo.",
+     "13": "L'alfiere è salvo in d5 e guarda in g2.",
+     "15": "Sviluppare e fare pressione d4.",
+     "17": "L'alfiere sostiene ...c5 e ...b5."
+    }
+   },
+   "theirNotes": {
+    "5": {
+     "0": "Il bianco rivendica il centro.",
+     "2": "L'offerta del pedone catalano.",
+     "4": "Fianchetti bianchi.",
+     "6": "Il bianco completa la lunga diagonale.",
+     "8": "Il bianco controlla, sperando di riconquistare c4 con tempo.",
+     "10": "Il bianco riprende in c4.",
+     "12": "Si sviluppa il bianco.",
+     "14": "Il bianco ritira la regina.",
+     "16": "Si sviluppa il bianco.",
+     "18": "Il bianco sviluppa l'alfiere."
+    }
+   }
+  },
+  "beat-catalan-2": {
+   "title": "Trappole catalane: la presa in b5 e il trucco in Ne5",
+   "intro": "I giocatori catalani lanciano due esche: afferrare c4 e aggrapparsi ad esso con ...b5, e il sacrificio di scambio Ce5/Cxc6. Vedeteli arrivare e girateli.",
+   "steps": [
+    "Il bianco riconquista il pedone con la Donna e gli occhi in b5. Se ora ti aggrappi al pedone con ...b5, a4 del Bianco mina la catena e i tuoi pedoni sul lato della Regina diventano bersagli.",
+    "Qual è il segnale di avvertimento che ...b5 sarebbe rischioso?",
+    "Evita la trappola b5 dalla memoria: incontra a4 con ...c5, non ...b5.",
+    "La presa Ce5/Cxc6 del Bianco fa vincere un pedone, ma la colonna b aperta e la tua torre attiva compensano completamente. La trappola è tale solo se provi a trattenere il pedone con ...Txb2.",
+    "Il bianco ha preso il pedone c6. Porta la torre in gioco e rendi irrilevante il pedone extra.",
+    "La Donna del Bianco ha preso c4. Guadagna spazio con il tempo e sviluppa l'alfiere nella sua migliore diagonale.",
+    "Perché ...Rxb2 è un errore?"
+   ],
+   "why": {
+    "1": "Con la Donna in c4 e a4 a disposizione, il Bianco può scheggiare in b5 contemporaneamente. La catena di pedoni b5-c6 diventa quindi un bersaglio, non un guadagno di spazio. Meglio svilupparsi e colpire il centro.",
+    "4": "Tb8! colpisce b2 e attiva la torre sulla cartella aperta. Il pedone extra del Bianco è lontano; i tuoi pezzi sono già in gioco. L'avidità con ...Txb2 farebbe perdere la torre a favore di Bf3.",
+    "5": "b5! calcia la regina e guadagna spazio. Dopo Dc2, ...Bb7 si sviluppa sulla diagonale lunga. Questa non è la presa rischiosa...b5: la tua regina e il tuo alfiere sono pronti a sostenerla.",
+    "6": "...Rxb2 entra in Bf3, intrappolando la torre contro la colonna b. Il punto centrale di ... Tb8 è la pressione, non l'accaparramento del pedone. Qui i pezzi attivi battono un pedone in più."
+   },
+   "options": {
+    "1": [
+     "La Donna del Bianco è in c4 e il pedone a è pronto a minare b5",
+     "Il bianco non ha arroccato",
+     "L'alfiere del Nero è ancora in c8"
+    ],
+    "6": [
+     "Bf3 intrappola la torre, quindi il pedone non vale la pena",
+     "Il pedone b2 è difeso dalla Regina",
+     "Permette al Bianco di arroccare a lungo"
+    ]
+   },
+   "notes": {
+    "2": {
+     "1": "Sviluppare e mantenere il centro flessibile.",
+     "3": "Apri l'alfiere f8 e prepara ...d5.",
+     "5": "Rivendica il centro.",
+     "7": "Accetta il pedone.",
+     "9": "Il vescovo sostiene...c5.",
+     "11": "Castello prima dell'apertura del centro.",
+     "13": "Il bianco si ferma...b5. Non forzatelo: colpisci il centro con ...c5.",
+     "15": "Riconquista in c5 e mantieni attivo l'alfiere."
+    }
+   },
+   "theirNotes": {
+    "2": {
+     "0": "Il bianco rivendica il centro.",
+     "2": "L'offerta del pedone catalano.",
+     "4": "Si sviluppa il bianco.",
+     "6": "Fianchetti bianchi.",
+     "8": "Il bianco completa la lunga diagonale.",
+     "10": "Castelli bianchi.",
+     "12": "Il bianco ferma...b5 con a4.",
+     "14": "Il bianco assume c5."
+    }
+   }
+  }
+ },
+ "systems": {
+  "beat-catalan": {
+   "name": "Battere il catalano",
+   "tagline": "Accetta c4, scambia l'alfiere g2 con ...Bc6 e rompi con ...c5"
+  }
+ }
+}
