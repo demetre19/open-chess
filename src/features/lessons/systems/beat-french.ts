@@ -108,8 +108,6 @@ const CXD4_THEIR = {
 
 const MAIN_FEN = after(MAIN)
 const NF6_FEN = after(NF6)
-const RUB_FEN = after(RUB)
-const CXD4_FEN = after(CXD4)
 const FR_TRAP = after('e4 e6 d4 d5 Nd2 c5 Ngf3 cxd4 Nxd4 dxe4 Nxe4 Nf6 Bg5')
 const FR_QE4 = after('e4 e6 d4 d5 Nc3 Nf6 Bg5 dxe4 Nxe4 Nbd7 Bd3 Be7 Nxf6+ Nxf6 Nf3 O-O Qe2 b6 Bxf6 Bxf6')
 const FR_IQP = after('e4 e6 d4 d5 Nd2 c5 Ngf3 Nc6 exd5 exd5 Bb5')

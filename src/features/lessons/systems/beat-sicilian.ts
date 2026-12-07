@@ -102,7 +102,6 @@ const NC6_THEIR = {
 const MAIN_FEN = after(MAIN)
 const NF6_FEN = after(NF6)
 const E6_FEN = after(E6)
-const NC6_FEN = after(NC6)
 const IQP = after('e4 c5 c3 d5 exd5 Qxd5 d4 Nc6 Nf3 Bg4 Be2 cxd4 cxd4 e6')
 const AL_C4 = after('e4 c5 c3 d5 exd5 Qxd5 d4 e6 Nf3 Nf6 Bd3 c4')
 const AL_MATE = after('e4 c5 c3 Nf6 e5 Nd5 Bc4 Nf4 Qf3 Ng6')

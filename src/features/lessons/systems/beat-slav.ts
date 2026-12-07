@@ -31,9 +31,6 @@ const PUSH_PUZZLE = after('d4 d5 c4 c6 Nf3 Nf6 e3 dxc4 Bxc4 e6 O-O c5 Qe2 a6 Rd1
 const NE5_PUZZLE = after('d4 d5 c4 c6 Nf3 Nf6 e3 Bf5 cxd5 cxd5 Qb3 Qb6 Qxb6 axb6 Nc3 e6 Bb5+ Nc6')
 const MAIN = after(MAIN_LINE)
 const OPEN = after(OPEN_LINE)
-const SEMI = after(SEMI_LINE)
-const SCHLECHTER = after(SCHLECHTER_LINE)
-const SAFE = after(SAFE_LINE)
 const TRAP = after(TRAP_LINE)
 
 const MAIN_NOTES = {
@@ -174,8 +171,8 @@ const BEAT_SLAV_SETUP: Lesson = {
         'This is the position you are aiming for: the queens are off, Black’s b-pawns are doubled, and your bishop on b5 pins the knight. White has a clean, practical edge.',
         'Esta es la posición a la que vas: damas cambiadas, peones b negros doblados y tu alfil en b5 clavando al caballo. Las blancas tienen una ventaja limpia y práctica.',
       ),
-      arrows: [...arrows('key', 'b5c6'), ...arrows('weak', 'b6b7')],
-      marks: [...marks('key', 'd5'), ...marks('weak', 'b6')],
+      arrows: arrows('key', 'b5c6'),
+      marks: [...marks('key', 'd5'), ...marks('weak', 'b6 b7')],
     },
     { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Play the main slow-Slav line. Follow the arrows and read why each move is played.', 'Juega la línea principal de la Eslava lenta. Sigue las flechas y lee por qué se juega cada jugada.') },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Now from memory. Same line, no arrows.', 'Ahora de memoria. La misma línea, sin flechas.') },

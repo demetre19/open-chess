@@ -25,12 +25,10 @@ const D5_LINE = 'd4 Nf6 c4 e6 Nc3 Bb4 Qc2 d5 cxd5 exd5 Bg5 h6 Bh4 O-O e3'
 const NE4_LINE = 'd4 Nf6 c4 e6 Nc3 Bb4 Qc2 O-O a3 Bxc3+ Qxc3 Ne4 Qc2 f5 e3 b6 Nh3 Bb7 Be2'
 const MAIN = after(MAIN_LINE)
 const C5 = after(C5_LINE)
-const D5 = after(D5_LINE)
 const NE4 = after(NE4_LINE)
 const B4_PUZZLE = after('d4 Nf6 c4 e6 Nc3 Bb4 Qc2 c5 dxc5 O-O a3 Bxc3+ Qxc3 Na6')
 const E3_PUZZLE = after('d4 Nf6 c4 e6 Nc3 Bb4 Qc2 O-O a3 Bxc3+ Qxc3 Ne4 Qc2 f5')
 const NH3_PUZZLE = after('d4 Nf6 c4 e6 Nc3 Bb4 Qc2 O-O a3 Bxc3+ Qxc3 Ne4 Qc2 f5 e3 b6')
-const B4_MAIN = after('d4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6 Be2 Nbd7 O-O c5')
 
 const MAIN_NOTES = {
   0: l('d4 claims the centre.', 'd4 ocupa el centro.'),

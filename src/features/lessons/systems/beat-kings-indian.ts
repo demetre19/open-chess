@@ -24,13 +24,9 @@ const NA6_LINE = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 Na6 O-O e5 Be3 Ng4 Bg5 
 const NBD7_LINE = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 Nbd7 O-O e5 Be3 c6 d5'
 const BENONI_LINE = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 c5 d5 e6 O-O exd5 exd5'
 const MAIN = after(MAIN_LINE)
-const NA6 = after(NA6_LINE)
-const NBD7 = after(NBD7_LINE)
-const BENONI = after(BENONI_LINE)
 const F3_PUZZLE = after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5')
 const EXF5_PUZZLE = after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 Na6 O-O e5 Be3 Ng4 Bg5 f6 Bc1 f5')
 const H3_PUZZLE = after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 Na6 O-O e5 Be3 Ng4 Bg5 f6 Bc1 f5 exf5 gxf5')
-const B4_PUZZLE = after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5 f3 f4 Bf2 g5')
 
 const MAIN_NOTES = {
   0: l('d4 claims the centre and starts the Classical set-up.', 'd4 ocupa el centro e inicia la estructura Clásica.'),

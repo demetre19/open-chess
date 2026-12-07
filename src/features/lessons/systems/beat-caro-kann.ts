@@ -102,7 +102,6 @@ const BF5_THEIR = {
 }
 
 const MAIN_FEN = after(MAIN)
-const TAKE_FEN = after(TAKE)
 const D4_FEN = after(D4)
 const BF5_FEN = after(BF5)
 const D4_TRAP = after('e4 c6 Nf3 d5 Nc3 d4 Ne2 c5 c3 Nc6 cxd4 cxd4 Qa4 e5')

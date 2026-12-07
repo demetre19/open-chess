@@ -26,7 +26,6 @@ const NBD7_LINE = 'e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 e5 O-O Nbd7 h3'
 const MAIN = after(MAIN_LINE)
 const C6B5 = after(C6B5_LINE)
 const BG4 = after(BG4_LINE)
-const NBD7 = after(NBD7_LINE)
 const D5_PUZZLE = after('e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 e5 O-O Nc6 h3 Re8')
 const E5_B5_PUZZLE = after('e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 c6 O-O b5')
 const E5_BG4_PUZZLE = after('e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 Bg4')
