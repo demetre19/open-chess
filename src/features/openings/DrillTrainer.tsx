@@ -27,6 +27,8 @@ import { SPLIT, addMiss, clearMiss, countRep, loadMisses, systemCards, type Dril
 import { systemNote, whatFollows } from '../lessons/systems/notes'
 import { BoardNote } from '../../board/BoardNote'
 import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
+import { LogicTrain, moveLabel, type LogicStep } from '../../board/LogicTrain'
+import { Chess } from 'chess.js'
 import { useSettings } from '../../settings'
 
 /** XP gains float up next to the counter and fade — every correct move pays visibly. */
@@ -111,28 +113,6 @@ function WhyLine({ fenBefore, uci, system }: { fenBefore: string; uci: string; s
       <p className="font-semibold leading-snug text-fg">{note ? localize(note, i18n.language as Lang, note.path) : reasons.map((w) => whyText(w, t)).join(' ')}</p>
     </div>
   )
-}
-
-/**
- * What the opponent's reply just did, in one quiet line: understanding their move is half of
- * countering it — the user's own words. Shown while they think, never in the celebratory accent.
- */
-function OpponentLine({ fenBefore, uci, system }: { fenBefore: string; uci: string; system: string | null }) {
-  const { t, i18n } = useTranslation()
-  // an authored note for their move — what they are trying, what it concedes — outranks the
-  // mechanical reading: understanding their idea is what makes the reply findable
-  const note = useMemo(() => noteFor(system, fenBefore, uci), [fenBefore, uci, system])
-  const reasons = useMemo(() => whyMove(fenBefore, uci), [fenBefore, uci])
-  if (note) {
-    return (
-      <div className="pop mt-1.5 flex items-start gap-2 rounded-xl border border-warn/50 bg-warn/10 p-3 text-sm lg:text-base" data-testid="opponent-note">
-        <Book size={18} weight="fill" className="mt-0.5 shrink-0 text-warn" />
-        <p className="leading-snug text-fg">{localize(note, i18n.language as Lang, note.path)}</p>
-      </div>
-    )
-  }
-  if (!reasons.length) return null
-  return <p className="mt-1.5 text-sm italic text-fg-2 lg:text-base">{t('openings.drill.oppDid', { what: reasons.map((w) => whyText(w, t)).join(' ') })}</p>
 }
 
 /**
@@ -269,6 +249,28 @@ export default function DrillTrainer() {
     }
     return pick(drill.lastOpponent, 'theirs') ?? pick(drill.lastCorrect, 'mine')
   }, [drill.lastMove, drill.lastOpponent, drill.lastCorrect, system, lang])
+  // the logic train of this walk: every move played with its reason, yours and theirs, from move one
+  const [train, setTrain] = useState<LogicStep[]>([])
+  const walkStart = drill.walkFens.length <= 1
+  useEffect(() => {
+    if (walkStart) setTrain([])
+  }, [walkStart])
+  const addToTrain = (m: { fenBefore: string; uci: string } | null, tone: 'mine' | 'theirs') => {
+    if (!m) return
+    const key = `${m.fenBefore}|${m.uci}`
+    let san: string
+    try {
+      san = new Chess(m.fenBefore).move({ from: m.uci.slice(0, 2), to: m.uci.slice(2, 4), promotion: m.uci[4] }).san
+    } catch {
+      return
+    }
+    const note = noteFor(system, m.fenBefore, m.uci)
+    const text = note ? localize(note, lang as Lang, note.path) : whyMove(m.fenBefore, m.uci).map((w) => whyText(w, t)).join(' ')
+    if (!text) return
+    setTrain((cur) => (cur.some((x) => x.key === key) ? cur : [...cur, { key, label: moveLabel(m.fenBefore, san), text, tone }]))
+  }
+  useEffect(() => addToTrain(drill.lastCorrect, 'mine'), [drill.lastCorrect]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => addToTrain(drill.lastOpponent, 'theirs'), [drill.lastOpponent]) // eslint-disable-line react-hooks/exhaustive-deps
   const canMove = drill.phase === 'user'
   const { score } = drill
   const accuracy = score.corrects + score.misses ? Math.round((score.corrects / (score.corrects + score.misses)) * 100) : 100
@@ -364,9 +366,9 @@ export default function DrillTrainer() {
                 <p className="text-lg font-extrabold text-accent">{t('openings.drill.walkDone')}</p>
               </div>
             )}
-            {drill.lastCorrect && drill.phase !== 'session-done' && <WhyLine fenBefore={drill.lastCorrect.fenBefore} uci={drill.lastCorrect.uci} system={system} />}
             {drill.lastOpponent && drill.phase !== 'session-done' && <DeviationVerdict fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} />}
-            {drill.lastOpponent && drill.phase !== 'session-done' && <OpponentLine fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} system={system} />}
+            {/* every reason of this walk, yours and theirs, from move one — the newest stands out */}
+            {drill.phase !== 'session-done' && <LogicTrain steps={train} />}
             {system && drill.phase !== 'session-done' && drill.lastCorrect && <WhatFollows system={system} fen={drill.fen} />}
             {drill.phase === 'session-done' && (
               <div className="pop">

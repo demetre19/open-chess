@@ -815,6 +815,10 @@ cg-board square.mark-weak {
     overflow-y: auto;
     padding: 0;
   }
+  /* the column scrolls; its panels keep their full height instead of shrinking and clipping */
+  .bl-side > * {
+    flex-shrink: 0;
+  }
 }
 @media (min-width: 1536px) {
   .board-layout {

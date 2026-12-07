@@ -29,6 +29,7 @@ import { lessonItems, markMissed } from './practice'
 import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
 import { BoardNote } from '../../board/BoardNote'
 import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
+import { LogicTrain, moveLabel, type LogicStep } from '../../board/LogicTrain'
 import type { Arrow } from './lessonData'
 
 /**
@@ -472,6 +473,24 @@ export default function LessonPlayer() {
   // the resume read is one IndexedDB hop; rendering step one before it lands would flash and re-initialize
   // a right answer moves on by itself: a beat, or long enough to read its reason. Concepts are read
   // at your own pace (Next), and a wrong answer waits until it is right.
+  // the logic train: every played move of the walk with its reason, from move one
+  const walkPlayed = wk.lastPly === null ? 0 : wk.lastPly + 1
+  const train = useMemo<LogicStep[]>(() => {
+    if (!step || step.kind !== 'walk' || !lesson) return []
+    const out: LogicStep[] = []
+    const c = new Chess(step.fen)
+    for (const [ply, san] of step.line.split(/\s+/).filter(Boolean).slice(0, walkPlayed).entries()) {
+      const fen = c.fen()
+      const m = c.move(san)
+      const mine = step.notes?.[ply]
+      const theirs = step.theirNotes?.[ply]
+      const note = mine ?? theirs
+      if (!note) continue
+      const kind = mine ? 'notes' : 'theirNotes'
+      out.push({ key: `${ply}`, label: moveLabel(fen, m.san), text: localize(note, lang, `lessons.${lesson.id}.${kind}.${stepIdx}.${ply}`), tone: m.color === step.side ? 'mine' : 'theirs' })
+    }
+    return out
+  }, [step, lesson, walkPlayed, lang, stepIdx])
   const nextRef = useRef<() => void>(() => {})
   const autoWhy = step && lesson && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why ? localize(step.why, lang, `lessons.${lesson.id}.why.${stepIdx}`) : null
   const autoOn = !!step && !finished && state === 'stepDone' && step.kind !== 'concept'
@@ -681,6 +700,7 @@ export default function LessonPlayer() {
                         </p>
                       </div>
                     )}
+                    <LogicTrain steps={train} />
                     {wk.notePly !== null && step.notes?.[wk.notePly] && (
                       <div key={wk.notePly} className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="walk-note">
                         <p className="text-base font-semibold leading-snug text-fg lg:text-lg">{localize(step.notes[wk.notePly], lang, `lessons.${lesson.id}.notes.${keyIdx}.${wk.notePly}`)}</p>
