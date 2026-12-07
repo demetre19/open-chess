@@ -844,8 +844,8 @@
     "stars_one": "{{count}} star",
     "stars_other": "{{count}} stars",
     "drillNow": "Now drill it",
-    "quizRight": "Right — and here is why",
-    "quizWrong": "Not quite — here is why",
+    "quizRight": "Correct!",
+    "quizWrong": "Wrong",
     "level": "Level {{n}}",
     "systems": {
       "title": "Opening systems",
@@ -860,7 +860,9 @@
         "vs-e4": "Black · against 1.e4",
         "vs-d4": "Black · against 1.d4"
       }
-    }
+    },
+    "question": "Question",
+    "quizChoose": "Choose {{options}}"
   },
   "analysis": {
     "title": "Analysis board",

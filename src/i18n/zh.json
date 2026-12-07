@@ -844,8 +844,8 @@
     "stars_one": "{{count}} ",
     "stars_other": "{{count}} ",
     "drillNow": "",
-    "quizRight": "正确——原因如下",
-    "quizWrong": "不太对——原因如下",
+    "quizRight": "正确！",
+    "quizWrong": "错误",
     "level": "第 {{n}} 级",
     "systems": {
       "title": "开局体系",
@@ -860,7 +860,9 @@
         "vs-e4": "黑方 · 应对 1.e4",
         "vs-d4": "黑方 · 应对 1.d4"
       }
-    }
+    },
+    "question": "问题",
+    "quizChoose": "选择 {{options}}"
   },
   "analysis": {
     "title": "分析棋盘",

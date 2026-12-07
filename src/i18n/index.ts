@@ -49,4 +49,12 @@ useSettings.subscribe((s) => {
   if (i18n.language !== s.lang) void applyLang().catch(() => undefined)
 })
 
+// dev only: i18next copies the translations at init, so a hot-swapped JSON would leave the
+// running app on the old strings (new keys showing raw). Any translation change reloads the page.
+if (import.meta.hot) {
+  import.meta.hot.on('vite:beforeUpdate', ({ updates }) => {
+    if (updates.some((u) => /\/i18n\/.*\.json$/.test(u.path))) location.reload()
+  })
+}
+
 export default i18n

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
-import { ArrowRight, ArrowUUpLeft, ArrowUUpRight, CheckCircle, GraduationCap, Star } from '@phosphor-icons/react'
+import { ArrowRight, ArrowUUpLeft, ArrowUUpRight, CheckCircle, GraduationCap, Question, Star } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, toast } from '../../ui/kit'
@@ -453,6 +453,12 @@ export default function LessonPlayer() {
             ) : (
               <>
                 {stepIdx === 0 && <p className="mb-3 max-w-[60ch] text-ui text-fg-2">{localize(lesson.intro, lang, `lessons.${lesson.id}.intro`)}</p>}
+                {step.kind === 'quiz' && (
+                  <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-warn/20 px-2.5 py-1 text-xs font-extrabold uppercase tracking-wide text-fg" data-testid="quiz-badge">
+                    <Question size={16} weight="bold" />
+                    {t('lessons.question')}
+                  </span>
+                )}
                 <p className="text-lg font-bold">{localize(step.text, lang, `lessons.${lesson.id}.steps.${stepIdx}`)}</p>
                 {step.kind === 'practice' && (
                   <p className="mt-1 text-sm text-fg-3">
@@ -460,17 +466,31 @@ export default function LessonPlayer() {
                   </p>
                 )}
                 {step.kind === 'quiz' && (
-                  <div className="mt-3 grid gap-2" data-testid="quiz-options">
-                    {localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `lessons.${lesson.id}.options.${stepIdx}`).map((label, i) => {
-                      const picked = quizPick !== null
-                      const tone = !picked ? 'border-line bg-panel-2 hover:bg-raise' : i === step.answer ? 'border-success-strong bg-success-strong/15' : i === quizPick ? 'border-danger bg-danger/10' : 'border-line bg-panel-2 opacity-60'
-                      return (
-                        <button key={i} className={`rounded-ui-lg border-2 px-3.5 py-2.5 text-left text-ui font-semibold transition-colors duration-150 ${tone}`} onClick={() => answerQuiz(i)} disabled={picked}>
-                          {label}
-                        </button>
-                      )
-                    })}
-                  </div>
+                  <>
+                    {quizPick === null && (
+                      <p className="mt-2 text-sm font-bold text-fg-2" data-testid="quiz-choose">
+                        {t('lessons.quizChoose', {
+                          options: new Intl.ListFormat(i18n.language, { type: 'disjunction' }).format(step.options.map((_, i) => String(i + 1))),
+                        })}
+                      </p>
+                    )}
+                    <div className="mt-2 grid gap-2" data-testid="quiz-options">
+                      {localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `lessons.${lesson.id}.options.${stepIdx}`).map((label, i) => {
+                        const picked = quizPick !== null
+                        const tone = !picked ? 'border-line bg-panel-2 hover:bg-raise' : i === step.answer ? 'border-success-strong bg-success-strong/15' : i === quizPick ? 'border-danger bg-danger/10' : 'border-line bg-panel-2 opacity-60'
+                        const badge = !picked ? 'bg-raise-2 text-fg' : i === step.answer ? 'bg-success-strong text-white' : i === quizPick ? 'bg-danger text-white' : 'bg-raise text-fg-3'
+                        return (
+                          <button key={i} className={`flex items-center gap-3 rounded-ui-lg border-2 px-3 py-2.5 text-left text-ui font-semibold transition-colors duration-150 ${tone}`} onClick={() => answerQuiz(i)} disabled={picked}>
+                            {/* the number is how the question is answered: "choose 1, 2 or 3" */}
+                            <span className={`tabular grid h-8 w-8 shrink-0 place-items-center rounded-full text-base font-extrabold ${badge}`} aria-hidden>
+                              {i + 1}
+                            </span>
+                            <span className="min-w-0">{label}</span>
+                          </button>
+                        )
+                      })}
+                    </div>
+                  </>
                 )}
                 <div className="mt-4 min-h-10">
                   {state === 'wrong' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.tryAgain')} />}

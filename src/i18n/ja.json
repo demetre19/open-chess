@@ -844,8 +844,8 @@
     "stars_one": "{{count}}",
     "stars_other": "{{count}}",
     "drillNow": "",
-    "quizRight": "正解——その理由は",
-    "quizWrong": "惜しい——その理由は",
+    "quizRight": "正解！",
+    "quizWrong": "不正解",
     "level": "レベル {{n}}",
     "systems": {
       "title": "オープニング・システム",
@@ -860,7 +860,9 @@
         "vs-e4": "黒番 · 1.e4 への対策",
         "vs-d4": "黒番 · 1.d4 への対策"
       }
-    }
+    },
+    "question": "問題",
+    "quizChoose": "{{options}} から選んでください"
   },
   "analysis": {
     "title": "解析ボード",
