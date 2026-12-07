@@ -10,6 +10,7 @@ import { streakTarget } from './streak'
 import { usePuzzle } from './usePuzzle'
 import { PuzzleStatus } from './TrainerStatus'
 import { ActionGrid, AnalyzeButton, PuzzleBoard, RetryButton, SolutionButton } from './PuzzleBoard'
+import { PuzzleWhyCard } from './PuzzleWhyCard'
 import { formatClock } from '../../board/PlayerBar'
 import { kvGet, kvSet } from '../../db/db'
 import { play } from '../../chess/sounds'
@@ -243,6 +244,7 @@ function RushRun({ mode }: { mode: string }) {
               <div className="flex min-h-[100px] items-center gap-3 p-4">
                 <PuzzleStatus status={rv.status} color={rv.solverColor} />
               </div>
+              {(rv.status === 'solved' || rv.status === 'failed') && <PuzzleWhyCard puzzle={reviewing} />}
               <p className="tabular px-4 pb-3 text-sm text-fg-3">
                 {t('puzzles.puzzleRating', { rating: reviewing.rating })}
                 {' · '}

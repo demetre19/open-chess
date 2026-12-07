@@ -8,6 +8,7 @@ import { recordAttempt } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
 import { PuzzleStatus } from './TrainerStatus'
 import { PuzzleActions, PuzzleBoard } from './PuzzleBoard'
+import { PuzzleWhyCard } from './PuzzleWhyCard'
 import { forToday, isGoodAlternative, mistakePuzzles, type ScheduledMistake } from './mistakes'
 import { unlock } from '../achievements/achievements'
 
@@ -123,6 +124,7 @@ export default function PuzzleMistakes() {
           <div className="flex min-h-[80px] items-center gap-3 p-4 lg:min-h-[132px]">
             <PuzzleStatus status={pz.status} color={pz.solverColor} />
           </div>
+          {puzzle && done && <PuzzleWhyCard puzzle={puzzle} />}
           {puzzle && (
             <p className="px-4 pb-3 text-ui text-fg-2">
               {t('puzzles.mistakeContext', { opponent: puzzle.opponent, san: puzzle.san, quality: t(`review.q.${puzzle.quality}`).toLocaleLowerCase(i18n.language) })}
