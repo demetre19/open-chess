@@ -61,6 +61,21 @@ const BF5_NOTES = {
   4: l('Black’s bishop left b7 behind: switch to c4 — Qb3 will hit the loose b7 pawn.', 'El alfil negro dejó b7 atrás: cambia a c4; Db3 atacará el peón suelto de b7.'),
 }
 const START = after('')
+const L1_E5_BREAK = after(`${MAIN} e5`)
+const L2_BIND_WALK = `${MAIN} Qe7 Ne5 Bd7 f4`
+const L2_BIND_NOTES = {
+  ...MAIN_NOTES,
+  16: l('The knight takes e5 before Black’s freeing …e5 break can appear.', 'El caballo toma e5 antes de que pueda aparecer la liberadora …e5 negra.'),
+  18: l('f4 feeds the knight and keeps the bind even if Black trades pieces.', 'f4 alimenta al caballo y mantiene la presión aunque las negras cambien piezas.'),
+}
+const L2_BISHOP_SAVE = after(`${L2_BIND_WALK} a6`)
+const L2_A_FILE = after('d4 d5 Bf4 Bf5 c4 dxc4 Nc3 b5 e4 Bd7 a4 a6')
+const L3_OVERLOAD_WALK = `${MAIN} Re8 Ne5 Nd7`
+const L3_OVERLOAD_NOTES = {
+  ...MAIN_NOTES,
+  16: l('The knight occupies e5 again. If …Nd7 blocks the queen, d6 becomes tactically vulnerable.', 'El caballo ocupa e5 otra vez. Si …Cd7 bloquea a la dama, d6 se vuelve tácticamente vulnerable.'),
+}
+const L3_NH5_TRAP = after(`${MAIN} Re8 Ne5 Nh5`)
 
 const LONDON_SETUP: Lesson = {
   id: 'london-setup',
@@ -232,6 +247,27 @@ export const LONDON: Lesson[] = [
         ),
         arrows: arrows('key', 'd1b3'),
       },
+      {
+        kind: 'walk',
+        fen: START,
+        side: 'w',
+        mode: 'recall',
+        line: MAIN,
+        notes: MAIN_NOTES,
+        text: l('Build the pyramid again from move one. This time the target is the finished London setup.', 'Construye otra vez la pirámide desde la primera jugada. Esta vez el objetivo es la estructura London terminada.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L1_E5_BREAK,
+        text: l('Black just tried …e5 before preparing it. Use the square you control and collect the loose piece.', 'Las negras acaban de intentar …e5 sin prepararlo. Usa la casilla que controlas y recoge la pieza suelta.'),
+        moves: uci(L1_E5_BREAK, 'dxe5 Bxe5 Nxe5 Ncxe5 Bxe5'),
+        why: l(
+          'dxe5! starts the sequence because e5 is mined. When the knight recaptures, Bxe5 is waiting: the London bishop on g3 was guarding the square all along.',
+          '¡dxe5! inicia la secuencia porque e5 está minada. Cuando el caballo recaptura, Axe5 estaba esperando: el alfil londinense de g3 defendía esa casilla todo el tiempo.',
+        ),
+        arrows: arrows('key', 'd4e5 f3e5 g3e5'),
+        marks: marks('key', 'e5'),
+      },
     ],
   },
   {
@@ -353,6 +389,39 @@ export const LONDON: Lesson[] = [
         arrows: [...arrows('route', 'c1h6'), ...arrows('plan', 'h2h4 h4h5')],
         marks: marks('key', 'h6 g7'),
       },
+      {
+        kind: 'walk',
+        fen: START,
+        side: 'w',
+        mode: 'recall',
+        line: L2_BIND_WALK,
+        notes: L2_BIND_NOTES,
+        text: l('From memory, build the pyramid and then freeze Black with Ne5 and f4.', 'De memoria, construye la pirámide y luego congela a las negras con Ce5 y f4.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L2_BISHOP_SAVE,
+        text: l('Black is ready to hunt your bishop with …Nh5. Keep the bind without losing the London piece.', 'Las negras están listas para cazar tu alfil con …Ch5. Mantén la presión sin perder la pieza londinense.'),
+        moves: uci(L2_BISHOP_SAVE, 'Bh4'),
+        why: l(
+          'Bh4! steps away before …Nh5 hits. The knight on e5 is still fed by f4 and d2, while your best attacking bishop survives for the kingside battle.',
+          '¡Ah4! se retira antes de que llegue …Ch5. El caballo de e5 sigue alimentado por f4 y d2, mientras tu mejor alfil de ataque sobrevive para la batalla del rey.',
+        ),
+        arrows: arrows('route', 'g3h4'),
+        marks: marks('key', 'e5'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L2_A_FILE,
+        text: l('Black used …a6 to keep the extra queenside pawn. Cut at b5, open the file, and collect the rook.', 'Las negras usaron …a6 para conservar el peón extra. Corta en b5, abre la columna y recoge la torre.'),
+        moves: uci(L2_A_FILE, 'axb5 axb5 Rxa8'),
+        why: l(
+          'axb5! forces the recapture, and the a-file opens straight onto the undeveloped rook. Rxa8 wins it because Black’s pieces cannot recapture on a8.',
+          '¡axb5! fuerza la recaptura y la columna a se abre directo hacia la torre sin desarrollar. Txa8 la gana porque las piezas negras no pueden recapturar en a8.',
+        ),
+        arrows: arrows('key', 'a4b5 a1a8'),
+        marks: [marks('weak', 'b5')[0], marks('key', 'a8')[0]],
+      },
     ],
   },
   {
@@ -450,6 +519,27 @@ export const LONDON: Lesson[] = [
         ),
         marks: marks('key', 'c7 f6 h7'),
         arrows: arrows('threat', 'e5c6 d3h7'),
+      },
+      {
+        kind: 'walk',
+        fen: START,
+        side: 'w',
+        mode: 'recall',
+        line: L3_OVERLOAD_WALK,
+        notes: L3_OVERLOAD_NOTES,
+        text: l('Build the setup from memory and steer into the overload position with Ne5.', 'Construye la estructura de memoria y dirige la partida hacia la sobrecarga con Ce5.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: L3_NH5_TRAP,
+        text: l('Black’s knight left f6 to hunt your bishop. Punish the missing defender.', 'El caballo negro dejó f6 para cazar tu alfil. Castiga al defensor ausente.'),
+        moves: uci(L3_NH5_TRAP, 'Bxh7+ Kxh7 Qxh5+ Kg8 Nxf7'),
+        why: l(
+          'Bxh7+! works because f6 is empty. The queen captures the hunting knight with check, and Nxf7 attacks both queen and rook. Greed on h5 destroyed Black’s kingside.',
+          '¡Axh7+! funciona porque f6 quedó vacía. La dama captura al caballo cazador con jaque y Cxf7 ataca dama y torre. La codicia en h5 destruyó el rey negro.',
+        ),
+        arrows: arrows('key', 'd3h7 d1h5 e5f7'),
+        marks: [marks('key', 'h7')[0], marks('weak', 'f7')[0]],
       },
     ],
   },

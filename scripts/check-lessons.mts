@@ -211,6 +211,13 @@ if (engineOn) {
         if (ucis.every(Boolean)) {
           const vals = [] as number[]
           for (const u of ucis) vals.push((await cp(st.fen, u!)).v)
+          // a wrong option too close to the answer is re-measured deeper before it fails the quiz
+          for (const [k, v] of vals.entries()) {
+            if (k !== st.answer && vals[st.answer] - v < GAP) {
+              vals[st.answer] = (await cp(st.fen, ucis[st.answer]!, DEPTH + 4)).v
+              vals[k] = (await cp(st.fen, ucis[k]!, DEPTH + 4)).v
+            }
+          }
           const ans = vals[st.answer]
           for (const [k, v] of vals.entries()) {
             if (k !== st.answer && ans - v < GAP) bad(`${tag}: quiz option ${k} (${st.options[k].en.split(' ')[0]}) ${v}cp vs answer ${ans}cp — not clearly worse`)

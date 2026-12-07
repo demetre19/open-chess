@@ -11,13 +11,16 @@
         "Czarny hetman wspiera teraz …e5. Zajmij pole za milion pierwszy.",
         "Co sprawia, że system londyński jest tak popularny — od początkującego po arcymistrza?",
         "Słaby punkt systemu londyńskiego. Goniec opuścił c1, więc pion b2 stracił obrońcę — a czarny hetman na b6 atakuje b2 i jednocześnie naciska na d4. Każdy gracz londyńskiego to spotyka; niewielu zna czystą odpowiedź.",
-        "Czarne atakują b2. Jaka jest czysta odpowiedź?"
+        "Czarne atakują b2. Jaka jest czysta odpowiedź?",
+        "Zbuduj piramidę jeszcze raz od pierwszego ruchu. Tym razem celem jest gotowa struktura londyńska.",
+        "Czarne właśnie spróbowały …e5 bez przygotowania. Użyj pola, które kontrolujesz, i zbierz luźną figurę."
       ],
       "why": {
         "2": "Gg3! Jeśli czarne wezmą, hxg3 otwiera linię h dla twojej wieży, a twoje piony zostają zdrowe. Branie na d6 samemu tylko sprowadza czarnego hetmana do centrum — dokładnie tam, gdzie pomaga pchnąć …e5.",
         "4": "Skoczek zajmuje e5 przed pionem. Bronią go d4 i goniec z g3, a f4 w następnym ruchu zamienia go w skałę: czarne nie mogą już zagrać …e5 bez straty materiału.",
         "5": "Budujesz tę samą piramidę i tych samych gońców przeciw niemal każdej obronie, więc grasz gry środkowe, które już rozumiesz. Cena: system nie walczy o przewagę w debiucie — grę musisz stworzyć sam, inaczej naprawdę zrobi się nudno.",
-        "7": "Qb3! Osłania b2 i od razu zadaje hetmanowi pytanie. Jeśli czarne wymienią, axb3 daje twojej wieży półotwartą linię a. Bicie na c5 rozluźnia silne centrum i zostawia b2 na pastwę losu; samo rozwinięcie przez Nf3 też oddaje pion."
+        "7": "Qb3! Osłania b2 i od razu zadaje hetmanowi pytanie. Jeśli czarne wymienią, axb3 daje twojej wieży półotwartą linię a. Bicie na c5 rozluźnia silne centrum i zostawia b2 na pastwę losu; samo rozwinięcie przez Nf3 też oddaje pion.",
+        "9": "dxe5! zaczyna sekwencję, bo e5 jest zaminowane. Gdy skoczek zbije, czeka Axe5: londyński goniec z g3 cały czas pilnował tego pola."
       },
       "options": {
         "2": [
@@ -35,6 +38,18 @@
           "dxc5 — rozluźnić silne centrum",
           "Sf3 — zignorować i dalej się rozwijać"
         ]
+      },
+      "notes": {
+        "8": {
+          "0": "d4 zajmuje centrum i otwiera drogę gońcowi czarnopolowemu.",
+          "2": "Goniec wychodzi teraz — zanim e3 zamknie mu drzwi. Ta kolejność ruchów to system londyński.",
+          "4": "e3 wspiera d4 i otwiera przekątną gońca białopolowego.",
+          "6": "Skoczek broni d4 i celuje w e5 — pole, o które walczy cały system.",
+          "8": "Czarne proponują wymianę gońców: cofnij się na g3. Jeśli wezmą, hxg3 otworzy ci linię h.",
+          "10": "Drugi goniec celuje w h7 — prosto w zroszowanego króla.",
+          "12": "c3 domyka piramidę c3–d4–e3: d4 nie da się już podkopać.",
+          "14": "Skoczek idzie na d2, nie na c3 — c3 należy do piona, a z d2 wspiera e4 i f3."
+        }
       }
     },
     "london-2": {
@@ -49,13 +64,18 @@
         "Czarne zabrały c4 i próbowały utrzymać go przez b5. Ukarcz luźne skrzydło hetmańskie.",
         "Głęboką odpowiedzią na …Qb6 jest spokój. Qb3 osłania b2; jeśli czarne zagrają c4, cofnij się do c2 zamiast wymieniać. Ich łańcuch jest rozciągnięty, a przełamanie e4 mocno uderza w centrum.",
         "Czarne wcześnie rozwijają gońca przez …Bf5. Dlaczego przejść na c4 i Qb3?",
-        "Przeciw …g6 nie buduj sennej piramidy. Nc3, e4, Qd2, Bh6 i długa roszada tworzą wyścig. Potem h4-h5 próbuje rozszarpać fianchetto, zanim dojdzie kontrgra na skrzydle hetmańskim."
+        "Przeciw …g6 nie buduj sennej piramidy. Nc3, e4, Qd2, Bh6 i długa roszada tworzą wyścig. Potem h4-h5 próbuje rozszarpać fianchetto, zanim dojdzie kontrgra na skrzydle hetmańskim.",
+        "Z pamięci zbuduj piramidę, a potem unieruchom czarne przez Ce5 i f4.",
+        "Czarne są gotowe polować na twojego gońca przez …Ch5. Utrzymaj ucisk bez utraty londyńskiej figury.",
+        "Czarne użyły …a6, aby utrzymać dodatkowego piona na skrzydle hetmańskim. Rozbij b5, otwórz linię i zabierz wieżę."
       ],
       "why": {
         "1": "Skoczek jest korkiem, a f4 drugą ręką, która go trzyma. Jeśli czarne go wymienią, pion często odbija i ucisk trwa. Tymczasem …e5, ich główne wyzwolenie, pozostaje niemożliwe.",
         "3": "Bxh7+! wyciąga króla. Hetman szachuje z h5, a skoczek ląduje na g6, atakując hetmana i zamykając sieć. Motyw działa, bo obrońca z f6 zniknął.",
         "5": "e4! uderza w odsłoniętego gońca i zdobywa centrum, zanim czarne się ustawią. Po odwrocie gońca a4 piłuje b5: „dodatkowy” pion c4 staje się słabością kosztującą czas.",
-        "7": "Goniec na f5 nie strzeże już skrzydła hetmańskiego. c4 otwiera hetmanowi drogę na b3, skąd bije b7 i naciska d5. Karzesz wadę posunięcia zamiast automatycznie budować piramidę."
+        "7": "Goniec na f5 nie strzeże już skrzydła hetmańskiego. c4 otwiera hetmanowi drogę na b3, skąd bije b7 i naciska d5. Karzesz wadę posunięcia zamiast automatycznie budować piramidę.",
+        "10": "Ah4! odchodzi, zanim uderzy …Ch5. Skoczek na e5 nadal jest wspierany przez f4 i d2, a twój najlepszy atakujący goniec przeżywa do walki o króla.",
+        "11": "axb5! wymusza odbicie i linia a otwiera się prosto na nierozwiniętą wieżę. Wxa8 wygrywa ją, ponieważ czarne figury nie mogą bić na a8."
       },
       "options": {
         "1": [
@@ -68,6 +88,20 @@
           "Bo goniec porzucił b7, więc białe kopiują pomysł …Qb6",
           "Bo piramidy Londynu nie da się już zbudować"
         ]
+      },
+      "notes": {
+        "9": {
+          "0": "d4 zajmuje centrum i otwiera drogę gońcowi czarnopolowemu.",
+          "2": "Goniec wychodzi teraz — zanim e3 zamknie mu drzwi. Ta kolejność ruchów to system londyński.",
+          "4": "e3 wspiera d4 i otwiera przekątną gońca białopolowego.",
+          "6": "Skoczek broni d4 i celuje w e5 — pole, o które walczy cały system.",
+          "8": "Czarne proponują wymianę gońców: cofnij się na g3. Jeśli wezmą, hxg3 otworzy ci linię h.",
+          "10": "Drugi goniec celuje w h7 — prosto w zroszowanego króla.",
+          "12": "c3 domyka piramidę c3–d4–e3: d4 nie da się już podkopać.",
+          "14": "Skoczek idzie na d2, nie na c3 — c3 należy do piona, a z d2 wspiera e4 i f3.",
+          "16": "Skoczek zajmuje e5, zanim pojawi się uwalniające …e5 czarnych.",
+          "18": "f4 karmi skoczka i utrzymuje ucisk nawet wtedy, gdy czarne wymienią figury."
+        }
       }
     },
     "london-3": {
@@ -80,14 +114,17 @@
         "Czarne zignorowały skok skoczka na b5. Zbierz łup na skrzydle hetmańskim.",
         "Wycofanie czarnego skoczka zasłania hetmanowi pole d6. Wykorzystaj przeciążenie.",
         "Linia h jest otwarta, a obrońca z f6 zniknął. Poświęć, a potem znajdź ciche ukłucie.",
-        "Zapamiętaj sygnały, nie tylko ruchy: luźne c7, hetman daleko od domu, zablokowany obrońca, brak skoczka na f6. Gdy dwa sygnały są razem, najpierw licz — taktyka odbierze nagrodę."
+        "Zapamiętaj sygnały, nie tylko ruchy: luźne c7, hetman daleko od domu, zablokowany obrońca, brak skoczka na f6. Gdy dwa sygnały są razem, najpierw licz — taktyka odbierze nagrodę.",
+        "Zbuduj strukturę z pamięci i doprowadź do przeciążenia przez Ce5.",
+        "Czarny skoczek opuścił f6, by polować na twojego gońca. Ukarz nieobecnego obrońcę."
       ],
       "why": {
         "1": "Nd5! atakuje c7, zanim czarne się zorganizują. Rb1 dalej goni hetmana, a gdy bierze a2, widły Nc7+ wygrywają wieżę. Dwa piony kosztują czarne wieżę i zrujnowaną pozycję.",
         "2": "Materiał liczy się tylko wtedy, gdy hetman wraca do domu. Tu każde bicie kosztuje tempo, podczas gdy Nd5, Rb1 i Nc7+ atakują z zyskiem tempa. Pułapka dotyczy rozwoju i pól, nie magii.",
         "3": "Nc7+ daje widły na króla i wieżę. Król musi się ruszyć, potem Nxa8 wygrywa jakość. Dlatego gracz grający …c5 musi szanować londyńskiego skoczka na c3, gdy b5 jest dostępne.",
         "4": "Nxc6! usuwa jedną lekką figurę. Jeśli pion b odbije, Bxd6 usuwa drugą, bo skoczek na d7 zasłania teraz hetmana. Jedna sekwencja zamienia posterunek e5 w zdobycz.",
-        "5": "Bxh7+ zmusza króla do rogu. Cofnięcie Bb1! jest sednem: Qh5 jest matem, więc czarny hetman zasłania na h4 — a twoja wieża z otwartej linii po prostu go zjada."
+        "5": "Bxh7+ zmusza króla do rogu. Cofnięcie Bb1! jest sednem: Qh5 jest matem, więc czarny hetman zasłania na h4 — a twoja wieża z otwartej linii po prostu go zjada.",
+        "8": "Axh7+! działa, ponieważ f6 jest puste. Hetman bije polującego skoczka z szachem, a Cxf7 atakuje hetmana i wieżę. Chciwość na h5 zniszczyła króla czarnych."
       },
       "options": {
         "2": [
@@ -95,6 +132,19 @@
           "Pion b2 jest zawsze nietknięty w każdym otwarciu",
           "Goniec f4 może natychmiast zbić hetmana"
         ]
+      },
+      "notes": {
+        "7": {
+          "0": "d4 zajmuje centrum i otwiera drogę gońcowi czarnopolowemu.",
+          "2": "Goniec wychodzi teraz — zanim e3 zamknie mu drzwi. Ta kolejność ruchów to system londyński.",
+          "4": "e3 wspiera d4 i otwiera przekątną gońca białopolowego.",
+          "6": "Skoczek broni d4 i celuje w e5 — pole, o które walczy cały system.",
+          "8": "Czarne proponują wymianę gońców: cofnij się na g3. Jeśli wezmą, hxg3 otworzy ci linię h.",
+          "10": "Drugi goniec celuje w h7 — prosto w zroszowanego króla.",
+          "12": "c3 domyka piramidę c3–d4–e3: d4 nie da się już podkopać.",
+          "14": "Skoczek idzie na d2, nie na c3 — c3 należy do piona, a z d2 wspiera e4 i f3.",
+          "16": "Skoczek znów zajmuje e5. Jeśli …Cd7 zasłoni hetmana, d6 staje się taktycznie wrażliwe."
+        }
       }
     },
     "london-setup": {

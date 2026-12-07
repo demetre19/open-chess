@@ -78,7 +78,7 @@
         "La donna del Bianco ha appena mangiato a7 mentre il re è ancora al centro. Punisci subito l'incursione."
       ],
       "why": {
-        "1": "Prima …Nf6! Poi …Bf5 è sicura perché a Qxd5 si può rispondere con …Nxd5. Giocare …Bf5 immediatamente è il classico errore di ordine di mosse: Qxf5 seguito da Qxd5 vince materiale.",
+        "1": "Prima …Cf6! Allora …Af5 è sicura perché Dxd5 riceve …Cxd5. Giocare subito …Af5 è il classico errore di ordine, mentre …g5 indebolisce soltanto il tuo re prima che la tattica sia pronta.",
         "2": "…Bd3! è una deviazione. Dopo Bxd3, …cxd3 pianta un pedone nel campo del Bianco mentre il cavallo in h4 è intrappolato: f3 gli ha tolto la ritirata e …g5 sta arrivando.",
         "3": "…e5! è protetta dal cavallo in c6, quindi Bxe5 fallisce. Segue …h5 con idee di …g5 o …h4: l'alfiere della Londra è cacciato dai pedoni mentre il Nero possiede il centro.",
         "4": "…Nb4! sfrutta i buchi dietro b4. Il cavallo punta c2 e d5, e scacciarlo con a3 può finire in una forchetta. L'ingordigia ha creato buchi sulle case scure prima che il Bianco si sviluppasse.",
@@ -89,8 +89,109 @@
         "1": [
           "Nf6 — prepara il trucco correttamente",
           "Bf5 — gioca comunque il trucco",
-          "h6 — dai aria all'alfiere"
+          "g5 — cacciare subito l’alfiere"
         ]
+      }
+    },
+    "anti-london-setup": {
+      "title": "Costruisci l’anti-London dalla prima mossa",
+      "intro": "Non limitarti a riconoscere l’anti-London: giocalo. Costruisci lo schema Grünfeld con le tue mani e ripetilo contro gli ordini di mosse che i giocatori del London scelgono davvero.",
+      "steps": [
+        "Questo è lo schema nero anti-London: cavallo in f6, pedone in d5, alfiere in g7, re al sicuro e …c5 che preme d4. Se il Bianco gioca Cbd2 senza h3, …Ch5 caccia l’alfiere. Ora costruiscilo tu.",
+        "Gioca tutto l’anti-London contro la struttura standard: segui le frecce e leggi il motivo di ogni mossa.",
+        "Ora a memoria. Stesso schema, stesso tempismo, senza frecce.",
+        "Il Bianco ha ritardato Cbd2. Perché …c5 e …Db6 sono i colpi precoci corretti?",
+        "Perché …Ch5 è corretta solo dopo che il Bianco ha impegnato pezzi come Cbd2?",
+        "Il Bianco usa l’ordine accelerato 2.Af4. Segui le frecce: la ricetta sopravvive.",
+        "Il London accelerato a memoria. Stesso schema, ordine diverso.",
+        "Il Bianco spende h3. A memoria: mantieni vivo c5 con …b6 e completa lo sviluppo.",
+        "Il Bianco ritarda Cbd2. A memoria: usa il tempismo di …Db6, poi …c4.",
+        "Appare il cavallo Jobava. A memoria: sviluppa in fretta, arrocca e contrattacca con …c5.",
+        "Hai ricostruito la stessa difesa in cinque modi. La struttura è …Cf6, …d5, …g6, …Ag7, arrocco e …c5; il tempismo è la lezione: …Ch5 quando il Bianco si impegna, …Db6 quando d2 è vuota, …b6 quando h3 è stato speso."
+      ],
+      "why": {
+        "3": "L’ordine delle mosse conta. …c5 attacca il centro e …Db6 colpisce b2 esattamente mentre Cb1-d2 non è disponibile. Quando il Bianco copre prima la casa, scegli invece lo schema più lento con …b6.",
+        "4": "Troppo presto, Ae5 o un colpo centrale rapido possono mettere in difficoltà il cavallo. Quando il Bianco ha già giocato Cbd2 o c3, il tuo centro è sicuro e la caccia all’alfiere londinese è molto più difficile da fermare."
+      },
+      "options": {
+        "3": [
+          "Colpiscono d4 e b2 prima che il cavallo di donna possa proteggerli",
+          "Vincono subito l’alfiere londinese",
+          "Funzionano solo perché il Bianco non può arroccare"
+        ],
+        "4": [
+          "Perché …Ch5 vince sempre un pezzo in qualsiasi momento",
+          "Perché il Bianco è meno flessibile e cacciare l’alfiere non costa più il centro",
+          "Perché il cavallo era inutile in f6"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Sviluppa prima il cavallo. Sei pronto sia per Cf3 sia per l’accelerato Af4 senza cambiare piano.",
+          "3": "Prendi d5 prima che la piramide bianca si stabilisca. Quel pedone dà al tuo fianchetto un centro solido alle spalle.",
+          "5": "Fianchetta ora. L’alfiere in g7 proteggerà il re e premerà d4 dopo …c5.",
+          "7": "L’alfiere completa lo scudo. Non stai copiando il Bianco; stai preparando un contrattacco.",
+          "9": "Arrocca presto. Il tuo re deve essere al sicuro prima di aprire il centro con …c5.",
+          "11": "Colpisci d4 ora. L’alfiere londinese ha lasciato il lato di donna, quindi il pedone centrale non è più intoccabile.",
+          "13": "Il Bianco ha impegnato il cavallo in d2. Caccia l’alfiere londinese prima che si ritiri o venga protetto."
+        },
+        "2": {
+          "1": "Sviluppa prima il cavallo. Sei pronto sia per Cf3 sia per l’accelerato Af4 senza cambiare piano.",
+          "3": "Prendi d5 prima che la piramide bianca si stabilisca. Quel pedone dà al tuo fianchetto un centro solido alle spalle.",
+          "5": "Fianchetta ora. L’alfiere in g7 proteggerà il re e premerà d4 dopo …c5.",
+          "7": "L’alfiere completa lo scudo. Non stai copiando il Bianco; stai preparando un contrattacco.",
+          "9": "Arrocca presto. Il tuo re deve essere al sicuro prima di aprire il centro con …c5.",
+          "11": "Colpisci d4 ora. L’alfiere londinese ha lasciato il lato di donna, quindi il pedone centrale non è più intoccabile.",
+          "13": "Il Bianco ha impegnato il cavallo in d2. Caccia l’alfiere londinese prima che si ritiri o venga protetto."
+        },
+        "5": {
+          "1": "Stessa prima mossa. …Cf6 aspetta di vedere quale ordine del London sceglie il Bianco.",
+          "3": "L’Af4 accelerato non cambia la ricetta: fianchetto e posizione compatta.",
+          "5": "L’alfiere arriva in g7 prima di …d5, così il tuo lato di re è già organizzato.",
+          "7": "Ora prendi d5. Il Bianco ha speso due mosse per Af4 ed e3, quindi il tuo controgioco arriva in tempo.",
+          "9": "Arrocca prima di toccare il centro. Prima la sicurezza, poi la pressione.",
+          "11": "Lo stesso colpo …c5 funziona anche qui. d4 è il pedone londinese che continui a interrogare.",
+          "13": "Cbd2 è il segnale. Il tuo cavallo salta in h5 e chiede che cosa farà il Bianco con l’alfiere."
+        },
+        "6": {
+          "1": "Stessa prima mossa. …Cf6 aspetta di vedere quale ordine del London sceglie il Bianco.",
+          "3": "L’Af4 accelerato non cambia la ricetta: fianchetto e posizione compatta.",
+          "5": "L’alfiere arriva in g7 prima di …d5, così il tuo lato di re è già organizzato.",
+          "7": "Ora prendi d5. Il Bianco ha speso due mosse per Af4 ed e3, quindi il tuo controgioco arriva in tempo.",
+          "9": "Arrocca prima di toccare il centro. Prima la sicurezza, poi la pressione.",
+          "11": "Lo stesso colpo …c5 funziona anche qui. d4 è il pedone londinese che continui a interrogare.",
+          "13": "Cbd2 è il segnale. Il tuo cavallo salta in h5 e chiede che cosa farà il Bianco con l’alfiere."
+        },
+        "7": {
+          "1": "Sviluppa il cavallo e invita il Bianco a mostrare la struttura del London.",
+          "3": "Prendi la tua parte di centro con …d5.",
+          "5": "Scegli il guscio Grünfeld: il fianchetto combatte il London senza bisogno di …e6.",
+          "7": "L’alfiere in g7 è il tuo difensore a lungo termine e la tua spia centrale.",
+          "9": "Il Bianco ha speso una mossa per h3. Arrocca con calma; la caccia all’alfiere non è più urgente.",
+          "11": "Attacca d4 con …c5 prima che i pezzi bianchi si coordinino intorno a esso.",
+          "13": "Usa …b6 per mantenere vivo c5. Non rilasciare la tensione senza un guadagno concreto.",
+          "15": "Il secondo alfiere entra da b7 e punta il centro invece di restare dietro e6.",
+          "17": "Completa lo sviluppo con …Cc6. Ora d4 subisce una pressione reale e duratura."
+        },
+        "8": {
+          "1": "Inizia con il cavallo. Punti ancora allo stesso guscio Grünfeld compatto.",
+          "3": "Costruisci prima il punto d5. Ogni colpo successivo dipende da questa àncora centrale.",
+          "5": "Il fianchetto tiene al sicuro il tuo re ed evita di dare al Bianco un bersaglio fisso.",
+          "7": "L’alfiere appartiene a g7 in questo sistema, anche quando il Bianco sceglie Ae2.",
+          "9": "Arrocca prima di iniziare il controgioco. Non lasciare mai che il centro si apra con il tuo re in casa.",
+          "11": "Sfida subito d4. Ora il Bianco deve decidere come difendere il centro.",
+          "13": "Sviluppa con pressione. …Cc6 attacca d4 e prepara l’uscita della donna.",
+          "15": "Il Bianco non ha ancora un cavallo in d2. Colpisci b2 con …Db6 prima che la difesa sia organizzata.",
+          "17": "Quando appare Db3, …c4 scaccia la donna e guadagna spazio con tempo."
+        },
+        "9": {
+          "1": "La mossa di cavallo è flessibile. Contro Cc3 puoi ancora usare la stessa idea centrale.",
+          "3": "Rispondi al cavallo Jobava con …d5. Non lasciare arrivare e4 senza opposizione.",
+          "5": "Fianchetta comunque. Serve sviluppo rapido perché il Bianco sta preparando un attacco diretto.",
+          "7": "Qui l’alfiere è prima di tutto un difensore: donna e alfiere bianchi punteranno h6.",
+          "9": "Arrocca subito. Non puoi perdere tempo quando il Bianco andrà chiaramente lungo.",
+          "11": "Contrattacca con …c5 prima che il pedone h parta. Il controgioco deve arrivare per primo."
+        }
       }
     }
   },

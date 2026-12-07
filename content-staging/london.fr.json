@@ -11,13 +11,16 @@
         "La dame noire soutient maintenant …e5. Occupe la case à un million en premier.",
         "Qu’est-ce qui rend le Londres si populaire, du débutant au grand maître ?",
         "Le point faible du Londres. Le fou a quitté c1, donc le pion b2 a perdu son défenseur — et la dame noire en b6 attaque b2 tout en pressant d4. Tout joueur du Londres rencontre cela ; peu connaissent la réponse propre.",
-        "Les Noirs attaquent b2. Quelle est la réponse propre ?"
+        "Les Noirs attaquent b2. Quelle est la réponse propre ?",
+        "Reconstruis la pyramide depuis le premier coup. Cette fois, l’objectif est la structure londonienne terminée.",
+        "Les Noirs viennent d’essayer …e5 sans l’avoir préparé. Utilise la case que tu contrôles et ramasse la pièce en l’air."
       ],
       "why": {
         "2": "Fg3 ! Si les Noirs prennent, hxg3 ouvre la colonne h pour ta tour et tes pions restent sains. Prendre toi-même en d6 amène seulement la dame noire au centre — exactement là où elle aide à pousser …e5.",
         "4": "Le cavalier occupe e5 avant le pion. d4 et le fou en g3 le défendent, et f4 en fait ensuite un roc : les Noirs ne peuvent plus jouer …e5 sans perdre du matériel.",
         "5": "Tu construis la même pyramide et les mêmes fous contre presque toutes les défenses, donc tu joues des milieux de partie que tu comprends déjà. Le prix : il ne lutte pas pour un avantage d’ouverture — tu dois créer le jeu toi-même, sinon il devient vraiment ennuyeux.",
-        "7": "Db3 ! Elle couvre b2 et pose tout de suite une question à la dame. Si les Noirs échangent, axb3 offre à ta tour la colonne a semi-ouverte. Prendre en c5 relâche ton centre fort et abandonne b2 à son sort ; développer simplement avec Cf3 perd aussi le pion."
+        "7": "Db3 ! Elle couvre b2 et pose tout de suite une question à la dame. Si les Noirs échangent, axb3 offre à ta tour la colonne a semi-ouverte. Prendre en c5 relâche ton centre fort et abandonne b2 à son sort ; développer simplement avec Cf3 perd aussi le pion.",
+        "9": "dxe5 ! ouvre la séquence parce que e5 est minée. Quand le cavalier reprend, Fxe5 attendait : le fou londonien en g3 défendait cette case depuis le début."
       },
       "options": {
         "2": [
@@ -35,6 +38,18 @@
           "dxc5 — relâcher le centre fort",
           "Cf3 — l’ignorer et continuer à développer"
         ]
+      },
+      "notes": {
+        "8": {
+          "0": "d4 prend le centre et ouvre la route au fou de cases noires.",
+          "2": "Le fou sort maintenant — avant que e3 ne lui ferme la porte. Cet ordre de coups, c’est le Londres.",
+          "4": "e3 soutient d4 et ouvre la diagonale du fou de cases blanches.",
+          "6": "Le cavalier protège d4 et vise e5 — la case pour laquelle tout le système se bat.",
+          "8": "Les Noirs proposent l’échange des fous : recule en g3. S’ils prennent, hxg3 t’ouvre la colonne h.",
+          "10": "Le second fou vise h7 — droit sur le roi roqué.",
+          "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
+          "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3."
+        }
       }
     },
     "london-2": {
@@ -49,13 +64,18 @@
         "Les Noirs ont pris c4 puis ont essayé de le garder avec b5. Punis l’aile dame relâchée.",
         "La réponse profonde à …Db6 est le calme. Db3 couvre b2 ; si les Noirs poussent c4, recule en c2 au lieu d’échanger. Leur chaîne est trop étendue et la poussée e4 frappe fort le centre.",
         "Les Noirs développent tôt le fou avec …Ff5. Pourquoi passer à c4 et Db3 ?",
-        "Contre …g6, ne construis pas une pyramide endormie. Cc3, e4, Dd2, Fh6 et le grand roque créent une course. Ensuite h4-h5 tente d’ouvrir le fianchetto avant le contre-jeu de l’aile dame."
+        "Contre …g6, ne construis pas une pyramide endormie. Cc3, e4, Dd2, Fh6 et le grand roque créent une course. Ensuite h4-h5 tente d’ouvrir le fianchetto avant le contre-jeu de l’aile dame.",
+        "De mémoire, construis la pyramide puis fige les Noirs avec Ce5 et f4.",
+        "Les Noirs sont prêts à chasser ton fou avec …Ch5. Garde l’étau sans perdre la pièce londonienne.",
+        "Les Noirs ont utilisé …a6 pour garder le pion d’aile dame en plus. Coupe en b5, ouvre la colonne et ramasse la tour."
       ],
       "why": {
         "1": "Le cavalier est le bouchon et f4 la seconde main qui le maintient. Si les Noirs l’échangent, un pion reprend souvent et l’étau demeure. Pendant ce temps, …e5, leur principale libération, reste impossible.",
         "3": "Fxh7+ ! fait sortir le roi. La dame donne échec depuis h5 et le cavalier arrive en g6, attaquant la dame noire et fermant le filet. Le motif marche parce que le défenseur de f6 a disparu.",
         "5": "e4 ! frappe le fou exposé et prend le centre avant que les Noirs ne s’installent. Après la retraite du fou, a4 scie b5 : le pion c4 « gagné » devient une faiblesse coûteuse à défendre.",
-        "7": "Le fou en f5 ne garde plus l’aile dame. c4 ouvre à la dame la route de b3, d’où elle frappe b7 et presse d5. Tu punis le défaut du coup au lieu de construire la pyramide en pilote automatique."
+        "7": "Le fou en f5 ne garde plus l’aile dame. c4 ouvre à la dame la route de b3, d’où elle frappe b7 et presse d5. Tu punis le défaut du coup au lieu de construire la pyramide en pilote automatique.",
+        "10": "Fh4 ! s’écarte avant que …Ch5 ne frappe. Le cavalier en e5 reste nourri par f4 et d2, tandis que ton meilleur fou d’attaque survit pour la bataille du roi.",
+        "11": "axb5 ! force la reprise, et la colonne a s’ouvre directement sur la tour non développée. Txa8 la gagne car les pièces noires ne peuvent pas reprendre en a8."
       },
       "options": {
         "1": [
@@ -68,6 +88,20 @@
           "Parce que le fou a abandonné b7, donc les Blancs copient l’idée de …Db6",
           "Parce que la pyramide du Londres ne peut plus être construite"
         ]
+      },
+      "notes": {
+        "9": {
+          "0": "d4 prend le centre et ouvre la route au fou de cases noires.",
+          "2": "Le fou sort maintenant — avant que e3 ne lui ferme la porte. Cet ordre de coups, c’est le Londres.",
+          "4": "e3 soutient d4 et ouvre la diagonale du fou de cases blanches.",
+          "6": "Le cavalier protège d4 et vise e5 — la case pour laquelle tout le système se bat.",
+          "8": "Les Noirs proposent l’échange des fous : recule en g3. S’ils prennent, hxg3 t’ouvre la colonne h.",
+          "10": "Le second fou vise h7 — droit sur le roi roqué.",
+          "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
+          "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3.",
+          "16": "Le cavalier prend e5 avant que la libération …e5 noire puisse apparaître.",
+          "18": "f4 nourrit le cavalier et maintient l’étau même si les Noirs échangent des pièces."
+        }
       }
     },
     "london-3": {
@@ -80,14 +114,17 @@
         "Les Noirs ont ignoré le saut du cavalier en b5. Ramasse le butin de l’aile dame.",
         "La retraite du cavalier noir bloque la vue de sa dame vers d6. Exploite la surcharge.",
         "La colonne h est ouverte et le défenseur de f6 a disparu. Sacrifie, puis trouve la piqûre silencieuse.",
-        "Retiens les déclencheurs, pas seulement les coups : c7 lâche, dame loin de chez elle, défenseur bloqué, aucun cavalier en f6. Quand deux signaux apparaissent ensemble, calcule d’abord — puis la tactique encaisse."
+        "Retiens les déclencheurs, pas seulement les coups : c7 lâche, dame loin de chez elle, défenseur bloqué, aucun cavalier en f6. Quand deux signaux apparaissent ensemble, calcule d’abord — puis la tactique encaisse.",
+        "Construis la structure de mémoire et conduis la position vers la surcharge avec Ce5.",
+        "Le cavalier noir a quitté f6 pour chasser ton fou. Punis le défenseur absent."
       ],
       "why": {
         "1": "Cd5 ! attaque c7 avant que les Noirs ne s’organisent. Tb1 continue de chasser la dame, et quand elle prend a2, la fourchette Cc7+ gagne la tour. Les deux pions coûtent une tour et une position ruinée.",
         "2": "Le matériel compte seulement si la dame rentre. Ici chaque capture coûte un temps pendant que Cd5, Tb1 et Cc7+ attaquent en gagnant du temps. Le piège concerne développement et cases, pas magie.",
         "3": "Cc7+ fourche roi et tour. Le roi doit bouger, puis Cxa8 gagne la qualité. Voilà pourquoi un joueur de …c5 doit respecter le cavalier londonien en c3 quand b5 devient disponible.",
         "4": "Cxc6 ! enlève une pièce mineure. Si le pion b reprend, Fxd6 en enlève une seconde car le cavalier en d7 bloque maintenant la dame noire. Une séquence transforme le poste e5 en pièce gagnée.",
-        "5": "Fxh7+ force le roi dans le coin. La retraite Fb1 ! est la clé : Dh5 est mate, donc la dame noire bloque en h4 — et ta tour de la colonne ouverte la dévore simplement."
+        "5": "Fxh7+ force le roi dans le coin. La retraite Fb1 ! est la clé : Dh5 est mate, donc la dame noire bloque en h4 — et ta tour de la colonne ouverte la dévore simplement.",
+        "8": "Fxh7+ ! marche parce que f6 est vide. La dame capture le cavalier chasseur avec échec, et Cxf7 attaque la dame et la tour. La gourmandise en h5 a détruit le roi noir."
       },
       "options": {
         "2": [
@@ -95,6 +132,19 @@
           "Le pion b2 est toujours intouchable dans toutes les ouvertures",
           "Le fou f4 peut capturer la dame immédiatement"
         ]
+      },
+      "notes": {
+        "7": {
+          "0": "d4 prend le centre et ouvre la route au fou de cases noires.",
+          "2": "Le fou sort maintenant — avant que e3 ne lui ferme la porte. Cet ordre de coups, c’est le Londres.",
+          "4": "e3 soutient d4 et ouvre la diagonale du fou de cases blanches.",
+          "6": "Le cavalier protège d4 et vise e5 — la case pour laquelle tout le système se bat.",
+          "8": "Les Noirs proposent l’échange des fous : recule en g3. S’ils prennent, hxg3 t’ouvre la colonne h.",
+          "10": "Le second fou vise h7 — droit sur le roi roqué.",
+          "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
+          "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3.",
+          "16": "Le cavalier occupe encore e5. Si …Cd7 bloque la dame, d6 devient tactiquement vulnérable."
+        }
       }
     },
     "london-setup": {

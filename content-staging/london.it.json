@@ -11,13 +11,16 @@
         "Ora la donna nera sostiene …e5. Occupa per primo la casa da un milione.",
         "Cosa rende il Londra così popolare, dal principiante al grande maestro?",
         "Il punto debole del Londra. L’alfiere ha lasciato c1, quindi il pedone b2 ha perso il suo difensore — e la donna nera in b6 attacca b2 mentre preme su d4. Ogni giocatore del Londra lo incontra; pochi conoscono la risposta pulita.",
-        "Il Nero attacca b2. Qual è la risposta pulita?"
+        "Il Nero attacca b2. Qual è la risposta pulita?",
+        "Ricostruisci la piramide dalla prima mossa. Questa volta il traguardo è la struttura London completata.",
+        "Il Nero ha appena provato …e5 senza prepararla. Usa la casa che controlli e raccogli il pezzo in presa."
       ],
       "why": {
         "2": "Ag3! Se il Nero cambia, hxg3 apre la colonna h per la tua torre e i tuoi pedoni restano sani. Cambiare tu in d6 porta solo la donna nera al centro — proprio dove aiuta a spingere …e5.",
         "4": "Il cavallo occupa e5 prima del pedone. d4 e l’alfiere in g3 lo difendono, e f4 poi lo trasforma in una roccia: il Nero non può più giocare …e5 senza perdere materiale.",
         "5": "Costruisci la stessa piramide e gli stessi alfieri contro quasi ogni difesa, quindi giochi mediogiochi che già capisci. Il prezzo: non lotta per un vantaggio d’apertura — devi creare tu il gioco, o diventa davvero noioso.",
-        "7": "Db3! Copre b2 e pone subito una domanda alla donna. Se il Nero cambia, axb3 regala alla tua torre la colonna a semiaperta. Prendere in c5 rilascia il tuo forte centro e abbandona b2 al suo destino; sviluppare semplicemente con Cf3 perde anch’esso il pedone."
+        "7": "Db3! Copre b2 e pone subito una domanda alla donna. Se il Nero cambia, axb3 regala alla tua torre la colonna a semiaperta. Prendere in c5 rilascia il tuo forte centro e abbandona b2 al suo destino; sviluppare semplicemente con Cf3 perde anch’esso il pedone.",
+        "9": "dxe5! avvia la sequenza perché e5 è minata. Quando il cavallo riprende, Axe5 era in attesa: l’alfiere londinese in g3 difendeva quella casa da sempre."
       },
       "options": {
         "2": [
@@ -35,6 +38,18 @@
           "dxc5 — rilasciare il centro forte",
           "Cf3 — ignorarlo e continuare a sviluppare"
         ]
+      },
+      "notes": {
+        "8": {
+          "0": "d4 occupa il centro e apre la strada all’alfiere camposcuro.",
+          "2": "L’alfiere esce ora — prima che e3 gli chiuda la porta. Questo ordine di mosse è il Londra.",
+          "4": "e3 sostiene d4 e apre la diagonale dell’alfiere campochiaro.",
+          "6": "Il cavallo protegge d4 e guarda e5 — la casa per cui lotta tutto il sistema.",
+          "8": "Il Nero offre il cambio degli alfieri: torna in g3. Se cambia, hxg3 ti apre la colonna h.",
+          "10": "Il secondo alfiere punta su h7 — dritto verso il re arroccato.",
+          "12": "c3 completa la piramide c3–d4–e3: d4 non potrà mai essere minato.",
+          "14": "Il cavallo va in d2, non in c3 — c3 è del pedone, e da d2 sostiene e4 e f3."
+        }
       }
     },
     "london-2": {
@@ -49,13 +64,18 @@
         "Il Nero ha preso c4 e ha cercato di conservarlo con b5. Punisci il lato di donna slegato.",
         "La risposta profonda a …Db6 è la calma. Db3 copre b2; se il Nero spinge c4, scivola in c2 invece di cambiare. La sua catena è troppo estesa e la spinta e4 colpisce forte il centro.",
         "Il Nero sviluppa presto l’alfiere con …Af5. Perché passare a c4 e Db3?",
-        "Contro …g6 non costruire una piramide addormentata. Cc3, e4, Dd2, Ah6 e arrocco lungo creano una corsa. Poi h4-h5 cerca di aprire il fianchetto prima che arrivi il controgioco."
+        "Contro …g6 non costruire una piramide addormentata. Cc3, e4, Dd2, Ah6 e arrocco lungo creano una corsa. Poi h4-h5 cerca di aprire il fianchetto prima che arrivi il controgioco.",
+        "A memoria, costruisci la piramide e poi blocca il Nero con Ce5 e f4.",
+        "Il Nero è pronto a cacciare il tuo alfiere con …Ch5. Mantieni la morsa senza perdere il pezzo londinese.",
+        "Il Nero ha usato …a6 per conservare il pedone extra del lato di donna. Taglia su b5, apri la colonna e cattura la torre."
       ],
       "why": {
         "1": "Il cavallo è il tappo e f4 la seconda mano che lo sostiene. Se il Nero lo cambia, un pedone riprende spesso e la morsa resta. Intanto …e5, la sua principale liberazione, rimane impossibile.",
         "3": "Axh7+! trascina fuori il re. La donna dà scacco da h5 e il cavallo arriva in g6, colpendo la donna nera e chiudendo la rete. Il motivo funziona perché il difensore di f6 è sparito.",
         "5": "e4! colpisce l’alfiere esposto e prende il centro prima che il Nero si sistemi. Dopo la ritirata dell’alfiere, a4 sega b5: il pedone c4 “in più” diventa una debolezza costosa da difendere.",
-        "7": "L’alfiere in f5 non protegge più il lato di donna. c4 apre alla donna la strada verso b3, da cui colpisce b7 e pressa d5. Punisci il difetto della mossa invece di costruire la piramide in automatico."
+        "7": "L’alfiere in f5 non protegge più il lato di donna. c4 apre alla donna la strada verso b3, da cui colpisce b7 e pressa d5. Punisci il difetto della mossa invece di costruire la piramide in automatico.",
+        "10": "Ah4! si sposta prima che arrivi …Ch5. Il cavallo in e5 è ancora sostenuto da f4 e d2, mentre il tuo miglior alfiere d’attacco sopravvive per la battaglia sul re.",
+        "11": "axb5! forza la ripresa e la colonna a si apre direttamente sulla torre non sviluppata. Txa8 la vince perché i pezzi neri non possono riprendere in a8."
       },
       "options": {
         "1": [
@@ -68,6 +88,20 @@
           "Perché l’alfiere ha abbandonato b7, quindi il Bianco copia l’idea di …Db6",
           "Perché la piramide del London non può più essere costruita"
         ]
+      },
+      "notes": {
+        "9": {
+          "0": "d4 occupa il centro e apre la strada all’alfiere camposcuro.",
+          "2": "L’alfiere esce ora — prima che e3 gli chiuda la porta. Questo ordine di mosse è il Londra.",
+          "4": "e3 sostiene d4 e apre la diagonale dell’alfiere campochiaro.",
+          "6": "Il cavallo protegge d4 e guarda e5 — la casa per cui lotta tutto il sistema.",
+          "8": "Il Nero offre il cambio degli alfieri: torna in g3. Se cambia, hxg3 ti apre la colonna h.",
+          "10": "Il secondo alfiere punta su h7 — dritto verso il re arroccato.",
+          "12": "c3 completa la piramide c3–d4–e3: d4 non potrà mai essere minato.",
+          "14": "Il cavallo va in d2, non in c3 — c3 è del pedone, e da d2 sostiene e4 e f3.",
+          "16": "Il cavallo occupa e5 prima che la liberatoria …e5 del Nero possa apparire.",
+          "18": "f4 nutre il cavallo e mantiene la morsa anche se il Nero cambia pezzi."
+        }
       }
     },
     "london-3": {
@@ -80,14 +114,17 @@
         "Il Nero ha ignorato il salto del cavallo in b5. Raccogli il bottino del lato di donna.",
         "La ritirata del cavallo nero blocca la vista della donna verso d6. Sfrutta il sovraccarico.",
         "La colonna h è aperta e il difensore di f6 è sparito. Sacrifica, poi trova la mossa silenziosa decisiva.",
-        "Ricorda i segnali, non solo le mosse: c7 debole, donna lontana da casa, difensore bloccato, nessun cavallo in f6. Quando due segnali appaiono insieme, calcola prima — poi la tattica riscuote."
+        "Ricorda i segnali, non solo le mosse: c7 debole, donna lontana da casa, difensore bloccato, nessun cavallo in f6. Quando due segnali appaiono insieme, calcola prima — poi la tattica riscuote.",
+        "Costruisci la struttura a memoria e porta la posizione al sovraccarico con Ce5.",
+        "Il cavallo nero ha lasciato f6 per cacciare il tuo alfiere. Punisci il difensore assente."
       ],
       "why": {
         "1": "Cd5! attacca c7 prima che il Nero si organizzi. Tb1 continua a cacciare la donna, e quando prende a2 la forchetta Cc7+ vince la torre. I due pedoni costano una torre e una posizione rovinata.",
         "2": "Il materiale conta solo se la donna torna a casa. Qui ogni cattura costa un tempo mentre Cd5, Tb1 e Cc7+ attaccano guadagnando tempi. La trappola riguarda sviluppo e case, non magia.",
         "3": "Cc7+ dà forchetta a re e torre. Il re deve muoversi, poi Cxa8 vince la qualità. Perciò chi gioca …c5 deve rispettare il cavallo del London in c3 quando b5 diventa disponibile.",
         "4": "Cxc6! elimina un pezzo minore. Se il pedone b riprende, Axd6 ne elimina un secondo perché il cavallo in d7 ora blocca la donna nera. Una sequenza trasforma l’avamposto e5 in un pezzo.",
-        "5": "Axh7+ costringe il re nell’angolo. La ritirata Ab1! è la chiave: Dh5 è matto, quindi la donna nera si interpone in h4 — e la torre della colonna aperta semplicemente la mangia."
+        "5": "Axh7+ costringe il re nell’angolo. La ritirata Ab1! è la chiave: Dh5 è matto, quindi la donna nera si interpone in h4 — e la torre della colonna aperta semplicemente la mangia.",
+        "8": "Axh7+! funziona perché f6 è vuota. La donna cattura il cavallo cacciatore con scacco e Cxf7 attacca donna e torre. L’avidità in h5 ha distrutto il re nero."
       },
       "options": {
         "2": [
@@ -95,6 +132,19 @@
           "Il pedone b2 è sempre intoccabile in ogni apertura",
           "L’alfiere f4 può catturare subito la donna"
         ]
+      },
+      "notes": {
+        "7": {
+          "0": "d4 occupa il centro e apre la strada all’alfiere camposcuro.",
+          "2": "L’alfiere esce ora — prima che e3 gli chiuda la porta. Questo ordine di mosse è il Londra.",
+          "4": "e3 sostiene d4 e apre la diagonale dell’alfiere campochiaro.",
+          "6": "Il cavallo protegge d4 e guarda e5 — la casa per cui lotta tutto il sistema.",
+          "8": "Il Nero offre il cambio degli alfieri: torna in g3. Se cambia, hxg3 ti apre la colonna h.",
+          "10": "Il secondo alfiere punta su h7 — dritto verso il re arroccato.",
+          "12": "c3 completa la piramide c3–d4–e3: d4 non potrà mai essere minato.",
+          "14": "Il cavallo va in d2, non in c3 — c3 è del pedone, e da d2 sostiene e4 e f3.",
+          "16": "Il cavallo occupa di nuovo e5. Se …Cd7 blocca la donna, d6 diventa tatticamente vulnerabile."
+        }
       }
     },
     "london-setup": {
