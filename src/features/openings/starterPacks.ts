@@ -14,8 +14,11 @@ export interface StarterPack {
   nameKey: string
   descKey: string
   lines: string[]
-  /** authored teaching notes, keyed by line index and ply within it; only the instructive moves carry one */
+  /** authored teaching notes for the student's own moves, keyed by line index and ply within it */
   notes?: { line: number; ply: number; es: string; en: string }[]
+  /** authored notes for the opponent's moves: what they are trying, what it concedes, how to answer —
+      shown the moment their move lands, before the student chooses the reply */
+  theirNotes?: { line: number; ply: number; es: string; en: string }[]
 }
 
 export const STARTER_PACKS: StarterPack[] = [
@@ -46,6 +49,19 @@ export const STARTER_PACKS: StarterPack[] = [
       { line: 1, ply: 6, en: 'Against the Two Knights you stay quiet: d3 keeps everything solid. Black\'s active knights have no targets yet — make them prove it.', es: 'Contra los Dos Caballos juegas tranquilo: d3 lo mantiene todo sólido. Los caballos activos negros aún no tienen objetivos; haz que lo demuestren.' },
       { line: 3, ply: 6, en: 'Black chose the quiet Be7, so you strike the centre at once: d4 grabs space before they finish developing.', es: 'Las negras eligieron la tranquila Ae7, así que golpeas el centro de inmediato: d4 gana espacio antes de que terminen de desarrollarse.' },
       { line: 3, ply: 10, en: 'Trading queens when your pieces are better: no middlegame attack to fear, and the more active army wins the ending.', es: 'Cambiar damas cuando tus piezas son mejores: no hay ataque en el medio juego que temer, y el ejército más activo gana el final.' },
+    ],
+    theirNotes: [
+      { line: 0, ply: 5, en: 'Black mirrors you — same bishop, same target on f2. Symmetry is the sincerest defence: your extra tempo is the whole game, so do not waste it.', es: 'Las negras te imitan — mismo alfil, mismo objetivo en f2. La simetría es la defensa más sincera: tu tiempo extra es toda la partida, no lo desperdicies.' },
+      { line: 0, ply: 7, en: 'Black develops and attacks your e4 pawn — the most active reply. The centre is not ready for d4 yet; reinforce it first.', es: 'Las negras desarrollan y atacan tu peón e4 — la respuesta más activa. El centro aún no está listo para d4; refuérzalo primero.' },
+      { line: 0, ply: 9, en: 'Black shores up e5 and waits — solid but passive. Nothing now stops your slow build-up.', es: 'Las negras refuerzan e5 y esperan — sólido pero pasivo. Nada frena ya tu construcción lenta.' },
+      { line: 0, ply: 11, en: 'Black\'s king leaves the centre. The race starts now: your d4 break against their counterplay.', es: 'El rey negro sale del centro. La carrera empieza ahora: tu ruptura d4 contra su contrajuego.' },
+      { line: 1, ply: 5, en: 'The Two Knights — Black attacks e4 instead of mirroring you. Tactical players choose this hoping for a melee; your quiet d3 keeps the game positional.', es: 'Los Dos Caballos — las negras atacan e4 en vez de imitarte. Los jugadores tácticos eligen esto buscando una melé; tu tranquilo d3 mantiene la partida posicional.' },
+      { line: 1, ply: 7, en: 'The bishop comes to its natural square — eyeing f2 exactly as you eye f7.', es: 'El alfil sale a su casilla natural — apuntando a f2 exactamente como tú apuntas a f7.' },
+      { line: 1, ply: 9, en: 'Black reinforces e5 — solid, but it concedes you a free hand in the centre.', es: 'Las negras refuerzan e5 — sólido, pero te concede mano libre en el centro.' },
+      { line: 2, ply: 7, en: 'Black reinforces before developing the knight — cautious. No cheap tricks will work here; the long game decides.', es: 'Las negras refuerzan antes de desarrollar el caballo — cauteloso. Los trucos baratos no funcionarán aquí; decide la partida larga.' },
+      { line: 3, ply: 5, en: 'The Hungarian — Black declines the fight for the centre and pressures nothing. That passivity is your signal: strike d4 at once.', es: 'La Húngara — las negras rechazan la lucha por el centro y no presionan nada. Esa pasividad es tu señal: golpea d4 de inmediato.' },
+      { line: 3, ply: 7, en: 'Black clings to e5 instead of challenging your centre — space and the initiative come free.', es: 'Las negras se aferran a e5 en vez de desafiar tu centro — el espacio y la iniciativa salen gratis.' },
+      { line: 4, ply: 7, en: 'Black chooses safety over activity — the bishop on e7 pressures nothing. You set the pace now.', es: 'Las negras eligen seguridad sobre actividad — el alfil en e7 no presiona nada. Tú marcas el ritmo ahora.' },
     ],
   },
   {
@@ -155,14 +171,15 @@ let notesIndex: Map<string, PackNoteHit> | null = null
 
 /**
  * Every authored note keyed by `epd|uci` of the move it teaches: transpositions into the same
- * position share the note, whatever line or pack it was written for. User moves only — a note
- * never explains what the opponent did.
+ * position share the note, whatever line or pack it was written for. Both sides live in one map —
+ * a position's side to move is fixed, so a user-move note and an opponent-move note can never
+ * share a key.
  */
 export function packNotesIndex(): Map<string, PackNoteHit> {
   if (notesIndex) return notesIndex
   notesIndex = new Map()
   for (const pack of STARTER_PACKS) {
-    for (const note of pack.notes ?? []) {
+    for (const note of [...(pack.notes ?? []), ...(pack.theirNotes ?? [])]) {
       const sans = pack.lines[note.line]?.split(' ')
       if (!sans || note.ply >= sans.length) continue
       const c = new Chess()

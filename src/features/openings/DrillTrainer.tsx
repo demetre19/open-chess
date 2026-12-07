@@ -136,8 +136,19 @@ function WhyLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
  * countering it — the user's own words. Shown while they think, never in the celebratory accent.
  */
 function OpponentLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  // an authored note for their move — what they are trying, what it concedes — outranks the
+  // mechanical reading: understanding their idea is what makes the reply findable
+  const note = useMemo(() => packNote(fenBefore, uci), [fenBefore, uci])
   const reasons = useMemo(() => whyMove(fenBefore, uci), [fenBefore, uci])
+  if (note) {
+    return (
+      <div className="pop mt-1.5 flex items-start gap-2 rounded-xl border border-line bg-raise p-2.5 text-xs" data-testid="opponent-note">
+        <Book size={15} weight="fill" className="mt-0.5 shrink-0 text-fg-3" />
+        <p className="leading-snug text-fg-2">{localize(note, i18n.language as Lang, note.path)}</p>
+      </div>
+    )
+  }
   if (!reasons.length) return null
   return <p className="mt-1.5 text-xs italic text-fg-3">{t('openings.drill.oppDid', { what: reasons.map((w) => whyText(w, t)).join(' ') })}</p>
 }
