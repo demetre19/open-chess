@@ -1,0 +1,244 @@
+{
+  "lessons": {
+    "tactics-scan": {
+      "title": "Controlla scacchi, catture e minacce",
+      "intro": "Le tattiche si trovano, non si inventano. Usa lo stesso controllo a ogni mossa: prima gli scacchi, poi le catture, infine le minacce. Le mosse forzanti rendono il calcolo abbastanza piccolo da completarlo.",
+      "steps": [
+        "Comincia dalle mosse che l’avversario non può ignorare. Gli scacchi vengono prima perché il re deve rispondere. Le catture seguono perché il materiale cambia subito. Solo dopo cerca gli attacchi che creano una minaccia.",
+        "Perché controllare gli scacchi prima di tutto il resto?",
+        "Tocca al Nero. Usa scacchi fino alla fine e non concedere al Bianco una mossa tranquilla.",
+        "Nessuno scacco o cattura vincente? Passa al terzo livello: crea una minaccia. Attacca qualcosa di prezioso e mal difeso. Qui l’umile pedone g2 può attaccare la donna nera.",
+        "Quale mossa usa correttamente il terzo livello?",
+        "Tocca al Bianco. Intrappola la donna usando l’attaccante più economico sulla scacchiera."
+      ],
+      "why": {
+        "1": "Uno scacco può essere cattivo, ma non è mai tranquillo. L’avversario deve rispondere, quindi puoi calcolare repliche concrete invece di indovinare tra decine di mosse normali.",
+        "2": "Rg5+ manda il re in h1, poi Qxf3 è matto. Controllare gli scacchi non serve a darne uno solo; serve a verificare se esiste ancora lo scacco successivo.",
+        "4": "g4! attacca la donna con un pedone. Non ha una buona ritirata; prendere l’alfiere in g5 permette soltanto alla tua donna di ricatturarla. Le mosse tranquille sono utili in generale, ma qui non vincono nulla.",
+        "5": "g4 attacca la donna e chiude la sua fuga. Se prende l’alfiere, la tua donna la cattura. Scacchi e catture non vincevano subito, quindi l’attacco forzante ha fatto il lavoro."
+      },
+      "options": {
+        "1": [
+          "Sono sempre le mosse più belle",
+          "Forzano una risposta, quindi l’albero di calcolo resta minuscolo",
+          "Non perdono mai materiale"
+        ],
+        "4": [
+          "g4 — attaccare la donna",
+          "Rad1 — centralizzare una torre",
+          "h3 — fare una tranquilla mossa di pedone"
+        ]
+      }
+    },
+    "tactics-double-attacks": {
+      "title": "Attacchi doppi oltre le forchette",
+      "intro": "La forchetta è solo un tipo di attacco doppio. Donne, torri, alfieri e perfino pedoni possono creare due problemi alla volta, specialmente quando i pezzi avversari sono indifesi.",
+      "steps": [
+        "Un attacco doppio significa che una mossa crea due minacce reali. La forchetta di cavallo è famosa, ma la donna è la grande geometra: può dare scacco su una linea e colpire un pezzo indifeso su un’altra.",
+        "Perché i pezzi indifesi sono il primo posto dove cercare attacchi doppi?",
+        "Tocca al Nero. Usa la donna per attaccare contemporaneamente il re bianco e l’alfiere indifeso.",
+        "Le torri fanno forchette su traverse e colonne. La torre nera può arrivare in d3 e guardare lateralmente entrambi i cavalli bianchi. Un pezzo ne attacca due; solo uno può salvarsi.",
+        "Che cosa rende Rd3 un vero attacco doppio e non solo una centralizzazione?",
+        "Tocca al Nero. Metti la torre dove attacca entrambi i cavalli, poi incassane uno."
+      ],
+      "why": {
+        "1": "Un attacco doppio vince perché un difensore non può coprire due problemi indipendenti. I pezzi non difesi rendono reale la seconda minaccia invece di lasciarla soltanto visiva.",
+        "2": "Qa5+ dà scacco su una diagonale mentre attacca b5 lungo la quinta traversa. Il Bianco deve rispondere allo scacco, quindi l’alfiere viene raccolto dopo.",
+        "4": "La tattica è concreta: entrambi i cavalli sono attaccati immediatamente. Il Bianco può rispondere solo a una metà del problema, quindi il materiale si vince per forza.",
+        "5": "Rd3 colpisce b3 ed e3 insieme. Re1 salva un cavallo, ma l’altro resta indifeso. Gli attacchi doppi sono aritmetica: due minacce, una mossa, una risposta."
+      },
+      "options": {
+        "1": [
+          "Si muovono più velocemente dei pezzi difesi",
+          "L’avversario non può salvare due bersagli indifesi con una mossa",
+          "Valgono sempre più punti"
+        ],
+        "4": [
+          "Attacca due pezzi indifesi alla volta",
+          "Avvicina la torre al Bianco",
+          "Prepara una futura spinta di pedone"
+        ]
+      }
+    },
+    "tactics-defenders": {
+      "title": "Spezza il difensore sovraccarico",
+      "intro": "Molte tattiche si vincono prima della cattura finale. Trova il pezzo che blocca la tua idea, poi devialo, eliminalo o assegnagli più compiti di quanti ne possa svolgere.",
+      "steps": [
+        "La donna nera in c7 è protetta dal re in d7. La cattura diretta fallisce, a meno che il re non venga prima trascinato via. Una deviazione attacca il difensore, non il bersaglio.",
+        "Perché giocare Re7+ prima di prendere la donna?",
+        "Tocca al Bianco. Devia il re, poi prendi ciò che difendeva.",
+        "Un guardiano, due compiti. L’alfiere bianco attacca c5 e la torre attacca e6. La donna nera li copre entrambi. Dopo Bxc5 Qxc5, la donna è stata trascinata via da e6 — Rxe6 è il punto.",
+        "Perché catturare il cavallo in d4 prima di toccare la torre in c2?",
+        "Tocca al Bianco. Elimina prima il difensore, poi prendi la torre che proteggeva."
+      ],
+      "why": {
+        "1": "La torre è un’esca con uno scopo. Se il re la cattura, non difende più c7 e la donna cade. Questa è la deviazione: allontanare la guardia dal suo dovere.",
+        "2": "Re7+ costringe il re ad allontanarsi da c7. Dopo Kxe7, Qxc7+ vince la donna nera perché la sua guardia del corpo ha cambiato casa.",
+        "4": "Il cavallo è la guardia. Rxd4 lo elimina con tempo; quando il Nero ricattura, c2 non è più protetta e la donna bianca raccoglie la torre.",
+        "5": "Rxd4 elimina il cavallo che copriva c2. La donna nera ricattura, ma allora Qxc2 vince la torre. Conta i difensori prima di prendere."
+      },
+      "options": {
+        "1": [
+          "Il re viene allontanato dalla difesa della donna",
+          "La torre vuole una casa più attiva",
+          "Gli scacchi sono obbligatori in ogni combinazione"
+        ],
+        "4": [
+          "Il cavallo difende c2, quindi eliminarlo rende la torre catturabile",
+          "I cavalli devono sempre essere catturati prima delle torri",
+          "Guadagna un tempo perché il cavallo è più avanzato"
+        ]
+      }
+    },
+    "tactics-decoys": {
+      "title": "Esca: invita il re a entrare",
+      "intro": "Un’esca, o tattica di attrazione, attira un pezzo nemico su una casa dove la tua idea seguente diventa possibile. L’esca è spesso un sacrificio.",
+      "steps": [
+        "L’esca pone una domanda avvelenata: «Mi prenderai?» Il Nero può mettere una torre in f1 perché se il re bianco la prende, entra sulla prima traversa — esattamente dove la seconda torre lo vuole.",
+        "Perché offrire la torre in f1?",
+        "Tocca al Nero. Sacrifica una torre per attirare il re nel percorso dell’altra.",
+        "Anche i re possono essere attratti. La torre in h2 può offrirsi in h7. Se il re accetta, cammina sulla casa esatta in cui la diagonale finale della donna si chiude intorno a lui.",
+        "Che cosa rende Rxh7+ un’esca invece di un sacrificio casuale?",
+        "Tocca al Bianco. Attira il re nero su h7, poi completa lo schema di matto."
+      ],
+      "why": {
+        "1": "Il sacrificio cambia la casa del re. Quando è in f1, la geometria dell’ultima traversa è fatale e Rd1 è matto.",
+        "2": "Rxf1+ non è un sacrificio casuale. Kxf1 è costretto a entrare nella linea fatale e Rd1 dà matto perché il re non può tornare indietro.",
+        "4": "Il sacrificio ha una mappa: h7 è la casa su cui il re deve trovarsi perché Qh5 dia matto. Se prendere l’esca crea il bersaglio, l’esca è un’attrazione.",
+        "5": "Rxh7+ attira il re in avanti. Dopo Kxh7, Qh5 è matto perché il re è stato attirato fuori dal suo rifugio."
+      },
+      "options": {
+        "1": [
+          "Per attirare il re nella linea dell’altra torre",
+          "Per cambiare le torri e semplificare",
+          "Per nascondere la donna dietro il re"
+        ],
+        "4": [
+          "Prenderla mette il re sulla casa necessaria a Qh5",
+          "Riguadagna sempre subito una torre",
+          "Blocca la colonna h per sempre"
+        ]
+      }
+    },
+    "tactics-lines": {
+      "title": "Interferenza e sgombero",
+      "intro": "Le linee vincono le partite. L’interferenza taglia la linea di un difensore; lo sgombero libera una casa o una linea per un tuo pezzo. Entrambe sono piccole mosse con conseguenze violente.",
+      "steps": [
+        "La donna nera difende la torre in a5 attraverso la diagonale c7-b6-a5. Metti qualcosa in b6 e la linea è tagliata. Questa è interferenza: frapporsi tra il difensore e il bersaglio.",
+        "Perché il Nero non può semplicemente vincere l’alfiere quando arriva in b6?",
+        "Tocca al Bianco. Taglia la difesa della donna sulla torre, poi raccoglila.",
+        "Lo sgombero è il tipo opposto di gioco di linee: un tuo pezzo si sposta con tempo. Il cavallo in h4 occupa la casa che vuole la donna bianca. Salta in g6 con scacco e libera h4.",
+        "Perché lo sgombero è più forte della semplice ritirata del cavallo?",
+        "Tocca al Bianco. Libera h4 con una mossa forzante, poi usa quella casa per dare matto."
+      ],
+      "why": {
+        "1": "L’interferenza è sostenuta. Qxb6 perderebbe la donna dopo Rxb6, quindi il Nero deve accettare che la torre in a5 abbia perso il suo difensore.",
+        "2": "Bb6 blocca la diagonale ed è protetto dalla torre in b1. La donna deve ritirarsi, quindi Bxa5 vince la torre che prima difendeva.",
+        "4": "Lo sgombero funziona quando la mossa che libera è forzante. Ng6+ apre la strada della donna verso h4 e inoltre trascina via da h7 il pedone difensore.",
+        "5": "Ng6+ libera h4 con scacco e allontana il pedone h. Poi Qh4 dà matto sulla casa che il cavallo ha gentilmente sgomberato."
+      },
+      "options": {
+        "1": [
+          "La torre bianca sulla colonna b lo protegge, quindi catturarlo costa troppo",
+          "Gli alfieri non possono mai essere catturati sulle case scure",
+          "La donna è inchiodata al re"
+        ],
+        "4": [
+          "Il pezzo che si muove dà scacco mentre il percorso della donna si apre",
+          "Vince sempre il pezzo che si allontana",
+          "Impedisce al re di arroccare"
+        ]
+      }
+    },
+    "tactics-xray-zwischenzug": {
+      "title": "Raggi X e mosse intermedie",
+      "intro": "Alcuni attacchi vedono attraverso un pezzo; alcune mosse rifiutano la ricattura ovvia. Raggi X e zwischenzug premiano chi guarda uno strato più in profondità.",
+      "steps": [
+        "Un raggio X è pressione attraverso un pezzo. La torre nera in d8 sta già guardando lungo la colonna verso d1. I pezzi bianchi in mezzo non sono un muro; sono una porta che aspetta di aprirsi.",
+        "Perché il Nero può permettersi di mettere la donna in d1?",
+        "Tocca al Nero. Usa la donna come ariete; la torre dietro è il vero raggio X.",
+        "Uno zwischenzug è una mossa intermedia. Rxa4 sembra ovvia, ma allora Rxd8 vince l’alfiere nero. Prima il Nero inserisce Bb6+, spostando l’alfiere con scacco — poi la cattura è sicura.",
+        "Perché Rxa4 immediata è un errore?",
+        "Tocca al Nero. Prima di prendere l’alfiere, inserisci lo scacco che salva."
+      ],
+      "why": {
+        "1": "La donna è solo il primo ariete. Quando il Bianco la cattura, il raggio X della torre diventa reale e Rxd1 è matto.",
+        "2": "Qxd1+ costringe la torre bianca a catturare. Poi Rxd1 dà matto perché la seconda torre nera faceva raggi X sulla casa da sempre.",
+        "4": "La cattura ovvia ignora un alfiere indifeso dietro le quinte. Bb6+ lo salva prima con tempo; solo dopo il Nero incassa in a4.",
+        "5": "Bb6+ sposta l’alfiere nero indifeso con scacco. Dopo Kh1, Rxa4 è sicura perché il Bianco non ha più Rxd8. Non ricatturare mai in automatico."
+      },
+      "options": {
+        "1": [
+          "La torre dietro ricarica l’attacco quando il Bianco cattura",
+          "Le donne non possono essere catturate sull’ultima traversa",
+          "Il re bianco è già matto"
+        ],
+        "4": [
+          "Rxd8 vince l’alfiere indifeso prima che il Nero possa salvarlo",
+          "La torre non può catturare all’indietro",
+          "Lascia il Nero senza mosse di pedone"
+        ]
+      }
+    },
+    "tactics-backrank": {
+      "title": "Ultima traversa e luft",
+      "intro": "L’ultima traversa è una prigione quando tre pedoni chiudono il re dentro. Impara a sfruttare quella prigione — e a fare luft, una piccola casa di fuga, prima che diventi un tuo problema.",
+      "steps": [
+        "Il re dietro f2, g2 e h2 sembra al sicuro, ma quei pedoni chiudono anche le porte. Se una torre arriva sull’ultima traversa con scacco, potrebbe non restare alcuna casa di fuga.",
+        "Perché la spinta h3 è così importante qui?",
+        "Tocca al Nero. L’ultima traversa bianca è sovraccarica. Aprila e promuovi con matto.",
+        "Le domande difensive di Fischer sono pratiche: il re può fuggire, un pezzo può catturare l’attaccante dell’ultima traversa e un altro può interporsi utilmente? Se tutte e tre le risposte sono no, è matto.",
+        "Perché il Nero sacrifica la donna in f1 in questa combinazione di ultima traversa?",
+        "Tocca al Nero. Usa gli scacchi per strappare i difensori bianchi finché la torre può entrare."
+      ],
+      "why": {
+        "1": "Luft significa aria. Un passo di pedone sembra lento, ma è tattico: dopo uno scacco in ultima traversa, il re può andare in h2 invece di essere matto nella sua gabbia.",
+        "2": "Rd1+ costringe la torre bianca a lasciare c1 e catturare. Poi il pedone c ricattura in d1, promuove con scacco e il re bianco chiuso è matto.",
+        "4": "La donna è il piede di porco. Ogni scacco elimina o trascina via un difensore dell’ultima traversa finché la torre nera entra in f1 con matto.",
+        "5": "Qf2+ spinge il re nell’angolo, Qf1+ attira la donna bianca e Rxf1 è matto. Lo schema è sistematico: eliminare ogni interposizione utile."
+      },
+      "options": {
+        "1": [
+          "Dà al re h2 come casa di fuga prima che l’ultima traversa diventi critica",
+          "Attacca la torre in a8",
+          "Prepara una spinta di pedoni sul lato di re"
+        ],
+        "4": [
+          "Per eliminare l’ultimo difensore e permettere il matto della torre",
+          "Per cambiare le donne verso un finale pari",
+          "Per vincere poi il pedone h"
+        ]
+      }
+    },
+    "tactics-mating-net": {
+      "title": "Reti di matto e combinazioni",
+      "intro": "Una rete di matto non è un solo scacco vistoso. È una gabbia: copri prima le uscite, poi usa mosse forzanti per chiuderla. Le combinazioni concatenano piccole idee tattiche in un finale.",
+      "steps": [
+        "Prima di sacrificare, conta le uscite del re. Cavallo, donna e torre bianchi coprono già le case chiave intorno a h7. Una rete funziona solo quando ogni via di fuga ha un proprietario.",
+        "Perché esaminare le case di fuga prima di sacrificare?",
+        "Tocca al Bianco. Strappa la copertura di h7, continua a dare scacchi e chiudi la rete.",
+        "Le combinazioni concatenano motivi. La donna bianca vuole h7, ma il cavallo in e4 blocca la sua diagonale. Nf6+ è sgombero, sacrificio ed eliminazione del difensore in una sola mossa.",
+        "Perché iniziare con Nf6+ invece di giocare subito Qh7?",
+        "Tocca al Bianco. Libera la diagonale della donna con un sacrificio forzante, poi dai matto."
+      ],
+      "why": {
+        "1": "Una sola uscita scoperta confuta tutto l’attacco. Calcola gli scacchi e le risposte del re; se tutte finiscono dentro la rete, il sacrificio è corretto.",
+        "2": "Rxg7+ elimina la copertura difensiva. Dopo la ricattura forzata, Qh6+ controlla le uscite e Qxg7 completa una rete costruita da donna, cavallo e torre.",
+        "4": "La prima mossa risolve due problemi insieme: libera la linea della donna ed elimina il difensore. È questo che la rende una combinazione, non un trucco di un solo motivo.",
+        "5": "Nf6+ libera e4 con scacco ed elimina il cavallo che difendeva h7. Quando gxf6 apre il rifugio del re, Qh7 è matto."
+      },
+      "options": {
+        "1": [
+          "Il sacrificio funziona solo se ogni fuga è coperta o chiusa per forza",
+          "Rende la combinazione più bella",
+          "Le case di fuga non contano mai dopo uno scacco"
+        ],
+        "4": [
+          "Il cavallo blocca la donna e il cavallo nero difende la casa del matto",
+          "I cavalli devono muovere prima delle donne in ogni attacco",
+          "Vince un pedone prima dell’inizio dell’attacco"
+        ]
+      }
+    }
+  }
+}

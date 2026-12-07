@@ -17,12 +17,16 @@ def exports(path):
 
 # systems
 sys_files = [p for p in (root / 'systems').glob('*.ts') if p.stem not in ('index', 'build') and (p.stem == 'london' or f'systems/{p.stem}' in VERIFIED)]
+LONDON_VERIFIED = 'systems/london' in VERIFIED
 sys_files.sort(key=lambda p: (SYSTEM_ORDER.index(p.stem) if p.stem in SYSTEM_ORDER else 99, p.stem))
 imports, lesson_names, info_names = [], [], []
 for p in sys_files:
     les, inf = exports(p)
     if not les:
         continue
+    # london-1 is the committed exemplar registered inline; its INFO joins only once London is verified
+    if p.stem == 'london' and not LONDON_VERIFIED:
+        inf = []
     names = les + inf
     imports.append(f"import {{ {', '.join(names)} }} from './{p.stem}'")
     lesson_names += les
@@ -35,6 +39,8 @@ s = s.replace("import type { L10n, Lesson } from '../lessonData'\n", "import typ
 m = re.search(r'(?s)export const SYSTEMS: SystemInfo\[\] = \[(.*?)\n\]\n', s)
 body = m.group(1)
 body = re.sub(r'\n  \w+_INFO,', '', body)
+if LONDON_VERIFIED:
+    body = re.sub(r"(?s)\n  \{\n    id: 'london'.*?\n  \},", '', body)
 body = body.rstrip() + ''.join(f'\n  {n},' for n in info_names)
 s = s[:m.start()] + f'export const SYSTEMS: SystemInfo[] = [{body}\n]\n' + s[m.end():]
 s = re.sub(r'export const SYSTEM_LESSONS: Lesson\[\] = \[.*?\]\n', 'export const SYSTEM_LESSONS: Lesson[] = [' + ', '.join(f'...{n}' for n in lesson_names) + ']\n', s, flags=re.S)

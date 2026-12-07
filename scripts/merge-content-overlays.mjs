@@ -10,8 +10,7 @@ const LANGS = ['fr', 'it', 'zh', 'ja', 'pl']
 const DIR = 'content-staging'
 const dry = process.argv.includes('--dry')
 // only fragments of modules the integrator has verified (scripts/verified-lessons.txt) are merged;
-// london is the exemplar and always in
-const verified = new Set(['london', ...readFileSync('scripts/verified-lessons.txt', 'utf8').split(/\s+/).filter(Boolean).map((x) => x.split('/').pop())])
+const verified = new Set([...readFileSync('scripts/verified-lessons.txt', 'utf8').split(/\s+/).filter(Boolean).map((x) => x.split('/').pop())])
 
 function merge(into, from) {
   for (const [k, v] of Object.entries(from)) {

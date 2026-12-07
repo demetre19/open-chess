@@ -1,0 +1,212 @@
+{
+  "lessons": {
+    "strategy-scan": {
+      "title": "Czytaj szachownicę przed ruchem",
+      "intro": "Silni zawodnicy nie zaczynają od pytania „co mam ochotę zrobić?”. Pytają, co się zmieniło, co grozi od strony przeciwnika i jakie nierównowagi daje pozycja.",
+      "steps": [
+        "Ostatni ruch czarnych, …Nf6, to nie tylko rozwój: atakuje e4. Zanim dotkniesz figury, zapytaj, co zmienił ruch przeciwnika. Plan zbudowany na przeoczonym zagrożeniu nie jest planem.",
+        "Teraz zastosuj CCA: szachy, bicia, ataki — w tej kolejności. Czarny skoczek atakuje e4, ale białe mają też wymuszające pomysły, takie jak Nxc6 i e5. Sprawdź je przed spokojnymi ruchami poprawiającymi pozycję.",
+        "Która nierównowaga najwyraźniej wskazuje kontrgrę czarnych?",
+        "Zastosuj analizę we właściwej kolejności. Białe mają szacha, który natychmiast kończy partię.",
+        "Dlaczego najpierw badamy pomysł przeciwnika, a dopiero potem własne szachy, bicia i ataki?",
+        "Czarne …Nd4 atakuje gońca, ale skoczek chronił też e5. Zanim zagrasz to, co ruch zyskuje, zapytaj, co oddaje: obrońca odszedł, linia się otworzyła, pole zostało porzucone."
+      ],
+      "why": {
+        "2": "Czarne wymieniły pionka c za białego pionka d. Półotwartą kolumnę c, ekspansję na skrzydle hetmańskim i walkę o d5 tworzą mapę pozycyjną. Najpierw trzeba odczytać mapę, a dopiero potem wybrać ruch.",
+        "3": "Qxf7 jest matem, ponieważ goniec z c4 chroni hetmana, a czarne figury blokują wszystkie drogi ucieczki. Szachy sprawdzamy najpierw: mat czyni wszystkie inne nierównowagi nieistotnymi.",
+        "4": "Analiza jest uporządkowana według pilności. Jeśli przeciwnik zdobędzie figurę albo da mata w następnym ruchu, twój piękny pomysł pozycyjny nigdy nie nastąpi. Najpierw zneutralizuj to, co wymaga odpowiedzi; potem realizuj własny plan."
+      },
+      "options": {
+        "2": [
+          "Półotwarta kolumna c i presja na skrzydle hetmańskim",
+          "Dodatkowy pionek centralny",
+          "Wymuszony mat na h2"
+        ],
+        "4": [
+          "Jego groźba może zmusić cię do odpowiedzi przed rozpoczęciem własnego planu",
+          "Obrona jest zawsze najlepszą strategią",
+          "Kopiowanie przeciwnika jest najbezpieczniejszym planem"
+        ]
+      }
+    },
+    "strategy-minor-pieces": {
+      "title": "Goniec czy skoczek? Zapytaj pionki",
+      "intro": "Trzy punkty każda to tylko cena wyjściowa. Struktura pionków decyduje, czy goniec stanie się laserem czy widzim, oraz czy skoczek będzie dominował z centrum.",
+      "steps": [
+        "Francuski goniec jasnych pól nazywa się „złym”, ponieważ nieruchome pionki na d5 i e6 stoją przed nim. Ta etykieta opisuje jego obecną mobilność, a nie trwałą wartość.",
+        "Zamknięte łańcuchy pionków sprzyjają skoczkowi. Na e5 żaden czarny pionek nie może go przepędzić: pionki z d5 i f5 atakują e4, nie e5. Stabilna baza i centralny zasięg czynią tę figurę potężną.",
+        "Kiedy skoczki najczęściej przewyższają gońce?",
+        "Długa przekątna jest otwarta, a czarny hetman stoi na niej. Wykorzystaj zasięg gońca.",
+        "Co dokładnie czyni gońca „złym”?",
+        "Jeśli twoje pionki stoją na jasnych polach, goniec ciemnych pól strzeże luk, których one nie osłaniają. Wymieniaj gońca koloru nieruchomych pionków, gdy nie ma przyszłości — nie tego, który trzyma pozycję."
+      ],
+      "why": {
+        "2": "Skoczek przeskakuje nad zatłoczoną pozycją i atakuje oba kolory, więc zablokowane łańcuchy mniej go ograniczają. Na otwartej szachownicy dalekosiężna szybkość gońca zwykle jest cenniejsza.",
+        "3": "Bxf6 zdobywa hetmana za gońca: nawet po odbiciu …gxf6 białe wymieniły figurę lekką na najsilniejszą figurę. W otwartych pozycjach jedna długa przekątna może zamienić gońca w taktyczną broń.",
+        "4": "Sam kolor nie skazuje gońca. Problemem jest nieruchomy łańcuch pionków na tym kolorze, odbierający mu przekątne. Jeśli te pionki później ruszą albo zostaną wymienione, ten sam goniec może stać się znakomity."
+      },
+      "options": {
+        "2": [
+          "W zamkniętych pozycjach ze stabilnymi posterunkami",
+          "Zawsze, gdy obie strony zrochowały",
+          "W szeroko otwartych pozycjach z długimi przekątnymi"
+        ],
+        "4": [
+          "Jego własne nieruchome pionki blokują potrzebne mu pola",
+          "Porusza się na zawsze po złym kolorze",
+          "Przeciwnik nadal ma hetmana na szachownicy"
+        ]
+      }
+    },
+    "strategy-outposts-files": {
+      "title": "Posiądź pole, posiądź kolumnę",
+      "intro": "Niektóre przewagi wcale nie są materialne: pole, którego żaden pionek nie może zakwestionować, albo kolumna, której może używać tylko twoja wieża. Naucz się zamieniać te niewidzialne atuty w konkretną presję.",
+      "steps": [
+        "Czarne …e5 przepędziło skoczka, ale zostawiło trwałą lukę na d5: żaden czarny pionek nigdy już nie będzie kontrolował tego pola. Zapisz je w pamięci; cała gra środkowa może się wokół niego toczyć.",
+        "Wielcy gracze pozycyjni zaczynają od celu, a potem znajdują trasę. Skoczek może pójść c3–d5 bezpośrednio albo podróżować b3–d2–c4–e3–d5. Nie liczy się droga: liczy się dotarcie tam, gdzie czarne pionki nigdy nie będą mogły go zakwestionować.",
+        "Co czyni pole prawdziwym posterunkiem?",
+        "Dominujący skoczek znalazł pole swoich marzeń. Zamień tę stabilność na materiał.",
+        "Wieża na jedynej otwartej kolumnie jest atutem pozycyjnym. Nie wymieniaj jej automatycznie, gdy wieże stoją naprzeciw siebie: twoje bicie może oddać kolumnę figurze, która odbije. Najpierw wzmocnij; potem penetruj.",
+        "Gdy wieże stają naprzeciw siebie na otwartej kolumnie, dlaczego bicie jako pierwszy może być błędem?",
+        "Tutaj konkretny rachunek wygrywa z zasadą „nie wymieniaj”. Użyj otwartej kolumny, aby skończyć."
+      ],
+      "why": {
+        "2": "Posterunek łączy bezpieczeństwo z użytecznością. Wsparcie utrzymuje figurę na miejscu; brak wrogiego pionka zdolnego ją przepędzić czyni pobyt długoterminowym. Bez obu warunków to tylko tymczasowy parking.",
+        "3": "Widły są konkretnym zbiorem. Kontrola pozycyjna najpierw odbiera przeciwnikowi możliwość przepędzenia twojej figury; potem ta figura używa lepszego zasięgu do tworzenia taktyki.",
+        "5": "Kolumna jest atutem. Jeśli bicie pozwala wrogiej wieży lub hetmanowi odbić na tej samej kolumnie, podarowałeś dokładnie to, o co walczyłeś. Czasem jednak konkretna taktyka — jak mat — jest ważniejsza niż reguła.",
+        "6": "Rxe8 jest matem: otwarta kolumna pozwoliła wieży dotrzeć do ostatniej linii, a własne pionki czarnych zamknęły ucieczkę króla. Kontrola pozycyjna staje się rozstrzygająca, gdy dociera do wrażliwego celu."
+      },
+      "options": {
+        "2": [
+          "Figura jest tam wsparta i żaden wrogi pionek nie może jej przepędzić",
+          "To zawsze dokładne centrum szachownicy",
+          "Każde pole zajęte przez skoczka"
+        ],
+        "5": [
+          "Przeciwnik odbija i przejmuje kontrolę nad kolumną",
+          "Wieże nigdy nie mogą bić wież",
+          "To zawsze kosztuje pełne tempo w otwarciu"
+        ]
+      }
+    },
+    "strategy-pawn-structure": {
+      "title": "Struktura pionków: cele i siła",
+      "intro": "Pionki nie mogą cofać się, więc każde posunięcie przepisuje pozycję. Izolowane, cofnięte i podwojone pionki mogą być celami — albo potężnymi centralnymi kolcami. Decyduje konkretna pozycja.",
+      "steps": [
+        "Czarny pionek na d5 jest izolowany: nie ma już czarnego pionka na kolumnach c ani e, który mógłby go bronić. Nie jest jeszcze skazany — daje przestrzeń i otwarte linie — ale stanowi trwały obowiązek.",
+        "Jaki jest właściwy długofalowy plan przeciwko izolowanemu pionkowi?",
+        "Izolowany pionek pozostał bez obrońców. Zainkasuj go.",
+        "Cofnięty pionek ma sąsiada, ale ten sąsiad jest zbyt zaawansowany, by go bronić. W Najdorfie d6 jest cofnięty, a mimo to grywalny: czarne walczą o d5 i mają figury gotowe do obrony pionka.",
+        "Czarne pionki c są podwojone, ale nie są automatycznie złe. Razem kontrolują centralne pola, takie jak b5 i d5. Zapytaj, co kontroluje struktura, zanim nazwiesz ją brzydką.",
+        "Kiedy podwojone pionki są akceptowalne?",
+        "Cofnięty pionek na d6 jest unieruchomiony i odsłonięty na kolumnie. Zainkasuj słabość."
+      ],
+      "why": {
+        "1": "Pionek staje się łatwiejszy do ataku w miarę zanikania obrońców. Blokada powstrzymuje jego marsz, wymiany zmniejszają kontrgrę, a potem kilka figur może atakować pionka, którego żaden pionek nie chroni.",
+        "2": "Nxd5 zdobywa pionka, ponieważ żaden sąsiedni czarny pionek nie może odbić. To długofalowy problem izolowanego pionka: figury muszą go pilnować, a opiekunów można rozproszyć albo usunąć.",
+        "5": "Podwojone, izolowane i cofnięte pionki są sygnałami ostrzegawczymi, nie wyrokami. Jeśli kontrolują kluczowe pola, otwierają kolumnę albo dają parę gońców, cena może być warta zapłacenia. Konkretne fakty wygrywają z etykietami.",
+        "6": "Sąsiednie pionki są zbyt zaawansowane, by chronić d6, a pole przed nim jest kontrolowane. Ciężkie figury zdwojone na kolumnie zamieniają statyczną słabość w materiał."
+      },
+      "options": {
+        "1": [
+          "Wymieniać figury, zablokować go, a potem narzucać presję",
+          "Ignorować go, bo izolowane pionki nigdy nie mają znaczenia",
+          "Otworzyć pozycję za wszelką cenę"
+        ],
+        "5": [
+          "Gdy kontrolują ważne pola albo mają kompensację",
+          "Tylko gdy są niewidzialne dla przeciwnika",
+          "Nigdy — zawsze przegrywają siłowo"
+        ]
+      }
+    },
+    "strategy-passed-pawns": {
+      "title": "Pionki przechodnie zostają hetmanami",
+      "intro": "Pionek przechodni to mały fragment przyszłości. Pchaj go, gdy droga jest wolna, wspieraj podczas marszu, a blokuj albo atakuj, gdy się bronisz.",
+      "steps": [
+        "Biały pionek a jest przechodni: żaden czarny pionek z kolumn a ani b nigdy nie będzie mógł go zatrzymać. Pionek przechodni nie jest już wart tylko jeden punkt — to przyszły hetman domagający się uwagi.",
+        "Blokujący przed nim może zamrozić nawet bardzo zaawansowanego pionka przechodniego. Wieża zajmuje a8, więc pionek nie może się ruszyć. Strategiczne pytanie brzmi teraz, czy możesz zaatakować, wymienić albo odciągnąć blokującego.",
+        "Jaka jest najczystsza metoda obrony przed pionkiem przechodnim?",
+        "Nie ma blokującego. Popchnij pionka przechodniego i odbierz przyszłego hetmana.",
+        "Zewnętrzny pionek przechodni jest potężny, bo odciąga obrońcę daleko od prawdziwej bitwy. Gdy król albo figura goni pionka a, twoje pozostałe figury atakują gdzie indziej.",
+        "Który pionek przechodni jest zwykle najniebezpieczniejszy?"
+      ],
+      "why": {
+        "2": "Pionek nie może promować przez zajęte pole. Najpierw go zatrzymaj, potem otocz. Jeśli atakujący nie może usunąć blokującego, nawet pionek o jedno pole od promocji może być nieszkodliwy.",
+        "3": "Pionek promuje z matem. Zaawansowane pionki przechodnie zmieniają wartość każdej figury wokół: obrońcy muszą najpierw zatrzymać pionka, nawet jeśli to oznacza ignorowanie wszystkiego innego.",
+        "5": "Zaawansowanie tworzy natychmiastowe groźby promocji; wsparcie utrudnia ich zatrzymanie. Najlepiej, gdy wrogie figury stają się pasywnymi opiekunami, co pozwala ci stworzyć drugą słabość gdzie indziej."
+      },
+      "options": {
+        "2": [
+          "Zablokować go, a potem atakować figurami",
+          "Uciekać i mieć nadzieję, że się zmęczy",
+          "Zawsze natychmiast poświęcać hetmana"
+        ],
+        "5": [
+          "Zaawansowany, wsparty i zmuszający wrogie figury do pilnowania go",
+          "Ten najbliżej własnego króla, bez względu na to, co go blokuje",
+          "Pionek przechodni, który nigdy nie może się ruszyć"
+        ]
+      }
+    },
+    "strategy-space-development": {
+      "title": "Przestrzeń i rozwój to paliwo",
+      "intro": "Przestrzeń daje twoim figurom miejsce; rozwój daje im szybkość. Obie to przewagi dynamiczne: potężne teraz, ale zdolne wyparować, jeśli ich nie wykorzystasz.",
+      "steps": [
+        "Biały pionek e5 zajmuje przestrzeń i ściska czarne figury na skrzydle królewskim. Jednak zaawansowany pionek też jest celem, a czarne natychmiast atakują łańcuch przez …c5. Przestrzeń jest korzyścią, nie trofeum.",
+        "Ciasne pozycje potrzebują mniej figur. Jeśli brakuje ci przestrzeni, rozsądne wymiany dają powietrze pozostałym figurom. Jeśli posiadasz przestrzeń, nie pomagaj obrońcy oddychać, wymieniając bez konkretnego powodu.",
+        "Masz więcej przestrzeni. Czego zwykle należy unikać?",
+        "Białe poświęciły pionka za rozwój: trzy figury są aktywne, podczas gdy czarny król wciąż stoi w centrum. To materiał przeciwko czasowi. Rozwój jest tymczasowym paliwem — użyj go, zanim wyparuje.",
+        "Co powinna priorytetyzować strona z opóźnieniem w rozwoju?",
+        "Czarne scentralizowały skoczka, ale zostawiły króla w domu. Zamień rozwój białych w konkretną presję."
+      ],
+      "why": {
+        "2": "Przestrzeń nagradza aktywność. Każda wymiana zmniejsza tłok w obozie obrońcy i czyni dodatkowe terytorium mniej ważnym. Wymieniaj, gdy zyskuje to coś konkretnego, a nie dlatego, że wydaje się bezpieczne.",
+        "4": "Przewaga rozwoju jest śmiertelna, gdy linie się otwierają. Obrońca musi nadrobić: rozwijać figury, rochować i unikać kolejnych przygód z łapaniem pionków. Gdy armie się zrównają, przewaga materialna może zacząć się liczyć.",
+        "5": "Nxf7 wyciąga króla na zewnątrz, a Qf3+ odnawia atak, zanim czarne zdążą się skoordynować. Przewaga rozwoju nie jest ozdobą: musi stać się otwartymi liniami, odsłoniętym królem albo materiałem, póki obrońca nie jest gotowy."
+      },
+      "options": {
+        "2": [
+          "Wymieniać figury bez konkretnego zysku",
+          "Poprawiać swoją najgorzej ustawioną figurę",
+          "Bronić zaawansowanego łańcucha pionków"
+        ],
+        "4": [
+          "Utrzymywać zamknięte linie, rozwijać figury i zabezpieczyć króla",
+          "Zdobywać więcej pionków hetmanem",
+          "Otwierać centrum dla wież"
+        ]
+      }
+    },
+    "strategy-initiative-defense": {
+      "title": "Inicjatywa i zawzięta obrona",
+      "intro": "Inicjatywa oznacza, że twoje ruchy wciąż zadają pytania. Obrona oznacza odpowiadanie tylko na to, co realne, osłanianie krytycznych pól i zmuszanie atakującego do udowadniania każdej tezy.",
+      "steps": [
+        "Biały hetman i goniec celują w f7. To groźba, jeszcze nie przewaga pozycyjna. Inicjatywa oznacza, że twoje ruchy stale zadają pytania, a przeciwnik musi odpowiadać zamiast realizować własny plan.",
+        "Groźba na jeden ruch znika po jednej dokładnej odpowiedzi. Trwała inicjatywa jest inna: rozwój, otwarte linie i słabości wciąż tworzą nowe pytania nawet po sparowaniu pierwszej groźby.",
+        "Który opis najlepiej oddaje inicjatywę?",
+        "Białe grożą matem Qxf7. Ruch czarnych: obróń się i jednocześnie zadaj pytanie hetmanowi.",
+        "Czarne broniły się bez paniki: …g6 zaatakowało hetmana, potem …Nf6 zablokowało kolumnę i rozwinęło figurę. Osłaniaj krytyczne pole, ograniczaj wybory atakującego i nadrabiaj rozwój.",
+        "Jaka jest właściwa mentalność podczas obrony przed niebezpiecznym atakiem?",
+        "Prześciganie równego przeciwnika to cierpliwa presja, nie wymuszony nokaut. Popraw najgorzej ustawioną figurę, rozszerz się na swojej mocnej stronie, wywołaj słabość, a potem ją atakuj. W tej strukturze Najdorf czarne często budują grę przez …b5, wieżę na c8 i presję na c2."
+      ],
+      "why": {
+        "2": "Strona z inicjatywą narzuca własny program: groźby wymuszają odpowiedzi, a każda odpowiedź zmniejsza wolność obrońcy. Materiał jest osobną nierównowagą; czasem aktywność jest warta więcej niż pionek.",
+        "3": "…g6 zamyka drogę hetmana do f7 i atakuje hetmana na h5. Dobra obrona jest aktywna, gdy to możliwe: rozwiązuje nagły problem, jednocześnie stwarzając problem atakującemu. Zauważ też koszt — ciemne pola są teraz słabsze.",
+        "5": "Obrona jest umiejętnością, nie ceremonią poddania. Zmuszaj atakującego do udowadniania ataku ruch po ruchu. Materiał ma znaczenie, ale aktywność, bezpieczeństwo króla i kontrgra mogą utrzymać pozycję przy życiu."
+      },
+      "options": {
+        "2": [
+          "Seria problemów ograniczająca wybory przeciwnika",
+          "Dowolny szach, nawet jeśli traci hetmana",
+          "Po prostu posiadanie przewagi materialnej"
+        ],
+        "5": [
+          "Odpowiadać na prawdziwe groźby, wymieniać atakujących, gdy to możliwe, i wciąż znajdować zasoby",
+          "Poddawać się mentalnie, bo jeden błąd wszystko rozstrzygnął",
+          "Kontratakować losowo i mieć nadzieję, że coś zadziała"
+        ]
+      }
+    }
+  }
+}
