@@ -612,7 +612,8 @@
       "oppMistake": "这步是错棋——你怎么惩罚它？",
       "oppConcession": "这步欠佳——你怎么利用它？",
       "whatFollows": "接下来",
-      "logicTrain": "到目前为止的思路"
+      "logicTrain": "到目前为止的思路",
+      "restartWalk": "重新开始这条线"
     },
     "packs": {
       "blurb": "一个水龙头即可安装全套管线 - 几秒钟内即可开始钻孔。",
@@ -919,7 +920,11 @@
       "waiting_other": "有 {{count}} 个错误待纠正",
       "start": "现在纠正"
     },
-    "quizTryAgain": "错误——再选一次"
+    "quizTryAgain": "错误——再选一次",
+    "frozen": {
+      "title": "不是这步——看看它留下的局面",
+      "undo": "撤销"
+    }
   },
   "analysis": {
     "title": "分析棋盘",
@@ -1648,7 +1653,11 @@
     "due_one": "{{count}} 个待复习",
     "due_other": "{{count}} 个待复习",
     "start": "开始",
-    "best": "最佳 {{score}}%"
+    "best": "最佳 {{score}}%",
+    "method": "方法",
+    "showMe": "给我看这步棋",
+    "rightMove": "正确的着法：{{san}}",
+    "logic": "思路"
   },
   "glossary": {
     "title": "术语表",

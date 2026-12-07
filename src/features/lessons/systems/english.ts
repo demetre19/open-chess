@@ -1,30 +1,50 @@
 import type { Lesson } from '../lessonData'
 import type { SystemInfo } from './index'
-import { after, arrows, l, marks, uci } from './build'
+import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 
 // Sources studied: GothamChess "English Opening" guide, Rozman "How to Win at Chess"
 // (knight control of d5) and "How to Win at Chess II" (English isolated-pawn structures). All text is original.
 
 const START = after('c4')
+const START_LAST = lastMoveOf('c4')
 const REVERSED = after('c4 e5 Nc3 Nf6')
+const REVERSED_LAST = lastMoveOf('c4 e5 Nc3 Nf6')
 const D5_FIGHT = after('c4 e5 Nc3 Nf6 g3 d5')
+const D5_FIGHT_LAST = lastMoveOf('c4 e5 Nc3 Nf6 g3 d5')
 const FIANCHETTO = after('c4 e5 Nc3 Nf6 g3 Nc6 Bg2')
+const FIANCHETTO_LAST = lastMoveOf('c4 e5 Nc3 Nf6 g3 Nc6 Bg2')
 const TWO_KNIGHTS = after('c4 e5 Nc3 Nf6 Nf3 Nc6 g3')
+const TWO_KNIGHTS_LAST = lastMoveOf('c4 e5 Nc3 Nf6 Nf3 Nc6 g3')
 const BOTVINNIK = after('c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 e4 d6 Nge2 e5 d3 Nge7 O-O O-O')
+const BOTVINNIK_LAST = lastMoveOf('c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 e4 d6 Nge2 e5 d3 Nge7 O-O O-O')
 const SYMMETRIC = after('c4 c5')
+const SYMMETRIC_LAST = lastMoveOf('c4 c5')
 const CENTRAL_D4 = after('c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 Bf5')
+const CENTRAL_D4_LAST = lastMoveOf('c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 Bf5')
 const EXPAND = after('c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 a3 e6 Rb1 Nge7')
+const EXPAND_LAST = lastMoveOf('c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 a3 e6 Rb1 Nge7')
 const BISHOP_SAVE = after('c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 O-O O-O Bf5 d3 Qd7')
+const BISHOP_SAVE_LAST = lastMoveOf('c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 O-O O-O Bf5 d3 Qd7')
 const BB4 = after('c4 e5 Nc3 Nf6 Nf3 Nc6 g3 Bb4')
+const BB4_LAST = lastMoveOf('c4 e5 Nc3 Nf6 Nf3 Nc6 g3 Bb4')
 const QUEEN_TRAP = after('c4 e5 Nc3 Nf6 g3 d5 cxd5 Qxd5')
+const QUEEN_TRAP_LAST = lastMoveOf('c4 e5 Nc3 Nf6 g3 d5 cxd5 Qxd5')
 const OVEREXTENDED = after('c4 e5 Nc3 Nf6 Nf3 e4')
+const OVEREXTENDED_LAST = lastMoveOf('c4 e5 Nc3 Nf6 Nf3 e4')
 const OVER_D5 = after('c4 e5 Nc3 Nf6 Nf3 e4 Ng5 d5')
+const OVER_D5_LAST = lastMoveOf('c4 e5 Nc3 Nf6 Nf3 e4 Ng5 d5')
 const B5_BLUNDER = after('c4 e5 Nc3 Nf6 Nf3 Nc6 g3 Bc5 Bg2 O-O O-O b5')
+const B5_BLUNDER_LAST = lastMoveOf('c4 e5 Nc3 Nf6 Nf3 Nc6 g3 Bc5 Bg2 O-O O-O b5')
 const INITIAL = after('')
+const INITIAL_LAST = lastMoveOf('')
 const SETUP_E5_POS = after('c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 O-O O-O')
+const SETUP_E5_POS_LAST = lastMoveOf('c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 O-O O-O')
 const RECAPTURED_D5 = after('c4 e5 Nc3 Nf6 g3 d5 cxd5 Nxd5')
+const RECAPTURED_D5_LAST = lastMoveOf('c4 e5 Nc3 Nf6 g3 d5 cxd5 Nxd5')
 const BISHOP_HIDE = after('c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 O-O O-O Bf5 d3 Qd7 Re1 Bh3')
+const BISHOP_HIDE_LAST = lastMoveOf('c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 O-O O-O Bf5 d3 Qd7 Re1 Bh3')
 const QUEEN_SPOILS = after('c4 e5 Nc3 Nf6 g3 d5 cxd5 Qxd5 Nxd5 Nxd5')
+const QUEEN_SPOILS_LAST = lastMoveOf('c4 e5 Nc3 Nf6 g3 d5 cxd5 Qxd5 Nxd5 Nxd5')
 
 const SETUP_E5 = 'c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 O-O O-O'
 const SETUP_E5_NOTES = {
@@ -171,6 +191,7 @@ const ENGLISH_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: SETUP_E5_POS,
+          before: SETUP_E5_POS_LAST,
       text: l(
         'Against …e5 this is the flexible English home: knight c3, bishop g2, knight e2, king safe. Learn it by playing every move yourself.',
         'Contra …e5 esta es la casa flexible de la Inglesa: caballo c3, alfil g2, caballo e2 y rey seguro. Apréndela jugando tú cada jugada.',
@@ -178,11 +199,14 @@ const ENGLISH_SETUP: Lesson = {
       marks: marks('key', 'c4 d5 e4'),
       arrows: arrows('key', 'g2d5 c3d5'),
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_E5, notes: SETUP_E5_NOTES, theirNotes: SETUP_E5_THEIR_NOTES, text: l('Play the main reversed-Sicilian setup against …e5, guided move by move.', 'Juega la estructura principal de siciliana invertida contra …e5, guiado jugada a jugada.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_E5, notes: SETUP_E5_NOTES, theirNotes: SETUP_E5_THEIR_NOTES, text: l('Now rebuild the …e5 setup from memory.', 'Ahora reconstruye de memoria la estructura contra …e5.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'guided', line: SETUP_E5, notes: SETUP_E5_NOTES, theirNotes: SETUP_E5_THEIR_NOTES, text: l('Play the main reversed-Sicilian setup against …e5, guided move by move.', 'Juega la estructura principal de siciliana invertida contra …e5, guiado jugada a jugada.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_E5, notes: SETUP_E5_NOTES, theirNotes: SETUP_E5_THEIR_NOTES, text: l('Now rebuild the …e5 setup from memory.', 'Ahora reconstruye de memoria la estructura contra …e5.') },
     {
       kind: 'quiz',
       fen: START,
+          before: START_LAST,
       text: l('Why does the English begin with the flank pawn c4?', '¿Por qué la Inglesa empieza con el peón de flanco c4?'),
       options: [
         l('It fights for d5 while keeping White’s central pawns uncommitted', 'Lucha por d5 manteniendo descomprometidos los peones centrales blancos'),
@@ -197,14 +221,20 @@ const ENGLISH_SETUP: Lesson = {
       arrows: arrows('key', 'c4d5'),
       marks: marks('key', 'd5'),
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_C5, notes: SETUP_C5_NOTES, theirNotes: SETUP_C5_THEIR_NOTES, text: l('Black copies with …c5. Follow the guided Botvinnik setup.', 'Las negras copian con …c5. Sigue la estructura Botvinnik guiada.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_C5, notes: SETUP_C5_NOTES, theirNotes: SETUP_C5_THEIR_NOTES, text: l('Repeat the symmetrical English setup from memory.', 'Repite de memoria la estructura de la Inglesa simétrica.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_NF6, notes: SETUP_NF6_NOTES, theirNotes: SETUP_NF6_THEIR_NOTES, text: l('Black starts with flexible …Nf6. From memory, answer the fianchetto plan.', 'Las negras empiezan con el flexible …Cf6. De memoria, responde al plan de fianchetto.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_E6, notes: SETUP_E6_NOTES, theirNotes: SETUP_E6_THEIR_NOTES, text: l('Black chooses …e6 and …d5. From memory, exchange and occupy the centre.', 'Las negras eligen …e6 y …d5. De memoria, cambia y ocupa el centro.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_D5, notes: SETUP_D5_NOTES, theirNotes: SETUP_D5_THEIR_NOTES, text: l('Black plays …d5 immediately. From memory, punish the early queen recapture.', 'Las negras juegan …d5 inmediatamente. De memoria, castiga la recaptura temprana de dama.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'guided', line: SETUP_C5, notes: SETUP_C5_NOTES, theirNotes: SETUP_C5_THEIR_NOTES, text: l('Black copies with …c5. Follow the guided Botvinnik setup.', 'Las negras copian con …c5. Sigue la estructura Botvinnik guiada.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_C5, notes: SETUP_C5_NOTES, theirNotes: SETUP_C5_THEIR_NOTES, text: l('Repeat the symmetrical English setup from memory.', 'Repite de memoria la estructura de la Inglesa simétrica.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_NF6, notes: SETUP_NF6_NOTES, theirNotes: SETUP_NF6_THEIR_NOTES, text: l('Black starts with flexible …Nf6. From memory, answer the fianchetto plan.', 'Las negras empiezan con el flexible …Cf6. De memoria, responde al plan de fianchetto.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_E6, notes: SETUP_E6_NOTES, theirNotes: SETUP_E6_THEIR_NOTES, text: l('Black chooses …e6 and …d5. From memory, exchange and occupy the centre.', 'Las negras eligen …e6 y …d5. De memoria, cambia y ocupa el centro.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_D5, notes: SETUP_D5_NOTES, theirNotes: SETUP_D5_THEIR_NOTES, text: l('Black plays …d5 immediately. From memory, punish the early queen recapture.', 'Las negras juegan …d5 inmediatamente. De memoria, castiga la recaptura temprana de dama.') },
     {
       kind: 'concept',
       fen: BOTVINNIK,
+          before: BOTVINNIK_LAST,
       text: l(
         'You have built five English shapes. The first move never changes; after that you choose flexible development against …e5, the Botvinnik wall against copies, and central exchanges when Black commits.',
         'Has construido cinco formas inglesas. La primera jugada nunca cambia; después eliges desarrollo flexible contra …e5, el muro Botvinnik contra copias y cambios centrales cuando las negras se comprometen.',
@@ -244,6 +274,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: START,
+          before: START_LAST,
         text: l(
           'c4 does not occupy the centre; it controls it. The pawn attacks d5 while White waits to see which central structure Black chooses before committing the d- and e-pawns.',
           'c4 no ocupa el centro; lo controla. El peón ataca d5 mientras las blancas esperan ver qué estructura central eligen las negras antes de comprometer los peones d y e.',
@@ -254,6 +285,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'quiz',
         fen: START,
+          before: START_LAST,
         text: l('Why do strong players choose 1.c4 instead of an immediate central pawn?', '¿Por qué los jugadores fuertes eligen 1.c4 en vez de un peón central inmediato?'),
         options: [
           l('It keeps move-order flexibility and makes Black’s preparation less useful', 'Mantiene flexibilidad de orden y reduce la preparación negra'),
@@ -271,6 +303,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: REVERSED,
+          before: REVERSED_LAST,
         text: l(
           'After ...e5 you are playing a Sicilian with an extra tempo: imagine Black’s pawn on e5 is your “c5-pawn” with reversed colours. That extra move is your opening edge.',
           'Tras ...e5 juegas una siciliana con un tiempo extra: imagina que el peón negro e5 es tu “peón c5” con colores invertidos. Ese tiempo extra es tu ventaja inicial.',
@@ -281,6 +314,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: D5_FIGHT,
+          before: D5_FIGHT_LAST,
         text: l('Black immediately challenges your flank pawn in the centre. Answer with the thematic capture.', 'Las negras desafían de inmediato tu peón de flanco en el centro. Responde con la captura temática.'),
         moves: uci(D5_FIGHT, 'cxd5'),
         why: l(
@@ -292,6 +326,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: FIANCHETTO,
+          before: FIANCHETTO_LAST,
         text: l(
           'The g2-bishop joins the fight for d5 without spending a central pawn. From g2 it also watches e4 and the long diagonal, ready for the moment the centre opens.',
           'El alfil g2 se une a la lucha por d5 sin gastar un peón central. Desde g2 también vigila e4 y la gran diagonal, listo para cuando se abra el centro.',
@@ -302,6 +337,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: TWO_KNIGHTS,
+          before: TWO_KNIGHTS_LAST,
         text: l(
           'Both knights can help: Nc3 and Nf3 each attack d5. In other lines the king’s knight goes to e2 instead, keeping f-pawn ideas and avoiding pins. That is English flexibility.',
           'Ambos caballos ayudan: Cc3 y Cf3 atacan d5. En otras líneas el caballo de rey va a e2, conservando ideas del peón f y evitando clavadas. Esa es la flexibilidad inglesa.',
@@ -312,6 +348,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'quiz',
         fen: FIANCHETTO,
+          before: FIANCHETTO_LAST,
         text: l('Why is d5 the million-dollar square of the English?', '¿Por qué d5 es la casilla millonaria de la Inglesa?'),
         options: [
           l('White’s first pawn, both knights and the g2-bishop can all fight for it', 'El primer peón, ambos caballos y el alfil g2 pueden luchar por ella'),
@@ -328,6 +365,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: BOTVINNIK,
+          before: BOTVINNIK_LAST,
         text: l(
           'The Botvinnik wall: pawns on c4, d3 and e4, bishop g2, knight often e2. It is slow, but it clamps d5 and leaves White free to expand on either flank.',
           'El muro Botvinnik: peones en c4, d3 y e4, alfil g2 y caballo normalmente e2. Es lento, pero sujeta d5 y deja a las blancas libertad para expandirse en cualquier flanco.',
@@ -338,6 +376,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: SYMMETRIC,
+          before: SYMMETRIC_LAST,
         text: l(
           'The price of flexibility is ...c5: Black can copy you. Symmetry is not scary, but it means you must use the extra tempo to break first instead of mirroring forever.',
           'El precio de la flexibilidad es ...c5: las negras pueden copiarte. La simetría no asusta, pero exige usar el tiempo extra para romper primero en vez de imitar eternamente.',
@@ -348,6 +387,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'walk',
         fen: INITIAL,
+          before: INITIAL_LAST,
         side: 'w',
         mode: 'recall',
         line: D5_WALK,
@@ -358,6 +398,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: RECAPTURED_D5,
+          before: RECAPTURED_D5_LAST,
         text: l('Black recaptured on d5 with the knight. Finish the setup with the bishop that keeps pressure.', 'Las negras recapturaron en d5 con el caballo. Termina la estructura con el alfil que mantiene presión.'),
         moves: uci(RECAPTURED_D5, 'Bg2'),
         why: l(
@@ -384,6 +425,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: CENTRAL_D4,
+          before: CENTRAL_D4_LAST,
         text: l(
           'Black has developed actively but left the king in the centre. In reversed-Sicilian positions, a well-timed d4 is often the move that converts your extra tempo into open lines.',
           'Las negras desarrollaron activamente pero dejaron el rey en el centro. En la siciliana invertida, un d4 oportuno suele convertir tu tiempo extra en líneas abiertas.',
@@ -394,6 +436,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: CENTRAL_D4,
+          before: CENTRAL_D4_LAST,
         text: l('Strike before Black castles and completes the reversed-Sicilian setup.', 'Golpea antes de que las negras enroquen y completen su siciliana invertida.'),
         moves: uci(CENTRAL_D4, 'd4'),
         why: l(
@@ -406,6 +449,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: EXPAND,
+          before: EXPAND_LAST,
         text: l(
           'Against symmetrical setups, the classic plan is Rb1, a3 and b4. You are not attacking the king; you are buying space and forcing Black’s c-pawn to declare itself.',
           'Contra esquemas simétricos, el plan clásico es Tb1, a3 y b4. No atacas al rey; compras espacio y obligas al peón c negro a definirse.',
@@ -416,6 +460,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: EXPAND,
+          before: EXPAND_LAST,
         text: l('Use your prepared lever before Black finishes copying the setup.', 'Usa tu palanca preparada antes de que las negras terminen de copiar la estructura.'),
         moves: uci(EXPAND, 'b4'),
         why: l(
@@ -427,6 +472,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: BISHOP_SAVE,
+          before: BISHOP_SAVE_LAST,
         text: l(
           'Black’s ...Qd7–...Bh3 idea wants to trade your strongest bishop. The quiet answer is Re1: if ...Bh3 appears, Bh1 hides the bishop and keeps the long-diagonal monster alive.',
           'La idea ...Dd7-...Ah3 busca cambiar tu alfil más fuerte. La respuesta tranquila es Te1: si aparece ...Ah3, Ah1 esconde el alfil y mantiene vivo al monstruo de la gran diagonal.',
@@ -437,6 +483,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'quiz',
         fen: BISHOP_SAVE,
+          before: BISHOP_SAVE_LAST,
         text: l('Why is Bh1 sometimes better than trading on h3?', '¿Por qué Ah1 es a veces mejor que cambiar en h3?'),
         options: [
           l('The g2-bishop controls the centre and long diagonal, so preserving it keeps the system’s pressure', 'El alfil g2 controla el centro y la gran diagonal, así que conservarlo mantiene la presión del sistema'),
@@ -453,6 +500,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: BB4,
+          before: BB4_LAST,
         text: l('Black pins the knight on c3. Use the square your whole opening has been fighting for.', 'Las negras clavan el caballo c3. Usa la casilla por la que tu apertura ha luchado.'),
         moves: uci(BB4, 'Nd5'),
         why: l(
@@ -465,6 +513,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'quiz',
         fen: EXPAND,
+          before: EXPAND_LAST,
         text: l('Why prepare b4 with Rb1 and a3 instead of pushing it blindly?', '¿Por qué preparar b4 con Tb1 y a3 en vez de empujarlo a ciegas?'),
         options: [
           l('The rook uses the opening b-file and the a-pawn protects the advanced b-pawn', 'La torre usa la columna b que se abre y el peón a protege al peón b avanzado'),
@@ -481,6 +530,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'walk',
         fen: INITIAL,
+          before: INITIAL_LAST,
         side: 'w',
         mode: 'recall',
         line: CENTRAL_ENGLISH_WALK,
@@ -491,6 +541,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: BISHOP_HIDE,
+          before: BISHOP_HIDE_LAST,
         text: l('Black finally played …Bh3 to trade your monster bishop. Preserve the soul of the English.', 'Las negras por fin jugaron …Ah3 para cambiar tu alfil monstruo. Conserva el alma de la Inglesa.'),
         moves: uci(BISHOP_HIDE, 'Bh1'),
         why: l(
@@ -517,6 +568,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: after('c4 e5 Nc3 Nf6 g3 d5 cxd5'),
+          before: lastMoveOf('c4 e5 Nc3 Nf6 g3 d5 cxd5'),
         text: l(
           'The central geometry matters. Your knight on c3 already attacks d5, so Black must recapture carefully; the queen is not automatically safe on that square.',
           'La geometría central importa. Tu caballo c3 ya ataca d5, así que las negras deben recapturar con cuidado; la dama no está automáticamente segura ahí.',
@@ -527,6 +579,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: QUEEN_TRAP,
+          before: QUEEN_TRAP_LAST,
         text: l('Black recaptured on d5 with the queen without checking the knight. Punish it.', 'Las negras recapturaron en d5 con la dama sin mirar el caballo. Castígalo.'),
         moves: uci(QUEEN_TRAP, 'Nxd5'),
         why: l(
@@ -538,6 +591,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: OVEREXTENDED,
+          before: OVEREXTENDED_LAST,
         text: l('Black pushed ...e4 before development. Choose the knight jump that keeps attacking it.', 'Las negras empujaron ...e4 antes de desarrollar. Elige el salto de caballo que sigue atacándolo.'),
         moves: uci(OVEREXTENDED, 'Ng5'),
         why: l(
@@ -550,6 +604,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: OVER_D5,
+          before: OVER_D5_LAST,
         text: l('Black tries to rescue the overextended pawn with ...d5. Remove the support.', 'Las negras intentan rescatar el peón sobreextendido con ...d5. Elimina el soporte.'),
         moves: uci(OVER_D5, 'cxd5'),
         why: l(
@@ -562,6 +617,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: B5_BLUNDER,
+          before: B5_BLUNDER_LAST,
         text: l('Black copies a queenside expansion and pushes ...b5. Show why your c-pawn was waiting.', 'Las negras copian la expansión y empujan ...b5. Muestra por qué tu peón c esperaba.'),
         moves: uci(B5_BLUNDER, 'cxb5'),
         why: l(
@@ -574,6 +630,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'quiz',
         fen: SYMMETRIC,
+          before: SYMMETRIC_LAST,
         text: l('Why does blind copying usually fail in the symmetrical English?', '¿Por qué suele fallar copiar ciegamente en la Inglesa simétrica?'),
         options: [
           l('White’s extra tempo means White can break first and turn copied moves into targets', 'El tiempo extra blanco permite romper primero y convertir las copias en objetivos'),
@@ -590,6 +647,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'concept',
         fen: TWO_KNIGHTS,
+          before: TWO_KNIGHTS_LAST,
         text: l(
           'The practical rule is simple: every English tactic begins with control. Watch d5, watch e4, and punish only when Black’s automatic move creates a concrete weakness.',
           'La regla práctica es simple: toda táctica inglesa nace del control. Vigila d5, vigila e4 y castiga solo cuando la jugada automática negra cree una debilidad concreta.',
@@ -600,6 +658,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'walk',
         fen: INITIAL,
+          before: INITIAL_LAST,
         side: 'w',
         mode: 'recall',
         line: QUEEN_TRAP_WALK,
@@ -610,6 +669,7 @@ export const ENGLISH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: QUEEN_SPOILS,
+          before: QUEEN_SPOILS_LAST,
         text: l('Black won back the knight but paid a queen for it. Use the lead before the position settles.', 'Las negras recuperaron el caballo pero pagaron una dama por él. Usa la ventaja antes de que la posición se asiente.'),
         moves: uci(QUEEN_SPOILS, 'Qb3'),
         why: l(

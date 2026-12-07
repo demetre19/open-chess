@@ -11,7 +11,7 @@ import { db } from '../../db/db'
 import { buildTree, chooseOpponent, freshScore, scoreCorrect, scoreMiss, scoreWalk, type DrillScore, type DrillTree } from './drill'
 import { bookMoves, prefetchBook, warmBook } from './bookCache'
 import { warmEvals } from './evalCache'
-import { REPLY_DELAY, SETUP_DELAY, SNAP_BACK_DELAY } from '../puzzles/usePuzzle'
+import { REPLY_DELAY, SETUP_DELAY } from '../puzzles/usePuzzle'
 import { pickPromotion } from '../puzzles/promotion'
 import { unlock } from '../achievements/achievements'
 
@@ -23,7 +23,6 @@ export interface XpPop {
 }
 
 /** Pacing of the repetition loop: long enough to see the right move, short enough to keep flow. */
-const MISS_SHOW_MS = Math.max(SNAP_BACK_DELAY, 900)
 const WALK_CELEBRATE_MS = 750
 
 /**
@@ -65,6 +64,12 @@ export interface DrillBoard {
   phase: DrillPhase
   score: DrillScore
   pops: XpPop[]
+  /** the frozen mistake the board still shows: the wrong move, the right one, and where it happened */
+  frozen: { wrong: string; correct: string; fenBefore: string } | null
+  /** back to the position before the miss: the learner tries the same move again at once */
+  undoMiss: () => void
+  /** the whole walk from the start, when the miss is understood */
+  retryWalk: () => void
   onMove: (from: string, to: string, promotion?: string) => void
   keepGoing: () => void
   userColor: 'w' | 'b'
@@ -97,6 +102,8 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   const [armed, setArmed] = useState<{ fen: string; uci: string; reps: number } | null>(null)
   const [walkFens, setWalkFens] = useState<string[]>([])
   const [phase, setPhase] = useState<DrillPhase>('starting')
+  const [frozen, setFrozen] = useState<{ wrong: string; correct: string; fenBefore: string } | null>(null)
+  const frozenExp = useRef<{ san: string; uci: string; card: RepertoireRow } | null>(null)
   const [score, setScore] = useState<DrillScore>(freshScore)
   const [pops, setPops] = useState<XpPop[]>([])
   const [endless, setEndless] = useState(false)
@@ -265,6 +272,8 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       }
       return c.turn() === color && tree.userMoves.has(epd(c.fen()))
     })
+    setFrozen(null)
+    frozenExp.current = null
     setPhase('starting')
     const id = window.setTimeout(() => startWalkRef.current(), 300)
     return () => window.clearTimeout(id)
@@ -322,15 +331,19 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
         return
       }
 
-      // a miss: the combo resets, the right move is shown as an arrow, the walk restarts at once
+      // a miss: the position freezes on the mistake — the wrong move stays on the board with the
+      // right one drawn over it, and only the learner moves on: back to the position to try again,
+      // or the walk from the start. The exact line is replayed next walk either way, and remembered
+      // for the next session.
       play('wrong')
       setHighlights(new Map([[m.to, 'wrong']]))
       setFen(trial.fen())
       setLastMove([m.from, m.to])
       setPhase('missed')
+      frozenExp.current = exp
+      setFrozen({ wrong: uci, correct: exp.uci, fenBefore: chess.current.fen() })
       setArmed(null)
       walkHadMiss.current = true
-      // the exact line to this position is replayed next walk, and remembered for the next session
       const missPath = history()
       replayQueue.current = [missPath, ...replayQueue.current.filter((p) => p.join(' ') !== missPath.join(' '))]
       optsRef.current.onMissPath?.(missPath)
@@ -339,18 +352,39 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       setScore((s) => scoreMiss(s))
       gradeFresh(exp.card, answerQuality(false, 0))
       setCorrectArrow(exp.uci)
-      later(() => {
-        setHighlights(undefined)
-        startWalkRef.current?.()
-      }, MISS_SHOW_MS)
     },
     [phase, sync, later, opponentTurn, pop, finishWalk],
   )
+
+  /** back to the position before the miss: the learner tries the same move again at once */
+  const undoMiss = useCallback(() => {
+    setFrozen(null)
+    setCorrectArrow(null)
+    setHighlights(undefined)
+    sync()
+    const prev = chess.current.history({ verbose: true }).at(-1)
+    setLastMove(prev ? [prev.from, prev.to] : null)
+    if (frozenExp.current) {
+      const fx = frozenExp.current
+      expected.current = fx
+      setArmed({ fen: chess.current.fen(), uci: fx.uci, reps: fx.card.reps })
+      shownAt.current = Date.now()
+    }
+    setPhase('user')
+  }, [sync])
+
+  /** the whole walk from the start, when the miss is understood */
+  const retryWalk = useCallback(() => {
+    setFrozen(null)
+    setCorrectArrow(null)
+    setHighlights(undefined)
+    startWalkRef.current?.()
+  }, [])
 
   const keepGoing = useCallback(() => {
     setEndless(true)
     startWalkRef.current?.()
   }, [])
 
-  return { tree, fen, lastMove, highlights, correctArrow, walkFens, lastCorrect, lastOpponent, armed, phase, score, pops, onMove, keepGoing, userColor: color, target }
+  return { tree, fen, lastMove, highlights, correctArrow, walkFens, lastCorrect, lastOpponent, armed, phase, score, pops, frozen, undoMiss, retryWalk, onMove, keepGoing, userColor: color, target }
 }

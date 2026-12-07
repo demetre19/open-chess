@@ -1,6 +1,6 @@
 import type { Lesson } from '../lessonData'
 import type { SystemInfo } from './index'
-import { after, arrows, l, marks, uci } from './build'
+import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 
 // Sources studied: GothamChess Dutch Defense lesson, Rozman "How to Win at Chess" volumes 1-2
 // (setup openings, Stonewall bishop and dark-square weaknesses), Silman "How to Reassess Your Chess"
@@ -15,6 +15,7 @@ export const DUTCH_INFO: SystemInfo = {
 }
 
 const START = after('')
+const START_LAST = lastMoveOf('')
 const DUTCH_MAIN = 'd4 f5 c4 Nf6 g3 g6 Bg2 Bg7 Nf3 O-O O-O d6 Nc3 Qe8'
 const DUTCH_BG5 = 'd4 f5 Bg5 g6 e3 Bg7 Bd3 d6 Nf3 h6 Bf4 Nf6 O-O O-O'
 const DUTCH_NC3 = 'd4 f5 Nc3 Nf6 Bg5 d5 e3 e6 Nf3 Be7 Bd3 O-O'
@@ -66,6 +67,180 @@ const DUTCH_NF3_NOTES = {
   11: l('Castle first; the Leningrad works when your king is not the target.', 'Enroca primero; la Leningrado funciona cuando tu rey no es el objetivo.'),
 }
 
+const DUTCH_MAIN_THEIR_NOTES = {
+  0: l(
+    'White claims the centre and opens the queen’s bishop, but gives you a target. You answer …f5 and fight for e4 immediately.',
+    'Las blancas reclaman el centro y abren el alfil de dama, pero te dan un objetivo. Respondes …f5 y luchas por e4 de inmediato.',
+  ),
+  2: l(
+    'White takes queenside space and controls d5, but loosens d4. You answer …Nf6 and keep developing.',
+    'Las blancas toman espacio en el flanco de dama y controlan d5, pero debilitan d4. Respondes …Nf6 y sigues desarrollando.',
+  ),
+  4: l(
+    'White prepares a fianchetto and long-diagonal pressure, but spends a tempo on solidity. You answer …g6 and contest the diagonal.',
+    'Las blancas preparan un fianchetto y presión en la gran diagonal, pero gastan un tiempo en solidez. Respondes …g6 y disputas la diagonal.',
+  ),
+  6: l(
+    'White puts the bishop on the long diagonal, but cannot yet attack your loose kingside. You answer …Bg7 and finish the shell.',
+    'Las blancas colocan el alfil en la gran diagonal, pero aún no pueden atacar tu enroque debilitado. Respondes …Bg7 y completas la estructura.',
+  ),
+  8: l(
+    'White develops and controls e5, but does not prevent your Leningrad setup. You castle before opening the centre.',
+    'Las blancas desarrollan y controlan e5, pero no impiden tu esquema Leningrado. Enrocas antes de abrir el centro.',
+  ),
+  10: l(
+    'White secures the king and waits for your central plan, but cedes the initiative. You answer …d6 and prepare …e5.',
+    'Las blancas aseguran al rey y esperan tu plan central, pero ceden la iniciativa. Respondes …d6 y preparas …e5.',
+  ),
+  12: l(
+    'White develops and fights for central control, but commits the knight before the tension is resolved. You answer …Qe8, preparing …e5.',
+    'Las blancas desarrollan y luchan por el control central, pero comprometen el caballo antes de resolverse la tensión. Respondes …Qe8, preparando …e5.',
+  ),
+}
+
+const DUTCH_BG5_THEIR_NOTES = {
+  0: l(
+    'White claims the centre and opens the queen’s bishop, but gives you a target. You answer …f5 and fight for e4 immediately.',
+    'Las blancas reclaman el centro y abren el alfil de dama, pero te dan un objetivo. Respondes …f5 y luchas por e4 de inmediato.',
+  ),
+  2: l(
+    'White avoids main lines and prepares to irritate your knight, but neglects central development. You answer …g6 calmly.',
+    'Las blancas evitan las líneas principales y se preparan para molestar a tu caballo, pero descuidan el desarrollo central. Respondes …g6 con calma.',
+  ),
+  4: l(
+    'White solidifies d4 and prepares development, but builds quietly rather than punishing f5. You answer …Bg7 and continue the shell.',
+    'Las blancas consolidan d4 y preparan el desarrollo, pero construyen con calma en vez de castigar f5. Respondes …Bg7 y continúas la estructura.',
+  ),
+  6: l(
+    'White develops toward your exposed kingside, but has no immediate threat. You answer …d6, supporting …e5.',
+    'Las blancas desarrollan hacia tu enroque expuesto, pero no tienen amenaza inmediata. Respondes …d6, apoyando …e5.',
+  ),
+  8: l(
+    'White develops and eyes e5, but gives you time to ask the bishop a question. You answer …h6 and force a decision.',
+    'Las blancas desarrollan y vigilan e5, pero te dan tiempo para preguntarle al alfil. Respondes …h6 y fuerzas una decisión.',
+  ),
+  10: l(
+    'White retreats while keeping kingside pressure, but loses a tempo with the same piece. You answer …Nf6 and control e4.',
+    'Las blancas se retiran manteniendo la presión en el flanco de rey, pero pierden un tiempo con la misma pieza. Respondes …Nf6 y controlas e4.',
+  ),
+  12: l(
+    'White castles and completes a quiet setup, but has not punished f5. You castle too and compare activity.',
+    'Las blancas enrocan y completan un esquema tranquilo, pero no han castigado f5. Tú también enrocas y comparas la actividad.',
+  ),
+}
+
+const DUTCH_NC3_THEIR_NOTES = {
+  0: l(
+    'White claims the centre and opens the queen’s bishop, but gives you a target. You answer …f5 and fight for e4 immediately.',
+    'Las blancas reclaman el centro y abren el alfil de dama, pero te dan un objetivo. Respondes …f5 y luchas por e4 de inmediato.',
+  ),
+  2: l(
+    'White develops and prepares e4, but blocks the c-pawn and reveals the plan early. You answer …Nf6 and keep e4 controlled.',
+    'Las blancas desarrollan y preparan e4, pero bloquean el peón c y revelan el plan pronto. Respondes …Nf6 y mantienes e4 controlado.',
+  ),
+  4: l(
+    'White pins the knight and may double your pawns, but exposes the bishop. You answer …d5 and claim central space.',
+    'Las blancas clavan el caballo y pueden doblar tus peones, pero exponen el alfil. Respondes …d5 y reclamas espacio central.',
+  ),
+  6: l(
+    'White supports d4 and prepares development, but gives you time to consolidate. You answer …e6 and keep the Stonewall compact.',
+    'Las blancas apoyan d4 y preparan el desarrollo, pero te dan tiempo para consolidarte. Respondes …e6 y mantienes el Stonewall compacto.',
+  ),
+  8: l(
+    'White develops and controls e5, but cannot easily exploit your weakened dark squares. You answer …Be7 and prepare castling.',
+    'Las blancas desarrollan y controlan e5, pero no pueden explotar fácilmente tus casillas negras debilitadas. Respondes …Be7 y preparas el enroque.',
+  ),
+  10: l(
+    'White eyes h7 and develops actively, but still lacks central pressure. You castle before any sacrifice appears.',
+    'Las blancas apuntan a h7 y desarrollan activamente, pero aún carecen de presión central. Te enrocas antes de que aparezca cualquier sacrificio.',
+  ),
+}
+
+const DUTCH_STAUNTON_THEIR_NOTES = {
+  0: l(
+    'White claims the centre and opens the queen’s bishop, but gives you a target. You answer …f5 and fight for e4 immediately.',
+    'Las blancas reclaman el centro y abren el alfil de dama, pero te dan un objetivo. Respondes …f5 y luchas por e4 de inmediato.',
+  ),
+  2: l(
+    'White gambits a pawn to open lines against your king, but material can be returned. You answer …fxe4 without greed.',
+    'Las blancas gambitan un peón para abrir líneas contra tu rey, pero el material puede devolverse. Respondes …fxe4 sin avaricia.',
+  ),
+  4: l(
+    'White develops and pressures the e4 pawn, but invests time in the attack. You answer …Nf6 and keep developing.',
+    'Las blancas desarrollan y presionan el peón e4, pero invierten tiempo en el ataque. Respondes …Nf6 y sigues desarrollando.',
+  ),
+  6: l(
+    'White tries to blast open the centre and recover the pawn, but weakens the king. You answer …d5 and return material for safety.',
+    'Las blancas intentan abrir el centro de golpe y recuperar el peón, pero debilitan al rey. Respondes …d5 y devuelves material por seguridad.',
+  ),
+}
+
+const DUTCH_NF3_THEIR_NOTES = {
+  0: l(
+    'White claims the centre and opens the queen’s bishop, but gives you a target. You answer …f5 and fight for e4 immediately.',
+    'Las blancas reclaman el centro y abren el alfil de dama, pero te dan un objetivo. Respondes …f5 y luchas por e4 de inmediato.',
+  ),
+  2: l(
+    'White develops quietly and controls e5, but does not challenge f5 directly. You answer …Nf6 and reinforce e4.',
+    'Las blancas desarrollan con calma y controlan e5, pero no desafían f5 directamente. Respondes …Nf6 y refuerzas e4.',
+  ),
+  4: l(
+    'White develops outside the pawn chain and eyes c7 and e5, but delays central tension. You answer …g6 and build the Leningrad shell.',
+    'Las blancas desarrollan fuera de la cadena de peones y apuntan a c7 y e5, pero retrasan la tensión central. Respondes …g6 y construyes la estructura Leningrado.',
+  ),
+  6: l(
+    'White solidifies d4 and prepares development, but builds quietly rather than punishing f5. You answer …Bg7 and continue the shell.',
+    'Las blancas consolidan d4 y preparan el desarrollo, pero construyen con calma en vez de castigar f5. Respondes …Bg7 y continúas la estructura.',
+  ),
+  8: l(
+    'White develops toward the kingside, but still creates no immediate threat. You answer …d6 and prepare …e5.',
+    'Las blancas desarrollan hacia el flanco de rey, pero aún no crean ninguna amenaza inmediata. Respondes …d6 y preparas …e5.',
+  ),
+  10: l(
+    'White castles and completes a quiet setup, but has not punished f5. You castle too and compare activity.',
+    'Las blancas enrocan y completan un esquema tranquilo, pero no han castigado f5. Tú también enrocas y comparas la actividad.',
+  ),
+}
+
+const DUTCH_BREAK_THEIR_NOTES = {
+  0: l(
+    'White claims the centre and opens the queen’s bishop, but gives you a target. You answer …f5 and fight for e4 immediately.',
+    'Las blancas reclaman el centro y abren el alfil de dama, pero te dan un objetivo. Respondes …f5 y luchas por e4 de inmediato.',
+  ),
+  2: l(
+    'White develops quietly and controls e5, but does not challenge f5 directly. You answer …Nf6 and reinforce e4.',
+    'Las blancas desarrollan con calma y controlan e5, pero no desafían f5 directamente. Respondes …Nf6 y refuerzas e4.',
+  ),
+  4: l(
+    'White prepares a fianchetto and long-diagonal pressure, but spends a tempo on solidity. You answer …g6 and contest the diagonal.',
+    'Las blancas preparan un fianchetto y presión en la gran diagonal, pero gastan un tiempo en solidez. Respondes …g6 y disputas la diagonal.',
+  ),
+  6: l(
+    'White puts the bishop on the long diagonal, but cannot yet attack your loose kingside. You answer …Bg7 and finish the shell.',
+    'Las blancas colocan el alfil en la gran diagonal, pero aún no pueden atacar tu enroque debilitado. Respondes …Bg7 y completas la estructura.',
+  ),
+  8: l(
+    'White secures the king and waits for your central plan, but cedes the initiative. You answer …d6 and prepare …e5.',
+    'Las blancas aseguran al rey y esperan tu plan central, pero ceden la iniciativa. Respondes …d6 y preparas …e5.',
+  ),
+  10: l(
+    'White takes queenside space and controls d5, but loosens d4 just as you prepare …e5. You answer …d6.',
+    'Las blancas toman espacio en el flanco de dama y controlan d5, pero debilitan d4 justo cuando preparas …e5. Respondes …d6.',
+  ),
+  12: l(
+    'White develops and fights for central control, but commits the knight before the tension is resolved. You answer …Qe8, preparing …e5.',
+    'Las blancas desarrollan y luchan por el control central, pero comprometen el caballo antes de resolverse la tensión. Respondes …Qe8, preparando …e5.',
+  ),
+  14: l(
+    'White prepares b4 and queenside expansion, but spends a tempo on a slow wing plan. You answer …e5 and strike first.',
+    'Las blancas preparan b4 y la expansión en el flanco de dama, pero gastan un tiempo en un plan de ala lento. Respondes …e5 y golpeas primero.',
+  ),
+  16: l(
+    'White releases the tension and captures your breakthrough pawn, but opens the d-file and frees your pieces. You recapture …dxe5.',
+    'Las blancas liberan la tensión y capturan tu peón de ruptura, pero abren la columna d y liberan tus piezas. Recapturas …dxe5.',
+  ),
+}
+
 const DUTCH_SETUP: Lesson = {
   id: 'dutch-setup',
   category: 'systems',
@@ -81,6 +256,7 @@ const DUTCH_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: after(DUTCH_MAIN),
+          before: lastMoveOf(DUTCH_MAIN),
       text: l(
         'This is the Leningrad target: pawn f5, knight f6, bishop g7, king castled, pawn d6 and queen e8 preparing …e5. You concede king cover for central counterplay.',
         'Este es el objetivo Leningrado: peón f5, caballo f6, alfil g7, rey enrocado, peón d6 y dama e8 preparando …e5. Cedes cobertura del rey por contrajuego central.',
@@ -88,11 +264,14 @@ const DUTCH_SETUP: Lesson = {
       arrows: [...arrows('plan', 'e7e5 e8h5'), ...arrows('key', 'g7b2')],
       marks: [...marks('key', 'e4'), ...marks('key', 'e5')],
     },
-    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: DUTCH_MAIN, notes: DUTCH_MAIN_NOTES, text: l('Play the main Leningrad setup by hand from move one.', 'Juega la estructura principal Leningrado con tus manos desde la primera jugada.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: DUTCH_MAIN, notes: DUTCH_MAIN_NOTES, text: l('Now rebuild the Leningrad main line from memory.', 'Ahora reconstruye la línea principal Leningrado de memoria.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'guided', line: DUTCH_MAIN, notes: DUTCH_MAIN_NOTES, theirNotes: DUTCH_MAIN_THEIR_NOTES, text: l('Play the main Leningrad setup by hand from move one.', 'Juega la estructura principal Leningrado con tus manos desde la primera jugada.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: DUTCH_MAIN, notes: DUTCH_MAIN_NOTES, theirNotes: DUTCH_MAIN_THEIR_NOTES, text: l('Now rebuild the Leningrad main line from memory.', 'Ahora reconstruye la línea principal Leningrado de memoria.') },
     {
       kind: 'quiz',
       fen: after('d4 f5 c4'),
+          before: lastMoveOf('d4 f5 c4'),
       text: l('Why play …Nf6 before choosing between …g6 and …e6?', '¿Por qué jugar …Cf6 antes de elegir entre …g6 y …e6?'),
       options: [
         l('It develops while controlling e4 and keeps both Dutch structures available', 'Desarrolla controlando e4 y mantiene disponibles ambas estructuras holandesas'),
@@ -107,14 +286,20 @@ const DUTCH_SETUP: Lesson = {
       arrows: arrows('route', 'g8f6'),
       marks: marks('key', 'e4'),
     },
-    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: DUTCH_BG5, notes: DUTCH_BG5_NOTES, text: l('White tries the Bg5 anti-Dutch. Follow the calm Leningrad answer.', 'Las blancas prueban el sistema anti-Holandesa con Ag5. Sigue la respuesta Leningrado tranquila.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: DUTCH_BG5, notes: DUTCH_BG5_NOTES, text: l('Recall the answer to Bg5 from move one.', 'Recuerda la respuesta a Ag5 desde la primera jugada.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: DUTCH_NC3, notes: DUTCH_NC3_NOTES, text: l('White chooses Nc3 and quick e4 ideas. Recall the firm …d5 answer.', 'Las blancas eligen Cc3 e ideas rápidas de e4. Recuerda la firme respuesta …d5.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: DUTCH_STAUNTON, notes: DUTCH_STAUNTON_NOTES, text: l('White gambits with e4. Recall the disciplined Staunton defence.', 'Las blancas gambitan con e4. Recuerda la defensa disciplinada del Staunton.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: DUTCH_NF3, notes: DUTCH_NF3_NOTES, text: l('White stays quiet with Nf3 and Bf4. Recall the normal Leningrad shell.', 'Las blancas se mantienen tranquilas con Cf3 y Af4. Recuerda la estructura normal Leningrado.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'guided', line: DUTCH_BG5, notes: DUTCH_BG5_NOTES, theirNotes: DUTCH_BG5_THEIR_NOTES, text: l('White tries the Bg5 anti-Dutch. Follow the calm Leningrad answer.', 'Las blancas prueban el sistema anti-Holandesa con Ag5. Sigue la respuesta Leningrado tranquila.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: DUTCH_BG5, notes: DUTCH_BG5_NOTES, theirNotes: DUTCH_BG5_THEIR_NOTES, text: l('Recall the answer to Bg5 from move one.', 'Recuerda la respuesta a Ag5 desde la primera jugada.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: DUTCH_NC3, notes: DUTCH_NC3_NOTES, theirNotes: DUTCH_NC3_THEIR_NOTES, text: l('White chooses Nc3 and quick e4 ideas. Recall the firm …d5 answer.', 'Las blancas eligen Cc3 e ideas rápidas de e4. Recuerda la firme respuesta …d5.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: DUTCH_STAUNTON, notes: DUTCH_STAUNTON_NOTES, theirNotes: DUTCH_STAUNTON_THEIR_NOTES, text: l('White gambits with e4. Recall the disciplined Staunton defence.', 'Las blancas gambitan con e4. Recuerda la defensa disciplinada del Staunton.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: DUTCH_NF3, notes: DUTCH_NF3_NOTES, theirNotes: DUTCH_NF3_THEIR_NOTES, text: l('White stays quiet with Nf3 and Bf4. Recall the normal Leningrad shell.', 'Las blancas se mantienen tranquilas con Cf3 y Af4. Recuerda la estructura normal Leningrado.') },
     {
       kind: 'concept',
       fen: after(DUTCH_MAIN),
+          before: lastMoveOf(DUTCH_MAIN),
       text: l(
         'The move order is now concrete: f5 first, Nf6 second, then Leningrad development unless White’s anti-system demands …d5 or gambit discipline. Build first; attack only after the king is safe.',
         'El orden ya es concreto: primero f5, después Cf6 y luego desarrollo Leningrado salvo que el sistema anti-Holandesa exija …d5 o disciplina contra el gambito. Construye primero; ataca solo con el rey seguro.',
@@ -227,14 +412,17 @@ export const DUTCH: Lesson[] = [
       {
         kind: 'walk',
         fen: START,
+          before: START_LAST,
         side: 'b',
         mode: 'recall',
         line: DUTCH_MAIN,
+        theirNotes: DUTCH_MAIN_THEIR_NOTES,
         text: l('Rebuild the main Leningrad setup from move one until Qe8 prepares the break.', 'Reconstruye la estructura principal Leningrado desde la primera jugada hasta que De8 prepare la ruptura.'),
       },
       {
         kind: 'puzzle',
         fen: after('d4 f5 c4 e6 Nf3 Nf6 Nc3 d5 e3 c6 Bd3 Bd6 O-O O-O b3'),
+          before: lastMoveOf('d4 f5 c4 e6 Nf3 Nf6 Nc3 d5 e3 c6 Bd3 Bd6 O-O O-O b3'),
         text: l('The Stonewall wall is finished. Occupy the square the whole structure was built around.', 'El muro Stonewall está terminado. Ocupa la casilla alrededor de la cual se construyó toda la estructura.'),
         moves: uci(after('d4 f5 c4 e6 Nf3 Nf6 Nc3 d5 e3 c6 Bd3 Bd6 O-O O-O b3'), 'Ne4'),
         why: l(
@@ -338,14 +526,17 @@ export const DUTCH: Lesson[] = [
       {
         kind: 'walk',
         fen: START,
+          before: START_LAST,
         side: 'b',
         mode: 'recall',
         line: DUTCH_LENINGRAD_BREAK,
+        theirNotes: DUTCH_BREAK_THEIR_NOTES,
         text: l('Recall the Leningrad route from move one through the …e5 break and the recapture.', 'Recuerda la ruta Leningrado desde la primera jugada a través de la ruptura …e5 y la recaptura.'),
       },
       {
         kind: 'puzzle',
         fen: after('d4 f5 Nf3 Nf6 g3 g6 Bg2 Bg7 O-O O-O c4 d6 Nc3 Qe8 Rb1 e5 dxe5 dxe5 Qc2'),
+          before: lastMoveOf('d4 f5 Nf3 Nf6 g3 g6 Bg2 Bg7 O-O O-O c4 d6 Nc3 Qe8 Rb1 e5 dxe5 dxe5 Qc2'),
         text: l('The centre has opened and both sides are racing for activity. Develop with pressure.', 'El centro se abrió y ambos bandos compiten por actividad. Desarrolla con presión.'),
         moves: uci(after('d4 f5 Nf3 Nf6 g3 g6 Bg2 Bg7 O-O O-O c4 d6 Nc3 Qe8 Rb1 e5 dxe5 dxe5 Qc2'), 'Nc6'),
         why: l(
@@ -443,14 +634,17 @@ export const DUTCH: Lesson[] = [
       {
         kind: 'walk',
         fen: START,
+          before: START_LAST,
         side: 'b',
         mode: 'recall',
         line: DUTCH_STAUNTON,
+        theirNotes: DUTCH_STAUNTON_THEIR_NOTES,
         text: l('Recall the Staunton defence from move one: take once, develop, then return the pawn with …d5.', 'Recuerda la defensa Staunton desde la primera jugada: toma una vez, desarrolla y devuelve el peón con …d5.'),
       },
       {
         kind: 'puzzle',
         fen: after('d4 f5 c4 Nf6 Nc3 g6 e4'),
+          before: lastMoveOf('d4 f5 c4 Nf6 Nc3 g6 e4'),
         text: l('White grabbed the dream centre before developing. Show why f5 and Nf6 were watching e4.', 'Las blancas tomaron el centro soñado antes de desarrollarse. Muestra por qué f5 y Cf6 vigilaban e4.'),
         moves: uci(after('d4 f5 c4 Nf6 Nc3 g6 e4'), 'Nxe4 Nxe4 fxe4'),
         why: l(

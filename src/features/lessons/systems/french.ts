@@ -1,27 +1,43 @@
 import type { Lesson } from '../lessonData'
 import type { SystemInfo } from './index'
-import { after, arrows, l, marks, uci } from './build'
+import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 
 // Sources studied: GothamChess "Learn the French Defense", Rozman "How to Win at Chess"
 // (building-block openings and the Advance structure), Silman "Reassess Your Chess"
 // (pawn chains and bad bishops), and "Openings for Beginners". All teaching text is original.
 
 const START = after('e4 e6 d4 d5')
+const START_LAST = lastMoveOf('e4 e6 d4 d5')
 const ADVANCE = after('e4 e6 d4 d5 e5')
+const ADVANCE_LAST = lastMoveOf('e4 e6 d4 d5 e5')
 const PRESSURE = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6')
+const PRESSURE_LAST = lastMoveOf('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6')
 const KNIGHT_ROUTE = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 O-O Be7 Na3')
+const KNIGHT_ROUTE_LAST = lastMoveOf('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 O-O Be7 Na3')
 const F6_BREAK = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 O-O Be7 Re1 O-O Kh1')
+const F6_BREAK_LAST = lastMoveOf('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 O-O Be7 Re1 O-O Kh1')
 const WINAWER = after('e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7')
+const WINAWER_LAST = lastMoveOf('e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7')
 const WINAWER_QG4 = after('e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Qg4 Qc7')
+const WINAWER_QG4_LAST = lastMoveOf('e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Qg4 Qc7')
 const EXCHANGE = after('e4 e6 d4 d5 exd5 exd5 Nf3 Nc6 Bd3 Bd6 O-O Nge7')
+const EXCHANGE_LAST = lastMoveOf('e4 e6 d4 d5 exd5 exd5 Nf3 Nc6 Bd3 Bd6 O-O Nge7')
 const ADVANCE_TRAP = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 cxd4 cxd4 Bd7 O-O')
+const ADVANCE_TRAP_LAST = lastMoveOf('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3 cxd4 cxd4 Bd7 O-O')
 const TARRASCH_TRAP = after('e4 e6 d4 d5 Nd2 c5 Ngf3 cxd4 Nxd4 dxe4 Nxe4 Nf6 Bg5')
+const TARRASCH_TRAP_LAST = lastMoveOf('e4 e6 d4 d5 Nd2 c5 Ngf3 cxd4 Nxd4 dxe4 Nxe4 Nf6 Bg5')
 const WINAWER_MATE = after('e4 e6 d4 d5 Nc3 Bb4 Ne2 dxe4 a3 Bxc3+ Nxc3 Nc6 Qg4')
+const WINAWER_MATE_LAST = lastMoveOf('e4 e6 d4 d5 Nc3 Bb4 Ne2 dxe4 a3 Bxc3+ Nxc3 Nc6 Qg4')
 const RUBINSTEIN_MATE = after('e4 e6 d4 d5 Nc3 dxe4 Nxe4 Nd7 Nf3 Ngf6 Nfg5 Be7 Nxf7 Kxf7 Ng5+ Kg8 Nxe6 Qe8 Nxc7')
+const RUBINSTEIN_MATE_LAST = lastMoveOf('e4 e6 d4 d5 Nc3 dxe4 Nxe4 Nd7 Nf3 Ngf6 Nfg5 Be7 Nxf7 Kxf7 Ng5+ Kg8 Nxe6 Qe8 Nxc7')
 const GREEK = after('e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Qg4 O-O Bd3')
+const GREEK_LAST = lastMoveOf('e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Qg4 O-O Bd3')
 const INITIAL = after('')
+const INITIAL_LAST = lastMoveOf('')
 const FRENCH_QB6_CHOICE = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3')
+const FRENCH_QB6_CHOICE_LAST = lastMoveOf('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3')
 const FRENCH_NF5_CHOICE = after('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 O-O')
+const FRENCH_NF5_CHOICE_LAST = lastMoveOf('e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 O-O')
 
 const FRENCH_WINAWER_LINE = 'e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Qg4 O-O'
 const FRENCH_WINAWER_NOTES = {
@@ -214,6 +230,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: after(FRENCH_WINAWER_LINE),
+          before: lastMoveOf(FRENCH_WINAWER_LINE),
         text: l(
           'This is the French fight: …e6 and …d5 make the wall, then …c5 attacks its base. Against Nc3 the pin becomes doubled pawns and dark-square counterplay. Build it now.',
           'Esta es la lucha francesa: …e6 y …d5 forman el muro, luego …c5 ataca su base. Contra Cc3 la clavada se convierte en peones doblados y contrajuego oscuro. Constrúyela ahora.',
@@ -221,11 +238,14 @@ export const FRENCH: Lesson[] = [
         arrows: [...arrows('key', 'c7c5'), ...arrows('threat', 'b4c3')],
         marks: marks('weak', 'c3 d4'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: FRENCH_WINAWER_LINE, notes: FRENCH_WINAWER_NOTES, theirNotes: FRENCH_WINAWER_THEIR_NOTES, text: l('Against the main Nc3 line, follow the arrows into the Winawer bargain.', 'Contra la línea principal de Cc3, sigue las flechas hasta el trueque Winawer.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: FRENCH_WINAWER_LINE, notes: FRENCH_WINAWER_NOTES, theirNotes: FRENCH_WINAWER_THEIR_NOTES, text: l('Now rebuild the Winawer setup from memory.', 'Ahora reconstruye la estructura Winawer de memoria.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'guided', line: FRENCH_WINAWER_LINE, notes: FRENCH_WINAWER_NOTES, theirNotes: FRENCH_WINAWER_THEIR_NOTES, text: l('Against the main Nc3 line, follow the arrows into the Winawer bargain.', 'Contra la línea principal de Cc3, sigue las flechas hasta el trueque Winawer.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'recall', line: FRENCH_WINAWER_LINE, notes: FRENCH_WINAWER_NOTES, theirNotes: FRENCH_WINAWER_THEIR_NOTES, text: l('Now rebuild the Winawer setup from memory.', 'Ahora reconstruye la estructura Winawer de memoria.') },
       {
         kind: 'quiz',
         fen: ADVANCE,
+          before: ADVANCE_LAST,
         text: l('Why should …c5 come immediately after White advances e5?', '¿Por qué …c5 debe venir inmediatamente después de que las blancas avancen e5?'),
         options: [
           l('It attacks d4, the base feeding the e5 pawn', 'Ataca d4, la base que alimenta al peón e5'),
@@ -240,14 +260,20 @@ export const FRENCH: Lesson[] = [
         arrows: arrows('key', 'c7c5 c5d4'),
         marks: marks('weak', 'd4 e5'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'guided', line: FRENCH_TARRASCH_LINE, notes: FRENCH_TARRASCH_NOTES, theirNotes: FRENCH_TARRASCH_THEIR_NOTES, text: l('White chooses the Tarrasch. Follow the arrows: challenge, recapture, active pieces.', 'Las blancas eligen la Tarrasch. Sigue las flechas: desafía, recaptura y activa las piezas.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: FRENCH_TARRASCH_LINE, notes: FRENCH_TARRASCH_NOTES, theirNotes: FRENCH_TARRASCH_THEIR_NOTES, text: l('The Tarrasch setup from memory.', 'La estructura contra la Tarrasch, de memoria.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: FRENCH_ADVANCE_LINE, notes: FRENCH_ADVANCE_NOTES, theirNotes: FRENCH_ADVANCE_THEIR_NOTES, text: l('White grabs space with the Advance. From memory: attack d4 and bring the knight to f5.', 'Las blancas ganan espacio con el Avance. De memoria: ataca d4 y lleva el caballo a f5.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: FRENCH_EXCHANGE_LINE, notes: FRENCH_EXCHANGE_NOTES, theirNotes: FRENCH_EXCHANGE_THEIR_NOTES, text: l('White exchanges. From memory: symmetry does not mean passivity.', 'Las blancas cambian. De memoria: la simetría no significa pasividad.') },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: FRENCH_NE2_LINE, notes: FRENCH_NE2_NOTES, theirNotes: FRENCH_NE2_THEIR_NOTES, text: l('White tries the Ne2 Winawer. From memory: take e4, double the c-pawns, develop.', 'Las blancas prueban la Winawer con Ce2. De memoria: toma e4, dobla los peones c y desarrolla.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'guided', line: FRENCH_TARRASCH_LINE, notes: FRENCH_TARRASCH_NOTES, theirNotes: FRENCH_TARRASCH_THEIR_NOTES, text: l('White chooses the Tarrasch. Follow the arrows: challenge, recapture, active pieces.', 'Las blancas eligen la Tarrasch. Sigue las flechas: desafía, recaptura y activa las piezas.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'recall', line: FRENCH_TARRASCH_LINE, notes: FRENCH_TARRASCH_NOTES, theirNotes: FRENCH_TARRASCH_THEIR_NOTES, text: l('The Tarrasch setup from memory.', 'La estructura contra la Tarrasch, de memoria.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'recall', line: FRENCH_ADVANCE_LINE, notes: FRENCH_ADVANCE_NOTES, theirNotes: FRENCH_ADVANCE_THEIR_NOTES, text: l('White grabs space with the Advance. From memory: attack d4 and bring the knight to f5.', 'Las blancas ganan espacio con el Avance. De memoria: ataca d4 y lleva el caballo a f5.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'recall', line: FRENCH_EXCHANGE_LINE, notes: FRENCH_EXCHANGE_NOTES, theirNotes: FRENCH_EXCHANGE_THEIR_NOTES, text: l('White exchanges. From memory: symmetry does not mean passivity.', 'Las blancas cambian. De memoria: la simetría no significa pasividad.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'recall', line: FRENCH_NE2_LINE, notes: FRENCH_NE2_NOTES, theirNotes: FRENCH_NE2_THEIR_NOTES, text: l('White tries the Ne2 Winawer. From memory: take e4, double the c-pawns, develop.', 'Las blancas prueban la Winawer con Ce2. De memoria: toma e4, dobla los peones c y desarrolla.') },
       {
         kind: 'concept',
         fen: after(FRENCH_WINAWER_LINE),
+          before: lastMoveOf(FRENCH_WINAWER_LINE),
         text: l(
           'You have built the French five ways. …e6 and …d5 are the wall; …c5 is the crowbar. Against Nc3 you pin after both e5 and Ne2, against Nd2 you challenge, against e5 you pressure d4, and against exchanges you develop actively.',
           'Construiste la Francesa de cinco maneras. …e6 y …d5 son el muro; …c5 es la palanca. Contra Cc3 clavas tanto tras e5 como tras Ce2, contra Cd2 desafías, contra e5 presionas d4 y contra los cambios desarrollas activo.',
@@ -271,6 +297,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: START,
+          before: START_LAST,
         text: l(
           '…e6 looks quiet, but it is a building block: the e-pawn guards d5 before Black puts a pawn there. You accept less space now for a centre that does not collapse.',
           '…e6 parece tranquilo, pero es un bloque de construcción: el peón e defiende d5 antes de que las negras pongan ahí un peón. Aceptas menos espacio por un centro que no se derrumba.',
@@ -281,6 +308,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'quiz',
         fen: START,
+          before: START_LAST,
         text: l('Why support …d5 with the e-pawn instead of copying …e5?', '¿Por qué apoyar …d5 con el peón e en vez de copiar …e5?'),
         options: [
           l('Black keeps a central presence while preparing counterattack instead of mirroring White', 'Las negras mantienen presencia central y preparan contragolpe en vez de copiar a las blancas'),
@@ -296,6 +324,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: ADVANCE,
+          before: ADVANCE_LAST,
         text: l(
           'The Advance variation. White’s e5-pawn is a spear in your position, but every pawn chain has a base. Here d4 feeds e5 — attack d4 and the spear starts starving.',
           'La variante de avance. El peón e5 blanco es una lanza en tu posición, pero toda cadena tiene una base. Aquí d4 alimenta e5: ataca d4 y la lanza empieza a debilitarse.',
@@ -306,6 +335,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: ADVANCE,
+          before: ADVANCE_LAST,
         text: l('White has grabbed space. Hit the base of the chain immediately.', 'Las blancas han ganado espacio. Golpea la base de la cadena de inmediato.'),
         moves: uci(ADVANCE, 'c5'),
         why: l(
@@ -318,6 +348,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: PRESSURE,
+          before: PRESSURE_LAST,
         text: l(
           'Pressure comes in layers: …c5 attacks the pawn, …Nc6 attacks it again, and …Qb6 adds the queen while also eyeing b2. This is why White usually spends a tempo defending d4.',
           'La presión llega por capas: …c5 ataca el peón, …Cc6 lo ataca otra vez y …Db6 suma la dama mientras mira b2. Por eso las blancas suelen gastar un tiempo defendiendo d4.',
@@ -328,6 +359,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'quiz',
         fen: PRESSURE,
+          before: PRESSURE_LAST,
         text: l('Why attack d4 before worrying about the e5-pawn itself?', '¿Por qué atacar d4 antes de preocuparse por el propio peón e5?'),
         options: [
           l('d4 is the base; remove its support and e5 becomes weak or overextended', 'd4 es la base; sin ese apoyo, e5 queda débil o demasiado avanzado'),
@@ -344,6 +376,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: PRESSURE,
+          before: PRESSURE_LAST,
         text: l(
           'The cost of the French is the bishop on c8. Your own e6- and d5-pawns block its diagonal. If it stays behind the chain forever, Black is almost playing without a piece.',
           'El coste de la Francesa es el alfil de c8. Tus propios peones e6 y d5 bloquean su diagonal. Si se queda detrás de la cadena para siempre, las negras casi juegan sin una pieza.',
@@ -354,6 +387,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'quiz',
         fen: PRESSURE,
+          before: PRESSURE_LAST,
         text: l('What is the correct attitude toward the “bad” French bishop?', '¿Cuál es la actitud correcta hacia el alfil francés “malo”?'),
         options: [
           l('Trade it, bring it outside the chain, or reroute it — never accept it as a permanent spectator', 'Cámbialo, sácalo de la cadena o reencamínalo; nunca lo aceptes como espectador permanente'),
@@ -367,10 +401,12 @@ export const FRENCH: Lesson[] = [
         ),
         arrows: arrows('route', 'c8d7 d7e8 e8g6'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: FRENCH_PRESSURE_WALK, notes: FRENCH_PRESSURE_NOTES, theirNotes: FRENCH_PRESSURE_THEIR_NOTES, text: l('Rebuild the Advance pressure setup from the first move, without arrows.', 'Reconstruye la estructura de presión contra el Avance desde la primera jugada, sin flechas.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'recall', line: FRENCH_PRESSURE_WALK, notes: FRENCH_PRESSURE_NOTES, theirNotes: FRENCH_PRESSURE_THEIR_NOTES, text: l('Rebuild the Advance pressure setup from the first move, without arrows.', 'Reconstruye la estructura de presión contra el Avance desde la primera jugada, sin flechas.') },
       {
         kind: 'puzzle',
         fen: FRENCH_QB6_CHOICE,
+          before: FRENCH_QB6_CHOICE_LAST,
         text: l('White has just defended the centre with Nf3. Add the queen to the pressure before continuing development.', 'Las blancas acaban de defender el centro con Cf3. Añade la dama a la presión antes de seguir desarrollando.'),
         moves: uci(FRENCH_QB6_CHOICE, 'Qb6'),
         why: l(
@@ -397,6 +433,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: KNIGHT_ROUTE,
+          before: KNIGHT_ROUTE_LAST,
         text: l(
           'The knight on h6 is not lost on the rim. It is travelling to f5, where it joins the attack on d4 and blocks White’s central space. French pieces work as a team.',
           'El caballo de h6 no está perdido en el borde. Viaja a f5, donde se suma al ataque contra d4 y bloquea el espacio central blanco. Las piezas francesas trabajan en equipo.',
@@ -407,6 +444,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: KNIGHT_ROUTE,
+          before: KNIGHT_ROUTE_LAST,
         text: l('Send the edge knight to its real workplace.', 'Envía el caballo del borde a su verdadero lugar de trabajo.'),
         moves: uci(KNIGHT_ROUTE, 'Nf5'),
         why: l(
@@ -418,6 +456,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'quiz',
         fen: KNIGHT_ROUTE,
+          before: KNIGHT_ROUTE_LAST,
         text: l('Why can Black accept Bxh6 doubling the h-pawns in some French positions?', '¿Por qué pueden las negras aceptar que Axh6 doble los peones h en algunas posiciones francesas?'),
         options: [
           l('White spends time and gives up the dark bishop, while the open g-file and pressure on dark squares can compensate', 'Las blancas gastan tiempo y entregan el alfil de casillas negras, mientras la columna g abierta y la presión en casillas oscuras compensan'),
@@ -433,6 +472,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: F6_BREAK,
+          before: F6_BREAK_LAST,
         text: l('The base is under pressure. Now pry off the spearhead of the chain.', 'La base está bajo presión. Ahora desprende la punta de lanza de la cadena.'),
         moves: uci(F6_BREAK, 'f6'),
         why: l(
@@ -445,6 +485,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: F6_BREAK,
+          before: F6_BREAK_LAST,
         text: l(
           'The French chain break is a two-pronged plan: …c5 saws at the base d4, then …f6 attacks the head e5. Use both only when your pieces are ready — looseness cuts both ways.',
           'La ruptura francesa es un plan de dos puntas: …c5 serrucha la base d4 y luego …f6 ataca la cabeza e5. Usa ambas solo cuando tus piezas están listas: la apertura corta en ambos sentidos.',
@@ -455,6 +496,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'quiz',
         fen: WINAWER,
+          before: WINAWER_LAST,
         text: l('In the Winawer, why does Black exchange the bishop on c3?', 'En la Winawer, ¿por qué cambian las negras el alfil en c3?'),
         options: [
           l('It doubles White’s c-pawns and creates fixed targets, while the remaining pieces attack dark squares', 'Dobla los peones c blancos y crea objetivos fijos, mientras las piezas restantes atacan casillas oscuras'),
@@ -471,6 +513,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: WINAWER_QG4,
+          before: WINAWER_QG4_LAST,
         text: l(
           'The Winawer is a split battlefield. White attacks g7 and the kingside; Black attacks c3, c-file squares and the centre. Your plan is counterpressure, not passive pawn counting.',
           'La Winawer divide el campo de batalla. Las blancas atacan g7 y el flanco de rey; las negras atacan c3, la columna c y el centro. Tu plan es contrapresión, no contar peones pasivamente.',
@@ -481,6 +524,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: EXCHANGE,
+          before: EXCHANGE_LAST,
         text: l(
           'In the Exchange French the pawns mirror each other, but plans do not have to. Develop actively, choose the opposite wing for your king, or use piece pressure — never mirror forever.',
           'En la Francesa de cambio los peones se reflejan, pero los planes no tienen que hacerlo. Desarrolla activamente, elige el flanco opuesto para tu rey o usa presión de piezas: nunca copies para siempre.',
@@ -488,10 +532,12 @@ export const FRENCH: Lesson[] = [
         arrows: arrows('plan', 'e8c8 h7h5 g7g5'),
         marks: marks('key', 'd4 d5'),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: FRENCH_ROUTE_WALK, notes: FRENCH_ROUTE_NOTES, theirNotes: FRENCH_ROUTE_THEIR_NOTES, text: l('Rebuild the Advance pressure until the knight is ready to leave h6.', 'Reconstruye la presión contra el Avance hasta que el caballo esté listo para salir de h6.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'recall', line: FRENCH_ROUTE_WALK, notes: FRENCH_ROUTE_NOTES, theirNotes: FRENCH_ROUTE_THEIR_NOTES, text: l('Rebuild the Advance pressure until the knight is ready to leave h6.', 'Reconstruye la presión contra el Avance hasta que el caballo esté listo para salir de h6.') },
       {
         kind: 'puzzle',
         fen: FRENCH_NF5_CHOICE,
+          before: FRENCH_NF5_CHOICE_LAST,
         text: l('White has just castled. Send the edge knight to the square where it strangles d4.', 'Las blancas acaban de enrocar. Envía el caballo del borde a la casilla donde estrangula d4.'),
         moves: uci(FRENCH_NF5_CHOICE, 'Nf5'),
         why: l(
@@ -518,6 +564,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: ADVANCE_TRAP,
+          before: ADVANCE_TRAP_LAST,
         text: l(
           'French traps usually come from the same tension you create. White’s centre looks strong, but every defender has a job. When one piece forgets its job, the chain collapses.',
           'Las trampas francesas suelen nacer de la misma tensión que creas. El centro blanco parece fuerte, pero cada defensor tiene un trabajo. Cuando una pieza lo olvida, la cadena se derrumba.',
@@ -528,6 +575,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: ADVANCE_TRAP,
+          before: ADVANCE_TRAP_LAST,
         text: l('Black is ready and the dark bishop cannot save d4. Win the centre pawn.', 'Las negras están listas y el alfil de casillas oscuras no puede salvar d4. Gana el peón central.'),
         moves: uci(ADVANCE_TRAP, 'Nxd4 Nxd4 Qxd4'),
         why: l(
@@ -540,6 +588,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: TARRASCH_TRAP,
+          before: TARRASCH_TRAP_LAST,
         text: l('White’s two central knights are loose. Use your queen with tempo, then hit both.', 'Los dos caballos centrales blancos están flojos. Usa tu dama con tiempo y luego golpea ambos.'),
         moves: uci(TARRASCH_TRAP, 'Qa5+ Bd2 Qe5'),
         why: l(
@@ -552,6 +601,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: WINAWER_MATE,
+          before: WINAWER_MATE_LAST,
         text: l('White’s queen is about to raid g7 while the king sits in the centre. Punish the greed.', 'La dama blanca está a punto de saquear g7 con el rey en el centro. Castiga la avaricia.'),
         moves: uci(WINAWER_MATE, 'Nxd4 Qxg7 Nxc2+ Ke2 Qd3'),
         why: l(
@@ -564,6 +614,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: RUBINSTEIN_MATE,
+          before: RUBINSTEIN_MATE_LAST,
         text: l('White’s knight has wandered deep into your position. Deliver the mate the pin created.', 'El caballo blanco se internó en tu posición. Da el mate que creó la clavada.'),
         moves: uci(RUBINSTEIN_MATE, 'Bb4'),
         why: l(
@@ -575,6 +626,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'concept',
         fen: GREEK,
+          before: GREEK_LAST,
         text: l(
           'This is the Greek gift danger. Bishop d3 already sees h7; if White adds Qh5 and Ng5, Bxh7+ can tear open your king. Never let that battery build for free.',
           'Este es el peligro del regalo griego. El alfil de d3 ya ve h7; si las blancas añaden Dh5 y Cg5, Axh7+ puede abrir a tu rey. Nunca dejes construir gratis esa batería.',
@@ -585,6 +637,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: GREEK,
+          before: GREEK_LAST,
         text: l('Build the firewall before White’s kingside attack starts.', 'Construye el cortafuegos antes de que empiece el ataque blanco.'),
         moves: uci(GREEK, 'f5'),
         why: l(
@@ -597,6 +650,7 @@ export const FRENCH: Lesson[] = [
       {
         kind: 'quiz',
         fen: GREEK,
+          before: GREEK_LAST,
         text: l('What is the common thread in French traps?', '¿Cuál es el hilo común de las trampas francesas?'),
         options: [
           l('White grabs or attacks before development, and the chain tension turns into loose pieces and open lines', 'Las blancas toman o atacan antes del desarrollo, y la tensión de la cadena se convierte en piezas flojas y líneas abiertas'),
@@ -609,10 +663,12 @@ export const FRENCH: Lesson[] = [
           'El muro francés no es pasivo. Crea tensión; cuando las blancas gastan tiempos tomando, tu presión sobre d4, e5, c3 y h7 se vuelve táctica de repente.',
         ),
       },
-      { kind: 'walk', fen: INITIAL, side: 'b', mode: 'recall', line: FRENCH_GREEK_WALK, notes: FRENCH_GREEK_NOTES, theirNotes: FRENCH_GREEK_THEIR_NOTES, text: l('Rebuild the Winawer until White’s bishop lands on d3 and the Greek gift looms.', 'Reconstruye la Winawer hasta que el alfil blanco llegue a d3 y aparezca el regalo griego.') },
+      { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'b', mode: 'recall', line: FRENCH_GREEK_WALK, notes: FRENCH_GREEK_NOTES, theirNotes: FRENCH_GREEK_THEIR_NOTES, text: l('Rebuild the Winawer until White’s bishop lands on d3 and the Greek gift looms.', 'Reconstruye la Winawer hasta que el alfil blanco llegue a d3 y aparezca el regalo griego.') },
       {
         kind: 'puzzle',
         fen: GREEK,
+          before: GREEK_LAST,
         text: l('Build the firewall, then recapture actively if White accepts the pawn.', 'Construye el cortafuegos y luego recaptura activamente si las blancas aceptan el peón.'),
         moves: uci(GREEK, 'f5 exf6 Rxf6'),
         why: l(

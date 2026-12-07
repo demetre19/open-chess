@@ -1,27 +1,43 @@
 import type { Lesson } from '../lessonData'
 import type { SystemInfo } from './index'
-import { after, arrows, l, marks, uci } from './build'
+import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 
 // Sources studied: GothamChess "Learn the London System" + "How to WIN with the London System",
 // Remote Chess Academy "London System Every Single Line Explained", Georgiev "Fighting the London
 // System" (what Black aims for), Sawyer "London 2.Bf4 Tactics". All teaching text is original.
 
 const SETUP = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6')
+const SETUP_LAST = lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6')
 const PYRAMID = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2')
+const PYRAMID_LAST = lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2')
 const E5_FIGHT = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7')
+const E5_FIGHT_LAST = lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7')
 const QB6 = after('d4 d5 Bf4 c5 e3 Nc6 c3 Qb6')
+const QB6_LAST = lastMoveOf('d4 d5 Bf4 c5 e3 Nc6 c3 Qb6')
 const L2_BIND = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 Bd7 f4')
+const L2_BIND_LAST = lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 Bd7 f4')
 const L2_ATTACK = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 cxd4 exd4 Ne8 f4 f6')
+const L2_ATTACK_LAST = lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 cxd4 exd4 Ne8 f4 f6')
 const L2_HFILE = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 Bxg3 hxg3 O-O Bd3 c5 c3 Nc6 Nbd2')
+const L2_HFILE_LAST = lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 Bxg3 hxg3 O-O Bd3 c5 c3 Nc6 Nbd2')
 const L2_QB6_DEEP = after('d4 d5 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2')
+const L2_QB6_DEEP_LAST = lastMoveOf('d4 d5 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2')
 const L2_BF5 = after('d4 d5 Bf4 Bf5 c4 e6 Qb3 b6 Nc3 Nf6')
+const L2_BF5_LAST = lastMoveOf('d4 d5 Bf4 Bf5 c4 e6 Qb3 b6 Nc3 Nf6')
 const L2_BF5_TRAP = after('d4 d5 Bf4 Bf5 c4 dxc4 Nc3 b5')
+const L2_BF5_TRAP_LAST = lastMoveOf('d4 d5 Bf4 Bf5 c4 dxc4 Nc3 b5')
 const L2_G6 = after('d4 Nf6 Bf4 g6 Nc3 Bg7 e4 d6 Qd2 O-O O-O-O c5 Bh6')
+const L2_G6_LAST = lastMoveOf('d4 Nf6 Bf4 g6 Nc3 Bg7 e4 d6 Qd2 O-O O-O-O c5 Bh6')
 const L3_BAIT = after('d4 d5 Bf4 c5 e3 Nc6 Nc3 Qb6 Nf3')
+const L3_BAIT_LAST = lastMoveOf('d4 d5 Bf4 c5 e3 Nc6 Nc3 Qb6 Nf3')
 const L3_POISON = after('d4 d5 Bf4 c5 e3 Nc6 Nc3 Qb6 Nf3 Qxb2')
+const L3_POISON_LAST = lastMoveOf('d4 d5 Bf4 c5 e3 Nc6 Nc3 Qb6 Nf3 Qxb2')
 const L3_FORK = after('d4 d5 Bf4 c5 e3 Nc6 Nc3 Nf6 Nb5 e6')
+const L3_FORK_LAST = lastMoveOf('d4 d5 Bf4 c5 e3 Nc6 Nc3 Nf6 Nb5 e6')
 const L3_OVERLOAD = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Re8 Ne5 Nd7')
+const L3_OVERLOAD_LAST = lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2 Re8 Ne5 Nd7')
 const L3_HFILE = after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 Bxg3 hxg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 Nxe5 dxe5 Nd7')
+const L3_HFILE_LAST = lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 Bxg3 hxg3 O-O Bd3 c5 c3 Nc6 Nbd2 Qe7 Ne5 Nxe5 dxe5 Nd7')
 
 
 // the setup from move one — played by hand, guided first, then from memory, then against the
@@ -61,7 +77,9 @@ const BF5_NOTES = {
   4: l('Not automatic e3: the bishop left b7 loose, so c4 prepares Qb3 and confronts Black immediately.', 'No el automático e3: el alfil dejó suelto b7, así que c4 prepara Db3 y enfrenta a las negras enseguida.'),
 }
 const START = after('')
+const START_LAST = lastMoveOf('')
 const L1_E5_BREAK = after(`${MAIN} e5`)
+const L1_E5_BREAK_LAST = lastMoveOf(`${MAIN} e5`)
 const L2_BIND_WALK = `${MAIN} Qe7 Ne5 Bd7 f4`
 const L2_BIND_NOTES = {
   ...MAIN_NOTES,
@@ -69,7 +87,9 @@ const L2_BIND_NOTES = {
   18: l('f4 feeds the knight and keeps the bind even if Black trades pieces.', 'f4 alimenta al caballo y mantiene la presión aunque las negras cambien piezas.'),
 }
 const L2_BISHOP_SAVE = after(`${L2_BIND_WALK} a6`)
+const L2_BISHOP_SAVE_LAST = lastMoveOf(`${L2_BIND_WALK} a6`)
 const L2_A_FILE = after('d4 d5 Bf4 Bf5 c4 dxc4 Nc3 b5 e4 Bd7 a4 a6')
+const L2_A_FILE_LAST = lastMoveOf('d4 d5 Bf4 Bf5 c4 dxc4 Nc3 b5 e4 Bd7 a4 a6')
 const L3_OVERLOAD_WALK = `${MAIN} Re8 Ne5 Nd7`
 const L3_OVERLOAD_NOTES = {
   ...MAIN_NOTES,
@@ -112,6 +132,7 @@ const L3_OVERLOAD_THEIRS = {
   17: l('Black challenges the knight and blocks the queen’s protection of d6; that defensive contortion is exactly what your next tactic punishes.', 'Las negras desafían al caballo y bloquean la protección de d6 por la dama; esa contorsión defensiva es justo lo que castiga tu próxima táctica.'),
 }
 const L3_NH5_TRAP = after(`${MAIN} Re8 Ne5 Nh5`)
+const L3_NH5_TRAP_LAST = lastMoveOf(`${MAIN} Re8 Ne5 Nh5`)
 
 const LONDON_SETUP: Lesson = {
   id: 'london-setup',
@@ -128,17 +149,21 @@ const LONDON_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2'),
+          before: lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2'),
       text: l(
         'This is where you are going: the pyramid c3–d4–e3, both bishops out, knights on f3 and d2. Eight moves. Now build it yourself.',
         'Aquí es adonde vas: la pirámide c3–d4–e3, los dos alfiles fuera, caballos en f3 y d2. Ocho jugadas. Ahora constrúyela tú.',
       ),
       marks: marks('key', 'c3 d4 e3'),
     },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIRS, text: l('Play the whole setup — follow the arrows and read why each move is played.', 'Juega toda la estructura: sigue las flechas y lee por qué se juega cada jugada.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIRS, text: l('Now from memory. Same setup, no arrows.', 'Ahora de memoria. La misma estructura, sin flechas.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'w', mode: 'guided', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIRS, text: l('Play the whole setup — follow the arrows and read why each move is played.', 'Juega toda la estructura: sigue las flechas y lee por qué se juega cada jugada.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'w', mode: 'recall', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIRS, text: l('Now from memory. Same setup, no arrows.', 'Ahora de memoria. La misma estructura, sin flechas.') },
     {
       kind: 'quiz',
       fen: after('d4 d5'),
+          before: lastMoveOf('d4 d5'),
       text: l('Why does Bf4 come before e3 in the London?', '¿Por qué Af4 va antes que e3 en el London?'),
       options: [
         l('After e3 the bishop would be locked behind its own pawns', 'Después de e3 el alfil quedaría encerrado tras sus propios peones'),
@@ -152,13 +177,18 @@ const LONDON_SETUP: Lesson = {
       ),
       arrows: arrows('route', 'c1f4'),
     },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: G6, notes: G6_NOTES, theirNotes: G6_THEIRS, text: l('Black plays …g6 instead. Follow the arrows: the London turns aggressive.', 'Las negras juegan …g6. Sigue las flechas: el London se vuelve agresivo.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: G6, notes: G6_NOTES, theirNotes: G6_THEIRS, text: l('The …g6 line from memory.', 'La línea con …g6 de memoria.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: C5, notes: C5_NOTES, theirNotes: C5_THEIRS, text: l('Black hits early with …c5 and …Qb6. From memory — keep the pyramid.', 'Las negras golpean pronto con …c5 y …Db6. De memoria: mantén la pirámide.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: BF5, notes: BF5_NOTES, theirNotes: BF5_THEIRS, text: l('Black copies with …Bf5. From memory — punish the loose b7.', 'Las negras copian con …Af5. De memoria: castiga el b7 suelto.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'w', mode: 'guided', line: G6, notes: G6_NOTES, theirNotes: G6_THEIRS, text: l('Black plays …g6 instead. Follow the arrows: the London turns aggressive.', 'Las negras juegan …g6. Sigue las flechas: el London se vuelve agresivo.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'w', mode: 'recall', line: G6, notes: G6_NOTES, theirNotes: G6_THEIRS, text: l('The …g6 line from memory.', 'La línea con …g6 de memoria.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'w', mode: 'recall', line: C5, notes: C5_NOTES, theirNotes: C5_THEIRS, text: l('Black hits early with …c5 and …Qb6. From memory — keep the pyramid.', 'Las negras golpean pronto con …c5 y …Db6. De memoria: mantén la pirámide.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'w', mode: 'recall', line: BF5, notes: BF5_NOTES, theirNotes: BF5_THEIRS, text: l('Black copies with …Bf5. From memory — punish the loose b7.', 'Las negras copian con …Af5. De memoria: castiga el b7 suelto.') },
     {
       kind: 'concept',
       fen: after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2'),
+          before: lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2'),
       text: l(
         'You have built it four ways. Same first two moves every time; then the pyramid against quiet play, Nc3–e4 against …g6, Qb3 against …Qb6, c4 against …Bf5. Next: the plans.',
         'La construiste de cuatro maneras. Las dos primeras jugadas siempre iguales; luego la pirámide contra el juego tranquilo, Cc3–e4 contra …g6, Db3 contra …Db6 y c4 contra …Af5. Siguiente: los planes.',
@@ -185,6 +215,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: after('d4 d5 Bf4'),
+          before: lastMoveOf('d4 d5 Bf4'),
         text: l(
           'd4, then the bishop to f4 at once. The order is the point: the bishop leaves BEFORE e3 shuts its door. Play e3 first and this bishop is buried behind its own pawns for the whole game.',
           'd4 y enseguida el alfil a f4. El orden es la clave: el alfil sale ANTES de que e3 le cierre la puerta. Si juegas e3 primero, este alfil queda enterrado detrás de sus propios peones toda la partida.',
@@ -194,6 +225,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: PYRAMID,
+          before: PYRAMID_LAST,
         text: l(
           'The finished setup. Pawns on c3, d4 and e3 form a pyramid nothing can crack. Knights on f3 and d2, the bishops on g3 and d3 aiming at Black’s king. You reach this against almost any defence — you learn plans, not lines.',
           'La estructura terminada. Los peones de c3, d4 y e3 forman una pirámide que nada puede romper. Caballos en f3 y d2, alfiles en g3 y d3 apuntando al rey negro. Llegas a esto contra casi cualquier defensa: aprendes planes, no líneas.',
@@ -204,6 +236,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'quiz',
         fen: SETUP,
+          before: SETUP_LAST,
         text: l(
           'Black offers a bishop trade with …Bd6, and the London player answers Bg3 — slide back one square. Why there?',
           'Las negras ofrecen cambiar alfiles con …Ad6 y el jugador del London responde Ag3, retrocediendo una casilla. ¿Por qué ahí?',
@@ -223,6 +256,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: E5_FIGHT,
+          before: E5_FIGHT_LAST,
         text: l(
           'Black’s whole plan against the London is one move: …e5. The moment that pawn lands safely, Black is equal. So e5 is the million-dollar square — whoever owns it owns the middlegame.',
           'Todo el plan negro contra el London es una jugada: …e5. En cuanto ese peón llega seguro, las negras igualan. Por eso e5 es la casilla del millón: quien la domina, domina el medio juego.',
@@ -233,6 +267,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: E5_FIGHT,
+          before: E5_FIGHT_LAST,
         text: l('Black’s queen now backs up …e5. Claim the million-dollar square first.', 'La dama negra ya apoya …e5. Ocupa tú primero la casilla del millón.'),
         moves: uci(E5_FIGHT, 'Ne5'),
         why: l(
@@ -245,6 +280,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'quiz',
         fen: PYRAMID,
+          before: PYRAMID_LAST,
         text: l('What makes the London so popular from beginner to grandmaster?', '¿Qué hace al London tan popular, de principiante a gran maestro?'),
         options: [
           l('It wins material by force in the opening', 'Gana material por fuerza en la apertura'),
@@ -260,6 +296,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: QB6,
+          before: QB6_LAST,
         text: l(
           'The London’s soft spot. The bishop left c1, so the b2 pawn has lost its defender — and Black’s queen on b6 hits b2 while piling up on d4. Every London player meets this; few know the clean answer.',
           'El punto débil del London. El alfil dejó c1, así que el peón de b2 perdió a su defensor, y la dama negra en b6 ataca b2 mientras presiona d4. Todo jugador del London se encuentra esto; pocos conocen la respuesta limpia.',
@@ -270,6 +307,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'quiz',
         fen: QB6,
+          before: QB6_LAST,
         text: l('Black attacks b2. What is the clean answer?', 'Las negras atacan b2. ¿Cuál es la respuesta limpia?'),
         options: [
           l('Qb3 — offer the queen trade', 'Db3 — ofrecer el cambio de damas'),
@@ -286,6 +324,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'walk',
         fen: START,
+          before: START_LAST,
         side: 'w',
         mode: 'recall',
         line: MAIN,
@@ -296,6 +335,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L1_E5_BREAK,
+          before: L1_E5_BREAK_LAST,
         text: l('Black just tried …e5 before preparing it. Use the square you control and collect the loose piece.', 'Las negras acaban de intentar …e5 sin prepararlo. Usa la casilla que controlas y recoge la pieza suelta.'),
         moves: uci(L1_E5_BREAK, 'dxe5 Bxe5 Nxe5 Ncxe5 Bxe5'),
         why: l(
@@ -322,6 +362,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: L2_BIND,
+          before: L2_BIND_LAST,
         text: l(
           'Ne5 plus f4 is a bind, not just a pretty knight. The knight cannot be chased by a pawn, f4 feeds it, and Black’s freeing …e5 break is almost impossible. Black is squeezed before the attack even starts.',
           'Ce5 más f4 es una camisa de fuerza, no solo un caballo bonito. Ningún peón puede expulsarlo, f4 lo alimenta y la liberadora …e5 negra es casi imposible. Las negras están ahogadas antes incluso del ataque.',
@@ -332,6 +373,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'quiz',
         fen: L2_BIND,
+          before: L2_BIND_LAST,
         text: l('Why is f4 the move that turns Ne5 into a real bind?', '¿Por qué f4 convierte Ce5 en una camisa de fuerza real?'),
         options: [
           l('It attacks the queen and wins a tempo', 'Ataca a la dama y gana un tiempo'),
@@ -348,6 +390,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: L2_BIND,
+          before: L2_BIND_LAST,
         text: l(
           'The attacking triangle: queen to f3 or h5, rook up to f3 and across to h3, bishop already staring at h7. You do not need every piece — two or three arrivals can overload the thin h7 defence.',
           'El triángulo de ataque: dama a f3 u h5, torre sube a f3 y cruza a h3, alfil ya apuntando a h7. No necesitas todas las piezas: dos o tres llegadas bastan para sobrecargar la frágil defensa de h7.',
@@ -358,6 +401,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L2_ATTACK,
+          before: L2_ATTACK_LAST,
         text: l('Black’s knight has deserted f6. Find the classical sacrifice.', 'El caballo negro abandonó f6. Encuentra el sacrificio clásico.'),
         moves: uci(L2_ATTACK, 'Bxh7+ Kxh7 Qh5+ Kg8 Ng6'),
         why: l(
@@ -370,6 +414,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: L2_HFILE,
+          before: L2_HFILE_LAST,
         text: l(
           'When Black takes on g3, hxg3 is not damage — it is a weapon. Your rook already owns the h-file. Delay castling when useful: Rh5, Qh5 and a bishop on d3 can converge before Black’s king gets help.',
           'Cuando las negras toman en g3, hxg3 no es un daño: es un arma. Tu torre ya domina la columna h. Retrasa el enroque si sirve: Th5, Dh5 y un alfil en d3 pueden converger antes de que llegue ayuda al rey.',
@@ -380,6 +425,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L2_BF5_TRAP,
+          before: L2_BF5_TRAP_LAST,
         text: l('Black grabbed c4 and tried to keep it with b5. Punish the loose queenside.', 'Las negras tomaron c4 y trataron de conservarlo con b5. Castiga el flanco de dama suelto.'),
         moves: uci(L2_BF5_TRAP, 'e4 Bd7 a4'),
         why: l(
@@ -392,6 +438,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: L2_QB6_DEEP,
+          before: L2_QB6_DEEP_LAST,
         text: l(
           'The deep answer to …Qb6 is calm. Qb3 covers b2; if Black pushes c4, slide to c2 instead of trading. Black’s pawn chain is overextended, and the e4 break now hits the centre with power.',
           'La respuesta profunda a …Db6 es la calma. Db3 cubre b2; si las negras empujan c4, retira a c2 en vez de cambiar. Su cadena está extendida y ahora la ruptura e4 golpea el centro con fuerza.',
@@ -402,6 +449,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'quiz',
         fen: L2_BF5,
+          before: L2_BF5_LAST,
         text: l('Black develops the bishop early with …Bf5. Why switch to c4 and Qb3?', 'Las negras desarrollan pronto el alfil con …Af5. ¿Por qué cambiar a c4 y Db3?'),
         options: [
           l('Because the bishop must always be exchanged at once', 'Porque ese alfil debe cambiarse siempre de inmediato'),
@@ -419,6 +467,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: L2_G6,
+          before: L2_G6_LAST,
         text: l(
           'Against …g6, do not build a sleepy pyramid. Nc3, e4, Qd2, Bh6 and long castling turn it into a race. Then h4-h5 tries to rip the fianchetto open before Black’s queenside play lands.',
           'Contra …g6 no construyas una pirámide dormida. Cc3, e4, Dd2, Ah6 y enroque largo lo convierten en una carrera. Luego h4-h5 intenta romper el fianchetto antes de que llegue el contrajuego de dama.',
@@ -429,6 +478,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'walk',
         fen: START,
+          before: START_LAST,
         side: 'w',
         mode: 'recall',
         line: L2_BIND_WALK,
@@ -439,6 +489,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L2_BISHOP_SAVE,
+          before: L2_BISHOP_SAVE_LAST,
         text: l('Black is ready to hunt your bishop with …Nh5. Keep the bind without losing the London piece.', 'Las negras están listas para cazar tu alfil con …Ch5. Mantén la presión sin perder la pieza londinense.'),
         moves: uci(L2_BISHOP_SAVE, 'Bh4'),
         why: l(
@@ -451,6 +502,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L2_A_FILE,
+          before: L2_A_FILE_LAST,
         text: l('Black used …a6 to keep the extra queenside pawn. Cut at b5, open the file, and collect the rook.', 'Las negras usaron …a6 para conservar el peón extra. Corta en b5, abre la columna y recoge la torre.'),
         moves: uci(L2_A_FILE, 'axb5 axb5 Rxa8'),
         why: l(
@@ -477,6 +529,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: L3_BAIT,
+          before: L3_BAIT_LAST,
         text: l(
           'Nc3 looks careless because b2 is hanging. It is actually bait: after …Qxb2 the queen stands far from home, short of squares, while your knight can jump into the queenside with tempo.',
           'Cc3 parece descuidado porque b2 queda en prise. En realidad es un cebo: tras …Dxb2 la dama queda lejos de casa, con pocas casillas, mientras tu caballo puede saltar al flanco de dama ganando tiempo.',
@@ -487,6 +540,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L3_POISON,
+          before: L3_POISON_LAST,
         text: l('Black ate the poisoned b2 pawn. Start the queen hunt.', 'Las negras comieron el peón envenenado de b2. Comienza la caza de la dama.'),
         moves: uci(L3_POISON, 'Nd5 Bf5 Rb1 Qxa2 Nc7+ Kd8 Nxa8'),
         why: l(
@@ -499,6 +553,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'quiz',
         fen: L3_POISON,
+          before: L3_POISON_LAST,
         text: l('Why is …Qxb2 so dangerous for Black here?', '¿Por qué …Dxb2 es tan peligrosa para las negras aquí?'),
         options: [
           l('The queen wins a pawn but loses time, squares, and the c7 point', 'La dama gana un peón pero pierde tiempo, casillas y el punto c7'),
@@ -515,6 +570,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L3_FORK,
+          before: L3_FORK_LAST,
         text: l('Black ignored the knight’s jump to b5. Collect the queenside loot.', 'Las negras ignoraron el salto del caballo a b5. Recoge el botín del flanco de dama.'),
         moves: uci(L3_FORK, 'Nc7+ Kd7 Nxa8'),
         why: l(
@@ -527,6 +583,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L3_OVERLOAD,
+          before: L3_OVERLOAD_LAST,
         text: l('Black’s knight retreat blocks the queen’s view of d6. Exploit the overload.', 'La retirada del caballo negro bloquea la vista de la dama hacia d6. Aprovecha la sobrecarga.'),
         moves: uci(L3_OVERLOAD, 'Nxc6 bxc6 Bxd6'),
         why: l(
@@ -539,6 +596,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L3_HFILE,
+          before: L3_HFILE_LAST,
         text: l('The h-file is open and the f6 defender is gone. Sacrifice, then find the quiet sting.', 'La columna h está abierta y el defensor de f6 se fue. Sacrifica y halla el aguijón silencioso.'),
         moves: uci(L3_HFILE, 'Bxh7+ Kh8 Bb1 Qh4 Rxh4'),
         why: l(
@@ -551,6 +609,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'concept',
         fen: L3_OVERLOAD,
+          before: L3_OVERLOAD_LAST,
         text: l(
           'Remember the triggers, not just the moves: loose c7, a queen far from home, a blocked defender, and no knight on f6. When two triggers appear together, calculate first — then let the tactics collect the reward.',
           'Recuerda los detonantes, no solo las jugadas: c7 suelto, dama lejos de casa, defensor bloqueado y ningún caballo en f6. Cuando aparecen dos a la vez, calcula primero; luego la táctica recoge la recompensa.',
@@ -561,6 +620,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'walk',
         fen: START,
+          before: START_LAST,
         side: 'w',
         mode: 'recall',
         line: L3_OVERLOAD_WALK,
@@ -571,6 +631,7 @@ export const LONDON: Lesson[] = [
       {
         kind: 'puzzle',
         fen: L3_NH5_TRAP,
+          before: L3_NH5_TRAP_LAST,
         text: l('Black’s knight left f6 to hunt your bishop. Punish the missing defender.', 'El caballo negro dejó f6 para cazar tu alfil. Castiga al defensor ausente.'),
         moves: uci(L3_NH5_TRAP, 'Bxh7+ Kxh7 Qxh5+ Kg8 Nxf7'),
         why: l(

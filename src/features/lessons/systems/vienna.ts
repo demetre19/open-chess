@@ -1,29 +1,48 @@
 import type { Lesson } from '../lessonData'
 import type { SystemInfo } from './index'
-import { after, arrows, l, marks, uci } from './build'
+import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 
 // Sources studied: GothamChess "The Vienna" crash course and Levy Rozman's Vienna chapter in
 // "How to Win at Chess" (the gambit, copycat trap, and practical statistics). All teaching text is original.
 
 const OPENING = after('e4 e5 Nc3')
+const OPENING_LAST = lastMoveOf('e4 e5 Nc3')
 const GAMBIT = after('e4 e5 Nc3 Nf6 f4')
+const GAMBIT_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4')
 const ACCEPTED = after('e4 e5 Nc3 Nf6 f4 exf4')
+const ACCEPTED_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 exf4')
 const BROAD_CENTRE = after('e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6 d4')
+const BROAD_CENTRE_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6 d4')
 const MAINLINE = after('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4')
+const MAINLINE_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4')
 const COPYCAT = after('e4 e5 Nc3 Nc6 Bc4 Bc5')
+const COPYCAT_LAST = lastMoveOf('e4 e5 Nc3 Nc6 Bc4 Bc5')
 const MAIN_RECAP = after('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3')
+const MAIN_RECAP_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3')
 const MAIN_CENTER = after('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3 bxc3')
+const MAIN_CENTER_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3 bxc3')
 const C5_LINE = after('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3 bxc3 c5')
+const C5_LINE_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3 bxc3 c5')
 const WRONG_DECLINE = after('e4 e5 Nc3 Nf6 f4 Nc6')
+const WRONG_DECLINE_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 Nc6')
 const CORRECT_DECLINE = after('e4 e5 Nc3 Nf6 f4 d6 Nf3 Nc6 Bb5')
+const CORRECT_DECLINE_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 d6 Nf3 Nc6 Bb5')
 const COPY_QF6 = after('e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6')
+const COPY_QF6_LAST = lastMoveOf('e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6')
 const COPY_DEEP = after('e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6 Nd5 Qxf2+ Kd1 Kf8 Nh3 Qd4')
+const COPY_DEEP_LAST = lastMoveOf('e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6 Nd5 Qxf2+ Kd1 Kf8 Nh3 Qd4')
 const FRANKENSTEIN = after('e4 e5 Nc3 Nf6 Bc4 Nxe4')
+const FRANKENSTEIN_LAST = lastMoveOf('e4 e5 Nc3 Nf6 Bc4 Nxe4')
 const FRANKENSTEIN_NB5 = after('e4 e5 Nc3 Nf6 Bc4 Nxe4 Qh5 Nd6 Bb3 Nc6')
+const FRANKENSTEIN_NB5_LAST = lastMoveOf('e4 e5 Nc3 Nf6 Bc4 Nxe4 Qh5 Nd6 Bb3 Nc6')
 const INITIAL = after('')
+const INITIAL_LAST = lastMoveOf('')
 const ACCEPTED_CENTRE = after('e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6')
+const ACCEPTED_CENTRE_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6')
 const C5_QUESTION = after('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3 bxc3 c5 Qg3 g6')
+const C5_QUESTION_LAST = lastMoveOf('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3 bxc3 c5 Qg3 g6')
 const NET_START = after('e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6 Nd5 Qxf2+ Kd1 Kf8')
+const NET_START_LAST = lastMoveOf('e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6 Nd5 Qxf2+ Kd1 Kf8')
 
 const SETUP_MAIN = 'e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3 bxc3'
 const SETUP_MAIN_NOTES = {
@@ -147,6 +166,7 @@ const VIENNA_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: MAIN_CENTER,
+          before: MAIN_CENTER_LAST,
       text: l(
         'This is the Vienna receipt: e5 advanced, the knight traded on c3, and the b-pawn recaptured to support d4. Now build the road that gets here.',
         'Este es el recibo de la Vienesa: e5 avanzado, el caballo cambiado en c3 y el peón b recapturado para apoyar d4. Ahora construye el camino hasta aquí.',
@@ -154,11 +174,14 @@ const VIENNA_SETUP: Lesson = {
       marks: marks('key', 'c3 d4 e5'),
       arrows: arrows('plan', 'd2d4'),
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Play the main Vienna Gambit against …Nf6, guided one move at a time.', 'Juega el Gambito Vienés principal contra …Cf6, guiado jugada a jugada.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Now repeat the …Nf6 main line from memory.', 'Ahora repite de memoria la línea principal de …Cf6.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'guided', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Play the main Vienna Gambit against …Nf6, guided one move at a time.', 'Juega el Gambito Vienés principal contra …Cf6, guiado jugada a jugada.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Now repeat the …Nf6 main line from memory.', 'Ahora repite de memoria la línea principal de …Cf6.') },
     {
       kind: 'quiz',
       fen: after('e4 e5'),
+          before: lastMoveOf('e4 e5'),
       text: l('Why does the Vienna play Nc3 before Nf3?', '¿Por qué la Vienesa juega Cc3 antes que Cf3?'),
       options: [
         l('It guards e4 while keeping f4 and early queen ideas available', 'Defiende e4 manteniendo disponibles f4 y las ideas tempranas de dama'),
@@ -172,14 +195,20 @@ const VIENNA_SETUP: Lesson = {
       ),
       arrows: [...arrows('key', 'b1c3'), ...arrows('plan', 'f2f4')],
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_COPY, notes: SETUP_COPY_NOTES, theirNotes: SETUP_COPY_THEIR_NOTES, text: l('Black copies with …Nc6 and …Bc5. Follow the arrows into the queen-net setup.', 'Las negras copian con …Cc6 y …Ac5. Sigue las flechas hasta la red de dama.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_COPY, notes: SETUP_COPY_NOTES, theirNotes: SETUP_COPY_THEIR_NOTES, text: l('Repeat the copycat punishment from memory.', 'Repite de memoria el castigo a los imitadores.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_BC5, notes: SETUP_BC5_NOTES, theirNotes: SETUP_BC5_THEIR_NOTES, text: l('Black develops …Bc5 without copying the knight. Build the calm Vienna from memory.', 'Las negras desarrollan …Ac5 sin copiar el caballo. Construye la Vienesa tranquila de memoria.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_D6, notes: SETUP_D6_NOTES, theirNotes: SETUP_D6_THEIR_NOTES, text: l('Black plays the solid …d6 sideline. From memory, develop first and keep flexibility.', 'Las negras juegan la sólida línea …d6. De memoria, desarrolla primero y conserva flexibilidad.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_C6, notes: SETUP_C6_NOTES, theirNotes: SETUP_C6_THEIR_NOTES, text: l('Black tries the slow …c6 sideline. From memory, take the centre before the plan works.', 'Las negras prueban la lenta línea …c6. De memoria, toma el centro antes de que el plan funcione.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'guided', line: SETUP_COPY, notes: SETUP_COPY_NOTES, theirNotes: SETUP_COPY_THEIR_NOTES, text: l('Black copies with …Nc6 and …Bc5. Follow the arrows into the queen-net setup.', 'Las negras copian con …Cc6 y …Ac5. Sigue las flechas hasta la red de dama.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_COPY, notes: SETUP_COPY_NOTES, theirNotes: SETUP_COPY_THEIR_NOTES, text: l('Repeat the copycat punishment from memory.', 'Repite de memoria el castigo a los imitadores.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_BC5, notes: SETUP_BC5_NOTES, theirNotes: SETUP_BC5_THEIR_NOTES, text: l('Black develops …Bc5 without copying the knight. Build the calm Vienna from memory.', 'Las negras desarrollan …Ac5 sin copiar el caballo. Construye la Vienesa tranquila de memoria.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_D6, notes: SETUP_D6_NOTES, theirNotes: SETUP_D6_THEIR_NOTES, text: l('Black plays the solid …d6 sideline. From memory, develop first and keep flexibility.', 'Las negras juegan la sólida línea …d6. De memoria, desarrolla primero y conserva flexibilidad.') },
+    { kind: 'walk', fen: INITIAL,
+          before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_C6, notes: SETUP_C6_NOTES, theirNotes: SETUP_C6_THEIR_NOTES, text: l('Black tries the slow …c6 sideline. From memory, take the centre before the plan works.', 'Las negras prueban la lenta línea …c6. De memoria, toma el centro antes de que el plan funcione.') },
     {
       kind: 'concept',
       fen: MAIN_CENTER,
+          before: MAIN_CENTER_LAST,
       text: l(
         'Five replies, one skill: choose the Vienna branch by what Black reveals. …Nf6 invites f4, copying invites Qg4, and slow sidelines reward calm central development.',
         'Cinco respuestas, una habilidad: elige la rama vienesa según lo que revelen las negras. …Cf6 invita a f4, copiar invita a Dg4, y las líneas lentas premian el desarrollo central tranquilo.',
@@ -216,6 +245,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: OPENING,
+          before: OPENING_LAST,
         text: l(
           'Nc3 looks modest, but it is a move-order weapon. The knight guards e4 and eyes d5 while you keep Nf3 in reserve, so f4 or an early queen jump can arrive before Black expects it.',
           'Cc3 parece modesto, pero es un arma de orden de jugadas. El caballo defiende e4 y mira d5 mientras guardas Cf3 en reserva, así que f4 o un salto temprano de dama pueden llegar antes de lo esperado.',
@@ -226,6 +256,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: GAMBIT,
+          before: GAMBIT_LAST,
         text: l(
           'Against …Nf6, f4 is the Vienna Gambit. You attack the e5 pawn, fight for the centre, and open the f-file before your king’s knight has even moved.',
           'Contra …Cf6, f4 es el Gambito Vienés. Atacas el peón e5, luchas por el centro y abres la columna f antes incluso de mover el caballo del rey.',
@@ -236,6 +267,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'quiz',
         fen: GAMBIT,
+          before: GAMBIT_LAST,
         text: l('Why is grabbing the f4 pawn so dangerous for Black?', '¿Por qué es tan peligroso para las negras tomar el peón de f4?'),
         options: [
           l('e5 kicks the knight back, then White builds a broad centre with a lead in development', 'e5 expulsa al caballo, y luego las blancas construyen un centro amplio con ventaja de desarrollo'),
@@ -252,6 +284,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: ACCEPTED,
+          before: ACCEPTED_LAST,
         text: l('Black accepted the gambit. Show why the pawn was never really free.', 'Las negras aceptaron el gambito. Demuestra por qué el peón nunca fue realmente gratis.'),
         moves: uci(ACCEPTED, 'e5 Ng8 Nf3'),
         why: l(
@@ -264,6 +297,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: BROAD_CENTRE,
+          before: BROAD_CENTRE_LAST,
         text: l(
           'This is the gambit’s receipt: Black kept f4, but White owns d4 and e5, has two pieces out, and can often win the pawn back with Bxf4 or pressure down the centre.',
           'Este es el recibo del gambito: las negras conservaron f4, pero las blancas dominan d4 y e5, tienen dos piezas fuera y a menudo recuperan el peón con Axf4 o presión central.',
@@ -274,6 +308,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: MAINLINE,
+          before: MAINLINE_LAST,
         text: l(
           'The correct counter is …d5. After fxe5 Nxe4, Black has returned the pawn and placed a knight in your kitchen. The direct answer is Qf3: attack the intruder at once.',
           'El contragolpe correcto es …d5. Tras fxe5 Cxe4, las negras devolvieron el peón y colocaron un caballo en tu cocina. La respuesta directa es Df3: ataca al intruso de inmediato.',
@@ -284,6 +319,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'quiz',
         fen: MAINLINE,
+          before: MAINLINE_LAST,
         text: l('What makes Qf3 the practical answer to the knight on e4?', '¿Qué convierte a Df3 en la respuesta práctica al caballo de e4?'),
         options: [
           l('It attacks the knight immediately and keeps the initiative moving', 'Ataca el caballo de inmediato y mantiene la iniciativa en movimiento'),
@@ -300,6 +336,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: COPYCAT,
+          before: COPYCAT_LAST,
         text: l(
           'If Black copies with …Nc6 and …Bc5, the mirror cracks. Because your knight is not on f3, Qg4 can jump out early and attack g7 before Black has a comfortable defence.',
           'Si las negras copian con …Cc6 y …Ac5, el espejo se rompe. Como tu caballo no está en f3, Dg4 puede saltar pronto y atacar g7 antes de que las negras tengan una defensa cómoda.',
@@ -310,6 +347,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'walk',
         fen: INITIAL,
+          before: INITIAL_LAST,
         side: 'w',
         mode: 'recall',
         line: ACCEPTED_WALK,
@@ -320,6 +358,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: ACCEPTED_CENTRE,
+          before: ACCEPTED_CENTRE_LAST,
         text: l('Black kept the extra pawn but fell behind. Build the centre the gambit was meant to buy.', 'Las negras conservaron el peón extra pero se atrasaron. Construye el centro que el gambito debía comprar.'),
         moves: uci(ACCEPTED_CENTRE, 'd4'),
         why: l(
@@ -346,6 +385,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: MAIN_CENTER,
+          before: MAIN_CENTER_LAST,
         text: l(
           'After …Nxc3, taking with the b-pawn is often the practical choice. It looks ugly, but c3 supports d4; together with e5 it forms a chain that grabs space and restricts Black.',
           'Tras …Cxc3, tomar con el peón b suele ser la opción práctica. Parece feo, pero c3 apoya d4; junto con e5 forma una cadena que gana espacio y restringe a las negras.',
@@ -356,6 +396,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: C5_LINE,
+          before: C5_LINE_LAST,
         text: l(
           'Black’s …c5 attacks your chain before you complete it. Do not rush d4 and hang the centre; Qg3 hits g7 and makes Black’s undeveloped kingside the new problem.',
           'El …c5 negro ataca tu cadena antes de que la completes. No corras con d4 y cuelgues el centro; Dg3 golpea g7 y convierte el flanco de rey no desarrollado en el nuevo problema.',
@@ -366,6 +407,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: C5_LINE,
+          before: C5_LINE_LAST,
         text: l('Your centre is challenged by …c5. Choose the move that changes the target.', 'Tu centro está desafiado por …c5. Elige la jugada que cambia el objetivo.'),
         moves: uci(C5_LINE, 'Qg3'),
         why: l(
@@ -378,6 +420,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: WRONG_DECLINE,
+          before: WRONG_DECLINE_LAST,
         text: l(
           '…Nc6 looks like a calm decline, but it does not fight the gambit. The e5 pawn is still loose, and taking it now comes with tempo because Black’s knight must move again.',
           '…Cc6 parece una declinación tranquila, pero no combate el gambito. El peón e5 sigue suelto, y tomarlo ahora viene con tiempo porque el caballo negro debe moverse otra vez.',
@@ -388,6 +431,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: WRONG_DECLINE,
+          before: WRONG_DECLINE_LAST,
         text: l('Punish the passive decline. Capture with tempo, then build the centre.', 'Castiga la declinación pasiva. Captura con tiempo y luego construye el centro.'),
         moves: uci(WRONG_DECLINE, 'fxe5 Nxe5 d4'),
         why: l(
@@ -400,6 +444,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'quiz',
         fen: MAIN_RECAP,
+          before: MAIN_RECAP_LAST,
         text: l('Black’s knight just took your knight on c3. Why is recapturing with the b-pawn usually the plan?', 'El caballo negro acaba de tomar tu caballo en c3. ¿Por qué recapturar con el peón b suele ser el plan?'),
         options: [
           l('It rebuilds a broad centre and prepares d4', 'Reconstruye un centro amplio y prepara d4'),
@@ -416,6 +461,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: CORRECT_DECLINE,
+          before: CORRECT_DECLINE_LAST,
         text: l(
           '…d6 is the sound decline. Now develop naturally: Bb5 or Bc4, d3, castle, and only then use the f-file. The Vienna gives pressure, not a forced knockout every game.',
           '…d6 es la declinación correcta. Ahora desarrolla naturalmente: Ab5 o Ac4, d3, enroque, y solo después usa la columna f. La Vienesa da presión, no un nocaut forzado en cada partida.',
@@ -426,6 +472,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'walk',
         fen: INITIAL,
+          before: INITIAL_LAST,
         side: 'w',
         mode: 'recall',
         line: C5_WALK,
@@ -436,6 +483,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: C5_QUESTION,
+          before: C5_QUESTION_LAST,
         text: l('Black answered Qg3 with …g6. Use the pin that develops while your centre is still tense.', 'Las negras respondieron a Dg3 con …g6. Usa la clavada que desarrolla mientras tu centro sigue tenso.'),
         moves: uci(C5_QUESTION, 'Bb5+'),
         why: l(
@@ -462,6 +510,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: COPYCAT,
+          before: COPYCAT_LAST,
         text: l('Black copied your setup. Use the move that is possible only because Nf3 was delayed.', 'Las negras copiaron tu estructura. Usa la jugada posible solo porque Cf3 fue retrasado.'),
         moves: uci(COPYCAT, 'Qg4'),
         why: l(
@@ -474,6 +523,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'concept',
         fen: COPY_QF6,
+          before: COPY_QF6_LAST,
         text: l(
           '…Qf6 defends g7 and attacks f2, so Black feels clever. The key point is that one knight jump hits both the queen and the c7 square behind it.',
           '…Df6 defiende g7 y ataca f2, así que las negras se sienten listas. La clave es que un solo salto de caballo golpea tanto a la dama como a la casilla c7 detrás de ella.',
@@ -484,6 +534,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: COPY_QF6,
+          before: COPY_QF6_LAST,
         text: l('Black thinks f2 is the whole story. Start the queen hunt with one knight jump.', 'Las negras creen que f2 lo es todo. Empieza la caza de dama con un salto de caballo.'),
         moves: uci(COPY_QF6, 'Nd5'),
         why: l(
@@ -495,6 +546,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: COPY_DEEP,
+          before: COPY_DEEP_LAST,
         text: l('The black queen is deep in your camp but almost out of squares. Close the net.', 'La dama negra está profundamente en tu campo pero casi sin casillas. Cierra la red.'),
         moves: uci(COPY_DEEP, 'd3'),
         why: l(
@@ -507,6 +559,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'quiz',
         fen: FRANKENSTEIN,
+          before: FRANKENSTEIN_LAST,
         text: l('Black grabbed e4 in the Frankenstein-Dracula line. Which move keeps the initiative?', 'Las negras tomaron e4 en la línea Frankenstein-Drácula. ¿Qué jugada mantiene la iniciativa?'),
         options: [
           l('Qh5 — attack before the knight settles', 'Dh5 — atacar antes de que el caballo se asiente'),
@@ -523,6 +576,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: FRANKENSTEIN_NB5,
+          before: FRANKENSTEIN_NB5_LAST,
         text: l('The knight has retreated to d6, but Black’s queenside is still asleep. Find the pressure move.', 'El caballo retrocedió a d6, pero el flanco de dama negro sigue dormido. Encuentra la jugada de presión.'),
         moves: uci(FRANKENSTEIN_NB5, 'Nb5'),
         why: l(
@@ -535,6 +589,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'walk',
         fen: INITIAL,
+          before: INITIAL_LAST,
         side: 'w',
         mode: 'recall',
         line: COPY_WALK,
@@ -545,6 +600,7 @@ export const VIENNA: Lesson[] = [
       {
         kind: 'puzzle',
         fen: NET_START,
+          before: NET_START_LAST,
         text: l('The black queen is deep inside your camp. Start the final tightening of the net.', 'La dama negra está profundamente en tu campo. Empieza el cierre final de la red.'),
         moves: uci(NET_START, 'Nh3 Qd4 d3'),
         why: l(

@@ -1,27 +1,43 @@
 import type { Lesson } from '../lessonData'
 import type { SystemInfo } from './index'
-import { after, arrows, l, marks, uci } from './build'
+import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 
 // Sources studied: GothamChess "Learn the Sicilian Defense", Rozman "How to Win at Chess"
 // (Najdorf, Alapin and attacking structures), Silman "Reassess Your Chess" (backward pawns
 // and support points), and "Openings for Beginners". All teaching text is original.
 
 const START = after('e4 c5')
+const START_LAST = lastMoveOf('e4 c5')
 const OPEN_OFFER = after('e4 c5 Nf3 d6 d4')
+const OPEN_OFFER_LAST = lastMoveOf('e4 c5 Nf3 d6 d4')
 const OPEN_TRADE = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4')
+const OPEN_TRADE_LAST = lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4')
 const OPEN_DEVELOPED = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3')
+const OPEN_DEVELOPED_LAST = lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3')
 const ALAPIN = after('e4 c5 c3')
+const ALAPIN_LAST = lastMoveOf('e4 c5 c3')
 const NAJDORF = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be3 e5 Nb3 Be6 f3 Be7 Qd2 O-O')
+const NAJDORF_LAST = lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be3 e5 Nb3 Be6 f3 Be7 Qd2 O-O')
 const NAJDORF_E5 = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7')
+const NAJDORF_E5_LAST = lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7')
 const DRAGON = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 f3 Nc6 Qd2 O-O Bc4 Bd7 O-O-O')
+const DRAGON_LAST = lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 f3 Nc6 Qd2 O-O Bc4 Bd7 O-O-O')
 const D5_BREAK = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7 O-O O-O Kh1 Be6 f4 exf4 Bxf4 Nc6 Qd2')
+const D5_BREAK_LAST = lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7 O-O O-O Kh1 Be6 f4 exf4 Bxf4 Nc6 Qd2')
 const QB6 = after('e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 d6 Bc4')
+const QB6_LAST = lastMoveOf('e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 d6 Bc4')
 const CLOSED = after('e4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6')
+const CLOSED_LAST = lastMoveOf('e4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6')
 const ALAPIN_TRAP = after('e4 c5 c3 d5 exd5 Qxd5 d4 cxd4 cxd4 Nc6 Nf3 Bg4 Nc3')
+const ALAPIN_TRAP_LAST = lastMoveOf('e4 c5 c3 d5 exd5 Qxd5 d4 cxd4 cxd4 Nc6 Nf3 Bg4 Nc3')
 const ROSSOLIMO = after('e4 c5 Nf3 Nc6 Bb5 g6 O-O Bg7 Re1 e5 Bxc6 dxc6 Nxe5')
+const ROSSOLIMO_LAST = lastMoveOf('e4 c5 Nf3 Nc6 Bb5 g6 O-O Bg7 Re1 e5 Bxc6 dxc6 Nxe5')
 const WING = after('e4 c5 b4 cxb4 a3')
+const WING_LAST = lastMoveOf('e4 c5 b4 cxb4 a3')
 const DRAGON_SAC = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 f3 Nc6 Qd2 O-O Bc4 Bd7 O-O-O Qa5 Bb3 Rfc8 h4 Ne5 h5 Nc4 Bxc4 Rxc4 Kb1')
+const DRAGON_SAC_LAST = lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 f3 Nc6 Qd2 O-O Bc4 Bd7 O-O-O Qa5 Bb3 Rfc8 h4 Ne5 h5 Nc4 Bxc4 Rxc4 Kb1')
 const QUEEN_TRAP = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bc4 e6 O-O Be7 Bg5 b5 Bb3 O-O a3 h6 Bh4 Bb7 Re1 Qb6 Nf3 Nbd7 e5 dxe5 Bxf6')
+const QUEEN_TRAP_LAST = lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bc4 e6 O-O Be7 Bg5 b5 Bb3 O-O a3 h6 Bh4 Bb7 Re1 Qb6 Nf3 Nbd7 e5 dxe5 Bxf6')
 
 export const SICILIAN_INFO: SystemInfo = {
   id: 'sicilian',
@@ -35,6 +51,7 @@ export const SICILIAN_INFO: SystemInfo = {
 }
 
 const GAME_START = after('')
+const GAME_START_LAST = lastMoveOf('')
 
 const OPEN_LINE = 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7 O-O O-O'
 const ALAPIN_LINE = 'e4 c5 c3 d5 exd5 Qxd5 d4 cxd4 cxd4 Nc6 Nf3 Bg4 Be2 e6 O-O Nf6'
@@ -46,6 +63,7 @@ const LEVEL1_WALK = 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3'
 const LEVEL2_WALK = 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7 O-O O-O Kh1 Be6 f4 exf4 Bxf4 Nc6 Qd2'
 const LEVEL3_WALK = 'e4 c5 c3 d5 exd5 Qxd5 d4 cxd4 cxd4 Nc6 Nf3 Bg4 Nc3'
 const E5_CHOICE = after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2')
+const E5_CHOICE_LAST = lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2')
 
 const C5_NOTE = l(
   'Attack d4 sideways instead of copying e4. Counterplay begins immediately.',
@@ -230,17 +248,21 @@ const SICILIAN_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: after(OPEN_LINE),
+          before: lastMoveOf(OPEN_LINE),
       text: l(
         'This is your Open Sicilian home: compact centre, knight on f6, bishop on e7, king safe, and the half-open c-file waiting. Build it yourself first.',
         'Esta es tu casa en la Siciliana abierta: centro compacto, caballo en f6, alfil en e7, rey seguro y la columna c semiabierta esperando. Primero constrúyela tú.',
       ),
       marks: marks('key', 'd6 e5 c5'),
     },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: OPEN_LINE, notes: OPEN_NOTES, theirNotes: OPEN_THEIR_NOTES, text: l('Play the Open Sicilian setup — follow the arrows and read why Black’s moves work.', 'Juega la estructura de la Siciliana abierta: sigue las flechas y lee por qué funcionan las jugadas negras.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: OPEN_LINE, notes: OPEN_NOTES, theirNotes: OPEN_THEIR_NOTES, text: l('Now the same Open Sicilian from memory.', 'Ahora la misma Siciliana abierta de memoria.') },
+    { kind: 'walk', fen: GAME_START,
+          before: GAME_START_LAST, side: 'b', mode: 'guided', line: OPEN_LINE, notes: OPEN_NOTES, theirNotes: OPEN_THEIR_NOTES, text: l('Play the Open Sicilian setup — follow the arrows and read why Black’s moves work.', 'Juega la estructura de la Siciliana abierta: sigue las flechas y lee por qué funcionan las jugadas negras.') },
+    { kind: 'walk', fen: GAME_START,
+          before: GAME_START_LAST, side: 'b', mode: 'recall', line: OPEN_LINE, notes: OPEN_NOTES, theirNotes: OPEN_THEIR_NOTES, text: l('Now the same Open Sicilian from memory.', 'Ahora la misma Siciliana abierta de memoria.') },
     {
       kind: 'quiz',
       fen: after('e4 c5 Nf3'),
+          before: lastMoveOf('e4 c5 Nf3'),
       text: l('Why does this repertoire choose 2…d6 before …a6 or …g6?', '¿Por qué este repertorio elige 2…d6 antes que …a6 o …g6?'),
       options: [
         l('It keeps the centre compact, guards e5, and leaves every flavour available for one more move', 'Mantiene el centro compacto, protege e5 y deja todos los sabores disponibles una jugada más'),
@@ -254,15 +276,22 @@ const SICILIAN_SETUP: Lesson = {
       ),
       arrows: arrows('key', 'd7d6'),
     },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'guided', line: ALAPIN_LINE, notes: ALAPIN_NOTES, theirNotes: ALAPIN_THEIR_NOTES, text: l('White chooses the Alapin. Follow the arrows: hit the centre before c3–d4 appears.', 'Las blancas eligen la Alapin. Sigue las flechas: golpea el centro antes de que aparezca c3–d4.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: ALAPIN_LINE, notes: ALAPIN_NOTES, theirNotes: ALAPIN_THEIR_NOTES, text: l('The Alapin answer from memory.', 'La respuesta a la Alapin de memoria.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: CLOSED_LINE, notes: CLOSED_NOTES, theirNotes: CLOSED_THEIR_NOTES, text: l('White closes the Sicilian with 2.Nc3. From memory: develop, fianchetto, stay compact.', 'Las blancas cierran la Siciliana con 2.Cc3. De memoria: desarrolla, fianchetta y mantén la compactitud.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: GRAND_PRIX_LINE, notes: GRAND_PRIX_NOTES, theirNotes: GRAND_PRIX_THEIR_NOTES, text: l('White plays the Grand Prix with f4. From memory: build the dark-square wall.', 'Las blancas juegan el Gran Prix con f4. De memoria: construye el muro de casillas negras.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: MORRA_LINE, notes: MORRA_NOTES, theirNotes: MORRA_THEIR_NOTES, text: l('White gambits a pawn with the Smith-Morra. From memory: accept carefully, then build the wall.', 'Las blancas gambetan un peón con la Smith-Morra. De memoria: acepta con cuidado y construye la muralla.') },
-    { kind: 'walk', fen: GAME_START, side: 'b', mode: 'recall', line: MOSCOW_LINE, notes: MOSCOW_NOTES, theirNotes: MOSCOW_THEIR_NOTES, text: l('White checks with the Moscow. From memory: trade the bishop, develop, stay solid.', 'Las blancas dan jaque con la Moscú. De memoria: cambia el alfil, desarrolla y mantén la solidez.') },
+    { kind: 'walk', fen: GAME_START,
+          before: GAME_START_LAST, side: 'b', mode: 'guided', line: ALAPIN_LINE, notes: ALAPIN_NOTES, theirNotes: ALAPIN_THEIR_NOTES, text: l('White chooses the Alapin. Follow the arrows: hit the centre before c3–d4 appears.', 'Las blancas eligen la Alapin. Sigue las flechas: golpea el centro antes de que aparezca c3–d4.') },
+    { kind: 'walk', fen: GAME_START,
+          before: GAME_START_LAST, side: 'b', mode: 'recall', line: ALAPIN_LINE, notes: ALAPIN_NOTES, theirNotes: ALAPIN_THEIR_NOTES, text: l('The Alapin answer from memory.', 'La respuesta a la Alapin de memoria.') },
+    { kind: 'walk', fen: GAME_START,
+          before: GAME_START_LAST, side: 'b', mode: 'recall', line: CLOSED_LINE, notes: CLOSED_NOTES, theirNotes: CLOSED_THEIR_NOTES, text: l('White closes the Sicilian with 2.Nc3. From memory: develop, fianchetto, stay compact.', 'Las blancas cierran la Siciliana con 2.Cc3. De memoria: desarrolla, fianchetta y mantén la compactitud.') },
+    { kind: 'walk', fen: GAME_START,
+          before: GAME_START_LAST, side: 'b', mode: 'recall', line: GRAND_PRIX_LINE, notes: GRAND_PRIX_NOTES, theirNotes: GRAND_PRIX_THEIR_NOTES, text: l('White plays the Grand Prix with f4. From memory: build the dark-square wall.', 'Las blancas juegan el Gran Prix con f4. De memoria: construye el muro de casillas negras.') },
+    { kind: 'walk', fen: GAME_START,
+          before: GAME_START_LAST, side: 'b', mode: 'recall', line: MORRA_LINE, notes: MORRA_NOTES, theirNotes: MORRA_THEIR_NOTES, text: l('White gambits a pawn with the Smith-Morra. From memory: accept carefully, then build the wall.', 'Las blancas gambetan un peón con la Smith-Morra. De memoria: acepta con cuidado y construye la muralla.') },
+    { kind: 'walk', fen: GAME_START,
+          before: GAME_START_LAST, side: 'b', mode: 'recall', line: MOSCOW_LINE, notes: MOSCOW_NOTES, theirNotes: MOSCOW_THEIR_NOTES, text: l('White checks with the Moscow. From memory: trade the bishop, develop, stay solid.', 'Las blancas dan jaque con la Moscú. De memoria: cambia el alfil, desarrolla y mantén la solidez.') },
     {
       kind: 'concept',
       fen: after(OPEN_LINE),
+          before: lastMoveOf(OPEN_LINE),
       text: l(
         'You have answered six White tries. The core never changes: compact centre, fast development, pressure on d4, and no greedy pawn hunting before your king is safe.',
         'Respondiste a seis intentos blancos. El núcleo no cambia: centro compacto, desarrollo rápido, presión sobre d4 y nada de cazar peones con avaricia antes de poner seguro al rey.',
@@ -289,6 +318,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: START,
+          before: START_LAST,
         text: l(
           '…c5 does not copy White. It attacks d4 from the side and announces an unbalanced game: you are not defending passively, you are selling symmetry for counterplay.',
           '…c5 no copia a las blancas. Ataca d4 desde el flanco y anuncia una partida desequilibrada: no defiendes pasivamente, vendes la simetría a cambio de contrajuego.',
@@ -299,6 +329,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'quiz',
         fen: START,
+          before: START_LAST,
         text: l('Why is a flank pawn such a strong fighting weapon here?', '¿Por qué un peón de flanco es un arma tan fuerte aquí?'),
         options: [
           l('It is already close to White’s king', 'Ya está cerca del rey blanco'),
@@ -315,6 +346,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: OPEN_OFFER,
+          before: OPEN_OFFER_LAST,
         text: l('White offers the central trade that defines the Open Sicilian. Take it.', 'Las blancas ofrecen el cambio central que define la Siciliana abierta. Acéptalo.'),
         moves: uci(OPEN_OFFER, 'cxd4'),
         why: l(
@@ -327,6 +359,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: OPEN_TRADE,
+          before: OPEN_TRADE_LAST,
         text: l(
           'Look at the centre after the trade. Black still has the d- and e-pawns; White only has the e-pawn. The cost is time: White develops faster and the knight on d4 is active.',
           'Mira el centro tras el cambio. Las negras aún tienen los peones d y e; las blancas solo el peón e. El coste es tiempo: las blancas desarrollan más rápido y el caballo de d4 está activo.',
@@ -337,6 +370,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: OPEN_DEVELOPED,
+          before: OPEN_DEVELOPED_LAST,
         text: l(
           'White’s reward is piece activity. The knight sits in the middle and Black is behind in development. Your answer is not panic: …Nf6 attacks e4 and makes White spend time defending it.',
           'La recompensa blanca es la actividad. El caballo está en el centro y las negras van retrasadas en desarrollo. Tu respuesta no es pánico: …Cf6 ataca e4 y obliga a las blancas a defenderlo.',
@@ -347,6 +381,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'quiz',
         fen: OPEN_TRADE,
+          before: OPEN_TRADE_LAST,
         text: l('What makes the half-open c-file valuable?', '¿Qué hace valiosa a la columna c semiabierta?'),
         options: [
           l('It gives your queen and rooks a road toward White’s queenside and the c3-square', 'Da a tu dama y torres un camino hacia el flanco de dama blanco y la casilla c3'),
@@ -363,6 +398,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: ALAPIN,
+          before: ALAPIN_LAST,
         text: l(
           '2.c3 is the Alapin: White wants d4 with a pawn recapture, avoiding your open Sicilian. But c3 does not develop a piece and blocks the knight’s best square.',
           '2.c3 es la Alapin: las blancas quieren d4 con recaptura de peón, evitando tu Siciliana abierta. Pero c3 no desarrolla una pieza y bloquea la mejor casilla del caballo.',
@@ -373,6 +409,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'quiz',
         fen: ALAPIN,
+          before: ALAPIN_LAST,
         text: l('Why answer the Alapin with a quick …d5?', '¿Por qué responder a la Alapin con un rápido …d5?'),
         options: [
           l('White spent a tempo on c3, so Black can fight for the centre before the ideal pawn pair appears', 'Las blancas gastaron un tiempo en c3, así que las negras pueden luchar por el centro antes de que aparezca la pareja ideal de peones'),
@@ -389,6 +426,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: OPEN_DEVELOPED,
+          before: OPEN_DEVELOPED_LAST,
         text: l(
           'Now choose a flavour. …a6 is the flexible Najdorf, …g6 is the Dragon with a long-diagonal bishop, and …Nc6 is the Classical path. The first moves are shared; the plans are not.',
           'Ahora elige un sabor. …a6 es la flexible Najdorf, …g6 es la Dragón con un alfil de gran diagonal y …Cc6 es el camino clásico. Las primeras jugadas se comparten; los planes no.',
@@ -398,6 +436,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'walk',
         fen: GAME_START,
+          before: GAME_START_LAST,
         side: 'b',
         mode: 'recall',
         line: LEVEL1_WALK,
@@ -419,6 +458,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: OPEN_TRADE,
+          before: OPEN_TRADE_LAST,
         text: l('Develop with tempo. Attack the pawn White must now defend.', 'Desarrolla con tempo. Ataca el peón que las blancas ahora deben defender.'),
         moves: uci(OPEN_TRADE, 'Nf6'),
         why: l(
@@ -445,6 +485,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: NAJDORF,
+          before: NAJDORF_LAST,
         text: l(
           'The Najdorf’s little …a6 looks slow. It controls b5, prepares …b5, and keeps knights and bishops away from the backward d6-pawn. Small pawn, huge job.',
           'El pequeño …a6 de la Najdorf parece lento. Controla b5, prepara …b5 y mantiene caballos y alfiles lejos del peón atrasado d6. Peón pequeño, trabajo enorme.',
@@ -455,6 +496,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'quiz',
         fen: NAJDORF,
+          before: NAJDORF_LAST,
         text: l('What is the real point of …a6?', '¿Cuál es el verdadero objetivo de …a6?'),
         options: [
           l('It controls b5 and prepares queenside expansion', 'Controla b5 y prepara la expansión en el flanco de dama'),
@@ -471,6 +513,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: NAJDORF_E5,
+          before: NAJDORF_E5_LAST,
         text: l(
           '…e5 kicks the strong knight, but it leaves the d5-square behind. Sicilian players accept that hole when active pieces and a later …d5 break can erase the damage.',
           '…e5 expulsa al caballo fuerte, pero deja atrás la casilla d5. Los sicilianos aceptan ese hueco cuando las piezas activas y una posterior ruptura …d5 pueden borrar el daño.',
@@ -481,6 +524,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: DRAGON,
+          before: DRAGON_LAST,
         text: l(
           'White has castled long in the Dragon. This is a race, not a siege: your queen and rooks swarm the c-file while White throws pawns at your king. Counterplay is survival.',
           'Las blancas enrocaron largo en la Dragón. Es una carrera, no un asedio: tu dama y torres invaden la columna c mientras las blancas lanzan peones contra tu rey. El contrajuego es supervivencia.',
@@ -491,6 +535,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'quiz',
         fen: DRAGON,
+          before: DRAGON_LAST,
         text: l('Why is passive defence usually losing in opposite-side castling?', '¿Por qué la defensa pasiva suele perder con enroques opuestos?'),
         options: [
           l('The attacks are pawn races; the side that only defends arrives too late', 'Los ataques son carreras de peones; quien solo defiende llega demasiado tarde'),
@@ -507,6 +552,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: D5_BREAK,
+          before: D5_BREAK_LAST,
         text: l('Your pieces are developed and the backward pawn is ready to vanish. Find the jailbreak.', 'Tus piezas están desarrolladas y el peón atrasado está listo para desaparecer. Encuentra la fuga.'),
         moves: uci(D5_BREAK, 'd5'),
         why: l(
@@ -519,6 +565,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: QB6,
+          before: QB6_LAST,
         text: l('White’s knight and b-pawn are both loose. Use the queen to attack both.', 'El caballo y el peón b blancos están flojos. Usa la dama para atacar ambos.'),
         moves: uci(QB6, 'Qb6'),
         why: l(
@@ -531,6 +578,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: CLOSED,
+          before: CLOSED_LAST,
         text: l(
           'If White refuses d4 with the Closed Sicilian, do not play by rote. There is no open c-file yet. Expand with …a6 and …b5, or prepare a central …d5 strike.',
           'Si las blancas rechazan d4 con la Siciliana cerrada, no juegues por inercia. Aún no hay columna c abierta. Expándete con …a6 y …b5, o prepara el golpe central …d5.',
@@ -541,6 +589,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'walk',
         fen: GAME_START,
+          before: GAME_START_LAST,
         side: 'b',
         mode: 'recall',
         line: LEVEL2_WALK,
@@ -551,6 +600,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: E5_CHOICE,
+          before: E5_CHOICE_LAST,
         text: l('The knight dominates the centre. Kick it before it settles forever.', 'El caballo domina el centro. Expúlsalo antes de que se instale para siempre.'),
         moves: uci(E5_CHOICE, 'e5'),
         why: l(
@@ -577,6 +627,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'concept',
         fen: DRAGON_SAC,
+          before: DRAGON_SAC_LAST,
         text: l(
           'Most Sicilian traps punish greed. White grabs a pawn, queen or piece before finishing development, and your open lines suddenly matter. Look for loose knights and the king behind c3.',
           'La mayoría de las trampas sicilianas castigan la avaricia. Las blancas toman un peón, dama o pieza antes de terminar el desarrollo, y tus líneas abiertas cobran importancia. Busca caballos flojos y al rey detrás de c3.',
@@ -587,6 +638,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: ALAPIN_TRAP,
+          before: ALAPIN_TRAP_LAST,
         text: l('White attacks your queen but forgets the pin. Take the loose knight first.', 'Las blancas atacan tu dama pero olvidan la clavada. Toma primero el caballo flojo.'),
         moves: uci(ALAPIN_TRAP, 'Bxf3 Nxd5 Bxd1'),
         why: l(
@@ -598,6 +650,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: ROSSOLIMO,
+          before: ROSSOLIMO_LAST,
         text: l('White just grabbed the e5-pawn with the knight. Show why greed loses.', 'Las blancas acaban de tomar el peón e5 con el caballo. Muestra por qué la avaricia pierde.'),
         moves: uci(ROSSOLIMO, 'Bxe5'),
         why: l(
@@ -610,6 +663,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: WING,
+          before: WING_LAST,
         text: l('The wing gambit pulls your pawn sideways. Answer flank play with the centre.', 'El gambito de ala desvía tu peón hacia el flanco. Responde al juego lateral con el centro.'),
         moves: uci(WING, 'd5'),
         why: l(
@@ -622,6 +676,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: DRAGON_SAC,
+          before: DRAGON_SAC_LAST,
         text: l('White’s king hides behind the c3-knight. Rip the wall open with the Dragon exchange sacrifice.', 'El rey blanco se esconde detrás del caballo de c3. Rompe el muro con el sacrificio de calidad de la Dragón.'),
         moves: uci(DRAGON_SAC, 'Rxc3'),
         why: l(
@@ -634,6 +689,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: QUEEN_TRAP,
+          before: QUEEN_TRAP_LAST,
         text: l('White can take your knight on d7. First take the bishop, then chase the greedy queen.', 'Las blancas pueden tomar tu caballo de d7. Toma primero el alfil y luego persigue a la dama avara.'),
         moves: uci(QUEEN_TRAP, 'Bxf6 Qxd7 Rfd8'),
         why: l(
@@ -646,6 +702,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'quiz',
         fen: QUEEN_TRAP,
+          before: QUEEN_TRAP_LAST,
         text: l('What do these Sicilian traps have in common?', '¿Qué tienen en común estas trampas sicilianas?'),
         options: [
           l('White grabs material or space before development, and Black answers through open lines', 'Las blancas toman material o espacio antes del desarrollo, y las negras responden por líneas abiertas'),
@@ -661,6 +718,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'walk',
         fen: GAME_START,
+          before: GAME_START_LAST,
         side: 'b',
         mode: 'recall',
         line: LEVEL3_WALK,
@@ -671,6 +729,7 @@ export const SICILIAN: Lesson[] = [
       {
         kind: 'puzzle',
         fen: after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bc4 e6 O-O Be7 Bg5'),
+          before: lastMoveOf('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bc4 e6 O-O Be7 Bg5'),
         text: l('White’s bishop on c4 is exposed. Expand with tempo before castling.', 'El alfil blanco de c4 está expuesto. Expándete con tempo antes de enrocar.'),
         moves: uci(after('e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bc4 e6 O-O Be7 Bg5'), 'b5'),
         why: l(

@@ -612,7 +612,8 @@
       "oppMistake": "Hata — nasıl cezalandırırsın?",
       "oppConcession": "Zayıf — nasıl faydalanırsın?",
       "whatFollows": "Devamı",
-      "logicTrain": "Şimdiye kadarki mantık"
+      "logicTrain": "Şimdiye kadarki mantık",
+      "restartWalk": "Varyantı baştan"
     },
     "packs": {
       "title": "Başlangıç ​​repertuarları",
@@ -919,7 +920,11 @@
       "waiting_other": "Düzeltilecek {{count}} hata",
       "start": "Şimdi düzelt"
     },
-    "quizTryAgain": "Yanlış — yeniden seç"
+    "quizTryAgain": "Yanlış — yeniden seç",
+    "frozen": {
+      "title": "O değil — bıraktığı konuma bak",
+      "undo": "Geri al"
+    }
   },
   "analysis": {
     "title": "Analiz tahtası",
@@ -1648,7 +1653,11 @@
     "due_one": "{{count}} tekrar bekliyor",
     "due_other": "{{count}} tekrar bekliyor",
     "start": "Başla",
-    "best": "En iyi %{{score}}"
+    "best": "En iyi %{{score}}",
+    "method": "Yöntem",
+    "showMe": "Hamleyi göster",
+    "rightMove": "Doğru hamle: {{san}}",
+    "logic": "Mantık"
   },
   "glossary": {
     "title": "Sözlük",

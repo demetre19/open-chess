@@ -612,7 +612,8 @@
       "oppMistake": "Une erreur — comment la punissez-vous ?",
       "oppConcession": "Inférieur — comment en profitez-vous ?",
       "whatFollows": "La suite",
-      "logicTrain": "La logique jusqu’ici"
+      "logicTrain": "La logique jusqu’ici",
+      "restartWalk": "Reprendre la ligne"
     },
     "packs": {
       "title": "Répertoires de départ",
@@ -919,7 +920,11 @@
       "waiting_other": "{{count}} erreurs à corriger",
       "start": "Les corriger maintenant"
     },
-    "quizTryAgain": "Faux — choisis encore"
+    "quizTryAgain": "Faux — choisis encore",
+    "frozen": {
+      "title": "Pas celle-là — regarde la position qu’elle laisse",
+      "undo": "Reprends-la"
+    }
   },
   "analysis": {
     "title": "Échiquier d’analyse",
@@ -1648,7 +1653,11 @@
     "due_one": "{{count}} révision à faire",
     "due_other": "{{count}} révisions à faire",
     "start": "Commencer",
-    "best": "Meilleur {{score}} %"
+    "best": "Meilleur {{score}} %",
+    "method": "La méthode",
+    "showMe": "Montre-moi le coup",
+    "rightMove": "Le bon coup : {{san}}",
+    "logic": "La logique"
   },
   "glossary": {
     "title": "Glossaire",

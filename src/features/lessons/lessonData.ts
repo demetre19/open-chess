@@ -24,6 +24,8 @@ export type LessonStep =
       kind: 'puzzle'
       fen: string
       text: L10n
+      /** the move that led here, kept lit on the board until the solver plays */
+      before?: [string, string] | null
       /** UCI: solver move, scripted reply, solver move… (any mate counts on the last move) */
       moves: string[]
       /** other last moves that are just as good (endgames often have several), accepted too */
@@ -50,6 +52,8 @@ export type LessonStep =
       kind: 'concept'
       fen: string
       text: L10n
+      /** the move that led here, kept lit on the board */
+      before?: [string, string] | null
       arrows?: Arrow[]
       marks?: Mark[]
     }
@@ -57,6 +61,8 @@ export type LessonStep =
       /** a question about the WHY, answered by tapping one option; the reason is shown either way */
       kind: 'quiz'
       fen: string
+      /** the move that led here, kept lit on the board */
+      before?: [string, string] | null
       text: L10n
       options: L10n[]
       /** index into options */

@@ -612,7 +612,8 @@
       "oppMistake": "A mistake — how do you punish it?",
       "oppConcession": "Second-rate — how do you take advantage?",
       "whatFollows": "What follows",
-      "logicTrain": "The logic so far"
+      "logicTrain": "The logic so far",
+      "restartWalk": "Restart the walk"
     },
     "packs": {
       "title": "Starter repertoires",
@@ -919,7 +920,11 @@
       "waiting_other": "{{count}} mistakes to fix",
       "start": "Fix them now"
     },
-    "quizTryAgain": "Wrong — pick again"
+    "quizTryAgain": "Wrong — pick again",
+    "frozen": {
+      "title": "Not that one — look at the position it leaves",
+      "undo": "Take it back"
+    }
   },
   "analysis": {
     "title": "Analysis board",
@@ -1648,7 +1653,11 @@
     "due_one": "{{count}} review due",
     "due_other": "{{count}} reviews due",
     "start": "Start",
-    "best": "Best {{score}}%"
+    "best": "Best {{score}}%",
+    "method": "The method",
+    "showMe": "Show me the move",
+    "rightMove": "The right move: {{san}}",
+    "logic": "The logic"
   },
   "glossary": {
     "title": "Glossary",

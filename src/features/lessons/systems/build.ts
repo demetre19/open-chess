@@ -23,6 +23,22 @@ export function after(line: string, from?: string): string {
   return c.fen()
 }
 
+/** The move that ends a line — puzzle and concept positions light it like a played game. */
+export function lastMoveOf(line: string, from_?: string): [string, string] | null {
+  const c = new Chess(from_)
+  let last: [string, string] | null = null
+  for (const san of line.split(/\s+/).filter(Boolean)) {
+    if (/^\d+\.+$/.test(san)) continue
+    try {
+      const m = c.move(san)
+      last = [m.from, m.to]
+    } catch {
+      break
+    }
+  }
+  return last
+}
+
 /** SAN moves played from `fen`, as the UCI list puzzle steps expect. */
 export function uci(fen: string, sans: string): string[] {
   const c = new Chess(fen)

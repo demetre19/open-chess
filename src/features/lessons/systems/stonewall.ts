@@ -1,26 +1,40 @@
 import type { Lesson } from '../lessonData'
 import type { SystemInfo } from './index'
-import { after, arrows, l, marks, uci } from './build'
+import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 
 // Sources studied: GothamChess “How to Play the Stonewall”, Rozman “How to Win at Chess”
 // (pawn structures, outposts, good and bad bishops). All teaching text is original.
 
 const SW_SETUP = after('d4 d5 e3 Nf6 Bd3 e6')
+const SW_SETUP_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6')
 const SW_WALL = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3')
+const SW_WALL_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3')
 const SW_BASE = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7')
+const SW_BASE_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7')
 const SW_C5 = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5')
+const SW_C5_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5')
 const SW_NE4 = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 Ne4')
+const SW_NE4_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 Ne4')
 const SW_R3 = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Ne8 Rf3 f6 Rh3')
+const SW_R3_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Ne8 Rf3 f6 Rh3')
 const SW_ROOK_MATE = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Ne8 Rf3 f6 Rh3 fxe5')
+const SW_ROOK_MATE_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Ne8 Rf3 f6 Rh3 fxe5')
 const SW_E4 = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Nxe5 fxe5 Nd7 Kh1 g6')
+const SW_E4_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Nxe5 fxe5 Nd7 Kh1 g6')
 const SW_KID = after('d4 Nf6 e3 g6 Bd3 Bg7 c3 O-O Nd2 d6 e4 Nbd7')
+const SW_KID_LAST = lastMoveOf('d4 Nf6 e3 g6 Bd3 Bg7 c3 O-O Nd2 d6 e4 Nbd7')
 const SW_GREEK_START = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Nxe5 fxe5 Nd7 Nf3 f6 Ng5 cxd4')
+const SW_GREEK_START_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Nxe5 fxe5 Nd7 Nf3 f6 Ng5 cxd4')
 const SW_GREEK_CONTINUE = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Nxe5 fxe5 Nd7 Nf3 f6 Ng5 cxd4 Bxh7+ Kh8')
+const SW_GREEK_CONTINUE_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Nxe5 fxe5 Nd7 Nf3 f6 Ng5 cxd4 Bxh7+ Kh8')
 const SW_NG6 = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Ne8 Qh5 g6 Qh6 f6')
+const SW_NG6_LAST = lastMoveOf('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Ne8 Qh5 g6 Qh6 f6')
 
 const HOME = after('')
+const HOME_LAST = lastMoveOf('')
 const SW_SETUP_LINE = 'd4 d5 e3 Nf6 Bd3 e6 f4 c5 c3 Nc6 Nf3 Be7 O-O O-O Nbd2 Qc7'
 const SW_TARGET = after(SW_SETUP_LINE)
+const SW_TARGET_LAST = lastMoveOf(SW_SETUP_LINE)
 const SW_KID_LINE = 'd4 Nf6 e3 g6 Bd3 Bg7 c3 O-O Nd2 d6 e4 Nbd7'
 const SW_CLASSICAL_LINE = 'd4 d5 e3 Nf6 Bd3 e6 f4 Be7 Nf3 O-O O-O c5 c3 Nc6 Nbd2 Qc7'
 const SW_BD6_LINE = 'd4 d5 e3 Nf6 Bd3 e6 f4 Bd6 Nf3 O-O O-O c5 c3 Nc6 Nbd2 Qc7'
@@ -28,7 +42,9 @@ const SW_B6_LINE = 'd4 d5 e3 Nf6 Bd3 e6 f4 c5 c3 b6 Nf3 Bb7 O-O Be7 Nbd2 O-O'
 const SW_R3_WALK = SW_SETUP_LINE + ' Ne5 Bd7 Rf3'
 const SW_NG6_WALK = SW_SETUP_LINE + ' Ne5 Ne8 Qh5 g6 Qh6 f6'
 const SW_LIFT_ATTACK = after(SW_SETUP_LINE + ' Ne5 Ne8 Rf3 f6')
+const SW_LIFT_ATTACK_LAST = lastMoveOf(SW_SETUP_LINE + ' Ne5 Ne8 Rf3 f6')
 const SW_NG6_BREAK = after(SW_NG6_WALK + ' Nxg6 Rf7 Rf3 Bd8')
+const SW_NG6_BREAK_LAST = lastMoveOf(SW_NG6_WALK + ' Nxg6 Rf7 Rf3 Bd8')
 
 const SW_MAIN_NOTES = {
   0: l('d4 takes the centre first — the wall needs a central brick to lean on.', 'd4 toma primero el centro: el muro necesita un ladrillo central como apoyo.'),
@@ -137,17 +153,21 @@ const STONEWALL_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: SW_TARGET,
+          before: SW_TARGET_LAST,
       text: l(
         'This is the target: pawns on c3, d4, e3 and f4, knights on d2 and f3, bishop on d3, king safe. Eight white moves. Now build it yourself.',
         'Este es el objetivo: peones en c3, d4, e3 y f4, caballos en d2 y f3, alfil en d3 y rey seguro. Ocho jugadas blancas. Ahora constrúyelo tú.',
       ),
       marks: marks('key', 'c3 d4 e3 f4 e5'),
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, theirNotes: SW_MAIN_THEIRS, text: l('Play the whole wall — follow the arrows and read why every move matters.', 'Juega todo el muro: sigue las flechas y lee por qué importa cada jugada.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, theirNotes: SW_MAIN_THEIRS, text: l('Now from memory. Same wall, no arrows.', 'Ahora de memoria. El mismo muro, sin flechas.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'guided', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, theirNotes: SW_MAIN_THEIRS, text: l('Play the whole wall — follow the arrows and read why every move matters.', 'Juega todo el muro: sigue las flechas y lee por qué importa cada jugada.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, theirNotes: SW_MAIN_THEIRS, text: l('Now from memory. Same wall, no arrows.', 'Ahora de memoria. El mismo muro, sin flechas.') },
     {
       kind: 'quiz',
       fen: after('d4 d5 e3 Nf6 Bd3 e6'),
+          before: lastMoveOf('d4 d5 e3 Nf6 Bd3 e6'),
       text: l('Why does f4 come before Nf3 in this setup?', '¿Por qué f4 va antes que Cf3 en esta estructura?'),
       options: [
         l('A knight on f3 would stand in the pawn’s path to f4', 'Un caballo en f3 estaría en el camino del peón hacia f4'),
@@ -161,14 +181,20 @@ const STONEWALL_SETUP: Lesson = {
       ),
       arrows: [...arrows('key', 'f2f4'), ...arrows('route', 'g1f3')],
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: SW_KID_LINE, notes: SW_KID_NOTES, theirNotes: SW_KID_THEIRS, text: l('Black chooses …g6 and no …d5. Follow the arrows: the Stonewall becomes a central space grab.', 'Las negras eligen …g6 y no …d5. Sigue las flechas: el Stonewall se convierte en conquista central.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_KID_LINE, notes: SW_KID_NOTES, theirNotes: SW_KID_THEIRS, text: l('The …g6 move order from memory.', 'El orden con …g6 de memoria.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_CLASSICAL_LINE, notes: SW_DELAYED_NOTES, theirNotes: SW_CLASSICAL_THEIRS, text: l('Black develops …Be7 before …c5. From memory — same wall, different timing.', 'Las negras desarrollan …Ae7 antes de …c5. De memoria: mismo muro, otro ritmo.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_BD6_LINE, notes: SW_DELAYED_NOTES, theirNotes: SW_BD6_THEIRS, text: l('Black uses the more active …Bd6. From memory — keep the same priorities.', 'Las negras usan la más activa …Ad6. De memoria: mantén las mismas prioridades.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_B6_LINE, notes: SW_MAIN_NOTES, theirNotes: SW_B6_THEIRS, text: l('Black fianchettoes with …b6 after …c5. From memory — the wall does not change.', 'Las negras fianchettan con …b6 tras …c5. De memoria: el muro no cambia.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'guided', line: SW_KID_LINE, notes: SW_KID_NOTES, theirNotes: SW_KID_THEIRS, text: l('Black chooses …g6 and no …d5. Follow the arrows: the Stonewall becomes a central space grab.', 'Las negras eligen …g6 y no …d5. Sigue las flechas: el Stonewall se convierte en conquista central.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: SW_KID_LINE, notes: SW_KID_NOTES, theirNotes: SW_KID_THEIRS, text: l('The …g6 move order from memory.', 'El orden con …g6 de memoria.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: SW_CLASSICAL_LINE, notes: SW_DELAYED_NOTES, theirNotes: SW_CLASSICAL_THEIRS, text: l('Black develops …Be7 before …c5. From memory — same wall, different timing.', 'Las negras desarrollan …Ae7 antes de …c5. De memoria: mismo muro, otro ritmo.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: SW_BD6_LINE, notes: SW_DELAYED_NOTES, theirNotes: SW_BD6_THEIRS, text: l('Black uses the more active …Bd6. From memory — keep the same priorities.', 'Las negras usan la más activa …Ad6. De memoria: mantén las mismas prioridades.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: SW_B6_LINE, notes: SW_MAIN_NOTES, theirNotes: SW_B6_THEIRS, text: l('Black fianchettoes with …b6 after …c5. From memory — the wall does not change.', 'Las negras fianchettan con …b6 tras …c5. De memoria: el muro no cambia.') },
     {
       kind: 'concept',
       fen: SW_TARGET,
+          before: SW_TARGET_LAST,
       text: l(
         'You have built it five ways. Against …d5 the wall is f4–e3–d4–c3; against …g6 without …d5, switch to e4. Next you learn what the wall is for.',
         'Lo construiste de cinco maneras. Contra …d5 el muro es f4-e3-d4-c3; contra …g6 sin …d5, cambia a e4. Ahora aprenderás para qué sirve el muro.',
@@ -195,6 +221,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_SETUP,
+          before: SW_SETUP_LAST,
         text: l(
           'd4 and e3 look modest. Then Bd3 points at the king before f4 locks the wall. Yes, e3 cages the c1 bishop for now; that is the price you pay for a centre Black cannot simply kick away.',
           'd4 y e3 parecen modestos. Luego Ad3 apunta al rey antes de que f4 cierre el muro. Sí, e3 encierra por ahora al alfil de c1; ese es el precio por un centro que las negras no pueden expulsar fácilmente.',
@@ -205,6 +232,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_WALL,
+          before: SW_WALL_LAST,
         text: l(
           'The wall is complete on dark squares: c3, d4, e3 and f4. Those pawns control e5, so your knight dreams of living there. The wall is strong because it attacks squares, not because it is pretty.',
           'El muro queda completo en casillas negras: c3, d4, e3 y f4. Esos peones controlan e5, así que tu caballo sueña con vivir ahí. El muro es fuerte porque ataca casillas, no porque sea bonito.',
@@ -214,6 +242,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'quiz',
         fen: SW_WALL,
+          before: SW_WALL_LAST,
         text: l('Why does the queen’s knight go to d2 before the wall is finished?', '¿Por qué el caballo de dama va a d2 antes de terminar el muro?'),
         options: [
           l('It is hiding from Black’s bishop', 'Se esconde del alfil negro'),
@@ -230,6 +259,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_BASE,
+          before: SW_BASE_LAST,
         text: l(
           'The dream position. Knights sit on d2 and f3, the bishop on d3 sees h7, and White has castled. Next comes Ne5, then the rook and queen swing toward Black’s king.',
           'La posición soñada. Los caballos están en d2 y f3, el alfil de d3 ve h7 y las blancas ya enrocaron. Después viene Ce5, y luego torre y dama se balancean hacia el rey negro.',
@@ -240,6 +270,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_C5,
+          before: SW_C5_LAST,
         text: l(
           'When Black hits the wall with c5, answer c3 — do not panic and do not grab without a reason. The point is to keep d4 standing. If the capture comes later, recapture with the e-pawn when you can.',
           'Cuando las negras golpean el muro con c5, responde c3: no entres en pánico ni captures sin razón. La idea es mantener d4 en pie. Si luego cambian, recaptura con el peón e cuando puedas.',
@@ -250,6 +281,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_NE4,
+          before: SW_NE4_LAST,
         text: l('Black jumped into e4 too early. Show why your wall was guarded.', 'Las negras saltaron a e4 demasiado pronto. Muestra por qué tu muro estaba vigilado.'),
         moves: uci(SW_NE4, 'Nxe4 dxe4 Bxe4'),
         why: l(
@@ -262,6 +294,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'quiz',
         fen: SW_BASE,
+          before: SW_BASE_LAST,
         text: l('What is the Stonewall’s biggest positional cost?', '¿Cuál es el mayor coste posicional del Stonewall?'),
         options: [
           l('The king can never castle safely', 'El rey nunca puede enrocarse seguro'),
@@ -278,6 +311,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_BASE,
+          before: SW_BASE_LAST,
         text: l(
           'Black’s counterplay is logical: hit d4 with c5, occupy e4, trade your good d3 bishop, or lock you with …f5. The antidote is patience: guard e4, keep d4, and improve slowly before sacrificing.',
           'El contrajuego negro es lógico: golpear d4 con c5, ocupar e4, cambiar tu buen alfil de d3 o cerrarte con …f5. El antídoto es paciencia: guarda e4, conserva d4 y mejora despacio antes de sacrificar.',
@@ -288,6 +322,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'walk',
         fen: HOME,
+          before: HOME_LAST,
         side: 'w',
         mode: 'recall',
         line: SW_SETUP_LINE,
@@ -298,6 +333,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_BASE,
+          before: SW_BASE_LAST,
         text: l('The wall is complete. Occupy the square it was built to control.', 'El muro está completo. Ocupa la casilla que fue construido para controlar.'),
         moves: uci(SW_BASE, 'Ne5'),
         why: l(
@@ -324,6 +360,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_BASE,
+          before: SW_BASE_LAST,
         text: l(
           'The first attacking station is Ne5. It attacks f7, c6 and g6, but its real value is space: Black’s pieces must twist around it. Do not fear a trade — the recapture often changes the wall in your favour.',
           'La primera estación de ataque es Ce5. Ataca f7, c6 y g6, pero su verdadero valor es el espacio: las piezas negras deben retorcerse alrededor. No temas el cambio; la recaptura suele transformar el muro a tu favor.',
@@ -334,6 +371,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'quiz',
         fen: SW_BASE,
+          before: SW_BASE_LAST,
         text: l('Why can a capture on e5 actually help White’s attack?', '¿Por qué una captura en e5 puede ayudar al ataque blanco?'),
         options: [
           l('The f-pawn recaptures, drives away f6 defenders and keeps a wedge on e5', 'El peón f recaptura, expulsa a los defensores de f6 y deja una cuña en e5'),
@@ -350,6 +388,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_R3,
+          before: SW_R3_LAST,
         text: l(
           'The rook lift is the Stonewall’s signature move. Because the f-pawn advanced, the rook can climb Rf3 and slide to h3. Suddenly h7 is hit by rook, bishop and soon the queen.',
           'La subida de torre es la firma del Stonewall. Como el peón f avanzó, la torre puede subir a f3 y deslizarse a h3. De pronto h7 es atacado por torre, alfil y pronto la dama.',
@@ -360,6 +399,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_E4,
+          before: SW_E4_LAST,
         text: l('Black weakened the king with …g6. Break the wall open at the perfect moment.', 'Las negras debilitaron al rey con …g6. Rompe el centro en el momento perfecto.'),
         moves: uci(SW_E4, 'e4'),
         why: l(
@@ -372,6 +412,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_C5,
+          before: SW_C5_LAST,
         text: l('Black just challenged d4 with …c5. Give the wall its missing brick.', 'Las negras acaban de desafiar d4 con …c5. Pon al muro el ladrillo que falta.'),
         moves: uci(SW_C5, 'c3'),
         why: l(
@@ -384,6 +425,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'quiz',
         fen: SW_C5,
+          before: SW_C5_LAST,
         text: l('Why is c3 usually better than grabbing on c5?', '¿Por qué c3 suele ser mejor que capturar en c5?'),
         options: [
           l('Taking gives Black free development and removes White’s central control', 'Capturar regala desarrollo a las negras y elimina el control central blanco'),
@@ -400,6 +442,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_KID,
+          before: SW_KID_LAST,
         text: l(
           'If Black never puts a pawn on d5, the wall has nothing to lean on. Change gears: c3 supports the centre, then e4 and e5 claim space. The system is a structure, not a religion.',
           'Si las negras nunca ponen un peón en d5, el muro no tiene apoyo. Cambia de marcha: c3 sostiene el centro, luego e4 y e5 reclaman espacio. El sistema es una estructura, no una religión.',
@@ -410,6 +453,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'quiz',
         fen: SW_BASE,
+          before: SW_BASE_LAST,
         text: l('What should you do before launching a Stonewall sacrifice?', '¿Qué debes hacer antes de lanzar un sacrificio Stonewall?'),
         options: [
           l('Check that h7 is truly short of defenders and your queen or rook can join', 'Comprobar que h7 realmente tiene pocos defensores y que tu dama o torre pueden unirse'),
@@ -427,6 +471,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'walk',
         fen: HOME,
+          before: HOME_LAST,
         side: 'w',
         mode: 'recall',
         line: SW_R3_WALK,
@@ -437,6 +482,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_LIFT_ATTACK,
+          before: SW_LIFT_ATTACK_LAST,
         text: l('The rook lift has dragged Black’s knight away. Finish the attacking calculation.', 'La subida de torre alejó al caballo negro. Termina el cálculo de ataque.'),
         moves: uci(SW_LIFT_ATTACK, 'Bxh7+ Kxh7 Rh3+ Kg8 Ng6'),
         why: l(
@@ -463,6 +509,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_GREEK_START,
+          before: SW_GREEK_START_LAST,
         text: l(
           'The alarm bells: White’s knight sits on g5, the bishop sees h7, Black’s f-pawn has moved and the f6 knight is gone. The king looks castled, but its wall is full of cracks.',
           'Las alarmas suenan: el caballo blanco está en g5, el alfil ve h7, el peón f negro se movió y el caballo de f6 desapareció. El rey parece enrocado, pero su muro está lleno de grietas.',
@@ -473,6 +520,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_GREEK_START,
+          before: SW_GREEK_START_LAST,
         text: l('Open the king. Start the Greek-gift mechanism.', 'Abre al rey. Inicia el mecanismo del regalo griego.'),
         moves: uci(SW_GREEK_START, 'Bxh7+ Kh8'),
         why: l(
@@ -485,6 +533,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_GREEK_CONTINUE,
+          before: SW_GREEK_CONTINUE_LAST,
         text: l('Finish the calculation. Black tries to buy time with the d-pawn.', 'Termina el cálculo. Las negras intentan ganar tiempo con el peón d.'),
         moves: uci(SW_GREEK_CONTINUE, 'Qh5 d3 Bg6+ Kg8 Qh7'),
         why: l(
@@ -497,6 +546,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_ROOK_MATE,
+          before: SW_ROOK_MATE_LAST,
         text: l('Your rook is already on h3 and Black grabbed the e5 pawn. Punish the empty h-file.', 'Tu torre ya está en h3 y las negras tomaron el peón e5. Castiga la columna h vacía.'),
         moves: uci(SW_ROOK_MATE, 'Bxh7+ Kh8 Bg6+ Kg8 Qh5 Bg5 Qh7'),
         why: l(
@@ -509,6 +559,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_NG6,
+          before: SW_NG6_LAST,
         text: l('Black tried to wall the queen out with …g6 and …f6. Rip the wall down.', 'Las negras intentaron cerrar a la dama con …g6 y …f6. Derriba ese muro.'),
         moves: uci(SW_NG6, 'Nxg6 Rf7 Rf3'),
         why: l(
@@ -521,6 +572,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'quiz',
         fen: SW_NG6,
+          before: SW_NG6_LAST,
         text: l('What do the winning Stonewall tactics have in common?', '¿Qué tienen en común las tácticas ganadoras del Stonewall?'),
         options: [
           l('The f6 defender disappears and several white pieces already aim at the king', 'El defensor de f6 desaparece y varias piezas blancas ya apuntan al rey'),
@@ -537,6 +589,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'concept',
         fen: SW_BASE,
+          before: SW_BASE_LAST,
         text: l(
           'Do not fall in love with the sacrifice. If Black keeps the knight on f6, controls h7, or blocks the bishop, improve the worst piece first — often the c1 bishop — and wait for the trigger.',
           'No te enamores del sacrificio. Si las negras mantienen el caballo en f6, controlan h7 o bloquean al alfil, mejora primero la peor pieza, normalmente el alfil de c1, y espera el detonante.',
@@ -547,6 +600,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'walk',
         fen: HOME,
+          before: HOME_LAST,
         side: 'w',
         mode: 'recall',
         line: SW_NG6_WALK,
@@ -557,6 +611,7 @@ export const STONEWALL: Lesson[] = [
       {
         kind: 'puzzle',
         fen: SW_NG6_BREAK,
+          before: SW_NG6_BREAK_LAST,
         text: l('Black’s rook is tied to f7 and the bishop retreated. Rip the centre open.', 'La torre negra quedó atada a f7 y el alfil retrocedió. Rompe el centro.'),
         moves: uci(SW_NG6_BREAK, 'f5'),
         why: l(

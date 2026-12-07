@@ -245,8 +245,8 @@ export default function DrillTrainer() {
 
   const shapes: DrawShape[] | undefined = useMemo(() => {
     if (!drill.correctArrow || drill.phase !== 'missed') return undefined
-    return [uciArrow(drill.correctArrow, 'green')]
-  }, [drill.correctArrow, drill.phase])
+    return [uciArrow(drill.correctArrow, 'green'), ...(drill.frozen ? [uciArrow(drill.frozen.wrong, 'red')] : [])]
+  }, [drill.correctArrow, drill.phase, drill.frozen])
 
   // the written note of the move just played floats beside it — theirs after their reply, yours after yours
   const boardNote = useMemo(() => {
@@ -340,7 +340,7 @@ export default function DrillTrainer() {
               />
             </div>
             <p className="tabular mt-1 text-xs text-fg-3">{t('openings.drill.walkProgress', { done: score.cleanWalks, target: drill.target })}</p>
-            {drill.phase !== 'session-done' && <TurnBadge fen={drill.fen} className="mt-2" />}
+            {drill.phase !== 'session-done' && drill.phase !== 'missed' && <TurnBadge fen={drill.fen} className="mt-2" />}
           </div>
 
           {/* the interactive prompt comes first: on mobile it must sit next to the board without
@@ -365,11 +365,20 @@ export default function DrillTrainer() {
                 )}
               </div>
             )}
-            {drill.phase === 'missed' && (
-              <div className="pop rounded-xl bg-accent/10 p-3">
-                <p className="flex items-center gap-2 font-bold text-accent">
-                  <Repeat size={20} weight="bold" /> {t('openings.drill.repetition')}
-                </p>
+            {drill.phase === 'missed' && drill.frozen && (
+              <div className="pop rounded-xl border-2 border-danger/60 bg-danger/10 p-3" data-testid="frozen-mistake">
+                <p className="text-base font-extrabold text-danger">{t('lessons.frozen.title')}</p>
+                <div className="mt-2">
+                  <WhyLine fenBefore={drill.frozen.fenBefore} uci={drill.frozen.correct} system={system} />
+                </div>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  <button className="btn btn-primary min-h-11 flex-1 font-bold" onClick={drill.undoMiss} data-testid="frozen-undo">
+                    {t('lessons.frozen.undo')}
+                  </button>
+                  <button className="btn min-h-11 flex-1 font-bold" onClick={drill.retryWalk} data-testid="frozen-retry">
+                    <Repeat size={18} weight="bold" /> {t('openings.drill.restartWalk')}
+                  </button>
+                </div>
               </div>
             )}
             {drill.phase === 'walk-done' && (

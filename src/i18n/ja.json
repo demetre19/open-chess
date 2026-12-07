@@ -612,7 +612,8 @@
       "oppMistake": "ミスです——どう罰しますか？",
       "oppConcession": "劣った一手——どう利用しますか？",
       "whatFollows": "この後の展開",
-      "logicTrain": "ここまでの考え方"
+      "logicTrain": "ここまでの考え方",
+      "restartWalk": "ラインをやり直す"
     },
     "packs": {
       "added_other": "{{count}} 個の位置が追加されました",
@@ -919,7 +920,11 @@
       "waiting_other": "直すミスが {{count}} 個",
       "start": "今すぐ直す"
     },
-    "quizTryAgain": "不正解——もう一度選んで"
+    "quizTryAgain": "不正解——もう一度選んで",
+    "frozen": {
+      "title": "その手ではない——残る局面を見て",
+      "undo": "取り消す"
+    }
   },
   "analysis": {
     "title": "解析ボード",
@@ -1648,7 +1653,11 @@
     "due_one": "復習 {{count}} 件",
     "due_other": "復習 {{count}} 件",
     "start": "始める",
-    "best": "最高 {{score}}%"
+    "best": "最高 {{score}}%",
+    "method": "方法",
+    "showMe": "手を見せる",
+    "rightMove": "正解の手：{{san}}",
+    "logic": "考え方"
   },
   "glossary": {
     "title": "用語集",

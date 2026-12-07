@@ -612,7 +612,8 @@
       "oppMistake": "Błąd — jak go ukarzesz?",
       "oppConcession": "Słabsze — jak to wykorzystasz?",
       "whatFollows": "Co dalej",
-      "logicTrain": "Dotychczasowa logika"
+      "logicTrain": "Dotychczasowa logika",
+      "restartWalk": "Od nowa cała linia"
     },
     "packs": {
       "title": "Repertuary startowe",
@@ -919,7 +920,11 @@
       "waiting_other": "Błędy do poprawy: {{count}}",
       "start": "Popraw je teraz"
     },
-    "quizTryAgain": "Źle — wybierz jeszcze raz"
+    "quizTryAgain": "Źle — wybierz jeszcze raz",
+    "frozen": {
+      "title": "Nie ten ruch — spójrz na pozycję, którą zostawia",
+      "undo": "Cofnij go"
+    }
   },
   "analysis": {
     "title": "Szachownica analityczna",
@@ -1648,7 +1653,11 @@
     "due_one": "{{count}} powtórka do zrobienia",
     "due_other": "Powtórki do zrobienia: {{count}}",
     "start": "Start",
-    "best": "Najlepiej {{score}}%"
+    "best": "Najlepiej {{score}}%",
+    "method": "Metoda",
+    "showMe": "Pokaż mi ruch",
+    "rightMove": "Właściwy ruch: {{san}}",
+    "logic": "Logika"
   },
   "glossary": {
     "title": "Słowniczek",

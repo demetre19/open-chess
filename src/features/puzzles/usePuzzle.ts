@@ -6,7 +6,7 @@ import { useSettings } from '../../settings'
 import { pickPromotion } from './promotion'
 import { solverColor as setupSolver } from './puzzlesData'
 
-export type PuzzleStatus = 'loading' | 'playing' | 'correct' | 'wrong' | 'checking' | 'solved' | 'failed'
+export type PuzzleStatus = 'loading' | 'playing' | 'correct' | 'wrong' | 'checking' | 'frozen' | 'solved' | 'failed'
 
 /** One line to find: a puzzle, a lesson exercise or a repertoire card. */
 export interface PuzzleLine {
@@ -42,6 +42,15 @@ export interface PuzzleOptions {
    * (an engine finds it as good). `fen` is the position before the move.
    */
   acceptAlternative?: (fen: string, uci: string) => Promise<boolean>
+  /** learning mode: a wrong move reveals the right one (`shown`), which must then be played */
+  showAnswerOnMiss?: boolean
+}
+
+/** The move the solver should play now, as drawn on the board and named in the text. */
+export interface ShownMove {
+  from: string
+  to: string
+  san: string
 }
 
 /**
@@ -55,6 +64,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   const [status, setStatus] = useState<PuzzleStatus>('loading')
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
   const [failed, setFailed] = useState(false)
+  const [shown, setShown] = useState<ShownMove | null>(null)
   /** the line the state above belongs to; until the reset effect runs, a new line shows its start */
   const [owner, setOwner] = useState<PuzzleLine | null>(null)
   const chess = useRef(new Chess())
@@ -65,6 +75,8 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   /** bumped to drop an alternative-move check still running */
   const checkId = useRef(0)
   const setup = opts.setupMove !== false
+  /** the frozen wrong move the board shows while `chess` is already back one ply */
+  const frozen = useRef<{ fen: string; wrong: string } | null>(null)
 
   const later = (fn: () => void, ms: number) => {
     timers.current.push(window.setTimeout(fn, ms))
@@ -75,6 +87,11 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   }
 
   const sync = () => setFen(chess.current.fen())
+  /** the solver's expected move from the real position */
+  const answer = (): ShownMove | null => {
+    const m = puzzle ? playUci(new Chess(chess.current.fen()), puzzle.moves[step.current]) : null
+    return m ? { from: m.from, to: m.to, san: m.san } : null
+  }
   /** the last move really on the board, or the one that led to the start */
   const lastPlayed = useCallback((): [string, string] | null => {
     const prev = chess.current.history({ verbose: true }).at(-1)
@@ -90,9 +107,11 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
       return
     }
     chess.current = new Chess(puzzle.fen)
+    frozen.current = null
     step.current = 0
     setOwner(puzzle)
     setFailed(false)
+    setShown(null)
     setHighlights(undefined)
     setLastMove(puzzle.before ?? null)
     sync()
@@ -129,7 +148,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
 
   const onMove = useCallback(
     (from: string, to: string, promotion?: string) => {
-      if (!puzzle || (status !== 'playing' && status !== 'correct' && status !== 'wrong')) return
+      if (!puzzle || (status !== 'playing' && status !== 'correct' && status !== 'wrong') || frozen.current) return
       const expected = puzzle.moves[step.current]
       const trial = new Chess(chess.current.fen())
       const m = playUci(trial, from + to + pickPromotion(from, to, promotion, expected, useSettings.getState().autoQueen))
@@ -139,6 +158,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
 
       const accept = (m: Move) => {
         chess.current = trial
+        setShown(null)
         playMoveSound(m)
         setLastMove([m.from, m.to])
         setHighlights(new Map([[m.to, 'right']]))
@@ -175,21 +195,29 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
         setHighlights(new Map([[m.to, 'wrong']]))
         setFen(trial.fen())
         setLastMove([m.from, m.to])
-        setStatus('wrong')
         if (!failed) {
           miss()
           if (optsRef.current.stopOnWrong) {
+            setStatus('wrong')
             later(() => finish(false), STOP_DELAY)
             return
           }
         }
-        // snap back so the solver can keep trying
-        later(() => {
-          setHighlights(undefined)
-          sync()
-          setLastMove(lastPlayed())
-          setStatus('playing')
-        }, SNAP_BACK_DELAY)
+        if (optsRef.current.showAnswerOnMiss) {
+          // learning mode: freeze on the mistake — the wrong move stays on the board, the position
+          // can be studied, and only the learner's undo moves on. `chess` never committed it.
+          frozen.current = { fen: trial.fen(), wrong: uci }
+          setStatus('frozen')
+        } else {
+          setStatus('wrong')
+          // snap back so the solver can keep trying
+          later(() => {
+            setHighlights(undefined)
+            sync()
+            setLastMove(lastPlayed())
+            setStatus('playing')
+          }, SNAP_BACK_DELAY)
+        }
       }
 
       const mates = optsRef.current.mateCounts !== false && trial.isCheckmate()
@@ -219,6 +247,34 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     if (!failed) miss()
   }, [puzzle, status, failed, miss])
 
+  /** Take back the frozen mistake: the board returns to the position that had to be solved. */
+  const undoFrozen = useCallback(() => {
+    if (!frozen.current) return
+    frozen.current = null
+    setHighlights(undefined)
+    sync()
+    setLastMove(lastPlayed())
+    setStatus('playing')
+  }, [lastPlayed])
+
+  /** Learning mode's "show me": the right move drawn and named — a miss, then it must be played. */
+  const show = useCallback(() => {
+    if (!puzzle || status !== 'playing') return
+    setShown(answer())
+    if (!failed) miss()
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- answer reads refs only
+  }, [puzzle, status, failed, miss])
+
+  /** The second hint in a row shows the whole move: first the square, then the answer. */
+  const hintOrShow = useCallback(() => {
+    if (!puzzle || status !== 'playing') return
+    const expected = puzzle.moves[step.current]
+    const firstFrom = parseUci(expected).from
+    if (highlights?.get(firstFrom) === 'hint-from') show()
+    else hint()
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- show/hint read the same refs
+  }, [puzzle, status, highlights, hint, show])
+
   /** Plays out the rest of the solution move by move. */
   const showSolution = useCallback(() => {
     if (!puzzle) return
@@ -245,9 +301,9 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     )
   }, [puzzle, status, finish, lastPlayed])
 
-  const actions = { solverColor, onMove, hint, showSolution }
-  if (puzzle && owner !== puzzle) return { fen: puzzle.fen, lastMove: puzzle.before ?? null, status: 'loading' as PuzzleStatus, highlights: undefined, failed: false, ...actions }
-  return { fen, lastMove, status, highlights, failed, ...actions }
+  const actions = { solverColor, onMove, hint, show, showSolution, undoFrozen, hintOrShow }
+  if (puzzle && owner !== puzzle) return { fen: puzzle.fen, lastMove: puzzle.before ?? null, status: 'loading' as PuzzleStatus, highlights: undefined, failed: false, shown: null, frozen: null, ...actions }
+  return { fen, lastMove, status, highlights, failed, shown, frozen: frozen.current, ...actions }
 }
 
 export type PuzzleState = ReturnType<typeof usePuzzle>

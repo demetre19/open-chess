@@ -14,8 +14,10 @@ import { useSettings } from '../../settings'
 import { kvGet, kvSet } from '../../db/db'
 import { usePuzzle } from '../puzzles/usePuzzle'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
+import { MethodCard, ShowMe } from './ShowMe'
 import { useWalk } from './useWalk'
 import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
+import { uciArrow } from '../../board/shapes'
 import { LESSONS } from './lessonData'
 import { SYSTEMS } from './systems'
 import { hasDrill } from './systems/drill'
@@ -111,7 +113,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   // puzzles (and single walk moves): any miss marks the item; it is still solved before going on
   // eslint-disable-next-line react-hooks/exhaustive-deps -- a fresh line per item and per attempt
   const line = useMemo(() => (step?.kind === 'puzzle' ? { ...step } : null), [step, attempt])
-  const pz = usePuzzle(line, { setupMove: false, onMiss: () => setWrong(true), onDone: () => setDone(true) })
+  const pz = usePuzzle(line, { setupMove: false, onMiss: () => setWrong(true), onDone: () => setDone(true), showAnswerOnMiss: kind !== 'exam' })
   // whole walks (exams): one run, scored — a miss draws the right move, the line goes on
   const walkStep = step?.kind === 'walk' ? step : null
   const wk = useWalk(walkStep, attempt, { onMiss: () => setWrong(true), onDone: () => setDone(true) }, false)
@@ -193,7 +195,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   const board = step?.kind === 'walk' ? { fen: wk.fen, lastMove: wk.lastMove, highlights: wk.highlights } : step?.kind === 'puzzle' ? pz : { fen: step?.fen ?? '', lastMove: null, highlights: undefined }
   const orientation = step?.kind === 'walk' ? step.side : step?.kind === 'quiz' ? (itemLesson?.side ?? fenTurn(step.fen)) : step ? fenTurn(step.fen) : 'w'
   const movable = done ? 'none' : step?.kind === 'walk' ? (wk.phase === 'user' ? step.side : 'none') : step?.kind === 'puzzle' && pz.status === 'playing' ? fenTurn(step.fen) : 'none'
-  const shapes: DrawShape[] | undefined = step?.kind === 'walk' ? wk.shapes : undefined
+  const shapes: DrawShape[] | undefined = step?.kind === 'walk' ? wk.shapes : step?.kind === 'puzzle' && pz.frozen ? [uciArrow(pz.frozen.wrong, 'red')] : step?.kind === 'puzzle' && pz.shown ? [uciArrow(pz.shown.from + pz.shown.to, 'green')] : undefined
   const onMove = (from: string, to: string, promotion?: string) => (step?.kind === 'walk' ? wk.onMove(from, to, promotion) : pz.onMove(from, to, promotion))
   const left = queue?.length ?? 0
   const progress = total ? Math.min(1, (outcomes.current.size + (done ? 1 : 0)) / total) : 0
@@ -301,6 +303,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
             {!summary && step && item && (
               <>
                 {itemLesson && <p className="mb-1 text-xs font-bold uppercase tracking-wide text-fg-3">{localize(itemLesson.title, lang, `lessons.${itemLesson.id}.title`)}</p>}
+                {itemLesson && kind !== 'exam' && <MethodCard text={localize(itemLesson.intro, lang, `lessons.${itemLesson.id}.intro`)} />}
                 {step.kind === 'quiz' && (
                   <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-warn/20 px-2.5 py-1 text-xs font-extrabold uppercase tracking-wide text-fg">
                     <Question size={16} weight="bold" /> {t('lessons.question')}
@@ -337,7 +340,33 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                   </div>
                 )}
                 <div className="mt-3 min-h-10">
-                  {wrong && !done && <TrainerStatus size="sm" tone="wrong" title={t('practice.again')} />}
+                  {wrong && !done && !pz.frozen && <TrainerStatus size="sm" tone="wrong" title={t('practice.again')} />}
+                  {pz.frozen && step.kind === 'puzzle' && (
+                    <div className="pop mt-2 rounded-xl border-2 border-danger/60 bg-danger/10 px-3.5 py-3" data-testid="frozen-mistake">
+                      <p className="text-base font-extrabold text-danger">{t('lessons.frozen.title')}</p>
+                      {why && (
+                        <p className="mt-1 text-ui font-semibold leading-snug text-fg">
+                          <GlossaryText text={why} />
+                        </p>
+                      )}
+                      <div className="mt-2 flex gap-2">
+                        <button className="btn btn-primary min-h-11 flex-1 font-bold" onClick={() => pz.undoFrozen()} data-testid="frozen-undo">
+                          {t('lessons.frozen.undo')}
+                        </button>
+                        <button
+                          className="btn min-h-11 flex-1 font-bold"
+                          onClick={() => {
+                            pz.undoFrozen()
+                            pz.show()
+                          }}
+                          data-testid="frozen-show"
+                        >
+                          {t('practice.showMe')}
+                        </button>
+                      </div>
+                    </div>
+                  )}
+                  {step.kind === 'puzzle' && !done && !pz.frozen && kind !== 'exam' && <ShowMe shown={pz.shown} logic={why} onShow={pz.status === 'playing' ? pz.show : undefined} />}
                   {done && <TrainerStatus size="sm" tone={wrong ? 'wrong' : 'right'} title={wrong ? t('practice.comesAgain') : t('lessons.quizRight')} />}
                   {done && why && (
                     <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5">

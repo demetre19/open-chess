@@ -1,26 +1,41 @@
 import type { Lesson } from '../lessonData'
 import type { SystemInfo } from './index'
-import { after, arrows, l, marks, uci } from './build'
+import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 
 // Sources studied: GothamChess "Queen's Gambit" opening guide, Remote Chess Academy
 // "Crash Course in the Queen's Gambit", Rozman "How to Win at Chess" (structures),
 // Silman "Reassess Your Chess" (Carlsbad and the minority attack). All text is original.
 
 const GAMBIT = after('d4 d5 c4')
+const GAMBIT_LAST = lastMoveOf('d4 d5 c4')
 const SETUP = after('d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3')
+const SETUP_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3')
 const CENTER = after('d4 d5 c4 dxc4 e3 e6 Bxc4 Nf6 Nc3 Be7 Nf3 O-O e4')
+const CENTER_LAST = lastMoveOf('d4 d5 c4 dxc4 e3 e6 Bxc4 Nf6 Nc3 Be7 Nf3 O-O e4')
 const WAITING = after('d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Bd3 dxc4')
+const WAITING_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Bd3 dxc4')
 const TARRASCH = after('d4 d5 c4 e6 Nc3 Nf6 Nf3 c5')
+const TARRASCH_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Nf3 c5')
 const CARLSBAD = after('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O')
+const CARLSBAD_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O')
 const MINORITY = after('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O Re8 Qc2 Nf8 Rab1 a6 a4 Ng6')
+const MINORITY_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O Re8 Qc2 Nf8 Rab1 a6 a4 Ng6')
 const BLACK_E4 = after('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O Re8 Qc2 Nf8 Rab1 a6 a4 Ng6 b4 Ne4')
+const BLACK_E4_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O Re8 Qc2 Nf8 Rab1 a6 a4 Ng6 b4 Ne4')
 const IQP = after('d4 d5 c4 e6 Nc3 Nf6 Nf3 c5 e3 Nc6 cxd5 Nxd5 Bc4 cxd4 exd4 Be7 O-O O-O')
+const IQP_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Nf3 c5 e3 Nc6 cxd5 Nxd5 Bc4 cxd4 exd4 Be7 O-O O-O')
 const E5_BREAK = after('d4 d5 c4 dxc4 e3 e6 Bxc4 Nf6 Nc3 Be7 Nf3 a6 e4 b5 Bd3 Bb7 O-O Nbd7')
+const E5_BREAK_LAST = lastMoveOf('d4 d5 c4 dxc4 e3 e6 Bxc4 Nf6 Nc3 Be7 Nf3 a6 e4 b5 Bd3 Bb7 O-O Nbd7')
 const ELEPHANT_SETUP = after('d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5')
+const ELEPHANT_SETUP_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5')
 const ELEPHANT_BLUNDER = after('d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 Nxd5')
+const ELEPHANT_BLUNDER_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 Nxd5')
 const CAMBRIDGE = after('d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 e3 c6 Nf3 Qa5')
+const CAMBRIDGE_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 e3 c6 Nf3 Qa5')
 const QGA_C6 = after('d4 d5 c4 dxc4 e3 b5 a4 c6')
+const QGA_C6_LAST = lastMoveOf('d4 d5 c4 dxc4 e3 b5 a4 c6')
 const ZIGZAG = after('d4 d5 c4 dxc4 e3 Nf6 Bxc4 Nc6 Nf3 Bg4')
+const ZIGZAG_LAST = lastMoveOf('d4 d5 c4 dxc4 e3 Nf6 Bxc4 Nc6 Nf3 Bg4')
 
 export const QUEENS_GAMBIT_INFO: SystemInfo = {
   id: 'queens-gambit',
@@ -34,8 +49,10 @@ export const QUEENS_GAMBIT_INFO: SystemInfo = {
 }
 
 const HOME = after('')
+const HOME_LAST = lastMoveOf('')
 const QG_MAIN_LINE = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Bd3 c6 O-O'
 const QG_TARGET = after(QG_MAIN_LINE)
+const QG_TARGET_LAST = lastMoveOf(QG_MAIN_LINE)
 const QG_QGA_LINE = 'd4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 Be7 Nc3 O-O O-O'
 const QG_SLAV_LINE = 'd4 d5 c4 c6 Nc3 Nf6 cxd5 cxd5 Bg5 Nc6 e3 e6 Bd3 Be7 Nf3 O-O O-O'
 const QG_TARRASCH_LINE = 'd4 d5 c4 e6 Nc3 c5 cxd5 exd5 Nf3 Nc6 g3 Nf6 Bg2 Be7 O-O O-O'
@@ -44,8 +61,11 @@ const QG_CARLSBAD_LINE = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 c6 cxd5 exd5 e3 Be7 Bd3 Nbd7 N
 const QG_WAIT_WALK = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Bd3 dxc4'
 const QG_ELEPHANT_WALK = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5'
 const QG_GREEDY = after('d4 d5 c4 dxc4 e3 b5')
+const QG_GREEDY_LAST = lastMoveOf('d4 d5 c4 dxc4 e3 b5')
 const QG_MINORITY_A4 = after('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O Re8 Qc2 Nf8 Rab1 a6')
+const QG_MINORITY_A4_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O Re8 Qc2 Nf8 Rab1 a6')
 const QG_ELEPHANT_CHECK = after('d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 Nxd5 Nxd5 Bxd8')
+const QG_ELEPHANT_CHECK_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 Nxd5 Nxd5 Bxd8')
 
 const QG_MAIN_NOTES = {
   0: l('d4 takes a central square before asking Black the gambit question.', 'd4 toma una casilla central antes de plantear la pregunta del gambito.'),
@@ -207,6 +227,7 @@ const QUEENS_GAMBIT_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: QG_TARGET,
+          before: QG_TARGET_LAST,
       text: l(
         'This is the target Queen’s Gambit setup: c4 pressure, both knights developed, bishop outside the chain, king castled. Build it yourself now.',
         'Esta es la estructura objetivo del Gambito: presión de c4, ambos caballos desarrollados, alfil fuera de la cadena y rey enrocado. Constrúyela tú ahora.',
@@ -214,11 +235,14 @@ const QUEENS_GAMBIT_SETUP: Lesson = {
       arrows: arrows('key', 'c4d5 g5f6'),
       marks: marks('key', 'd5 e4'),
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, theirNotes: QG_MAIN_THEIRS, text: l('Play the classical Queen’s Gambit setup — every move has a reason.', 'Juega la estructura clásica del Gambito: cada jugada tiene una razón.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, theirNotes: QG_MAIN_THEIRS, text: l('Now from memory. Same question, same development, no arrows.', 'Ahora de memoria. La misma pregunta y el mismo desarrollo, sin flechas.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'guided', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, theirNotes: QG_MAIN_THEIRS, text: l('Play the classical Queen’s Gambit setup — every move has a reason.', 'Juega la estructura clásica del Gambito: cada jugada tiene una razón.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, theirNotes: QG_MAIN_THEIRS, text: l('Now from memory. Same question, same development, no arrows.', 'Ahora de memoria. La misma pregunta y el mismo desarrollo, sin flechas.') },
     {
       kind: 'quiz',
       fen: after('d4 d5 c4 e6 Nc3 Nf6'),
+          before: lastMoveOf('d4 d5 c4 e6 Nc3 Nf6'),
       text: l('Why does Bg5 usually come before e3?', '¿Por qué Ag5 suele venir antes que e3?'),
       options: [
         l('The bishop must escape before e3 closes its diagonal', 'El alfil debe salir antes de que e3 cierre su diagonal'),
@@ -233,14 +257,20 @@ const QUEENS_GAMBIT_SETUP: Lesson = {
       arrows: arrows('route', 'c1g5'),
       marks: marks('key', 'f6'),
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: QG_QGA_LINE, notes: QG_QGA_NOTES, theirNotes: QG_QGA_THEIRS, text: l('Black accepts with …dxc4. Follow the arrows: recover the loan without losing time.', 'Las negras aceptan con …dxc4. Sigue las flechas: recupera el préstamo sin perder tiempo.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_QGA_LINE, notes: QG_QGA_NOTES, theirNotes: QG_QGA_THEIRS, text: l('The Queen’s Gambit Accepted line from memory.', 'La línea del Gambito Aceptado de memoria.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_SLAV_LINE, notes: QG_SLAV_NOTES, theirNotes: QG_SLAV_THEIRS, text: l('Black chooses the Slav …c6. From memory — use the clean exchange setup.', 'Las negras eligen el eslavo …c6. De memoria: usa la estructura limpia del cambio.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_TARRASCH_LINE, notes: QG_TARRASCH_NOTES, theirNotes: QG_TARRASCH_THEIRS, text: l('Black strikes with the Tarrasch …c5. From memory — exchange, then pressure d5.', 'Las negras golpean con el Tarrasch …c5. De memoria: cambia y luego presiona d5.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_NF6_LINE, notes: QG_NF6_NOTES, theirNotes: QG_NF6_THEIRS, text: l('Black starts with …Nf6 and transposes later. From memory — recognise the same setup.', 'Las negras empiezan con …Cf6 y transponen después. De memoria: reconoce la misma estructura.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'guided', line: QG_QGA_LINE, notes: QG_QGA_NOTES, theirNotes: QG_QGA_THEIRS, text: l('Black accepts with …dxc4. Follow the arrows: recover the loan without losing time.', 'Las negras aceptan con …dxc4. Sigue las flechas: recupera el préstamo sin perder tiempo.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: QG_QGA_LINE, notes: QG_QGA_NOTES, theirNotes: QG_QGA_THEIRS, text: l('The Queen’s Gambit Accepted line from memory.', 'La línea del Gambito Aceptado de memoria.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: QG_SLAV_LINE, notes: QG_SLAV_NOTES, theirNotes: QG_SLAV_THEIRS, text: l('Black chooses the Slav …c6. From memory — use the clean exchange setup.', 'Las negras eligen el eslavo …c6. De memoria: usa la estructura limpia del cambio.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: QG_TARRASCH_LINE, notes: QG_TARRASCH_NOTES, theirNotes: QG_TARRASCH_THEIRS, text: l('Black strikes with the Tarrasch …c5. From memory — exchange, then pressure d5.', 'Las negras golpean con el Tarrasch …c5. De memoria: cambia y luego presiona d5.') },
+    { kind: 'walk', fen: HOME,
+          before: HOME_LAST, side: 'w', mode: 'recall', line: QG_NF6_LINE, notes: QG_NF6_NOTES, theirNotes: QG_NF6_THEIRS, text: l('Black starts with …Nf6 and transposes later. From memory — recognise the same setup.', 'Las negras empiezan con …Cf6 y transponen después. De memoria: reconoce la misma estructura.') },
     {
       kind: 'concept',
       fen: QG_TARGET,
+          before: QG_TARGET_LAST,
       text: l(
         'You have met five different replies. The question is always c4; the answer changes only when Black accepts, chooses the Slav, strikes with …c5, or delays …d5. Next: the strategic pawn maps.',
         'Has visto cinco respuestas distintas. La pregunta siempre es c4; la respuesta cambia solo si las negras aceptan, juegan el eslavo, golpean con …c5 o retrasan …d5. Siguiente: los mapas estratégicos.',
@@ -267,6 +297,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: GAMBIT,
+          before: GAMBIT_LAST,
         text: l(
           'White attacks Black’s central pawn with a wing pawn. If Black captures, the d-pawn leaves the centre; if Black declines, the pressure on d5 keeps asking a question.',
           'Las blancas atacan el peón central negro con un peón de flanco. Si las negras capturan, su peón d abandona el centro; si declinan, la presión sobre d5 sigue preguntando.',
@@ -277,6 +308,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: after('d4 d5 c4 dxc4 e3'),
+          before: lastMoveOf('d4 d5 c4 dxc4 e3'),
         text: l(
           'This is why it is not a true gambit. e3 opens the bishop, the c4 pawn is usually recovered at once, and Black’s d-pawn has already abandoned the centre.',
           'Por eso no es un verdadero gambito. e3 abre el alfil, el peón de c4 suele recuperarse enseguida y el peón d negro ya abandonó el centro.',
@@ -287,6 +319,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: CENTER,
+          before: CENTER_LAST,
         text: l(
           'The dream position: pawns on d4 and e4 own the middle. Black’s pieces get fewer squares, while White can choose e5, d5 or slow piece pressure next.',
           'La posición soñada: los peones en d4 y e4 dominan el centro. Las piezas negras tienen menos casillas, mientras las blancas pueden elegir e5, d5 o presión lenta.',
@@ -297,6 +330,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'quiz',
         fen: GAMBIT,
+          before: GAMBIT_LAST,
         text: l('Why is the Queen’s Gambit not really a gambit?', '¿Por qué el Gambito de Dama no es realmente un gambito?'),
         options: [
           l('Black cannot keep the extra pawn without wrecking their position', 'Las negras no pueden conservar el peón extra sin arruinar su posición'),
@@ -313,6 +347,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: SETUP,
+          before: SETUP_LAST,
         text: l(
           'Against ...e6, develop naturally: Nc3, Nf3, Bg5 and e3. Notice the order — the dark-squared bishop escapes before the e-pawn closes the diagonal.',
           'Contra ...e6, desarrolla natural: Cc3, Cf3, Ag5 y e3. Fíjate en el orden: el alfil de casillas oscuras sale antes de que el peón e cierre la diagonal.',
@@ -322,6 +357,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'quiz',
         fen: SETUP,
+          before: SETUP_LAST,
         text: l('Why does Bg5 usually come before e3?', '¿Por qué Ag5 suele venir antes de e3?'),
         options: [
           l('It pins a knight and keeps the bishop outside the pawn chain', 'Clava un caballo y mantiene el alfil fuera de la cadena de peones'),
@@ -338,6 +374,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: TARRASCH,
+          before: TARRASCH_LAST,
         text: l(
           'Black’s freeing idea is ...c5. If that break never arrives, the c8-bishop stays sleepy and White’s centre keeps squeezing. Your pieces should watch d4 and c5.',
           'La idea liberadora negra es ...c5. Si esa ruptura nunca llega, el alfil de c8 queda dormido y el centro blanco sigue ahogando. Tus piezas deben vigilar d4 y c5.',
@@ -348,6 +385,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'puzzle',
         fen: WAITING,
+          before: WAITING_LAST,
         text: l('Black waited for your bishop to move, then took on c4. Recover it cleanly.', 'Las negras esperaron a que movieras el alfil y luego tomaron en c4. Recupéralo limpiamente.'),
         moves: uci(WAITING, 'Bxc4'),
         why: l(
@@ -359,6 +397,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'quiz',
         fen: CENTER,
+          before: CENTER_LAST,
         text: l('What is White’s main strategic reward after Black gives up the centre?', '¿Cuál es la principal recompensa estratégica blanca cuando las negras abandonan el centro?'),
         options: [
           l('More space, easier development and central pawn breaks', 'Más espacio, desarrollo más fácil y rupturas centrales'),
@@ -375,6 +414,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'walk',
         fen: HOME,
+          before: HOME_LAST,
         side: 'w',
         mode: 'recall',
         line: QG_WAIT_WALK,
@@ -385,6 +425,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'puzzle',
         fen: QG_GREEDY,
+          before: QG_GREEDY_LAST,
         text: l('Black grabbed c4 and immediately protected it with …b5. Punish the greed before it consolidates.', 'Las negras tomaron c4 y lo protegieron enseguida con …b5. Castiga la avaricia antes de que se consolide.'),
         moves: uci(QG_GREEDY, 'a4'),
         why: l(
@@ -411,6 +452,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: CARLSBAD,
+          before: CARLSBAD_LAST,
         text: l(
           'After cxd5 exd5 you have the Carlsbad structure. White owns the half-open c-file; Black owns e-file counterplay. This pawn map tells you where both sides must play.',
           'Tras cxd5 exd5 aparece la estructura Carlsbad. Las blancas poseen la columna c semiabierta; las negras contraatacan en la columna e. Este mapa de peones indica dónde jugar.',
@@ -421,6 +463,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: MINORITY,
+          before: MINORITY_LAST,
         text: l(
           'The minority attack sounds backwards: two pawns attack three. Rooks swing to b1/c1, a4 fixes ...a6, then b4–b5 softens c6 and opens lines.',
           'El ataque de minoría suena al revés: dos peones atacan a tres. Las torres van a b1/c1, a4 fija ...a6 y luego b4-b5 ablanda c6 y abre líneas.',
@@ -431,6 +474,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'puzzle',
         fen: MINORITY,
+          before: MINORITY_LAST,
         text: l('Start the minority attack before Black’s knights settle.', 'Inicia el ataque de minoría antes de que los caballos negros se instalen.'),
         moves: uci(MINORITY, 'b4'),
         why: l(
@@ -443,6 +487,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'quiz',
         fen: MINORITY,
+          before: MINORITY_LAST,
         text: l('Why can two pawns successfully attack three?', '¿Por qué dos peones pueden atacar con éxito a tres?'),
         options: [
           l('They force exchanges that leave one isolated weakness behind', 'Provocan cambios que dejan atrás una debilidad aislada'),
@@ -459,6 +504,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: BLACK_E4,
+          before: BLACK_E4_LAST,
         text: l(
           'Black’s answer is piece activity: a knight lands on e4 and pieces slide toward your king. Do not panic at shadows — challenge the outpost and keep defending real threats.',
           'La respuesta negra es actividad: un caballo entra en e4 y las piezas se acercan a tu rey. No entres en pánico: desafía el puesto avanzado y defiende amenazas reales.',
@@ -469,6 +515,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: IQP,
+          before: IQP_LAST,
         text: l(
           'When Black exchanges on d4, recapturing with the e-pawn accepts an isolated queen pawn. The bargain: more active pieces, open c- and e-files, and a possible d5 break.',
           'Cuando las negras cambian en d4, retomar con el peón e acepta un peón dama aislado. El trato: piezas activas, columnas c y e abiertas y una posible ruptura d5.',
@@ -478,6 +525,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'quiz',
         fen: IQP,
+          before: IQP_LAST,
         text: l('Why would White willingly accept an isolated d-pawn?', '¿Por qué aceptarían las blancas un peón d aislado?'),
         options: [
           l('It buys activity, open files and central space', 'Compra actividad, columnas abiertas y espacio central'),
@@ -494,6 +542,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'puzzle',
         fen: E5_BREAK,
+          before: E5_BREAK_LAST,
         text: l('Black’s king is still central and your centre is ready. Strike first.', 'El rey negro sigue en el centro y tu centro está listo. Golpea primero.'),
         moves: uci(E5_BREAK, 'e5'),
         why: l(
@@ -506,6 +555,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'walk',
         fen: HOME,
+          before: HOME_LAST,
         side: 'w',
         mode: 'recall',
         line: QG_CARLSBAD_LINE,
@@ -516,6 +566,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'puzzle',
         fen: QG_MINORITY_A4,
+          before: QG_MINORITY_A4_LAST,
         text: l('The minority attack is ready and Black has played …a6. Fix the target before advancing b4.', 'El ataque de minoría está listo y las negras jugaron …a6. Fija el objetivo antes de avanzar b4.'),
         moves: uci(QG_MINORITY_A4, 'a4'),
         why: l(
@@ -542,6 +593,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: ELEPHANT_SETUP,
+          before: ELEPHANT_SETUP_LAST,
         text: l(
           'The pin on f6 looks absolute, so the d5 pawn seems free. It is a mirage: Black’s knight is allowed to move because the queen is ready to be “sacrificed”.',
           'La clavada en f6 parece absoluta, así que d5 parece gratis. Es un espejismo: el caballo negro puede moverse porque la dama está lista para “sacrificarse”.',
@@ -552,6 +604,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'quiz',
         fen: ELEPHANT_SETUP,
+          before: ELEPHANT_SETUP_LAST,
         text: l('Why must White not grab on d5 with the knight?', '¿Por qué no deben las blancas tomar en d5 con el caballo?'),
         options: [
           l('The pin is a trap: ...Nxd5 exposes White to a losing queen-and-bishop sequence', 'La clavada es trampa: ...Cxd5 expone a las blancas a una secuencia perdedora de dama y alfil'),
@@ -568,6 +621,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'puzzle',
         fen: ELEPHANT_BLUNDER,
+          before: ELEPHANT_BLUNDER_LAST,
         text: l('White has fallen for the Elephant Trap. Play Black’s punishment once so you never forget it.', 'Las blancas cayeron en la trampa del Elefante. Ejecuta una vez el castigo negro para no olvidarlo.'),
         moves: uci(ELEPHANT_BLUNDER, 'Nxd5'),
         why: l(
@@ -579,6 +633,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'concept',
         fen: CAMBRIDGE,
+          before: CAMBRIDGE_LAST,
         text: l(
           'Cambridge Springs: ...Qa5 unpins the f6-knight, pins your c3-knight and prepares ...Ne4 or ...Bb4. Respect the pressure; do not pretend nothing changed.',
           'Cambridge Springs: ...Da5 desclava el caballo f6, clava tu caballo c3 y prepara ...Ce4 o ...Ab4. Respeta la presión; no finjas que nada cambió.',
@@ -589,6 +644,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'quiz',
         fen: CAMBRIDGE,
+          before: CAMBRIDGE_LAST,
         text: l('What is White’s healthiest attitude to ...Qa5?', '¿Cuál es la actitud más sana ante ...Da5?'),
         options: [
           l('Unpin calmly, defend c3 and keep developing rather than panicking', 'Desclavar con calma, defender c3 y seguir desarrollando sin entrar en pánico'),
@@ -606,6 +662,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'puzzle',
         fen: QGA_C6,
+          before: QGA_C6_LAST,
         text: l('Black has chained the queenside pawns to keep the loot. Break the chain.', 'Las negras encadenaron los peones del flanco de dama para conservar el botín. Rompe la cadena.'),
         moves: uci(QGA_C6, 'axb5'),
         why: l(
@@ -618,6 +675,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'puzzle',
         fen: ZIGZAG,
+          before: ZIGZAG_LAST,
         text: l('Black’s bishop rushed to g4 for a pin. Zigzag to the weaknesses it abandoned.', 'El alfil negro corrió a g4 para clavar. Zigzaguea hacia las debilidades que abandonó.'),
         moves: uci(ZIGZAG, 'Qb3'),
         why: l(
@@ -630,6 +688,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'walk',
         fen: HOME,
+          before: HOME_LAST,
         side: 'w',
         mode: 'recall',
         line: QG_ELEPHANT_WALK,
@@ -640,6 +699,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
       {
         kind: 'puzzle',
         fen: QG_ELEPHANT_CHECK,
+          before: QG_ELEPHANT_CHECK_LAST,
         text: l('White has taken the “free” queen. Play the check that makes the Elephant Trap work.', 'Las blancas tomaron la dama “gratis”. Juega el jaque que hace funcionar la trampa del Elefante.'),
         moves: uci(QG_ELEPHANT_CHECK, 'Bb4+'),
         why: l(

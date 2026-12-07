@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
-import { ArrowRight, ArrowUUpLeft, ArrowUUpRight, CaretLeft, CaretRight, CheckCircle, FastForward, GraduationCap, Question, Star } from '@phosphor-icons/react'
+import { ArrowRight, ArrowUUpLeft, ArrowUUpRight, CaretLeft, CaretRight, CheckCircle, FastForward, GraduationCap, Lightbulb, Question, Star, Trophy } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, toast } from '../../ui/kit'
@@ -23,6 +23,7 @@ import { unlock } from '../achievements/achievements'
 import { describeWhy } from '../review/Coach'
 import { uciArrow } from '../../board/shapes'
 import { hasDrill, partAvailable } from './systems/drill'
+import { MethodCard, ShowMe } from './ShowMe'
 import { useWalk } from './useWalk'
 import { kvGet, kvSet } from '../../db/db'
 import { lessonItems, markMissed } from './practice'
@@ -68,7 +69,7 @@ interface FixItem {
 }
 const mistakesKey = (lessonId: string) => `lessonMistakes:${lessonId}`
 
-type State = 'playing' | 'wrong' | 'stepDone' | 'failed' | 'thinking'
+type State = 'playing' | 'wrong' | 'frozen' | 'stepDone' | 'failed' | 'thinking'
 /** teaching arrows in chessground's brushes: plans green, threats red, routes blue, the key idea yellow */
 const BRUSH: Record<Arrow['tone'], string> = { plan: 'green', threat: 'red', route: 'blue', key: 'yellow' }
 /** An engine score below this (centipawns, for the attacker) means a held draw is really held. */
@@ -77,6 +78,7 @@ const HOLD_MARGIN = 150
 /** A puzzle step's progress in the lesson's terms: the reply on its way still counts as playing. */
 function puzzleState(status: PuzzleStatus): State {
   if (status === 'wrong') return 'wrong'
+  if (status === 'frozen') return 'frozen'
   if (status === 'solved' || status === 'failed') return 'stepDone'
   return 'playing'
 }
@@ -241,7 +243,7 @@ export default function LessonPlayer() {
   // eslint-disable-next-line react-hooks/exhaustive-deps -- `attempt` is the retry counter
   const line = useMemo(() => (step?.kind === 'puzzle' ? { ...step } : null), [step, attempt])
   // usePuzzle plays the success sound itself
-  const pz = usePuzzle(line, { setupMove: false, onDone: saveStep })
+  const pz = usePuzzle(line, { setupMove: false, onDone: saveStep, showAnswerOnMiss: true })
   useEffect(() => {
     if (!line) return
     if (pz.status === 'wrong' && !wrongSeen.current) {
@@ -260,7 +262,11 @@ export default function LessonPlayer() {
     onDone: () => stepComplete(),
   })
   const state: State = line ? puzzleState(pz.status) : practiceState
-  const board = line ? pz : walkStep ? { fen: wk.fen, lastMove: wk.lastMove, highlights: wk.highlights } : { fen, lastMove, highlights }
+  const board = line
+    ? pz
+    : walkStep
+      ? { fen: wk.fen, lastMove: wk.lastMove, highlights: wk.highlights }
+      : { fen, lastMove: step && (step.kind === 'concept' || step.kind === 'quiz') && step.before ? step.before : lastMove, highlights }
 
   // quiz: one tap answers; right or wrong, the reason is shown — a wrong pick costs a star, never the lesson
   // a wrong pick is struck out and stays wrong; the step is done only once the right answer is chosen
@@ -284,9 +290,23 @@ export default function LessonPlayer() {
     }
   }
 
+  // the first hint marks the piece; the second draws the whole move, green, with the method beside it
+  const [practiceArrow, setPracticeArrow] = useState<{ uci: string; fen: string } | null>(null)
   // the board's teaching layer: concept and quiz steps draw at once, a puzzle once its move is found
   const drawn = step && (step.kind === 'concept' || step.kind === 'quiz' || (step.kind === 'puzzle' && state === 'stepDone')) ? step : null
-  const shapes = useMemo(() => (walkStep ? wk.shapes : drawn?.arrows?.map((a) => uciArrow(a.uci, BRUSH[a.tone]))), [walkStep, wk.shapes, drawn])
+  const shapes = useMemo(
+    () =>
+      practiceArrow
+        ? [uciArrow(practiceArrow.uci, 'green')]
+        : walkStep
+          ? wk.shapes
+          : line && pz.frozen
+            ? [uciArrow(pz.frozen.wrong, 'red')]
+            : line && pz.shown
+              ? [uciArrow(pz.shown.from + pz.shown.to, 'green')]
+              : drawn?.arrows?.map((a) => uciArrow(a.uci, BRUSH[a.tone])),
+    [walkStep, wk.shapes, drawn, line, pz.shown, pz.frozen, practiceArrow],
+  )
   const boardHighlights = useMemo(() => {
     if (!drawn?.marks?.length) return board.highlights
     const out = new Map(board.highlights)
@@ -375,6 +395,10 @@ export default function LessonPlayer() {
     setStacks({ canUndo: chess.current.history().length > 0, canRedo: redoStack.current.length > 0 })
   }, [])
   const undo = useCallback(() => {
+    if (step?.kind === 'puzzle' && pz.frozen) {
+      pz.undoFrozen()
+      return
+    }
     if (!step || step.kind !== 'practice') return
     if (!chess.current.history().length) return
     // drop any reply still on its way, then rewind to the player's own decision point
@@ -395,7 +419,7 @@ export default function LessonPlayer() {
     setHighlights(undefined)
     setState('playing')
     syncStacks()
-  }, [step, solver, syncStacks])
+  }, [step, solver, syncStacks, pz])
   const redo = useCallback(() => {
     if (!step || step.kind !== 'practice' || !redoStack.current.length) return
     let last: ReturnType<typeof playUci> = null
@@ -458,20 +482,25 @@ export default function LessonPlayer() {
     if (!step || state !== 'playing') return
     penalty('hints')
     if (step.kind === 'puzzle') {
-      pz.hint()
+      pz.hintOrShow()
     } else {
-      // a hint that arrives after the position moved on (the user played, the engine replied) is stale
       const asked = chess.current.fen()
       const mine = round.current
+      const escalate = practiceArrow?.fen === asked || [...(highlights?.keys() ?? [])].length > 0
       void sharedEngine()
         .search(asked, { depth: 14 })
         .then((r) => {
-          if (r.bestmove && mine === round.current && chess.current.fen() === asked) setHighlights(new Map([[parseUci(r.bestmove).from, 'hint-from']]))
+          if (!r.bestmove || mine !== round.current || chess.current.fen() !== asked) return
+          if (escalate) setPracticeArrow({ uci: r.bestmove, fen: asked })
+          else setHighlights(new Map([[parseUci(r.bestmove).from, 'hint-from']]))
         })
         .catch(() => undefined)
     }
   }
 
+  useEffect(() => {
+    if (practiceArrow && chess.current.fen() !== practiceArrow.fen) setPracticeArrow(null)
+  }, [fen, practiceArrow])
   // the resume read is one IndexedDB hop; rendering step one before it lands would flash and re-initialize
   // a right answer moves on by itself: a beat, or long enough to read its reason. Concepts are read
   // at your own pace (Next), and a wrong answer waits until it is right.
@@ -712,9 +741,22 @@ export default function LessonPlayer() {
                   </div>
                 )}
                 {step.kind === 'practice' && (
-                  <p className="mt-1 text-sm text-fg-3">
-                    {t('lessons.practice')} · {t('lessons.practiceGoal', { goal: t(`lessons.goal.${step.goal}`) })}
-                  </p>
+                  <>
+                    <div className="mt-2 flex flex-wrap items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-warn/60 bg-warn/15 px-3 py-1 text-sm font-extrabold" data-testid="goal-chip">
+                        <Trophy size={16} weight="fill" className="text-warn" /> {t('lessons.practiceGoal', { goal: t(`lessons.goal.${step.goal}`) })}
+                      </span>
+                      <span className="text-sm text-fg-3">{t('lessons.practice')}</span>
+                    </div>
+                    <MethodCard text={localize(lesson.intro, lang, `lessons.${lesson.id}.intro`)} />
+                    {practiceArrow && (
+                      <div className="pop mt-2 rounded-xl border-2 border-success-strong/60 bg-success-strong/10 px-3.5 py-2.5" data-testid="practice-theory">
+                        <p className="text-ui font-semibold leading-snug text-fg">
+                          <GlossaryText text={localize(step.text, lang, `lessons.${lesson.id}.steps.${keyIdx}`)} />
+                        </p>
+                      </div>
+                    )}
+                  </>
                 )}
                 {step.kind === 'quiz' && (
                   <>
@@ -754,6 +796,39 @@ export default function LessonPlayer() {
                     <TrainerStatus size="sm" tone="right" title={step.kind === 'practice' ? t('lessons.success') : t('lessons.wellDone')} />
                   )}
                   {state === 'failed' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.failure')} />}
+                  {state === 'frozen' && step.kind === 'puzzle' && (
+                    <div className="pop mt-2 rounded-xl border-2 border-danger/60 bg-danger/10 px-3.5 py-3" data-testid="frozen-mistake">
+                      <p className="text-base font-extrabold text-danger">{t('lessons.frozen.title')}</p>
+                      {step.why ? (
+                        <p className="mt-1 text-ui font-semibold leading-snug text-fg">
+                          <GlossaryText text={localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
+                        </p>
+                      ) : null}
+                      <div className="mt-2 flex gap-2">
+                        <button className="btn btn-primary min-h-11 flex-1 font-bold" onClick={() => pz.undoFrozen()} data-testid="frozen-undo">
+                          <ArrowUUpLeft size={18} weight="bold" /> {t('lessons.frozen.undo')}
+                        </button>
+                        <button
+                          className="btn min-h-11 flex-1 font-bold"
+                          onClick={() => {
+                            pz.undoFrozen()
+                            penalty('hints')
+                            pz.show()
+                          }}
+                          data-testid="frozen-show"
+                        >
+                          <Lightbulb size={18} weight="bold" /> {t('practice.showMe')}
+                        </button>
+                      </div>
+                    </div>
+                  )}
+                  {step.kind === 'puzzle' && state !== 'stepDone' && state !== 'frozen' && (
+                    <ShowMe
+                      shown={pz.shown}
+                      logic={step.why ? localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`) : null}
+                      onShow={state === 'playing' ? () => (penalty('hints'), pz.show()) : undefined}
+                    />
+                  )}
                   {state === 'stepDone' && (step.kind === 'quiz' || (step.kind === 'puzzle' && step.why)) && (
                     <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="lesson-why">
                       <p className="text-ui font-semibold leading-snug text-fg">

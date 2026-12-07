@@ -1,6 +1,6 @@
 import type { Lesson } from '../lessonData'
 import type { SystemInfo } from './index'
-import { after, arrows, l, marks, uci } from './build'
+import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 
 // Sources studied: GM Igor Smirnov King's Indian lessons, GothamChess King's Indian setup,
 // Silman "How to Reassess Your Chess" (space, closed centres and King's Indian structures),
@@ -15,6 +15,7 @@ export const KINGS_INDIAN_INFO: SystemInfo = {
 }
 
 const START = after('')
+const START_LAST = lastMoveOf('')
 const KID_MAIN = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6'
 const KID_SAMISCH = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f3 O-O Be3 c5'
 const KID_FOUR_PAWNS = 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f4 O-O Nf3 Na6 Be2 e5'
@@ -58,6 +59,156 @@ const KID_LONDON_NOTES = {
   13: l('Strike e5 before the London pieces settle; both bishops can become targets.', 'Golpea con e5 antes de que las piezas del London se asienten; ambos alfiles pueden volverse blancos.'),
 }
 
+const KID_C4_THEIR_OPENING = {
+  0: l(
+    'White claims the centre and opens the queen’s bishop, but gives you a fixed target. You answer …Nf6 and fight for e4.',
+    'Las blancas reclaman el centro y abren el alfil de dama, pero te dan un objetivo fijo. Respondes …Nf6 y luchas por e4.',
+  ),
+  2: l(
+    'White adds queenside space and controls d5, but loosens d4. You answer …g6 and prepare the long-diagonal bishop.',
+    'Las blancas añaden espacio en el flanco de dama y controlan d5, pero debilitan d4. Respondes …g6 y preparas el alfil de la gran diagonal.',
+  ),
+}
+
+const KID_SPACE_THEIR_OPENING = {
+  ...KID_C4_THEIR_OPENING,
+  4: l(
+    'White develops and supports e4, but the knight blocks the c-pawn. You answer …Bg7 and point at the centre.',
+    'Las blancas desarrollan y apoyan e4, pero el caballo bloquea el peón c. Respondes …Bg7 y apuntas al centro.',
+  ),
+  6: l(
+    'White builds a broad centre and threatens e5, but creates a target chain. You answer …d6, restraining the advance.',
+    'Las blancas construyen un centro amplio y amenazan e5, pero crean una cadena objetivo. Respondes …d6, frenando el avance.',
+  ),
+}
+
+const KID_MAIN_THEIR_NOTES = {
+  ...KID_SPACE_THEIR_OPENING,
+  8: l(
+    'White develops naturally and controls e5, but commits before knowing your central break. You castle before challenging d4.',
+    'Las blancas desarrollan de forma natural y controlan e5, pero se comprometen antes de conocer tu ruptura central. Te enrocas antes de desafiar d4.',
+  ),
+  10: l(
+    'White develops quietly and keeps the centre flexible, but allows …e5. You strike at once before the pieces coordinate.',
+    'Las blancas desarrollan con calma y mantienen el centro flexible, pero permiten …e5. Golpeas de inmediato antes de que las piezas se coordinen.',
+  ),
+  12: l(
+    'White secures the king and waits for your central choice, but surrenders the initiative. You answer …Nc6, attacking d4 and e5.',
+    'Las blancas ponen a salvo al rey y esperan tu elección central, pero ceden la iniciativa. Respondes …Nc6, atacando d4 y e5.',
+  ),
+}
+
+const KID_SAMISCH_THEIR_NOTES = {
+  ...KID_SPACE_THEIR_OPENING,
+  8: l(
+    'White reinforces e4 and builds a wall, but weakens dark squares and slows development. You castle before hitting the chain.',
+    'Las blancas refuerzan e4 y construyen un muro, pero debilitan las casillas oscuras y ralentizan el desarrollo. Te enrocas antes de golpear la cadena.',
+  ),
+  10: l(
+    'White develops and protects d4, but shows the attacking setup early. You answer …c5, attacking the base of the wall.',
+    'Las blancas desarrollan y protegen d4, pero muestran pronto la formación de ataque. Respondes …c5, atacando la base del muro.',
+  ),
+}
+
+const KID_FOUR_PAWNS_THEIR_NOTES = {
+  ...KID_SPACE_THEIR_OPENING,
+  8: l(
+    'White takes maximum space and threatens e5, but the pawn avalanche is loose. You castle before attacking its base.',
+    'Las blancas toman el máximo espacio y amenazan e5, pero la avalancha de peones es endeble. Te enrocas antes de atacar su base.',
+  ),
+  10: l(
+    'White develops and supports e5, but leaves the huge centre dependent on pieces. You answer …Na6, heading for c5 before …e5.',
+    'Las blancas desarrollan y apoyan e5, pero dejan el enorme centro dependiente de las piezas. Respondes …Na6, camino de c5 antes de …e5.',
+  ),
+  12: l(
+    'White develops and prepares castling, but gives you one more tempo. You answer …e5 and challenge the broad centre.',
+    'Las blancas desarrollan y preparan el enroque, pero te dan un tiempo más. Respondes …e5 y desafías el amplio centro.',
+  ),
+}
+
+const KID_FIANCHETTO_THEIR_NOTES = {
+  ...KID_C4_THEIR_OPENING,
+  4: l(
+    'White develops flexibly and avoids committing the centre, but allows your shell. You answer …Bg7 without fearing e4 yet.',
+    'Las blancas desarrollan con flexibilidad y evitan comprometer el centro, pero permiten tu coraza. Respondes …Bg7 sin temer aún e4.',
+  ),
+  6: l(
+    'White mirrors your fianchetto and controls the long diagonal, but grants time for development. You castle before choosing the central break.',
+    'Las blancas imitan tu fianchetto y controlan la gran diagonal, pero te conceden tiempo para el desarrollo. Enrocas antes de elegir la ruptura central.',
+  ),
+  8: l(
+    'White completes the long-diagonal shell, but still has no broad centre. You answer …d6 and keep …e5 and …c5 available.',
+    'Las blancas completan la estructura de la gran diagonal, pero aún no tienen un centro amplio. Respondes …d6 y mantienes disponibles …e5 y …c5.',
+  ),
+  10: l(
+    'White castles into a flexible position, but the lack of central tension gives you freedom. You answer …Nc6 and pressure d4.',
+    'Las blancas se enrocan en una posición flexible, pero la falta de tensión central te da libertad. Respondes …Nc6 y presionas d4.',
+  ),
+}
+
+const KID_LONDON_THEIR_NOTES = {
+  0: l(
+    'White claims the centre and opens the queen’s bishop, but gives you a fixed target. You answer …Nf6 and fight for e4.',
+    'Las blancas reclaman el centro y abren el alfil de dama, pero te dan un objetivo fijo. Respondes …Nf6 y luchas por e4.',
+  ),
+  2: l(
+    'White develops outside the pawn chain and eyes c7, but abandons central ambition. You answer …g6 and build the King’s Indian shell.',
+    'Las blancas desarrollan fuera de la cadena de peones y apuntan a c7, pero abandonan la ambición central. Respondes …g6 y construyes la estructura de la India de Rey.',
+  ),
+  4: l(
+    'White solidifies d4 and keeps the structure safe, but plays without central ambition. You answer …Bg7 and prepare …e5.',
+    'Las blancas consolidan d4 y mantienen la estructura segura, pero juegan sin ambición central. Respondes …Bg7 y preparas …e5.',
+  ),
+  6: l(
+    'White develops toward the kingside and eyes h7, but does not contest e4 strongly. You answer …d6, preparing …e5.',
+    'Las blancas desarrollan hacia el flanco de rey y apuntan a h7, pero no disputan e4 con fuerza. Respondes …d6, preparando …e5.',
+  ),
+  8: l(
+    'White reinforces d4 in the familiar pyramid, but cedes a tempo to your development. You castle before breaking with …e5.',
+    'Las blancas refuerzan d4 en la conocida pirámide, pero ceden un tiempo a tu desarrollo. Te enrocas antes de romper con …e5.',
+  ),
+  10: l(
+    'White develops and guards e5, but the London structure remains passive. You answer …Nc6 and increase pressure on d4.',
+    'Las blancas desarrollan y defienden e5, pero la estructura London sigue siendo pasiva. Respondes …Nc6 y aumentas la presión sobre d4.',
+  ),
+  12: l(
+    'White completes the quiet setup, but the knights cannot control e5 enough. You answer …e5, seizing the freeing break.',
+    'Las blancas completan la formación tranquila, pero los caballos no controlan e5 lo suficiente. Respondes …e5, tomando la ruptura liberadora.',
+  ),
+}
+
+const KID_STORM_THEIR_NOTES = {
+  ...KID_MAIN_THEIR_NOTES,
+  14: l(
+    'White gains space and attacks your knight, but closes the centre and frees your kingside pawn storm. You retreat …Ne7.',
+    'Las blancas ganan espacio y atacan tu caballo, pero cierran el centro y liberan tu avalancha de peones en el flanco de rey. Retrocedes …Ne7.',
+  ),
+  16: l(
+    'White reroutes the knight for queenside play, but leaves the kingside less guarded. You answer …Nd7 and prepare …f5.',
+    'Las blancas reubican el caballo para el juego en el flanco de dama, pero dejan el flanco de rey menos defendido. Respondes …Nd7 y preparas …f5.',
+  ),
+  18: l(
+    'White develops and supports the queenside advance, but does not stop your break. You answer …f5 and start the king hunt.',
+    'Las blancas desarrollan y apoyan el avance en el flanco de dama, pero no impiden tu ruptura. Respondes …f5 e inicias la caza del rey.',
+  ),
+}
+
+const KID_SAMISCH_DEEP_THEIR_NOTES = {
+  ...KID_SAMISCH_THEIR_NOTES,
+  12: l(
+    'White closes the centre and grabs space, but creates a clear target chain. You answer …e6 and undermine it immediately.',
+    'Las blancas cierran el centro y ganan espacio, pero crean una cadena de objetivos clara. Respondes …e6 y la socavas de inmediato.',
+  ),
+  14: l(
+    'White connects heavy pieces and eyes the kingside, but cannot maintain every central pawn. You answer …exd5 and open lines.',
+    'Las blancas conectan las piezas pesadas y apuntan al flanco de rey, pero no pueden mantener todos los peones centrales. Respondes …exd5 y abres líneas.',
+  ),
+  16: l(
+    'White recaptures and keeps central space, but opens the e-file for counterplay. You answer …Re8 with immediate pressure.',
+    'Las blancas recapturan y mantienen espacio central, pero abren la columna e para el contrajuego. Respondes …Re8 con presión inmediata.',
+  ),
+}
+
 const KID_SETUP: Lesson = {
   id: 'kings-indian-setup',
   category: 'systems',
@@ -73,6 +224,7 @@ const KID_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: after(KID_MAIN),
+          before: lastMoveOf(KID_MAIN),
       text: l(
         'This is the target: knight f6, bishop g7, king safe, pawns g6 and d6, then …e5 and …Nc6 hitting back. White owns space; you own the counterpunch.',
         'Este es el objetivo: caballo f6, alfil g7, rey seguro, peones g6 y d6, y luego …e5 y …Cc6 contraatacando. Las blancas poseen espacio; tú posees el contragolpe.',
@@ -80,11 +232,14 @@ const KID_SETUP: Lesson = {
       arrows: [...arrows('plan', 'e5d4 f7f5'), ...arrows('key', 'g7b2')],
       marks: [...marks('key', 'd4'), ...marks('key', 'e5')],
     },
-    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: KID_MAIN, notes: KID_MAIN_NOTES, text: l('Play the Classical main line by hand. Follow the arrows and read why each Black move belongs.', 'Juega la línea principal Clásica con tus manos. Sigue las flechas y lee por qué pertenece cada jugada negra.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_MAIN, notes: KID_MAIN_NOTES, text: l('Now rebuild the Classical setup from memory, without help.', 'Ahora reconstruye la estructura contra la Clásica de memoria, sin ayuda.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'guided', line: KID_MAIN, notes: KID_MAIN_NOTES, theirNotes: KID_MAIN_THEIR_NOTES, text: l('Play the Classical main line by hand. Follow the arrows and read why each Black move belongs.', 'Juega la línea principal Clásica con tus manos. Sigue las flechas y lee por qué pertenece cada jugada negra.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: KID_MAIN, notes: KID_MAIN_NOTES, theirNotes: KID_MAIN_THEIR_NOTES, text: l('Now rebuild the Classical setup from memory, without help.', 'Ahora reconstruye la estructura contra la Clásica de memoria, sin ayuda.') },
     {
       kind: 'quiz',
       fen: after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3'),
+          before: lastMoveOf('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3'),
       text: l('Why does Black usually castle before launching the central counterpunch?', '¿Por qué suelen enrocarse las negras antes de lanzar el contragolpe central?'),
       options: [
         l('The centre may open, so the king must be safe first', 'El centro puede abrirse, así que el rey debe estar seguro primero'),
@@ -98,14 +253,20 @@ const KID_SETUP: Lesson = {
       ),
       arrows: arrows('key', 'e8g8'),
     },
-    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: KID_SAMISCH, notes: KID_SAMISCH_NOTES, text: l('White chooses the Sämisch wall with f3. Same shell, sharper central answer.', 'Las blancas eligen el muro Sämisch con f3. Misma estructura, respuesta central más afilada.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_SAMISCH, notes: KID_SAMISCH_NOTES, text: l('Recall the Sämisch answer from move one.', 'Recuerda la respuesta a la Sämisch desde la primera jugada.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_FOUR_PAWNS, notes: KID_FOUR_PAWNS_NOTES, text: l('White builds the Four Pawns centre. Recall the knight route and the strike.', 'Las blancas construyen el centro de los Cuatro Peones. Recuerda la ruta del caballo y el golpe.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_FIANCHETTO, notes: KID_FIANCHETTO_NOTES, text: l('White fianchettoes quietly. Recall the flexible setup with …Nc6.', 'Las blancas fianchettan con calma. Recuerda la estructura flexible con …Cc6.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: KID_LONDON, notes: KID_LONDON_NOTES, text: l('A London player appears. Recall how the King’s Indian setup strikes it.', 'Aparece un jugador de London. Recuerda cómo la estructura india de rey lo golpea.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'guided', line: KID_SAMISCH, notes: KID_SAMISCH_NOTES, theirNotes: KID_SAMISCH_THEIR_NOTES, text: l('White chooses the Sämisch wall with f3. Same shell, sharper central answer.', 'Las blancas eligen el muro Sämisch con f3. Misma estructura, respuesta central más afilada.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: KID_SAMISCH, notes: KID_SAMISCH_NOTES, theirNotes: KID_SAMISCH_THEIR_NOTES, text: l('Recall the Sämisch answer from move one.', 'Recuerda la respuesta a la Sämisch desde la primera jugada.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: KID_FOUR_PAWNS, notes: KID_FOUR_PAWNS_NOTES, theirNotes: KID_FOUR_PAWNS_THEIR_NOTES, text: l('White builds the Four Pawns centre. Recall the knight route and the strike.', 'Las blancas construyen el centro de los Cuatro Peones. Recuerda la ruta del caballo y el golpe.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: KID_FIANCHETTO, notes: KID_FIANCHETTO_NOTES, theirNotes: KID_FIANCHETTO_THEIR_NOTES, text: l('White fianchettoes quietly. Recall the flexible setup with …Nc6.', 'Las blancas fianchettan con calma. Recuerda la estructura flexible con …Cc6.') },
+    { kind: 'walk', fen: START,
+          before: START_LAST, side: 'b', mode: 'recall', line: KID_LONDON, notes: KID_LONDON_NOTES, theirNotes: KID_LONDON_THEIR_NOTES, text: l('A London player appears. Recall how the King’s Indian setup strikes it.', 'Aparece un jugador de London. Recuerda cómo la estructura india de rey lo golpea.') },
     {
       kind: 'concept',
       fen: after(KID_MAIN),
+          before: lastMoveOf(KID_MAIN),
       text: l(
         'Five White systems, one Black identity: …Nf6, …g6, …Bg7, …d6 and castling first. Then strike — …e5 against the Classical, …c5 against the Sämisch, and piece pressure against the rest.',
         'Cinco sistemas blancos, una identidad negra: …Cf6, …g6, …Ag7, …d6 y primero el enroque. Luego golpea: …e5 contra la Clásica, …c5 contra la Sämisch y presión de piezas contra el resto.',
@@ -211,14 +372,17 @@ export const KINGS_INDIAN: Lesson[] = [
       {
         kind: 'walk',
         fen: START,
+          before: START_LAST,
         side: 'b',
         mode: 'recall',
         line: KID_MAIN,
+        theirNotes: KID_MAIN_THEIR_NOTES,
         text: l('Rebuild the Classical King’s Indian from move one until …Nc6. This is the launch position.', 'Reconstruye la India de Rey contra la Clásica desde la primera jugada hasta …Cc6. Esta es la posición de lanzamiento.'),
       },
       {
         kind: 'puzzle',
         fen: after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Na6 d5 Nc5 Qc2'),
+          before: lastMoveOf('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Na6 d5 Nc5 Qc2'),
         text: l('White wants b4 to chase your knight away. Secure the outpost before continuing.', 'Las blancas quieren b4 para expulsar tu caballo. Asegura el puesto antes de continuar.'),
         moves: uci(after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Na6 d5 Nc5 Qc2'), 'a5'),
         why: l(
@@ -320,14 +484,17 @@ export const KINGS_INDIAN: Lesson[] = [
       {
         kind: 'walk',
         fen: START,
+          before: START_LAST,
         side: 'b',
         mode: 'recall',
         line: KID_STORM_START,
+        theirNotes: KID_STORM_THEIR_NOTES,
         text: l('Recall the full Classical route from move one until the …f5 break is on the board.', 'Recuerda toda la ruta contra la Clásica desde la primera jugada hasta colocar la ruptura …f5 en el tablero.'),
       },
       {
         kind: 'puzzle',
         fen: after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5 f3'),
+          before: lastMoveOf('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5 f3'),
         text: l('White has reinforced e4 with f3. Close the centre and begin the kingside race.', 'Las blancas reforzaron e4 con f3. Cierra el centro y comienza la carrera del flanco de rey.'),
         moves: uci(after('d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5 f3'), 'f4'),
         why: l(
@@ -424,14 +591,17 @@ export const KINGS_INDIAN: Lesson[] = [
       {
         kind: 'walk',
         fen: START,
+          before: START_LAST,
         side: 'b',
         mode: 'recall',
         line: KID_SAMISCH_DEEP,
+        theirNotes: KID_SAMISCH_DEEP_THEIR_NOTES,
         text: l('Recall the anti-Sämisch route from move one: castle, strike with …c5, then open the centre with …e6.', 'Recuerda la ruta anti-Sämisch desde la primera jugada: enroca, golpea con …c5 y luego abre el centro con …e6.'),
       },
       {
         kind: 'puzzle',
         fen: after('d4 Nf6 Bf4 g6 e3 Bg7 Bd3 d6 c3 O-O Nf3 Nc6 Nbd2'),
+          before: lastMoveOf('d4 Nf6 Bf4 g6 e3 Bg7 Bd3 d6 c3 O-O Nf3 Nc6 Nbd2'),
         text: l('The London pieces have settled behind their pawns. Strike the centre before they become comfortable.', 'Las piezas del London se instalaron detrás de sus peones. Golpea el centro antes de que se sientan cómodas.'),
         moves: uci(after('d4 Nf6 Bf4 g6 e3 Bg7 Bd3 d6 c3 O-O Nf3 Nc6 Nbd2'), 'e5'),
         why: l(

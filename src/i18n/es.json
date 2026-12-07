@@ -612,7 +612,8 @@
       "oppMistake": "Un error — ¿cómo lo castigas?",
       "oppConcession": "Inferior — ¿cómo sacas ventaja?",
       "whatFollows": "Lo que sigue",
-      "logicTrain": "La lógica hasta aquí"
+      "logicTrain": "La lógica hasta aquí",
+      "restartWalk": "Reiniciar la línea"
     },
     "packs": {
       "title": "Repertorios de inicio",
@@ -919,7 +920,11 @@
       "waiting_other": "{{count}} errores por corregir",
       "start": "Corregirlos ya"
     },
-    "quizTryAgain": "Incorrecto — elige otra vez"
+    "quizTryAgain": "Incorrecto — elige otra vez",
+    "frozen": {
+      "title": "Esa no — mira la posición que deja",
+      "undo": "Retírala"
+    }
   },
   "analysis": {
     "title": "Tablero de análisis",
@@ -1648,7 +1653,11 @@
     "due_one": "{{count}} repaso pendiente",
     "due_other": "{{count}} repasos pendientes",
     "start": "Empezar",
-    "best": "Mejor {{score}}%"
+    "best": "Mejor {{score}}%",
+    "method": "El método",
+    "showMe": "Muéstrame la jugada",
+    "rightMove": "La jugada correcta: {{san}}",
+    "logic": "La lógica"
   },
   "glossary": {
     "title": "Glosario",
