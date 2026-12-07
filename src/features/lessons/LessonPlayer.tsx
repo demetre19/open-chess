@@ -23,6 +23,7 @@ import { unlock } from '../achievements/achievements'
 import { describeWhy } from '../review/Coach'
 import { uciArrow } from '../../board/shapes'
 import { hasDrill, partAvailable } from './systems/drill'
+import { teachingSquares } from './visualAids'
 import { MethodCard, ShowMe } from './ShowMe'
 import { useWalk } from './useWalk'
 import { kvGet, kvSet } from '../../db/db'
@@ -221,7 +222,13 @@ export default function LessonPlayer() {
     [lesson],
   )
 
-  const saveStep = () => void saveProgress(stepIdx + 1, stepIdx === lesson!.steps.length - 1)
+  // steps solved this session: going back to one re-shows the answer instead of a blank board —
+  // the review the finish used to whisk away
+  const solvedSteps = useRef(new Set<number>())
+  const saveStep = () => {
+    solvedSteps.current.add(stepIdx)
+    void saveProgress(stepIdx + 1, stepIdx === lesson!.steps.length - 1)
+  }
 
   // where the learner is, saved on every step change: leaving, reloading or switching screens
   // returns you to this exact step. A finished lesson reopens at its start, for review.
@@ -308,11 +315,14 @@ export default function LessonPlayer() {
     [walkStep, wk.shapes, drawn, line, pz.shown, pz.frozen, practiceArrow],
   )
   const boardHighlights = useMemo(() => {
-    if (!drawn?.marks?.length) return board.highlights
+    // endgame geometry drawn on the board: the queen's box, the pawn's square
+    const aids = teachingSquares(board.fen)
     const out = new Map(board.highlights)
+    if (aids) for (const [sq, cls] of aids) out.set(sq, out.get(sq) ? `${out.get(sq)} ${cls}` : cls)
+    if (!drawn?.marks?.length) return out.size ? out : board.highlights
     for (const m of drawn.marks) out.set(m.square, m.tone === 'key' ? 'mark-key' : 'mark-weak')
     return out
-  }, [drawn, board.highlights])
+  }, [drawn, board.highlights, board.fen])
 
   const engineReply = async () => {
     if (!step || step.kind !== 'practice') return
@@ -501,6 +511,13 @@ export default function LessonPlayer() {
   useEffect(() => {
     if (practiceArrow && chess.current.fen() !== practiceArrow.fen) setPracticeArrow(null)
   }, [fen, practiceArrow])
+  useEffect(() => {
+    if (step?.kind === 'puzzle' && solvedSteps.current.has(stepIdx)) {
+      const id = window.setTimeout(() => pz.reveal(), 500)
+      return () => window.clearTimeout(id)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- fires once per step entry
+  }, [stepIdx, attempt])
   // the resume read is one IndexedDB hop; rendering step one before it lands would flash and re-initialize
   // a right answer moves on by itself: a beat, or long enough to read its reason. Concepts are read
   // at your own pace (Next), and a wrong answer waits until it is right.
@@ -585,6 +602,7 @@ export default function LessonPlayer() {
             lastMove={board.lastMove}
             highlights={boardHighlights}
             shapes={shapes}
+            premoves
             movable={
               finished || state !== 'playing'
                 ? 'none'

@@ -257,6 +257,13 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     setStatus('playing')
   }, [lastPlayed])
 
+  /** Reviewing a step already solved: the answer drawn again — never a miss, never a penalty. */
+  const reveal = useCallback(() => {
+    if (!puzzle || status === 'loading') return
+    setShown(answer())
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- answer reads refs only
+  }, [puzzle, status])
+
   /** Learning mode's "show me": the right move drawn and named — a miss, then it must be played. */
   const show = useCallback(() => {
     if (!puzzle || status !== 'playing') return
@@ -301,7 +308,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     )
   }, [puzzle, status, finish, lastPlayed])
 
-  const actions = { solverColor, onMove, hint, show, showSolution, undoFrozen, hintOrShow }
+  const actions = { solverColor, onMove, hint, show, showSolution, undoFrozen, hintOrShow, reveal }
   if (puzzle && owner !== puzzle) return { fen: puzzle.fen, lastMove: puzzle.before ?? null, status: 'loading' as PuzzleStatus, highlights: undefined, failed: false, shown: null, frozen: null, ...actions }
   return { fen, lastMove, status, highlights, failed, shown, frozen: frozen.current, ...actions }
 }

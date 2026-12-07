@@ -641,6 +641,17 @@ cg-board {
 cg-board square.last-move {
   background-color: var(--sq-last);
 }
+/* the queen-endgame box: the trapped king's rectangle, shrinking as the wall closes */
+cg-board square.in-box {
+  background-image: linear-gradient(rgba(80, 140, 255, 0.22), rgba(80, 140, 255, 0.22));
+}
+/* the pawn's square: green when the defending king stands inside it (caught), amber when outside (it runs) */
+cg-board square.in-square-caught {
+  background-image: linear-gradient(rgba(60, 200, 110, 0.24), rgba(60, 200, 110, 0.24));
+}
+cg-board square.in-square-runs {
+  background-image: linear-gradient(rgba(255, 170, 40, 0.26), rgba(255, 170, 40, 0.26));
+}
 cg-board square.selected {
   background-color: rgba(255, 255, 51, 0.5);
 }

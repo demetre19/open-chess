@@ -14,6 +14,7 @@ import { useSettings } from '../../settings'
 import { kvGet, kvSet } from '../../db/db'
 import { usePuzzle } from '../puzzles/usePuzzle'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
+import { teachingSquares } from './visualAids'
 import { MethodCard, ShowMe } from './ShowMe'
 import { useWalk } from './useWalk'
 import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
@@ -200,6 +201,14 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   const left = queue?.length ?? 0
   const progress = total ? Math.min(1, (outcomes.current.size + (done ? 1 : 0)) / total) : 0
 
+  const boxedHighlights = useMemo(() => {
+    const aids = board.fen ? teachingSquares(board.fen) : null
+    if (!aids) return board.highlights
+    const out = new Map(board.highlights)
+    for (const [sq, cls] of aids) out.set(sq, out.get(sq) ? `${out.get(sq)} ${cls}` : cls)
+    return out
+  }, [board.highlights, board.fen])
+
   const textKey = item ? `lessons.${item.lessonId}` : ''
   const prompt = !step || !item
     ? ''
@@ -230,9 +239,10 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
           fen={board.fen || 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'}
           orientation={orientation}
           lastMove={board.lastMove}
-          highlights={board.highlights}
+          highlights={boxedHighlights}
           shapes={shapes}
           movable={summary ? 'none' : movable}
+          premoves
           onMove={onMove}
         />
       }

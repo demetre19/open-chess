@@ -1,4 +1,5 @@
 import { useMemo } from 'react'
+import { teachingSquares } from '../lessons/visualAids'
 import { TurnBadge } from '../../board/TurnBadge'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
@@ -72,11 +73,12 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
     <BoardLayout
       board={
         <Board
+          premoves
           key={drill.cardNo}
           fen={drill.fen}
           orientation={drill.userColor}
           lastMove={drill.lastMove}
-          highlights={drill.highlights}
+          highlights={withAids(drill.highlights, drill.fen)}
           movable={drill.phase === 'playing' ? drill.userColor : 'none'}
           onMove={drill.onMove}
         />
@@ -159,4 +161,13 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
       }
     />
   )
+}
+
+/** the endgame's geometry tinted on the board: the queen's box, the pawn's square */
+function withAids(highlights: Map<string, string> | undefined, fen: string): Map<string, string> | undefined {
+  const aids = teachingSquares(fen)
+  if (!aids) return highlights
+  const out = new Map(highlights)
+  for (const [sq, cls] of aids) out.set(sq, out.get(sq) ? `${out.get(sq)} ${cls}` : cls)
+  return out
 }

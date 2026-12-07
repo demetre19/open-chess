@@ -290,6 +290,7 @@ export default function DrillTrainer() {
       board={
         <div className="relative">
           <Board
+            premoves
             fen={drill.fen}
             orientation={side}
             lastMove={drill.lastMove}
@@ -388,7 +389,7 @@ export default function DrillTrainer() {
             )}
             {drill.lastOpponent && drill.phase !== 'session-done' && <DeviationVerdict fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} />}
             {/* every reason of this walk, yours and theirs, from move one — the newest stands out */}
-            {drill.phase !== 'session-done' && <LogicTrain steps={train} />}
+            <LogicTrain steps={train} />
             {system && drill.phase !== 'session-done' && drill.lastCorrect && <WhatFollows system={system} fen={drill.fen} />}
             {drill.phase === 'session-done' && (
               <div className="pop">
