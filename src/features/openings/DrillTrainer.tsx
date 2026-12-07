@@ -6,17 +6,17 @@ import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
 import { useDrill } from './useDrill'
-import { whyMove, type Why } from './whyMove'
+import { whyMove, whyText } from './whyMove'
 import { levelProgress } from '../xp'
 import { LevelChip } from '../LevelChip'
 import { packTheory } from './theory'
 import { packNote, packAtPosition } from './starterPacks'
 import { accuracyByPosition } from './accuracy'
+import { measureDeviation } from './evalCache'
 import { localize, localizeList } from '../../i18n/content'
 import type { Lang } from '../../settings'
 import { xpTotal } from '../xp'
 import { latestOpening } from './openingsData'
-import { ROLE_BY_LETTER } from '../../chess/pieces'
 import { Lightbulb } from '@phosphor-icons/react'
 import { sessionTarget } from './drill'
 import { db, type RepertoireRow } from '../../db/db'
@@ -34,35 +34,6 @@ function XpPops({ pops }: { pops: { id: number; amount: number }[] }) {
       ))}
     </span>
   )
-}
-
-/** The move just recalled, explained in principle language: the why at the exact moment it lands. */
-function whyText(w: Why, t: ReturnType<typeof useTranslation>['t']): string {
-  const piece = (p: keyof typeof ROLE_BY_LETTER) => t(`common.piece.${ROLE_BY_LETTER[p]}`)
-  switch (w.key) {
-    case 'castleKing':
-      return t('openings.why.castleKing')
-    case 'castleQueen':
-      return t('openings.why.castleQueen')
-    case 'capture':
-      return t('openings.why.capture', { piece: piece(w.piece) })
-    case 'fork':
-      return t('openings.why.fork')
-    case 'pin':
-      return t('openings.why.pin', { piece: piece(w.pinned.piece) })
-    case 'attacks':
-      return t('openings.why.attacks', { piece: piece(w.piece) })
-    case 'develops':
-      return t('openings.why.develops', { piece: piece(w.piece) })
-    case 'centerPawn':
-      return t('openings.why.centerPawn')
-    case 'fianchetto':
-      return t('openings.why.fianchetto')
-    case 'fightsCenter':
-      return t('openings.why.fightsCenter')
-    default:
-      return t('openings.why.solidMove')
-  }
 }
 
 /**
@@ -151,6 +122,24 @@ function OpponentLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
   }
   if (!reasons.length) return null
   return <p className="mt-1.5 text-xs italic text-fg-3">{t('openings.drill.oppDid', { what: reasons.map((w) => whyText(w, t)).join(' ') })}</p>
+}
+
+/**
+ * The engine verdict on the opponent's move, framed as the student's next question: a measurable
+ * concession means the right reply is worth more than any memorized line. Silent when the cached
+ * evals do not cover the position or the move is fine — never a verdict the data cannot back.
+ */
+function DeviationVerdict({ fenBefore, uci }: { fenBefore: string; uci: string }) {
+  const { t } = useTranslation()
+  const deviation = useMemo(() => measureDeviation(fenBefore, uci), [fenBefore, uci])
+  if (!deviation || deviation.evalDrop < 80) return null
+  const mistake = deviation.evalDrop >= 150
+  return (
+    <p className="pop mt-1.5 flex items-center gap-1.5 text-xs font-bold text-warn" data-testid="deviation-verdict">
+      <Lightning size={14} weight="fill" className="shrink-0" />
+      {t(mistake ? 'openings.drill.oppMistake' : 'openings.drill.oppConcession')}
+    </p>
+  )
 }
 
 export default function DrillTrainer() {
@@ -290,6 +279,7 @@ export default function DrillTrainer() {
               </div>
             )}
             {drill.lastCorrect && drill.phase !== 'session-done' && <WhyLine fenBefore={drill.lastCorrect.fenBefore} uci={drill.lastCorrect.uci} />}
+            {drill.lastOpponent && drill.phase !== 'session-done' && <DeviationVerdict fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} />}
             {drill.lastOpponent && drill.phase !== 'session-done' && <OpponentLine fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} />}
             {drill.phase === 'session-done' && (
               <div className="pop">

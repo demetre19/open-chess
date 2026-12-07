@@ -13,6 +13,7 @@ import { Lightbulb, ArrowCounterClockwise, Flag, Handshake, SlidersHorizontal, S
 import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
+import { whyMove, whyText } from '../openings/whyMove'
 import { BoardLayout } from '../../board/BoardLayout'
 import { PlayerBar, sideBar } from '../../board/PlayerBar'
 import { BotAvatar } from './BotAvatar'
@@ -130,6 +131,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const game = useGame(startFen)
   const [offering, setOffering] = useState(false)
   const [hint, setHint] = useState<DrawShape[]>([])
+  const [hintWhy, setHintWhy] = useState<{ san: string; why: string } | null>(null)
   /** assists spent in this game — achievements and the end-of-game honesty report count them */
   const hintCount = useRef(0)
   const undoCount = useRef(0)
@@ -400,6 +402,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       // a promotion is a moment — the collection remembers the first one forever
       if (m.promotion) void unlock('pawn-promotion')
       setHint([])
+    setHintWhy(null)
       clock.press(userColor)
     }
   }
@@ -412,6 +415,14 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     const r = await sharedEngine().search(fen, { depth: 12 })
     if (!r.bestmove || endRef.current || game.chess.fen() !== fen) return
     setHint([uciArrow(r.bestmove, 'paleGreen')])
+    // the why lands with the arrow: a hint that only says where teaches dependence, a hint
+    // that says why teaches the principle the position is built on
+    const probe = new Chess(fen)
+    const san = probe.move(parseUci(r.bestmove))?.san ?? r.bestmove
+    const score = r.lines[0]?.score
+    const mates = score?.mate !== undefined && (userColor === 'w' ? score.mate > 0 : score.mate < 0)
+    const why = mates ? t('play.hintMate', { count: Math.abs(score!.mate!) }) : whyText(whyMove(fen, r.bestmove)[0], t)
+    setHintWhy({ san, why })
   }
 
   // swipe-left anywhere (or Cmd/Ctrl+Z) takes back — the same idiom the lessons and the
@@ -436,6 +447,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     challenge.truncate(game.moves.length - n)
     clock.setTurn(game.chess.turn())
     setHint([])
+    setHintWhy(null)
     botTurn.dismiss()
   }
 
@@ -491,6 +503,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     botTurn.reset()
     league.reset()
     setHint([])
+    setHintWhy(null)
     setUndosLeft(3)
     botChat.reset()
     clearLiveGame('bot')
@@ -530,6 +543,14 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   )
   const userBar = (
     <>
+      {hintWhy && (
+        <div className="enter mx-auto mb-1.5 flex w-full max-w-[65ch] items-start gap-2 rounded-ui-lg border border-accent/40 bg-accent/10 px-3 py-2" data-testid="hint-why">
+          <Lightbulb size={20} weight="fill" className="mt-0.5 shrink-0 text-accent" />
+          <p className="text-sm leading-snug text-fg">
+            <span className="font-bold">{hintWhy.san}</span> — {hintWhy.why}
+          </p>
+        </div>
+      )}
       <LiveCoach entry={coachEntry} />
       <PlayerBar name={t('common.you')} rating={league.userRating} {...sideBar(userColor, cap, clock)} />
     </>

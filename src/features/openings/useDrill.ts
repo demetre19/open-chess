@@ -10,6 +10,7 @@ import { recordAttempt } from './accuracy'
 import { db } from '../../db/db'
 import { buildTree, chooseOpponent, freshScore, scoreCorrect, scoreMiss, scoreWalk, type DrillScore, type DrillTree } from './drill'
 import { bookMoves, prefetchBook, warmBook } from './bookCache'
+import { warmEvals } from './evalCache'
 import { REPLY_DELAY, SETUP_DELAY, SNAP_BACK_DELAY } from '../puzzles/usePuzzle'
 import { pickPromotion } from '../puzzles/promotion'
 import { unlock } from '../achievements/achievements'
@@ -173,6 +174,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   useEffect(() => {
     if (!tree) return
     void warmBook().then(() => prefetchBook([...tree.oppMoves.keys()].slice(0, 60), band))
+    void warmEvals()
   }, [tree, band])
 
   // kick off the first walk
