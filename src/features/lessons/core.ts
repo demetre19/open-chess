@@ -1,4 +1,5 @@
 import type { L10n, Lesson, LessonStep } from './lessonData'
+import { arrows, marks } from './systems/build'
 
 /** The first lessons: basics, checkmates, tactics and endgames, each a short run of hands-on steps. */
 export const CORE_LESSONS: Lesson[] = [
@@ -168,6 +169,8 @@ export const CORE_LESSONS: Lesson[] = [
       },
     ],
   },
+  // endgames: every lesson teaches its method on the board (concept steps) before the learner
+  // executes it (puzzles, each with its why), and only then plays it out against the engine
   {
     id: 'kq-vs-k',
     category: 'endgames',
@@ -179,6 +182,26 @@ export const CORE_LESSONS: Lesson[] = [
     },
     steps: [
       {
+        kind: 'concept',
+        fen: '8/8/2Q5/4k3/8/8/8/4K3 b - - 1 1',
+        before: ['h1', 'c6'],
+        text: {
+          es: 'La caja azul: Qc6 encierra a su rey tras la columna c y la sexta fila. Sin jaques: cada jugada tranquila de la dama encoge la caja azul.',
+          en: 'The blue box: Qc6 fences his king behind the c-file and sixth rank. No checks — each quiet queen move makes the blue box smaller.',
+        },
+        arrows: arrows('plan', 'c6c1 c6h6'),
+        marks: marks('weak', 'e5'),
+      },
+      {
+        kind: 'concept',
+        fen: '7k/8/6Q1/8/8/8/8/K7 b - - 0 1',
+        text: {
+          es: 'La trampa: su rey no tiene ninguna jugada, pero no está en jaque — ahogado, tablas. Cerca de la esquina, déjale siempre una casilla.',
+          en: 'The trap: his king has no legal move, yet it is not in check — stalemate, a draw. Near the corner, always leave him one square.',
+        },
+        marks: marks('weak', 'h8'),
+      },
+      {
         kind: 'puzzle',
         fen: '8/8/8/4k3/8/8/8/4K2Q w - - 0 1',
         text: {
@@ -187,17 +210,27 @@ export const CORE_LESSONS: Lesson[] = [
         },
         // Qc6! — the unique fastest win (dtm-12); the adjacent checks literally lose the queen
         moves: ['h1c6', 'e5f4'],
+        why: {
+          es: 'Qc6 corta la columna c y la sexta fila sin tocar al rey: ya está en la caja. Los jaques Qe4+ o Qd5+ ponen la dama a su lado y la captura.',
+          en: 'Qc6 cuts off the c-file and the sixth rank without touching the king: he is boxed. Checks like Qe4+ or Qd5+ put the queen next to him — he takes her.',
+        },
+        arrows: arrows('plan', 'c6c1 c6h6'),
       },
       {
         kind: 'puzzle',
         fen: '8/8/2Q5/8/5k2/8/8/4K3 w - - 0 1',
         text: {
-          es: 'Ahora encoge la caja — otra vez sin jaque. La dama se acerca al centro y aprieta las paredes. Jaquear aquí (Qd6+) es más lento: el jaque solo empuja al rey, el muro lo atrapa.',
-          en: 'Now shrink the box — again without checking. The queen glides toward the center and tightens the walls. Checking here (Qd6+) is slower: a check just pushes the king, a wall traps him.',
+          es: 'Ahora encoge la caja azul — otra vez sin jaque. La dama se acerca al centro y aprieta las paredes. Jaquear aquí (Qd6+) es más lento: el jaque solo empuja al rey, el muro lo atrapa.',
+          en: 'Now shrink the blue box — again without checking. The queen glides toward the center and tightens the walls. Checking here (Qd6+) is slower: a check just pushes the king, a wall traps him.',
         },
         // Qd5! — Qc5 and Qe6 shrink just as fast, all three count
         moves: ['c6d5'],
         also: ['c6c5', 'c6e6'],
+        why: {
+          es: 'Cada paso tranquilo de la dama quita filas y columnas a la caja, y él no puede salir. Un jaque solo lo manda a otra casilla; el muro lo mantiene dentro.',
+          en: 'Each quiet queen step takes ranks and files away from the box, and he cannot get out. A check only sends him somewhere new; the wall keeps him in.',
+        },
+        arrows: arrows('route', 'c6d5'),
       },
       {
         kind: 'puzzle',
@@ -208,6 +241,11 @@ export const CORE_LESSONS: Lesson[] = [
         },
         // Kf1! then Kf2! — both strictly fastest; the king march begins
         moves: ['e1f1', 'e3f4', 'f1f2', 'f4g4'],
+        why: {
+          es: 'La dama sola nunca da mate: hace falta tu rey vigilando las casillas junto al suyo. La caja se sostiene sola, así que cada paso del rey es progreso.',
+          en: 'The queen alone can never mate: your king must guard the squares next to his. The box holds by itself, so every king step is progress.',
+        },
+        arrows: arrows('route', 'e1f2'),
       },
       {
         kind: 'puzzle',
@@ -218,6 +256,11 @@ export const CORE_LESSONS: Lesson[] = [
         },
         // Qe5! — strictly fastest (dtm-4); every queen check here throws the win
         moves: ['d5e5', 'g4h4'],
+        why: {
+          es: 'Qe5 toma la quinta fila y la casilla f4: solo le queda la columna h. A salto de caballo, la dama no puede ser capturada y él aún tiene casillas.',
+          en: 'Qe5 takes the fifth rank and the f4 square: only the h-file is left to him. A knight\'s jump away, the queen cannot be taken and he still has squares.',
+        },
+        arrows: arrows('plan', 'e5h5 e5f4'),
       },
       {
         kind: 'puzzle',
@@ -228,6 +271,12 @@ export const CORE_LESSONS: Lesson[] = [
         },
         // Kf3! — the only winning idea; Qf5?? is the classic stalemate
         moves: ['f2f3', 'h4h3'],
+        why: {
+          es: 'Qf5 dejaría a su rey sin jugadas y sin jaque: ahogado, tablas. Kf3 trae al último ayudante; la dama da mate en la siguiente.',
+          en: 'Qf5 would leave his king with no move and no check: stalemate, a draw. Kf3 brings the last helper instead; the queen mates next move.',
+        },
+        arrows: arrows('route', 'f2f3'),
+        marks: marks('weak', 'f5'),
       },
       {
         kind: 'puzzle',
@@ -238,20 +287,34 @@ export const CORE_LESSONS: Lesson[] = [
         },
         // Qg3# — any mate counts on the final move
         moves: ['e5g3'],
+        why: {
+          es: 'Qg3 da jaque y cubre h2 y h4; tu rey en f3 protege la dama y vigila g2 y g4. No tiene salida: mate.',
+          en: 'Qg3 checks and covers h2 and h4; your king on f3 protects the queen and guards g2 and g4. No way out: mate.',
+        },
+        arrows: arrows('key', 'e5g3'),
       },
       {
         kind: 'practice',
         fen: '8/8/8/4k3/8/8/8/4K2Q w - - 0 1',
         text: {
-          es: 'Ahora tú solo: encierra, encoge, acerca el rey y da mate. Sin jaques innecesarios — cada jaque que no encoge la caja es tiempo perdido.',
-          en: 'Now on your own: box him, shrink, bring the king and mate. No pointless checks — every check that doesn\'t shrink the box is wasted time.',
+          es: 'Ahora tú solo, en orden: Qc6 para encerrarlo, encoge la caja azul sin jaques, acerca tu rey cuando la caja sea pequeña y da mate. Déjale siempre una casilla hasta el mate.',
+          en: 'Now on your own, in order: Qc6 to box him, shrink the blue box without checks, bring your king once the box is small, then mate. Always leave him a square until the mate.',
+        },
+        goal: 'win',
+      },
+      {
+        kind: 'practice',
+        fen: '8/8/3k4/8/8/8/8/4K2Q w - - 0 1',
+        text: {
+          es: 'Una repetición más desde otro ángulo: primero el muro (la dama corta filas y columnas sin dar jaque), luego encoge la caja azul, acerca tu rey y da mate sin ahogar.',
+          en: 'One more rep from a new angle: first the wall (the queen cuts ranks and files without checking), then shrink the blue box, bring your king, and mate without stalemating.',
         },
         goal: 'win',
       },
     ],
   },
   {
-id: 'kr-vs-k',
+    id: 'kr-vs-k',
     category: 'endgames',
     drill: 'krk',
     title: { es: 'Rey y torre contra rey', en: 'King and rook vs king' },
@@ -261,6 +324,26 @@ id: 'kr-vs-k',
     },
     steps: [
       {
+        kind: 'concept',
+        fen: '8/8/8/R3k3/8/8/8/4K3 b - - 1 1',
+        before: ['a1', 'a5'],
+        text: {
+          es: 'Ra5+ levanta un muro en la quinta fila: su rey queda debajo. La torre sola no puede encogerlo — tu rey tiene que subir.',
+          en: 'Ra5+ builds a wall on the fifth rank: his king stays below it. The rook cannot shrink it alone — your king must march up.',
+        },
+        arrows: [...arrows('plan', 'a5h5'), ...arrows('route', 'e1e3')],
+      },
+      {
+        kind: 'concept',
+        fen: 'R2k4/8/3K4/8/8/8/8/8 b - - 0 1',
+        text: {
+          es: 'El remate: reyes frente a frente, el suyo en el borde. La torre da jaque por ese borde y todas las salidas están cubiertas: mate.',
+          en: 'The finish: kings face to face, his on the edge. The rook checks along that edge and every escape is covered: mate.',
+        },
+        arrows: arrows('key', 'a8d8'),
+        marks: marks('key', 'd6'),
+      },
+      {
         kind: 'puzzle',
         fen: '8/8/8/4k3/8/8/8/R3K3 w - - 0 1',
         text: {
@@ -269,6 +352,11 @@ id: 'kr-vs-k',
         },
         // Ra5+! — tb-fastest (dtm-26) and the founding idea: the cutting check
         moves: ['a1a5', 'e5e4'],
+        why: {
+          es: 'Ra5+ traza un muro en la quinta fila que su rey nunca cruzará. La torre no puede encerrar en silencio como la dama, así que el corte llega con jaque.',
+          en: 'Ra5+ draws a wall on the fifth rank that his king will never cross. A rook cannot box quietly like the queen, so the cut comes with check.',
+        },
+        arrows: arrows('plan', 'a5h5'),
       },
       {
         kind: 'puzzle',
@@ -281,6 +369,11 @@ id: 'kr-vs-k',
         // and Kd2 is the engine's practical alternative, so both king walks count.
         moves: ['e1d1'],
         also: ['e1e2', 'e1d2'],
+        why: {
+          es: 'La torre mantiene el muro desde lejos y nadie la toca. Solo tu rey puede empujar al suyo hacia atrás, así que se pone en marcha enseguida.',
+          en: 'The rook holds the wall from far away and nothing can touch it. Only your king can push his back, so it sets off at once.',
+        },
+        arrows: arrows('route', 'e1d1'),
       },
       {
         kind: 'puzzle',
@@ -293,16 +386,26 @@ id: 'kr-vs-k',
         // checking Ra3 at fixed depth; it still wins, so it counts as a practical alternative.
         moves: ['a5a4'],
         also: ['a5a3'],
+        why: {
+          es: 'Su rey bajó a e3 y dejó libre la cuarta fila. Ra4 baja el muro detrás de él: una fila menos para vivir, y no puede volver a subir.',
+          en: 'His king stepped down to e3 and left the fourth rank. Ra4 lowers the wall behind him: one rank less to live in, and he cannot climb back.',
+        },
+        arrows: arrows('plan', 'a4h4'),
       },
       {
         kind: 'puzzle',
         fen: '8/8/8/8/R7/3k4/8/3K4 w - - 0 1',
         text: {
-          es: 'Ataca la torre — pero huir a lo largo del muro no cuesta nada. Deslízala al otro extremo: mismo muro, mismo corte, y ahora tres columnas de distancia. La torre nunca pelea cuerpo a cuerpo.',
-          en: 'He attacks the rook — but running along the wall costs nothing. Slide it to the far side: same wall, same cut, and now three files of distance. The rook never fights at close range.',
+          es: 'Va a por la torre — pero huir a lo largo del muro no cuesta nada. Deslízala al otro extremo: mismo muro, mismo corte, y ahora lejos de su rey. La torre nunca pelea cuerpo a cuerpo.',
+          en: 'He heads for the rook — but running along the wall costs nothing. Slide it to the far side: same wall, same cut, now far from his king. The rook never fights at close range.',
         },
         // Rh4! — tb-fastest (dtm-20): slide along the cutting rank, keep the cut and the distance
         moves: ['a4h4'],
+        why: {
+          es: 'Rh4 se queda en la misma fila, así que el muro sigue en pie, pero su rey ya no puede alcanzarla. Defender la torre con tu rey te costaría tiempo.',
+          en: 'Rh4 stays on the same rank, so the wall still stands, but his king can no longer reach it. Defending the rook with your king would waste time.',
+        },
+        arrows: arrows('route', 'a4h4'),
       },
       {
         kind: 'puzzle',
@@ -314,6 +417,11 @@ id: 'kr-vs-k',
         // Rh3! — tb-fastest (dtm-14): the box shrinks to two ranks; the king approaches are just as fast
         moves: ['h4h3'],
         also: ['f2e2', 'f2e3'],
+        why: {
+          es: 'Rh3 baja el muro otra vez: ya solo tiene las dos primeras filas. Tu rey está lo bastante cerca para ayudar en cada paso siguiente.',
+          en: 'Rh3 lowers the wall again: he now has only the first two ranks. Your king is close enough to help with every next step.',
+        },
+        arrows: arrows('plan', 'h3a3'),
       },
       {
         kind: 'puzzle',
@@ -324,6 +432,11 @@ id: 'kr-vs-k',
         },
         // Rb3! then Kc2! — the quiet wall, then the opposition; both tb-fastest
         moves: ['e3b3', 'a1a2', 'd2c2', 'a2a1'],
+        why: {
+          es: 'Rb3 cierra la columna b: su rey solo puede ir de a1 a a2 y vuelta. Tu rey toma c2, y él tiene que volver a la esquina para recibir el mate.',
+          en: 'Rb3 shuts the b-file: his king can only shuffle between a1 and a2. Your king takes c2, and he has to step back into the corner for the mate.',
+        },
+        arrows: arrows('plan', 'b3b1'),
       },
       {
         kind: 'puzzle',
@@ -334,13 +447,27 @@ id: 'kr-vs-k',
         },
         // Ra3# — the mate along the file
         moves: ['b3a3'],
+        why: {
+          es: 'Ra3 da jaque por la columna a; tu rey en c2 cubre b1 y b2. No le queda ninguna casilla: mate.',
+          en: 'Ra3 checks along the a-file; your king on c2 covers b1 and b2. No square is left: mate.',
+        },
+        arrows: arrows('key', 'b3a3'),
       },
       {
         kind: 'practice',
         fen: '8/8/8/4k3/8/8/8/R3K3 w - - 0 1',
         text: {
-          es: 'Ahora tú solo: córtalo con jaque, haz marchar al rey, desliza la torre por el muro y remata con la oposición.',
-          en: 'Now on your own: cut him off with check, march the king, slide the rook along the wall, and finish with the opposition.',
+          es: 'Ahora tú solo, en orden: Ra5+ para cortarlo, marcha con tu rey, baja el muro cuando él se aleje, desliza la torre si la atacan y remata con los reyes frente a frente.',
+          en: 'Now on your own, in order: Ra5+ to cut him off, march your king, lower the wall when he steps away, slide the rook if attacked, and mate with the kings face to face.',
+        },
+        goal: 'win',
+      },
+      {
+        kind: 'practice',
+        fen: '8/8/8/3k4/8/8/8/4K2R w - - 0 1',
+        text: {
+          es: 'Una repetición más con la torre: corta al rey con jaque, haz marchar al tuyo, desliza la torre lejos cuando la ataquen y da mate con la oposición.',
+          en: 'One more rep with the rook: cut the king off with check, march your own king, slide the rook away when attacked, and mate with the opposition.',
         },
         goal: 'win',
       },
@@ -356,9 +483,82 @@ id: 'kr-vs-k',
     },
     steps: [
       {
+        kind: 'concept',
+        fen: '8/8/8/3k4/8/8/8/R3K2R w - - 0 1',
+        text: {
+          es: 'La escalera: una torre vigila una fila y la otra da jaque en la siguiente. Turnándose, suben peldaño a peldaño hasta el borde.',
+          en: 'The ladder: one rook guards a rank, the other checks on the next. Taking turns, they climb rung by rung to the edge.',
+        },
+        arrows: arrows('plan', 'a1a5 h1h6'),
+      },
+      // tablebase main line from the practice position: Ra5+ Kc6 Rh6+ Kb7 Rg5 Ka7 Rg7+ Ka8 Rh8#
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/3k4/8/8/8/R3K2R w - - 0 1',
+        text: { es: 'Empieza la escalera: da el primer jaque por una fila.', en: 'Start the ladder: give the first check along a rank.' },
+        moves: ['a1a5'],
+        also: ['h1h5'],
+        why: {
+          es: 'Ra5+ obliga al rey a dejar la quinta fila. Ahora las torres se turnan: una vigila la fila conquistada y la otra da jaque en la siguiente.',
+          en: 'Ra5+ forces the king off the fifth rank. Now the rooks take turns: one guards the rank already won, the other checks on the next.',
+        },
+        arrows: arrows('key', 'a1a5'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/2k5/R7/8/8/8/4K2R w - - 2 2',
+        text: { es: 'La torre de a5 vigila la quinta fila. Sube un peldaño con la otra.', en: 'The a5 rook guards the fifth rank. Climb one rung with the other.' },
+        moves: ['h1h6'],
+        why: {
+          es: 'Como Ra5 cierra la quinta fila, Rh6+ da jaque en la sexta y el rey tiene que subir otra vez. Un peldaño más.',
+          en: 'With Ra5 shutting the fifth rank, Rh6+ checks on the sixth and the king has to climb again. One rung higher.',
+        },
+        arrows: arrows('key', 'h1h6'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/1k6/7R/R7/8/8/8/4K3 w - - 4 3',
+        text: {
+          es: 'Ra7+ parece el siguiente peldaño, pero su rey está al lado. Prepara el jaque de forma segura.',
+          en: 'Ra7+ looks like the next rung, but his king is right there. Prepare the check safely.',
+        },
+        moves: ['a5g5'],
+        why: {
+          es: 'Ra7+ dejaría la torre junto a su rey y la capturaría. Llévala al otro extremo (g5): desde lejos dará el jaque sin peligro.',
+          en: 'Ra7+ would put the rook next to his king and he would take it. Swing it to the far side (g5): from there it checks safely.',
+        },
+        arrows: arrows('route', 'a5g5'),
+        marks: marks('weak', 'a7'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/k7/7R/6R1/8/8/8/4K3 w - - 6 4',
+        text: { es: 'Las dos torres están lejos de su rey. Sube el último peldaño antes del borde.', en: 'Both rooks are far from his king. Climb the last rung before the edge.' },
+        moves: ['g5g7'],
+        why: {
+          es: 'Rh6 vigila la sexta fila y Rg7+ da jaque en la séptima: solo le queda la octava.',
+          en: 'Rh6 guards the sixth rank and Rg7+ checks on the seventh: only the eighth rank is left.',
+        },
+        arrows: arrows('key', 'g5g7'),
+      },
+      {
+        kind: 'puzzle',
+        fen: 'k7/6R1/7R/8/8/8/8/4K3 w - - 8 5',
+        text: { es: 'El rey está en el borde. Remata.', en: 'The king is on the edge. Finish it.' },
+        moves: ['h6h8'],
+        why: {
+          es: 'Rg7 cierra la séptima fila y Rh8 da jaque en la octava: el rey está en el borde sin salida. Mate.',
+          en: 'Rg7 shuts the seventh rank and Rh8 checks on the eighth: the king is on the edge with no way out. Mate.',
+        },
+        arrows: arrows('key', 'h6h8'),
+      },
+      {
         kind: 'practice',
         fen: '8/8/8/3k4/8/8/8/R3K2R w - - 0 1',
-        text: { es: 'Da jaque mate con las dos torres.', en: 'Checkmate with the two rooks.' },
+        text: {
+          es: 'Ahora tú solo: una torre vigila una fila, la otra da jaque en la siguiente, peldaño a peldaño. Si su rey se acerca a una torre, llévala al otro extremo antes de seguir.',
+          en: 'Now on your own: one rook guards a rank, the other checks on the next, rung by rung. If his king comes near a rook, swing it to the far side before climbing on.',
+        },
         goal: 'win',
       },
     ],
@@ -373,9 +573,86 @@ id: 'kr-vs-k',
     },
     steps: [
       {
+        kind: 'concept',
+        fen: '4k3/8/4K3/4P3/8/8/8/8 w - - 0 1',
+        text: {
+          es: 'Tu rey en la sexta, delante de su peón: esto siempre gana. El rey abre el camino; el peón solo lo sigue.',
+          en: 'Your king on the sixth, in front of its pawn: this always wins. The king clears the road; the pawn only follows.',
+        },
+        arrows: [...arrows('route', 'e6d6'), ...arrows('plan', 'e5e8')],
+        marks: marks('key', 'd7 e7 f7'),
+      },
+      {
+        kind: 'concept',
+        fen: '4k3/4P3/4K3/8/8/8/8/8 b - - 0 1',
+        text: {
+          es: 'La trampa: peón en e7, tu rey detrás y juegan negras — ahogado, tablas. Guía al peón con tu rey a su lado, en d7 o f7.',
+          en: 'The trap: pawn on e7, your king behind it, Black to move — stalemate, a draw. Guide the pawn with your king beside it, on d7 or f7.',
+        },
+        marks: [...marks('weak', 'e8'), ...marks('key', 'd7 f7')],
+      },
+      {
+        kind: 'puzzle',
+        fen: '4k3/8/8/3KP3/8/8/8/8 w - - 0 1',
+        text: {
+          es: 'Rey primero, peón después. Pon tu rey en la sexta fila delante del peón.',
+          en: 'King first, pawn later. Put your king on the sixth rank in front of the pawn.',
+        },
+        moves: ['d5d6'],
+        also: ['d5e6'],
+        why: {
+          es: 'Kd6 (o Ke6) planta tu rey en la sexta delante del peón: eso siempre gana. Empujar e6 primero deja que Ke7 bloquee el peón, y solo son tablas.',
+          en: 'Kd6 (or Ke6) plants your king on the sixth in front of the pawn: that always wins. Pushing e6 first lets ...Ke7 block the pawn — only a draw.',
+        },
+        arrows: arrows('route', 'd5d6'),
+        marks: marks('weak', 'e7'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '4k3/8/4K3/4P3/8/8/8/8 w - - 0 1',
+        text: {
+          es: 'Tu rey tapa a su propio peón. Apártate sin salir de la sexta fila.',
+          en: 'Your king is blocking its own pawn. Step aside without leaving the sixth rank.',
+        },
+        moves: ['e6d6'],
+        also: ['e6f6'],
+        why: {
+          es: 'Kd6 (o Kf6) libera la casilla e6 y sigue vigilando d7 y e7: el peón podrá avanzar protegido. Bajar a la quinta fila regala la oposición y las tablas.',
+          en: 'Kd6 (or Kf6) frees e6 and still guards d7 and e7: the pawn can now advance under protection. Dropping to the fifth rank hands Black the opposition and a draw.',
+        },
+        arrows: arrows('route', 'e6d6'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '3k4/8/3K4/4P3/8/8/8/8 w - - 0 1',
+        text: {
+          es: 'Su rey te bloquea de frente y tiene que moverse. Ahora sí: empuja el peón y llévalo hasta e7 con tu rey al lado.',
+          en: 'His king faces yours and must give way. Now push: walk the pawn up to e7 with your king beside it.',
+        },
+        moves: ['e5e6', 'd8e8', 'e6e7', 'e8f7', 'd6d7'],
+        why: {
+          es: 'El peón sube sin dar jaque y tu rey cubre e7; luego Kd7 controla e8 y el peón corona. Un peón que llega a séptima con jaque permitiría Ke8 y el ahogado.',
+          en: 'The pawn climbs without check while your king guards e7; then Kd7 controls e8 and the pawn queens. A pawn reaching the seventh with check would allow ...Ke8 and stalemate.',
+        },
+        arrows: [...arrows('plan', 'e5e7'), ...arrows('route', 'd6d7')],
+        marks: marks('key', 'e8'),
+      },
+      {
         kind: 'practice',
         fen: '4k3/8/4K3/4P3/8/8/8/8 w - - 0 1',
-        text: { es: 'Corona el peón y gana la partida.', en: 'Promote the pawn and win the game.' },
+        text: {
+          es: 'Ahora contra el motor: apártate a d6 o f6, empuja el peón solo cuando tu rey cubra la casilla siguiente y llévalo a séptima sin jaque. Corona.',
+          en: 'Now against the engine: step aside to d6 or f6, push only when your king covers the next square, and bring the pawn to the seventh without check. Promote.',
+        },
+        goal: 'win',
+      },
+      {
+        kind: 'practice',
+        fen: '4k3/8/8/4K3/4P3/8/8/8 w - - 0 1',
+        text: {
+          es: 'Una repetición más: primero el rey a la sexta (d6, e6 o f6) delante del peón, luego aparta al rey negro con la oposición y deja que el peón te siga.',
+          en: 'One more rep: first your king to the sixth (d6, e6 or f6) in front of the pawn, then shoulder the black king aside with the opposition and let the pawn follow.',
+        },
         goal: 'win',
       },
     ],
@@ -393,6 +670,24 @@ id: 'kr-vs-k',
     },
     steps: [
       {
+        kind: 'concept',
+        fen: '4k3/8/8/8/4P3/8/8/4K3 w - - 0 1',
+        text: {
+          es: 'Casillas clave: si tu rey llega a d6, e6 o f6, este peón corona haga lo que haga el negro. Corre con el rey, no con el peón.',
+          en: 'Key squares: once your king reaches d6, e6 or f6, this pawn queens whatever Black does. Race your king there — not the pawn.',
+        },
+        marks: marks('key', 'd6 e6 f6'),
+      },
+      {
+        kind: 'concept',
+        fen: '8/8/4k3/8/4K3/4P3/8/8 w - - 0 1',
+        text: {
+          es: 'Oposición: reyes frente a frente con una casilla en medio. Quien debe mover cede el paso. Aquí mueven blancas, así que el negro cierra la puerta.',
+          en: 'Opposition: kings face to face, one square between. Whoever must move gives way. Here White moves, so Black keeps the door shut.',
+        },
+        marks: [...marks('weak', 'e5'), ...marks('key', 'd5 f5')],
+      },
+      {
         kind: 'puzzle',
         fen: '4k3/8/2K5/8/4P3/8/8/8 w - - 0 1',
         text: {
@@ -400,6 +695,22 @@ id: 'kr-vs-k',
           en: 'The key squares of the e4 pawn are d6, e6 and f6: once your king stands on one, the game is won. Get there now.',
         },
         moves: ['c6d6'],
+        why: {
+          es: 'Desde una casilla clave tu rey escolta al peón hasta coronar, haga lo que haga el negro. Rey primero, peón después.',
+          en: 'From a key square your king escorts the pawn home, whatever Black does. King first, pawn later.',
+        },
+        marks: marks('key', 'd6 e6 f6'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '3k4/8/1K6/8/3P4/8/8/8 w - - 0 1',
+        text: { es: 'Las casillas clave del peón de d4 son c6, d6 y e6. Pisa una.', en: 'The key squares of the d4 pawn are c6, d6 and e6. Step onto one.' },
+        moves: ['b6c6'],
+        why: {
+          es: 'Kc6 pisa una casilla clave del peón de d4: a partir de aquí la victoria está asegurada.',
+          en: 'Kc6 stands on a key square of the d4 pawn: from here the win is guaranteed.',
+        },
+        marks: marks('key', 'c6 d6 e6'),
       },
       {
         kind: 'puzzle',
@@ -409,6 +720,22 @@ id: 'kr-vs-k',
           en: 'Stand in front of the black king with one square between you. Then it is Black who must move and let you through.',
         },
         moves: ['f4e5'],
+        why: {
+          es: 'Ke5 encara a su rey con e6 en medio: tienes la oposición. El negro debe apartarse y tu rey entra en una casilla clave.',
+          en: 'Ke5 faces his king with e6 between: you have the opposition. Black must step aside and your king walks onto a key square.',
+        },
+        marks: marks('weak', 'e6'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/3k4/8/8/3PK3/8/8/8 w - - 0 1',
+        text: { es: 'Toma la oposición contra el rey de d7.', en: 'Take the opposition against the king on d7.' },
+        moves: ['e4d5'],
+        why: {
+          es: 'Kd5 encara a su rey con d6 en medio: le toca mover y tiene que ceder c6 o e6, dos casillas clave.',
+          en: 'Kd5 faces his king with d6 between: he must move and give up c6 or e6, two key squares.',
+        },
+        marks: marks('weak', 'd6'),
       },
       {
         kind: 'puzzle',
@@ -418,13 +745,18 @@ id: 'kr-vs-k',
           en: 'Now you defend with Black. Take the opposition yourself so the white king cannot advance.',
         },
         moves: ['e7e6'],
+        why: {
+          es: 'Ke6 toma la oposición: el blanco debe mover y no puede avanzar. Retroceder dejaría a su rey llegar a d5, e5 o f5, las casillas clave, y el peón coronaría.',
+          en: 'Ke6 takes the opposition: White must move and cannot advance. Retreating would let his king reach d5, e5 or f5 — the key squares — and the pawn would queen.',
+        },
+        marks: marks('key', 'd5 e5 f5'),
       },
       {
         kind: 'practice',
         fen: '4k3/8/8/8/8/8/4P3/4K3 b - - 0 1',
         text: {
-          es: 'Defiende con negras: quédate delante del peón y recupera la oposición cada vez que el rey blanco se acerque. Aguanta 12 jugadas sin dejarle pasar.',
-          en: 'Defend with Black: stay in front of the pawn and win the opposition back whenever the white king comes closer. Hold for 12 moves without letting it through.',
+          es: 'Defiende con negras: mantén tu rey delante del peón. Cuando el rey blanco avance, ponte enfrente con una casilla en medio para que tenga que apartarse. Aguanta 12 jugadas.',
+          en: 'Defend with Black: keep your king in front of the pawn. When the white king advances, face it with one square between so it must step aside. Hold for 12 moves.',
         },
         goal: 'draw',
         hold: 12,
@@ -441,30 +773,81 @@ id: 'kr-vs-k',
     },
     steps: [
       {
+        kind: 'concept',
+        fen: '8/8/8/6k1/1P6/8/8/7K b - - 0 1',
+        text: {
+          es: 'El cuadrado del peón va de b4 a f8. Se vuelve verde si tu rey puede entrar en su turno —Kf5—: peón alcanzado. Ámbar: el peón corona.',
+          en: 'The pawn\'s square runs b4 to f8. It turns green when your king can step in on its move — Kf5: caught. Amber: the pawn queens.',
+        },
+        arrows: arrows('route', 'g5f5'),
+      },
+      {
         kind: 'puzzle',
         fen: '8/8/8/8/P7/4k3/8/7K b - - 0 1',
         text: {
-          es: 'Juegas con negras. El peón de a4 necesita cuatro jugadas para coronar, así que su cuadrado va de a4 a e8. Mete tu rey dentro.',
-          en: 'You play Black. The a4 pawn needs four moves to queen, so its square runs from a4 to e8. Step inside it.',
+          es: 'Juegas con negras. El peón de a4 necesita cuatro jugadas para coronar, así que su cuadrado va de a4 a e8. Está verde: puedes entrar. Mete tu rey dentro.',
+          en: 'You play Black. The a4 pawn needs four moves to queen, so its square runs from a4 to e8. It is green: you can get in. Step inside it.',
         },
         moves: ['e3d4'],
         also: ['e3e4'],
+        why: {
+          es: 'Kd4 (o Ke4) entra en el cuadrado a4–e4–e8–a8 y llegas a tiempo. Kf4 se queda fuera: tras a5 el cuadrado se encoge y el peón corona.',
+          en: 'Kd4 (or Ke4) enters the a4–e4–e8–a8 square, so you arrive in time. Kf4 stays outside: after a5 the square shrinks and the pawn queens.',
+        },
+        arrows: arrows('route', 'e3d4'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/8/7P/3k4/8/K7 b - - 0 1',
+        text: { es: 'Con negras otra vez: el cuadrado verde del peón de h4 va de d4 a h8. Entra.', en: 'Black again: the h4 pawn\'s green square runs from d4 to h8. Step in.' },
+        moves: ['d3d4'],
+        also: ['d3e4'],
+        why: {
+          es: 'Kd4 (o Ke4) entra en el cuadrado h4–d4–d8–h8, así que tu rey llega a h8 a tiempo.',
+          en: 'Kd4 (or Ke4) steps into the h4–d4–d8–h8 square, so your king reaches h8 in time.',
+        },
+        arrows: arrows('route', 'd3d4'),
       },
       {
         kind: 'puzzle',
         fen: '8/8/8/5k2/P7/8/8/K7 w - - 0 1',
         text: {
-          es: 'El rey negro está fuera del cuadrado. No pierdas ni un tiempo: avanza el peón y nadie lo alcanzará.',
-          en: 'The black king is outside the square. Do not lose a single tempo: push the pawn and nothing will catch it.',
+          es: 'El cuadrado está ámbar: el rey negro no llega. No pierdas ni un tiempo: avanza el peón y nadie lo alcanzará.',
+          en: 'The square is amber: the black king cannot get in. Do not lose a single tempo: push the pawn and nothing will catch it.',
         },
         moves: ['a4a5'],
+        why: {
+          es: 'El cuadrado de a4 llega solo a la columna e y su rey está en f5: fuera. Cada avance encoge el cuadrado. Una jugada de rey le daría el tiempo para entrar.',
+          en: 'The a4 square reaches only the e-file and his king is on f5: outside. Each push shrinks the square. A king move would give him the tempo to step in.',
+        },
+        arrows: arrows('plan', 'a4a8'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/2k5/7P/8/8/7K w - - 0 1',
+        text: { es: 'Ahora con blancas: ¿verde o ámbar? Si su rey no llega, no pierdas tiempo.', en: 'Now as White: green or amber? If his king cannot get in, do not waste a tempo.' },
+        moves: ['h4h5'],
+        why: {
+          es: 'Su rey en c5 está fuera del cuadrado h4–d4–d8–h8. h5 lo encoge a e5–h8 y ya no puede entrar.',
+          en: 'His king on c5 is outside the h4–d4–d8–h8 square. h5 shrinks it to e5–h8 and he can no longer get in.',
+        },
+        arrows: arrows('plan', 'h4h8'),
       },
       {
         kind: 'practice',
         fen: '8/8/8/8/2P5/5k2/8/K7 b - - 0 1',
         text: {
-          es: 'Con negras: alcanza el peón con tu rey y captúralo.',
-          en: 'As Black: catch the pawn with your king and take it.',
+          es: 'Con negras: el cuadrado del peón de c4 va de c4 a g8. Entra ya con Ke4 o Kf4 —el cuadrado se vuelve verde—, sigue al peón en diagonal y captúralo.',
+          en: 'As Black: the c4 pawn\'s square runs from c4 to g8. Step in now with Ke4 or Kf4 — the square turns green — then chase the pawn diagonally and take it.',
+        },
+        goal: 'draw',
+      },
+      {
+        kind: 'practice',
+        fen: '8/8/8/8/6P1/2k5/8/7K b - - 0 1',
+        text: {
+          es: 'Una repetición más con negras: el cuadrado del peón de g4 va de c4 a g8. Entra con Kd4 para que se vuelva verde, persigue al peón y haz tablas.',
+          en: 'One more rep as Black: the g4 pawn\'s square runs from c4 to g8. Step in with Kd4 so it turns green, chase the pawn, and hold the draw.',
         },
         goal: 'draw',
       },
@@ -480,6 +863,25 @@ id: 'kr-vs-k',
     },
     steps: [
       {
+        kind: 'concept',
+        fen: '1K6/1P1k4/8/8/8/8/r7/2R5 w - - 0 1',
+        text: {
+          es: 'Tu rey está atascado delante del peón. El plan: aleja su rey una columna con jaque, sube tu torre a la cuarta fila y sal con el rey.',
+          en: 'Your king is stuck in front of its pawn. The plan: check his king one file away, lift your rook to the fourth rank, then walk out.',
+        },
+        arrows: [...arrows('route', 'c1d1 d1d4'), ...arrows('plan', 'b8c7')],
+      },
+      {
+        kind: 'concept',
+        fen: '8/1P2k3/1K6/8/3R4/8/8/1r6 w - - 0 1',
+        text: {
+          es: 'El puente: cuando su torre da jaque desde atrás, Rb4 se interpone. Se acaban los jaques y el peón corona.',
+          en: 'The bridge: when his rook checks from behind, Rb4 steps in between. The checks stop, and the pawn queens.',
+        },
+        arrows: arrows('key', 'd4b4'),
+        marks: marks('key', 'b4'),
+      },
+      {
         kind: 'puzzle',
         fen: '1K6/1P1k4/8/8/8/8/r7/2R5 w - - 0 1',
         text: {
@@ -487,6 +889,11 @@ id: 'kr-vs-k',
           en: 'First check with the rook to push the black king one more file away.',
         },
         moves: ['c1d1'],
+        why: {
+          es: 'Rd1+ aleja a su rey de c7 y c8. Con la columna d cortada, tu rey podrá salir por c7 sin que el suyo se lo impida.',
+          en: 'Rd1+ drives his king away from c7 and c8. With the d-file cut, your king can later step out to c7 without his king in the way.',
+        },
+        arrows: arrows('plan', 'd1d8'),
       },
       {
         kind: 'puzzle',
@@ -496,6 +903,11 @@ id: 'kr-vs-k',
           en: 'Lift the rook to the fourth rank. That is the bridge that will shield your king from the checks.',
         },
         moves: ['d1d4'],
+        why: {
+          es: 'Rd4 prepara el puente: cuando tu rey salga y lleguen los jaques, esta torre podrá interponerse en b4. Si sales antes, los jaques no terminan nunca.',
+          en: 'Rd4 prepares the bridge: once your king walks out and the checks begin, this rook can block on b4. Walk out first and the checks never end.',
+        },
+        arrows: arrows('route', 'd1d4'),
       },
       {
         kind: 'puzzle',
@@ -505,13 +917,40 @@ id: 'kr-vs-k',
           en: 'Bring the king out from in front of the pawn. When the black rook checks, keep walking down towards your rook.',
         },
         moves: ['b8c7', 'a1c1', 'c7b6'],
+        why: {
+          es: 'Tu rey baja hacia su torre. Tras Rb1+, Rb4 se interpone —el puente— y el peón corona.',
+          en: 'Your king walks down toward its rook. After ...Rb1+, Rb4 blocks — the bridge — and the pawn queens.',
+        },
+        arrows: arrows('key', 'd4b4'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '4K3/1k2P3/8/8/8/8/5r2/2R5 w - - 0 1',
+        text: { es: 'Su rey ya está cortado. Construye el puente.', en: 'His king is already cut off. Build the bridge.' },
+        moves: ['c1c4'],
+        why: {
+          es: 'Rc4 sube la torre a la cuarta fila: cuando tu rey salga y lleguen los jaques por la columna e, se interpondrá en e4.',
+          en: 'Rc4 lifts the rook to the fourth rank: once your king walks out and the checks come down the e-file, it blocks on e4.',
+        },
+        arrows: arrows('route', 'c1c4'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/1k2P3/8/4K3/2R5/8/8/4r3 w - - 0 1',
+        text: { es: 'Te dan jaque por la columna e. Cierra el puente.', en: 'You are in check down the e-file. Complete the bridge.' },
+        moves: ['c4e4'],
+        why: {
+          es: 'Re4 se interpone en el jaque: ese es el puente. Ya no hay más jaques y e8 llega enseguida.',
+          en: 'Re4 blocks the check: that is the bridge. No more checks, and e8 follows.',
+        },
+        arrows: arrows('key', 'c4e4'),
       },
       {
         kind: 'practice',
         fen: '1K6/1P1k4/8/8/8/8/r7/2R5 w - - 0 1',
         text: {
-          es: 'Ahora juega tú todo el plan contra el motor y corona el peón.',
-          en: 'Now play the whole plan against the engine and promote the pawn.',
+          es: 'Ahora todo el plan contra el motor, en orden: jaque para alejar su rey, torre a la cuarta fila, saca tu rey hacia tu torre e interpón la torre ante los jaques. Corona.',
+          en: 'Now the whole plan against the engine, in order: check his king away, rook to the fourth rank, walk your king toward your rook, and block the checks with the rook. Promote.',
         },
         goal: 'promote',
       },
@@ -527,6 +966,26 @@ id: 'kr-vs-k',
     },
     steps: [
       {
+        kind: 'concept',
+        fen: '4k3/R7/1r6/3KP3/8/8/8/8 w - - 1 2',
+        before: ['b1', 'b6'],
+        text: {
+          es: 'Tu torre en la sexta fila impide que el rey blanco pise d6 o e6. Mantén esa fila y espera.',
+          en: 'Your rook on the sixth rank keeps the white king off d6 and e6. Hold that rank and wait.',
+        },
+        arrows: arrows('plan', 'b6h6'),
+        marks: marks('key', 'd6 e6'),
+      },
+      {
+        kind: 'concept',
+        fen: '4k3/R7/1r2P3/3K4/8/8/8/8 b - - 0 1',
+        text: {
+          es: 'Cuando el peón pisa la sexta, su rey ya no tiene refugio delante. Baja la torre a la primera fila y da jaques por detrás.',
+          en: 'Once the pawn steps onto the sixth, his king has no shelter in front. Drop the rook to the first rank and check from behind.',
+        },
+        arrows: [...arrows('plan', 'b6b1'), ...arrows('threat', 'b1d1')],
+      },
+      {
         kind: 'puzzle',
         fen: '4k3/R7/8/3KP3/8/8/8/1r6 b - - 0 1',
         text: {
@@ -534,6 +993,22 @@ id: 'kr-vs-k',
           en: 'You play Black. Put the rook on your third rank (the sixth) so the white king cannot advance.',
         },
         moves: ['b1b6'],
+        why: {
+          es: 'Rb6 vigila la sexta fila: el rey blanco no puede pisar d6 ni e6. Si tu torre se queda pasiva en la octava, el rey llega a la sexta y la defensa suele hundirse.',
+          en: 'Rb6 guards the sixth rank: the white king cannot step onto d6 or e6. Leave your rook passive on the eighth and the king reaches the sixth — that defence usually collapses.',
+        },
+        arrows: arrows('plan', 'b6h6'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '3k4/7R/8/3PK3/8/8/8/6r1 b - - 0 1',
+        text: { es: 'La misma posición, reflejada. Cierra la sexta fila.', en: 'The same position, mirrored. Shut the sixth rank.' },
+        moves: ['g1g6'],
+        why: {
+          es: 'Rg6 vigila la sexta fila: el rey blanco no puede pisar d6 ni e6 y no avanza.',
+          en: 'Rg6 guards the sixth rank: the white king cannot step onto d6 or e6 and gets no further.',
+        },
+        arrows: arrows('plan', 'g6a6'),
       },
       {
         kind: 'puzzle',
@@ -543,6 +1018,42 @@ id: 'kr-vs-k',
           en: 'The pawn has advanced. Now take the rook to the first rank: from there you check from behind and the white king has no shelter.',
         },
         moves: ['b6b1'],
+        why: {
+          es: 'Con el peón en e6, el rey blanco no tiene casilla delante para esconderse. Desde la primera fila tu torre da jaque tras jaque desde lejos.',
+          en: 'With the pawn on e6, the white king has no square in front to hide from checks. From the first rank your rook checks again and again from far away.',
+        },
+        arrows: arrows('plan', 'b6b1'),
+      },
+      {
+        kind: 'puzzle',
+        fen: '3k4/7R/3P2r1/4K3/8/8/8/8 b - - 0 1',
+        text: { es: 'Reflejada otra vez: el peón ya pisó la sexta. Cambia de fase.', en: 'Mirrored again: the pawn has stepped onto the sixth. Switch phase.' },
+        moves: ['g6g1'],
+        why: {
+          es: 'El peón en d6 le quita el refugio al rey blanco. Rg1 va al fondo para dar jaques por detrás hasta el final.',
+          en: 'The pawn on d6 takes away the white king\'s shelter. Rg1 drops to the back to check from behind until the end.',
+        },
+        arrows: arrows('plan', 'g6g1'),
+      },
+      {
+        kind: 'practice',
+        fen: '4k3/R7/8/3KP3/8/8/8/1r6 b - - 0 1',
+        text: {
+          es: 'Ahora contra el motor, en dos fases: torre a la sexta fila y espera allí; cuando el peón la pise, baja la torre a la primera y da jaques por detrás.',
+          en: 'Now against the engine, in two phases: rook to the sixth rank and wait there; once the pawn steps onto it, drop the rook to the first rank and check from behind.',
+        },
+        goal: 'draw',
+        hold: 12,
+      },
+      {
+        kind: 'practice',
+        fen: '3k4/7R/8/3PK3/8/8/8/6r1 b - - 0 1',
+        text: {
+          es: 'La posición reflejada: el mismo plan. Torre a la sexta fila y, cuando el peón avance, jaques por detrás desde la primera.',
+          en: 'The mirrored position: the same plan. Rook to the sixth rank, and once the pawn advances, checks from behind from the first rank.',
+        },
+        goal: 'draw',
+        hold: 12,
       },
     ],
   },
@@ -582,30 +1093,6 @@ const COPY: Record<string, { text: L10n; why: L10n }> = {
     text: { en: 'Move the front piece with maximum effect and uncover the attack behind it.', es: 'Mueve la pieza de delante con el máximo efecto y descubre el ataque que hay detrás.' },
     why: { en: 'Discovered attack: moving the front piece opens a line, so the opponent cannot answer both threats.', es: 'Ataque a la descubierta: mover la pieza de delante abre una línea y el rival no puede atender las dos amenazas.' },
   },
-  two_rooks: {
-    text: { en: 'Play the strongest ladder move: check or tighten the net without letting the king escape.', es: 'Haz la jugada más fuerte de la escalera: da jaque o aprieta la red sin dejar escapar al rey.' },
-    why: { en: 'Ladder mate: one rook gives the check while the other controls the rank the king wants to use.', es: 'Mate de la escalera: una torre da el jaque mientras la otra controla la fila que el rey quiere usar.' },
-  },
-  promote_pawn: {
-    text: { en: 'Find the move that keeps the winning pawn plan going.', es: 'Encuentra la jugada que continúa el plan ganador del peón.' },
-    why: { en: 'Promotion technique: your king controls the road first, then the pawn advances to queen.', es: 'Técnica de coronación: primero tu rey controla el camino y después el peón avanza hasta coronar.' },
-  },
-  opposition: {
-    text: { en: 'Find the king move that wins the opposition battle.', es: 'Encuentra la jugada de rey que gana la batalla de la oposición.' },
-    why: { en: 'Opposition: the side that makes the other king step aside gains the key squares in front of the pawn.', es: 'Oposición: el bando que obliga al otro rey a apartarse gana las casillas clave delante del peón.' },
-  },
-  rule_square: {
-    text: { en: 'Use the square rule: step inside it if you defend, or push the pawn if the enemy king is outside.', es: 'Usa la regla del cuadrado: entra en él si defiendes o avanza el peón si el rey rival está fuera.' },
-    why: { en: 'Rule of the square: the king catches the pawn only if it can enter the square drawn from the pawn to promotion.', es: 'Regla del cuadrado: el rey alcanza al peón solo si puede entrar en el cuadrado que va del peón a la coronación.' },
-  },
-  lucena: {
-    text: { en: 'Find the next move in the Lucena bridge-building plan.', es: 'Encuentra la siguiente jugada del plan del puente de Lucena.' },
-    why: { en: 'Lucena: the rook reaches the fourth rank and later interposes so the king can escape the checks and the pawn can queen.', es: 'Lucena: la torre sube a la cuarta fila y luego se interpone para que el rey escape de los jaques y el peón corone.' },
-  },
-  philidor: {
-    text: { en: 'Defend with Black: find the rook move that keeps the Philidor fortress working.', es: 'Defiende con negras: encuentra la jugada de torre que mantiene la fortaleza de Philidor.' },
-    why: { en: 'Philidor defence: hold the third rank until the pawn advances, then drop behind it and check from the rear.', es: 'Defensa Philidor: mantén la tercera fila hasta que el peón avance y después colócate detrás para dar jaques.' },
-  },
 }
 
 const extraPuzzle = (fen: string, copy: { text: L10n; why: L10n }, moves: string[], also?: string[]): LessonStep => ({
@@ -618,15 +1105,7 @@ const extraPuzzle = (fen: string, copy: { text: L10n; why: L10n }, moves: string
   ...(also ? { also } : {}),
 })
 
-const extraPractice = (fen: string, en: string, es: string, goal: 'win' | 'draw' | 'promote', hold?: number): LessonStep => ({
-  kind: 'practice',
-  fen,
-  text: { en, es },
-  goal,
-  ...(hold ? { hold } : {}),
-})
-
-/** Extra hands-on repetitions. They are appended only after the original steps so existing indexes stay stable. */
+/** Extra hands-on repetitions for the basics, checkmates and tactics, appended after the original steps. */
 const CORE_EXTRA_STEPS: Record<string, LessonStep[]> = {
   'hanging-pieces': [
     // lichess 0UbPw, rating 600: Qxf1#
@@ -713,51 +1192,6 @@ const CORE_EXTRA_STEPS: Record<string, LessonStep[]> = {
     extraPuzzle('1r4k1/p2b1p1p/2pq2p1/3pr3/5Q2/1P1B3P/P1P2PP1/R3R1K1 b - - 3 23', COPY.discovered_attack, ['e5e1', 'a1e1', 'd6f4']),
     // lichess 3dCfD, rating 624: Bxf7+ Kxf7 Rxd8
     extraPuzzle('3r4/p4pb1/1p4kp/2pBp1p1/2P1P3/5KP1/PP1R1P1P/8 w - - 1 26', COPY.discovered_attack, ['d5f7', 'g6f7', 'd2d8']),
-  ],
-  'kq-vs-k': [
-    extraPractice('8/8/3k4/8/8/8/8/4K2Q w - - 0 1', 'One more rep from a new angle: build the box, shrink it without checking, bring your king, and mate.', 'Una repetición más desde otro ángulo: construye la caja, encógela sin dar jaque, acerca a tu rey y da mate.', 'win'),
-  ],
-  'kr-vs-k': [
-    extraPractice('8/8/8/3k4/8/8/8/4K2R w - - 0 1', 'One more rep with the rook: cut the king off, march your own king, slide the rook away when attacked, and mate.', 'Una repetición más con la torre: corta al rey, haz marchar al tuyo, desliza la torre cuando la ataquen y da mate.', 'win'),
-  ],
-  'two-rooks': [
-    // tablebase main line from the practice position: Ra5+ Kc6 Rh6+ Kb7 Rg5 Ka7 Rg7+ Ka8 Rh8#
-    extraPuzzle('8/8/8/3k4/8/8/8/R3K2R w - - 0 1', COPY.two_rooks, ['a1a5'], ['h1h5']),
-    extraPuzzle('8/8/2k5/R7/8/8/8/4K2R w - - 2 2', COPY.two_rooks, ['h1h6']),
-    extraPuzzle('8/1k6/7R/R7/8/8/8/4K3 w - - 4 3', COPY.two_rooks, ['a5g5']),
-    extraPuzzle('8/k7/7R/6R1/8/8/8/4K3 w - - 6 4', COPY.two_rooks, ['g5g7']),
-    extraPuzzle('k7/6R1/7R/8/8/8/8/4K3 w - - 8 5', COPY.two_rooks, ['h6h8']),
-  ],
-  'promote-pawn': [
-    // tablebase main line from K+e5 vs K: e6+, Kd7, e7, e8=Q
-    extraPuzzle('8/5k2/3K4/4P3/8/8/8/8 w - - 2 2', COPY.promote_pawn, ['e5e6']),
-    extraPuzzle('5k2/8/3KP3/8/8/8/8/8 w - - 1 3', COPY.promote_pawn, ['d6d7']),
-    extraPuzzle('8/3K2k1/4P3/8/8/8/8/8 w - - 3 4', COPY.promote_pawn, ['e6e7']),
-    extraPuzzle('8/3KP3/5k2/8/8/8/8/8 w - - 1 5', COPY.promote_pawn, ['e7e8q']),
-    extraPractice('4k3/8/8/4K3/4P3/8/8/8 w - - 0 1', 'One more rep: use your king to clear the road, push the pawn, promote it, and win.', 'Una repetición más: usa tu rey para abrir el camino, empuja el peón, corónalo y gana.', 'win'),
-  ],
-  opposition: [
-    // mirrored tablebase positions: Kc6 reaches a key square; Kd5 takes the opposition
-    extraPuzzle('3k4/8/1K6/8/3P4/8/8/8 w - - 0 1', COPY.opposition, ['b6c6']),
-    extraPuzzle('8/3k4/8/8/3PK3/8/8/8 w - - 0 1', COPY.opposition, ['e4d5']),
-  ],
-  'rule-of-the-square': [
-    // mirrored tablebase positions: enter the square, then push when the king is outside
-    extraPuzzle('8/8/8/8/7P/3k4/8/K7 b - - 0 1', COPY.rule_square, ['d3d4'], ['d3e4']),
-    extraPuzzle('8/8/8/2k5/7P/8/8/7K w - - 0 1', COPY.rule_square, ['h4h5']),
-    extraPractice('8/8/8/8/6P1/2k5/8/7K b - - 0 1', 'One more rep as Black: enter the square, catch the pawn, and hold the draw.', 'Una repetición más con negras: entra en el cuadrado, alcanza el peón y haz tablas.', 'draw'),
-  ],
-  lucena: [
-    // canonical Lucena tablebase positions: lift the rook, then interpose it on e4
-    extraPuzzle('4K3/1k2P3/8/8/8/8/5r2/2R5 w - - 0 1', COPY.lucena, ['c1c4']),
-    extraPuzzle('8/1k2P3/8/4K3/2R5/8/8/4r3 w - - 0 1', COPY.lucena, ['c4e4']),
-  ],
-  philidor: [
-    // horizontally mirrored Philidor positions, tablebase draws: hold rank six, then drop to rank one
-    extraPuzzle('3k4/7R/8/3PK3/8/8/8/6r1 b - - 0 1', COPY.philidor, ['g1g6']),
-    extraPuzzle('3k4/7R/3P2r1/4K3/8/8/8/8 b - - 0 1', COPY.philidor, ['g6g1']),
-    extraPractice('4k3/R7/8/3KP3/8/8/8/1r6 b - - 0 1', 'Now defend the whole Philidor position against the engine: hold the rank, then switch to rear checks.', 'Ahora defiende toda la posición de Philidor contra el motor: mantén la fila y luego cambia a jaques por detrás.', 'draw', 12),
-    extraPractice('3k4/7R/8/3PK3/8/8/8/6r1 b - - 0 1', 'Defend the mirrored Philidor position too: same fortress, new orientation.', 'Defiende también la posición de Philidor reflejada: la misma fortaleza con otra orientación.', 'draw', 12),
   ],
 }
 

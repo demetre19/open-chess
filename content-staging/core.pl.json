@@ -151,130 +151,169 @@
       "title": "Król i hetman przeciw królowi",
       "intro": "Metoda pudełka: hetman buduje mur, zmniejsza go bez szacha, twój król podchodzi dopiero gdy pudełko jest małe — i uważaj na pat w rogu. Najpierw uczysz się krok po kroku, potem wykonujesz to przeciw silnikowi.",
       "steps": [
+        "Niebieskie pudełko: Qc6 zamyka jego króla za kolumną c i szóstym rzędem. Bez szachów — każdy cichy ruch hetmana zmniejsza niebieskie pudełko.",
+        "Pułapka: jego król nie ma żadnego legalnego ruchu, a nie jest szachowany — pat, remis. W pobliżu rogu zawsze zostaw mu jedno pole.",
         "Hetman to mur, nie maszyna do szachów. Nie szachuj — odetnij go! Znajdź ruch, który zamyka króla w pułapce — nigdy więcej nie przekroczy szóstej linii. (Szach Qe4+ lub Qd5+ wygląda aktywnie, ale król po prostu go bierze.)",
-        "Teraz zmniejsz pudełko — znowu bez szacha. Hetman sunie do centrum i zacieśnia ściany. Szach tutaj (Qd6+) jest wolniejszy: szach tylko popycha króla, mur go więzi.",
+        "Teraz zmniejsz niebieskie pudełko — znowu bez szacha. Hetman sunie do centrum i zacieśnia ściany. Szach tutaj (Qd6+) jest wolniejszy: szach tylko popycha króla, mur go więzi.",
         "Pudełko jest już małe i hetman nie może go dalej zmniejszać sam. Kolej twojego króla: idź w stronę walki, dwa kroki z rzędu. Hetman nie może dać mata sama — potrzebuje swojego króla.",
         "Hetman tańczy w odległości skoku konia od wrogiego króla: wystarczająco blisko by ścisnąć, wystarczająco daleko by nie zostać zbitym ani zapatować. Zmniejsz pudełko jeszcze raz.",
         "Uwaga! Król jest prawie w rogu. Qf5 wygląda naturalnie — ale nie zostawia mu pól i nie daje szacha: pat, remis. Zamiast tego podprowadź swojego króla. Hetman czeka z daleka, aż przyjdzie twój król.",
         "Wrogi król jest na krawędzi, a twój król stoi naprzeciw. Dokończ.",
-        "Teraz sam: zamknij go, zmniejszaj, podprowadź króla i daj mata. Bez zbędnych szachów — każdy szach, który nie zmniejsza pudełka, to stracony czas.",
-        "Jeszcze jedna powtórka z innej strony: zbuduj pudełko, zmniejszaj je bez szachów, przyprowadź króla i zamatuj."
-      ]
+        "Teraz sam, po kolei: Qc6, żeby go zamknąć, zmniejszaj niebieskie pudełko bez szachów, podprowadź króla, gdy pudełko jest małe, potem mat. Aż do mata zawsze zostawiaj mu jedno pole.",
+        "Jeszcze jedna powtórka z innej strony: najpierw mur (hetman odcina rzędy i kolumny bez szachowania), potem zmniejsz niebieskie pudełko, przyprowadź króla i zamatuj bez pata."
+      ],
+      "why": {
+        "2": "Qc6 odcina kolumnę c i szósty rząd, nie dotykając króla: jest w pudełku. Szachy takie jak Qe4+ czy Qd5+ stawiają hetmana tuż obok niego — on go bije.",
+        "3": "Każdy cichy krok hetmana odbiera pudełku rzędy i kolumny, a król nie może się wydostać. Szach tylko przesuwa go gdzie indziej; mur trzyma go w środku.",
+        "4": "Sam hetman nigdy nie da mata: twój król musi pilnować pól obok jego króla. Pudełko trzyma się samo, więc każdy krok króla to postęp.",
+        "5": "Qe5 zabiera piąty rząd i pole f4: zostaje mu tylko kolumna h. W odległości skoku konia hetman nie może zostać zbity, a król wciąż ma pola.",
+        "6": "Qf5 zostawiłby jego króla bez ruchu i bez szacha: pat, remis. Zamiast tego Kf3 sprowadza ostatniego pomocnika; hetman matuje w następnym ruchu.",
+        "7": "Qg3 szachuje i pokrywa h2 oraz h4; twój król na f3 chroni hetmana i pilnuje g2 oraz g4. Nie ma ucieczki: mat."
+      }
     },
     "kr-vs-k": {
       "title": "Król i wieża przeciw królowi",
       "intro": "Wieża nie potrafi otoczyć króla murem po cichu jak hetman — ale nie musi: jej mur przychodzi z szachem. Odetnij go, ruszaj królem od pierwszego ruchu, przesuwaj wieżę wzdłuż muru, gdy jest atakowana, i zakończ opozycją. Najpierw krok po kroku, potem przeciw silnikowi.",
       "steps": [
+        "Ra5+ buduje mur na piątym rzędzie: jego król zostaje poniżej. Wieża nie zmniejszy go sama — twój król musi maszerować w górę.",
+        "Finał: królowie twarzą w twarz, jego na krawędzi. Wieża szachuje wzdłuż tej krawędzi, a każda ucieczka jest pokryta: mat.",
         "Wieża jest zbyt słaba, by otoczyć króla murem po cichu — ale jej mur jest szachem. Odetnij go! Zamknij króla poniżej piątego rzędu: nigdy go nie przekroczy.",
         "Sama wieża nigdy nie zmatuje — nie potrafi nawet zmniejszyć własnego muru. Twój król zaczyna marsz TERAZ, prosto do walki. Każdy krok króla to zyskany ruch.",
         "On odszedł od muru — więc mur idzie za nim. Wieża schodzi rząd niżej i pudełko się zacieśnia: teraz jest zamknięty poniżej czwartego rzędu. (Nadchodzi po wieżę — świetnie, patrz co będzie dalej.)",
-        "Atakuje wieżę — ale uciekanie wzdłuż muru nic nie kosztuje. Przesuń ją na drugi koniec: ten sam mur, to samo odcięcie, a do tego trzy kolumny dystansu. Wieża nigdy nie walczy wręcz.",
+        "Idzie po wieżę — ale ucieczka wzdłuż muru nic nie kosztuje. Przesuń ją na drugi koniec: ten sam mur, to samo odcięcie, teraz daleko od jego króla. Wieża nigdy nie walczy wręcz.",
         "Twój król przeszedł przez całą szachownicę (ten marsz to nudna część — ale to on wygrywa). Teraz finał: jest przyciśnięty do krawędzi, a twój król staje z nim twarzą w twarz. Opuść wieżę o rząd niżej — pudełko staje się klatką.",
         "Patrz — ruch finałowy nie jest nawet szachem. Wieża staje przed nim, a wszystkie ucieczki są już pokryte: zostaje tylko krawędź. Potem twój król staje twarzą w twarz — opozycja — a jego król musi cofnąć się do rogu. Dwa ruchy.",
         "Jest w narożnej dziurze, a twój król pilnuje wszystkich wyjść. Zakończ.",
-        "Teraz samodzielnie: odetnij go szachem, rusz króla, przesuwaj wieżę wzdłuż muru i zakończ opozycją.",
-        "Jeszcze jedna powtórka z wieżą: odetnij króla, maszeruj własnym królem, odsuwaj wieżę, gdy jest atakowana, i zamatuj."
-      ]
+        "Teraz sam, po kolei: Ra5+, by go odciąć, maszeruj królem, opuszczaj mur, gdy on się oddali, przesuwaj wieżę, gdy jest atakowana, i zamatuj z królami twarzą w twarz.",
+        "Jeszcze jedna powtórka z wieżą: odetnij króla szachem, maszeruj własnym królem, odsuwaj wieżę, gdy jest atakowana, i zamatuj z opozycją."
+      ],
+      "why": {
+        "2": "Ra5+ stawia na piątym rzędzie mur, którego jego król nigdy nie przekroczy. Wieża nie potrafi zamknąć pudełka po cichu jak hetman, więc odcięcie przychodzi z szachem.",
+        "3": "Wieża trzyma mur z daleka i nic jej nie zagraża. Tylko twój król może zepchnąć jego króla, więc rusza od razu.",
+        "4": "Jego król zszedł na e3 i opuścił czwarty rząd. Ra4 opuszcza mur za nim: o jeden rząd mniej miejsca, a z powrotem już nie wejdzie.",
+        "5": "Rh4 zostaje na tym samym rzędzie, więc mur wciąż stoi, ale jego król już do niej nie sięgnie. Bronienie wieży królem byłoby stratą czasu.",
+        "6": "Rh3 znów opuszcza mur: zostały mu tylko dwa pierwsze rzędy. Twój król jest dość blisko, by pomagać przy każdym kolejnym kroku.",
+        "7": "Rb3 zamyka kolumnę b: jego król może tylko krążyć między a1 i a2. Twój król zajmuje c2, a on musi cofnąć się do rogu pod mata.",
+        "8": "Ra3 szachuje wzdłuż kolumny a; twój król na c2 pokrywa b1 i b2. Nie zostaje żadne pole: mat."
+      }
     },
     "two-rooks": {
       "title": "Mat schodkowy",
       "intro": "Dwie wieże na zmianę szachują i odcinają króla, jakby wspinały się po schodach do brzegu szachownicy.",
       "steps": [
-        "Daj mata dwiema wieżami.",
-        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec.",
-        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec.",
-        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec.",
-        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec.",
-        "Wykonaj najsilniejszy ruch w macie schodkowym: zaszachuj albo zaciśnij sieć, nie pozwalając królowi uciec."
+        "Schody: jedna wieża pilnuje rzędu, druga szachuje na następnym. Na zmianę wspinają się stopień po stopniu aż do krawędzi.",
+        "Zacznij schody: daj pierwszego szacha wzdłuż rzędu.",
+        "Wieża a5 pilnuje piątego rzędu. Wejdź drugą o stopień wyżej.",
+        "Ra7+ wygląda na kolejny stopień, ale jego król stoi tuż obok. Przygotuj szach bezpiecznie.",
+        "Obie wieże są daleko od jego króla. Wejdź na ostatni stopień przed krawędzią.",
+        "Król jest na krawędzi. Zakończ.",
+        "Teraz sam: jedna wieża pilnuje rzędu, druga szachuje na następnym, stopień po stopniu. Jeśli jego król zbliży się do wieży, przerzuć ją na drugą stronę, zanim wejdziesz wyżej."
       ],
       "why": {
-        "1": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć.",
-        "2": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć.",
-        "3": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć.",
-        "4": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć.",
-        "5": "Mat schodkowy: jedna wieża szachuje, a druga kontroluje linię, której król chce użyć."
+        "1": "Ra5+ spycha króla z piątego rzędu. Teraz wieże działają na zmianę: jedna pilnuje zdobytego już rzędu, druga szachuje na następnym.",
+        "2": "Gdy Ra5 zamyka piąty rząd, Rh6+ szachuje na szóstym i król musi znowu się cofnąć. O stopień wyżej.",
+        "3": "Ra7+ postawiłoby wieżę obok jego króla, a on by ją zbił. Przerzuć ją na drugą stronę (g5): stamtąd szachuje bezpiecznie.",
+        "4": "Rh6 pilnuje szóstego rzędu, a Rg7+ szachuje na siódmym: zostaje tylko ósmy rząd.",
+        "5": "Rg7 zamyka siódmy rząd, a Rh8 szachuje na ósmym: król jest na krawędzi bez wyjścia. Mat."
       }
     },
     "promote-pawn": {
       "title": "Promocja piona",
       "intro": "Gdy Twój król stoi na szóstej linii przed pionem, wygrana jest pewna. Zdobądź opozycję i eskortuj piona do pola promocji.",
       "steps": [
-        "Promuj piona i wygraj partię.",
-        "Znajdź ruch, który kontynuuje wygrywający plan piona.",
-        "Znajdź ruch, który kontynuuje wygrywający plan piona.",
-        "Znajdź ruch, który kontynuuje wygrywający plan piona.",
-        "Znajdź ruch, który kontynuuje wygrywający plan piona.",
-        "Jeszcze jedna powtórka: użyj króla, aby otworzyć drogę, popchnij piona, promuj go i wygraj."
+        "Twój król na szóstej linii, przed swoim pionem: to zawsze wygrywa. Król toruje drogę; pion tylko za nim idzie.",
+        "Pułapka: pion na e7, twój król za nim, ruch czarnych — pat, remis. Prowadź piona z królem obok niego, na d7 lub f7.",
+        "Najpierw król, potem pion. Postaw króla na szóstej linii przed pionem.",
+        "Twój król blokuje własnego piona. Zejdź na bok, nie opuszczając szóstej linii.",
+        "Jego król stoi naprzeciw twojego i musi ustąpić. Teraz pchaj: doprowadź piona do e7 z królem obok.",
+        "Teraz przeciw silnikowi: zejdź na bok na d6 lub f6, pchaj tylko wtedy, gdy twój król pokrywa następne pole, i doprowadź piona na siódmą linię bez szacha. Promuj.",
+        "Jeszcze jedna powtórka: najpierw twój król na szóstą linię (d6, e6 lub f6) przed pionem, potem odepchnij czarnego króla opozycją i pozwól pionowi iść za nim."
       ],
       "why": {
-        "1": "Technika promocji: najpierw Twój król kontroluje drogę, a potem pion idzie do przemiany.",
-        "2": "Technika promocji: najpierw Twój król kontroluje drogę, a potem pion idzie do przemiany.",
-        "3": "Technika promocji: najpierw Twój król kontroluje drogę, a potem pion idzie do przemiany.",
-        "4": "Technika promocji: najpierw Twój król kontroluje drogę, a potem pion idzie do przemiany."
+        "2": "Kd6 (lub Ke6) stawia twojego króla na szóstej linii przed pionem: to zawsze wygrywa. Jeśli najpierw zagrasz e6, ...Ke7 zablokuje piona — tylko remis.",
+        "3": "Kd6 (lub Kf6) zwalnia e6 i nadal pilnuje d7 i e7: pion może teraz iść naprzód pod ochroną. Cofnięcie się na piątą linię oddaje czarnym opozycję i remis.",
+        "4": "Pion idzie bez szacha, a twój król pilnuje e7; potem Kd7 kontroluje e8 i pion promuje. Pion wchodzący na siódmą linię z szachem pozwoliłby na ...Ke8 i pat."
       }
     },
     "opposition": {
       "title": "Opozycja",
       "intro": "Gdy królowie stoją naprzeciw siebie, a między nimi jest jedno pole, opozycję ma strona, która nie musi wykonać ruchu. Drugi król musi ustąpić. Atakujący zmierza do kluczowych pól przed pionem, a broniący zastępuje mu drogę.",
       "steps": [
+        "Kluczowe pola: gdy twój król dotrze na d6, e6 lub f6, ten pion promuje, cokolwiek zrobią czarne. Ścigaj się tam królem — nie pionem.",
+        "Opozycja: królowie naprzeciw siebie, jedno pole między nimi. Kto musi wykonać ruch, ten ustępuje. Tutaj ruch mają białe, więc czarne trzymają drzwi zamknięte.",
         "Kluczowe pola piona e4 to d6, e6 i f6. Gdy Twój król stanie na jednym z nich, partia będzie wygrana. Zajmij takie pole.",
+        "Kluczowe pola piona d4 to c6, d6 i e6. Wejdź na jedno z nich.",
         "Stań naprzeciw czarnego króla, zostawiając między wami jedno pole. Teraz czarne będą musiały ustąpić Ci drogi.",
+        "Zdobądź opozycję przeciw królowi na d7.",
         "Teraz bronisz się czarnymi. Zdobądź opozycję, aby biały król nie mógł się posunąć.",
-        "Broń się czarnymi: pozostań przed pionem i odzyskuj opozycję, gdy biały król się zbliży. Wytrzymaj 12 ruchów, nie przepuszczając go.",
-        "Znajdź ruch królem, który wygrywa walkę o opozycję.",
-        "Znajdź ruch królem, który wygrywa walkę o opozycję."
+        "Broń się czarnymi: trzymaj króla przed pionem. Gdy biały król się zbliża, stań naprzeciw niego z jednym polem pomiędzy, aby musiał ustąpić. Wytrzymaj 12 ruchów."
       ],
       "why": {
-        "4": "Opozycja: strona, która zmusza drugiego króla do ustąpienia, zdobywa kluczowe pola przed pionem.",
-        "5": "Opozycja: strona, która zmusza drugiego króla do ustąpienia, zdobywa kluczowe pola przed pionem."
+        "2": "Z kluczowego pola twój król doprowadzi piona do celu, cokolwiek zrobią czarne. Najpierw król, potem pion.",
+        "3": "Kc6 stoi na kluczowym polu piona d4: stąd wygrana jest pewna.",
+        "4": "Ke5 staje naprzeciw jego króla z polem e6 pomiędzy: masz opozycję. Czarne muszą zejść na bok, a twój król wchodzi na kluczowe pole.",
+        "5": "Kd5 staje naprzeciw jego króla z polem d6 pomiędzy: on musi się ruszyć i oddać c6 lub e6, dwa kluczowe pola.",
+        "6": "Ke6 zdobywa opozycję: białe muszą się ruszyć i nie mogą iść naprzód. Cofnięcie się pozwoliłoby jego królowi dojść do d5, e5 lub f5 — kluczowych pól — i pion by promował."
       }
     },
     "rule-of-the-square": {
       "title": "Reguła kwadratu",
       "intro": "Czy Twój król zdąży dogonić samotnego piona? Wyobraź sobie kwadrat, którego bok biegnie od piona do pola promocji. Jeśli król może wejść do kwadratu w swoim ruchu, dogoni piona; w przeciwnym razie pion promuje na hetmana.",
       "steps": [
-        "Grasz czarnymi. Pion a4 potrzebuje czterech ruchów do promocji, więc jego kwadrat rozciąga się od a4 do e8. Wejdź do niego.",
-        "Czarny król jest poza kwadratem. Nie trać ani jednego tempa: posuń piona, a nic go nie dogoni.",
-        "Grając czarnymi, dogoń piona królem i go zbij.",
-        "Użyj reguły kwadratu: jeśli bronisz, wejdź do niego; jeśli król przeciwnika jest poza nim, popchnij piona.",
-        "Użyj reguły kwadratu: jeśli bronisz, wejdź do niego; jeśli król przeciwnika jest poza nim, popchnij piona.",
-        "Jeszcze jedna powtórka czarnymi: wejdź do kwadratu, dogoń piona i utrzymaj remis."
+        "Kwadrat piona biegnie od b4 do f8. Robi się zielony, gdy twój król może do niego wejść w swoim ruchu — Kf5: złapany. Bursztynowy: pion promuje.",
+        "Grasz czarnymi. Pion a4 potrzebuje czterech ruchów do promocji, więc jego kwadrat rozciąga się od a4 do e8. Jest zielony: zdążysz wejść. Wejdź do niego.",
+        "Znowu czarne: zielony kwadrat piona h4 biegnie od d4 do h8. Wejdź do niego.",
+        "Kwadrat jest bursztynowy: czarny król nie może do niego wejść. Nie trać ani jednego tempa: posuń piona, a nic go nie dogoni.",
+        "Teraz białymi: zielony czy bursztynowy? Jeśli jego król nie może wejść, nie trać tempa.",
+        "Czarnymi: kwadrat piona c4 biegnie od c4 do g8. Wejdź teraz przez Ke4 lub Kf4 — kwadrat zmienia się na zielony — potem goń piona po przekątnej i zbij go.",
+        "Jeszcze jedna powtórka czarnymi: kwadrat piona g4 biegnie od c4 do g8. Wejdź przez Kd4, żeby zrobił się zielony, goń piona i utrzymaj remis."
       ],
       "why": {
-        "3": "Reguła kwadratu: król dogoni piona tylko wtedy, gdy może wejść do kwadratu biegnącego od piona do promocji.",
-        "4": "Reguła kwadratu: król dogoni piona tylko wtedy, gdy może wejść do kwadratu biegnącego od piona do promocji."
+        "1": "Kd4 (lub Ke4) wchodzi do kwadratu a4–e4–e8–a8, więc zdążysz. Kf4 zostaje na zewnątrz: po a5 kwadrat się zmniejsza i pion promuje.",
+        "2": "Kd4 (lub Ke4) wchodzi do kwadratu h4–d4–d8–h8, więc twój król zdąży na h8.",
+        "3": "Kwadrat piona a4 sięga tylko do kolumny e, a jego król jest na f5: na zewnątrz. Każde posunięcie piona zmniejsza kwadrat. Ruch królem dałby mu tempo, by wejść.",
+        "4": "Jego król na c5 jest poza kwadratem h4–d4–d8–h8. h5 zmniejsza go do e5–h8 i król już nie wejdzie."
       }
     },
     "lucena": {
       "title": "Pozycja Luceny",
       "intro": "Wieża i pion przeciwko wieży, pion na siódmej linii, a król przed nim: wygrywasz, budując most. Szachem odsuń króla przeciwnika, ustaw wieżę na czwartej linii i wyprowadź króla. Gdy przeciwnik zacznie szachować wieżą, zasłoń się swoją wieżą.",
       "steps": [
+        "Twój król utknął przed własnym pionem. Plan: szachem odsuń jego króla o jedną kolumnę, podnieś wieżę na czwartą linię, potem wyjdź królem.",
+        "Most: gdy jego wieża szachuje od tyłu, Rb4 staje pomiędzy. Szachy się kończą, a pion promuje.",
         "Najpierw daj szacha wieżą, aby odsunąć czarnego króla o jeszcze jedną linię.",
         "Przesuń wieżę na czwartą linię. To most, który ochroni Twojego króla przed szachami.",
         "Wyprowadź króla sprzed piona. Gdy czarna wieża da szacha, idź dalej w stronę swojej wieży.",
-        "Teraz wykonaj cały plan przeciwko silnikowi i promuj piona.",
-        "Znajdź kolejny ruch planu budowy mostu w pozycji Luceny.",
-        "Znajdź kolejny ruch planu budowy mostu w pozycji Luceny."
+        "Jego król jest już odcięty. Zbuduj most.",
+        "Jesteś szachowany wzdłuż kolumny e. Dokończ most.",
+        "Teraz cały plan przeciw silnikowi, po kolei: szachem odsuń jego króla, wieża na czwartą linię, idź królem w stronę wieży i zasłaniaj szachy wieżą. Promuj."
       ],
       "why": {
-        "4": "Lucena: wieża wchodzi na czwartą linię, a potem zasłania szachy, dzięki czemu król może wyjść, a pion się promować.",
-        "5": "Lucena: wieża wchodzi na czwartą linię, a potem zasłania szachy, dzięki czemu król może wyjść, a pion się promować."
+        "2": "Rd1+ odpycha jego króla od c7 i c8. Z odciętą kolumną d twój król będzie mógł później wyjść na c7, a jego król nie stanie mu na drodze.",
+        "3": "Rd4 przygotowuje most: gdy twój król wyjdzie i zaczną się szachy, ta wieża zasłoni na b4. Jeśli najpierw wyjdziesz królem, szachy nigdy się nie skończą.",
+        "4": "Twój król idzie w dół w stronę swojej wieży. Po ...Rb1+ Rb4 zasłania — to most — i pion promuje.",
+        "5": "Rc4 podnosi wieżę na czwartą linię: gdy twój król wyjdzie, a szachy przyjdą wzdłuż kolumny e, zasłoni na e4.",
+        "6": "Re4 zasłania szacha: to jest most. Koniec szachów, a za chwilę e8."
       }
     },
     "philidor": {
       "title": "Obrona Philidora",
       "intro": "W końcówce wieża przeciwko wieży i pionowi obrona Philidora pozwala utrzymać remis. Dopóki pion nie dotarł do Twojej trzeciej linii, wieża pozostaje na niej i nie przepuszcza króla. Gdy pion ruszy dalej, król przeciwnika traci schronienie: wieża schodzi na tył i szachuje od tyłu.",
       "steps": [
+        "Twoja wieża na szóstej linii nie wpuszcza białego króla na d6 i e6. Trzymaj tę linię i czekaj.",
+        "Gdy pion wejdzie na szóstą linię, jego król nie ma przed sobą schronienia. Przenieś wieżę na pierwszą linię i szachuj od tyłu.",
         "Grasz czarnymi. Ustaw wieżę na swojej trzeciej linii (szóstej), aby biały król nie mógł przejść.",
+        "Ta sama pozycja, odbita. Zamknij szóstą linię.",
         "Pion się posunął. Przestaw wieżę na pierwszą linię: stamtąd będziesz szachować od tyłu, a biały król nie znajdzie schronienia.",
-        "Broń się czarnymi: znajdź ruch wieżą, który utrzymuje twierdzę Philidora.",
-        "Broń się czarnymi: znajdź ruch wieżą, który utrzymuje twierdzę Philidora.",
-        "Teraz obronisz całą pozycję Philidora przeciwko silnikowi: trzymaj linię, a potem przejdź do szachów od tyłu.",
-        "Utrzymaj też odbitą pozycję Philidora: ta sama twierdza w nowej orientacji."
+        "Znowu odbicie: pion wszedł na szóstą linię. Zmień fazę.",
+        "Teraz przeciw silnikowi, w dwóch fazach: wieża na szóstą linię i czekaj tam; gdy pion na nią wejdzie, przenieś wieżę na pierwszą linię i szachuj od tyłu.",
+        "Odbita pozycja: ten sam plan. Wieża na szóstą linię, a gdy pion się posunie, szachy od tyłu z pierwszej linii."
       ],
       "why": {
-        "2": "Obrona Philidora: trzymaj trzecią linię, aż pion ruszy, potem zejdź za niego i szachuj od tyłu.",
-        "3": "Obrona Philidora: trzymaj trzecią linię, aż pion ruszy, potem zejdź za niego i szachuj od tyłu."
+        "2": "Rb6 pilnuje szóstej linii: biały król nie może wejść na d6 ani e6. Jeśli zostawisz wieżę biernie na ósmej, król dojdzie na szóstą — taka obrona zwykle się sypie.",
+        "3": "Rg6 pilnuje szóstej linii: biały król nie może wejść na d6 ani e6 i dalej nie przejdzie.",
+        "4": "Z pionem na e6 biały król nie ma przed sobą pola, by schować się przed szachami. Z pierwszej linii twoja wieża szachuje raz za razem z daleka.",
+        "5": "Pion na d6 odbiera białemu królowi schronienie. Rg1 schodzi na tył, by szachować od tyłu do samego końca."
       }
     }
   }
