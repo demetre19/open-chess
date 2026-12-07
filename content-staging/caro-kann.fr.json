@@ -1,0 +1,105 @@
+{
+  "lessons": {
+    "caro-kann-1": {
+      "title": "Caro-Kann : l’idée de c6",
+      "intro": "La Caro-Kann construit un pion central avec un garde du corps. Apprends pourquoi …c6 vient d’abord, pourquoi le fou de cases claires sort avant …e6 et comment répondre aux trois choix des Blancs.",
+      "steps": [
+        "…c6 n’est pas passif. C’est un garde du corps pour …d5 : ton pion entre au centre déjà protégé, attaque e4 et force les Blancs à choisir — pousser, prendre ou défendre.",
+        "Si les Blancs prennent, tu reprends avec le pion c et gardes un pion au centre. Contrairement à la Française, ton fou de c8 reste hors de la cage : cette liberté est la grande récompense de la Caro.",
+        "Pourquoi les Noirs préparent-ils …d5 avec …c6 au lieu de développer d’abord une pièce ?",
+        "Quand les Blancs défendent e4 avec un cavalier, prends-le. Ne t’accroche pas passivement à d5 ; échange les centres, puis défie le cavalier blanc avec …Cf6 ou développe-toi activement avec …Ff5.",
+        "La structure rêvée du cambio : cavaliers sortis, fou clair développé avant …e6, puis …Fe7 et roque. Les Noirs sont solides, harmonieux et sans pièce passive à réparer plus tard.",
+        "Pourquoi le fou de cases claires doit-il généralement sortir avant de jouer …e6 ?",
+        "La variante Avance, qui cherche l’espace, paraît effrayant car …Cf6 est impossible. Ne recule pas vers la passivité : frappe la chaîne immédiatement avec …c5 avant que les Blancs ne la consolident avec c3.",
+        "Les Blancs viennent de pousser e5. Contre-attaque tout de suite la base de la chaîne de pions."
+      ],
+      "why": {
+        "2": "La structure de pions est l’ouverture. …c6 soutient d5 à l’avance, donc un échange ne traîne ni ta dame ni une pièce au centre. Le prix est réel aussi : c6 prend la case favorite du cavalier de b8.",
+        "5": "L’ordre des coups est tout le secret. …Ff5 ou …Fg4 d’abord, puis …e6 : le fou vit hors de la chaîne pendant que la structure reste solide. Inverse l’ordre et tu crées gratuitement un mauvais fou à la française.",
+        "7": "…c5 ! utilise le pion c une deuxième fois, mais avec un but : il attaque d4 avant que les Blancs soient prêts. S’ils échangent, tout leur centre devient lâche ; sinon, ta pression continue de grandir."
+      },
+      "options": {
+        "2": [
+          "Pour répondre à exd5 par cxd5 et garder un pion central protégé",
+          "Parce que le pion c6 attaque le pion d4",
+          "Pour préparer immédiatement le grand roque"
+        ],
+        "5": [
+          "Parce que …e6 l’enferme derrière ta propre chaîne de pions",
+          "Parce que le fou doit défendre le pion c6",
+          "Parce que les fous ne peuvent plus bouger après le roque"
+        ]
+      }
+    },
+    "caro-kann-2": {
+      "title": "Plans de la Caro-Kann",
+      "intro": "Une fois la structure construite, la Caro devient une machine de pression : mine la chaîne du Avance, utilise le pion isolé du Panov et transforme les pions doublés de la Classique en forteresse.",
+      "steps": [
+        "Contre le coin du Avance, tes pièces visent d4 et e5. …Cc6 ajoute de la pression, …Fg4 enlève un défenseur, et seulement ensuite …e6 construit ta maison. L’ordre garde ton fou vivant.",
+        "Voici le plan de clouage en action : le fou est sorti avant …e6 et le cavalier de f3 ne peut pas bouger sans abandonner d4. Les Noirs ne prennent pas encore les pions : d’abord toutes les pièces rejoignent la pression.",
+        "Pourquoi les Noirs sont-ils souvent contents d’échanger le fou en f3 ?",
+        "Le fou blanc vient d’arriver en d3. Oblige-le à bouger encore pendant que ta structure reste saine.",
+        "Après la reprise, ne t’obsède pas avec le pion c4. La vraie faiblesse blanche à long terme est le pion isolé d4. Développe vite, élargis avec …b5 si possible et place des pièces qui bloquent ou attaquent d4.",
+        "Les Blancs viennent de prendre ton cavalier en f6. Pourquoi choisir la tranquille reprise …exf6 ?",
+        "Les Blancs chassent ton fou avec le pion h. Crée sa case de fuite avant de continuer le développement."
+      ],
+      "why": {
+        "2": "Le fou a été développé avec une mission : clouer, puis parfois prendre. Après …Fxf3, le pion d4 perd un défenseur et les Blancs peuvent garder des pions affaiblis. L’échange sert à presser le centre, pas à échanger au hasard.",
+        "3": "…dxc4 ! gagne un tempo car Fxc4 est forcé. Tout aussi important, le pion blanc de d4 est maintenant isolé : il devra être défendu pendant tout le milieu de partie.",
+        "5": "Les pions doublés de f semblent laids mais travaillent : ils couvrent e5 et g5, tandis que ton fou sort encore avant le roque. …gxf6 est la branche plus tranchante et risquée avec la colonne g ouverte — pas la version forteresse.",
+        "6": "…h6 ! n’est pas lent : c’est la survie. Après h5, le fou recule en h7 et reste actif au lieu d’être piégé derrière les pions adverses."
+      },
+      "options": {
+        "2": [
+          "Il enlève un défenseur clé du pion d4",
+          "Il gagne le cavalier gratuitement",
+          "Il empêche les Blancs de roquer pour toujours"
+        ],
+        "5": [
+          "Il garde le roi couvert et laisse le fou clair libre",
+          "Il gagne le cavalier blanc de e4",
+          "Il empêche les Blancs de développer leurs pièces"
+        ]
+      }
+    },
+    "caro-kann-3": {
+      "title": "Pièges et tactique Caro-Kann",
+      "intro": "La Caro est solide, pas endormie. Ces tactiques punissent le développement négligent et la gourmandise matérielle — y compris le célèbre mat étouffé de Cd6 qui piège même des joueurs expérimentés.",
+      "steps": [
+        "La dame blanche protège le cavalier de e4. Quel coup te garde hors du filet de mate ?",
+        "Les Noirs viennent de tomber dans …Cgf6??. Aux Blancs de jouer : exécute le schéma que tu ne dois jamais permettre.",
+        "La variante Fantaisie construit un grand centre avec f3, mais ce pion ouvre la diagonale de son roi. Contre au centre avec …e5 ; si les Blancs prennent négligemment, la dame peut atterrir en h4 avec échec.",
+        "Les Blancs ont pris en e5 et laissé la diagonale de leur roi grande ouverte. Sonne l’alarme.",
+        "Les Blancs ont bloqué avec g3, mais le centre reste en prise. Maintiens l’attaque en mouvement.",
+        "Les Blancs ont bloqué l’échec avec la dame. Ramasse le matériel lâche que la diagonale a exposé.",
+        "Quel est le défaut tactique caché dans le f3 précoce des Blancs ?"
+      ],
+      "why": {
+        "0": "…Cdf6 ! attaque immédiatement le cavalier dangereux. …Cgf6?? semble naturel, mais ignore le danger et perd aussitôt contre Cd6 mate : le cavalier couvre f7 pendant que tes propres pièces enferment le roi.",
+        "1": "Cd6 est échec et mat. Le cavalier donne échec et couvre f7, tandis que les propres pièces noires occupent d7, d8, e7 et f8. Un échec de contact ne peut pas être bloqué : il n’y a aucune défense.",
+        "3": "…Dh4+ ! est la clé du contre. Comme f3 a affaibli e1–h4, les Blancs doivent répondre à l’échec pendant que le pion e4 et la tour h1 deviennent lâches.",
+        "4": "…Dxe4+ ! reprend le pion avec échec. Le roi blanc ne peut pas se stabiliser et la tour h1 est maintenant exposée sur la diagonale : le vrai prix de la capture gourmande.",
+        "5": "…Dxh1 gagne la tour. La tactique a marché parce que le pion f blanc a abandonné le roi : un seul coup relâchant a créé l’échec, le centre lâche et enfin la tour lâche.",
+        "6": "f3 soutient bien e4, mais ouvre aussi la diagonale qu’une dame noire peut utiliser avec …Dh4+. La meilleure réponse n’est donc pas la peur, mais le contre-jeu central rapide avec …e5."
+      },
+      "options": {
+        "0": [
+          "Ndf6 — défier le cavalier avec le bon cavalier",
+          "Ngf6 — développer naturellement l’autre cavalier",
+          "e6 — consolider et ignorer le cavalier"
+        ],
+        "6": [
+          "Il affaiblit la diagonale h4–e1 vers son roi",
+          "Il bloque le chemin de la dame vers b3",
+          "Il rend le grand roque illégal"
+        ]
+      }
+    }
+  },
+  "systems": {
+    "caro-kann": {
+      "name": "Défense Caro-Kann",
+      "tagline": "Un centre solide comme un roc — et un fou qui s’échappe d’abord"
+    }
+  }
+}

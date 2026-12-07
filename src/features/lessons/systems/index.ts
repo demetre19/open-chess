@@ -3,9 +3,11 @@ import { LONDON, LONDON_INFO } from './london'
 import { STONEWALL, STONEWALL_INFO } from './stonewall'
 import { ITALIAN, ITALIAN_INFO } from './italian'
 import { VIENNA, VIENNA_INFO } from './vienna'
+import { CARO_KANN, CARO_KANN_INFO } from './caro-kann'
 import { SICILIAN, SICILIAN_INFO } from './sicilian'
 import { FRENCH, FRENCH_INFO } from './french'
 import { PIRC, PIRC_INFO } from './pirc'
+import { SLAV, SLAV_INFO } from './slav'
 import { KINGS_INDIAN, KINGS_INDIAN_INFO } from './kings-indian'
 import { NIMZO, NIMZO_INFO } from './nimzo'
 import { DUTCH, DUTCH_INFO } from './dutch'
@@ -32,13 +34,15 @@ export const SYSTEMS: SystemInfo[] = [
   STONEWALL_INFO,
   ITALIAN_INFO,
   VIENNA_INFO,
+  CARO_KANN_INFO,
   SICILIAN_INFO,
   FRENCH_INFO,
   PIRC_INFO,
+  SLAV_INFO,
   KINGS_INDIAN_INFO,
   NIMZO_INFO,
   DUTCH_INFO,
   ANTI_LONDON_INFO,
 ]
 
-export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...STONEWALL, ...ITALIAN, ...VIENNA, ...SICILIAN, ...FRENCH, ...PIRC, ...KINGS_INDIAN, ...NIMZO, ...DUTCH, ...ANTI_LONDON]
+export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...STONEWALL, ...ITALIAN, ...VIENNA, ...CARO_KANN, ...SICILIAN, ...FRENCH, ...PIRC, ...SLAV, ...KINGS_INDIAN, ...NIMZO, ...DUTCH, ...ANTI_LONDON]

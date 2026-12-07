@@ -1597,6 +1597,190 @@
           "Pion c zawsze wraca na c5"
         ]
       }
+    },
+    "caro-kann-1": {
+      "title": "Caro-Kann: idea c6",
+      "intro": "Caro-Kann buduje centralnego piona z ochroniarzem. Poznaj powód, dla którego …c6 jest pierwsze, dlaczego jasnopolowy goniec wychodzi przed …e6 i jak odpowiadać na trzy wybory białych.",
+      "steps": [
+        "…c6 nie jest bierne. To ochroniarz dla …d5: twój pion wchodzi do centrum już broniony, atakuje e4 i zmusza białe do decyzji — pchnąć, bić czy bronić.",
+        "Jeśli białe biją, odbij pionem c i zachowaj pion w centrum. W przeciwieństwie do obrony francuskiej twój goniec z c8 nadal jest poza klatką — ta swoboda jest wielką nagrodą Caro.",
+        "Dlaczego czarne przygotowują …d5 ruchem …c6 zamiast najpierw rozwijać figurę?",
+        "Gdy białe bronią e4 skoczkiem, zbij go. Nie trzymaj się biernie d5; wymień centrum, a potem zatakuj białego skoczka przez …Nf6 albo aktywnie rozwiń się przez …Bf5.",
+        "Wymarzona struktura wymienna: skoczki wyprowadzone, jasny goniec rozwinięty przed …e6, potem …Be7 i roszada. Czarne są solidne, harmonijne i nie mają pasywnej figury do naprawiania później.",
+        "Dlaczego jasnopolowy goniec powinien zwykle wyjść przed zagraniem …e6?",
+        "Wariant posunięcia wygląda groźnie, bo …Nf6 jest niemożliwy. Nie cofaj się do pasywności: uderz w łańcuch natychmiast przez …c5, zanim białe skleją go ruchem c3.",
+        "Białe właśnie pchnęły e5. Natychmiast skonttratakuj podstawę łańcucha pionów."
+      ],
+      "why": {
+        "2": "Struktura pionów jest tym debiutem. …c6 z wyprzedzeniem wspiera d5, więc wymiana nie wciąga twojego hetmana ani figury do centrum. Cena też jest prawdziwa: c6 zajmuje ulubione pole skoczka z b8.",
+        "5": "Kolejność ruchów to cały trik. Najpierw …Bf5 albo …Bg4, potem …e6: goniec żyje poza łańcuchem, a struktura pozostaje solidna. Odwróć kolejność, a za darmo stworzysz złego gońca w stylu francuskim.",
+        "7": "…c5! używa piona c po raz drugi, ale ma cel: atakuje d4, zanim białe będą gotowe. Jeśli wymienią, całe ich centrum stanie się luźne; jeśli nie, twoja presja będzie rosnąć."
+      },
+      "options": {
+        "2": [
+          "Aby na exd5 odpowiedzieć cxd5 i zachować bronionego centralnego piona",
+          "Ponieważ pion c6 atakuje piona d4",
+          "Aby od razu przygotować długą roszadę"
+        ],
+        "5": [
+          "Ponieważ …e6 zamyka go za twoim własnym łańcuchem pionów",
+          "Ponieważ goniec musi bronić piona c6",
+          "Ponieważ gońce nie mogą ruszać się po roszadzie"
+        ]
+      }
+    },
+    "caro-kann-2": {
+      "title": "Plany w Caro-Kannie",
+      "intro": "Po zbudowaniu ustawienia Caro staje się maszyną presji: podkopuje łańcuch wariantu posunięcia, używa izolowanego piona Panowa i zamienia podwojone piony wariantu klasycznego w fortecę.",
+      "steps": [
+        "Przeciwko klinowi wariantu posunięcia twoje figury celują w d4 i e5. …Nc6 dodaje presję, …Bg4 usuwa obrońcę, a dopiero potem …e6 buduje twój dom. Kolejność utrzymuje gońca przy życiu.",
+        "Oto plan związania w akcji: goniec wyszedł przed …e6, a skoczek na f3 nie może się ruszyć bez porzucenia d4. Czarne jeszcze nie łapią pionów — najpierw wszystkie figury dołączają do presji.",
+        "Dlaczego czarne często chętnie wymieniają gońca na f3?",
+        "Biały goniec właśnie wszedł na d3. Zmuś go do kolejnego ruchu, utrzymując zdrową strukturę.",
+        "Po odbiciu nie obsesjonuj się pionem c4. Prawdziwą długoterminową słabością białych jest izolowany pion d4. Rozwiń się szybko, rozszerz przez …b5, gdy to bezpieczne, i ustaw figury tak, by blokowały albo atakowały d4.",
+        "Białe właśnie zbiły twojego skoczka na f6. Dlaczego wybrać spokojne odbicie …exf6?",
+        "Białe polują na twojego gońca pionem h. Zanim będziesz kontynuować rozwój, stwórz mu pole ucieczki."
+      ],
+      "why": {
+        "2": "Goniec został rozwinięty z zadaniem: związać, a czasem zbić. Po …Bxf3 pion d4 traci obrońcę, a białe mogą zostać z osłabionymi pionami. Wymiana służy presji na centrum, nie jest przypadkowym wymienieniem.",
+        "3": "…dxc4! zdobywa tempo, ponieważ Bxc4 jest wymuszone. Równie ważne: biały pion d4 jest teraz izolowany i będzie wymagał obrony przez resztę środkowej gry.",
+        "5": "Podwojone piony f wyglądają brzydko, ale pracują: kryją e5 i g5, a twój goniec nadal ucieka przed roszadą. …gxf6 to ostrzejsza, bardziej ryzykowna gałąź z otwartą linią g — nie wersja forteczna.",
+        "6": "…h6! nie jest powolne — to przetrwanie. Po h5 goniec cofa się na h7 i pozostaje aktywny zamiast zostać uwięzionym za wrogimi pionami."
+      },
+      "options": {
+        "2": [
+          "Usuwa kluczowego obrońcę piona d4",
+          "Wygrywa skoczka za darmo",
+          "Uniemożliwia białym roszadę na zawsze"
+        ],
+        "5": [
+          "Utrzymuje króla osłoniętego i pozwala jasnemu gońcowi swobodnie wyjść",
+          "Wygrywa białego skoczka z e4",
+          "Uniemożliwia białym rozwój figur"
+        ]
+      }
+    },
+    "caro-kann-3": {
+      "title": "Pułapki i taktyka Caro-Kann",
+      "intro": "Caro jest solidna, ale nie senna. Te taktyki karzą niedbały rozwój i chciwe zbieranie pionów — w tym słynnego mata duszonego Nd6, który łapie nawet doświadczonych graczy.",
+      "steps": [
+        "Biały hetman broni skoczka e4. Który ruch trzyma cię z dala od sieci matowej?",
+        "Czarne właśnie wpadły na …Ngf6??. Ruch białych: wykonaj wzorzec, którego nigdy nie wolno ci pozwolić.",
+        "Wariant fantasy buduje wielkie centrum przez f3, ale ten pion otwiera diagonalę w stronę króla. Kontratakuj w centrum przez …e5; jeśli białe chciwie zbiją, hetman może wpaść na h4 z szachem.",
+        "Białe właśnie zbiły na e5 i zostawiły diagonalę króla szeroko otwartą. Daj alarm.",
+        "Białe zablokowały g3, ale centrum nadal wisi. Utrzymaj atak w ruchu.",
+        "Białe zablokowały szacha hetmanem. Zbierz luźny materiał, który odkryła diagonala.",
+        "Jaka taktyczna wada kryje się we wczesnym f3 białych?"
+      ],
+      "why": {
+        "0": "…Ndf6! natychmiast atakuje niebezpiecznego skoczka. …Ngf6?? wygląda naturalnie, ale ignoruje niebezpieczeństwo i przegrywa od razu przez Nd6 mat: skoczek kontroluje f7, a własne figury zamykają króla.",
+        "1": "Nd6 to szach-mat. Skoczek szachuje i kontroluje f7, a własne figury czarnych zajmują d7, d8, e7 i f8. Szacha kontaktowego nie można zasłonić, więc nie ma żadnej obrony.",
+        "3": "…Qh4+! jest sednem kontrataku. Ponieważ f3 osłabiło e1–h4, białe muszą odpowiedzieć na szacha, podczas gdy pion e4 i wieża h1 stają się luźne.",
+        "4": "…Qxe4+! odzyskuje piona z szachem. Biały król nie może się ustabilizować, a wieża h1 jest teraz eksponowana na diagonali — prawdziwy koszt chciwego zbicia.",
+        "5": "…Qxh1 wygrywa wieżę. Taktyka zadziałała, ponieważ biały pion f opuścił króla: jeden ruch rozluźniający stworzył szacha, luźne centrum i wreszcie luźną wieżę.",
+        "6": "f3 wspiera e4, ale otwiera też diagonalę, którą czarny hetman może użyć po …Qh4+. Dlatego najlepszą odpowiedzią nie jest strach, lecz szybka kontrgra w centrum przez …e5."
+      },
+      "options": {
+        "0": [
+          "Ndf6 — zaatakuj skoczka właściwym skoczkiem",
+          "Ngf6 — naturalnie rozwiń drugiego skoczka",
+          "e6 — umocnij i zignoruj skoczka"
+        ],
+        "6": [
+          "Osłabia diagonalę h4–e1 w stronę króla",
+          "Blokuje drogę hetmana na b3",
+          "Czyni długą roszadę nielegalną"
+        ]
+      }
+    },
+    "slav-1": {
+      "title": "Słowiańska: utrzymaj centrum",
+      "intro": "Obrona słowiańska jest siostrą Caro-Kann przeciwko 1.d4: …c6 wspiera …d5 bez zamykania jasnego gońca. Poznaj strukturę, jej swobodę i jedyny luźny pion.",
+      "steps": [
+        "Białe c4 atakuje twojego piona d5. …c6 odpowiada ochroniarzem: jeśli nastąpi cxd5, odbijesz pionem i zachowasz centralny punkt zamiast dryfować wstecz.",
+        "Dlaczego w słowiańskiej zwykle wybiera się …c6 zamiast …e6?",
+        "Główne skrzyżowanie. Czarne mogą utrzymać …e6, zbić …dxc4, przygotować …b5 przez …a6 albo zagrać fianchetto przez …g6. Ta ścieżka skupia się na dwóch najbardziej systemowych ideach: aktywny goniec i dobrze wyczekane zbicie.",
+        "Gdy białe wybierają spokojne e3, użyj wolnego czasu na …Bf5. Potem goniec żyje poza twoim łańcuchem, więc …e6 staje się solidnym rozwojem, a nie dożywotnim wyrokiem.",
+        "Białe właśnie zagrały spokojne e3. Wyprowadź gońca, zanim zamkniesz łańcuch.",
+        "Swoboda gońca ma cenę: nie broni już b7. Biały hetman na b3 uderza w ten pion, podczas gdy c4 naciska d5. To dzwonek alarmowy gracza słowiańskiej, nie powód paniki.",
+        "Białe zadają podwójne pytanie przez Qb3. Jaka jest najczystsza odpowiedź?",
+        "Jeśli białe wymienią wcześnie, nie nazywaj tego nudnym i nie zasypiaj. Symetria kryje wyścig: aktywne skoczki, gońce poza łańcuchami oraz presja na b2 i b7 decydują, kto zdobędzie inicjatywę."
+      ],
+      "why": {
+        "1": "…c6 i …e6 bronią d5, ale …e6 murują jasnego gońca. Cały luksus słowiańskiej polega na aktywnym rozwinięciu tego gońca najpierw. Koszt: …c6 zajmuje naturalne pole skoczka z b8 i nie rozwija figury.",
+        "4": "…Bf5! jest najczystszym posunięciem słowiańskim. Ponieważ …e6 nie zostało jeszcze zagrane, goniec osiąga aktywne stanowisko; dopiero potem zamykasz strukturę przez …e6.",
+        "6": "…Qb6! broni b7, stawia czoła białemu hetmanowi i utrzymuje napięcie centralne. Pasywne rozwijanie może stracić b7 albo oddać inicjatywę. Czasem najlepszą obroną jest bezpośrednie rzucenie wyzwania atakującemu."
+      },
+      "options": {
+        "1": [
+          "Broni d5, utrzymując gońca c8 poza łańcuchem",
+          "Atakuje pion c4 natychmiast",
+          "Uniemożliwia białym rozwijanie skoczków"
+        ],
+        "6": [
+          "Qb6 — staw czoła hetmanowi i broń b7",
+          "Nbd7 — rozwiń się, zostawiając b7 luźny",
+          "e6 — zamknij pozycję i zignoruj hetmana"
+        ]
+      }
+    },
+    "slav-2": {
+      "title": "Plany przełamania słowiańskiej",
+      "intro": "Otwarta słowiańska to nie chciwość: …dxc4 jest rozważnym rozluźnieniem napięcia. Poznaj, kiedy …b5 jest prawdziwym zasobem, dlaczego a4 jest odpowiedzią białych i jak rozwijać się bez utraty wątku.",
+      "steps": [
+        "…dxc4 jeszcze nie „wygrywa” piona. Rozluźnia napięcie centralne, zmusza białe do poświęcenia czasu na odzyskanie piona i daje czarnym większość na skrzydle hetmańskim do wykorzystania po uzupełnieniu rozwoju.",
+        "Posunięcie Gellera e4 to marzenie białych: szerokie centrum i łatwe odzyskanie piona c4. Antidotum to natychmiastowy opór na skrzydle hetmańskim — czarne nie mogą podziwiać centrum białych ani przez jeden ruch.",
+        "Białe właśnie przejęły centrum przez e4. Użyj piona c4 jako tarczy twojego taranu.",
+        "Białe odpowiadają na …dxc4 przez a4. Co ten ruch ma zatrzymać?",
+        "Prawidłowy scenariusz przeciwko a4: najpierw wychodzi goniec, potem …e6, a gdy białe odbiją, nic nie straciłeś. Rozwiń …Bb4 lub …Nbd7, zrób roszadę i później użyj półotwartych linii skrzydła hetmańskiego.",
+        "W otwartej słowiańskiej, czym jest prawdziwe osiągnięcie …dxc4?",
+        "Białe atakują twojego piona b5 przez a4. Pchnij łańcuch naprzód i przeganiaj skoczka."
+      ],
+      "why": {
+        "2": "…b5! wspiera c4 i zmusza białe do liczenia każdego posunięcia. e5 można spotkać przez …Nd5, gdy czarna masa hetmańska i centralny skoczek rekompensują białą przestrzeń.",
+        "3": "a4 kontroluje b5 i przygotowuje się do atakowania go. Czarne mogą nadal normalnie się rozwijać, ale zwykle powinny traktować c4 jako tymczasowe: zmuszenie białych do tracenia czasu już jest sukcesem.",
+        "5": "Chciwe trzymanie piona oddaje białym druzgocące centrum. Silny gracz słowiańskiej używa …dxc4 jako broni timingu: białe tracą tempa, czarne wyprowadzają gońca, roszują i wracają do walki o centrum.",
+        "6": "…b4! jest zasobem, który zamienia obronę w kontratak. Biały skoczek musi się cofnąć, czarne zyskują przestrzeń na skrzydle hetmańskim, a …Ba6 może potem z dala bronić piona c4."
+      },
+      "options": {
+        "3": [
+          "…b5, pchnięcie które chroniłoby c4",
+          "…Bf5, ponieważ goniec nie ma już drogi",
+          "Roszadę, kontrolując ósmą linię"
+        ],
+        "5": [
+          "Zmuszenie białych do tracenia czasu na odzyskanie piona, podczas gdy czarne aktywnie się rozwijają",
+          "Zachowanie dodatkowego piona na zawsze za wszelką cenę",
+          "Uniemożliwienie białym zagrania e4 kiedykolwiek"
+        ]
+      }
+    },
+    "slav-3": {
+      "title": "Pułapki i taktyka słowiańska",
+      "intro": "Taktyka słowiańska rodzi się z luźnych skrzydeł hetmańskich i zbyt rozbudowanych centrów. Poznaj skok skoczka, który poluje na białego hetmana, cichy zasób gońca i centralną ofiarę rozrywającą e4.",
+      "steps": [
+        "W wymiennej słowiańskiej Qb3 wygląda irytująco, bo b7 jest miękki. Ale hetman wszedł na teren polowania skoczka z c6. Odpowiadaj aktywnie na wczesne rajdy hetmana; nie broń się pasywnie wiecznie.",
+        "Biały hetman zerka na b7. Skocz na niego, zanim presja w ogóle się zacznie.",
+        "Białe zapędziły skoczka aż do domu, ale c4 nadal wydaje się skazane, bo goniec z f1 może go zbić. Ukrytym zasobem jest zdalna ochrona: goniec może bronić piona, nie dotykając go.",
+        "Chroń swojego zaawansowanego piona spokojnym ruchem gońca.",
+        "Białe mimo to zbiły c4. Pokaż, dlaczego twoja zdalna straż miała znaczenie.",
+        "Białe zbudowały szerokie centrum przez e4, podczas gdy ich król wciąż jest w centrum. Użyj sekwencji taktycznej, która je rozrywa.",
+        "Jaka lekcja taktyczna łączy Qb3, a4 i białe zbić e4?"
+      ],
+      "why": {
+        "1": "…Na5! atakuje hetmana i celuje w c4. Białe muszą poświęcić ruch na ratowanie hetmana, a presja na b7 znika, zanim stanie się realna.",
+        "3": "…Ba6! broni c4 wzdłuż wielkiej diagonali. Teraz Bxc4 po prostu traci gońca po …Bxc4, więc białe muszą spędzić jeszcze więcej czasu na rozplątywaniu.",
+        "4": "…Bxc4 wygrywa gońca. Pion nigdy nie był naprawdę luźny: był przynętą na długiej diagonali. Tak otwarta słowiańska karze tych, którzy najpierw biją, a potem liczą.",
+        "5": "Ofiara jest tymczasowa. …Bxe4, …Nxe4 i …Qxd4 rozbierają centrum; jeśli białe nieostrożnie odbiją skoczka, …Qxe4+ odzyska go z szachem. Celem jest zniszczenie i aktywność, nie darmowa figura.",
+        "6": "Słowiańska jest obroną kontratakującą. Gdy białe spędzają ruchy na Qb3, a4 lub szerokie centrum pionów, zapytaj, co stało się luźne: b2, skoczek c3, pole c4 albo król w centrum."
+      },
+      "options": {
+        "6": [
+          "Każde zdobycie przestrzeni lub materiału kosztuje czas i zostawia luźne pole",
+          "Wczesne ruchy hetmana zawsze wygrywają dla białych",
+          "Czarne nigdy nie powinny kontratakować w słowiańskiej"
+        ]
+      }
     }
   },
   "bots": {
@@ -2173,6 +2357,14 @@
     "sicilian": {
       "name": "Obrona Sycylijska",
       "tagline": "Wymień piona skrzydłowego za centrum — a potem kontratakuj"
+    },
+    "caro-kann": {
+      "name": "Obrona Caro-Kann",
+      "tagline": "Skalnie solidne centrum — i goniec, który ucieka pierwszy"
+    },
+    "slav": {
+      "name": "Obrona słowiańska",
+      "tagline": "Utrzymaj d5, uwolnij gońca — potem skonttratakuj"
     }
   }
 }
