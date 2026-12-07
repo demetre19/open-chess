@@ -305,6 +305,14 @@
       "weakensPawns": {
         "isolated": "Lascia il pedone in {{square}} isolato — nessun altro pedone può più difenderlo.",
         "doubled": "Raddoppia i pedoni in {{square}} — non possono più difendersi a vicenda."
+      },
+      "punish": "La risposta che punisce è {{san}}: era quello che l’avversario aspettava.",
+      "evalSwing": "Regala circa {{pawns}} pedoni di vantaggio.",
+      "betterMove": {
+        "mate": "{{san}} era molto meglio: dà matto.",
+        "capture": "{{san}} era meglio: vince materiale.",
+        "check": "{{san}} era meglio: attacca con scacco.",
+        "plain": "{{san}} era la mossa migliore qui."
       }
     },
     "pieceOn": {
@@ -356,7 +364,17 @@
     "repDeviated": "{{played}} è uscito dalla tua preparazione qui — alleni {{trained}}",
     "repDrill": "Allenalo",
     "reveal": "rivela",
-    "blindMode": "Nascondi risposte"
+    "blindMode": "Nascondi risposte",
+    "whyBad": {
+      "button": "Perché questa mossa è cattiva?",
+      "title": "Perché è cattiva"
+    },
+    "qualityMeaning": {
+      "inaccuracy": "Un’imprecisione: non perde, ma c’era di meglio — si regala poco (circa mezzo pedone).",
+      "mistake": "Un errore: consegna un vero vantaggio (uno o due pedoni). Ancora salvabile, ma costa.",
+      "blunder": "Un grave errore: perde molto — un pezzo, la partita o un matto.",
+      "miss": "Un’occasione persa: l’avversario ha lasciato qualcosa e questa mossa non l’ha preso."
+    }
   },
   "puzzles": {
     "title": "Problemi",

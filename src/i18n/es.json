@@ -305,6 +305,14 @@
       "weakensPawns": {
         "isolated": "Deja el peón de {{square}} aislado — ningún otro peón puede defenderlo ya.",
         "doubled": "Dobla los peones en {{square}} — ya no pueden defenderse entre sí."
+      },
+      "punish": "La respuesta que lo castiga es {{san}}: eso esperaba el rival.",
+      "evalSwing": "Regala unos {{pawns}} peones de ventaja.",
+      "betterMove": {
+        "mate": "{{san}} era mucho mejor: da mate.",
+        "capture": "{{san}} era mejor: gana material.",
+        "check": "{{san}} era mejor: ataca con jaque.",
+        "plain": "{{san}} era la mejor jugada aquí."
       }
     },
     "pieceOn": {
@@ -356,7 +364,17 @@
     "repDeviated": "{{played}} salió de tu preparación aquí — entrenas {{trained}}",
     "repDrill": "Entrenarlo",
     "reveal": "revelar",
-    "blindMode": "Ocultar respuestas"
+    "blindMode": "Ocultar respuestas",
+    "whyBad": {
+      "button": "¿Por qué es mala esta jugada?",
+      "title": "Por qué es mala"
+    },
+    "qualityMeaning": {
+      "inaccuracy": "Una imprecisión: no pierde, pero había algo mejor; regala un poco (como medio peón).",
+      "mistake": "Un error: entrega una ventaja real (uno o dos peones). Aún se puede salvar, pero cuesta.",
+      "blunder": "Un error grave: pierde mucho — una pieza, la partida o un mate.",
+      "miss": "Una oportunidad perdida: el rival dejó algo en la mesa y esta jugada no lo tomó."
+    }
   },
   "puzzles": {
     "title": "Puzzles",

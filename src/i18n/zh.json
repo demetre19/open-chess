@@ -305,6 +305,14 @@
       "weakensPawns": {
         "isolated": "{{square}}格的兵成了孤兵——再也没有兵能保护它。",
         "doubled": "{{square}}格一线出现叠兵——它们无法再互相保护。"
+      },
+      "punish": "惩罚它的应着是 {{san}}——这正是对手在等的。",
+      "evalSwing": "这步棋送掉了大约 {{pawns}} 个兵的优势。",
+      "betterMove": {
+        "mate": "{{san}} 要好得多：直接将杀。",
+        "capture": "{{san}} 更好：能得子。",
+        "check": "{{san}} 更好：带将军进攻。",
+        "plain": "这里 {{san}} 才是更好的着法。"
       }
     },
     "pieceOn": {
@@ -356,7 +364,17 @@
     "repDeviated": "{{played}} 在此偏离了你的准备——你训练的是 {{trained}}",
     "repDrill": "去训练",
     "reveal": "显示答案",
-    "blindMode": "隐藏答案"
+    "blindMode": "隐藏答案",
+    "whyBad": {
+      "button": "这步棋为什么不好？",
+      "title": "为什么不好"
+    },
+    "qualityMeaning": {
+      "inaccuracy": "不精确：不会输，但有更好的着法——损失一点（约半个兵）。",
+      "mistake": "错误：交出了实实在在的优势（约一到两个兵）。还能挽救，但代价不小。",
+      "blunder": "严重失误：损失巨大——丢子、输棋或被将杀。",
+      "miss": "错失良机：对手留下了机会，这步棋却没有抓住。"
+    }
   },
   "puzzles": {
     "title": "谜题",

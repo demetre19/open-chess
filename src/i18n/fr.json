@@ -305,6 +305,14 @@
       "weakensPawns": {
         "isolated": "Laisse le pion en {{square}} isolé — aucun autre pion ne peut plus le défendre.",
         "doubled": "Double les pions en {{square}} — ils ne peuvent plus se défendre l’un l’autre."
+      },
+      "punish": "La réponse qui punit est {{san}} — c’est ce que l’adversaire attendait.",
+      "evalSwing": "Il cède environ {{pawns}} pions d’avantage.",
+      "betterMove": {
+        "mate": "{{san}} était bien meilleur : il mate.",
+        "capture": "{{san}} était meilleur : il gagne du matériel.",
+        "check": "{{san}} était meilleur : il attaque avec échec.",
+        "plain": "{{san}} était le meilleur coup ici."
       }
     },
     "pieceOn": {
@@ -356,7 +364,17 @@
     "repDeviated": "{{played}} a quitté votre préparation ici — vous travaillez {{trained}}",
     "repDrill": "Travailler",
     "reveal": "révéler",
-    "blindMode": "Cacher les réponses"
+    "blindMode": "Cacher les réponses",
+    "whyBad": {
+      "button": "Pourquoi ce coup est-il mauvais ?",
+      "title": "Pourquoi il est mauvais"
+    },
+    "qualityMeaning": {
+      "inaccuracy": "Une imprécision : pas perdant, mais il y avait mieux — on cède un peu (environ un demi-pion).",
+      "mistake": "Une erreur : elle donne un vrai avantage (un à deux pions). Encore sauvable, mais ça coûte.",
+      "blunder": "Une gaffe : elle perd gros — une pièce, la partie ou un mat.",
+      "miss": "Une occasion manquée : l’adversaire a laissé quelque chose et ce coup ne l’a pas pris."
+    }
   },
   "puzzles": {
     "title": "Problèmes",

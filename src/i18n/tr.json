@@ -305,6 +305,14 @@
       "weakensPawns": {
         "isolated": "{{square}} karesindeki piyonu yalnız bırakır — onu savunabilecek başka piyon kalmaz.",
         "doubled": "{{square}} karesinde piyonları katlar — artık birbirlerini savunamazlar."
+      },
+      "punish": "Bunu cezalandıran cevap {{san}} — rakibin beklediği buydu.",
+      "evalSwing": "Yaklaşık {{pawns}} piyonluk avantajı veriyor.",
+      "betterMove": {
+        "mate": "{{san}} çok daha iyiydi: mat ediyor.",
+        "capture": "{{san}} daha iyiydi: materyal kazanıyor.",
+        "check": "{{san}} daha iyiydi: şahla saldırıyor.",
+        "plain": "Burada daha iyi hamle {{san}} idi."
       }
     },
     "pieceOn": {
@@ -356,7 +364,17 @@
     "repDeviated": "{{played}} hazırlığın dışına çıktı — çalıştığın hamle {{trained}}",
     "repDrill": "Çalış",
     "reveal": "göster",
-    "blindMode": "Cevapları gizle"
+    "blindMode": "Cevapları gizle",
+    "whyBad": {
+      "button": "Bu hamle neden kötü?",
+      "title": "Neden kötü"
+    },
+    "qualityMeaning": {
+      "inaccuracy": "Kusurlu hamle: kaybettirmez ama daha iyisi vardı — biraz verir (yarım piyon kadar).",
+      "mistake": "Hata: gerçek bir avantajı verir (bir-iki piyon). Kurtarılabilir ama bedeli var.",
+      "blunder": "Büyük hata: çok kaybettirir — bir taş, oyun ya da mat.",
+      "miss": "Kaçırılan fırsat: rakip bir şey bıraktı ve bu hamle onu almadı."
+    }
   },
   "puzzles": {
     "title": "Bulmacalar",

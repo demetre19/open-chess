@@ -59,7 +59,7 @@ import { useBotTurn } from './game/useBotTurn'
 import { useGameEnd } from './game/useGameEnd'
 import { useLiveGameAutosave } from './game/useLiveGameAutosave'
 import { gradeBadge } from './game/gradeBadge'
-import { LiveCoach, coachEntryFor } from './LiveCoach'
+import { LiveCoach, WhyBad, coachEntryFor } from './LiveCoach'
 
 /** The bot from the URL: a built-in one, or a clone read from the database. */
 export default function PlayBot() {
@@ -135,8 +135,9 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   /** assists spent in this game — achievements and the end-of-game honesty report count them */
   const hintCount = useRef(0)
   const undoCount = useRef(0)
-  // chess.com-style takebacks: three per casual game, the stars on the button empty as you spend
-  // them — unlimited undo teaches nothing because there is never anything at stake
+  // learning games: undo as often as you like — taking a move back is how a mistake is studied.
+  // games with something at stake (rated league games, challenges): three, the stars empty as you spend them
+  const limitedUndo = rated || !!bot.challenge
   const [undosLeft, setUndosLeft] = useState(3)
   const [confirmResign, setConfirmResign] = useState(false)
   const [assistOpen, setAssistOpen] = useState(false)
@@ -334,11 +335,18 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip })
 
   const userTurn = turn === userColor && game.atLive && !end
-  const help = useAssist({ assist, fen: game.fen, moves: game.moves, ply: game.ply, rate: userColor, userTurn, paused: thinking })
+  // learning games always grade the user's moves in the background — "why is this move bad?" needs
+  // the grade even with feedback off; what is SHOWN still follows the feedback setting
+  const gradeAssist = useMemo(() => ({ ...assist, feedback: assist.feedback || !rated }), [assist, rated])
+  const help = useAssist({ assist: gradeAssist, fen: game.fen, moves: game.moves, ply: game.ply, rate: userColor, userTurn, paused: thinking })
 
   // the clock re-renders this screen every 100ms: keep the board's props stable so its memo holds
   // (help.lines is a new empty array on every render while the position is unevaluated)
   // and only while it's the user's turn, so the bot's thinking doesn't touch them
+  const [whyShown, setWhyShown] = useState<{ ply: number; played: string; best: string | null } | null>(null)
+  // a new move (or a takeback) ends the explanation of the last one
+  const movesPlayed = game.moves.length
+  useEffect(() => setWhyShown(null), [movesPlayed])
   const suggestion = userTurn ? help.lines[0]?.pv[0] : undefined
   const threat = userTurn ? help.threat : undefined
   const shapes = useMemo(() => {
@@ -346,8 +354,13 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     const out: DrawShape[] = game.atLive ? [...hint] : []
     if (assist.suggest && suggestion && !hint.length) out.push(uciArrow(suggestion, 'green'))
     if (assist.threats && threat) out.push(uciArrow(threat, 'red'))
+    // "why is this move bad?": at the position before it, your move in red, the better one in green
+    if (whyShown && game.ply === whyShown.ply - 1) {
+      out.push(uciArrow(whyShown.played, 'red'))
+      if (whyShown.best) out.push(uciArrow(whyShown.best, 'green'))
+    }
     return out
-  }, [hint, game.atLive, assist.suggest, assist.threats, suggestion, threat])
+  }, [hint, game.atLive, assist.suggest, assist.threats, suggestion, threat, whyShown, game.ply])
 
   // read only when a grade is carried over, and never fatal: it only decides whether to show a badge
   const pieceColorAt = useMemo(() => {
@@ -381,9 +394,15 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const qualities = useMemo(() => qualityList, [game.moves, qualityKey])
 
-  const lastFeedback = help.quality(game.moves[moveCount - 1])
+  const lastFeedback = assist.feedback ? help.quality(game.moves[moveCount - 1]) : undefined
   // the coach speaks once the user's move is graded; re-renders keep it until the next move lands
   // eslint-disable-next-line react-hooks/exhaustive-deps
+  // the user's latest graded move, whatever the coach's verbosity — for "why is this move bad?"
+  const whyEntry = useMemo(
+    () => (rated ? null : coachEntryFor(game.moves, userColor, (m) => help.reviewOf(m), 'full')),
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- qualityKey changes when a move gets graded
+    [game.moves, userColor, rated, qualityKey],
+  )
   const coachEntry = useMemo(
     () => (assist.feedback ? coachEntryFor(game.moves, userColor, (m) => help.reviewOf(m), coachVerbosity) : null),
     [game.moves, userColor, assist.feedback, qualityKey],
@@ -433,14 +452,14 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   )
 
   const takeback = () => {
-    if (endRef.current || rated) return
-    if (undosLeft <= 0) return
+    if (endRef.current) return
+    if (limitedUndo && undosLeft <= 0) return
     // while the bot thinks only the user's last move is undone; the bot's search is stopped
     // here and its effect is cancelled by the position change
     const n = turn === userColor ? 2 : 1
     if (game.moves.length < n) return
     undoCount.current++
-    setUndosLeft((u) => u - 1)
+    if (limitedUndo) setUndosLeft((u) => u - 1)
     sharedEngine().stop()
     for (const m of game.moves.slice(-n)) clock.unpress(m.color)
     game.undo(n)
@@ -552,6 +571,14 @@ function PlayBotGame({ bot }: { bot: Bot }) {
         </div>
       )}
       <LiveCoach entry={coachEntry} />
+      <WhyBad
+        entry={whyEntry}
+        onShow={(shown) => {
+          setWhyShown(shown)
+          // step back to the moment before the move — or return to the live game
+          game.goto(shown ? shown.ply - 1 : game.moves.length)
+        }}
+      />
       <PlayerBar name={t('common.you')} rating={league.userRating} {...sideBar(userColor, cap, clock)} />
     </>
   )
@@ -629,7 +656,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
                   <EndActions savedId={savedId} onReview={(id) => nav(`/review/${id}`)} onRematch={() => restart(true)} onNew={() => nav(exitTo)} />
                 ) : (
                   <>
-                    {/* rated games: no hints or takebacks, so the two that remain take the row */}
+                    {/* rated games: no hint, so draw takes its place in the row (takebacks stay, three of them) */}
                     {!rated && (
                       <ActionButton
                         icon={<Lightbulb size={22} weight="bold" />}
@@ -648,28 +675,32 @@ function PlayBotGame({ bot }: { bot: Bot }) {
                       className={rated ? 'col-span-2' : ''}
                     />
                     {canAbort ? (
-                      <ActionButton icon={<X size={22} weight="bold" />} label={t('play.abort')} onClick={abort} className={rated ? 'col-span-2' : ''} />
+                      <ActionButton icon={<X size={22} weight="bold" />} label={t('play.abort')} onClick={abort} />
                     ) : (
-                      <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirmResign(true)} className={rated ? 'col-span-2' : ''} />
+                      <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirmResign(true)} />
                     )}
-                    {!rated && (
-                      <ActionButton
-                        icon={
-                          <span className="flex flex-col items-center" data-testid="undo-stars">
-                            <ArrowCounterClockwise size={22} weight="bold" />
+                    <ActionButton
+                      icon={
+                        <span className="flex flex-col items-center" data-testid="undo-stars">
+                          <ArrowCounterClockwise size={22} weight="bold" />
+                          {limitedUndo ? (
                             <span className="mt-0.5 flex gap-0.5">
                               {[0, 1, 2].map((i) => (
                                 <Star key={i} size={9} weight="fill" className={i < undosLeft ? 'text-warn' : 'text-fg-3 opacity-25'} />
                               ))}
                             </span>
-                          </span>
-                        }
-                        label={t('play.undo')}
-                        onClick={takeback}
-                        disabled={game.moves.length < 1 || undosLeft <= 0}
-                        reason={undosLeft <= 0 ? t('play.reasonUndoSpent') : t('play.reasonUndo')}
-                      />
-                    )}
+                          ) : (
+                            <span className="mt-0.5 text-[11px] font-extrabold leading-none text-accent" data-testid="undo-unlimited">
+                              ∞
+                            </span>
+                          )}
+                        </span>
+                      }
+                      label={t('play.undo')}
+                      onClick={takeback}
+                      disabled={game.moves.length < 1 || (limitedUndo && undosLeft <= 0)}
+                      reason={limitedUndo && undosLeft <= 0 ? t('play.reasonUndoSpent') : t('play.reasonUndo')}
+                    />
                   </>
                 )}
               </ActionRow>

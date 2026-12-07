@@ -1,10 +1,10 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useSettings } from '../../settings'
 import type { Move } from 'chess.js'
 import { QualityIcon } from '../../board/QualityIcon'
-import { isBestLike, type MoveReview } from '../review/classify'
-import { explainMove } from '../review/explain'
+import { BAD_QUALITIES, isBestLike, type MoveReview } from '../review/classify'
+import { explainMove, whyBad } from '../review/explain'
 import { coachSentence, describeWhy } from '../review/Coach'
 import { qualityText } from '../review/qualityText'
 import type { Score } from '../../engine/engine'
@@ -78,4 +78,54 @@ export function coachEntryFor(
     return entry
   }
   return null
+}
+
+/**
+ * "Why is this move bad?" — one tap, right after the move: what the grade means (an inaccuracy is
+ * not a blunder), then one to three different reasons, and the board steps back to the moment
+ * before the move with your move in red and the better one in green.
+ */
+export function WhyBad({ entry, onShow }: { entry: CoachEntry | null; onShow: (shown: { ply: number; played: string; best: string | null } | null) => void }) {
+  const { t, i18n } = useTranslation()
+  const [open, setOpen] = useState(false)
+  const ply = entry?.review.ply
+  // a new move closes the last explanation
+  useEffect(() => {
+    setOpen(false)
+  }, [ply])
+  if (!entry || !BAD_QUALITIES.includes(entry.review.quality)) return null
+  const { review } = entry
+  const toggle = () => {
+    const next = !open
+    setOpen(next)
+    onShow(next ? { ply: review.ply, played: review.uci, best: review.bestUci } : null)
+  }
+  const reasons = open ? whyBad(review, entry.fenBefore, entry.before, entry.line) : []
+  return (
+    <div className="mx-auto mb-1.5 w-full max-w-[65ch]" data-testid="why-bad">
+      <button
+        className={`btn min-h-11 w-full border-2 font-extrabold ${open ? 'border-danger bg-danger/10' : 'border-danger/50'}`}
+        onClick={toggle}
+        aria-expanded={open}
+        data-testid="why-bad-button"
+      >
+        <QualityIcon quality={review.quality} size={20} /> {t('review.whyBad.button')}
+      </button>
+      {open && (
+        <div className="pop mt-1.5 rounded-ui-lg border border-danger/40 bg-panel px-3.5 py-3" data-testid="why-bad-panel">
+          <p className="text-sm font-bold" style={{ color: qualityText(review.quality) }}>
+            {t(`review.qualityMeaning.${review.quality}`)}
+          </p>
+          <ol className="mt-2 grid gap-1.5" data-testid="why-bad-reasons">
+            {reasons.map((r, i) => (
+              <li key={r.key} className="flex gap-2 text-ui leading-snug text-fg">
+                <span className="tabular grid h-6 w-6 shrink-0 place-items-center rounded-full bg-danger/15 text-xs font-extrabold text-danger">{i + 1}</span>
+                <span>{describeWhy(r, t, i18n.language)}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
+    </div>
+  )
 }

@@ -118,5 +118,11 @@ export function describeWhy(why: Explanation, t: TFunction, lang: string): strin
       return t('review.why.exposesKing')
     case 'weakensPawns':
       return t(`review.why.weakensPawns.${why.kind}`, { square: why.square })
+    case 'punish':
+      return t('review.why.punish', { san: why.san })
+    case 'betterMove':
+      return t(`review.why.betterMove.${why.nature}`, { san: why.san })
+    case 'evalSwing':
+      return t('review.why.evalSwing', { pawns: new Intl.NumberFormat(lang, { maximumFractionDigits: 1 }).format(why.pawns) })
   }
 }

@@ -305,6 +305,14 @@
       "weakensPawns": {
         "isolated": "Zostawia pionka na {{square}} izolowanego — żaden inny pionek nie może go już bronić.",
         "doubled": "Podwaja pionki na {{square}} — nie mogą się już nawzajem bronić."
+      },
+      "punish": "Karząca odpowiedź to {{san}} — na to czekał przeciwnik.",
+      "evalSwing": "Oddaje około {{pawns}} piona przewagi.",
+      "betterMove": {
+        "mate": "{{san}} było dużo lepsze: daje mata.",
+        "capture": "{{san}} było lepsze: wygrywa materiał.",
+        "check": "{{san}} było lepsze: atakuje z szachem.",
+        "plain": "Lepszym ruchem było tu {{san}}."
       }
     },
     "pieceOn": {
@@ -356,7 +364,17 @@
     "repDeviated": "{{played}} opuściło twoje przygotowanie — trenujesz {{trained}}",
     "repDrill": "Trenuj",
     "reveal": "pokaż",
-    "blindMode": "Ukryj odpowiedzi"
+    "blindMode": "Ukryj odpowiedzi",
+    "whyBad": {
+      "button": "Dlaczego ten ruch jest zły?",
+      "title": "Dlaczego jest zły"
+    },
+    "qualityMeaning": {
+      "inaccuracy": "Niedokładność: nie przegrywa, ale był lepszy ruch — oddaje trochę (około pół piona).",
+      "mistake": "Błąd: oddaje realną przewagę (jeden–dwa piony). Do uratowania, ale kosztuje.",
+      "blunder": "Podstawka: traci dużo — figurę, partię albo prowadzi do mata.",
+      "miss": "Przeoczenie: przeciwnik coś zostawił, a ten ruch tego nie wziął."
+    }
   },
   "puzzles": {
     "title": "Zadania",
