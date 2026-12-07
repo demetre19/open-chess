@@ -16,20 +16,11 @@ import { createInstance } from 'i18next'
 import { polishPlurals } from './polishPlurals'
 import { detectLang } from '../settings'
 import { localize, localizeList } from './content'
-import { STARTER_PACKS } from '../features/openings/starterPacks'
-import { TERMS } from '../features/glossary/terms'
+import { contentKeys, leaves } from './contentKeys'
 import { LESSONS } from '../features/lessons/lessonData'
-import { SYSTEMS } from '../features/lessons/systems'
-import { BOTS } from '../features/play/bots'
 import { POOLS } from '../features/play/botChat'
+import { BOTS } from '../features/play/bots'
 
-/** Every leaf path with its value; arrays count as one leaf with their length. */
-function leaves(o: unknown, prefix = ''): Map<string, unknown> {
-  const out = new Map<string, unknown>()
-  if (Array.isArray(o) || typeof o !== 'object' || o === null) return out.set(prefix, Array.isArray(o) ? o.length : o)
-  for (const [k, v] of Object.entries(o)) for (const [p, x] of leaves(v, prefix ? `${prefix}.${k}` : k)) out.set(p, x)
-  return out
-}
 
 const vars = (s: unknown) => (typeof s === 'string' ? [...s.matchAll(/{{(\w+)}}/g)].map((m) => m[1]).sort() : [])
 
@@ -61,33 +52,7 @@ describe('UI translations', () => {
 })
 
 describe('content translations', () => {
-  const expected = new Map<string, unknown>()
-  for (const l of LESSONS) {
-    expected.set(`lessons.${l.id}.title`, 'string')
-    expected.set(`lessons.${l.id}.intro`, 'string')
-    expected.set(`lessons.${l.id}.steps`, l.steps.length)
-    for (const [i, st] of l.steps.entries()) {
-      if ((st.kind === 'puzzle' || st.kind === 'quiz') && st.why) expected.set(`lessons.${l.id}.why.${i}`, 'string')
-      if (st.kind === 'quiz') expected.set(`lessons.${l.id}.options.${i}`, st.options.length)
-      if (st.kind === 'walk') for (const ply of Object.keys(st.notes ?? {})) expected.set(`lessons.${l.id}.notes.${i}.${ply}`, 'string')
-      if (st.kind === 'walk') for (const ply of Object.keys(st.theirNotes ?? {})) expected.set(`lessons.${l.id}.theirNotes.${i}.${ply}`, 'string')
-    }
-  }
-  for (const s of SYSTEMS) {
-    expected.set(`systems.${s.id}.name`, 'string')
-    expected.set(`systems.${s.id}.tagline`, 'string')
-  }
-  for (const b of BOTS) {
-    expected.set(`bots.${b.id}.bio`, 'string')
-    if (b.title) expected.set(`bots.${b.id}.name`, 'string')
-    for (const [ev, lines] of Object.entries(b.says ?? {})) expected.set(`bots.${b.id}.says.${ev}`, lines!.en.length)
-  }
-  for (const [style, pool] of Object.entries(POOLS)) for (const [ev, lines] of Object.entries(pool)) expected.set(`chat.${style}.${ev}`, lines.en.length)
-  for (const pack of STARTER_PACKS) for (const n of [...(pack.notes ?? []), ...(pack.theirNotes ?? [])]) expected.set(`packs.${pack.id}.${n.line}x${n.ply}`, 'string')
-  for (const term of TERMS) {
-    for (const f of ['term', 'what', 'why', ...(term.features ? ['features'] : [])]) expected.set(`glossary.${term.id}.${f}`, 'string')
-    expected.set(`glossary.${term.id}.match`, 'words')
-  }
+  const expected = contentKeys()
 
   for (const [lang, json] of Object.entries({ fr: contentFr, it: contentIt, zh: contentZh, ja: contentJa, pl: contentPl })) {
     it(`${lang} covers every lesson and bot line`, () => {
