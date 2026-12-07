@@ -247,8 +247,8 @@ export default function DrillTrainer() {
             <p className="tabular mt-1 text-xs text-fg-3">{t('openings.drill.walkProgress', { done: score.cleanWalks, target: drill.target })}</p>
           </div>
 
-          <PlanPanel fen={drill.fen} />
-
+          {/* the interactive prompt comes first: on mobile it must sit next to the board without
+              scrolling — the plan panel hangs below, there when the student scrolls for it */}
           <div className="min-h-[120px] p-4">
             {drill.phase === 'user' && (
               <div className="pop">
@@ -315,6 +315,7 @@ export default function DrillTrainer() {
               </div>
             )}
           </div>
+          <PlanPanel fen={drill.fen} />
 
           {cards && !cards.length && (
             <div className="border-t border-line p-4">
