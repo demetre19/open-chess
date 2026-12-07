@@ -24,10 +24,10 @@ export function detectLang(prefs: readonly string[] = typeof navigator === 'unde
 }
 
 /** 'system' follows the device's light/dark preference. */
-export type ThemeChoice = 'system' | 'dark' | 'light'
+export type ThemeChoice = 'system' | 'dark' | 'light' | 'paper'
 
 /** The board colours; each one's squares are set in styles.css under [data-board]. */
-export const BOARD_THEMES = ['green', 'brown', 'blue', 'gray', 'purple'] as const
+export const BOARD_THEMES = ['green', 'brown', 'blue', 'gray', 'purple', 'vintage'] as const
 export type BoardTheme = (typeof BOARD_THEMES)[number]
 
 /** In-game help against bots */
@@ -70,7 +70,7 @@ export interface Settings {
 
 const CHOICES: Partial<Record<keyof Settings, readonly string[]>> = {
   lang: LANGS,
-  theme: ['system', 'dark', 'light'] satisfies ThemeChoice[],
+  theme: ['system', 'dark', 'light', 'paper'] satisfies ThemeChoice[],
   board: BOARD_THEMES,
   pieces: PIECE_SETS,
   soundSet: SOUND_SETS,
@@ -159,7 +159,7 @@ function subscribeScheme(cb: () => void) {
 }
 
 /** The theme actually shown: 'system' resolves to the device preference and follows it live. */
-export function useResolvedTheme(): 'dark' | 'light' {
+export function useResolvedTheme(): 'dark' | 'light' | 'paper' {
   const choice = useSettings((s) => s.theme)
   const systemLight = useSyncExternalStore(subscribeScheme, () => !!lightQuery()?.matches, () => false)
   return choice === 'system' ? (systemLight ? 'light' : 'dark') : choice
@@ -187,7 +187,7 @@ export function applyInitialDocumentSettings() {
   applyDocumentSettings({ ...s, theme: s.theme === 'system' ? (lightQuery()?.matches ? 'light' : 'dark') : s.theme })
 }
 
-export function applyDocumentSettings(s: Pick<Settings, 'board' | 'lang' | 'pieces' | 'highContrast'> & { theme: 'dark' | 'light' }) {
+export function applyDocumentSettings(s: Pick<Settings, 'board' | 'lang' | 'pieces' | 'highContrast'> & { theme: 'dark' | 'light' | 'paper' }) {
   const root = document.documentElement
   root.dataset.theme = s.theme
   root.dataset.contrast = s.highContrast ? 'high' : 'normal'

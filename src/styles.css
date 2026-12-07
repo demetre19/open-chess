@@ -1,6 +1,7 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/geist';
 @import '@fontsource-variable/geist-mono';
+@import '@fontsource-variable/eb-garamond';
 @import '@lichess-org/chessground/assets/chessground.base.css';
 @import '@lichess-org/chessground/assets/chessground.cburnett.css';
 
@@ -140,6 +141,61 @@
   --text-3: #55524e;
 }
 
+/* Paper: the vintage workbook look — parchment, ink and brick red, serif type. It is a light
+   theme at heart, so the light high-contrast tweak applies to it as well. */
+:root[data-theme='paper'] {
+  color-scheme: light;
+  --bg: #e7dabd;
+  --bg-rail: #efe4cb;
+  --panel: #f3ebd7;
+  --panel-2: #ece1c7;
+  --raise: #e0d2b2;
+  --raise-2: #d3c29c;
+  --line: #cbbc98;
+  --line-strong: #8a7a58;
+  --text: #33301f;
+  --text-2: #554b34;
+  --text-3: #71644a;
+  --accent: #a03a2a;
+  --accent-hi: #b5492f;
+  --accent-lo: #6e2a1e;
+  --on-accent: #fff8ec;
+  --danger: #b03226;
+  --success-strong: #4e8228;
+  --danger-strong: #a03a2a;
+  --warn: #c78a1e;
+  --win-text: #3d6b1f;
+  --loss-text: #a8321f;
+  --accent-mark: #a03a2a;
+  --q-brilliant-text: #7e4bc7;
+  --q-great-text: #2666be;
+  --q-best-text: #0f7643;
+  --q-excellent-text: #327428;
+  --q-good-text: #576c5b;
+  --q-book-text: #7f6245;
+  --q-inaccuracy-text: #876106;
+  --q-mistake-text: #a64d0f;
+  --q-miss-text: #c32557;
+  --q-blunder-text: #c4231e;
+  --q-forced-text: #5f6874;
+  --w-heavy: 700;
+  --eval-track: #cfc2a2;
+  --side-draw: #8a7f68;
+  /* everything typeset like the workbook: headings, buttons, move lists */
+  --font-sans: 'EB Garamond Variable', ui-serif, Georgia, 'Songti SC', 'Noto Serif CJK SC', 'Noto Serif JP', serif;
+  /* parchment vignette: the paper darkens a touch toward the edges */
+  --paper-grain: radial-gradient(ellipse at 50% 30%, transparent 55%, rgba(110, 88, 52, 0.13) 100%);
+}
+:root[data-theme='paper'][data-contrast='high'] {
+  --text-3: #5c5140;
+}
+:root[data-theme='paper'] body {
+  background-image: var(--paper-grain);
+  /* serif at small sizes reads thin; the workbook is set a touch heavier and larger */
+  font-weight: 520;
+  font-size: calc(var(--text-base) * 1.06);
+}
+
 /* Board themes (BOARD_THEMES in settings.ts). Any element may carry data-board, e.g. a swatch in Settings;
    green is also the default. */
 :root, [data-board='green'] { --sq-light: #ebecd0; --sq-dark: #739552; }
@@ -147,6 +203,8 @@
 [data-board='blue'] { --sq-light: #dee3e6; --sq-dark: #8ca2ad; }
 [data-board='gray'] { --sq-light: #d9d9d9; --sq-dark: #a1a1a1; }
 [data-board='purple'] { --sq-light: #e8e1ef; --sq-dark: #9a7fb3; }
+[data-board='vintage'] { --sq-light: #f0e7ce; --sq-dark: #e7dabd; }
+
 
 @theme inline {
   --color-bg: var(--bg);
@@ -536,6 +594,49 @@ cg-board {
   );
   background-size: 25% 25%;
   border-radius: 4px;
+}
+/* Vintage: the engraved-workbook board — plain cream light squares over continuous diagonal
+   hatching, so the dark squares read as pen strokes across the whole board, edged in ink. */
+[data-board='vintage'] cg-board {
+  background-color: var(--sq-dark);
+  background-image:
+    conic-gradient(
+      transparent 0 90deg,
+      var(--sq-light) 0 180deg,
+      transparent 0 270deg,
+      var(--sq-light) 0
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgba(74, 60, 39, 0.6) 0 1.6px,
+      transparent 1.6px 6.5px
+    );
+  background-size: 25% 25%, auto;
+  box-shadow: inset 0 0 0 2px rgba(74, 60, 39, 0.85);
+}
+[data-board='vintage'] cg-board square.last-move {
+  background-color: rgba(160, 58, 42, 0.28);
+}
+[data-board='vintage'] cg-board square.selected {
+  background-color: rgba(160, 58, 42, 0.38);
+}
+[data-board='vintage'] cg-board square.move-dest {
+  background: radial-gradient(rgba(74, 60, 39, 0.5) 21%, transparent 23%);
+}
+[data-board='vintage'] cg-board square.move-dest.oc {
+  background: radial-gradient(transparent 0%, transparent 77%, rgba(74, 60, 39, 0.55) 79%);
+}
+/* vintage coords are ink on paper, whatever the square — with a cream halo over the hatching */
+[data-board='vintage'] .cg-wrap coords.ranks coord:nth-child(odd),
+[data-board='vintage'] .cg-wrap coords.ranks coord:nth-child(even),
+[data-board='vintage'] .cg-wrap coords.files coord:nth-child(odd),
+[data-board='vintage'] .cg-wrap coords.files coord:nth-child(even),
+[data-board='vintage'] .cg-wrap.orientation-black coords.ranks coord:nth-child(odd),
+[data-board='vintage'] .cg-wrap.orientation-black coords.ranks coord:nth-child(even),
+[data-board='vintage'] .cg-wrap.orientation-black coords.files coord:nth-child(odd),
+[data-board='vintage'] .cg-wrap.orientation-black coords.files coord:nth-child(even) {
+  color: #4a3c27;
+  text-shadow: 0 0 2px #f0e7ce, 0 0 3px #f0e7ce;
 }
 cg-board square.last-move {
   background-color: var(--sq-last);

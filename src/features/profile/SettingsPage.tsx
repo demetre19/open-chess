@@ -47,6 +47,7 @@ export default function SettingsPage() {
                 { value: 'system', label: t('settings.system') },
                 { value: 'dark', label: t('settings.dark') },
                 { value: 'light', label: t('settings.light') },
+                { value: 'paper', label: t('settings.paper') },
               ]}
             />
           </div>
