@@ -17,7 +17,7 @@ const arg = (name, fallback) => {
   const i = process.argv.indexOf(`--${name}`)
   return i >= 0 ? process.argv[i + 1] : fallback
 }
-const WORKERS = Number(arg('workers', 3))
+const WORKERS = Number(arg('workers', 1))
 const IN = arg('in', 'public/data/book-snapshot.json')
 const OUT = arg('out', 'public/data/book-evals.json')
 const FLUSH_EVERY = 25
@@ -34,8 +34,10 @@ async function fetchEval(fen) {
       return null
     }
     if (res.status === 429) {
-      console.log('eval rate limited — backing off 60s')
-      await new Promise((r) => setTimeout(r, 60_000))
+      // jittered backoff: a fixed beat just re-collides with the limit window
+      const wait = 90_000 + Math.random() * 60_000
+      console.log(`eval rate limited — backing off ${Math.round(wait / 1000)}s`)
+      await new Promise((r) => setTimeout(r, wait))
       continue
     }
     if (!res.ok) return null // 404 means lichess has no cached eval here — skip quietly
@@ -63,6 +65,7 @@ async function main() {
       const epd = queue.shift()
       const fen = `${epd} 0 1`
       const data = await fetchEval(fen)
+      await new Promise((r) => setTimeout(r, 700))
       if (data?.pvs?.length) {
         const entry = {}
         for (const pv of data.pvs) {

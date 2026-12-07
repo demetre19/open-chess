@@ -1,4 +1,5 @@
-import { epd } from '../../chess/util'
+import { Chess } from 'chess.js'
+import { epd, parseUci } from '../../chess/util'
 
 /**
  * Engine truth for the opening book, loaded once from the bundled book-evals.json: for every
@@ -46,33 +47,49 @@ export async function warmEvals(): Promise<void> {
 }
 
 export interface DeviationInfo {
-  /** centipawns the played move concedes versus the best, from the mover's perspective */
+  /** centipawns the played move concedes versus best play, from the mover's perspective */
   evalDrop: number
-  /** the engine's best move in the position */
+  /** the engine's best move in the position before the move */
   bestUci: string
-  /** eval of the best move and of the played move, white-perspective */
-  bestCp: number
-  playedCp: number
+  /** position eval before and after the move, white-perspective */
+  cpBefore: number
+  cpAfter: number
   depth: number
 }
 
-/**
- * How much a move concedes in a position, measured against the cached engine evals. Null when
- * the position or the move is unknown to the snapshot — never a verdict the data cannot back.
- */
-export function measureDeviation(fenBefore: string, uci: string): DeviationInfo | null {
-  const evals = evalsAt(epd(fenBefore))
+/** The position's value is the extreme centipawn for the side to move: white maximizes, black minimizes. */
+function positionEval(epdKey: string, whiteToMove: boolean): { cp: number; bestUci: string; depth: number } | null {
+  const evals = evalsAt(epdKey)
   if (!evals) return null
   const entries = Object.entries(evals.moves)
-  if (entries.length < 2) return null
-  const whiteToMove = fenBefore.split(' ')[1] === 'w'
-  // white wants the highest cp, black the lowest — the best move is the extreme for the mover
+  if (!entries.length) return null
   const ranked = entries.sort((a, b) => (whiteToMove ? b[1] - a[1] : a[1] - b[1]))
-  const [bestUci, bestCp] = ranked[0]
-  const playedCp = evals.moves[uci]
-  if (playedCp === undefined) return null
-  const evalDrop = whiteToMove ? bestCp - playedCp : playedCp - bestCp
-  return { evalDrop, bestUci, bestCp, playedCp, depth: evals.depth }
+  return { cp: ranked[0][1], bestUci: ranked[0][0], depth: evals.depth }
+}
+
+/**
+ * How much a move concedes, measured across the move boundary: the position's engine eval before
+ * versus after. Measuring at the resulting position is what makes the verdict possible at all —
+ * cloud evals only ever cover the top moves of a position, and a deviation is by definition not
+ * one of them. Null whenever either side is unknown — never a verdict the data cannot back.
+ */
+export function measureDeviation(fenBefore: string, uci: string): DeviationInfo | null {
+  let fenAfter: string
+  try {
+    const c = new Chess(fenBefore)
+    const parsed = parseUci(uci)
+    if (!c.move({ from: parsed.from, to: parsed.to, promotion: parsed.promotion })) return null
+    fenAfter = c.fen()
+  } catch {
+    return null
+  }
+  const whiteMoved = fenBefore.split(' ')[1] === 'w'
+  const before = positionEval(epd(fenBefore), whiteMoved)
+  const after = positionEval(epd(fenAfter), !whiteMoved)
+  if (!before || !after) return null
+  // black's concession shows as the eval rising for white; white's as it falling
+  const evalDrop = whiteMoved ? before.cp - after.cp : after.cp - before.cp
+  return { evalDrop, bestUci: before.bestUci, cpBefore: before.cp, cpAfter: after.cp, depth: Math.min(before.depth, after.depth) }
 }
 
 /** Visible for tests: how many positions carry evals. */
