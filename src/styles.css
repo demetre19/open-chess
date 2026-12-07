@@ -724,6 +724,20 @@ cg-board square.right {
   }
 }
 
+/* the achievement card drops in from above with an overshoot — the Dr. Wolf celebration feel */
+@keyframes achievement-in {
+  0% { transform: translateY(-120%); opacity: 0; }
+  60% { transform: translateY(6%); opacity: 1; }
+  80% { transform: translateY(-2%); }
+  100% { transform: translateY(0); opacity: 1; }
+}
+.achievement-pop {
+  animation: achievement-in 480ms cubic-bezier(0.34, 1.4, 0.64, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .achievement-pop { animation-duration: 150ms; }
+}
+
 @keyframes shake {
   0%, 100% { transform: translateX(0); }
   25% { transform: translateX(-4px); }

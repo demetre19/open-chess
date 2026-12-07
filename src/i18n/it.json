@@ -211,7 +211,9 @@
       "voiceHint": "Il dispositivo li pronuncia nella lingua dell’app — nessun download audio."
     },
     "sparring": "Allenare le mie aperture",
-    "sparringHint": "Il bot guida la partita verso le linee del tuo repertorio — allenale in gioco reale."
+    "sparringHint": "Il bot guida la partita verso le linee del tuo repertorio — allenale in gioco reale.",
+    "hintsUsed": "Suggerimenti: {{count}}",
+    "undosUsed": "Annullamenti: {{count}}"
   },
   "bots": {
     "group": {
@@ -1308,6 +1310,48 @@
       "games10": "10 partite contro i bot finite",
       "streak3": "3 giorni di fila",
       "streak7": "7 giorni di fila"
+    }
+  },
+  "achievements": {
+    "label": "Obiettivo",
+    "flawless-game": "Vinto senza suggerimenti né annullamenti",
+    "no-hint-win": "Vinto senza suggerimenti",
+    "no-undo-win": "Vinto senza annullamenti",
+    "first-3star-lesson": "Lezione perfetta — tre stelle",
+    "first-mistake-mastered": "Primo errore dominato",
+    "first-endgame-convert": "Primo finale convertito",
+    "title": "Obiettivi",
+    "first-win": "Prima vittoria",
+    "pawn-promotion": "Pedone promosso",
+    "first-review": "Prima partita analizzata",
+    "lessons-5": "Cinque lezioni completate",
+    "perfect-walk": "Sessione di apertura perfetta",
+    "endgame-combo-5": "Combo di finali ×5",
+    "puzzle-level-3": "Tema di tattica livello 3",
+    "mistakes-5-mastered": "Cinque errori dominati",
+    "level-5": "Livello 5 raggiunto",
+    "how": {
+      "first-win": "Vinci una partita contro qualsiasi bot",
+      "flawless-game": "Vinci una partita senza suggerimenti né annullamenti",
+      "no-hint-win": "Vinci una partita senza usare suggerimenti",
+      "no-undo-win": "Vinci una partita senza annullare mosse",
+      "pawn-promotion": "Promuovi un pedone in una partita contro un bot",
+      "first-review": "Finisci una partita e apri la sua analisi",
+      "first-3star-lesson": "Finisci una lezione senza errori né suggerimenti",
+      "lessons-5": "Completa cinque lezioni",
+      "perfect-walk": "Finisci una sessione di aperture senza un solo errore",
+      "first-endgame-convert": "Converti qualsiasi finale una volta",
+      "endgame-combo-5": "Converti cinque finali di fila in una sessione",
+      "puzzle-level-3": "Raggiungi il livello 3 in un tema di tattica",
+      "first-mistake-mastered": "Correggi per sempre uno dei tuoi errori in allenamento",
+      "mistakes-5-mastered": "Domina cinque dei tuoi errori",
+      "level-5": "Guadagna abbastanza XP per arrivare al livello 5"
+    },
+    "stats": {
+      "games": "Partite giocate",
+      "lessons": "Lezioni fatte",
+      "level": "Livello",
+      "streak": "Serie di giorni"
     }
   }
 }

@@ -12,6 +12,7 @@ import { buildTree, chooseOpponent, freshScore, scoreCorrect, scoreMiss, scoreWa
 import { bookMoves, prefetchBook, warmBook } from './bookCache'
 import { REPLY_DELAY, SETUP_DELAY, SNAP_BACK_DELAY } from '../puzzles/usePuzzle'
 import { pickPromotion } from '../puzzles/promotion'
+import { unlock } from '../achievements/achievements'
 
 export type DrillPhase = 'starting' | 'user' | 'opponent' | 'missed' | 'walk-done' | 'session-done'
 
@@ -108,7 +109,10 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     const clean = !walkHadMiss.current
     setScore((s) => scoreWalk(s, walkHadMiss.current))
     setPhase('walk-done')
-    if (clean) play('correct')
+    if (clean) {
+      play('correct')
+      void unlock('perfect-walk')
+    }
     // the session-done effect cancels this restart once the target is reached
     later(() => startWalkRef.current?.(), WALK_CELEBRATE_MS)
   }, [later])

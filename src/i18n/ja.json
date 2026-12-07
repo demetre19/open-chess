@@ -211,7 +211,9 @@
       "voiceHint": "デバイスがアプリの言語で読み上げます——音声ダウンロード不要。"
     },
     "sparring": "自分のオープニングを練習",
-    "sparringHint": "ボットが対局をあなたのレパートリーの変化に導きます——実戦で練習できます。"
+    "sparringHint": "ボットが対局をあなたのレパートリーの変化に導きます——実戦で練習できます。",
+    "hintsUsed": "ヒント: {{count}}",
+    "undosUsed": "待った: {{count}}"
   },
   "bots": {
     "group": {
@@ -1308,6 +1310,48 @@
       "games10": "ボットとの対局を 10 局完了",
       "streak3": "3 日連続",
       "streak7": "7 日連続"
+    }
+  },
+  "achievements": {
+    "label": "実績",
+    "flawless-game": "ヒント・待ったなしで勝利",
+    "no-hint-win": "ヒントなしで勝利",
+    "no-undo-win": "待ったなしで勝利",
+    "first-3star-lesson": "パーフェクトレッスン——三つ星",
+    "first-mistake-mastered": "初めてのミス克服",
+    "first-endgame-convert": "初めてのエンドゲーム制覇",
+    "title": "実績",
+    "first-win": "初勝利",
+    "pawn-promotion": "ポーン昇格",
+    "first-review": "初めての棋譜解析",
+    "lessons-5": "レッスン5つ完了",
+    "perfect-walk": "パーフェクトなオープニングセッション",
+    "endgame-combo-5": "エンドゲームコンボ×5",
+    "puzzle-level-3": "タクティクスレベル3",
+    "mistakes-5-mastered": "ミス5つ克服",
+    "level-5": "レベル5到達",
+    "how": {
+      "first-win": "任意のボットに勝つ",
+      "flawless-game": "ヒントも待ったも使わずに勝つ",
+      "no-hint-win": "ヒントを使わずに勝つ",
+      "no-undo-win": "待ったをせずに勝つ",
+      "pawn-promotion": "ボット戦でポーンを昇格させる",
+      "first-review": "対局を終えて解析を開く",
+      "first-3star-lesson": "ミス・ヒントなしでレッスンを終える",
+      "lessons-5": "レッスンを5つ完了する",
+      "perfect-walk": "オープニングドリルをノーミスで終える",
+      "first-endgame-convert": "任意のエンドゲームを一度制す",
+      "endgame-combo-5": "1セッションでエンドゲームを5連続制す",
+      "puzzle-level-3": "任意のタクティクステーマでレベル3へ",
+      "first-mistake-mastered": "ミス練習で1つのミスを完全に直す",
+      "mistakes-5-mastered": "自分のミスを5つ克服する",
+      "level-5": "XPをためてレベル5へ"
+    },
+    "stats": {
+      "games": "対局数",
+      "lessons": "完了レッスン",
+      "level": "レベル",
+      "streak": "連続日数"
     }
   }
 }

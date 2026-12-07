@@ -1,4 +1,5 @@
 import { kvGet, kvSet } from '../db/db'
+import { unlock } from './achievements/achievements'
 
 /**
  * Persistent XP across sessions: the gamification backbone. Levels grow on a square-root curve —
@@ -12,8 +13,11 @@ export async function xpTotal(): Promise<number> {
 }
 
 export async function xpAdd(amount: number): Promise<number> {
-  const next = (await xpTotal()) + amount
+  const before = await xpTotal()
+  const next = before + amount
   await kvSet(KEY, next)
+  // the level achievement fires at the crossing, once — the popup belongs to the moment it happened
+  if (levelOf(before) < 5 && levelOf(next) >= 5) void unlock('level-5')
   return next
 }
 

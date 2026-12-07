@@ -211,7 +211,9 @@
       "voiceHint": "Urządzenie czyta je w języku aplikacji — bez pobierania dźwięku."
     },
     "sparring": "Trenuj moje otwarcia",
-    "sparringHint": "Bot steruje partię w linie twojego repertuaru — trenuj je w prawdziwej grze."
+    "sparringHint": "Bot steruje partię w linie twojego repertuaru — trenuj je w prawdziwej grze.",
+    "hintsUsed": "Podpowiedzi: {{count}}",
+    "undosUsed": "Cofnięcia: {{count}}"
   },
   "bots": {
     "group": {
@@ -1308,6 +1310,48 @@
       "games10": "10 dokończonych partii z botami",
       "streak3": "3 dni z rzędu",
       "streak7": "7 dni z rzędu"
+    }
+  },
+  "achievements": {
+    "label": "Osiągnięcie",
+    "flawless-game": "Wygrana bez podpowiedzi i cofania",
+    "no-hint-win": "Wygrana bez podpowiedzi",
+    "no-undo-win": "Wygrana bez cofania",
+    "first-3star-lesson": "Idealna lekcja — trzy gwiazdki",
+    "first-mistake-mastered": "Pierwszy błąd opanowany",
+    "first-endgame-convert": "Pierwsza końcówka wygrana",
+    "title": "Osiągnięcia",
+    "first-win": "Pierwsze zwycięstwo",
+    "pawn-promotion": "Pion promowany",
+    "first-review": "Pierwsza analiza partii",
+    "lessons-5": "Pięć ukończonych lekcji",
+    "perfect-walk": "Idealna sesja otwarć",
+    "endgame-combo-5": "Seria końcówek ×5",
+    "puzzle-level-3": "Temat taktyki poziom 3",
+    "mistakes-5-mastered": "Pięć błędów opanowanych",
+    "level-5": "Osiągnięto poziom 5",
+    "how": {
+      "first-win": "Wygraj partię z dowolnym botem",
+      "flawless-game": "Wygraj partię bez podpowiedzi i cofania ruchów",
+      "no-hint-win": "Wygraj partię bez użycia podpowiedzi",
+      "no-undo-win": "Wygraj partię bez cofania ruchów",
+      "pawn-promotion": "Promuj piona w partii przeciw botowi",
+      "first-review": "Zakończ partię i otwórz jej analizę",
+      "first-3star-lesson": "Ukończ lekcję bez błędów i podpowiedzi",
+      "lessons-5": "Ukończ pięć lekcji",
+      "perfect-walk": "Ukończ sesję otwarć bez jednego błędu",
+      "first-endgame-convert": "Wygraj dowolną końcówkę raz",
+      "endgame-combo-5": "Wygraj pięć końcówek z rzędu w jednej sesji",
+      "puzzle-level-3": "Osiągnij poziom 3 w dowolnym temacie taktyki",
+      "first-mistake-mastered": "Napraw na dobre jeden ze swoich błędów w treningu",
+      "mistakes-5-mastered": "Opanuj pięć swoich błędów",
+      "level-5": "Zdobądź dość XP, by osiągnąć poziom 5"
+    },
+    "stats": {
+      "games": "Rozegrane partie",
+      "lessons": "Ukończone lekcje",
+      "level": "Poziom",
+      "streak": "Seria dni"
     }
   }
 }

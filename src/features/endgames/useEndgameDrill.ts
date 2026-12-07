@@ -13,6 +13,7 @@ import { epd } from '../../chess/util'
 import { engineValidate, generateValidated } from './validate'
 import { analyzeEndgameFailure, type FailureWhy, type TryMove } from './failureWhy'
 import type { EndgamePattern } from './patterns'
+import { unlock } from '../achievements/achievements'
 
 /**
  * Drives one endgame pattern session: fresh generated positions one after another, the user plays
@@ -177,6 +178,8 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
         const combo = s.combo + 1
         return { ...s, combo, bestCombo: Math.max(s.bestCombo, combo), successes: s.successes + 1, xp: s.xp + gained }
       })
+      void unlock('first-endgame-convert')
+      if (scoreRef.current.combo + (repair.current ? 0 : 1) >= 5) void unlock('endgame-combo-5')
       if (!repair.current) {
         void gradeEndgame(pattern.id, userColor, true, ms, seedUsed.current)
         recordAttempt(epd(chess.current.fen()), userColor, true, ms, 'endgame')

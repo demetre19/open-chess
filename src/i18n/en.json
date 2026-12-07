@@ -211,7 +211,9 @@
       "voiceHint": "The device speaks them in the app language — no audio downloads."
     },
     "sparring": "Practice my openings",
-    "sparringHint": "The bot steers the game into your repertoire lines — drill them in real play."
+    "sparringHint": "The bot steers the game into your repertoire lines — drill them in real play.",
+    "hintsUsed": "Hints: {{count}}",
+    "undosUsed": "Undos: {{count}}"
   },
   "bots": {
     "group": {
@@ -1308,6 +1310,48 @@
       "games10": "10 games against bots finished",
       "streak3": "3 days in a row",
       "streak7": "7 days in a row"
+    }
+  },
+  "achievements": {
+    "label": "Achievement",
+    "flawless-game": "Won without hints or undos",
+    "no-hint-win": "Won without hints",
+    "no-undo-win": "Won without undos",
+    "first-3star-lesson": "Perfect lesson — three stars",
+    "first-mistake-mastered": "First mistake mastered",
+    "first-endgame-convert": "First endgame converted",
+    "title": "Achievements",
+    "first-win": "First win",
+    "pawn-promotion": "Pawn promoted",
+    "first-review": "First game reviewed",
+    "lessons-5": "Five lessons completed",
+    "perfect-walk": "Perfect opening session",
+    "endgame-combo-5": "Endgame combo ×5",
+    "puzzle-level-3": "Puzzle theme level 3",
+    "mistakes-5-mastered": "Five mistakes mastered",
+    "level-5": "Reached level 5",
+    "how": {
+      "first-win": "Win a game against any bot",
+      "flawless-game": "Win a casual game spending no hints and no undos",
+      "no-hint-win": "Win a casual game without spending a hint",
+      "no-undo-win": "Win a casual game without taking a move back",
+      "pawn-promotion": "Promote a pawn in a game against a bot",
+      "first-review": "Finish a game and open its review",
+      "first-3star-lesson": "Finish any lesson without mistakes or hints",
+      "lessons-5": "Complete five lessons",
+      "perfect-walk": "Finish an opening drill session without a single miss",
+      "first-endgame-convert": "Convert any endgame position once",
+      "endgame-combo-5": "Convert five endgame positions in a row in one session",
+      "puzzle-level-3": "Reach mastery level 3 in any puzzle theme",
+      "first-mistake-mastered": "Fix one of your game mistakes for good in mistake training",
+      "mistakes-5-mastered": "Master five of your mistakes",
+      "level-5": "Earn enough XP to reach level 5"
+    },
+    "stats": {
+      "games": "Games played",
+      "lessons": "Lessons done",
+      "level": "Level",
+      "streak": "Day streak"
     }
   }
 }

@@ -19,6 +19,7 @@ import { TrainerStatus } from '../puzzles/TrainerStatus'
 import { ActionGrid, HintButton, NextButton, RetryButton } from '../puzzles/PuzzleBoard'
 import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
 import { analyzeEndgameFailure, type FailureWhy, type TryMove } from '../endgames/failureWhy'
+import { unlock } from '../achievements/achievements'
 import { describeWhy } from '../review/Coach'
 
 type State = 'playing' | 'wrong' | 'stepDone' | 'failed' | 'thinking'
@@ -100,6 +101,11 @@ export default function LessonPlayer() {
         // the best run ever counts — a perfect replay always improves the record
         stars: completed ? Math.max(starsRef.current, existing?.stars ?? 0) : existing?.stars,
       })
+      if (completed) {
+        if (starsRef.current >= 3) void unlock('first-3star-lesson')
+        const doneCount = await db.lessonProgress.filter((l) => !l.deleted && l.completed).count()
+        if (doneCount >= 5) void unlock('lessons-5')
+      }
     },
     [lesson],
   )

@@ -1,6 +1,8 @@
 import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
-import { Trophy, Handshake, SmileySad, MagnifyingGlass } from '@phosphor-icons/react'
+import { Trophy, Handshake, SmileySad, MagnifyingGlass, Lightbulb, ArrowCounterClockwise, Star, Check, Question, SealWarning } from '@phosphor-icons/react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db } from '../../db/db'
 import { Sheet } from '../../ui/kit'
 import type { GameEnd } from '../../chess/types'
 import { formatResult } from '../../chess/util'
@@ -43,6 +45,8 @@ export function GameOverDialog({
   onNew,
   reviewReady = true,
   ratingChange,
+  assists,
+  gameId,
 }: {
   end: GameEnd
   /** undefined for two-player games */
@@ -56,12 +60,30 @@ export function GameOverDialog({
   reviewReady?: boolean
   /** league games: the user's rating before and after */
   ratingChange?: { before: number; after: number } | null
+  /** assists spent in this game — the honesty report under the result, Dr. Wolf style */
+  assists?: { hints: number; undos: number }
+  /** the saved game: its review feeds the move-quality breakdown the moment analysis lands */
+  gameId?: string
 }) {
   const { t } = useTranslation()
   const draw = end.result === '1/2-1/2'
   const userWon = !!userColor && userOutcome(end.result, userColor) === 'win'
   const title = endTitle(end, userColor, t)
   const Icon = draw ? Handshake : userColor && !userWon ? SmileySad : Trophy
+  // the breakdown pops in when the analysis lands: counts of the user's own moves by quality
+  const counts = useLiveQuery(async () => {
+    if (!gameId || !userColor) return null
+    const row = await db.games.get(gameId)
+    if (!row?.review) return null
+    const mine = row.review.moves.filter((m) => m.color === userColor)
+    const tally = (qs: string[]) => mine.filter((m) => qs.includes(m.quality)).length
+    return {
+      great: tally(['brilliant', 'great']),
+      good: tally(['best', 'book', 'good']),
+      mistakes: tally(['inaccuracy', 'mistake', 'miss']),
+      blunders: tally(['blunder']),
+    }
+  }, [gameId, userColor])
   return (
     <Sheet open={open} onClose={onClose} label={title} returnFocus={() => panelButton([t('play.gameReview'), t('play.rematch'), t('play.newGame')])}>
       <div className="flex flex-col items-center gap-1 pb-2 pt-1 text-center">
@@ -79,6 +101,36 @@ export function GameOverDialog({
               {Math.abs(ratingChange.after - ratingChange.before)})
             </span>
           </p>
+        )}
+        {assists && (
+          <p className="tabular mt-2 flex items-center justify-center gap-4 text-sm font-semibold text-fg-2" data-testid="assists-used">
+            <span className="flex items-center gap-1">
+              <Lightbulb size={15} weight="bold" /> {t('play.hintsUsed', { count: assists.hints })}
+            </span>
+            <span className="flex items-center gap-1">
+              <ArrowCounterClockwise size={15} weight="bold" /> {t('play.undosUsed', { count: assists.undos })}
+            </span>
+          </p>
+        )}
+        {counts && (counts.great + counts.good + counts.mistakes + counts.blunders > 0) && (
+          <dl className="tabular mt-3 grid w-full grid-cols-2 gap-x-6 gap-y-1.5 text-left text-sm" data-testid="quality-breakdown">
+            <dt className="flex items-center gap-1.5 text-fg-2">
+              <Star size={15} weight="fill" className="text-accent" /> {t('review.q.great')}
+            </dt>
+            <dd className="text-right font-bold">{counts.great}</dd>
+            <dt className="flex items-center gap-1.5 text-fg-2">
+              <Check size={15} weight="bold" className="text-accent" /> {t('review.q.good')}
+            </dt>
+            <dd className="text-right font-bold">{counts.good}</dd>
+            <dt className="flex items-center gap-1.5 text-fg-2">
+              <Question size={15} weight="bold" className="text-warn" /> {t('review.q.mistake')}
+            </dt>
+            <dd className="text-right font-bold">{counts.mistakes}</dd>
+            <dt className="flex items-center gap-1.5 text-fg-2">
+              <SealWarning size={15} weight="fill" className="text-danger" /> {t('review.q.blunder')}
+            </dt>
+            <dd className="text-right font-bold">{counts.blunders}</dd>
+          </dl>
         )}
       </div>
       <div className="mt-4 grid gap-2">

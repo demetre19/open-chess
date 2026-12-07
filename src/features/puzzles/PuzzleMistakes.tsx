@@ -9,6 +9,7 @@ import { usePuzzle } from './usePuzzle'
 import { PuzzleStatus } from './TrainerStatus'
 import { PuzzleActions, PuzzleBoard } from './PuzzleBoard'
 import { forToday, isGoodAlternative, mistakePuzzles, type ScheduledMistake } from './mistakes'
+import { unlock } from '../achievements/achievements'
 
 /**
  * Replays the positions where the user went wrong in their reviewed games: the ones due for
@@ -47,7 +48,13 @@ export default function PuzzleMistakes() {
       // the run in progress keeps its order; only the counts follow the new attempt
       void recordAttempt(puzzle, solved, 'mistakes', false)
         .then(() => mistakePuzzles())
-        .then(setAll)
+        .then((fresh) => {
+          setAll(fresh)
+          // mastery is the mistake book's whole point — the first conversion and the fifth are moments
+          const mastered = fresh.filter((row) => row.schedule.status === 'mastered').length
+          if (mastered >= 1) void unlock('first-mistake-mastered')
+          if (mastered >= 5) void unlock('mistakes-5-mastered')
+        })
     },
   })
   const done = pz.status === 'solved' || pz.status === 'failed'

@@ -30,6 +30,7 @@ import { db, type CloneRow } from '../../db/db'
 import { CHALLENGES, challengeClock, challengeMove, useChallenge, validPlies, type EloChange } from './challenges'
 import { timeControl } from './timeControl'
 import { GameOverDialog, endAnnouncement, type GameEnd } from './GameOver'
+import { unlock } from '../achievements/achievements'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { saveGame } from '../../db/games'
 import { clearLiveGame, loadLiveGame } from './liveGame'
@@ -128,6 +129,9 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const game = useGame(startFen)
   const [offering, setOffering] = useState(false)
   const [hint, setHint] = useState<DrawShape[]>([])
+  /** assists spent in this game — achievements and the end-of-game honesty report count them */
+  const hintCount = useRef(0)
+  const undoCount = useRef(0)
   const [confirmResign, setConfirmResign] = useState(false)
   const [assistOpen, setAssistOpen] = useState(false)
   const botChat = useBotChat(bot, lang)
@@ -159,6 +163,14 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       league.onFinished(e.result, userColor)
       // games are the third pillar: finishing one always pays — resignation before move five
       // is the one exception, or farming a loss would be faster than playing chess
+      // the Dr. Wolf honesty achievements: winning clean means without the assists the game
+      // offered. Rated games never offer them, so a rated win earns nothing here — the league
+      // rating is its celebration instead
+      if (outcome === 'win' && !league.rated) {
+        if (!hintCount.current) void unlock('no-hint-win')
+        if (!undoCount.current) void unlock('no-undo-win')
+        if (!hintCount.current && !undoCount.current) void unlock('flawless-game')
+      }
       const plies = game.chess.history().length
       const gained = outcome === 'win' ? XP_WIN : outcome === 'draw' ? XP_DRAW : XP_LOSS
       if (plies >= 10) {
@@ -381,6 +393,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     if (!game.atLive || endRef.current || gameResultText(game.chess)) return
     const m = game.move(from, to, promotion)
     if (m) {
+      // a promotion is a moment — the collection remembers the first one forever
+      if (m.promotion) void unlock('pawn-promotion')
       setHint([])
       clock.press(userColor)
     }
@@ -388,6 +402,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
 
   const showHint = async () => {
     if (turn !== userColor || endRef.current) return
+    hintCount.current++
     // read the live game, not this render's state: it goes stale while the engine thinks
     const fen = game.chess.fen()
     const r = await sharedEngine().search(fen, { depth: 12 })
@@ -397,6 +412,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
 
   const takeback = () => {
     if (endRef.current) return
+    undoCount.current++
     // while the bot thinks only the user's last move is undone; the bot's search is stopped
     // here and its effect is cancelled by the position change
     const n = turn === userColor ? 2 : 1
@@ -628,6 +644,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
           onRematch={() => restart(true)}
           onNew={() => nav(exitTo)}
           ratingChange={league.ratingChange}
+          assists={{ hints: hintCount.current, undos: undoCount.current }}
+          gameId={savedId ?? undefined}
         />
       )}
       <Sheet open={assistOpen} onClose={() => setAssistOpen(false)} title={t('play.assist')}>
