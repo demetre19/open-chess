@@ -134,7 +134,8 @@ test('Cmd/Ctrl+Z takes back a frozen drill mistake to the same position', async 
   await expect(page.getByTestId('frozen-mistake')).toBeVisible()
   await page.keyboard.press('ControlOrMeta+z')
   await expect(page.getByTestId('frozen-mistake')).toBeHidden()
-  expect(await placement(page)).toBe(here)
+  // the piece animates back: wait for the board to settle on the old position
+  await expect.poll(() => placement(page)).toBe(here)
   await play(page, want.get(here)!)
   await myTurn(page)
   expect(await placement(page)).not.toBe(here)
