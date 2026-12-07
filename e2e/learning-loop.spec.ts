@@ -124,6 +124,12 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
         await click(page, 'a2')
         await click(page, 'a3')
         await page.waitForTimeout(600)
+        // a puzzle item freezes on the mistake until the learner takes it back
+        const undo = page.getByTestId('frozen-undo')
+        if (await undo.isVisible()) {
+          await expect(page.getByTestId('frozen-mistake')).toBeVisible()
+          await undo.click()
+        }
         missed = true
       }
       await click(page, mv.slice(0, 2))

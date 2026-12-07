@@ -85,7 +85,7 @@ const storedMisses = (page: Page) =>
       }),
   )
 
-test('a missed move in a system drill is replayed at once and remembered across sessions', async ({ page }) => {
+test('a missed move in a system drill freezes with its reason, is replayed, and is remembered across sessions', async ({ page }) => {
   const want = expected('london')
   await page.goto('/#/openings/trainer/w?system=london&part=2')
 
@@ -96,6 +96,9 @@ test('a missed move in a system drill is replayed at once and remembered across 
   const missed = await placement(page)
   await play(page, wrongMove(missed, want.get(missed)!))
   await expect.poll(() => storedMisses(page)).toBe(1)
+  // the board freezes on the mistake with its reason; the learner restarts the walk
+  await expect(page.getByTestId('frozen-mistake')).toBeVisible()
+  await page.getByTestId('frozen-retry').click()
 
   // walk 2: the opponent walks the same line back to the missed position
   await myTurn(page)
@@ -111,6 +114,7 @@ test('a missed move in a system drill is replayed at once and remembered across 
   const missed2 = await placement(page)
   await play(page, wrongMove(missed2, want.get(missed2)!))
   await expect.poll(() => storedMisses(page)).toBe(1)
+  await expect(page.getByTestId('frozen-mistake')).toBeVisible()
   await page.reload()
   for (let i = 0; i < 12; i++) {
     await myTurn(page)
@@ -119,4 +123,19 @@ test('a missed move in a system drill is replayed at once and remembered across 
     await play(page, want.get(here)!)
   }
   throw new Error('the stored miss was not replayed after a reload')
+})
+
+test('Cmd/Ctrl+Z takes back a frozen drill mistake to the same position', async ({ page }) => {
+  const want = expected('london')
+  await page.goto('/#/openings/trainer/w?system=london&part=2')
+  await myTurn(page)
+  const here = await placement(page)
+  await play(page, wrongMove(here, want.get(here)!))
+  await expect(page.getByTestId('frozen-mistake')).toBeVisible()
+  await page.keyboard.press('ControlOrMeta+z')
+  await expect(page.getByTestId('frozen-mistake')).toBeHidden()
+  expect(await placement(page)).toBe(here)
+  await play(page, want.get(here)!)
+  await myTurn(page)
+  expect(await placement(page)).not.toBe(here)
 })
