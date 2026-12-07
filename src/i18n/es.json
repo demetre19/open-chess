@@ -852,7 +852,14 @@
       "sub": "Aprende un sistema como lo enseña un entrenador: la estructura, el PORQUÉ de cada jugada, los planes y luego las trampas.",
       "white": "Juega con blancas",
       "black": "Juega con negras",
-      "levels": "{{done}}/{{total}} niveles"
+      "levels": "{{done}}/{{total}} niveles",
+      "family": {
+        "white-d4": "Blancas · sistemas con 1.d4",
+        "white-e4": "Blancas · sistemas con 1.e4",
+        "white-flank": "Blancas · aperturas de flanco",
+        "vs-e4": "Negras · contra 1.e4",
+        "vs-d4": "Negras · contra 1.d4"
+      }
     }
   },
   "analysis": {

@@ -4,7 +4,9 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { CheckCircle, CaretRight, Star } from '@phosphor-icons/react'
 import { PageHeader, Panel } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
-import { SYSTEMS } from './systems'
+import { SYSTEMS, type SystemInfo } from './systems'
+
+const FAMILIES: SystemInfo['family'][] = ['white-d4', 'white-e4', 'white-flank', 'vs-e4', 'vs-d4']
 import { db } from '../../db/db'
 import { useSettings } from '../../settings'
 import { Board } from '../../board/Board'
@@ -53,48 +55,53 @@ export default function Lessons() {
         <section className="mb-5" data-testid="systems">
           <h2 className="text-base font-extrabold">{t('lessons.systems.title')}</h2>
           <p className="mb-2 max-w-[70ch] text-sm text-fg-2">{t('lessons.systems.sub')}</p>
-          <div className="grid gap-3 sm:grid-cols-2">
-            {SYSTEMS.map((sys) => {
-              const levels = LESSONS.filter((l) => l.system === sys.id).sort((a, b) => a.level! - b.level!)
-              const doneCount = levels.filter((l) => done.has(l.id)).length
-              const nextLevel = levels.find((l) => !done.has(l.id)) ?? levels[0]
-              const showcase = levels[0].steps[1]?.fen ?? levels[0].steps[0].fen
-              return (
-                <Panel key={sys.id} className="flex gap-3 p-3">
-                  <Link to={`/lessons/${nextLevel.id}`} className="pointer-events-auto w-24 shrink-0 sm:w-28" aria-hidden tabIndex={-1}>
-                    <div className="board-thumb pointer-events-none">
-                      <Board fen={showcase} orientation={sys.side} />
-                    </div>
-                  </Link>
-                  <div className="min-w-0 flex-1">
-                    <Link to={`/lessons/${nextLevel.id}`} className="block">
-                      <div className="text-base font-extrabold leading-tight">{localize(sys.name, lang, `systems.${sys.id}.name`)}</div>
-                      <div className="text-xs font-bold text-fg-3">
-                        {t(sys.side === 'w' ? 'lessons.systems.white' : 'lessons.systems.black')} · {t('lessons.systems.levels', { done: doneCount, total: levels.length })}
+          {FAMILIES.filter((fam) => SYSTEMS.some((s) => s.family === fam)).map((fam) => (
+            <div key={fam} className="mb-3">
+              <h3 className="mb-1.5 text-xs font-bold uppercase tracking-wide text-fg-3">{t(`lessons.systems.family.${fam}`)}</h3>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {SYSTEMS.filter((s) => s.family === fam).map((sys) => {
+                  const levels = LESSONS.filter((l) => l.system === sys.id).sort((a, b) => a.level! - b.level!)
+                  const doneCount = levels.filter((l) => done.has(l.id)).length
+                  const nextLevel = levels.find((l) => !done.has(l.id)) ?? levels[0]
+                  const showcase = levels[0].steps[1]?.fen ?? levels[0].steps[0].fen
+                  return (
+                    <Panel key={sys.id} className="flex gap-3 p-3">
+                      <Link to={`/lessons/${nextLevel.id}`} className="pointer-events-auto w-24 shrink-0 sm:w-28" aria-hidden tabIndex={-1}>
+                        <div className="board-thumb pointer-events-none">
+                          <Board fen={showcase} orientation={sys.side} />
+                        </div>
+                      </Link>
+                      <div className="min-w-0 flex-1">
+                        <Link to={`/lessons/${nextLevel.id}`} className="block">
+                          <div className="text-base font-extrabold leading-tight">{localize(sys.name, lang, `systems.${sys.id}.name`)}</div>
+                          <div className="text-xs font-bold text-fg-3">
+                            {t(sys.side === 'w' ? 'lessons.systems.white' : 'lessons.systems.black')} · {t('lessons.systems.levels', { done: doneCount, total: levels.length })}
+                          </div>
+                          <p className="mt-1 text-sm leading-snug text-fg-2">{localize(sys.tagline, lang, `systems.${sys.id}.tagline`)}</p>
+                        </Link>
+                        <div className="mt-2 flex flex-wrap gap-1.5">
+                          {levels.map((l) => {
+                            const stars = starsOf.get(l.id) ?? 0
+                            return (
+                              <Link
+                                key={l.id}
+                                to={`/lessons/${l.id}`}
+                                title={localize(l.title, lang, `lessons.${l.id}.title`)}
+                                className={`flex min-h-9 items-center gap-1 rounded-ui px-2.5 text-xs font-bold transition-colors duration-150 ${done.has(l.id) ? 'bg-accent/15 text-accent' : l === nextLevel ? 'bg-accent text-white' : 'bg-panel-2 text-fg-2 hover:bg-raise'}`}
+                              >
+                                {t('lessons.level', { n: l.level })}
+                                {done.has(l.id) && stars > 0 && <span className="tabular">{'★'.repeat(stars)}</span>}
+                              </Link>
+                            )
+                          })}
+                        </div>
                       </div>
-                      <p className="mt-1 text-sm leading-snug text-fg-2">{localize(sys.tagline, lang, `systems.${sys.id}.tagline`)}</p>
-                    </Link>
-                    <div className="mt-2 flex flex-wrap gap-1.5">
-                      {levels.map((l) => {
-                        const stars = starsOf.get(l.id) ?? 0
-                        return (
-                          <Link
-                            key={l.id}
-                            to={`/lessons/${l.id}`}
-                            title={localize(l.title, lang, `lessons.${l.id}.title`)}
-                            className={`flex min-h-9 items-center gap-1 rounded-ui px-2.5 text-xs font-bold transition-colors duration-150 ${done.has(l.id) ? 'bg-accent/15 text-accent' : l === nextLevel ? 'bg-accent text-white' : 'bg-panel-2 text-fg-2 hover:bg-raise'}`}
-                          >
-                            {t('lessons.level', { n: l.level })}
-                            {done.has(l.id) && stars > 0 && <span className="tabular">{'★'.repeat(stars)}</span>}
-                          </Link>
-                        )
-                      })}
-                    </div>
-                  </div>
-                </Panel>
-              )
-            })}
-          </div>
+                    </Panel>
+                  )
+                })}
+              </div>
+            </div>
+          ))}
         </section>
         {CATEGORIES.map((cat) => (
           <section key={cat} className="mb-5">

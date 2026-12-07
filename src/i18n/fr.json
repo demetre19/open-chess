@@ -852,7 +852,14 @@
       "sub": "Apprends un système comme un entraîneur l’enseigne : la structure, le POURQUOI de chaque coup, les plans, puis les pièges.",
       "white": "Joue les Blancs",
       "black": "Joue les Noirs",
-      "levels": "{{done}}/{{total}} niveaux"
+      "levels": "{{done}}/{{total}} niveaux",
+      "family": {
+        "white-d4": "Blancs · systèmes avec 1.d4",
+        "white-e4": "Blancs · systèmes avec 1.e4",
+        "white-flank": "Blancs · ouvertures de flanc",
+        "vs-e4": "Noirs · contre 1.e4",
+        "vs-d4": "Noirs · contre 1.d4"
+      }
     }
   },
   "analysis": {

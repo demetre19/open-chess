@@ -852,7 +852,14 @@
       "sub": "Impara un sistema come lo insegna un allenatore: la struttura, il PERCHÉ di ogni mossa, i piani, poi le trappole.",
       "white": "Gioca il Bianco",
       "black": "Gioca il Nero",
-      "levels": "{{done}}/{{total}} livelli"
+      "levels": "{{done}}/{{total}} livelli",
+      "family": {
+        "white-d4": "Bianco · sistemi con 1.d4",
+        "white-e4": "Bianco · sistemi con 1.e4",
+        "white-flank": "Bianco · aperture di fianco",
+        "vs-e4": "Nero · contro 1.e4",
+        "vs-d4": "Nero · contro 1.d4"
+      }
     }
   },
   "analysis": {
