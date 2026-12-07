@@ -1,5 +1,7 @@
 import type { L10n, Lesson } from '../lessonData'
 import { LONDON } from './london'
+import { ITALIAN, ITALIAN_INFO } from './italian'
+import { VIENNA, VIENNA_INFO } from './vienna'
 
 /**
  * Opening systems taught as paths of levels: level 1 is the setup and the WHY behind every
@@ -25,6 +27,8 @@ export const SYSTEMS: SystemInfo[] = [
     name: { en: 'London System', es: 'Sistema Londres' },
     tagline: { en: 'One rock-solid setup against everything — and the fight for e5', es: 'Una estructura sólida contra todo, y la lucha por e5' },
   },
+  ITALIAN_INFO,
+  VIENNA_INFO,
 ]
 
-export const SYSTEM_LESSONS: Lesson[] = [...LONDON]
+export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...ITALIAN, ...VIENNA]

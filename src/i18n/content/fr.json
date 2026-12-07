@@ -175,6 +175,176 @@
           "Cf3 — l’ignorer et continuer à développer"
         ]
       }
+    },
+    "italian-1": {
+      "title": "L’italienne : fou, centre, f7",
+      "intro": "Le jeu italien est simple à apprendre et riche à jouer : développez vite, visez f7 avec le fou, puis frappez le centre avec c3 et d4 avant que les Noirs soient prêts.",
+      "steps": [
+        "Bc4 est la signature. Le fou regarde directement f7, le seul pion du camp noir défendu uniquement par le roi. Vous n’attaquez pas encore : vous accumulez de la pression.",
+        "Les Noirs vous imitent avec …Bc5. Maintenant c3 est la colonne vertébrale de l’italienne : il prépare d4, quand vos deux pions centraux frappent e5 et le fou c5 en un coup.",
+        "Pourquoi dépenser un temps pour c3 alors que cela bloque votre cavalier b1 ?",
+        "Trait aux Blancs. Choisissez le coup calme qui donne sa colonne vertébrale à l’italienne.",
+        "Voici la vraie lutte italienne. Les Noirs ont pris e4, mais vous avez roqué et la colonne e est ouverte. Le développement et les ruptures centrales sont votre richesse, pas le pion temporairement perdu.",
+        "Pourquoi les Blancs ont-ils roqué au lieu de défendre le cavalier c3 ?",
+        "La défense des deux cavaliers est le contre-coup noir : …Nf6 attaque votre pion e4 au lieu de copier. Choisissez alors votre style : le solide d3 ou le plus incisif Ng5, qui vise encore f7.",
+        "Le gambit Evans est l’italienne à volume maximum : b4 dévie le fou pour que c3 et d4 arrivent encore plus vite. Vous achetez du temps et le centre ; vous ne donnez pas un pion."
+      ],
+      "why": {
+        "2": "d4 gagne de l’espace avec tempo. Le cavalier peut se développer par d2 ou a3 ; un centre large et un développement rapide comptent bien plus que sa case préférée.",
+        "3": "c3 ! Vous n’attaquez pas encore : vous chargez le ressort. Ensuite d4 frappe le centre, gagne de l’espace et force les Noirs à décider avant de finir leur développement.",
+        "5": "L’italienne est une ouverture d’initiative. Roquer décloue le cavalier, active la tour en e1 et demande aux Noirs si leur avidité valait ce retard de développement."
+      },
+      "options": {
+        "2": [
+          "Le centre vaut plus qu’une case parfaite pour un cavalier",
+          "Il empêche surtout les Noirs de roquer",
+          "Ce n’est qu’un piège sans but positionnel"
+        ],
+        "5": [
+          "Pour gagner du temps : la colonne e ouverte et l’avance de développement sont la vraie menace",
+          "Parce que le cavalier était déjà impossible à sauver",
+          "Pour préparer un échange de dames au plus vite"
+        ]
+      }
+    },
+    "italian-2": {
+      "title": "Plans italiens : clouages et ruptures",
+      "intro": "L’italienne tranquille n’est pas passive. Vous construisez un centre flexible, clouez des pièces qui ne peuvent pas fuir et choisissez l’instant exact où d5 transforme la position.",
+      "steps": [
+        "Dans le Giuoco Pianissimo, vous gardez la tension avec d3 au lieu de tout libérer avec d4. Les cavaliers voyagent souvent b1-d2-f1-g3, plus près du roi noir pendant que le centre reste élastique.",
+        "Bg5 cloue le cavalier f6 sur la dame noire. Le clouage n’est pas décoratif : Nd5 ajoute un second attaquant, et les Noirs doivent calculer autour d’un cavalier incapable de bouger.",
+        "Les Noirs ont chassé les pièces clouées avec …h6. Punissez le clouage avant qu’il disparaisse.",
+        "Pourquoi un clouage est-il utile même sans gain de matériel immédiat ?",
+        "Si …h6 empêche votre fou d’aller en g5, changez de plan. Be3 propose l’échange ; si les Noirs prennent, fxe3 ouvre la colonne f, puis Qe1-g3 et Nh4 visent directement le roi.",
+        "Pourquoi les joueurs d’italienne glissent-ils souvent le petit coup a3 ?",
+        "Ne reprenez pas automatiquement. Les pièces noires sont enchevêtrées : frappez le centre maintenant."
+      ],
+      "why": {
+        "2": "Nxf6+ ! ouvre le roi parce que le cavalier cloué devait être pris. Après …gxf6, Bxh6 gagne le pion et laisse le roi noir nu sur les cases noires.",
+        "3": "Une pièce clouée est un défenseur gelé. Vous pouvez accumuler la pression, améliorer vos autres pièces et libérer la tension seulement quand les tactiques vous favorisent.",
+        "5": "Le fou de cases blanches est l’âme de l’ouverture. a3 fait que …Na5 ne l’échange plus ; le fou glisse en a2 et continue de regarder la grande diagonale.",
+        "6": "d5 ! attaque le cavalier avant que les Noirs consolident avec …d5. La colonne e ouverte, les pièces mineures en prise et votre avantage d’espace forment une seule attaque."
+      },
+      "options": {
+        "3": [
+          "Il retire un défenseur et vous laisse choisir quand ouvrir la position",
+          "Il force la pièce clouée à se capturer elle-même",
+          "Il ne sert que parce qu’il a l’air menaçant"
+        ],
+        "5": [
+          "Il donne au fou c4 une case de repli en a2",
+          "Il gagne un pion en b4",
+          "Il empêche les Noirs de développer le fou c8"
+        ]
+      }
+    },
+    "italian-3": {
+      "title": "Pièges italiens : l’avidité punie",
+      "intro": "L’italienne produit de vraies tactiques : Fried Liver, Traxler, Blackburne Shilling et pièges du gambit Evans. Apprenez les idées sans devenir un joueur qui ne cherche que des pièges.",
+      "steps": [
+        "Après Ng5, la naturelle …Nxd5 tombe dans le Fried Liver. Les forts joueurs choisissent plutôt …Na5 ou …b5 ; reprendre « naturellement » est exactement ce que les Blancs espèrent.",
+        "Les Noirs viennent de reprendre en d5. Traînez le roi au grand air avant qu’il puisse fuir.",
+        "Le gambit Blackburne Shilling : les Noirs offrent le cavalier et le pion e5. Qu’est-ce qui le punit ?",
+        "Le Traxler arrive : les Noirs veulent le chaos de …Bxf2+. Choisissez la prise qui garde le contrôle.",
+        "Les Noirs ont avidement pris c3 et votre tour est attaquée. Ne la sauvez pas : punissez le roi.",
+        "Terminez avec l’arme italienne la plus audacieuse. Offrez un pion pour acheter le centre et le temps."
+      ],
+      "why": {
+        "1": "Nxf7 ! est un vrai sacrifice, pas un truc bon marché : le roi doit prendre, puis Qf3+ attaque le roi exposé et le cavalier d5. Les Noirs survivent seulement en marchant vers le centre.",
+        "2": "Nxd4 ! prend la pièce réellement offerte. Le piège est Nxe5? Qg5!, attaquant le cavalier et g2 ; après la bonne prise, les Noirs ont dépensé des temps à bouger un cavalier au lieu de développer.",
+        "3": "Bxf7+ ! est la prise la plus propre. La prise du cavalier permet la célèbre tempête …Bxf2+ ; prendre avec le fou donne d’abord échec et garde l’exposition du roi sous votre contrôle.",
+        "4": "Ba3 ! est la clé de tout le piège. Le fou empêche le roque, Re1+ arrive ensuite, et le roi noir reste au centre pendant que vos pièces affluent.",
+        "5": "b4 ! est le gambit Evans. Si le fou prend, c3 l’attaque tout en construisant d4 ; les Noirs ont un pion de plus, mais doivent résoudre leur développement sous le feu."
+      },
+      "options": {
+        "2": [
+          "Nxd4 — prendre le cavalier offert",
+          "Nxe5 — prendre le pion en prise",
+          "O-O — roquer et tout ignorer"
+        ]
+      }
+    },
+    "vienna-1": {
+      "title": "La viennoise : retarder puis frapper",
+      "intro": "La viennoise cache un coup de poing derrière un deuxième coup calme. Apprenez pourquoi les Blancs retardent Nf3, quand f4 devient un gambit et pourquoi l’accepter est si dangereux.",
+      "steps": [
+        "Nc3 semble modeste, mais c’est une arme d’ordre des coups. Le cavalier garde e4 et vise d5 pendant que vous retenez Nf3, donc f4 ou un saut rapide de dame peut surprendre les Noirs.",
+        "Contre …Nf6, f4 est le gambit viennois. Vous attaquez le pion e5, luttez pour le centre et ouvrez la colonne f avant même d’avoir bougé le cavalier roi.",
+        "Pourquoi prendre le pion f4 est-il si dangereux pour les Noirs ?",
+        "Les Noirs ont accepté le gambit. Montrez pourquoi le pion n’était jamais gratuit.",
+        "Voici le reçu du gambit : les Noirs ont gardé f4, mais les Blancs dominent d4 et e5, ont deux pièces sorties et peuvent souvent regagner le pion avec Bxf4 ou par pression centrale.",
+        "Le bon contre est …d5. Après fxe5 Nxe4, les Noirs ont rendu le pion et mis un cavalier dans votre cuisine. La réponse directe est Qf3 : attaquez l’intrus immédiatement.",
+        "Qu’est-ce qui fait de Qf3 la réponse pratique au cavalier e4 ?",
+        "Si les Noirs copient avec …Nc6 et …Bc5, le miroir se brise. Comme votre cavalier n’est pas en f3, Qg4 peut sortir tôt et attaquer g7 avant que les Noirs aient une défense confortable."
+      ],
+      "why": {
+        "2": "Après …exf4, e5 ! gagne un tempo sur le cavalier. Les pièces noires reculent pendant que d4 et Nf3 construisent exactement le centre qu’un gambit doit acheter.",
+        "3": "e5 ! d’abord : le cavalier n’a aucune case vers l’avant et doit rentrer. Puis Nf3 empêche …Qh4+, développe et laisse les Blancs dominer le centre malgré le pion de moins.",
+        "6": "Le cavalier est la seule pièce noire dans votre position. Qf3 lui pose une question maintenant ; sa réponse détermine si vous reconstruisez avec bxc3, dxc3 ou un clouage."
+      },
+      "options": {
+        "2": [
+          "e5 chasse le cavalier, puis les Blancs bâtissent un large centre avec une avance de développement",
+          "Le pion f4 est empoisonné parce que la dame peut le prendre immédiatement",
+          "Ce n’est pas dangereux ; les Noirs gardent simplement un pion gratuit"
+        ],
+        "6": [
+          "Il attaque le cavalier immédiatement et garde l’initiative en mouvement",
+          "Il défend f4 pour que les Blancs cachent le pion de plus pour toujours",
+          "Il prépare un échange de dames immédiat quoi que jouent les Noirs"
+        ]
+      }
+    },
+    "vienna-2": {
+      "title": "Plans viennois : le centre d’abord",
+      "intro": "La viennoise n’est pas un seul truc. Contre la ligne principale, vous reconstruisez une chaîne de pions ; contre les défenses lentes, vous développez et ouvrez la colonne f ; contre les erreurs, vous chassez les cavaliers.",
+      "steps": [
+        "Après …Nxc3, reprendre du pion b est souvent le choix pratique. Cela semble laid, mais c3 soutient d4 ; avec e5, cela forme une chaîne qui gagne de l’espace et restreint les Noirs.",
+        "…c5 attaque votre chaîne avant que vous la complétiez. Ne vous précipitez pas avec d4 et ne perdez pas le centre ; Qg3 touche g7 et fait du flanc roi non développé le nouveau problème.",
+        "Votre centre est défié par …c5. Choisissez le coup qui change la cible.",
+        "…Nc6 semble une déclinaison calme, mais ne combat pas le gambit. Le pion e5 reste en prise, et le prendre maintenant gagne un tempo parce que le cavalier noir doit encore bouger.",
+        "Punissez la déclinaison passive. Prenez avec tempo, puis construisez le centre.",
+        "Le cavalier noir vient de prendre votre cavalier c3. Pourquoi reprendre du pion b est-il souvent le plan ?",
+        "…d6 est la bonne déclinaison. Développez naturellement : Bb5 ou Bc4, d3, roque, puis utilisez seulement ensuite la colonne f. La viennoise donne de la pression, pas un knockout forcé à chaque partie."
+      ],
+      "why": {
+        "2": "Qg3 ! empêche le développement facile parce que g7 est faible. Les Noirs doivent d’abord régler leur flanc roi, pendant que votre centre survit et que Nf3, Bb5 ou d4 viendront au bon moment.",
+        "4": "fxe5 ! force le cavalier vers e5, puis d4 l’attaque encore en occupant le centre. Les Blancs gagnent du temps, de l’espace et une nette avance de développement gratuitement.",
+        "5": "bxc3 accepte des pions doublés parce qu’ils travaillent : c3 soutient d4, et la chaîne c3-d4-e5 donne de l’espace. La reprise exacte peut changer selon les Noirs, alors comprenez le but."
+      },
+      "options": {
+        "5": [
+          "Elle reconstruit un large centre et prépare d4",
+          "Elle garde la dame bloquée en f3 pour toujours",
+          "C’est la seule reprise légale dans la position"
+        ]
+      }
+    },
+    "vienna-3": {
+      "title": "Pièges viennois : le filet de dame",
+      "intro": "Les pièges de la viennoise sont instructifs parce qu’ils punissent de vraies erreurs : copier aveuglément, prendre des pions empoisonnés et capturer e4 sans connaître la ligne Frankenstein-Dracula.",
+      "steps": [
+        "Les Noirs ont copié votre installation. Utilisez le coup rendu possible uniquement parce que Nf3 a été retardé.",
+        "…Qf6 défend g7 et attaque f2, donc les Noirs se croient malins. L’essentiel est qu’un seul saut de cavalier frappe la dame et la case c7 derrière elle.",
+        "Les Noirs croient que f2 est toute l’histoire. Lancez la chasse à la dame avec un saut de cavalier.",
+        "La dame noire est profonde dans votre camp mais presque sans cases. Fermez le filet.",
+        "Les Noirs ont pris e4 dans la ligne Frankenstein-Dracula. Quel coup garde l’initiative ?",
+        "Le cavalier est revenu en d6, mais le flanc dame noir dort encore. Trouvez le coup de pression."
+      ],
+      "why": {
+        "0": "Qg4 ! attaque g7 avant que les Noirs soient organisés. La position copiée semble symétrique, mais votre dame est déjà dehors tandis que les pièces noires bloquent leurs propres défenses.",
+        "2": "Nd5 ! attaque la dame et c7 en même temps. Si les Noirs prennent f2 quand même, la dame quitte le centre et entre dans un filet : Kd1, Nh3, d3 et c3 ferment les sorties.",
+        "3": "d3 ! enlève le dernier air de la dame et prépare c3. Gagner une dame en restreignant ses cases, et non en la poursuivant follement, est la vraie leçon du piège.",
+        "4": "Qh5 ! est le coup à connaître. Nxe4? reçoit …d5, fourchette contre vos pièces ; au contraire, Qh5 force le cavalier à reculer et mène au combat Frankenstein-Dracula dans vos conditions.",
+        "5": "Nb5 ! attaque c7 avant que les Noirs puissent se coordonner. L’idée de la ligne n’est pas un mat immédiat ; c’est une pression implacable contre un camp qui recule pour défendre."
+      },
+      "options": {
+        "4": [
+          "Qh5 — attaquer avant que le cavalier s’installe",
+          "Nxe4 — reprendre la pièce directement",
+          "Nf3 — développer et oublier le pion"
+        ]
+      }
     }
   },
   "bots": {
@@ -711,6 +881,14 @@
     "london": {
       "name": "Système de Londres",
       "tagline": "Une structure solide contre tout — et la lutte pour e5"
+    },
+    "italian": {
+      "name": "Jeu italien",
+      "tagline": "Visez f7, frappez avec d4 — et faites du développement une arme"
+    },
+    "vienna": {
+      "name": "Partie viennoise",
+      "tagline": "Retardez Nf3, frappez avec f4 — et piégez les imitateurs avides"
     }
   }
 }

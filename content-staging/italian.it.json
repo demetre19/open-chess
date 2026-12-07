@@ -1,0 +1,98 @@
+{
+  "systems": {
+    "italian": {
+      "name": "Gioco italiano",
+      "tagline": "Punta su f7, colpisci con d4 — e fai dello sviluppo un’arma"
+    }
+  },
+  "lessons": {
+    "italian-1": {
+      "title": "L’italiano: alfiere, centro, f7",
+      "intro": "Il gioco italiano è semplice da imparare e ricco da giocare: sviluppa in fretta, punta l’alfiere su f7 e poi colpisci il centro con c3 e d4 prima che il Nero sia pronto.",
+      "steps": [
+        "Bc4 è la firma. L’alfiere guarda direttamente f7, l’unico pedone del campo nero difeso solo dal re. Non stai ancora attaccando: stai accumulando pressione.",
+        "Il Nero ti imita con …Bc5. Ora c3 è la spina dorsale dell’italiano: prepara d4, quando i tuoi due pedoni centrali colpiscono e5 e l’alfiere c5 in una sola mossa.",
+        "Perché spendere una mossa per c3 se blocca il tuo cavallo b1?",
+        "Tocca al Bianco. Scegli la mossa tranquilla che dà spina dorsale all’italiano.",
+        "Questa è la vera lotta dell’italiano. Il Nero ha preso e4, ma tu hai arroccato e la colonna e è aperta. Sviluppo e rotture centrali sono la tua ricchezza, non il pedone temporaneamente perso.",
+        "Perché il Bianco ha arroccato invece di difendere il cavallo c3?",
+        "La difesa dei due cavalli è il contrattacco nero: …Nf6 attacca il tuo pedone e4 invece di copiarti. Scegli il tuo stile: il solido d3 oppure il più tagliente Ng5, che punta ancora a f7.",
+        "Il gambetto Evans è l’italiano al massimo volume: b4 devia l’alfiere perché c3 e d4 arrivino ancora più in fretta. Compri tempo e centro; non stai regalando un pedone."
+      ],
+      "why": {
+        "2": "d4 guadagna spazio con tempo. Il cavallo può svilupparsi via d2 o a3; un centro ampio e lo sviluppo rapido contano molto più della sua casa preferita.",
+        "3": "c3! Non attacchi ancora: carichi la molla. Poi d4 colpisce il centro, guadagna spazio e obbliga il Nero a decidere prima di completare lo sviluppo.",
+        "5": "L’italiano è un’apertura di iniziativa. Arroccare toglie l’inchiodatura, attiva la torre in e1 e chiede al Nero se l’avidità valesse il ritardo di sviluppo."
+      },
+      "options": {
+        "2": [
+          "Il centro vale più di una casa perfetta per un cavallo",
+          "Serve soprattutto a impedire l’arrocco nero",
+          "È solo una trappola senza scopo posizionale"
+        ],
+        "5": [
+          "Per guadagnare tempo: la colonna e aperta e il vantaggio di sviluppo sono la vera minaccia",
+          "Perché il cavallo era ormai impossibile da salvare",
+          "Per preparare il cambio delle donne il prima possibile"
+        ]
+      }
+    },
+    "italian-2": {
+      "title": "Piani italiani: inchiodature e rotture",
+      "intro": "L’italiano tranquillo non è passivo. Costruisci un centro flessibile, inchiodi pezzi che non possono fuggire e scegli il momento esatto in cui d5 cambia tutta la posizione.",
+      "steps": [
+        "Nel Giuoco Pianissimo mantieni la tensione con d3 invece di liberare tutto con d4. I cavalli spesso viaggiano b1-d2-f1-g3, più vicini al re nero mentre il centro resta elastico.",
+        "Bg5 inchioda il cavallo f6 contro la donna nera. L’inchiodatura non è decorativa: Nd5 aggiunge un secondo attaccante e il Nero deve calcolare attorno a un cavallo che non può muoversi.",
+        "Il Nero ha scacciato i pezzi inchiodati con …h6. Punisci l’inchiodatura prima che scompaia.",
+        "Perché un’inchiodatura è utile anche senza guadagno di materiale immediato?",
+        "Se …h6 tiene il tuo alfiere fuori da g5, cambia piano. Be3 offre il cambio; se il Nero prende, fxe3 apre la colonna f, e Qe1-g3 più Nh4 diventa un piano diretto contro il re.",
+        "Perché i giocatori dell’italiano inseriscono spesso la tranquilla a3?",
+        "Non riprendere automaticamente. I pezzi neri sono aggrovigliati: colpisci subito il centro."
+      ],
+      "why": {
+        "2": "Nxf6+! apre il re perché il cavallo inchiodato doveva essere catturato. Dopo …gxf6, Bxh6 vince il pedone e lascia il re nero nudo sulle case scure.",
+        "3": "Un pezzo inchiodato è un difensore congelato. Puoi accumulare pressione, migliorare tutti gli altri pezzi e liberare la tensione solo quando la tattica ti favorisce.",
+        "5": "L’alfiere di case chiare è l’anima dell’apertura. a3 fa sì che …Na5 non lo cambi più; l’alfiere scivola in a2 e continua a guardare la grande diagonale.",
+        "6": "d5! attacca il cavallo prima che il Nero consolidi con …d5. La colonna e aperta, i pezzi minori in presa e il tuo vantaggio di spazio diventano un solo attacco."
+      },
+      "options": {
+        "3": [
+          "Elimina un difensore e ti lascia scegliere quando aprire la posizione",
+          "Costringe il pezzo inchiodato a catturare se stesso",
+          "Serve solo perché sembra minacciosa"
+        ],
+        "5": [
+          "Dà all’alfiere c4 una casa di fuga in a2",
+          "Vince un pedone in b4",
+          "Impedisce al Nero di sviluppare l’alfiere c8"
+        ]
+      }
+    },
+    "italian-3": {
+      "title": "Trappole italiane: l’avidità punita",
+      "intro": "L’italiano produce tattiche vere: il Fegato Fritto, il contrattacco Traxler, il Blackburne Shilling e le trappole dell’Evans. Impara le idee senza diventare un giocatore che cerca solo trappole.",
+      "steps": [
+        "Dopo Ng5, la naturale …Nxd5 cade nel Fegato Fritto. I giocatori forti scelgono di solito …Na5 o …b5; riprendere “naturalmente” è esattamente ciò che il Bianco spera.",
+        "Il Nero ha appena ripreso in d5. Trascina il re allo scoperto prima che possa fuggire.",
+        "Il gambetto Blackburne Shilling: il Nero offre sia il cavallo sia il pedone e5. Che cosa lo punisce?",
+        "Il Traxler sta arrivando: il Nero vuole il caos di …Bxf2+. Scegli la cattura che mantiene il controllo.",
+        "Il Nero ha catturato avidamente in c3 e la tua torre è attaccata. Non salvarla: punisci il re.",
+        "Finisci con l’arma italiana più audace. Offri un pedone per comprare centro e tempo."
+      ],
+      "why": {
+        "1": "Nxf7! è un sacrificio vero, non un trucco economico: il re deve prendere, poi Qf3+ attacca il re esposto e il cavallo d5. Il Nero sopravvive solo camminando verso il centro.",
+        "2": "Nxd4! prende il pezzo davvero offerto. La trappola è Nxe5? Qg5!, che colpisce cavallo e g2; dopo la cattura corretta, il Nero ha speso tempi muovendo un cavallo invece di sviluppare.",
+        "3": "Bxf7+! è la cattura più pulita. La presa del cavallo permette la famosa tempesta …Bxf2+; prendere con l’alfiere dà prima scacco e tiene sotto il tuo controllo l’esposizione del re.",
+        "4": "Ba3! è il punto di tutta la trappola. L’alfiere impedisce l’arrocco, Re1+ arriva subito dopo, e il re nero resta al centro mentre i tuoi pezzi entrano a fiumi.",
+        "5": "b4! è il gambetto Evans. Se l’alfiere prende, c3 lo attacca mentre costruisci d4; il Nero ha un pedone in più, ma deve risolvere lo sviluppo sotto il fuoco."
+      },
+      "options": {
+        "2": [
+          "Nxd4 — prendere il cavallo offerto",
+          "Nxe5 — prendere il pedone in presa",
+          "O-O — arroccare e ignorare tutto"
+        ]
+      }
+    }
+  }
+}

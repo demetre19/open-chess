@@ -1,0 +1,92 @@
+{
+  "systems": {
+    "vienna": {
+      "name": "Partita viennese",
+      "tagline": "Ritarda Nf3, colpisci con f4 — e intrappola gli imitatori avidi"
+    }
+  },
+  "lessons": {
+    "vienna-1": {
+      "title": "La viennese: ritardare e colpire",
+      "intro": "La viennese nasconde un pugno dietro una seconda mossa tranquilla. Impara perché il Bianco ritarda Nf3, quando f4 diventa un gambetto e perché accettarlo è così pericoloso.",
+      "steps": [
+        "Nc3 sembra modesta, ma è un’arma di ordine delle mosse. Il cavallo difende e4 e guarda d5 mentre tieni Nf3 in riserva, così f4 o un salto precoce di donna possono arrivare prima del previsto.",
+        "Contro …Nf6, f4 è il gambetto viennese. Attacchi il pedone e5, lotti per il centro e apri la colonna f prima ancora di muovere il cavallo del re.",
+        "Perché prendere il pedone f4 è così pericoloso per il Nero?",
+        "Il Nero ha accettato il gambetto. Mostra perché il pedone non era mai davvero gratuito.",
+        "Ecco la ricevuta del gambetto: il Nero ha tenuto f4, ma il Bianco domina d4 ed e5, ha due pezzi sviluppati e spesso può recuperare il pedone con Bxf4 o con pressione centrale.",
+        "Il corretto contrattacco è …d5. Dopo fxe5 Nxe4, il Nero ha restituito il pedone e messo un cavallo nella tua cucina. La risposta diretta è Qf3: attacca subito l’intruso.",
+        "Che cosa rende Qf3 la risposta pratica al cavallo in e4?",
+        "Se il Nero copia con …Nc6 e …Bc5, lo specchio si rompe. Poiché il tuo cavallo non è in f3, Qg4 può uscire presto e attaccare g7 prima che il Nero abbia una difesa comoda."
+      ],
+      "why": {
+        "2": "Dopo …exf4, e5! guadagna un tempo sul cavallo. I pezzi neri indietreggiano mentre d4 e Nf3 costruiscono esattamente il centro che un gambetto deve comprare.",
+        "3": "Prima e5!: il cavallo non ha case in avanti e deve tornare indietro. Poi Nf3 impedisce …Qh4+, sviluppa e lascia il Bianco dominante al centro nonostante il pedone in meno.",
+        "6": "Il cavallo è l’unico pezzo nero dentro la tua posizione. Qf3 gli fa subito una domanda; come si muove o cattura determina se ricostruisci con bxc3, dxc3 o un’inchiodatura."
+      },
+      "options": {
+        "2": [
+          "e5 scaccia il cavallo, poi il Bianco costruisce un ampio centro con vantaggio di sviluppo",
+          "Il pedone f4 è avvelenato perché la donna può prenderlo subito",
+          "Non è pericoloso; il Nero conserva semplicemente un pedone gratis"
+        ],
+        "6": [
+          "Attacca subito il cavallo e mantiene l’iniziativa in movimento",
+          "Difende f4 così il Bianco può nascondere per sempre il pedone in più",
+          "Prepara un cambio immediato di donne qualunque cosa faccia il Nero"
+        ]
+      }
+    },
+    "vienna-2": {
+      "title": "Piani viennesi: prima il centro",
+      "intro": "La viennese non è un solo trucco. Contro la linea principale ricostruisci una catena di pedoni; contro le difese lente sviluppi e apri la colonna f; contro gli errori insegui i cavalli.",
+      "steps": [
+        "Dopo …Nxc3, riprendere con il pedone b è spesso la scelta pratica. Sembra brutta, ma c3 sostiene d4; insieme a e5 forma una catena che guadagna spazio e restringe il Nero.",
+        "…c5 attacca la tua catena prima che tu la completi. Non affrettare d4 e non appendere il centro; Qg3 colpisce g7 e rende il lato di re non sviluppato il nuovo problema.",
+        "Il tuo centro è sfidato da …c5. Scegli la mossa che cambia obiettivo.",
+        "…Nc6 sembra un rifiuto calmo, ma non combatte il gambetto. Il pedone e5 è ancora in presa, e catturarlo ora arriva con tempo perché il cavallo nero deve muoversi di nuovo.",
+        "Punisci il rifiuto passivo. Cattura con tempo, poi costruisci il centro.",
+        "Il cavallo nero ha appena preso il tuo cavallo c3. Perché riprendere con il pedone b è spesso il piano?",
+        "…d6 è il rifiuto corretto. Ora sviluppa naturalmente: Bb5 o Bc4, d3, arrocco, e solo dopo usa la colonna f. La viennese dà pressione, non un knockout forzato in ogni partita."
+      ],
+      "why": {
+        "2": "Qg3! impedisce lo sviluppo facile perché g7 è debole. Il Nero deve prima risolvere il lato di re, mentre il tuo centro sopravvive e Nf3, Bb5 o d4 possono arrivare al momento giusto.",
+        "4": "fxe5! costringe il cavallo in e5, poi d4 lo attacca di nuovo occupando il centro. Il Bianco guadagna tempo, spazio e un netto vantaggio di sviluppo senza pagare nulla.",
+        "5": "bxc3 accetta pedoni doppiati perché lavorano: c3 sostiene d4, e la catena c3-d4-e5 dà spazio. La ripresa esatta può cambiare con la configurazione nera, quindi comprendi lo scopo."
+      },
+      "options": {
+        "5": [
+          "Ricostruisce un ampio centro e prepara d4",
+          "Tiene la donna intrappolata in f3 per sempre",
+          "È l’unica ripresa legale nella posizione"
+        ]
+      }
+    },
+    "vienna-3": {
+      "title": "Trappole viennesi: la rete della donna",
+      "intro": "Le trappole della viennese sono istruttive perché puniscono errori veri: copiare alla cieca, prendere pedoni avvelenati e catturare e4 senza conoscere la linea Frankenstein-Dracula.",
+      "steps": [
+        "Il Nero ha copiato il tuo schieramento. Usa la mossa possibile solo perché Nf3 è stata ritardata.",
+        "…Qf6 difende g7 e attacca f2, quindi il Nero si sente furbo. Il punto chiave è che un solo salto di cavallo colpisce sia la donna sia la casa c7 dietro di lei.",
+        "Il Nero pensa che f2 sia tutta la storia. Inizia la caccia alla donna con un salto di cavallo.",
+        "La donna nera è profonda nel tuo campo ma quasi senza case. Chiudi la rete.",
+        "Il Nero ha preso e4 nella linea Frankenstein-Dracula. Quale mossa mantiene l’iniziativa?",
+        "Il cavallo è tornato in d6, ma il lato di donna nero dorme ancora. Trova la mossa di pressione."
+      ],
+      "why": {
+        "0": "Qg4! attacca g7 prima che il Nero sia organizzato. La posizione copiata sembra simmetrica, ma la tua donna è già fuori mentre i pezzi neri bloccano le proprie difese.",
+        "2": "Nd5! attacca donna e c7 contemporaneamente. Se il Nero prende comunque f2, la donna lascia il centro ed entra in una rete: Kd1, Nh3, d3 e c3 chiudono le uscite.",
+        "3": "d3! toglie alla donna l’ultimo respiro e prepara c3. Vincere una donna restringendo le case, non inseguendola follemente, è la vera lezione della trappola.",
+        "4": "Qh5! è la mossa da conoscere. Nxe4? riceve …d5, con forchetta contro i tuoi pezzi; invece Qh5 costringe il cavallo a retrocedere e porta alla battaglia Frankenstein-Dracula alle tue condizioni.",
+        "5": "Nb5! attacca c7 prima che il Nero possa coordinarsi. Il senso della linea non è un matto immediato; è pressione implacabile contro un lato che ha mosso pezzi all’indietro per difendersi."
+      },
+      "options": {
+        "4": [
+          "Qh5 — attaccare prima che il cavallo si stabilisca",
+          "Nxe4 — riprendere direttamente il pezzo",
+          "Nf3 — sviluppare e dimenticare il pedone"
+        ]
+      }
+    }
+  }
+}
