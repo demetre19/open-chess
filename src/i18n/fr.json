@@ -1351,20 +1351,33 @@
       "puzzle-level-3": "Atteignez le niveau 3 dans un thème de tactique",
       "first-mistake-mastered": "Corrigez définitivement une de vos erreurs à l’entraînement",
       "mistakes-5-mastered": "Maîtrisez cinq de vos erreurs",
-      "level-5": "Gagnez assez d’XP pour atteindre le niveau 5"
+      "level-5": "Gagnez assez d’XP pour atteindre le niveau 5",
+      "gym-first-round": "Terminez une manche dans la salle de notation",
+      "gym-perfect-run": "Marquez 8 ou plus sans une seule erreur en une manche",
+      "gym-streak-15": "Répondez correctement 15 fois de suite dans une manche",
+      "gym-score-20": "Marquez 20 ou plus en une seule manche",
+      "gym-days-3": "Entraînez-vous dans la salle de notation 3 jours de suite",
+      "gym-days-7": "Entraînez-vous dans la salle de notation 7 jours de suite"
     },
     "stats": {
       "games": "Parties jouées",
       "lessons": "Leçons faites",
       "level": "Niveau",
       "streak": "Série de jours"
-    }
+    },
+    "gym-first-round": "Première manche de la salle",
+    "gym-perfect-run": "Manche parfaite",
+    "gym-streak-15": "15 bonnes réponses de suite",
+    "gym-score-20": "20 en une manche",
+    "gym-days-3": "3 jours d’entraînement de suite",
+    "gym-days-7": "Une semaine de salle"
   },
   "notation": {
     "title": "Salle de notation",
     "mode": {
       "squares": "Sprint des cases",
-      "notation": "Jouez la notation"
+      "notation": "Jouez la notation",
+      "learn": "Apprenez le plateau"
     },
     "sprint": {
       "score": "{{count}} cases !",
@@ -1372,8 +1385,19 @@
       "best": "Record : {{count}}",
       "again": "Encore",
       "start": "Lancer le sprint",
-      "how": "Touchez la case nommée. 30 secondes. Le plateau pivote à chaque manche.",
-      "playingAs": "vous jouez les {{side}}"
+      "how": "Touchez la case nommée aussi vite que possible. Les erreurs flash la réponse — c’est ça qui enseigne.",
+      "playingAs": "vous jouez les {{side}}",
+      "levels": {
+        "1": "Côté blanc",
+        "2": "Côté noir",
+        "3": "Alterné",
+        "4": "Éclair"
+      },
+      "levelHelp": {
+        "white": "Côté blanc uniquement · manches de {{secs}} s",
+        "black": "Côté noir uniquement · manches de {{secs}} s",
+        "flip": "Le plateau change de côté à chaque manche · {{secs}} s"
+      }
     },
     "play": {
       "score": "{{count}} coups !",
@@ -1381,11 +1405,86 @@
       "best": "Record : {{count}}",
       "again": "Encore",
       "start": "Lancer la manche",
-      "how": "Jouez le coup écrit sur le plateau. 60 secondes, positions réelles."
+      "how": "Jouez le coup écrit sur le plateau. 60 secondes, positions réelles. Les erreurs flash la réponse.",
+      "levels": {
+        "1": "Pions",
+        "2": "Pièces",
+        "3": "Tout"
+      },
+      "levelHelp": {
+        "1": "Coups de pions calmes uniquement — l’algèbre la plus douce",
+        "2": "Tous les coups calmes — les pièces rejoignent les pions",
+        "3": "Captures, roques et échecs — la notation des vraies parties"
+      }
     },
     "card": {
       "title": "Salle de notation",
       "blurb": "Vision de l'échiquier et algèbre en manches d'une minute : touchez la case, jouez le coup écrit."
+    },
+    "flashCorrect": "Flasher la bonne réponse",
+    "coords": "Coordonnées",
+    "dayStreak_one": "{{count}} jour de suite",
+    "dayStreak_other": "{{count}} jours de suite",
+    "bestStreak_one": "meilleure série {{count}}",
+    "bestStreak_other": "meilleure série {{count}}",
+    "level": {
+      "label": "Niveau",
+      "mastered": "Maîtrisé",
+      "masterAt": "Maîtrise à {{count}}",
+      "tryNext": "Essayez le niveau {{level}} · {{name}}"
+    },
+    "coach": {
+      "progress": "Étape {{step}} sur {{total}}",
+      "taskExplore": "Touchez des cases librement — regardez leurs noms",
+      "taskFile": "Touchez 3 cases de la colonne {{file}}",
+      "taskRank": "Touchez 3 cases de la rangée {{rank}}",
+      "taskSquares": "Touchez les cases nommées",
+      "continue": "Continuer",
+      "doneNow": "Leçon terminée — la salle est à vous.",
+      "doneBefore": "Vous avez déjà terminé cette leçon — refaites-la quand vous voulez.",
+      "toGym": "Commencer l’entraînement",
+      "step": {
+        "names": {
+          "title": "Chaque case a un nom",
+          "text": "Les 64 cases ne sont pas anonymes. Chacune porte le nom de sa colonne et de sa rangée, comme une place au théâtre.\n\nTouchez librement. Regardez les noms."
+        },
+        "files": {
+          "title": "Les colonnes, de a à h",
+          "text": "Les colonnes sont lettrées de a à h — toujours comptées depuis la gauche des Blancs, quel que soit votre camp.\n\nLa colonne e est allumée. Touchez trois cases dessus."
+        },
+        "ranks": {
+          "title": "Les rangées, de 1 à 8",
+          "text": "Les rangées sont numérotées de 1 à 8. La rangée 1 est celle où démarrent les pièces blanches, la 8 celle des noires.\n\nLa rangée 4 est allumée. Touchez trois cases dessus."
+        },
+        "read": {
+          "title": "Lettre plus chiffre égale la case",
+          "text": "Le nom d’une case est la lettre de sa colonne plus le chiffre de sa rangée. Là où la colonne e croise la rangée 4, il y a e4.\n\nTouchez les cases nommées."
+        },
+        "white": {
+          "title": "Jouer avec les Blancs",
+          "text": "Avec les Blancs vous êtes en bas : la rangée 1 est la plus proche de vous et les colonnes vont de a à h depuis votre gauche.\n\nLes étiquettes sont cachées maintenant — même plateau, mêmes noms, votre mémoire. Touchez les cases nommées."
+        },
+        "black": {
+          "title": "Jouer avec les Noirs : le plateau tourne, pas les noms",
+          "text": "Avec les Noirs vous regardez le plateau de l’autre côté — mais les cases ne changent pas de nom. a1 reste a1 ; elle est juste loin, à votre droite.\n\nRegardez les coordonnées : elles ont tourné avec vous. Touchez les cases nommées."
+        },
+        "blackoff": {
+          "title": "Côté noir, sans étiquettes",
+          "text": "Maintenant sans les étiquettes. Les rangées grandissent vers vous, les colonnes vont à l’envers — mais a1 reste a1.\n\nTouchez les cases nommées."
+        },
+        "corners": {
+          "title": "L’astuce des coins",
+          "text": "Un seul fait vous oriente instantanément sur n’importe quel plateau : a1 est toujours une case foncée — et h8 aussi. Les deux autres coins, a8 et h1, sont toujours clairs.\n\nLes coins foncés sont allumés. Touchez-les."
+        },
+        "notation": {
+          "title": "Comment les coups s’écrivent",
+          "text": "Un coup est la lettre de la pièce plus la case où elle arrive : Cf3 signifie que le cavalier va en f3. (C pour cavalier — le roi est R.)\n\nLes pions n’ont pas de lettre — e4 signifie qu’un pion avance en e4. Les captures insèrent un x : exd5. Les échecs ajoutent +, le mat ajoute #. Le roque s’écrit O-O (petit) ou O-O-O (grand).\n\nC’est toute la langue. Tout aux échecs s’écrit ainsi."
+        },
+        "ready": {
+          "title": "Prêt",
+          "text": "Vous connaissez l’alphabet maintenant. Les exercices le transforment en réflexes : le sprint des cases vous apprend à les trouver instantanément — jouez-le des deux côtés. Jouez la notation vous apprend à lire les coups.\n\nManches courtes, chaque jour. C’est ainsi que le plateau disparaît."
+        }
+      }
     }
   }
 }

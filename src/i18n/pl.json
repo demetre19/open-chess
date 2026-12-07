@@ -1351,20 +1351,33 @@
       "puzzle-level-3": "Osiągnij poziom 3 w dowolnym temacie taktyki",
       "first-mistake-mastered": "Napraw na dobre jeden ze swoich błędów w treningu",
       "mistakes-5-mastered": "Opanuj pięć swoich błędów",
-      "level-5": "Zdobądź dość XP, by osiągnąć poziom 5"
+      "level-5": "Zdobądź dość XP, by osiągnąć poziom 5",
+      "gym-first-round": "Ukończ rundę w siłowni notacji",
+      "gym-perfect-run": "Zdobądź 8 lub więcej bez ani jednej pomyłki w rundzie",
+      "gym-streak-15": "Odpowiedz poprawnie 15 razy z rzędu w jednej rundzie",
+      "gym-score-20": "Zdobądź 20 lub więcej w jednej rundzie",
+      "gym-days-3": "Trenuj w siłowni notacji 3 dni z rzędu",
+      "gym-days-7": "Trenuj w siłowni notacji 7 dni z rzędu"
     },
     "stats": {
       "games": "Rozegrane partie",
       "lessons": "Ukończone lekcje",
       "level": "Poziom",
       "streak": "Seria dni"
-    }
+    },
+    "gym-first-round": "Pierwsza runda na siłowni",
+    "gym-perfect-run": "Idealna runda",
+    "gym-streak-15": "15 poprawnych z rzędu",
+    "gym-score-20": "20 w jednej rundzie",
+    "gym-days-3": "3 dni treningu z rzędu",
+    "gym-days-7": "Tydzień siłowni"
   },
   "notation": {
     "title": "Siłownia notacji",
     "mode": {
       "squares": "Sprint pól",
-      "notation": "Zagraj notację"
+      "notation": "Zagraj notację",
+      "learn": "Poznaj szachownicę"
     },
     "sprint": {
       "score": "{{count}} pól!",
@@ -1372,8 +1385,19 @@
       "best": "Rekord: {{count}}",
       "again": "Jeszcze raz",
       "start": "Start sprintu",
-      "how": "Dotknij nazwane pole. 30 sekund. Szachownica obraca się co rundę.",
-      "playingAs": "grasz {{side}}"
+      "how": "Dotykaj nazwanego pola tak szybko, jak potrafisz. Pomyłki podświetlają odpowiedź — to właśnie uczy.",
+      "playingAs": "grasz {{side}}",
+      "levels": {
+        "1": "Strona białych",
+        "2": "Strona czarnych",
+        "3": "Na zmianę",
+        "4": "Błyskawica"
+      },
+      "levelHelp": {
+        "white": "Tylko strona białych · rundy po {{secs}} s",
+        "black": "Tylko strona czarnych · rundy po {{secs}} s",
+        "flip": "Szachownica odwraca się co rundę · {{secs}} s"
+      }
     },
     "play": {
       "score": "{{count}} ruchów!",
@@ -1381,11 +1405,86 @@
       "best": "Rekord: {{count}}",
       "again": "Jeszcze raz",
       "start": "Start rundy",
-      "how": "Zagraj zapisany ruch na szachownicy. 60 sekund, prawdziwe pozycje."
+      "how": "Zagraj zapisany ruch na szachownicy. 60 sekund, prawdziwe pozycje. Pomyłki podświetlają odpowiedź.",
+      "levels": {
+        "1": "Piony",
+        "2": "Figury",
+        "3": "Wszystko"
+      },
+      "levelHelp": {
+        "1": "Tylko spokojne ruchy pionów — najłagodniejszy zapis",
+        "2": "Wszystkie spokojne ruchy — figury dołączają do pionów",
+        "3": "Bicia, roszady i szachy — zapis z prawdziwych partii"
+      }
     },
     "card": {
       "title": "Siłownia notacji",
       "blurb": "Wizja szachownicy i algebra w minutowych rundach: dotknij pole, zagraj zapisany ruch."
+    },
+    "flashCorrect": "Podświetl poprawną odpowiedź",
+    "coords": "Współrzędne",
+    "dayStreak_one": "{{count}} dzień z rzędu",
+    "dayStreak_other": "{{count}} dni z rzędu",
+    "bestStreak_one": "najlepsza seria {{count}}",
+    "bestStreak_other": "najlepsza seria {{count}}",
+    "level": {
+      "label": "Poziom",
+      "mastered": "Opanowany",
+      "masterAt": "Opanuj z wynikiem {{count}}",
+      "tryNext": "Spróbuj poziomu {{level}} · {{name}}"
+    },
+    "coach": {
+      "progress": "Krok {{step}} z {{total}}",
+      "taskExplore": "Dotykaj dowolne pola — patrz na ich nazwy",
+      "taskFile": "Dotknij 3 pola kolumny {{file}}",
+      "taskRank": "Dotknij 3 pola rzędu {{rank}}",
+      "taskSquares": "Dotknij nazwane pola",
+      "continue": "Dalej",
+      "doneNow": "Lekcja ukończona — siłownia jest twoja.",
+      "doneBefore": "Ta lekcja jest już ukończona — powtórz ją kiedy chcesz.",
+      "toGym": "Zacznij trening",
+      "step": {
+        "names": {
+          "title": "Każde pole ma nazwę",
+          "text": "64 pola nie są anonimowe. Każde nosi nazwę swojej kolumny i swojego rzędu, jak miejsce w teatrze.\n\nDotykaj swobodnie. Patrz na nazwy."
+        },
+        "files": {
+          "title": "Kolumny, od a do h",
+          "text": "Kolumny są oznaczone literami od a do h — zawsze licząc od lewej strony białych, bez względu na to, którym kolorem grasz.\n\nKolumna e jest podświetlona. Dotknij trzy pola na niej."
+        },
+        "ranks": {
+          "title": "Rzędy, od 1 do 8",
+          "text": "Rzędy są numerowane od 1 do 8. Rząd 1 to miejsce startu białych figur, rząd 8 — czarnych.\n\nRząd 4 jest podświetlony. Dotknij trzy pola na nim."
+        },
+        "read": {
+          "title": "Litera plus cyfra to pole",
+          "text": "Nazwa pola to litera jego kolumny i cyfra jego rzędu. Tam, gdzie kolumna e krzyżuje się z rzędem 4, jest e4.\n\nDotknij nazwane pola."
+        },
+        "white": {
+          "title": "Gra białymi",
+          "text": "Białymi siedzisz na dole: rząd 1 jest najbliżej ciebie, a kolumny biegną od a do h zaczynając od twojej lewej.\n\nTeraz etykiety znikają — ta sama szachownica, te same nazwy, twoja pamięć. Dotknij nazwane pola."
+        },
+        "black": {
+          "title": "Gra czarnymi: szachownica się obraca, nazwy nie",
+          "text": "Czarnymi patrzysz na szachownicę z drugiej strony — ale pola nie zmieniają nazw. a1 to nadal a1; jest po prostu daleko, po twojej prawej.\n\nSpójrz na współrzędne: obróciły się razem z tobą. Dotknij nazwane pola."
+        },
+        "blackoff": {
+          "title": "Strona czarnych, bez etykiet",
+          "text": "Teraz bez etykiet. Rzędy rosną w twoją stronę, kolumny biegną odwrotnie — ale a1 to nadal a1.\n\nDotknij nazwane pola."
+        },
+        "corners": {
+          "title": "Sztuczka z rogami",
+          "text": "Jeden fakt orientuje cię natychmiast na każdej szachownicy: a1 to zawsze pole ciemne — i h8 także. Pozostałe dwa rogi, a8 i h1, są zawsze jasne.\n\nCiemne rogi są podświetlone. Dotknij ich."
+        },
+        "notation": {
+          "title": "Jak zapisuje się ruchy",
+          "text": "Ruch to litera figury plus pole, na które wchodzi: Sf3 znaczy, że skoczek idzie na f3. (S jak skoczek — król to K.)\n\nPiony nie mają litery — e4 znaczy, że pion wchodzi na e4. Bicia wstawiają x: exd5. Szachy dodają +, mat dodaje #. Roszadę zapisuje się O-O (krótka) lub O-O-O (długa).\n\nTo cały język. Wszystko w szachach zapisuje się właśnie tak."
+        },
+        "ready": {
+          "title": "Gotowe",
+          "text": "Znasz już alfabet. Treningi zamienią go w odruchy: sprint pól uczy natychmiastowego odnajdywania pól — graj z obu stron. Zagraj notację uczy czytania ruchów.\n\nKrótkie rundy, każdego dnia. Tak szachownica znika."
+        }
+      }
     }
   }
 }

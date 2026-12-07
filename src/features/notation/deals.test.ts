@@ -29,6 +29,17 @@ describe('deal', () => {
     const emptyOnly: Book = { '8/8/8/8/8/8/8/8 w - -': {} }
     expect(deal(emptyOnly)).toBeNull()
   })
+  it('tier 1 deals only quiet pawn moves, tier 2 only quiet moves', () => {
+    for (let i = 0; i < 30; i++) {
+      const d1 = deal(BOOK, 1)
+      expect(d1, 'the test book has pawn deals').not.toBeNull()
+      expect(d1!.san).toMatch(/^[a-h][1-8]$/)
+      const d2 = deal(BOOK, 2)
+      expect(d2).not.toBeNull()
+      expect(d2!.san).not.toMatch(/x|O|\+|#/)
+    }
+  })
+
 })
 
 describe('pickWeighted', () => {

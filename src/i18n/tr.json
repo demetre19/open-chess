@@ -1351,20 +1351,33 @@
       "puzzle-level-3": "Herhangi bir taktik temasında seviye 3’e ulaş",
       "first-mistake-mastered": "Hata antrenmanında bir hatanı kalıcı olarak düzelt",
       "mistakes-5-mastered": "Beş hatanı ustalaş",
-      "level-5": "Seviye 5’e ulaşacak kadar XP kazan"
+      "level-5": "Seviye 5’e ulaşacak kadar XP kazan",
+      "gym-first-round": "Notasyon salonunda bir tur bitir",
+      "gym-perfect-run": "Bir turda tek hata yapmadan 8 veya daha fazla al",
+      "gym-streak-15": "Bir tur içinde üst üste 15 kez doğru cevapla",
+      "gym-score-20": "Tek bir turda 20 veya daha fazla puan al",
+      "gym-days-3": "Notasyon salonunda üst üste 3 gün antrenman yap",
+      "gym-days-7": "Notasyon salonunda üst üste 7 gün antrenman yap"
     },
     "stats": {
       "games": "Oynanan oyunlar",
       "lessons": "Biten dersler",
       "level": "Seviye",
       "streak": "Günlük seri"
-    }
+    },
+    "gym-first-round": "İlk salon turu",
+    "gym-perfect-run": "Kusursuz tur",
+    "gym-streak-15": "Üst üste 15 doğru",
+    "gym-score-20": "Bir turda 20",
+    "gym-days-3": "Üst üste 3 gün antrenman",
+    "gym-days-7": "Bir hafta salon"
   },
   "notation": {
     "title": "Notasyon salonu",
     "mode": {
       "squares": "Kare sprinti",
-      "notation": "Notasyonu oyna"
+      "notation": "Notasyonu oyna",
+      "learn": "Tahtayı öğren"
     },
     "sprint": {
       "score": "{{count}} kare!",
@@ -1372,8 +1385,19 @@
       "best": "Rekor: {{count}}",
       "again": "Yeniden",
       "start": "Sprinti başlat",
-      "how": "Adı verilen kareye dokun. 30 saniye. Tahta her turda döner.",
-      "playingAs": "{{side}} ile oynuyorsun"
+      "how": "Adı verilen kareye olabildiğince hızlı dokun. Hatalar cevabı yakar — öğreten şey budur.",
+      "playingAs": "{{side}} ile oynuyorsun",
+      "levels": {
+        "1": "Beyaz taraf",
+        "2": "Siyah taraf",
+        "3": "Dönüşümlü",
+        "4": "Yıldırım"
+      },
+      "levelHelp": {
+        "white": "Sadece beyaz taraf · {{secs}} sn turlar",
+        "black": "Sadece siyah taraf · {{secs}} sn turlar",
+        "flip": "Tahta her turda döner · {{secs}} sn"
+      }
     },
     "play": {
       "score": "{{count}} hamle!",
@@ -1381,11 +1405,86 @@
       "best": "Rekor: {{count}}",
       "again": "Yeniden",
       "start": "Turu başlat",
-      "how": "Yazılı hamleyi tahtada oyna. 60 saniye, gerçek konumlar."
+      "how": "Yazılı hamleyi tahtada oyna. 60 saniye, gerçek konumlar. Hatalar cevabı yakar.",
+      "levels": {
+        "1": "Piyonlar",
+        "2": "Taşlar",
+        "3": "Hepsi"
+      },
+      "levelHelp": {
+        "1": "Sadece sakin piyon hamleleri — en yumuşak notasyon",
+        "2": "Tüm sakin hamleler — taşlar piyonlara katılır",
+        "3": "Alışlar, roklar ve şahlar — gerçek oyun notasyonu"
+      }
     },
     "card": {
       "title": "Notasyon salonu",
       "blurb": "Bir dakikalık turlarda tahta görüşü ve cebir: kareye dokun, yazılı hamleyi oyna."
+    },
+    "flashCorrect": "Doğru cevabı yak",
+    "coords": "Koordinatlar",
+    "dayStreak_one": "üst üste {{count}} gün",
+    "dayStreak_other": "üst üste {{count}} gün",
+    "bestStreak_one": "en iyi seri {{count}}",
+    "bestStreak_other": "en iyi seri {{count}}",
+    "level": {
+      "label": "Seviye",
+      "mastered": "Ustalaşıldı",
+      "masterAt": "{{count}} ile ustalaş",
+      "tryNext": "Seviye {{level}} · {{name}} dene"
+    },
+    "coach": {
+      "progress": "Adım {{step}} / {{total}}",
+      "taskExplore": "İstediğin karelere dokun — adlarını izle",
+      "taskFile": "{{file}} sütunundaki 3 kareye dokun",
+      "taskRank": "{{rank}}. sıradaki 3 kareye dokun",
+      "taskSquares": "Adı verilen karelere dokun",
+      "continue": "Devam",
+      "doneNow": "Ders tamamlandı — salon senin.",
+      "doneBefore": "Bu dersi zaten bitirdin — istediğin zaman tekrarla.",
+      "toGym": "Antrenmana başla",
+      "step": {
+        "names": {
+          "title": "Her karenin bir adı var",
+          "text": "64 kare isimsiz değil. Her biri tiyatro koltuğu gibi sütunu ve sırasıyla adlandırılır.\n\nSerbestçe dokun. Adları izle."
+        },
+        "files": {
+          "title": "Sütunlar a’dan h’ye",
+          "text": "Sütunlar a’dan h’ye harflerle gösterilir — hangi tarafla oynarsan oyna, her zaman beyazların solundan sayılır.\n\ne sütunu aydınlatıldı. Üzerindeki üç kareye dokun."
+        },
+        "ranks": {
+          "title": "Sıralar 1’den 8’e",
+          "text": "Sıralar 1’den 8’e numaralandırılır. 1. sıra beyaz taşların dizildiği yer, 8. sıra siyah taşların dizildiği yerdir.\n\n4. sıra aydınlatıldı. Üzerindeki üç kareye dokun."
+        },
+        "read": {
+          "title": "Harf artı rakam kareyi verir",
+          "text": "Bir karenin adı, sütun harfi ile sıra rakamının birleşimidir. e sütununun 4. sırayla kesiştiği yer e4’tür.\n\nAdı verilen karelere dokun."
+        },
+        "white": {
+          "title": "Beyazlarla oynarken",
+          "text": "Beyazlarla altta oturursun: 1. sıra sana en yakın olanı ve sütunlar solundan a’dan h’ye dizilir.\n\nŞimdi etiketler gizli — aynı tahta, aynı adlar, senin hafızan. Adı verilen karelere dokun."
+        },
+        "black": {
+          "title": "Siyahlarla oynarken: tahta döner, adlar dönmez",
+          "text": "Siyahlarla tahtaya öbür taraftan bakarsın — ama kareler ad değiştirmez. a1 yine a1’dir; sadece uzakta, sağındadır artık.\n\nKoordinatlara bak: seninle birlikte döndüler. Adı verilen karelere dokun."
+        },
+        "blackoff": {
+          "title": "Siyah taraf, etiketsiz",
+          "text": "Şimdi etiketler olmadan. Sıralar sana doğru büyür, sütunlar ters gider — ama a1 yine a1’dir.\n\nAdı verilen karelere dokun."
+        },
+        "corners": {
+          "title": "Köşe hilesi",
+          "text": "Tek bir gerçek her tahtada seni anında yönlendirir: a1 her zaman koyu karedir — h8 de öyle. Diğer iki köşe, a8 ve h1, her zaman açıktır.\n\nKoyu köşeler aydınlatıldı. Onlara dokun."
+        },
+        "notation": {
+          "title": "Hamleler nasıl yazılır",
+          "text": "Bir hamle, taşın harfi artı vardığı karedir: Nf3, atın f3’e gittiği anlamına gelir. (N at içindir — K kraldır.)\n\nPiyonların harfi yoktur — e4, bir piyonun e4’e ilerlediği demektir. Alışlar x ekler: exd5. Şahlar +, mat # ekler. Rok O-O (kısa) veya O-O-O (uzun) yazılır.\n\nBütün dil bu kadar. Satrançtaki her şey bununla yazılır."
+        },
+        "ready": {
+          "title": "Hazır",
+          "text": "Artık alfabeyi biliyorsun. Alıştırmalar onu reflekslere çevirir: Kare sprinti kareleri anında bulmayı öğretir — iki tarafla da oyna. Notasyonu oyna hamle okumayı öğretir.\n\nKısa turlar, her gün. Tahta böyle kaybolur."
+        }
+      }
     }
   }
 }

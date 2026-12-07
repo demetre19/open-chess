@@ -610,26 +610,35 @@ cg-board square.right {
   opacity: 1;
 }
 .cg-wrap coords.ranks coord:nth-child(odd),
-.cg-wrap coords.files coord:nth-child(even) {
+.cg-wrap coords.files coord:nth-child(odd) {
   color: var(--sq-light);
 }
 .cg-wrap coords.ranks coord:nth-child(even),
-.cg-wrap coords.files coord:nth-child(odd) {
+.cg-wrap coords.files coord:nth-child(even) {
   color: var(--sq-dark);
 }
 .cg-wrap.orientation-black coords.ranks coord:nth-child(odd),
-.cg-wrap.orientation-black coords.files coord:nth-child(even) {
+.cg-wrap.orientation-black coords.files coord:nth-child(odd) {
   color: var(--sq-dark);
 }
 .cg-wrap.orientation-black coords.ranks coord:nth-child(even),
-.cg-wrap.orientation-black coords.files coord:nth-child(odd) {
+.cg-wrap.orientation-black coords.files coord:nth-child(even) {
   color: var(--sq-light);
 }
+/* legibility: the labels are training data, not decoration — they must be readable at a glance */
+.cg-wrap coords coord {
+  font-size: 14px;
+  font-weight: 800;
+  text-shadow: 0 0 3px rgb(0 0 0 / 0.25);
+}
+/* the gym's eye toggle: coordinates always render (chessground only builds them at init)
+   and visibility is a class — this is the only reliable on/off switch */
+.cg-wrap.cg-no-coords coords {
+  display: none;
+}
+
 .cg-wrap coords.ranks {
   height: 100%;
-}
-.cg-wrap coords.ranks coord {
-  text-shadow: none;
 }
 
 /* Board screens. --bs is the board's edge; the side column matches the board
@@ -1085,4 +1094,43 @@ cg-board square.right {
   .xp-pop * {
     transform: none !important;
   }
+}
+
+/* ——— notation gym arcade ——— */
+/* answer flashes sit exactly on their square (12.5% percent positioning) and breathe out */
+@keyframes sq-flash-anim {
+  0% { opacity: 0; transform: scale(0.7); }
+  25% { opacity: 0.85; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.04); }
+}
+.sq-flash {
+  animation: sq-flash-anim 600ms var(--ease-out) both;
+  border-radius: 6%;
+  z-index: 3;
+}
+.sq-flash-right { background: rgb(74 160 44 / 0.55); box-shadow: inset 0 0 0 3px rgb(159 212 106 / 0.9); }
+.sq-flash-wrong { background: rgb(210 60 50 / 0.55); box-shadow: inset 0 0 0 3px rgb(255 110 100 / 0.9); }
+/* the correction flash — where the answer was — pulses twice so it is seen, not just shown */
+.sq-flash-correct {
+  background: rgb(242 180 60 / 0.45);
+  box-shadow: inset 0 0 0 3px rgb(242 180 60 / 0.95);
+  animation-duration: 900ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sq-flash { animation-duration: 300ms; }
+}
+
+/* coach highlights: persistent file/rank/square teaching overlays */
+.sq-hl {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+  background: rgb(242 180 60 / 0.30);
+  box-shadow: inset 0 0 0 2px rgb(242 180 60 / 0.55);
+  pointer-events: none;
+  z-index: 2;
+}
+.sq-hl-accent {
+  background: rgb(74 160 44 / 0.35);
+  box-shadow: inset 0 0 0 2px rgb(159 212 106 / 0.7);
 }

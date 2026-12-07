@@ -1351,20 +1351,33 @@
       "puzzle-level-3": "Reach mastery level 3 in any puzzle theme",
       "first-mistake-mastered": "Fix one of your game mistakes for good in mistake training",
       "mistakes-5-mastered": "Master five of your mistakes",
-      "level-5": "Earn enough XP to reach level 5"
+      "level-5": "Earn enough XP to reach level 5",
+      "gym-first-round": "Finish a round in the notation gym",
+      "gym-perfect-run": "Score 8 or more without a single miss in one round",
+      "gym-streak-15": "Answer correctly 15 times in a row inside one round",
+      "gym-score-20": "Score 20 or more in a single gym round",
+      "gym-days-3": "Train in the notation gym 3 days in a row",
+      "gym-days-7": "Train in the notation gym 7 days in a row"
     },
     "stats": {
       "games": "Games played",
       "lessons": "Lessons done",
       "level": "Level",
       "streak": "Day streak"
-    }
+    },
+    "gym-first-round": "First gym round",
+    "gym-perfect-run": "Perfect gym round",
+    "gym-streak-15": "15 correct in a row",
+    "gym-score-20": "20 in one round",
+    "gym-days-3": "Trained 3 days in a row",
+    "gym-days-7": "A week of gym"
   },
   "notation": {
     "title": "Notation gym",
     "mode": {
       "squares": "Square sprint",
-      "notation": "Play the notation"
+      "notation": "Play the notation",
+      "learn": "Learn the board"
     },
     "sprint": {
       "score": "{{count}} squares!",
@@ -1372,8 +1385,19 @@
       "best": "Best: {{count}}",
       "again": "Go again",
       "start": "Start sprint",
-      "how": "Tap the named square. 30 seconds. The board flips every round.",
-      "playingAs": "playing as {{side}}"
+      "how": "Tap the named square as fast as you can. Misses flash the answer — that is the learning.",
+      "playingAs": "playing as {{side}}",
+      "levels": {
+        "1": "White side",
+        "2": "Black side",
+        "3": "Flip",
+        "4": "Blitz"
+      },
+      "levelHelp": {
+        "white": "White side only · {{secs}}s rounds",
+        "black": "Black side only · {{secs}}s rounds",
+        "flip": "The board flips every round · {{secs}}s rounds"
+      }
     },
     "play": {
       "score": "{{count}} moves!",
@@ -1381,11 +1405,86 @@
       "best": "Best: {{count}}",
       "again": "Go again",
       "start": "Start round",
-      "how": "Play the written move on the board. 60 seconds, real positions."
+      "how": "Play the written move on the board. 60 seconds, real positions. Misses flash the answer.",
+      "levels": {
+        "1": "Pawns",
+        "2": "Pieces",
+        "3": "Everything"
+      },
+      "levelHelp": {
+        "1": "Quiet pawn moves only — the gentlest algebra",
+        "2": "All quiet moves — the pieces join the pawns",
+        "3": "Captures, castles and checks — real-game notation"
+      }
     },
     "card": {
       "title": "Notation gym",
       "blurb": "Board vision and algebra, in one-minute rounds: tap the square, play the written move."
+    },
+    "flashCorrect": "Flash the correct answer",
+    "coords": "Coordinates",
+    "dayStreak_one": "{{count}} day in a row",
+    "dayStreak_other": "{{count}} days in a row",
+    "bestStreak_one": "best streak {{count}}",
+    "bestStreak_other": "best streak {{count}}",
+    "level": {
+      "label": "Level",
+      "mastered": "Mastered",
+      "masterAt": "Master at {{count}}",
+      "tryNext": "Try level {{level}} · {{name}}"
+    },
+    "coach": {
+      "progress": "Step {{step}} of {{total}}",
+      "taskExplore": "Tap any squares — watch their names",
+      "taskFile": "Tap 3 squares on the {{file}}-file",
+      "taskRank": "Tap 3 squares on rank {{rank}}",
+      "taskSquares": "Tap the named squares",
+      "continue": "Continue",
+      "doneNow": "Lesson complete — the gym is yours.",
+      "doneBefore": "You have finished this lesson — repeat it anytime.",
+      "toGym": "Start training",
+      "step": {
+        "names": {
+          "title": "Every square has a name",
+          "text": "The 64 squares are not anonymous. Each one is named by its column and its row, like a seat in a theater.\n\nTap around. Watch the names."
+        },
+        "files": {
+          "title": "Columns are files",
+          "text": "Columns are called files, lettered a to h — always counted from White’s left, no matter which side you play.\n\nThe e-file is lit up. Tap three squares on it."
+        },
+        "ranks": {
+          "title": "Rows are ranks",
+          "text": "Rows are called ranks, numbered 1 to 8. Rank 1 is where White’s pieces start, rank 8 where Black’s start.\n\nRank 4 is lit up. Tap three squares on it."
+        },
+        "read": {
+          "title": "Letter plus number is the square",
+          "text": "A square’s name is its file letter plus its rank number. Where the e-file crosses rank 4, there is e4.\n\nTap the named squares."
+        },
+        "white": {
+          "title": "Playing as White",
+          "text": "As White you sit at the bottom: rank 1 is nearest to you and the files run a to h from your left.\n\nThe labels are hidden now — same board, same names, your memory. Tap the named squares."
+        },
+        "black": {
+          "title": "Playing as Black: the board turns, the names don’t",
+          "text": "As Black you look at the board from the other side — but the squares do not rename themselves. a1 is still a1; it is just far away on your right now.\n\nLook at the coordinates: they turned with you. Tap the named squares."
+        },
+        "blackoff": {
+          "title": "Black side, no labels",
+          "text": "Now without the labels. Ranks grow toward you, files run the other way — but a1 is still a1.\n\nTap the named squares."
+        },
+        "corners": {
+          "title": "The corner trick",
+          "text": "One fact orients you instantly on any board: a1 is always a dark square — and so is h8. The other two corners, a8 and h1, are always light.\n\nThe dark corners are lit. Tap them."
+        },
+        "notation": {
+          "title": "How moves are written",
+          "text": "A move is a piece letter plus the square it lands on: Nf3 means the knight goes to f3. (N is for knight — K is the king.)\n\nPawns get no letter — e4 means a pawn steps to e4. Captures insert an x: exd5. Checks add +, mate adds #. Castling is written O-O (short) or O-O-O (long).\n\nThat is the whole language. Everything in chess is written in it."
+        },
+        "ready": {
+          "title": "Ready",
+          "text": "You know the alphabet now. The drills turn it into reflexes: Square sprint trains you to find squares instantly — play it from both sides. Play the notation trains you to read moves.\n\nShort rounds, every day. That is how the board disappears."
+        }
+      }
     }
   }
 }

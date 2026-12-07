@@ -1351,20 +1351,33 @@
       "puzzle-level-3": "Raggiungi il livello 3 in un tema di tattica",
       "first-mistake-mastered": "Correggi per sempre uno dei tuoi errori in allenamento",
       "mistakes-5-mastered": "Domina cinque dei tuoi errori",
-      "level-5": "Guadagna abbastanza XP per arrivare al livello 5"
+      "level-5": "Guadagna abbastanza XP per arrivare al livello 5",
+      "gym-first-round": "Finisci un round nella palestra di notazione",
+      "gym-perfect-run": "Segna 8 o più senza un solo errore in un round",
+      "gym-streak-15": "Rispondi correttamente 15 volte di fila in un round",
+      "gym-score-20": "Segna 20 o più in un singolo round",
+      "gym-days-3": "Allenati nella palestra di notazione 3 giorni di fila",
+      "gym-days-7": "Allenati nella palestra di notazione 7 giorni di fila"
     },
     "stats": {
       "games": "Partite giocate",
       "lessons": "Lezioni fatte",
       "level": "Livello",
       "streak": "Serie di giorni"
-    }
+    },
+    "gym-first-round": "Primo round in palestra",
+    "gym-perfect-run": "Round perfetto",
+    "gym-streak-15": "15 risposte corrette di fila",
+    "gym-score-20": "20 in un round",
+    "gym-days-3": "3 giorni di fila ad allenarsi",
+    "gym-days-7": "Una settimana di palestra"
   },
   "notation": {
     "title": "Palestra di notazione",
     "mode": {
       "squares": "Sprint delle case",
-      "notation": "Gioca la notazione"
+      "notation": "Gioca la notazione",
+      "learn": "Impara la scacchiera"
     },
     "sprint": {
       "score": "{{count}} case!",
@@ -1372,8 +1385,19 @@
       "best": "Record: {{count}}",
       "again": "Ancora",
       "start": "Inizia lo sprint",
-      "how": "Tocca la casa indicata. 30 secondi. La scacchiera ruota a ogni round.",
-      "playingAs": "giochi con il {{side}}"
+      "how": "Tocca la casa nominata il più velocemente possibile. Gli errori evidenziano la risposta — è questo che insegna.",
+      "playingAs": "giochi con il {{side}}",
+      "levels": {
+        "1": "Lato bianco",
+        "2": "Lato nero",
+        "3": "Alternato",
+        "4": "Lampo"
+      },
+      "levelHelp": {
+        "white": "Solo il lato bianco · round da {{secs}} s",
+        "black": "Solo il lato nero · round da {{secs}} s",
+        "flip": "La scacchiera cambia lato a ogni round · {{secs}} s"
+      }
     },
     "play": {
       "score": "{{count}} mosse!",
@@ -1381,11 +1405,86 @@
       "best": "Record: {{count}}",
       "again": "Ancora",
       "start": "Inizia il round",
-      "how": "Gioca sulla scacchiera la mossa scritta. 60 secondi, posizioni reali."
+      "how": "Gioca la mossa scritta sulla scacchiera. 60 secondi, posizioni reali. Gli errori evidenziano la risposta.",
+      "levels": {
+        "1": "Pedoni",
+        "2": "Pezzi",
+        "3": "Tutto"
+      },
+      "levelHelp": {
+        "1": "Solo mosse tranquille dei pedoni — l’algebra più gentile",
+        "2": "Tutte le mosse tranquille — i pezzi si uniscono ai pedoni",
+        "3": "Catture, arrocchi e scacchi — la notazione delle partite vere"
+      }
     },
     "card": {
       "title": "Palestra di notazione",
       "blurb": "Visione della scacchiera e algebra in round da un minuto: tocca la casa, gioca la mossa scritta."
+    },
+    "flashCorrect": "Evidenzia la risposta corretta",
+    "coords": "Coordinate",
+    "dayStreak_one": "{{count}} giorno di fila",
+    "dayStreak_other": "{{count}} giorni di fila",
+    "bestStreak_one": "serie migliore {{count}}",
+    "bestStreak_other": "serie migliore {{count}}",
+    "level": {
+      "label": "Livello",
+      "mastered": "Padroneggiato",
+      "masterAt": "Padroneggia con {{count}}",
+      "tryNext": "Prova il livello {{level}} · {{name}}"
+    },
+    "coach": {
+      "progress": "Passo {{step}} di {{total}}",
+      "taskExplore": "Tocca le case liberamente — guarda i loro nomi",
+      "taskFile": "Tocca 3 case della colonna {{file}}",
+      "taskRank": "Tocca 3 case della traversa {{rank}}",
+      "taskSquares": "Tocca le case nominate",
+      "continue": "Continua",
+      "doneNow": "Lezione completata — la palestra è tua.",
+      "doneBefore": "Hai già completato questa lezione — rifalla quando vuoi.",
+      "toGym": "Inizia ad allenarti",
+      "step": {
+        "names": {
+          "title": "Ogni casa ha un nome",
+          "text": "Le 64 case non sono anonime. Ognuna prende il nome dalla sua colonna e dalla sua traversa, come un posto a teatro.\n\nTocca liberamente. Guarda i nomi."
+        },
+        "files": {
+          "title": "Le colonne, dalla a alla h",
+          "text": "Le colonne sono letterate dalla a alla h — sempre contando dalla sinistra del Bianco, qualunque sia il tuo schieramento.\n\nLa colonna e è illuminata. Tocca tre case su di essa."
+        },
+        "ranks": {
+          "title": "Le traverse, da 1 a 8",
+          "text": "Le traverse sono numerate da 1 a 8. La traversa 1 è dove iniziano i pezzi bianchi, l’8 dove iniziano quelli neri.\n\nLa traversa 4 è illuminata. Tocca tre case su di essa."
+        },
+        "read": {
+          "title": "Lettera più numero è la casa",
+          "text": "Il nome di una casa è la lettera della sua colonna più il numero della sua traversa. Dove la colonna e incrocia la traversa 4, c’è e4.\n\nTocca le case nominate."
+        },
+        "white": {
+          "title": "Giocando con il Bianco",
+          "text": "Con il Bianco siedi in basso: la traversa 1 è la più vicina a te e le colonne vanno dalla a alla h partendo dalla tua sinistra.\n\nLe etichette ora sono nascoste — stessa scacchiera, stessi nomi, la tua memoria. Tocca le case nominate."
+        },
+        "black": {
+          "title": "Giocando con il Nero: la scacchiera gira, i nomi no",
+          "text": "Con il Nero guardi la scacchiera dall’altro lato — ma le case non cambiano nome. a1 resta a1; è solo lontana, alla tua destra.\n\nGuarda le coordinate: hanno girato con te. Tocca le case nominate."
+        },
+        "blackoff": {
+          "title": "Lato nero, senza etichette",
+          "text": "Ora senza le etichette. Le traverse crescono verso di te, le colonne vanno al contrario — ma a1 resta a1.\n\nTocca le case nominate."
+        },
+        "corners": {
+          "title": "Il trucco degli angoli",
+          "text": "Un solo fatto ti orienta all’istante su qualsiasi scacchiera: a1 è sempre una casa scura — e anche h8. Gli altri due angoli, a8 e h1, sono sempre chiari.\n\nGli angoli scuri sono illuminati. Toccali."
+        },
+        "notation": {
+          "title": "Come si scrivono le mosse",
+          "text": "Una mossa è la lettera del pezzo più la casa dove arriva: Cf3 significa che il cavallo va in f3. (C per cavallo — il re è R.)\n\nI pedoni non hanno lettera — e4 significa che un pedone avanza in e4. Le catture inseriscono una x: exd5. Gli scacchi aggiungono +, il matto aggiunge #. L’arrocco si scrive O-O (corto) o O-O-O (lungo).\n\nQuesto è tutto il linguaggio. Tutto negli scacchi si scrive così."
+        },
+        "ready": {
+          "title": "Pronto",
+          "text": "Ora conosci l’alfabeto. Gli esercizi lo trasformano in riflessi: lo sprint delle case ti insegna a trovarle all’istante — giocalo da entrambi i lati. Gioca la notazione ti insegna a leggere le mosse.\n\nRound brevi, ogni giorno. È così che la scacchiera scompare."
+        }
+      }
     }
   }
 }

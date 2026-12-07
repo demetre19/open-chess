@@ -1351,20 +1351,33 @@
       "puzzle-level-3": "Alcanza el nivel 3 en cualquier tema de táctica",
       "first-mistake-mastered": "Corrige para siempre uno de tus errores en el entrenamiento de errores",
       "mistakes-5-mastered": "Domina cinco de tus errores",
-      "level-5": "Gana suficiente XP para llegar al nivel 5"
+      "level-5": "Gana suficiente XP para llegar al nivel 5",
+      "gym-first-round": "Termina una ronda en el gimnasio de notación",
+      "gym-perfect-run": "Consigue 8 o más sin un solo fallo en una ronda",
+      "gym-streak-15": "Acierta 15 veces seguidas dentro de una ronda",
+      "gym-score-20": "Consigue 20 o más en una sola ronda del gimnasio",
+      "gym-days-3": "Entrena en el gimnasio de notación 3 días seguidos",
+      "gym-days-7": "Entrena en el gimnasio de notación 7 días seguidos"
     },
     "stats": {
       "games": "Partidas jugadas",
       "lessons": "Lecciones hechas",
       "level": "Nivel",
       "streak": "Racha de días"
-    }
+    },
+    "gym-first-round": "Primera ronda del gimnasio",
+    "gym-perfect-run": "Ronda perfecta del gimnasio",
+    "gym-streak-15": "15 aciertos seguidos",
+    "gym-score-20": "20 en una ronda",
+    "gym-days-3": "3 días seguidos entrenando",
+    "gym-days-7": "Una semana de gimnasio"
   },
   "notation": {
     "title": "Gimnasio de notación",
     "mode": {
       "squares": "Sprint de casillas",
-      "notation": "Juega la notación"
+      "notation": "Juega la notación",
+      "learn": "Aprende el tablero"
     },
     "sprint": {
       "score": "¡{{count}} casillas!",
@@ -1372,8 +1385,19 @@
       "best": "Marca: {{count}}",
       "again": "Otra vez",
       "start": "Empezar sprint",
-      "how": "Toca la casilla nombrada. 30 segundos. El tablero gira cada ronda.",
-      "playingAs": "juegas con {{side}}"
+      "how": "Toca la casilla nombrada lo más rápido que puedas. Los fallos iluminan la respuesta — eso es lo que enseña.",
+      "playingAs": "juegas con {{side}}",
+      "levels": {
+        "1": "Lado blanco",
+        "2": "Lado negro",
+        "3": "Alternado",
+        "4": "Relámpago"
+      },
+      "levelHelp": {
+        "white": "Solo el lado blanco · rondas de {{secs}} s",
+        "black": "Solo el lado negro · rondas de {{secs}} s",
+        "flip": "El tablero cambia de lado cada ronda · {{secs}} s"
+      }
     },
     "play": {
       "score": "¡{{count}} jugadas!",
@@ -1381,11 +1405,86 @@
       "best": "Marca: {{count}}",
       "again": "Otra vez",
       "start": "Empezar ronda",
-      "how": "Juega la jugada escrita en el tablero. 60 segundos, posiciones reales."
+      "how": "Juega el movimiento escrito en el tablero. 60 segundos, posiciones reales. Los fallos iluminan la respuesta.",
+      "levels": {
+        "1": "Peones",
+        "2": "Piezas",
+        "3": "Todo"
+      },
+      "levelHelp": {
+        "1": "Solo movimientos tranquilos de peones — el álgebra más suave",
+        "2": "Todos los movimientos tranquilos — las piezas se unen a los peones",
+        "3": "Capturas, enroques y jaques — la notación de las partidas reales"
+      }
     },
     "card": {
       "title": "Gimnasio de notación",
       "blurb": "Visión del tablero y álgebra en rondas de un minuto: toca la casilla, juega la jugada escrita."
+    },
+    "flashCorrect": "Ilumina la respuesta correcta",
+    "coords": "Coordenadas",
+    "dayStreak_one": "{{count}} día seguido",
+    "dayStreak_other": "{{count}} días seguidos",
+    "bestStreak_one": "mejor racha {{count}}",
+    "bestStreak_other": "mejor racha {{count}}",
+    "level": {
+      "label": "Nivel",
+      "mastered": "Dominado",
+      "masterAt": "Domina con {{count}}",
+      "tryNext": "Prueba el nivel {{level}} · {{name}}"
+    },
+    "coach": {
+      "progress": "Paso {{step}} de {{total}}",
+      "taskExplore": "Toca casillas libremente — mira sus nombres",
+      "taskFile": "Toca 3 casillas de la columna {{file}}",
+      "taskRank": "Toca 3 casillas de la fila {{rank}}",
+      "taskSquares": "Toca las casillas nombradas",
+      "continue": "Continuar",
+      "doneNow": "Lección completa — el gimnasio es tuyo.",
+      "doneBefore": "Ya terminaste esta lección — repítela cuando quieras.",
+      "toGym": "Empezar a entrenar",
+      "step": {
+        "names": {
+          "title": "Cada casilla tiene un nombre",
+          "text": "Las 64 casillas no son anónimas. Cada una se nombra por su columna y su fila, como un asiento en el teatro.\n\nToca libremente. Mira los nombres."
+        },
+        "files": {
+          "title": "Las columnas, de la a a la h",
+          "text": "Las columnas se marcan con letras de la a a la h — siempre contando desde la izquierda de las blancas, juegues con el color que juegues.\n\nLa columna e está iluminada. Toca tres casillas en ella."
+        },
+        "ranks": {
+          "title": "Las filas, del 1 al 8",
+          "text": "Las filas se numeran del 1 al 8. La fila 1 es donde empiezan las piezas blancas, la 8 donde empiezan las negras.\n\nLa fila 4 está iluminada. Toca tres casillas en ella."
+        },
+        "read": {
+          "title": "Letra más número es la casilla",
+          "text": "El nombre de una casilla es la letra de su columna más el número de su fila. Donde la columna e cruza la fila 4, ahí está e4.\n\nToca las casillas nombradas."
+        },
+        "white": {
+          "title": "Jugando con blancas",
+          "text": "Con blancas te sientas abajo: la fila 1 es la más cercana a ti y las columnas van de la a a la h desde tu izquierda.\n\nLas etiquetas se ocultan ahora — mismo tablero, mismos nombres, tu memoria. Toca las casillas nombradas."
+        },
+        "black": {
+          "title": "Jugando con negras: el tablero gira, los nombres no",
+          "text": "Con negras miras el tablero desde el otro lado — pero las casillas no cambian de nombre. a1 sigue siendo a1; solo está lejos, a tu derecha.\n\nMira las coordenadas: giraron contigo. Toca las casillas nombradas."
+        },
+        "blackoff": {
+          "title": "Lado negro, sin etiquetas",
+          "text": "Ahora sin las etiquetas. Las filas crecen hacia ti, las columnas van al revés — pero a1 sigue siendo a1.\n\nToca las casillas nombradas."
+        },
+        "corners": {
+          "title": "El truco de las esquinas",
+          "text": "Un solo dato te orienta al instante en cualquier tablero: a1 es siempre una casilla oscura — y h8 también. Las otras dos esquinas, a8 y h1, son siempre claras.\n\nLas esquinas oscuras están iluminadas. Tócalas."
+        },
+        "notation": {
+          "title": "Cómo se escriben los movimientos",
+          "text": "Un movimiento es la letra de la pieza más la casilla a la que llega: Cf3 significa que el caballo va a f3. (C de caballo — la R no, el rey es R.)\n\nLos peones no llevan letra — e4 significa que un peón avanza a e4. Las capturas insertan una x: exd5. Los jaques añaden +, el mate añade #. El enroque se escribe O-O (corto) u O-O-O (largo).\n\nEse es todo el idioma. Todo el ajedrez se escribe en él."
+        },
+        "ready": {
+          "title": "Listo",
+          "text": "Ya conoces el alfabeto. Los ejercicios lo convierten en reflejos: el sprint de casillas te enseña a encontrarlas al instante — juégalo desde ambos lados. Juega la notación te enseña a leer movimientos.\n\nRondas cortas, cada día. Así es como el tablero desaparece."
+        }
+      }
     }
   }
 }

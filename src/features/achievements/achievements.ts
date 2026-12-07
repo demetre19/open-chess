@@ -26,6 +26,12 @@ export type AchievementId =
   | 'first-mistake-mastered'
   | 'mistakes-5-mastered'
   | 'level-5'
+  | 'gym-first-round'
+  | 'gym-perfect-run'
+  | 'gym-streak-15'
+  | 'gym-score-20'
+  | 'gym-days-3'
+  | 'gym-days-7'
   | 'first-review'
 
 export interface AchievementDef {
@@ -51,6 +57,12 @@ export const ACHIEVEMENTS: Record<AchievementId, AchievementDef> = {
   'first-mistake-mastered': { id: 'first-mistake-mastered', icon: 'target' },
   'mistakes-5-mastered': { id: 'mistakes-5-mastered', icon: 'shield' },
   'level-5': { id: 'level-5', icon: 'medal' },
+  'gym-first-round': { id: 'gym-first-round', icon: 'rocket' },
+  'gym-perfect-run': { id: 'gym-perfect-run', icon: 'star' },
+  'gym-streak-15': { id: 'gym-streak-15', icon: 'fire' },
+  'gym-score-20': { id: 'gym-score-20', icon: 'target' },
+  'gym-days-3': { id: 'gym-days-3', icon: 'medal' },
+  'gym-days-7': { id: 'gym-days-7', icon: 'trophy' },
 }
 
 const KEY = 'achievements'
