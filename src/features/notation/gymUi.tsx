@@ -34,12 +34,18 @@ export function squareBox(sq: string, orientation: 'white' | 'black'): { left: s
   return { left: `${x * 12.5}%`, top: `${y * 12.5}%` }
 }
 
-/** green for the right answer, red for the wrong tap, gold-green pulse where the correct square was */
+/**
+ * green for the right answer, red for the wrong tap, gold pulse where the correct square was —
+ * and the square's name inside every one of them. Always enforcing visually, always teaching:
+ * a wrong tap tells you what you actually hit, the correction tells you where the answer lives.
+ */
 export function FlashLayer({ flashes, orientation }: { flashes: Flash[]; orientation: 'white' | 'black' }) {
   return (
     <div className="pointer-events-none absolute inset-0 z-10">
       {flashes.map((f) => (
-        <div key={f.id} className={`sq-flash sq-flash-${f.kind}`} style={{ position: 'absolute', width: '12.5%', height: '12.5%', ...squareBox(f.sq, orientation) }} />
+        <div key={f.id} className={`sq-flash sq-flash-${f.kind}`} style={{ position: 'absolute', width: '12.5%', height: '12.5%', ...squareBox(f.sq, orientation) }}>
+          <span>{f.sq}</span>
+        </div>
       ))}
     </div>
   )
