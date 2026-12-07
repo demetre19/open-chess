@@ -33,24 +33,28 @@ export function VariantResumeCard({ live, onDiscard }: { live: LiveGame; onDisca
   const variant = t(`variants.v.${live.variantId}.name`)
   const bot = live.twoPlayers ? null : rivalById(live.botId)
   return (
-    <Panel className="flex flex-wrap items-center gap-3 p-3">
-      {bot ? (
-        <BotAvatar bot={bot} size={40} />
-      ) : (
-        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-raise text-fg-2" aria-hidden>
-          <Users size={22} weight="bold" />
-        </span>
-      )}
-      <div className="min-w-0 flex-1">
-        <div className="font-bold">{bot ? t('variants.inProgress', { variant, name: botName(bot, lang) }) : t('variants.inProgressLocal', { variant })}</div>
-        <div className="tabular text-sm text-fg-3">{t('play.movesPlayed', { count: Math.ceil((live.moves?.length ?? 0) / 2) })}</div>
+    <Panel className="flex flex-col gap-3 p-3">
+      <div className="flex items-center gap-3">
+        {bot ? (
+          <BotAvatar bot={bot} size={40} />
+        ) : (
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-raise text-fg-2" aria-hidden>
+            <Users size={22} weight="bold" />
+          </span>
+        )}
+        <div className="min-w-0 flex-1">
+          <div className="font-bold">{bot ? t('variants.inProgress', { variant, name: botName(bot, lang) }) : t('variants.inProgressLocal', { variant })}</div>
+          <div className="tabular text-sm text-fg-3">{t('play.movesPlayed', { count: Math.ceil((live.moves?.length ?? 0) / 2) })}</div>
+        </div>
       </div>
-      <button className="btn" onClick={onDiscard}>
-        {t('play.discard')}
-      </button>
-      <button className="btn btn-primary" onClick={() => nav(variantResumeUrl(live))}>
-        {t('play.continue')}
-      </button>
+      <div className="grid w-full grid-cols-2 gap-2 max-[359px]:grid-cols-1">
+        <button className="btn" onClick={onDiscard}>
+          {t('play.discard')}
+        </button>
+        <button className="btn btn-primary" onClick={() => nav(variantResumeUrl(live))}>
+          {t('play.continue')}
+        </button>
+      </div>
     </Panel>
   )
 }

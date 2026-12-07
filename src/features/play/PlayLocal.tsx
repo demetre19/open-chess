@@ -139,14 +139,14 @@ export default function PlayLocal() {
         <PageHeader title={t('play.local')} back="/play" />
         {saved && savedTc && (
           <div className="shrink-0 px-4 pb-3 lg:px-6">
-            <Panel className="flex flex-wrap items-center gap-3 p-3">
-              <div className="min-w-48 flex-1">
+            <Panel className="flex flex-col gap-3 p-3">
+              <div className="min-w-0">
                 <div className="font-bold">{t('play.localInProgress')}</div>
                 <div className="tabular text-sm text-fg-3">
                   {t('play.movesPlayed', { count: Math.ceil(saved.sans.length / 2) })} · {savedTc.id === 'none' ? t('play.noTime') : savedTc.label}
                 </div>
               </div>
-              <div className="flex gap-2">
+              <div className="grid w-full grid-cols-2 gap-2 max-[359px]:grid-cols-1">
                 <button className="btn" onClick={() => setSheet('discard')} aria-haspopup="dialog">
                   {t('play.discard')}
                 </button>

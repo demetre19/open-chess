@@ -168,24 +168,29 @@ export default function PlayHub() {
           )}
           {live && liveBot && (
             <div className="shrink-0 px-4 pb-3 lg:px-6">
-              <Panel className="flex flex-wrap items-center gap-3 p-3">
-                <BotAvatar bot={liveBot} size={40} />
-                <div className="min-w-0 flex-1">
-                  <div className="font-bold">{t('play.inProgress', { name: botName(liveBot, lang) })}</div>
-                  <div className="tabular text-sm text-fg-3">{t('play.movesPlayed', { count: Math.ceil(live.sans.length / 2) })}</div>
+              {/* text on top, actions below: side by side they squeezed the text to a letter column on phones */}
+              <Panel className="flex flex-col gap-3 p-3">
+                <div className="flex items-center gap-3">
+                  <BotAvatar bot={liveBot} size={40} />
+                  <div className="min-w-0 flex-1">
+                    <div className="font-bold">{t('play.inProgress', { name: botName(liveBot, lang) })}</div>
+                    <div className="tabular text-sm text-fg-3">{t('play.movesPlayed', { count: Math.ceil(live.sans.length / 2) })}</div>
+                  </div>
                 </div>
-                <button
-                  className="btn"
-                  onClick={() => {
-                    clearLiveGame('bot')
-                    setLive(null)
-                  }}
-                >
-                  {t('play.discard')}
-                </button>
-                <button className="btn btn-primary" onClick={() => nav(resumeUrl(liveBot.id, live))}>
-                  {t('play.continue')}
-                </button>
+                <div className="grid w-full grid-cols-2 gap-2 max-[359px]:grid-cols-1">
+                  <button
+                    className="btn"
+                    onClick={() => {
+                      clearLiveGame('bot')
+                      setLive(null)
+                    }}
+                  >
+                    {t('play.discard')}
+                  </button>
+                  <button className="btn btn-primary" onClick={() => nav(resumeUrl(liveBot.id, live))}>
+                    {t('play.continue')}
+                  </button>
+                </div>
               </Panel>
             </div>
           )}
@@ -253,14 +258,14 @@ export default function PlayHub() {
         // colour on its own row; the clock and the helps are buttons with their value that open sheets; Play alone below
         <>
           <ColorPicker value={side} onChange={pickColor} fixed={rules?.userColor} />
-          <div className="grid grid-cols-2 gap-2">
+          <div className="grid grid-cols-2 gap-2 max-[359px]:grid-cols-1">
             <button className="btn min-w-0 px-3" onClick={() => setTimeOpen(true)} aria-haspopup="dialog" aria-label={`${t('play.time')}: ${timeLabel}`}>
               <Timer size={20} weight="bold" className="shrink-0 text-fg-3" />
-              <span className="tabular truncate">{timeLabel}</span>
+              <span className="tabular min-w-0 break-words leading-tight">{timeLabel}</span>
             </button>
             <button className="btn min-w-0 px-3" onClick={() => setAssistOpen(true)} aria-haspopup="dialog">
               <SlidersHorizontal size={20} weight="bold" className="shrink-0 text-fg-3" />
-              <span className="tabular truncate">{helps ? t('play.assistCount', { n: helps }) : t('play.assist')}</span>
+              <span className="tabular min-w-0 break-words leading-tight">{helps ? t('play.assistCount', { n: helps }) : t('play.assist')}</span>
             </button>
           </div>
           {/* with a saved game, Continue is the one primary action: a new game is the second choice */}
