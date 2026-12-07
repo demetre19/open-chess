@@ -213,7 +213,8 @@
     "sparring": "Allenare le mie aperture",
     "sparringHint": "Il bot guida la partita verso le linee del tuo repertorio — allenale in gioco reale.",
     "hintsUsed": "Suggerimenti: {{count}}",
-    "undosUsed": "Annullamenti: {{count}}"
+    "undosUsed": "Annullamenti: {{count}}",
+    "reasonUndoSpent": "Nessuna ritrazione rimasta in questa partita"
   },
   "bots": {
     "group": {
@@ -546,7 +547,9 @@
       "hint": "Suggerimento",
       "sumLifetime": "Precisione totale",
       "oppDid": "La loro mossa: {{what}}",
-      "thePlan": "Il piano"
+      "thePlan": "Il piano",
+      "oppMistake": "Un errore — come lo punisci?",
+      "oppConcession": "Inferiore — come ne approfitti?"
     },
     "packs": {
       "title": "Repertori iniziali",

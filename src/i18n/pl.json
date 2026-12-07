@@ -213,7 +213,8 @@
     "sparring": "Trenuj moje otwarcia",
     "sparringHint": "Bot steruje partię w linie twojego repertuaru — trenuj je w prawdziwej grze.",
     "hintsUsed": "Podpowiedzi: {{count}}",
-    "undosUsed": "Cofnięcia: {{count}}"
+    "undosUsed": "Cofnięcia: {{count}}",
+    "reasonUndoSpent": "Nie ma już cofnięć w tej partii"
   },
   "bots": {
     "group": {
@@ -546,7 +547,9 @@
       "hint": "Wskazówka",
       "sumLifetime": "Celność ogólna",
       "oppDid": "Jego ruch: {{what}}",
-      "thePlan": "Plan"
+      "thePlan": "Plan",
+      "oppMistake": "Błąd — jak go ukarzesz?",
+      "oppConcession": "Słabsze — jak to wykorzystasz?"
     },
     "packs": {
       "title": "Repertuary startowe",

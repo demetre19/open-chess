@@ -213,7 +213,8 @@
     "sparring": "练习我的开局",
     "sparringHint": "机器人会把对局引向你的开局库变化——在实战中演练。",
     "hintsUsed": "提示: {{count}}",
-    "undosUsed": "悔棋: {{count}}"
+    "undosUsed": "悔棋: {{count}}",
+    "reasonUndoSpent": "本局没有可用的悔棋了"
   },
   "bots": {
     "group": {
@@ -546,7 +547,9 @@
       "hint": "暗示",
       "sumLifetime": "累计准确率",
       "oppDid": "对手的这步棋：{{what}}",
-      "thePlan": ""
+      "thePlan": "",
+      "oppMistake": "这步是错棋——你怎么惩罚它？",
+      "oppConcession": "这步欠佳——你怎么利用它？"
     },
     "packs": {
       "blurb": "一个水龙头即可安装全套管线 - 几秒钟内即可开始钻孔。",

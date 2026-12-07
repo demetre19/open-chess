@@ -9,9 +9,10 @@ const XP_LOSS = 10
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Chess, type Square } from 'chess.js'
-import { Lightbulb, ArrowCounterClockwise, Flag, Handshake, SlidersHorizontal, X } from '@phosphor-icons/react'
+import { Lightbulb, ArrowCounterClockwise, Flag, Handshake, SlidersHorizontal, Star, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
+import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
 import { BoardLayout } from '../../board/BoardLayout'
 import { PlayerBar, sideBar } from '../../board/PlayerBar'
 import { BotAvatar } from './BotAvatar'
@@ -132,6 +133,9 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   /** assists spent in this game — achievements and the end-of-game honesty report count them */
   const hintCount = useRef(0)
   const undoCount = useRef(0)
+  // chess.com-style takebacks: three per casual game, the stars on the button empty as you spend
+  // them — unlimited undo teaches nothing because there is never anything at stake
+  const [undosLeft, setUndosLeft] = useState(3)
   const [confirmResign, setConfirmResign] = useState(false)
   const [assistOpen, setAssistOpen] = useState(false)
   const botChat = useBotChat(bot, lang)
@@ -410,13 +414,22 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     setHint([uciArrow(r.bestmove, 'paleGreen')])
   }
 
+  // swipe-left anywhere (or Cmd/Ctrl+Z) takes back — the same idiom the lessons and the
+  // endgame trainer already teach the muscle memory for
+  useUndoRedoInput(
+    () => takeback(),
+    () => {},
+  )
+
   const takeback = () => {
-    if (endRef.current) return
-    undoCount.current++
+    if (endRef.current || rated) return
+    if (undosLeft <= 0) return
     // while the bot thinks only the user's last move is undone; the bot's search is stopped
     // here and its effect is cancelled by the position change
     const n = turn === userColor ? 2 : 1
     if (game.moves.length < n) return
+    undoCount.current++
+    setUndosLeft((u) => u - 1)
     sharedEngine().stop()
     for (const m of game.moves.slice(-n)) clock.unpress(m.color)
     game.undo(n)
@@ -478,6 +491,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     botTurn.reset()
     league.reset()
     setHint([])
+    setUndosLeft(3)
     botChat.reset()
     clearLiveGame('bot')
     setTimeout(() => say('greet'), 500)
@@ -604,15 +618,6 @@ function PlayBotGame({ bot }: { bot: Bot }) {
                         reason={t('play.reasonHint')}
                       />
                     )}
-                    {!rated && (
-                      <ActionButton
-                        icon={<ArrowCounterClockwise size={22} weight="bold" />}
-                        label={t('play.undo')}
-                        onClick={takeback}
-                        disabled={game.moves.length < 1}
-                        reason={t('play.reasonUndo')}
-                      />
-                    )}
                     <ActionButton
                       icon={<Handshake size={22} weight="bold" />}
                       label={t('play.draw')}
@@ -625,6 +630,24 @@ function PlayBotGame({ bot }: { bot: Bot }) {
                       <ActionButton icon={<X size={22} weight="bold" />} label={t('play.abort')} onClick={abort} className={rated ? 'col-span-2' : ''} />
                     ) : (
                       <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirmResign(true)} className={rated ? 'col-span-2' : ''} />
+                    )}
+                    {!rated && (
+                      <ActionButton
+                        icon={
+                          <span className="flex flex-col items-center" data-testid="undo-stars">
+                            <ArrowCounterClockwise size={22} weight="bold" />
+                            <span className="mt-0.5 flex gap-0.5">
+                              {[0, 1, 2].map((i) => (
+                                <Star key={i} size={9} weight="fill" className={i < undosLeft ? 'text-warn' : 'text-fg-3 opacity-25'} />
+                              ))}
+                            </span>
+                          </span>
+                        }
+                        label={t('play.undo')}
+                        onClick={takeback}
+                        disabled={game.moves.length < 1 || undosLeft <= 0}
+                        reason={undosLeft <= 0 ? t('play.reasonUndoSpent') : t('play.reasonUndo')}
+                      />
                     )}
                   </>
                 )}

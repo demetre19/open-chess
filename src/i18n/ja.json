@@ -213,7 +213,8 @@
     "sparring": "自分のオープニングを練習",
     "sparringHint": "ボットが対局をあなたのレパートリーの変化に導きます——実戦で練習できます。",
     "hintsUsed": "ヒント: {{count}}",
-    "undosUsed": "待った: {{count}}"
+    "undosUsed": "待った: {{count}}",
+    "reasonUndoSpent": "この対局では待ってがもう使えません"
   },
   "bots": {
     "group": {
@@ -546,7 +547,9 @@
       "hint": "ヒント",
       "sumLifetime": "累積精度",
       "oppDid": "相手の手：{{what}}",
-      "thePlan": ""
+      "thePlan": "",
+      "oppMistake": "ミスです——どう罰しますか？",
+      "oppConcession": "劣った一手——どう利用しますか？"
     },
     "packs": {
       "added_other": "{{count}} 個の位置が追加されました",

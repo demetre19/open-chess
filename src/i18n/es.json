@@ -213,7 +213,8 @@
     "sparring": "Practica mis aperturas",
     "sparringHint": "El bot dirige la partida hacia las líneas de tu repertorio — ensáyalas en juego real.",
     "hintsUsed": "Pistas: {{count}}",
-    "undosUsed": "Deshacer: {{count}}"
+    "undosUsed": "Deshacer: {{count}}",
+    "reasonUndoSpent": "No quedan retrocesos en esta partida"
   },
   "bots": {
     "group": {
@@ -546,7 +547,9 @@
       "hint": "Pista",
       "sumLifetime": "Precisión total",
       "oppDid": "Su jugada: {{what}}",
-      "thePlan": "El plan"
+      "thePlan": "El plan",
+      "oppMistake": "Un error — ¿cómo lo castigas?",
+      "oppConcession": "Inferior — ¿cómo sacas ventaja?"
     },
     "packs": {
       "title": "Repertorios de inicio",
