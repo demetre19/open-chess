@@ -5,7 +5,7 @@ import { CheckCircle, CaretRight, Star } from '@phosphor-icons/react'
 import { PageHeader, Panel } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
 import { SYSTEMS, type SystemInfo } from './systems'
-import { hasDrill, partAvailable } from './systems/drill'
+import { LESSON_MISTAKES_PREFIX, MISS_PREFIX, hasDrill, partAvailable } from './systems/drill'
 
 const FAMILIES: SystemInfo['family'][] = ['white-d4', 'white-e4', 'white-flank', 'vs-e4', 'vs-d4']
 import { db } from '../../db/db'
@@ -20,6 +20,13 @@ export default function Lessons() {
   const progress = useLiveQuery(() => db.lessonProgress.filter((p) => !p.deleted).toArray(), [])
   const done = new Set(progress?.filter((p) => p.completed).map((p) => p.lessonId))
   const starsOf = new Map(progress?.map((p) => [p.lessonId, p.stars ?? 0]))
+  // what is waiting to be fixed: missed drill positions per system, unfixed lesson mistakes per lesson
+  const waiting = useLiveQuery(async () => {
+    const rows = await db.kv.filter((r) => r.id.startsWith(MISS_PREFIX) || r.id.startsWith(LESSON_MISTAKES_PREFIX)).toArray()
+    return new Map(rows.map((r) => [r.id, Array.isArray(r.value) ? r.value.length : 0]))
+  }, [])
+  const drillMisses = (system: string) => waiting?.get(MISS_PREFIX + system) ?? 0
+  const lessonMisses = (id: string) => waiting?.get(LESSON_MISTAKES_PREFIX + id) ?? 0
   const total = LESSONS.length
   const completed = LESSONS.filter((l) => done.has(l.id)).length
   const next = LESSONS.find((l) => !done.has(l.id))
@@ -92,6 +99,11 @@ export default function Lessons() {
                               >
                                 {t('lessons.level', { n: l.level })}
                                 {done.has(l.id) && stars > 0 && <span className="tabular">{'★'.repeat(stars)}</span>}
+                            {lessonMisses(l.id) > 0 && (
+                              <span className="tabular rounded-full bg-danger px-1.5 text-[11px] text-white" aria-label={t('lessons.fix.waiting', { count: lessonMisses(l.id) })}>
+                                {lessonMisses(l.id)}
+                              </span>
+                            )}
                               </Link>
                             )
                           })}
@@ -111,6 +123,15 @@ export default function Lessons() {
                                   {t(`lessons.drill.chip.${part}`)}
                                 </Link>
                               ))}
+                            {drillMisses(sys.id) > 0 && (
+                              <Link
+                                to={`/openings/trainer/${sys.side}?system=${sys.id}&part=mistakes`}
+                                className="flex min-h-9 items-center gap-1 rounded-ui border-2 border-danger/60 bg-danger/10 px-2.5 text-xs font-extrabold text-fg"
+                                data-testid={`drill-mistakes-${sys.id}`}
+                              >
+                                {t('lessons.drill.chip.mistakes', { count: drillMisses(sys.id) })}
+                              </Link>
+                            )}
                           </div>
                         )}
                       </div>

@@ -10,7 +10,7 @@ import DRILLS from './drills.json'
  * repertoire: these cards live in memory, misses and reps in kv per system.
  */
 
-export type DrillPart = '1' | '2' | 'full'
+export type DrillPart = '1' | '2' | 'full' | 'mistakes'
 /** plies on each side of the split: part 1 drills the first moves, part 2 the rest */
 export const SPLIT = 8
 
@@ -23,6 +23,7 @@ export function hasDrill(system: string): boolean {
 /** whether a part has anything to drill: part 2 needs lines that run past the split */
 export function partAvailable(system: string, part: DrillPart): boolean {
   const lines = drills[system]?.lines ?? []
+  if (part === 'mistakes') return false // offered only when misses are stored: see the Learn page
   if (part !== '2') return lines.length > 0
   return lines.some((l) => l.split(' ').length > SPLIT + 1)
 }
@@ -61,6 +62,8 @@ export async function systemCards(system: string): Promise<{ side: 'w' | 'b'; ca
 }
 
 const missKey = (system: string) => `systemDrillMisses:${system}`
+export const MISS_PREFIX = 'systemDrillMisses:'
+export const LESSON_MISTAKES_PREFIX = 'lessonMistakes:'
 
 export const loadMisses = (system: string) => kvGet<string[][]>(missKey(system), [])
 

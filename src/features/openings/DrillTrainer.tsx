@@ -192,6 +192,7 @@ export default function DrillTrainer() {
       ? {
           endPly: part === '1' ? SPLIT : undefined,
           startPly: part === '2' ? SPLIT : undefined,
+          onlyReplay: part === 'mistakes',
           replay: replay ?? [],
           onMissPath: (path) => void addMiss(system, path),
           onReplayCleared: (path) => void clearMiss(system, path),
@@ -350,9 +351,13 @@ export default function DrillTrainer() {
                   <dt className="text-fg-3">{t('openings.drill.sumWalks')}</dt>
                   <dd className="text-right font-bold">{score.walks}</dd>
                 </dl>
-                <button className="btn btn-primary btn-lg mb-2 w-full" onClick={drill.keepGoing}>
-                  {t('openings.drill.keepGoing')}
-                </button>
+                {part === 'mistakes' ? (
+                  <p className="pop mb-3 rounded-lg bg-accent/15 px-3 py-2 text-center font-extrabold text-accent">{t('lessons.drill.mistakesDone')}</p>
+                ) : (
+                  <button className="btn btn-primary btn-lg mb-2 w-full" onClick={drill.keepGoing}>
+                    {t('openings.drill.keepGoing')}
+                  </button>
+                )}
                 <Link to={system ? '/lessons' : '/openings'} className="btn w-full">
                   {t('common.back')}
                 </Link>

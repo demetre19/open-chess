@@ -43,6 +43,9 @@ export interface DrillOptions {
   onReplayCleared?: (path: string[]) => void
   /** every answer, with the card it was for — system drills count reps without the repertoire DB */
   onAnswer?: (card: RepertoireRow, correct: boolean) => void
+  /** mistakes only: walk nothing but the replay paths; a walk ends once its missed move is answered,
+      the session once the list is empty */
+  onlyReplay?: boolean
 }
 
 export interface DrillBoard {
@@ -216,6 +219,11 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     setCorrectArrow(null)
     forced.current = replayQueue.current.shift() ?? null
     sans.current = []
+    if (optsRef.current.onlyReplay && !forced.current) {
+      clearTimers()
+      setPhase('session-done')
+      return
+    }
     // part 2: jump in mid-line — the first plies are played for you, along the replay path or a random line
     const start = optsRef.current.startPly
     if (start && tree) {
@@ -234,7 +242,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     } else {
       opponentTurn()
     }
-  }, [color, sync, later, userTurn, opponentTurn, tree])
+  }, [color, sync, later, userTurn, opponentTurn, tree, clearTimers])
   const startWalkRef = useRef(startWalk)
   startWalkRef.current = startWalk
 
@@ -260,7 +268,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     setPhase('starting')
     const id = window.setTimeout(() => startWalkRef.current(), 300)
     return () => window.clearTimeout(id)
-  }, [tree])
+  }, [tree, color])
 
   // timers die with the component
   useEffect(() => clearTimers, [clearTimers])
@@ -286,7 +294,8 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       if (uci === exp.uci) {
         const path = forced.current
         const at = history()
-        if (path && at.length === path.length && at.every((san, i) => path[i] === san)) optsRef.current.onReplayCleared?.(path)
+        const hitTarget = !!path && at.length === path.length && at.every((san, i) => path[i] === san)
+        if (hitTarget) optsRef.current.onReplayCleared?.(path)
         optsRef.current.onAnswer?.(exp.card, true)
         setArmed(null)
         setLastCorrect({ fenBefore: chess.current.fen(), uci })
@@ -306,7 +315,9 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
         gradeFresh(exp.card, answerQuality(true, ms))
         later(() => {
           setHighlights(undefined)
-          opponentTurn()
+          // mistakes only: the missed move is answered — that walk has done its job
+          if (hitTarget && optsRef.current.onlyReplay) finishWalk()
+          else opponentTurn()
         }, REPLY_DELAY)
         return
       }
@@ -333,7 +344,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
         startWalkRef.current?.()
       }, MISS_SHOW_MS)
     },
-    [phase, sync, later, opponentTurn, pop],
+    [phase, sync, later, opponentTurn, pop, finishWalk],
   )
 
   const keepGoing = useCallback(() => {
