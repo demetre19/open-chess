@@ -33,12 +33,163 @@ export const QUEENS_GAMBIT_INFO: SystemInfo = {
   },
 }
 
+const HOME = after('')
+const QG_MAIN_LINE = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Bd3 c6 O-O'
+const QG_TARGET = after(QG_MAIN_LINE)
+const QG_QGA_LINE = 'd4 d5 c4 dxc4 e3 Nf6 Bxc4 e6 Nf3 Be7 Nc3 O-O O-O'
+const QG_SLAV_LINE = 'd4 d5 c4 c6 Nc3 Nf6 cxd5 cxd5 Bg5 Nc6 e3 e6 Bd3 Be7 Nf3 O-O O-O'
+const QG_TARRASCH_LINE = 'd4 d5 c4 e6 Nc3 c5 cxd5 exd5 Nf3 Nc6 g3 Nf6 Bg2 Be7 O-O O-O'
+const QG_NF6_LINE = 'd4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Bd3 c6 O-O'
+const QG_CARLSBAD_LINE = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 c6 cxd5 exd5 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O'
+const QG_WAIT_WALK = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Bd3 dxc4'
+const QG_ELEPHANT_WALK = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5'
+const QG_GREEDY = after('d4 d5 c4 dxc4 e3 b5')
+const QG_MINORITY_A4 = after('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O Re8 Qc2 Nf8 Rab1 a6')
+const QG_ELEPHANT_CHECK = after('d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 cxd5 exd5 Nxd5 Nxd5 Bxd8')
+
+const QG_MAIN_NOTES = {
+  0: l('d4 takes a central square before asking Black the gambit question.', 'd4 toma una casilla central antes de plantear la pregunta del gambito.'),
+  2: l('c4 attacks d5 from the flank. It is pressure, not a pawn you expect to lose.', 'c4 ataca d5 desde el flanco. Es presión, no un peón que esperas perder.'),
+  4: l('The queen’s knight adds a second attacker to d5 and guards e4.', 'El caballo de dama añade un segundo atacante a d5 y protege e4.'),
+  6: l('The bishop leaves before e3 closes its diagonal, and it pins the f6 knight.', 'El alfil sale antes de que e3 cierre su diagonal, y clava al caballo f6.'),
+  8: l('e3 supports the centre and opens the light-squared bishop.', 'e3 sostiene el centro y abre al alfil de casillas blancas.'),
+  10: l('Nf3 develops naturally and keeps both central breaks under control.', 'Cf3 desarrolla naturalmente y controla ambas rupturas centrales.'),
+  12: l('The bishop chooses d3: active, centralised, and ready to recover on c4 if needed.', 'El alfil elige d3: activo, centralizado y listo para recuperar en c4 si hace falta.'),
+  14: l('Castle before opening anything. The centre is strong only when your king is safe.', 'Enroca antes de abrir nada. El centro es fuerte solo cuando tu rey está seguro.'),
+}
+const QG_QGA_NOTES = {
+  0: QG_MAIN_NOTES[0],
+  2: QG_MAIN_NOTES[2],
+  4: l('Black took the loan. e3 opens the bishop so it can recover c4 immediately.', 'Las negras tomaron el préstamo. e3 abre al alfil para recuperar c4 de inmediato.'),
+  6: l('Take back at once. Never chase the pawn while ignoring development.', 'Recupera enseguida. Nunca persigas el peón olvidando el desarrollo.'),
+  8: l('Nf3 controls e5 and develops before the central expansion.', 'Cf3 controla e5 y desarrolla antes de la expansión central.'),
+  10: l('The knight supports e4, the pawn break that turns space into pressure.', 'El caballo apoya e4, la ruptura que convierte espacio en presión.'),
+  12: l('Castle, then use the half-open files instead of forcing the issue.', 'Enroca y luego usa las columnas semiabiertas en vez de forzar.'),
+}
+const QG_SLAV_NOTES = {
+  0: QG_MAIN_NOTES[0],
+  2: QG_MAIN_NOTES[2],
+  4: QG_MAIN_NOTES[4],
+  6: l('Against …c6 the exchange is a clean choice: Black must declare the central structure.', 'Contra …c6 el cambio es una opción limpia: las negras deben declarar la estructura central.'),
+  8: l('Develop outside the coming e3 chain and eye the kingside.', 'Desarrolla fuera de la futura cadena e3 y mira al flanco de rey.'),
+  10: l('e3 builds the solid base behind d4.', 'e3 construye la base sólida detrás de d4.'),
+  12: l('The bishop belongs on d3, watching h7 and the centre.', 'El alfil pertenece a d3, vigilando h7 y el centro.'),
+  14: l('Nf3 completes development without blocking the c-file.', 'Cf3 completa el desarrollo sin bloquear la columna c.'),
+  16: l('Castle, then use the Carlsbad pawn map to choose a side.', 'Enroca y luego usa el mapa de peones Carlsbad para elegir un flanco.'),
+}
+const QG_TARRASCH_NOTES = {
+  0: QG_MAIN_NOTES[0],
+  2: QG_MAIN_NOTES[2],
+  4: QG_MAIN_NOTES[4],
+  6: l('The Tarrasch challenges the centre at once. Exchange first and keep development smooth.', 'La Tarrasch desafía el centro enseguida. Cambia primero y mantén fluido el desarrollo.'),
+  8: l('Nf3 guards d4 and prevents the centre from becoming a free lunch.', 'Cf3 protege d4 y evita que el centro sea un regalo.'),
+  10: l('Fianchetto only after the centre is fixed: the bishop will watch d5.', 'Fianchetta solo cuando el centro está fijo: el alfil vigilará d5.'),
+  12: l('The bishop completes the pressure system against the isolated pawn.', 'El alfil completa el sistema de presión contra el peón aislado.'),
+  14: l('Castle, then attack the d5 pawn with pieces rather than pawn moves.', 'Enroca y luego ataca el peón d5 con piezas, no con peones.'),
+}
+const QG_NF6_NOTES = {
+  0: QG_MAIN_NOTES[0],
+  2: QG_MAIN_NOTES[2],
+  4: l('Black starts with …Nf6, but once …d5 appears the same Queen’s Gambit rules return.', 'Las negras empiezan con …Cf6, pero cuando aparece …d5 vuelven las mismas reglas del Gambito.'),
+  6: QG_MAIN_NOTES[4],
+  8: QG_MAIN_NOTES[6],
+  10: QG_MAIN_NOTES[8],
+  12: QG_MAIN_NOTES[12],
+  14: QG_MAIN_NOTES[14],
+}
+const QG_WAIT_NOTES = {
+  0: QG_MAIN_NOTES[0],
+  2: QG_MAIN_NOTES[2],
+  4: QG_MAIN_NOTES[4],
+  6: QG_MAIN_NOTES[6],
+  8: QG_MAIN_NOTES[8],
+  10: QG_MAIN_NOTES[10],
+  12: QG_MAIN_NOTES[12],
+}
+const QG_CARLSBAD_NOTES = {
+  0: QG_MAIN_NOTES[0],
+  2: QG_MAIN_NOTES[2],
+  4: QG_MAIN_NOTES[4],
+  6: QG_MAIN_NOTES[6],
+  8: l('Black has committed to …c6. Exchange now to create the Carlsbad pawn map.', 'Las negras se comprometieron con …c6. Cambia ahora para crear el mapa Carlsbad.'),
+  10: l('e3 supports d4 and opens the bishop before the slow minority plan.', 'e3 sostiene d4 y abre al alfil antes del lento plan de minoría.'),
+  12: l('Bd3 points at the kingside while the queenside pawns prepare their march.', 'Ad3 apunta al flanco de rey mientras los peones de dama preparan su marcha.'),
+  14: l('Nf3 controls e5 and keeps Black’s freeing break difficult.', 'Cf3 controla e5 y dificulta la ruptura liberadora negra.'),
+  16: l('Castle first; the minority attack needs safe king and connected rooks.', 'Enroca primero: el ataque de minoría necesita rey seguro y torres conectadas.'),
+}
+const QG_ELEPHANT_NOTES = {
+  0: QG_MAIN_NOTES[0],
+  2: QG_MAIN_NOTES[2],
+  4: QG_MAIN_NOTES[4],
+  6: QG_MAIN_NOTES[6],
+  8: l('The exchange looks safe, but remember: the pin on f6 can be a mirage.', 'El cambio parece seguro, pero recuerda: la clavada en f6 puede ser un espejismo.'),
+}
+
+const QUEENS_GAMBIT_SETUP: Lesson = {
+  id: 'queens-gambit-setup',
+  category: 'systems',
+  system: 'queens-gambit',
+  level: 1,
+  side: 'w',
+  title: l('Build the Queen’s Gambit from move one', 'Construye el Gambito de Dama desde la primera jugada'),
+  intro: l(
+    'The Queen’s Gambit is a question asked move by move. Build the answer with your own hands: guided first, then from memory, then against the main ways Black replies.',
+    'El Gambito de Dama es una pregunta hecha jugada a jugada. Construye la respuesta con tus propias manos: primero guiado, luego de memoria y después contra las respuestas principales negras.',
+  ),
+  steps: [
+    {
+      kind: 'concept',
+      fen: QG_TARGET,
+      text: l(
+        'This is the target Queen’s Gambit setup: c4 pressure, both knights developed, bishop outside the chain, king castled. Build it yourself now.',
+        'Esta es la estructura objetivo del Gambito: presión de c4, ambos caballos desarrollados, alfil fuera de la cadena y rey enrocado. Constrúyela tú ahora.',
+      ),
+      arrows: arrows('key', 'c4d5 g5f6'),
+      marks: marks('key', 'd5 e4'),
+    },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, text: l('Play the classical Queen’s Gambit setup — every move has a reason.', 'Juega la estructura clásica del Gambito: cada jugada tiene una razón.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, text: l('Now from memory. Same question, same development, no arrows.', 'Ahora de memoria. La misma pregunta y el mismo desarrollo, sin flechas.') },
+    {
+      kind: 'quiz',
+      fen: after('d4 d5 c4 e6 Nc3 Nf6'),
+      text: l('Why does Bg5 usually come before e3?', '¿Por qué Ag5 suele venir antes que e3?'),
+      options: [
+        l('The bishop must escape before e3 closes its diagonal', 'El alfil debe salir antes de que e3 cierre su diagonal'),
+        l('Bg5 wins the black queen by force', 'Ag5 gana la dama negra por fuerza'),
+        l('e3 is illegal after Black plays …Nf6', 'e3 es ilegal después de …Cf6'),
+      ],
+      answer: 0,
+      why: l(
+        'The pawn chain c4–d4–e3 is strong, but it locks in the c1-bishop. Develop that bishop first, pin f6, then close the chain voluntarily.',
+        'La cadena c4-d4-e3 es fuerte, pero encierra al alfil de c1. Desarrolla primero ese alfil, clava f6 y luego cierra la cadena voluntariamente.',
+      ),
+      arrows: arrows('route', 'c1g5'),
+      marks: marks('key', 'f6'),
+    },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: QG_QGA_LINE, notes: QG_QGA_NOTES, text: l('Black accepts with …dxc4. Follow the arrows: recover the loan without losing time.', 'Las negras aceptan con …dxc4. Sigue las flechas: recupera el préstamo sin perder tiempo.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_QGA_LINE, notes: QG_QGA_NOTES, text: l('The Queen’s Gambit Accepted line from memory.', 'La línea del Gambito Aceptado de memoria.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_SLAV_LINE, notes: QG_SLAV_NOTES, text: l('Black chooses the Slav …c6. From memory — use the clean exchange setup.', 'Las negras eligen el eslavo …c6. De memoria: usa la estructura limpia del cambio.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_TARRASCH_LINE, notes: QG_TARRASCH_NOTES, text: l('Black strikes with the Tarrasch …c5. From memory — exchange, then pressure d5.', 'Las negras golpean con el Tarrasch …c5. De memoria: cambia y luego presiona d5.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_NF6_LINE, notes: QG_NF6_NOTES, text: l('Black starts with …Nf6 and transposes later. From memory — recognise the same setup.', 'Las negras empiezan con …Cf6 y transponen después. De memoria: reconoce la misma estructura.') },
+    {
+      kind: 'concept',
+      fen: QG_TARGET,
+      text: l(
+        'You have met five different replies. The question is always c4; the answer changes only when Black accepts, chooses the Slav, strikes with …c5, or delays …d5. Next: the strategic pawn maps.',
+        'Has visto cinco respuestas distintas. La pregunta siempre es c4; la respuesta cambia solo si las negras aceptan, juegan el eslavo, golpean con …c5 o retrasan …d5. Siguiente: los mapas estratégicos.',
+      ),
+      marks: marks('key', 'c4 d4 e4'),
+    },
+  ],
+}
+
 export const QUEENS_GAMBIT: Lesson[] = [
+  QUEENS_GAMBIT_SETUP,
   {
     id: 'queens-gambit-1',
     category: 'systems',
     system: 'queens-gambit',
-    level: 1,
+    level: 2,
     side: 'w',
     title: l("Queen's Gambit: the real point", 'Gambito de Dama: la verdadera idea'),
     intro: l(
@@ -154,13 +305,34 @@ export const QUEENS_GAMBIT: Lesson[] = [
         ),
         marks: marks('key', 'd4 e4'),
       },
+      {
+        kind: 'walk',
+        fen: HOME,
+        side: 'w',
+        mode: 'recall',
+        line: QG_WAIT_WALK,
+        notes: QG_WAIT_NOTES,
+        text: l('Get there yourself: reach the moment when Black waits for Bd3 and wins a tempo with …dxc4.', 'Llega tú mismo: alcanza el momento en que las negras esperan Ad3 y ganan tiempo con …dxc4.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: QG_GREEDY,
+        text: l('Black grabbed c4 and immediately protected it with …b5. Punish the greed before it consolidates.', 'Las negras tomaron c4 y lo protegieron enseguida con …b5. Castiga la avaricia antes de que se consolide.'),
+        moves: uci(QG_GREEDY, 'a4'),
+        why: l(
+          'a4! saws at the pawn that protects c4. Black must weaken the queenside or hand the pawn back, which is why the gambit pawn is only a loan.',
+          '¡a4! sierra el peón que protege c4. Las negras deben debilitar el flanco de dama o devolver el peón; por eso el peón del gambito es solo un préstamo.',
+        ),
+        arrows: arrows('key', 'a2a4'),
+        marks: marks('weak', 'b5 c4'),
+      },
     ],
   },
   {
     id: 'queens-gambit-2',
     category: 'systems',
     system: 'queens-gambit',
-    level: 2,
+    level: 3,
     side: 'w',
     title: l('Carlsbad plans and pawn breaks', 'Planes de Carlsbad y rupturas'),
     intro: l(
@@ -263,13 +435,34 @@ export const QUEENS_GAMBIT: Lesson[] = [
         arrows: arrows('plan', 'e4e5'),
         marks: marks('key', 'e8'),
       },
+      {
+        kind: 'walk',
+        fen: HOME,
+        side: 'w',
+        mode: 'recall',
+        line: QG_CARLSBAD_LINE,
+        notes: QG_CARLSBAD_NOTES,
+        text: l('Get there yourself: reach the Carlsbad structure from move one and feel when the exchange belongs.', 'Llega tú mismo: alcanza la estructura Carlsbad desde la primera jugada y siente cuándo corresponde el cambio.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: QG_MINORITY_A4,
+        text: l('The minority attack is ready and Black has played …a6. Fix the target before advancing b4.', 'El ataque de minoría está listo y las negras jugaron …a6. Fija el objetivo antes de avanzar b4.'),
+        moves: uci(QG_MINORITY_A4, 'a4'),
+        why: l(
+          'a4! stops …b5 and prepares b4–b5 under your control. The minority attack succeeds because Black’s queenside is fixed before the pawn contact.',
+          '¡a4! impide …b5 y prepara b4-b5 bajo tu control. El ataque de minoría funciona porque el flanco de dama negro queda fijado antes del contacto.',
+        ),
+        arrows: arrows('plan', 'a2a4 b2b4 b4b5'),
+        marks: marks('weak', 'c6 b6'),
+      },
     ],
   },
   {
     id: 'queens-gambit-3',
     category: 'systems',
     system: 'queens-gambit',
-    level: 3,
+    level: 4,
     side: 'w',
     title: l('Traps, greed and punishment', 'Trampas, codicia y castigo'),
     intro: l(
@@ -364,6 +557,27 @@ export const QUEENS_GAMBIT: Lesson[] = [
         ),
         arrows: arrows('threat', 'b3b7 b3f7'),
         marks: marks('weak', 'b7 f7'),
+      },
+      {
+        kind: 'walk',
+        fen: HOME,
+        side: 'w',
+        mode: 'recall',
+        line: QG_ELEPHANT_WALK,
+        notes: QG_ELEPHANT_NOTES,
+        text: l('Get there yourself: reach the Elephant Trap position and remember what the pin really means.', 'Llega tú mismo: alcanza la posición de la trampa del Elefante y recuerda qué significa realmente la clavada.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: QG_ELEPHANT_CHECK,
+        text: l('White has taken the “free” queen. Play the check that makes the Elephant Trap work.', 'Las blancas tomaron la dama “gratis”. Juega el jaque que hace funcionar la trampa del Elefante.'),
+        moves: uci(QG_ELEPHANT_CHECK, 'Bb4+'),
+        why: l(
+          'Bb4+! is the point. The check forces a block or capture sequence in which Black wins the queen back with interest before recapturing on d8.',
+          '¡Ab4+! es la clave. El jaque obliga una secuencia de interposición o captura en la que las negras recuperan la dama con intereses antes de retomar en d8.',
+        ),
+        arrows: arrows('key', 'f8b4'),
+        marks: marks('weak', 'd2 d8'),
       },
     ],
   },

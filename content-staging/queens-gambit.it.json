@@ -12,13 +12,16 @@
         "Perché Bg5 viene di solito prima di e3?",
         "L’idea liberatoria del Nero è …c5. Se questa rottura non arriva mai, l’alfiere c8 resta addormentato e il centro bianco continua a soffocare.",
         "Il Nero ha aspettato che il tuo alfiere si muovesse e poi ha preso in c4. Riprendilo in modo pulito.",
-        "Qual è la principale ricompensa strategica quando il Nero abbandona il centro?"
+        "Qual è la principale ricompensa strategica quando il Nero abbandona il centro?",
+        "Arrivaci da solo: raggiungi il momento in cui il Nero aspetta Ad3 e guadagna un tempo con …dxc4.",
+        "Il Nero ha preso c4 e l’ha protetta con …b5. Punisci l’avidità prima che si consolidi."
       ],
       "why": {
         "3": "Dopo e3 l’alfiere riprende c4. Difenderlo con …b5 costa tempi e crea bersagli in a6, b5 e c6; il “regalo” è solo un prestito temporaneo.",
         "5": "Dopo e3 l’alfiere c1 resta dietro il muro. Bg5 prima lo sviluppa attivamente e inchioda f6, complicando le rotture nere.",
         "7": "Bxc4 ripristina la parità materiale e mantiene fluido lo sviluppo. Il Nero ha guadagnato un tempo perché il tuo alfiere si è mosso due volte; ora usa i pezzi attivi.",
-        "8": "Due pedoni centrali limitano il Nero e possono avanzare al momento giusto. Il vantaggio è reale, ma serve gioco preciso; nessun matto è regalato."
+        "8": "Due pedoni centrali limitano il Nero e possono avanzare al momento giusto. Il vantaggio è reale, ma serve gioco preciso; nessun matto è regalato.",
+        "10": "a4! segna il pedone che protegge c4. Il Nero deve indebolire il lato di donna o restituire il pedone: per questo il pedone del gambetto è solo un prestito."
       },
       "options": {
         "3": [
@@ -36,6 +39,17 @@
           "Un matto forzato in cinque mosse",
           "Il diritto di vincere automaticamente la donna"
         ]
+      },
+      "notes": {
+        "9": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
+          "6": "L’alfiere esce prima che e3 chiuda la diagonale e inchioda il cavallo f6.",
+          "8": "e3 sostiene il centro e apre l’alfiere di case chiare.",
+          "10": "Cf3 sviluppa naturalmente e controlla entrambe le rotture centrali.",
+          "12": "L’alfiere sceglie d3: attivo, centralizzato e pronto a riprendere in c4."
+        }
       }
     },
     "queens-gambit-2": {
@@ -49,13 +63,16 @@
         "La risposta nera è l’attività: un cavallo entra in e4 e i pezzi scivolano verso il tuo re. Non farti prendere dal panico: sfida l’avamposto e difendi le minacce reali.",
         "Quando il Nero cambia in d4, riprendere con il pedone e accetta un pedone donna isolato. In cambio: pezzi attivi, colonne c ed e aperte e possibile rottura d5.",
         "Perché il Bianco dovrebbe accettare volontariamente un pedone d isolato?",
-        "Il re nero è ancora al centro e il tuo centro è pronto. Colpisci per primo."
+        "Il re nero è ancora al centro e il tuo centro è pronto. Colpisci per primo.",
+        "Arrivaci da solo: raggiungi la struttura Carlsbad dalla prima mossa e senti quando il cambio è giusto.",
+        "L’attacco di minoranza è pronto e il Nero ha giocato …a6. Fissa il bersaglio prima di b4."
       ],
       "why": {
         "2": "b4 inizia la marcia verso b5. Se il Nero cambia lì, restano un pedone c6 arretrato o una colonna aperta come bersaglio a lungo termine.",
         "3": "Non devi vincere la corsa delle maggioranze. Dopo bxc6 …bxc6, c6 diventa fisso, arretrato e attaccabile da torri, donna e cavallo.",
         "6": "Il pedone è debole in un finale tranquillo, quindi usa subito i benefici dinamici: attività, pressione sulle colonne c ed e e rotture prima della semplificazione.",
-        "7": "e5 scaccia il cavallo f6 prima che il Nero arrocchi o colpisca con …c5. Aprire il centro con il re in e8 rafforza ogni pezzo bianco sviluppato."
+        "7": "e5 scaccia il cavallo f6 prima che il Nero arrocchi o colpisca con …c5. Aprire il centro con il re in e8 rafforza ogni pezzo bianco sviluppato.",
+        "9": "a4! impedisce …b5 e prepara b4-b5 sotto controllo. L’attacco funziona perché il lato di donna nero viene fissato prima del contatto."
       },
       "options": {
         "3": [
@@ -68,6 +85,19 @@
           "I pedoni isolati non possono mai essere catturati",
           "Garantisce un finale migliore"
         ]
+      },
+      "notes": {
+        "8": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
+          "6": "L’alfiere esce prima che e3 chiuda la diagonale e inchioda il cavallo f6.",
+          "8": "Il Nero si è impegnato con …c6. Cambia ora per creare la mappa Carlsbad.",
+          "10": "e3 sostiene d4 e apre l’alfiere prima del lento piano di minoranza.",
+          "12": "Ad3 guarda il lato di re mentre i pedoni di donna preparano la marcia.",
+          "14": "Cf3 controlla e5 e rende difficile la liberazione nera.",
+          "16": "Arrocca prima: l’attacco di minoranza richiede re sicuro e torri collegate."
+        }
       }
     },
     "queens-gambit-3": {
@@ -80,14 +110,17 @@
         "Cambridge Springs: …Qa5 libera il cavallo f6 dall’inchiodatura, inchioda il tuo cavallo c3 e prepara …Ne4 o …Bb4. Rispetta la pressione.",
         "Qual è l’atteggiamento più sano contro …Qa5?",
         "Il Nero ha concatenato i pedoni del lato di donna per tenere il bottino. Spezza la catena.",
-        "L’alfiere nero è corso in g4 per inchiodare. Zigzaga verso le debolezze che ha abbandonato."
+        "L’alfiere nero è corso in g4 per inchiodare. Zigzaga verso le debolezze che ha abbandonato.",
+        "Arrivaci da solo: raggiungi la posizione della trappola dell’Elefante e ricorda il vero valore dell’inchiodatura.",
+        "Il Bianco ha preso la donna “gratis”. Gioca lo scacco che fa funzionare la trappola."
       ],
       "why": {
         "1": "Dopo …Nxd5! Bxd8, il Nero gioca …Bb4+, vince la donna in d2 e poi riprende l’alfiere in d8. Il cavallo “inchiodato” non era davvero paralizzato.",
         "2": "Nxd5! offre la donna. Se Bxd8, …Bb4+ forza Qd2, …Bxd2+ e solo dopo Kxd2 il Nero gioca …Kxd8: vince un pezzo.",
         "4": "Mosse come Nd2 o Qc2 rispondono alla vera minaccia: la pressione su c3. Neutralizzata l’inchiodatura, l’uscita precoce della donna può diventare un bersaglio.",
         "5": "axb5 strappa il sostegno. Se il Nero riprende, b7 e c6 lasciano la lunga diagonale, e Qf3 può infilzare la torre a8; l’avidità diventa un disastro strutturale.",
-        "6": "Qb3! colpisce b7 e f7 mentre l’alfiere è lontano dal lato di donna. Il Nero non può cacciare la donna e difendere entrambi i punti deboli."
+        "6": "Qb3! colpisce b7 e f7 mentre l’alfiere è lontano dal lato di donna. Il Nero non può cacciare la donna e difendere entrambi i punti deboli.",
+        "8": "Ab4+! è il punto. Lo scacco forza una sequenza in cui il Nero riprende la donna con interesse prima di riprendere in d8."
       },
       "options": {
         "1": [
@@ -100,6 +133,112 @@
           "Attaccare la donna a ogni costo, anche lasciando pezzi",
           "Ignorare l’inchiodatura perché non conta mai"
         ]
+      },
+      "notes": {
+        "7": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
+          "6": "L’alfiere esce prima che e3 chiuda la diagonale e inchioda il cavallo f6.",
+          "8": "Il cambio sembra sicuro, ma ricorda: l’inchiodatura su f6 può essere un miraggio."
+        }
+      }
+    },
+    "queens-gambit-setup": {
+      "title": "Costruisci il Gambetto di Donna dalla prima mossa",
+      "intro": "Il Gambetto di Donna è una domanda posta mossa dopo mossa. Costruisci la risposta con le tue mani: prima guidato, poi a memoria, poi contro le principali risposte del Nero.",
+      "steps": [
+        "Questa è la struttura obiettivo: pressione di c4, entrambi i cavalli sviluppati, alfiere fuori dalla catena e re arroccato. Costruiscila ora.",
+        "Gioca la struttura classica del Gambetto — ogni mossa ha una ragione.",
+        "Ora a memoria. Stessa domanda, stesso sviluppo, senza frecce.",
+        "Perché Ag5 di solito viene prima di e3?",
+        "Il Nero accetta con …dxc4. Segui le frecce: recupera il prestito senza perdere tempo.",
+        "La linea del Gambetto Accettato a memoria.",
+        "Il Nero sceglie la slava …c6. A memoria — usa la pulita struttura del cambio.",
+        "Il Nero colpisce con la Tarrasch …c5. A memoria — cambia, poi pressa d5.",
+        "Il Nero inizia con …Cf6 e trasporta più tardi. A memoria — riconosci la stessa struttura.",
+        "Hai visto cinque risposte diverse. La domanda è sempre c4; la risposta cambia solo se il Nero accetta, sceglie la slava, colpisce con …c5 o ritarda …d5. Poi: le mappe strategiche."
+      ],
+      "why": {
+        "3": "La catena c4-d4-e3 è forte, ma chiude dentro l’alfiere c1. Sviluppalo prima, inchioda f6 e poi chiudi volontariamente la catena."
+      },
+      "options": {
+        "3": [
+          "L’alfiere deve uscire prima che e3 chiuda la sua diagonale",
+          "Ag5 vince la donna nera per forza",
+          "e3 è illegale dopo …Cf6"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
+          "6": "L’alfiere esce prima che e3 chiuda la diagonale e inchioda il cavallo f6.",
+          "8": "e3 sostiene il centro e apre l’alfiere di case chiare.",
+          "10": "Cf3 sviluppa naturalmente e controlla entrambe le rotture centrali.",
+          "12": "L’alfiere sceglie d3: attivo, centralizzato e pronto a riprendere in c4.",
+          "14": "Arrocca prima di aprire. Il centro è forte solo se il tuo re è sicuro."
+        },
+        "2": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
+          "6": "L’alfiere esce prima che e3 chiuda la diagonale e inchioda il cavallo f6.",
+          "8": "e3 sostiene il centro e apre l’alfiere di case chiare.",
+          "10": "Cf3 sviluppa naturalmente e controlla entrambe le rotture centrali.",
+          "12": "L’alfiere sceglie d3: attivo, centralizzato e pronto a riprendere in c4.",
+          "14": "Arrocca prima di aprire. Il centro è forte solo se il tuo re è sicuro."
+        },
+        "4": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il Nero ha preso il prestito. e3 apre l’alfiere per recuperare subito c4.",
+          "6": "Riprendi subito. Non inseguire mai il pedone ignorando lo sviluppo.",
+          "8": "Cf3 controlla e5 e sviluppa prima dell’espansione centrale.",
+          "10": "Il cavallo sostiene e4, la rottura che trasforma lo spazio in pressione.",
+          "12": "Arrocca, poi usa le colonne semiaperte invece di forzare."
+        },
+        "5": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il Nero ha preso il prestito. e3 apre l’alfiere per recuperare subito c4.",
+          "6": "Riprendi subito. Non inseguire mai il pedone ignorando lo sviluppo.",
+          "8": "Cf3 controlla e5 e sviluppa prima dell’espansione centrale.",
+          "10": "Il cavallo sostiene e4, la rottura che trasforma lo spazio in pressione.",
+          "12": "Arrocca, poi usa le colonne semiaperte invece di forzare."
+        },
+        "6": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
+          "6": "Contro …c6 il cambio è una scelta pulita: il Nero deve dichiarare la struttura.",
+          "8": "Sviluppa fuori dalla futura catena e3 e guarda il lato di re.",
+          "10": "e3 costruisce la base solida dietro d4.",
+          "12": "L’alfiere appartiene a d3, osservando h7 e il centro.",
+          "14": "Cf3 completa lo sviluppo senza bloccare la colonna c.",
+          "16": "Arrocca, poi usa la mappa Carlsbad per scegliere un lato."
+        },
+        "7": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
+          "6": "La Tarrasch sfida subito il centro. Cambia prima e mantieni fluido lo sviluppo.",
+          "8": "Cf3 protegge d4 ed evita che il centro diventi un regalo.",
+          "10": "Fianchetta solo quando il centro è fisso: l’alfiere guarderà d5.",
+          "12": "L’alfiere completa il sistema di pressione contro il pedone isolato.",
+          "14": "Arrocca, poi attacca d5 con i pezzi, non con i pedoni."
+        },
+        "8": {
+          "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
+          "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
+          "4": "Il Nero inizia con …Cf6, ma quando arriva …d5 tornano le stesse regole.",
+          "6": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
+          "8": "L’alfiere esce prima che e3 chiuda la diagonale e inchioda il cavallo f6.",
+          "10": "e3 sostiene il centro e apre l’alfiere di case chiare.",
+          "12": "L’alfiere sceglie d3: attivo, centralizzato e pronto a riprendere in c4.",
+          "14": "Arrocca prima di aprire. Il centro è forte solo se il tuo re è sicuro."
+        }
       }
     }
   },

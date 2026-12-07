@@ -32,12 +32,148 @@ export const CATALAN_INFO: SystemInfo = {
   },
 }
 
+const HOME = after('')
+const CAT_MAIN_LINE = 'd4 d5 c4 e6 Nf3 Nf6 g3 Be7 Bg2 O-O O-O c6 Qc2 b6 Nbd2 Bb7'
+const CAT_TARGET = after(CAT_MAIN_LINE)
+const CAT_OPEN_LINE = 'd4 d5 c4 e6 Nf3 Nf6 g3 dxc4 Bg2 Be7 O-O O-O Qc2 a6 a4 Bd7 Qxc4'
+const CAT_HOLD_LINE = 'd4 d5 c4 e6 Nf3 Nf6 g3 dxc4 Bg2 b5 a4 Bb7 axb5 a6 bxa6'
+const CAT_SLAV_LINE = 'd4 d5 c4 c6 Nf3 Nf6 g3 e6 Bg2 Be7 O-O O-O'
+const CAT_QI_LINE = 'd4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O'
+const CAT_HOLD_SHORT = 'd4 d5 c4 e6 Nf3 Nf6 g3 dxc4 Bg2 b5'
+const CAT_ROOKTRAP_WALK = 'd4 d5 c4 e6 Nf3 Nf6 g3 dxc4 Bg2 Nc6 O-O b5'
+const CAT_CHAIN = after('d4 d5 c4 e6 Nf3 Nf6 g3 dxc4 Bg2 b5 a4 c6')
+const CAT_E4_READY = after('d4 d5 c4 e6 Nf3 Nf6 g3 Be7 Bg2 O-O O-O c6 Qc2 b6 Nbd2 Bb7 Rd1 Nbd7')
+const CAT_DIAG_TACTIC = after('d4 d5 c4 e6 Nf3 Nf6 g3 dxc4 Bg2 Nc6 O-O b5 Ne5 Bb7')
+
+const CAT_MAIN_NOTES = {
+  0: l('d4 takes the centre first; the Catalan is still a Queen’s Gambit at heart.', 'd4 toma primero el centro: la catalana sigue siendo un Gambito de Dama en esencia.'),
+  2: l('c4 asks the central question before Black settles.', 'c4 plantea la pregunta central antes de que las negras se acomoden.'),
+  4: l('Nf3 develops a certain move and controls e5 before committing the bishop.', 'Cf3 desarrolla una jugada segura y controla e5 antes de comprometer al alfil.'),
+  6: l('g3 begins the fianchetto: the bishop will pressure the centre from a safe square.', 'g3 inicia el fianchetto: el alfil presionará el centro desde una casilla segura.'),
+  8: l('Bg2 is the soul of the opening, looking through d5 toward the queenside.', 'Ag2 es el alma de la apertura, mirando a través de d5 hacia el flanco de dama.'),
+  10: l('Castle before opening the diagonal; pressure works best with a safe king.', 'Enroca antes de abrir la diagonal: la presión funciona mejor con el rey seguro.'),
+  12: l('Qc2 supports e4 and watches c4 if Black ever captures it.', 'Dc2 apoya e4 y vigila c4 si las negras alguna vez capturan.'),
+  14: l('The knight uses d2 so c3 stays free and e4 receives another helper.', 'El caballo usa d2 para que c3 quede libre y e4 reciba otro apoyo.'),
+}
+const CAT_OPEN_NOTES = {
+  0: CAT_MAIN_NOTES[0],
+  2: CAT_MAIN_NOTES[2],
+  4: CAT_MAIN_NOTES[4],
+  6: CAT_MAIN_NOTES[6],
+  8: l('Black took the loan. Finish the cathedral first — the pawn is not running away.', 'Las negras tomaron el préstamo. Termina primero la catedral: el peón no va a huir.'),
+  10: l('Castle and only then choose the cleanest way to attack c4.', 'Enroca y solo después elige la forma más limpia de atacar c4.'),
+  12: l('Qc2 attacks the pawn while preparing the central expansion e4.', 'Dc2 ataca el peón mientras prepara la expansión central e4.'),
+  14: l('a4 stops …b5 and keeps Black’s queenside stretched.', 'a4 impide …b5 y mantiene estirado el flanco de dama negro.'),
+  16: l('Recover the pawn. The reward is not greed — it is lasting pressure.', 'Recupera el peón. La recompensa no es avaricia: es presión duradera.'),
+}
+const CAT_HOLD_NOTES = {
+  0: CAT_MAIN_NOTES[0],
+  2: CAT_MAIN_NOTES[2],
+  4: CAT_MAIN_NOTES[4],
+  6: CAT_MAIN_NOTES[6],
+  8: CAT_OPEN_NOTES[8],
+  10: l('Black defends the pawn with …b5. Saw at the chain immediately.', 'Las negras defienden el peón con …b5. Sierra la cadena de inmediato.'),
+  12: l('Capture toward the centre line: loosen c6 and the long diagonal.', 'Captura hacia el centro: afloja c6 y la gran diagonal.'),
+  14: l('Keep ripping the chain while Black is undeveloped.', 'Sigue rompiendo la cadena mientras las negras no están desarrolladas.'),
+}
+const CAT_SLAV_NOTES = {
+  0: CAT_MAIN_NOTES[0],
+  2: CAT_MAIN_NOTES[2],
+  4: CAT_MAIN_NOTES[4],
+  6: CAT_MAIN_NOTES[6],
+  8: CAT_MAIN_NOTES[8],
+  10: CAT_MAIN_NOTES[10],
+}
+const CAT_QI_NOTES = {
+  0: CAT_MAIN_NOTES[0],
+  2: CAT_MAIN_NOTES[2],
+  4: CAT_MAIN_NOTES[4],
+  6: CAT_MAIN_NOTES[6],
+  8: CAT_MAIN_NOTES[8],
+  10: CAT_MAIN_NOTES[10],
+}
+const CAT_HOLD_SHORT_NOTES = {
+  0: CAT_MAIN_NOTES[0],
+  2: CAT_MAIN_NOTES[2],
+  4: CAT_MAIN_NOTES[4],
+  6: CAT_MAIN_NOTES[6],
+  8: CAT_OPEN_NOTES[8],
+}
+const CAT_ROOK_NOTES = {
+  0: CAT_MAIN_NOTES[0],
+  2: CAT_MAIN_NOTES[2],
+  4: CAT_MAIN_NOTES[4],
+  6: CAT_MAIN_NOTES[6],
+  8: CAT_OPEN_NOTES[8],
+  10: CAT_OPEN_NOTES[10],
+}
+
+const CATALAN_SETUP: Lesson = {
+  id: 'catalan-setup',
+  category: 'systems',
+  system: 'catalan',
+  level: 1,
+  side: 'w',
+  title: l('Build the Catalan from move one', 'Construye la catalana desde la primera jugada'),
+  intro: l(
+    'The Catalan only makes sense when the setup is automatic. Build it yourself from move one, then repeat it against the main ways Black accepts, holds or declines the pawn.',
+    'La catalana solo tiene sentido cuando la estructura es automática. Constrúyela tú desde la primera jugada y repítela contra las principales formas negras de aceptar, conservar o declinar el peón.',
+  ),
+  steps: [
+    {
+      kind: 'concept',
+      fen: CAT_TARGET,
+      text: l(
+        'This is the Catalan machine: c4 pressure, knight f3, bishop g2, castled king, and e4 prepared behind it. Now build the machine yourself.',
+        'Esta es la máquina catalana: presión de c4, caballo f3, alfil g2, rey enrocado y e4 preparado detrás. Ahora construye la máquina tú.',
+      ),
+      arrows: arrows('key', 'g2a8'),
+      marks: marks('key', 'd5 c4 e4'),
+    },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: CAT_MAIN_LINE, notes: CAT_MAIN_NOTES, text: l('Play the closed Catalan setup — follow the arrows and learn the move order.', 'Juega la estructura cerrada catalana: sigue las flechas y aprende el orden.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_MAIN_LINE, notes: CAT_MAIN_NOTES, text: l('Now from memory. Same cathedral, no arrows.', 'Ahora de memoria. La misma catedral, sin flechas.') },
+    {
+      kind: 'quiz',
+      fen: after('d4 d5 c4 e6 Nf3 Nf6 g3 dxc4'),
+      text: l('Black has taken c4. Why does Bg2 come before chasing the pawn?', 'Las negras tomaron c4. ¿Por qué Ag2 va antes de perseguir el peón?'),
+      options: [
+        l('The pawn cannot be kept safely, so the long diagonal comes first', 'El peón no puede conservarse seguro, así que la gran diagonal va primero'),
+        l('Bg2 captures the c4 pawn immediately', 'Ag2 captura el peón c4 inmediatamente'),
+        l('White is giving up the pawn forever', 'Las blancas abandonan el peón para siempre'),
+      ],
+      answer: 0,
+      why: l(
+        'The whole opening is built on the g2 bishop. Black usually cannot hold c4 without wrecking the queenside, so development first wins time instead of losing it.',
+        'Toda la apertura se construye sobre el alfil de g2. Las negras normalmente no pueden conservar c4 sin arruinar su flanco de dama, así que desarrollar primero gana tiempo.',
+      ),
+      arrows: [...arrows('route', 'f1g2'), ...arrows('key', 'g2a8')],
+      marks: marks('weak', 'c4'),
+    },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: CAT_OPEN_LINE, notes: CAT_OPEN_NOTES, text: l('Black accepts with …dxc4. Follow the arrows: develop, press, then recover.', 'Las negras aceptan con …dxc4. Sigue las flechas: desarrolla, presiona y recupera.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_OPEN_LINE, notes: CAT_OPEN_NOTES, text: l('The Open Catalan from memory.', 'La catalana abierta de memoria.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_HOLD_LINE, notes: CAT_HOLD_NOTES, text: l('Black tries to keep the pawn with …b5. From memory — attack the chain immediately.', 'Las negras intentan conservar el peón con …b5. De memoria: ataca la cadena enseguida.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_SLAV_LINE, notes: CAT_SLAV_NOTES, text: l('Black chooses a Slav shell with …c6. From memory — the fianchetto still comes.', 'Las negras eligen una coraza eslava con …c6. De memoria: el fianchetto sigue llegando.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_QI_LINE, notes: CAT_QI_NOTES, text: l('Black delays …d5 in Queen’s Indian style. From memory — build the same bishop first.', 'Las negras retrasan …d5 al estilo India de Dama. De memoria: construye primero el mismo alfil.') },
+    {
+      kind: 'concept',
+      fen: CAT_TARGET,
+      text: l(
+        'You have built the Catalan against five replies. If Black takes, attack c4; if Black holds it, undermine the chain; otherwise keep the diagonal and prepare e4.',
+        'Construiste la catalana contra cinco respuestas. Si las negras toman, ataca c4; si lo conservan, socava la cadena; si no, mantén la diagonal y prepara e4.',
+      ),
+      arrows: arrows('key', 'g2a8'),
+      marks: marks('key', 'c4 e4'),
+    },
+  ],
+}
+
 export const CATALAN: Lesson[] = [
+  CATALAN_SETUP,
   {
     id: 'catalan-1',
     category: 'systems',
     system: 'catalan',
-    level: 1,
+    level: 2,
     side: 'w',
     title: l('The Catalan long diagonal', 'La gran diagonal catalana'),
     intro: l(
@@ -150,13 +286,34 @@ export const CATALAN: Lesson[] = [
         arrows: arrows('key', 'a4b5'),
         marks: marks('weak', 'b5 c4'),
       },
+      {
+        kind: 'walk',
+        fen: HOME,
+        side: 'w',
+        mode: 'recall',
+        line: CAT_HOLD_SHORT,
+        notes: CAT_HOLD_SHORT_NOTES,
+        text: l('Get there yourself: reach the moment when Black tries to keep the Catalan pawn with …b5.', 'Llega tú mismo: alcanza el momento en que las negras intentan conservar el peón catalán con …b5.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: CAT_CHAIN,
+        text: l('Black has reinforced b5 with …c6. Keep sawing at the base of the chain.', 'Las negras reforzaron b5 con …c6. Sigue sierrando la base de la cadena.'),
+        moves: uci(CAT_CHAIN, 'axb5'),
+        why: l(
+          'axb5! opens the queenside before Black is ready. Every exchange around c4 and b5 wakes the g2 bishop and makes the borrowed pawn expensive.',
+          '¡axb5! abre el flanco de dama antes de que las negras estén listas. Cada cambio alrededor de c4 y b5 despierta al alfil de g2 y encarece el peón prestado.',
+        ),
+        arrows: arrows('key', 'a4b5 g2a8'),
+        marks: marks('weak', 'b5 c6 c4'),
+      },
     ],
   },
   {
     id: 'catalan-2',
     category: 'systems',
     system: 'catalan',
-    level: 2,
+    level: 3,
     side: 'w',
     title: l('Pressure, recovery and expansion', 'Presión, recuperación y expansión'),
     intro: l(
@@ -260,13 +417,34 @@ export const CATALAN: Lesson[] = [
         arrows: arrows('key', 'g2a8'),
         marks: marks('weak', 'c6 c4 a8'),
       },
+      {
+        kind: 'walk',
+        fen: HOME,
+        side: 'w',
+        mode: 'recall',
+        line: CAT_MAIN_LINE,
+        notes: CAT_MAIN_NOTES,
+        text: l('Get there yourself: build the closed Catalan position that is ready for the e4 expansion.', 'Llega tú mismo: construye la posición catalana cerrada lista para la expansión e4.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: CAT_E4_READY,
+        text: l('Qc2, Nbd2 and Rd1 are in place. Open the centre now.', 'Dc2, Cbd2 y Td1 están listos. Abre el centro ahora.'),
+        moves: uci(CAT_E4_READY, 'e4'),
+        why: l(
+          'e4! is the prepared break. With every piece behind it, the centre opens against Black’s cramped pieces instead of simply giving Black a target.',
+          '¡e4! es la ruptura preparada. Con todas las piezas detrás, el centro se abre contra las piezas negras en vez de regalarles un objetivo.',
+        ),
+        arrows: arrows('key', 'e2e4'),
+        marks: marks('key', 'e4 d5'),
+      },
     ],
   },
   {
     id: 'catalan-3',
     category: 'systems',
     system: 'catalan',
-    level: 3,
+    level: 4,
     side: 'w',
     title: l('Catalan tactical shots', 'Golpes tácticos catalanes'),
     intro: l(
@@ -357,6 +535,27 @@ export const CATALAN: Lesson[] = [
         ),
         arrows: [...arrows('plan', 'd1a4 d1c2 a2a4'), ...arrows('route', 'f3e5')],
         marks: marks('weak', 'c4'),
+      },
+      {
+        kind: 'walk',
+        fen: HOME,
+        side: 'w',
+        mode: 'recall',
+        line: CAT_ROOKTRAP_WALK,
+        notes: CAT_ROOK_NOTES,
+        text: l('Get there yourself: reach the loose-queenside position where the long diagonal becomes a weapon.', 'Llega tú mismo: alcanza la posición de flanco de dama flojo donde la gran diagonal se vuelve arma.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: CAT_DIAG_TACTIC,
+        text: l('The knight on c6 is the only screen. Remove it, then use the diagonal if Black recaptures.', 'El caballo de c6 es la única pantalla. Retíralo y usa la diagonal si las negras recapturan.'),
+        moves: uci(CAT_DIAG_TACTIC, 'Nxc6 Bxc6 Bxc6+'),
+        why: l(
+          'Nxc6! removes the defender. If the bishop recaptures, Bxc6+ uses the long diagonal with check — the tactical point of weakening …b5.',
+          '¡Cxc6! elimina al defensor. Si el alfil recaptura, Axc6+ usa la gran diagonal con jaque: el punto táctico de debilitar …b5.',
+        ),
+        arrows: arrows('key', 'e5c6 g2c6'),
+        marks: marks('weak', 'c6 a8'),
       },
     ],
   },

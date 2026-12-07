@@ -11,12 +11,15 @@
         "Gdy czarne uderzają w mur przez c5, odpowiedz c3 — bez paniki i bez zbijania bez powodu. Chodzi o utrzymanie d4. Jeśli wymiana nastąpi później, odbij pionem e, kiedy możesz.",
         "Czarne skoczyły na e4 zbyt wcześnie. Pokaż, dlaczego twój mur był strzeżony.",
         "Jaki jest największy koszt pozycyjny Stonewalla?",
-        "Kontrgra czarnych jest logiczna: uderzyć d4 przez c5, zająć e4, wymienić dobrego gońca d3 albo zamknąć cię przez …f5. Antidotum to cierpliwość: pilnuj e4, zachowaj d4 i poprawiaj powoli przed ofiarą."
+        "Kontrgra czarnych jest logiczna: uderzyć d4 przez c5, zająć e4, wymienić dobrego gońca d3 albo zamknąć cię przez …f5. Antidotum to cierpliwość: pilnuj e4, zachowaj d4 i poprawiaj powoli przed ofiarą.",
+        "Dotrzyj tam sam: zbuduj wymarzoną pozycję Stonewall od pierwszego ruchu, bez pomocy.",
+        "Mur jest gotowy. Zajmij pole, które miał kontrolować."
       ],
       "why": {
         "2": "e4 jest dziurą w murze. Nd2 osłania ją, zanim czarne jej użyją; bez tej ochrony …Ne4 staje się trwałym przeciwwagą. Cichy ruch chroni równowagę całego systemu.",
         "5": "Nxe4! zaczyna właściwą sekwencję. Po …dxe4, Bxe4 odzyskuje piona i białe zachowują czystego dodatkowego piona centralnego. Skoczek d2 nie był bierny — pilnował drzwi systemu.",
-        "6": "Mur stoi na czarnych polach, więc goniec jasnych pól ma mało miejsca, a e4 nie ma pionowej ochrony. Akceptujesz obie wady, bo e5, atak na króla i solidne centrum rekompensują."
+        "6": "Mur stoi na czarnych polach, więc goniec jasnych pól ma mało miejsca, a e4 nie ma pionowej ochrony. Akceptujesz obie wady, bo e5, atak na króla i solidne centrum rekompensują.",
+        "9": "Ne5! jest sednem całej struktury. Twoje piony strzegą pola, żaden pion nie przepędzi skoczka, a atak zaczyna krążyć wokół h7."
       },
       "options": {
         "2": [
@@ -29,6 +32,18 @@
           "Goniec c1 jest zły, a e4 trwałą dziurą",
           "Białe tracą pion d4 siłą"
         ]
+      },
+      "notes": {
+        "8": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
+          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
+          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
+          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
+          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+        }
       }
     },
     "stonewall-2": {
@@ -42,14 +57,17 @@
         "Czarne właśnie rzuciły wyzwanie d4 przez …c5. Daj muru brakującą cegłę.",
         "Dlaczego c3 jest zwykle lepsze niż bicie na c5?",
         "Jeśli czarne nigdy nie stawiają piona na d5, mur nie ma się o co oprzeć. Zmień bieg: c3 podpiera centrum, potem e4 i e5 zdobywają przestrzeń. System jest strukturą, nie religią.",
-        "Co powinieneś zrobić przed rozpoczęciem ofiary Stonewall?"
+        "Co powinieneś zrobić przed rozpoczęciem ofiary Stonewall?",
+        "Dotrzyj tam sam: zbuduj mur, osadź skoczka i podnieś wieżę z pozycji początkowej.",
+        "Podniesienie wieży odciągnęło czarnego skoczka. Dokończ obliczenie ataku."
       ],
       "why": {
         "1": "Po fxe5 pion nie jest już z tyłu na f4: to klin wbity w obóz czarnych. Jeśli skoczek musi odejść z f6, h7 traci najlepszego strażnika, a atak hetmana i gońca staje się realny.",
         "3": "e4! jest ukrytym drugim planem. Gdy czarne tracą czas na łatanie króla, centrum jest słabo bronione. Otwarcie aktywuje ciche figury za murem, zanim czarne się zorganizują.",
         "4": "c3! wzmacnia d4 zamiast rozładowywać napięcie. Stonewall działa tylko wtedy, gdy centralna cegła stoi; potem rozwijasz się spokojnie i wybierasz właściwe odbicie później.",
         "5": "Twój pion d4 jest sercem muru. Wymiana bez potrzeby pozwala czarnym odbić figurą rozwijającą się i otwiera grę, gdy twoje figury atakujące wciąż są w domu.",
-        "7": "Atak Stonewall działa, gdy obrońcy znikają, zwykle skoczek f6, oraz gdy ciężkie figury naprawdę mogą dotrzeć do linii h. Bez tych faktów ofiara tylko oddaje materiał."
+        "7": "Atak Stonewall działa, gdy obrońcy znikają, zwykle skoczek f6, oraz gdy ciężkie figury naprawdę mogą dotrzeć do linii h. Bez tych faktów ofiara tylko oddaje materiał.",
+        "9": "Bxh7+! otwiera króla, bo wieża może wejść z szachem. Rh3+ zmusza go do powrotu, a Ng6 atakuje hetmana, zaciskając siatkę matową."
       },
       "options": {
         "1": [
@@ -67,6 +85,20 @@
           "Zawsze poświęcać na h7, gdy czarne roszują",
           "Najpierw wymienić gońca d3, bo przeszkadza atakowi"
         ]
+      },
+      "notes": {
+        "8": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
+          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
+          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
+          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
+          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4.",
+          "16": "Osadź skoczka na e5. To pierwsza stacja ataku, dla której zbudowano mur.",
+          "18": "Wieża wchodzi na f3, ponieważ pion f zwolnił pole. Następne jest h3."
+        }
       }
     },
     "stonewall-3": {
@@ -79,14 +111,17 @@
         "Twoja wieża już jest na h3, a czarne zabrały piona e5. Ukarcz pustą linię h.",
         "Czarne próbowały zamknąć hetmana przez …g6 i …f6. Zburz ten mur.",
         "Co łączy zwycięskie taktyki Stonewall?",
-        "Nie zakochuj się w ofierze. Jeśli czarne trzymają skoczka na f6, kontrolują h7 albo blokują gońca, najpierw popraw najsłabszą figurę — często gońca c1 — i czekaj na sygnał."
+        "Nie zakochuj się w ofierze. Jeśli czarne trzymają skoczka na f6, kontrolują h7 albo blokują gońca, najpierw popraw najsłabszą figurę — często gońca c1 — i czekaj na sygnał.",
+        "Dotrzyj tam sam: osiągnij pozycję ataku hetmanem i skoczkiem, która czyni Nxg6 możliwym.",
+        "Czarna wieża jest związana na f7, a goniec się cofnął. Rozerwij centrum."
       ],
       "why": {
         "1": "Bxh7+! usuwa ostatniego piona przed królem. Czarne nie mogą go zbić, bo skoczek g5 broni h7, więc król musi cofnąć się do rogu — dokładnie tam, gdzie chce go zakończenie.",
         "2": "Qh5! ignoruje dywersję, bo mat jest szybszy. Bg6+ ściąga króla z powrotem, a Qh7 kończy: hetmana osłania skoczek na g5.",
         "3": "Goniec nie musi przeżyć. Bxh7+ i Bg6+ czyszczą drogę hetmanowi, podczas gdy wieża czeka na h3. Gdy goniec zasłania na g5, Qh7 nadal jest matem, bo cała linia h należy do ciebie.",
         "4": "Nxg6! rozrywa czarne pola wokół króla. Czarne wolą Rf7 od zbicia skoczka, ale teraz Rf3 dodaje ciężką artylerię. Atak trwa, bo wszystkie figury już tam celowały.",
-        "5": "Wzór to koordynacja plus brak obrony. Jeśli skoczek wciąż broni h7 z f6 albo …f5 może zablokować gońca, zwolnij. Jeśli ci obrońcy znikają, policz ofiarę."
+        "5": "Wzór to koordynacja plus brak obrony. Jeśli skoczek wciąż broni h7 z f6 albo …f5 może zablokować gońca, zwolnij. Jeśli ci obrońcy znikają, policz ofiarę.",
+        "8": "f5! atakuje obrońcę e6, gdy hetman i skoczek duszą króla. Po otwarciu centrum rozproszone czarne figury nie obronią obu skrzydeł."
       },
       "options": {
         "5": [
@@ -94,6 +129,115 @@
           "Białe zawsze wygrywają, bo zły goniec jest skrycie silny",
           "Działają nawet wtedy, gdy czarne mogą zablokować gońca przez …f5"
         ]
+      },
+      "notes": {
+        "7": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
+          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
+          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
+          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
+          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4.",
+          "16": "Osadź skoczka na e5. To pierwsza stacja ataku, dla której zbudowano mur.",
+          "18": "Hetman dołącza do ataku przed wieżą. Czarne już muszą martwić się o h7.",
+          "20": "Wejdź na h6: hetman unieruchamia g6 i czeka na taktyczny sygnał."
+        }
+      }
+    },
+    "stonewall-setup": {
+      "title": "Zbuduj Stonewall od pierwszego ruchu",
+      "intro": "Mur staje się twój dopiero wtedy, gdy twoje ręce potrafią go zbudować. Zagraj go od pierwszego ruchu: najpierw z prowadzeniem, potem z pamięci, a następnie przeciwko obronnym kolejnościom zmieniającym rytm.",
+      "steps": [
+        "To jest cel: piony na c3, d4, e3 i f4, skoczki na d2 i f3, goniec na d3, bezpieczny król. Osiem ruchów białych. Teraz zbuduj to sam.",
+        "Zagraj cały mur — podążaj za strzałkami i czytaj, dlaczego każdy ruch ma znaczenie.",
+        "Teraz z pamięci. Ten sam mur, bez strzałek.",
+        "Dlaczego w tym ustawieniu f4 jest przed Nf3?",
+        "Czarne wybierają …g6 bez …d5. Podążaj za strzałkami: Stonewall zamienia się w zdobycz przestrzeni w centrum.",
+        "Kolejność z …g6 z pamięci.",
+        "Czarne rozwijają …Be7 przed …c5. Z pamięci — ten sam mur, inny rytm.",
+        "Czarne używają aktywniejszego …Bd6. Z pamięci — zachowaj te same priorytety.",
+        "Czarne fianchettują przez …b6 po …c5. Z pamięci — mur się nie zmienia.",
+        "Zbudowałeś go na pięć sposobów. Przeciw …d5 mur to f4-e3-d4-c3; przeciw …g6 bez …d5 przełącz się na e4. Potem poznasz zastosowanie muru."
+      ],
+      "why": {
+        "3": "Pion idący o dwa pola przechodzi przez f3. Gdy skoczek stoi tam, f2-f4 jest niemożliwe, więc mur trzeba zbudować przed rozwinięciem skoczka."
+      },
+      "options": {
+        "3": [
+          "Skoczek na f3 stałby na drodze piona do f4",
+          "f4 natychmiast matuje czarnego króla",
+          "Skoczek zawsze musi wyjść przed każdym ruchem piona"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
+          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
+          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
+          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
+          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+        },
+        "2": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
+          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
+          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
+          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
+          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+        },
+        "4": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "Czarne fianchettują, więc c3 najpierw wspiera inny plan centralny.",
+          "8": "Skoczek i tak idzie na d2, kryjąc e4 i c4.",
+          "10": "Bez czarnego piona na d5 zapomnij o f4: e4 jest właściwą zdobyczą przestrzeni."
+        },
+        "5": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "Czarne fianchettują, więc c3 najpierw wspiera inny plan centralny.",
+          "8": "Skoczek i tak idzie na d2, kryjąc e4 i c4.",
+          "10": "Bez czarnego piona na d5 zapomnij o f4: e4 jest właściwą zdobyczą przestrzeni."
+        },
+        "6": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
+          "8": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
+          "10": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
+          "12": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
+          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+        },
+        "7": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
+          "8": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
+          "10": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
+          "12": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
+          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+        },
+        "8": {
+          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
+          "4": "Bd3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
+          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
+          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
+          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
+          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+        }
       }
     }
   },

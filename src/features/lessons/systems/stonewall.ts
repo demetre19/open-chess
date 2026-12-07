@@ -18,12 +18,121 @@ const SW_GREEK_START = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 
 const SW_GREEK_CONTINUE = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Nxe5 fxe5 Nd7 Nf3 f6 Ng5 cxd4 Bxh7+ Kh8')
 const SW_NG6 = after('d4 d5 e3 Nf6 Bd3 e6 Nd2 Be7 f4 O-O Ngf3 c5 c3 Nc6 O-O Qc7 Ne5 Ne8 Qh5 g6 Qh6 f6')
 
+const HOME = after('')
+const SW_SETUP_LINE = 'd4 d5 e3 Nf6 Bd3 e6 f4 c5 c3 Nc6 Nf3 Be7 O-O O-O Nbd2 Qc7'
+const SW_TARGET = after(SW_SETUP_LINE)
+const SW_KID_LINE = 'd4 Nf6 e3 g6 Bd3 Bg7 c3 O-O Nd2 d6 e4 Nbd7'
+const SW_CLASSICAL_LINE = 'd4 d5 e3 Nf6 Bd3 e6 f4 Be7 Nf3 O-O O-O c5 c3 Nc6 Nbd2 Qc7'
+const SW_BD6_LINE = 'd4 d5 e3 Nf6 Bd3 e6 f4 Bd6 Nf3 O-O O-O c5 c3 Nc6 Nbd2 Qc7'
+const SW_B6_LINE = 'd4 d5 e3 Nf6 Bd3 e6 f4 c5 c3 b6 Nf3 Bb7 O-O Be7 Nbd2 O-O'
+const SW_R3_WALK = SW_SETUP_LINE + ' Ne5 Bd7 Rf3'
+const SW_NG6_WALK = SW_SETUP_LINE + ' Ne5 Ne8 Qh5 g6 Qh6 f6'
+const SW_LIFT_ATTACK = after(SW_SETUP_LINE + ' Ne5 Ne8 Rf3 f6')
+const SW_NG6_BREAK = after(SW_NG6_WALK + ' Nxg6 Rf7 Rf3 Bd8')
+
+const SW_MAIN_NOTES = {
+  0: l('d4 takes the centre first — the wall needs a central brick to lean on.', 'd4 toma primero el centro: el muro necesita un ladrillo central como apoyo.'),
+  2: l('e3 reinforces d4 and opens the bishop that will point at Black’s king.', 'e3 refuerza d4 y abre al alfil que apuntará al rey negro.'),
+  4: l('Bd3 comes before the wall: the bishop already stares at h7.', 'Ad3 viene antes del muro: el alfil ya mira a h7.'),
+  6: l('f4 is the wall. It controls e5, the square your knight wants to own.', 'f4 es el muro. Controla e5, la casilla que tu caballo quiere dominar.'),
+  8: l('c3 keeps d4 standing when Black attacks it with …c5.', 'c3 mantiene d4 en pie cuando las negras lo atacan con …c5.'),
+  10: l('The king’s knight develops behind the wall and adds another guard to e5.', 'El caballo de rey se desarrolla tras el muro y añade otra defensa a e5.'),
+  12: l('Castle before attacking: the rook may later lift along the third rank.', 'Enroca antes de atacar: la torre puede subir luego por la tercera fila.'),
+  14: l('The other knight chooses d2 because c3 belongs to the pawn. From d2 it guards e4.', 'El otro caballo elige d2 porque c3 es del peón. Desde d2 protege e4.'),
+}
+const SW_DELAYED_NOTES = {
+  0: SW_MAIN_NOTES[0],
+  2: SW_MAIN_NOTES[2],
+  4: SW_MAIN_NOTES[4],
+  6: SW_MAIN_NOTES[6],
+  8: SW_MAIN_NOTES[10],
+  10: SW_MAIN_NOTES[12],
+  12: SW_MAIN_NOTES[8],
+  14: SW_MAIN_NOTES[14],
+}
+const SW_KID_NOTES = {
+  0: SW_MAIN_NOTES[0],
+  2: SW_MAIN_NOTES[2],
+  4: SW_MAIN_NOTES[4],
+  6: l('Black fianchettoes, so c3 first supports a different central plan.', 'Las negras fianchettan, así que c3 primero apoya otro plan central.'),
+  8: l('The knight still comes to d2, keeping e4 and c4 covered.', 'El caballo sigue yendo a d2, cubriendo e4 y c4.'),
+  10: l('Without a black pawn on d5, forget f4: e4 is the correct space grab.', 'Sin peón negro en d5, olvida f4: e4 es la conquista correcta de espacio.'),
+}
+const SW_R3_NOTES = {
+  ...SW_MAIN_NOTES,
+  16: l('Plant the knight on e5. It is the first attacking station the wall was built for.', 'Planta el caballo en e5. Es la primera estación de ataque para la que se construyó el muro.'),
+  18: l('The rook climbs to f3 because the f-pawn vacated the square. h3 is next.', 'La torre sube a f3 porque el peón f despejó la casilla. h3 es lo siguiente.'),
+}
+const SW_NG6_NOTES = {
+  ...SW_MAIN_NOTES,
+  16: SW_R3_NOTES[16],
+  18: l('The queen joins the attack before the rook. Black must already worry about h7.', 'La dama se une al ataque antes que la torre. Las negras ya deben preocuparse por h7.'),
+  20: l('Step into h6: the queen pins down g6 and waits for the tactical trigger.', 'Entra en h6: la dama inmoviliza g6 y espera el detonante táctico.'),
+}
+
+const STONEWALL_SETUP: Lesson = {
+  id: 'stonewall-setup',
+  category: 'systems',
+  system: 'stonewall',
+  level: 1,
+  side: 'w',
+  title: l('Build the Stonewall from move one', 'Construye el Stonewall desde la primera jugada'),
+  intro: l(
+    'The wall only becomes yours when your hands can build it. Play it from move one: first guided, then from memory, then against the defensive move orders that change the timing.',
+    'El muro solo es tuyo cuando tus manos saben construirlo. Juégalo desde la primera jugada: primero guiado, luego de memoria y después contra los órdenes defensivos que cambian el ritmo.',
+  ),
+  steps: [
+    {
+      kind: 'concept',
+      fen: SW_TARGET,
+      text: l(
+        'This is the target: pawns on c3, d4, e3 and f4, knights on d2 and f3, bishop on d3, king safe. Eight white moves. Now build it yourself.',
+        'Este es el objetivo: peones en c3, d4, e3 y f4, caballos en d2 y f3, alfil en d3 y rey seguro. Ocho jugadas blancas. Ahora constrúyelo tú.',
+      ),
+      marks: marks('key', 'c3 d4 e3 f4 e5'),
+    },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, text: l('Play the whole wall — follow the arrows and read why every move matters.', 'Juega todo el muro: sigue las flechas y lee por qué importa cada jugada.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, text: l('Now from memory. Same wall, no arrows.', 'Ahora de memoria. El mismo muro, sin flechas.') },
+    {
+      kind: 'quiz',
+      fen: after('d4 d5 e3 Nf6 Bd3 e6'),
+      text: l('Why does f4 come before Nf3 in this setup?', '¿Por qué f4 va antes que Cf3 en esta estructura?'),
+      options: [
+        l('A knight on f3 would stand in the pawn’s path to f4', 'Un caballo en f3 estaría en el camino del peón hacia f4'),
+        l('f4 checkmates the black king immediately', 'f4 da mate inmediato al rey negro'),
+        l('The knight must always develop before every pawn move', 'El caballo debe desarrollarse siempre antes de cualquier peón'),
+      ],
+      answer: 0,
+      why: l(
+        'A pawn moving two squares passes through f3. Once the knight sits there, f2–f4 is impossible, so the wall must be built before the knight develops.',
+        'Un peón que avanza dos casillas pasa por f3. Cuando el caballo está ahí, f2-f4 es imposible, así que el muro debe construirse antes de desarrollarlo.',
+      ),
+      arrows: [...arrows('key', 'f2f4'), ...arrows('route', 'g1f3')],
+    },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: SW_KID_LINE, notes: SW_KID_NOTES, text: l('Black chooses …g6 and no …d5. Follow the arrows: the Stonewall becomes a central space grab.', 'Las negras eligen …g6 y no …d5. Sigue las flechas: el Stonewall se convierte en conquista central.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_KID_LINE, notes: SW_KID_NOTES, text: l('The …g6 move order from memory.', 'El orden con …g6 de memoria.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_CLASSICAL_LINE, notes: SW_DELAYED_NOTES, text: l('Black develops …Be7 before …c5. From memory — same wall, different timing.', 'Las negras desarrollan …Ae7 antes de …c5. De memoria: mismo muro, otro ritmo.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_BD6_LINE, notes: SW_DELAYED_NOTES, text: l('Black uses the more active …Bd6. From memory — keep the same priorities.', 'Las negras usan la más activa …Ad6. De memoria: mantén las mismas prioridades.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_B6_LINE, notes: SW_MAIN_NOTES, text: l('Black fianchettoes with …b6 after …c5. From memory — the wall does not change.', 'Las negras fianchettan con …b6 tras …c5. De memoria: el muro no cambia.') },
+    {
+      kind: 'concept',
+      fen: SW_TARGET,
+      text: l(
+        'You have built it five ways. Against …d5 the wall is f4–e3–d4–c3; against …g6 without …d5, switch to e4. Next you learn what the wall is for.',
+        'Lo construiste de cinco maneras. Contra …d5 el muro es f4-e3-d4-c3; contra …g6 sin …d5, cambia a e4. Ahora aprenderás para qué sirve el muro.',
+      ),
+      marks: marks('key', 'c3 d4 e3 f4 e5'),
+    },
+  ],
+}
+
 export const STONEWALL: Lesson[] = [
+  STONEWALL_SETUP,
   {
     id: 'stonewall-1',
     category: 'systems',
     system: 'stonewall',
-    level: 1,
+    level: 2,
     side: 'w',
     title: l('The Stonewall: build the wall', 'El Stonewall: construye el muro'),
     intro: l(
@@ -124,13 +233,34 @@ export const STONEWALL: Lesson[] = [
         arrows: arrows('threat', 'c5d4 f6e4 f7f5'),
         marks: marks('key', 'd4 e4'),
       },
+      {
+        kind: 'walk',
+        fen: HOME,
+        side: 'w',
+        mode: 'recall',
+        line: SW_SETUP_LINE,
+        notes: SW_MAIN_NOTES,
+        text: l('Get there yourself: build the dream Stonewall position from move one, without help.', 'Llega tú mismo: construye la posición soñada del Stonewall desde la primera jugada, sin ayuda.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: SW_BASE,
+        text: l('The wall is complete. Occupy the square it was built to control.', 'El muro está completo. Ocupa la casilla que fue construido para controlar.'),
+        moves: uci(SW_BASE, 'Ne5'),
+        why: l(
+          'Ne5! is the point of the whole structure. Your pawns guard the square, the knight cannot be chased by a pawn, and the attack starts revolving around h7.',
+          '¡Ce5! es la idea de toda la estructura. Tus peones defienden la casilla, ningún peón puede expulsar al caballo y el ataque empieza a girar alrededor de h7.',
+        ),
+        arrows: arrows('key', 'f3e5'),
+        marks: marks('key', 'e5 h7'),
+      },
     ],
   },
   {
     id: 'stonewall-2',
     category: 'systems',
     system: 'stonewall',
-    level: 2,
+    level: 3,
     side: 'w',
     title: l('Stonewall plans: lift and break', 'Planes del Stonewall: sube y rompe'),
     intro: l(
@@ -241,13 +371,34 @@ export const STONEWALL: Lesson[] = [
         arrows: arrows('threat', 'd3h7 f1f3'),
         marks: marks('key', 'f6 h7'),
       },
+      {
+        kind: 'walk',
+        fen: HOME,
+        side: 'w',
+        mode: 'recall',
+        line: SW_R3_WALK,
+        notes: SW_R3_NOTES,
+        text: l('Get there yourself: build the wall, plant the knight and lift the rook from the starting position.', 'Llega tú mismo: construye el muro, planta el caballo y sube la torre desde la posición inicial.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: SW_LIFT_ATTACK,
+        text: l('The rook lift has dragged Black’s knight away. Finish the attacking calculation.', 'La subida de torre alejó al caballo negro. Termina el cálculo de ataque.'),
+        moves: uci(SW_LIFT_ATTACK, 'Bxh7+ Kxh7 Rh3+ Kg8 Ng6'),
+        why: l(
+          'Bxh7+! opens the king because the rook can swing across with check. Rh3+ forces it back, and Ng6 attacks the queen while the mate net tightens.',
+          '¡Axh7+! abre al rey porque la torre puede cruzar con jaque. Th3+ lo obliga a volver y Cg6 ataca a la dama mientras la red de mate se cierra.',
+        ),
+        arrows: arrows('key', 'd3h7 f3h3 e5g6'),
+        marks: marks('key', 'h7 h3 g6'),
+      },
     ],
   },
   {
     id: 'stonewall-3',
     category: 'systems',
     system: 'stonewall',
-    level: 3,
+    level: 4,
     side: 'w',
     title: l('Stonewall traps and king hunts', 'Trampas y cazas del rey del Stonewall'),
     intro: l(
@@ -338,6 +489,27 @@ export const STONEWALL: Lesson[] = [
         ),
         arrows: arrows('route', 'c1d2 d2e1 e1h4'),
         marks: marks('weak', 'c1'),
+      },
+      {
+        kind: 'walk',
+        fen: HOME,
+        side: 'w',
+        mode: 'recall',
+        line: SW_NG6_WALK,
+        notes: SW_NG6_NOTES,
+        text: l('Get there yourself: reach the queen-and-knight attacking position that makes Nxg6 possible.', 'Llega tú mismo: alcanza la posición de ataque con dama y caballo que hace posible Cxg6.'),
+      },
+      {
+        kind: 'puzzle',
+        fen: SW_NG6_BREAK,
+        text: l('Black’s rook is tied to f7 and the bishop retreated. Rip the centre open.', 'La torre negra quedó atada a f7 y el alfil retrocedió. Rompe el centro.'),
+        moves: uci(SW_NG6_BREAK, 'f5'),
+        why: l(
+          'f5! attacks the e6 defender while the queen and knight suffocate the king. When the centre opens, Black’s uncoordinated pieces cannot cover both wings.',
+          '¡f5! ataca al defensor de e6 mientras dama y caballo ahogan al rey. Cuando el centro se abre, las piezas descoordinadas no pueden cubrir ambos flancos.',
+        ),
+        arrows: arrows('key', 'f4f5'),
+        marks: marks('weak', 'e6 g6 h7'),
       },
     ],
   },
