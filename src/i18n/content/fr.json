@@ -63,9 +63,16 @@
     },
     "kr-vs-k": {
       "title": "Roi et tour contre roi",
-      "intro": "La tour coupe le roi rangée après rangée. Placez votre roi en opposition et faites échec avec la tour pour le pousser vers le bord.",
+      "intro": "La tour ne peut pas enfermer le roi silencieusement comme la dame — mais elle n’en a pas besoin : son mur vient avec échec. Coupez-le, marchez votre roi dès le premier coup, glissez la tour le long du mur quand elle est attaquée, et finissez avec l’opposition. D’abord pas à pas, ensuite contre le moteur.",
       "steps": [
-        "Matez le roi noir."
+        "La tour est trop faible pour enfermer le roi silencieusement — mais son mur est un échec. Coupez-le ! Enfermez le roi sous la cinquième rangée : il ne la franchira jamais.",
+        "La tour seule ne peut jamais mater — elle ne peut même pas rétrécir son propre mur. Votre roi commence à marcher MAINTENANT, droit vers le combat. Chaque pas du roi est un coup gagné.",
+        "Il s’est éloigné du mur — alors le mur le suit. La tour descend d’une rangée et la boîte rétrécit : il est maintenant confiné sous la quatrième rangée. (Il vient chercher la tour — très bien, regardez la suite.)",
+        "Il attaque la tour — mais fuir le long du mur ne coûte rien. Glissez-la à l’autre bout : même mur, même coupure, et maintenant trois colonnes de distance. La tour ne combat jamais au corps à corps.",
+        "Votre roi a traversé tout le plateau (cette marche est la partie ennuyeuse — mais c’est elle qui gagne). Maintenant le final : il est collé au bord et votre roi lui fait face. Descendez la tour d’une rangée de plus — la boîte devient une cage.",
+        "Regardez — le coup final n’est même pas un échec. La tour se plante devant lui et toutes les fuites sont déjà couvertes : il ne reste que le bord. Puis votre roi se met face à face — opposition — et le sien doit reculer dans le coin. Deux coups.",
+        "Il est dans le trou du coin et votre roi garde toutes les sorties. Terminez.",
+        "Maintenant tout seul : coupez-le avec échec, faites marcher le roi, glissez la tour le long du mur et finissez avec l’opposition."
       ]
     },
     "two-rooks": {

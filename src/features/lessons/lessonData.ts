@@ -282,18 +282,92 @@ export const LESSONS: Lesson[] = [
     ],
   },
   {
-    id: 'kr-vs-k',
+id: 'kr-vs-k',
     category: 'endgames',
+    drill: 'krk',
     title: { es: 'Rey y torre contra rey', en: 'King and rook vs king' },
     intro: {
-      es: 'La torre corta al rey fila a fila. Coloca tu rey en oposición y da jaque con la torre para empujarlo hasta el borde.',
-      en: 'The rook cuts the king off rank by rank. Put your king in opposition and check with the rook to push it to the edge.',
+      es: 'La torre no puede encerrar al rey en silencio como la dama — pero no le hace falta: su muro viene con jaque. Córtalo, haz marchar a tu rey desde la primera jugada, desliza la torre por el muro cuando la ataquen, y remata con la oposición. Primero paso a paso, luego contra el motor.',
+      en: 'The rook cannot wall the king in quietly like the queen — but it does not need to: its wall comes with check. Cut him off, march your king from move one, slide the rook along the wall when it is attacked, and finish with the opposition. First step by step, then against the engine.',
     },
     steps: [
       {
+        kind: 'puzzle',
+        fen: '8/8/8/4k3/8/8/8/R3K3 w - - 0 1',
+        text: {
+          es: 'La torre es demasiado débil para encerrar al rey en silencio — pero su muro es un jaque. ¡Córtalo! Encierra al rey bajo la quinta fila: nunca la cruzará.',
+          en: 'The rook is too weak to wall the king in quietly — but its wall is a check. Cut him off! Box the king below the fifth rank: he will never cross it.',
+        },
+        // Ra5+! — tb-fastest (dtm-26) and the founding idea: the cutting check
+        moves: ['a1a5', 'e5e4'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/R7/4k3/8/8/4K3 w - - 0 1',
+        text: {
+          es: 'La torre sola no puede dar mate — ni siquiera puede encoger su propio muro. Tu rey empieza a caminar YA, directo a la lucha. Cada paso del rey es una jugada ganada.',
+          en: 'The rook alone can never mate — it cannot even shrink its own wall. Your king starts walking NOW, straight at the fight. Every king step is a move gained.',
+        },
+        // Kd1! — tb-fastest (dtm-24); the march begins immediately, not when the box is small
+        moves: ['e1d1', 'e4e3'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/R7/8/4k3/8/3K4 w - - 0 1',
+        text: {
+          es: 'Él se alejó del muro — así que el muro lo sigue. La torre baja una fila y la caja se encoge: ahora está confinado bajo la cuarta fila. (Viene a por la torre — bien, mira lo que pasa después.)',
+          en: 'He stepped away from the wall — so the wall steps after him. The rook drops a rank and the box shrinks: he is now confined below the fourth rank. (He is coming for the rook — good, watch what happens next.)',
+        },
+        // Ra4! — the unique fastest (dtm-22): the wall follows the king down
+        moves: ['a5a4', 'e3d3'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/8/R7/3k4/8/3K4 w - - 0 1',
+        text: {
+          es: 'Ataca la torre — pero huir a lo largo del muro no cuesta nada. Deslízala al otro extremo: mismo muro, mismo corte, y ahora tres columnas de distancia. La torre nunca pelea cuerpo a cuerpo.',
+          en: 'He attacks the rook — but running along the wall costs nothing. Slide it to the far side: same wall, same cut, and now three files of distance. The rook never fights at close range.',
+        },
+        // Rh4! — tb-fastest (dtm-20): slide along the cutting rank, keep the cut and the distance
+        moves: ['a4h4'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/8/7R/8/2k2K2/8 w - - 0 1',
+        text: {
+          es: 'Tu rey cruzó todo el tablero (esa marcha es la parte aburrida — pero es la que gana). Ahora el final: él está pegado al borde y tu rey lo encara. Baja la torre una fila más — la caja se vuelve jaula.',
+          en: 'Your king has crossed the whole board (that march is the boring part — but it is what wins). Now the endgame: he is pressed to the edge and your king faces him. Drop the rook one more rank — the box becomes a cage.',
+        },
+        // Rh3! — tb-fastest (dtm-14): the box shrinks to two ranks
+        moves: ['h4h3'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/8/8/4R3/3K4/k7 w - - 0 1',
+        text: {
+          es: 'Mira — la jugada final ni siquiera es jaque. La torre se planta delante y todos los escapes ya están cubiertos: solo le queda el borde. Después tu rey se pone cara a cara — oposición — y el suyo debe retroceder al rincón. Dos jugadas.',
+          en: 'Watch — the finishing move is not even a check. The rook plants itself in front of him and every escape is already covered: only the edge is left. Then your king steps face-to-face — opposition — and his king must retreat into the corner. Two moves.',
+        },
+        // Rb3! then Kc2! — the quiet wall, then the opposition; both tb-fastest
+        moves: ['e3b3', 'a1a2', 'd2c2', 'a2a1'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/8/8/1R6/2K5/k7 w - - 0 1',
+        text: {
+          es: 'Está en el rincón y tu rey vigila todas las salidas. Remata.',
+          en: 'He is in the corner hole and your king guards every escape. Finish it.',
+        },
+        // Ra3# — the mate along the file
+        moves: ['b3a3'],
+      },
+      {
         kind: 'practice',
         fen: '8/8/8/4k3/8/8/8/R3K3 w - - 0 1',
-        text: { es: 'Da jaque mate al rey negro.', en: 'Checkmate the black king.' },
+        text: {
+          es: 'Ahora tú solo: córtalo con jaque, haz marchar al rey, desliza la torre por el muro y remata con la oposición.',
+          en: 'Now on your own: cut him off with check, march the king, slide the rook along the wall, and finish with the opposition.',
+        },
         goal: 'win',
       },
     ],

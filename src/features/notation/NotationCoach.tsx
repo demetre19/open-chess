@@ -18,6 +18,10 @@ import { FlashLayer, applyCoords, pushFlash, squareBox, type Flash } from './gym
 
 const FILES = 'abcdefgh'
 
+function randomSquare(): string {
+  return FILES[Math.floor(Math.random() * 8)] + (1 + Math.floor(Math.random() * 8))
+}
+
 type Task =
   | { kind: 'explore'; count: number }
   | { kind: 'file'; file: string; count: number }
@@ -59,6 +63,7 @@ export default function NotationCoach({ tabs, onDone }: { tabs?: ReactNode; onDo
   const [stepIx, setStepIx] = useState(0)
   const [progress, setProgress] = useState(0) // taps banked toward the current task
   const [targetIx, setTargetIx] = useState(0) // which square of a 'squares' task is live
+  const [bonusTarget, setBonusTarget] = useState('') // endless practice after the scripted targets
   const [flashes, setFlashes] = useState<Flash[]>([])
   const [explored, setExplored] = useState('')
   const [finished, setFinished] = useState(false)
@@ -67,9 +72,16 @@ export default function NotationCoach({ tabs, onDone }: { tabs?: ReactNode; onDo
   const api = useRef<Api | null>(null)
   const step = STEPS[stepIx]
   const lastTap = useRef(0)
+  const progressRef = useRef(0)
+  const bonusRef = useRef('')
+  progressRef.current = progress
+  bonusRef.current = bonusTarget
 
   useEffect(() => {
     void kvGet<boolean>('notationCoachDone', false).then(setFinished)
+    void kvGet<number>('notationCoachStep', 0).then((s) => {
+      if (s > 0 && s < STEPS.length) setStepIx(s)
+    })
   }, [])
 
   useEffect(() => {
@@ -95,12 +107,15 @@ export default function NotationCoach({ tabs, onDone }: { tabs?: ReactNode; onDo
   const advance = useCallback(() => {
     if (stepIx < STEPS.length - 1) {
       setStepIx(stepIx + 1)
+      void kvSet('notationCoachStep', stepIx + 1) // progress survives reloads, mode switches, everything
       setProgress(0)
       setTargetIx(0)
+      setBonusTarget('')
       setExplored('')
     } else {
       setFinished(true)
       void kvSet('notationCoachDone', true)
+      void kvSet('notationCoachStep', 0) // finished: a fresh walkthrough starts clean
     }
   }, [stepIx])
 
@@ -111,6 +126,25 @@ export default function NotationCoach({ tabs, onDone }: { tabs?: ReactNode; onDo
       lastTap.current = now
       const task = step.task
       if (!task) return
+
+      // taps after the task is complete: squares tasks become endless practice — a fresh random
+      // target every time — because learning volume should never be capped by the script.
+      // the other tasks keep flashing names freely; neither path may index past the list (the crash this guards)
+      const need = task.kind === 'squares' ? task.squares.length : task.count
+      if (progressRef.current >= need) {
+        if (task.kind === 'squares' && bonusRef.current) {
+          if (key === bonusRef.current) {
+            pushFlash(setFlashes, key, 'right')
+            setBonusTarget(randomSquare())
+          } else {
+            pushFlash(setFlashes, key, 'wrong')
+            pushFlash(setFlashes, bonusRef.current as Key, 'correct', 900)
+          }
+        } else {
+          pushFlash(setFlashes, key, 'correct')
+        }
+        return
+      }
 
       if (task.kind === 'explore') {
         setExplored(key)
@@ -128,7 +162,10 @@ export default function NotationCoach({ tabs, onDone }: { tabs?: ReactNode; onDo
 
       if (want) {
         pushFlash(setFlashes, key, 'right')
-        if (task.kind === 'squares') setTargetIx(targetIx + 1)
+        if (task.kind === 'squares') {
+          if (targetIx + 1 >= task.squares.length) setBonusTarget(randomSquare()) // scripted done — endless practice begins
+          setTargetIx(targetIx + 1)
+        }
         setProgress((p) => p + 1)
       } else {
         pushFlash(setFlashes, key, 'wrong')
@@ -143,7 +180,8 @@ export default function NotationCoach({ tabs, onDone }: { tabs?: ReactNode; onDo
   const taskDone = !step.task || progress >= need
   const isLast = stepIx === STEPS.length - 1
 
-  const liveTarget = step.task?.kind === 'squares' && !taskDone ? step.task.squares[targetIx] : null
+  const liveTarget =
+    step.task?.kind === 'squares' ? (taskDone ? bonusTarget || null : step.task.squares[targetIx]) : null
 
   const board = (
     <div
