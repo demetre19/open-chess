@@ -643,6 +643,13 @@ cg-board square.right {
   flex-direction: column;
   gap: 0.75rem;
 }
+/* arcade trainers (notation gym) size their board exactly like the game screens: full width
+   on phones, viewport-height-derived on larger screens */
+.trainer-board {
+  width: min(100vw, max(300px, calc(100dvh - 72px - var(--bottom-nav) - var(--inset-top) - var(--inset-bottom))));
+  margin-inline: auto;
+}
+
 .bl-board {
   width: 100%;
   margin-inline: auto;

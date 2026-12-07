@@ -39,6 +39,16 @@ export default function Lessons() {
             </Panel>
           </Link>
         )}
+        <Link to="/lessons/notation" className="group mb-5 block">
+          <Panel className="flex items-center gap-4 p-4 transition-colors duration-150 group-hover:bg-raise">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-ui-lg bg-accent/15 text-2xl font-black text-accent">e4</div>
+            <div className="min-w-0 flex-1">
+              <div className="text-base font-extrabold">{t('notation.card.title')}</div>
+              <p className="text-sm text-fg-2">{t('notation.card.blurb')}</p>
+            </div>
+            <CaretRight size={20} weight="bold" className="shrink-0 text-fg-3" />
+          </Panel>
+        </Link>
         {CATEGORIES.map((cat) => (
           <section key={cat} className="mb-5">
             <h2 className="mb-2 text-base font-extrabold">{t(`lessons.category.${cat}`)}</h2>

@@ -1359,5 +1359,33 @@
       "level": "等级",
       "streak": "连续天数"
     }
+  },
+  "notation": {
+    "title": "记谱训练馆",
+    "mode": {
+      "squares": "格子冲刺",
+      "notation": "走出棋谱"
+    },
+    "sprint": {
+      "score": "{{count}} 个格子！",
+      "newBest": "新纪录！",
+      "best": "最佳：{{count}}",
+      "again": "再来一次",
+      "start": "开始冲刺",
+      "how": "点击报出的格子。30 秒。每轮棋盘翻转。",
+      "playingAs": "你执{{side}}"
+    },
+    "play": {
+      "score": "{{count}} 步棋！",
+      "newBest": "新纪录！",
+      "best": "最佳：{{count}}",
+      "again": "再来一次",
+      "start": "开始这一轮",
+      "how": "在棋盘上走出写出的着法。60 秒，真实局面。"
+    },
+    "card": {
+      "title": "记谱训练馆",
+      "blurb": "一分钟一轮的棋盘视觉与代数记谱：点格子，走出写下的着法。"
+    }
   }
 }

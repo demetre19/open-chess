@@ -1359,5 +1359,33 @@
       "level": "Level",
       "streak": "Day streak"
     }
+  },
+  "notation": {
+    "title": "Notation gym",
+    "mode": {
+      "squares": "Square sprint",
+      "notation": "Play the notation"
+    },
+    "sprint": {
+      "score": "{{count}} squares!",
+      "newBest": "New best!",
+      "best": "Best: {{count}}",
+      "again": "Go again",
+      "start": "Start sprint",
+      "how": "Tap the named square. 30 seconds. The board flips every round.",
+      "playingAs": "playing as {{side}}"
+    },
+    "play": {
+      "score": "{{count}} moves!",
+      "newBest": "New best!",
+      "best": "Best: {{count}}",
+      "again": "Go again",
+      "start": "Start round",
+      "how": "Play the written move on the board. 60 seconds, real positions."
+    },
+    "card": {
+      "title": "Notation gym",
+      "blurb": "Board vision and algebra, in one-minute rounds: tap the square, play the written move."
+    }
   }
 }
