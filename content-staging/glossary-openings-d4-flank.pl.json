@@ -1,0 +1,1148 @@
+{
+  "glossary": {
+    "qga": {
+      "term": "Gambit Hetmański Przyjęty",
+      "what": "Czarne odpowiadają na 1 d4 d5 2 c4, biorąc pionka c4, oddając centrum w zamian za szybki rozwój.",
+      "why": "Jeśli bierzesz, oddaj pionka w odpowiednim momencie lub utrzymaj go przez ...b5 — wieczna obrona traci czas.",
+      "features": "Czarne uzyskują ...e6 i ...c5 przeciwko centrum białych; białe mają przewagę w rozwoju i przełamanie e4. Uważaj na ...b5 i nacisk ...Nc6 na d4.",
+      "match": [
+        "gambit hetmański przyjęty"
+      ]
+    },
+    "qga-classical": {
+      "term": "Gambit Hetmański Przyjęty Klasyczny",
+      "what": "Białe rozwijają się przez Nf3, e3 i Bxc4, potem roszada; czarne budują ...c5 i ...a6.",
+      "why": "To główna droga: białe mają gładkie centrum i celują w e4, więc czarne muszą najpierw uderzyć w d4 przez ...c5.",
+      "features": "Goniec białych na c4 patrzy na f7; ...a6 powstrzymuje Nb5 i przygotowuje ...b5. Typowe przełamanie to ...c5xd4, po którym ...b5 i ...Bb7.",
+      "match": [
+        "klasyczny gambit hetmański przyjęty"
+      ]
+    },
+    "qga-central": {
+      "term": "Wariant Centralny",
+      "what": "Białe odpowiadają na ...dxc4 przez 3 e4, zajmując całe centrum naraz.",
+      "why": "Daje przestrzeń, ale zostawia luźne d4 i nieodzyskanego pionka c4; czarne mogą kontratakować przez ...e5 lub ...Nc6.",
+      "features": "Białe mają pionki na d4 i e4; dodatkowy czarny pionek c4 jest celem, a ...e5 to wyzwalające posunięcie. Uważaj na taktykę na d4 i strzał ...Qxd4.",
+      "match": [
+        "wariant centralny"
+      ]
+    },
+    "qgd": {
+      "term": "Gambit Hetmański Odmówiony",
+      "what": "Czarne utrzymują d5, odpowiadając na 2 c4 przez 2...e6, budując solidny mur w centrum.",
+      "why": "To najbardziej niezawodna odpowiedź na gambit hetmański: czarne akceptują zamkniętego gońca dla skalistego centrum.",
+      "features": "Goniec białopolowy czarnych jest zamknięty przez ...e6, więc plan to ...c5 lub ...b6/...Bb7; białe atakują przez cxd5 i atak mniejszościowy na skrzydle hetmańskim.",
+      "match": [
+        "gambit hetmański odmówiony"
+      ]
+    },
+    "qgd-orthodox": {
+      "term": "Obrona Ortodoksyjna",
+      "what": "Klasyczny GHo: ...Nf6, ...Be7, ...O-O i ...Nbd7 z pionkiem na e6.",
+      "why": "To podręcznikowy solidny układ; jego znajomość uczy, jak uwolnić grę przez ...c5 lub ...e5.",
+      "features": "Białe gromadzą siły na d5 przez Bg5 i Rc1; czarne muszą wyczuć moment na ...c5 lub ...Ne4. Plan ...Nbd7/...Re8 wspiera wyzwalające przełamanie.",
+      "match": [
+        "obrona ortodoksyjna",
+        "GHo ortodoksyjna"
+      ]
+    },
+    "qgd-tartakower": {
+      "term": "Wariant Tartakowera",
+      "what": "Czarne grają ...h6 i ...b6 w ortodoksyjnej, stawiając gońca na b7 i utrzymując elastyczne centrum.",
+      "why": "Unika pasywnego ...Nbd7 i daje czarnym aktywną grę figurami; ale ...h6/...b6 mogą zostawić dziury.",
+      "features": "Goniec idzie na b7, by naciskać e4/d5; białe często grają Bxf6 i e4. Uważaj na osłabione g6 i wyczucie ...c5.",
+      "match": [
+        "wariant Tartakowera",
+        "obrona Tartakowera"
+      ]
+    },
+    "qgd-lasker": {
+      "term": "Obrona Laskera",
+      "what": "Czarne odpowiadają na ortodoksyjny układ przez ...Ne4, wymieniając skoczki i łagodząc ciasnotę.",
+      "why": "To praktyczna metoda wyrównania: skoczek na e4 rzuca wyzwanie białemu Bg5 i przygotowuje ...f5.",
+      "features": "Czarny skoczek na e4 jest silny, ale można go przegonić przez f3; czarne celują w ...f5 i ...Bf6. Białe mogą grać Bxe7 i f3.",
+      "match": [
+        "obrona Laskera",
+        "GHo Laskera"
+      ]
+    },
+    "qgd-exchange": {
+      "term": "Wariant Wymienny",
+      "what": "Białe biją na d5, a czarne odbijają przez ...exd5, wcześnie ustalając strukturę pionków.",
+      "why": "To likwiduje ciasnotę czarnych i daje białym jasny plan ataku mniejszościowego; czarne dostają aktywne figury i układ ...c6/...Bf5.",
+      "features": "Białe mają pionki a2, b2, c4, d4 przeciw a7, b7, c6, d5; białe grają Rb1 i b4-b5, czarne stawiają skoczka na f5 i atakują e4.",
+      "match": [
+        "wariant wymienny GHo",
+        "GHo wymienny",
+        "wariant wymienny gambitu hetmańskiego"
+      ]
+    },
+    "qgd-ragozin": {
+      "term": "Obrona Ragozina",
+      "what": "Czarne rozwijają gońca na b4 i kontynuują ...dxc4, wywierając presję na c3 i e4.",
+      "why": "To aktywny QGD: związanie na c3 sprawia, że centrum białych chwieje się, ale czarne muszą być gotowe oddać gońca za skoczka.",
+      "features": "Czarny Gb4 wiąże Sc3; ...dxc4 i ...b5 zdobywają przestrzeń na skrzydle hetmańskim. Białe często grają Gg5 i e3, celując w parę gońców.",
+      "match": [
+        "obrona ragozina",
+        "ragozin obrona",
+        "wariant ragozina"
+      ]
+    },
+    "qgd-vienna": {
+      "term": "Wariant wiedeński",
+      "what": "Czarne biją na c4 i odpowiadają na e4 przez ...Gb4, uderzając w centrum i wiążąc skoczka.",
+      "why": "Zamienia QGD w ostrą walkę: czarne mają aktywne figury, ale związanie ...Gb4 może stać się celem po a3.",
+      "features": "Białe piony na d4 i e4 są silne; czarny goniec na b4 i ...b5 je atakują. Uważaj na taktykę na c3 i pomysły ...Ha5+.",
+      "match": [
+        "wariant wiedeński qgd",
+        "qgd wiedeński",
+        "wariant wiedeński gambitu hetmańskiego"
+      ]
+    },
+    "qgd-semi-tarrasch": {
+      "term": "Obrona Semi-Tarrascha",
+      "what": "Czarne grają ...c5 po ...Sf6 i ...e6, uderzając w d4 przed zakończeniem rozwoju.",
+      "why": "To solidny sposób uniknięcia pasywnego QGD: czarne mają swobodną grę, ale może pojawić się izolowany pion d5.",
+      "features": "Po cxd5 Sxd5 czarne mają skoczka na d5 i piona na c5; białe grają e3 i Gd3. Struktura ...Sxc3/bxc3 decyduje o końcówce.",
+      "match": [
+        "semi-tarrasch",
+        "obrona semi-tarrasch",
+        "semi tarrasch obrona"
+      ]
+    },
+    "qgd-tarrasch": {
+      "term": "Obrona Tarrascha",
+      "what": "Czarne odpowiadają na 3 Sc3 natychmiast ...c5, akceptując izolowanego piona dla swobodnej gry figur.",
+      "why": "To bojowy QGD: czarne mają aktywne wieże i gońce, ale muszą wiedzieć, jak radzić sobie z izolowanym pionem d5.",
+      "features": "Czarne często kończą z pionami na c5 i d5 (lub izolowanym pionem po cxd5); typowe jest ustawienie ...Gb4/...Gf5 i presja ...Wc8. Białe blokują d5.",
+      "match": [
+        "obrona tarrascha",
+        "tarrasch obrona",
+        "wariant tarrascha"
+      ]
+    },
+    "qgd-cambridge-springs": {
+      "term": "Obrona Cambridge Springs",
+      "what": "Czarne grają ...c6 i ...Ha5, atakując Gg5 i skoczka c3 szybkim wypadem hetmana.",
+      "why": "To pełen pułapek wyrównywacz: białe muszą uważać na triki ...Se4 i ...Gxc3, a czarne mają łatwą grę przeciw centrum.",
+      "features": "Czarny hetman na a5 patrzy na c3 i e5; ...Se4 i ...Gb4 to sedno. Białe powinny odpowiedzieć cxd5 i Hd2 lub Gxf6.",
+      "match": [
+        "cambridge springs",
+        "obrona cambridge springs",
+        "cambridge springs obrona"
+      ]
+    },
+    "qgd-carlsbad": {
+      "term": "Struktura Carlsbad",
+      "what": "Szkielet pionów z wymienionego QGD: białe c4/d4 przeciw czarnym c6/d5.",
+      "why": "Daje obu stronom jasny plan — mniejszościowy atak białych na skrzydle hetmańskim, gra czarnych na skrzydle królewskim i przełamania ...e5/...c5.",
+      "features": "Białe pchają b4-b5, tworząc słabość na c6; czarne odpowiadają ...Se4, ...f5 lub ...e5. Pion c6 jest zwykłym celem.",
+      "match": [
+        "struktura carlsbad",
+        "struktura pionowa carlsbad"
+      ]
+    },
+    "slav-main-line": {
+      "term": "Główna linia słowiańska",
+      "what": "Czarne wspierają d5 przez ...c6 i rozwijają jasnego gońca na f5 przed biciem na c4.",
+      "why": "To najzdrowsza słowiańska: goniec wychodzi, ale białe zdobywają przestrzeń przez a4 i e3.",
+      "features": "Czarny Gf5 jest poza łańcuchem pionów; białe grają a4, e3 i Gxc4. Uważaj na ...Sbd7 i przełamania ...e5 lub ...b5.",
+      "match": [
+        "główna linia słowiańska",
+        "słowiańska główna linia"
+      ]
+    },
+    "slav-exchange": {
+      "term": "Słowiańska wymienna",
+      "what": "Białe biją na d5, a czarne odbijają ...cxd5, pozostawiając symetryczną strukturę pionów.",
+      "why": "To bezpieczna, remisowa linia dla białych, ale czarne mają łatwy rozwój i plan większości na skrzydle hetmańskim.",
+      "features": "Piony są lustrzane na kolumnach c i d; białe grają Sc3, Gf4 i e3, czarne rozwijają ...Sc6, ...Gf5 i ...e6. Znaczenie mają plany ...Wc8 i ...Hb6.",
+      "match": [
+        "wariant słowiański wymienny"
+      ]
+    },
+    "slav-semi-slav": {
+      "term": "Obrona półsłowiańska",
+      "what": "Czarne grają zarówno ...c6, jak i ...e6, utrzymując d5 i przygotowując ...dxc4 lub ...e5.",
+      "why": "To najostrzejsza Słowiańska: centrum czarnych jest solidne, ale goniec białopolowy jest zamknięty, więc walka toczy się o jego uwolnienie.",
+      "features": "Piony czarnych na c6, d5, e6; białe często grają e3 i Bd3. Warianty Meran, Botwinnika i Moskiewski wywodzą się stąd.",
+      "match": [
+        "półsłowiańska",
+        "obrona półsłowiańska",
+        "półsłowiańska obrona"
+      ]
+    },
+    "slav-meran": {
+      "term": "Wariant Meran",
+      "what": "Czarne biją na c4 i pchają ...b5, zdobywając przestrzeń na skrzydle hetmańskim przed rozwinięciem gońca.",
+      "why": "To główny wariant półsłowiański: czarne uzyskują duże skrzydło hetmańskie, ale pion ...b5 może stać się celem po a4.",
+      "features": "Piony czarnych na b5 i c4; białe grają Bd3, e4 i Bg5. Układ ...a6/...Bb7 i przełamanie ...c5 są typowe.",
+      "match": [
+        "wariant meran",
+        "obrona meran",
+        "meran obrona"
+      ]
+    },
+    "slav-anti-meran": {
+      "term": "Wariant anty-Meran",
+      "what": "Białe unikają Meranu przez 6 Qc2, utrzymując gońca na d3 i przygotowując e4.",
+      "why": "To bezpośrednia próba uzyskania przewagi: białe grają e4, ale hetman na c2 może zostać zaatakowany przez ...c5 i ...dxc4.",
+      "features": "Hetman białych na c2 wspiera e4; czarne grają ...c5 i ...dxc4. Uważaj na taktykę ...Nb4 i ...Bxc3 przeciwko centrum białych.",
+      "match": [
+        "anty-meran",
+        "wariant anty-meran"
+      ]
+    },
+    "slav-botvinnik": {
+      "term": "System Botwinnika",
+      "what": "Ostry wariant półsłowiański, w którym czarne biją na c4 i grają ...b5, ...h6 i ...g5, by uwięzić gońca.",
+      "why": "To jedno z najbardziej dwustronnych otwarć: czarne polują na Bh4, ale ruchy pionów na skrzydle królewskim mogą odsłonić króla.",
+      "features": "Piony czarnych na g5 i h6 atakują gońca; białe grają e5 i exf6. Układ ...Nbd7/...Bb7 i ...Qb6 wspiera atak.",
+      "match": [
+        "system botwinnika",
+        "wariant botwinnika",
+        "półsłowiańska botwinnika"
+      ]
+    },
+    "slav-moscow": {
+      "term": "Wariant moskiewski",
+      "what": "Czarne odpowiadają na 5 Bg5 przez ...h6 i ...dxc4, żądając od gońca deklaracji przed zbiciem pionka.",
+      "why": "To solidna półsłowiańska: czarne zdobywają parę gońców lub dobrą strukturę, ale muszą poradzić sobie z e4 białych.",
+      "features": "Po Bh4 dxc4 czarne utrzymują dodatkowego pionka; białe grają e4 i Bxc4. Plany ...b5 i ...Nbd7 są typowe.",
+      "match": [
+        "wariant moskiewski",
+        "obrona moskiewska",
+        "moskiewska obrona"
+      ]
+    },
+    "slav-anti-moscow": {
+      "term": "Wariant anty-moskiewski",
+      "what": "Białe biją na f6 zamiast się cofać, oddając parę gońców, by uniknąć pościgu ...h6/...g5.",
+      "why": "Prowadzi to do spokojnej gry manewrowej: czarne mają parę gońców, białe przewagę przestrzenną i przełamanie e4.",
+      "features": "Hetman czarnych na f6 i plan ...e5; białe grają e4 i rozwijają figury. Układ ...g6 i ...Bg7 jest częsty.",
+      "match": [
+        "anty-moskiewski",
+        "wariant anty-moskiewski"
+      ]
+    },
+    "slav-chebanenko": {
+      "term": "Słowiańska Czebanienki",
+      "what": "Czarne wcześnie grają ...a6, przygotowując ...b5 i ...dxc4 bez angażowania gońca.",
+      "why": "To elastyczna Słowiańska: ruch ...a6 powstrzymuje Nb5 i utrzymuje otwarte opcje ...Bf5 i ...Bf4.",
+      "features": "Czarne ...a6 i ...b5 atakują pionka c4; białe grają e3 i Bd3. Uważaj na sztuczki ...Ne4 i ...dxc4.",
+      "match": [
+        "słowiańska czebanienki",
+        "wariant czebanienki",
+        "czebanienko słowiańska"
+      ]
+    },
+    "slav-marshall-gambit": {
+      "term": "Gambit Marshalla",
+      "what": "W półsłowiańskiej czarne oddają pionka d4 za szybki rozwój przez ...Bb4+ i ...Qxd4.",
+      "why": "To niebezpieczny gambit: czarne zdobywają parę gońców i przewagę w rozwoju, ale muszą udowodnić, że pionek jest wart poświęcenia.",
+      "features": "Hetman czarnych na e4 po ...Qxe4+; białe mają dodatkowe piony, ale luźnego króla. Uważaj na ...Ba6 i ...O-O-O.",
+      "match": [
+        "gambit marshalla",
+        "półsłowiański gambit marshalla"
+      ]
+    },
+    "slav-noteboom": {
+      "term": "Wariant Noteboom",
+      "what": "Czarne biją na c4 i fianchettują z ...Gb7, zachowując extra pionka i długą diagonalę.",
+      "why": "To ostry Słowiański: białe dostają duże centrum, czarne dwa gońce i presję na c3.",
+      "features": "Czarny pionek na c4 i goniec na b7; białe grają e4 i Gxc4. Plan ...Sbd7/...Wc8 celuje w c3.",
+      "match": [
+        "wariant noteboom",
+        "obrona noteboom"
+      ]
+    },
+    "slav-geller": {
+      "term": "Wariant Gellera",
+      "what": "Czarne rozwijają ...Gf5, ...e6 i ...Gb4, wywierając presję na centrum białych figurami.",
+      "why": "To żywy Słowiański: czarne unikają pasywnego ustawienia ...e6/...Gd6 i grają przeciwko e4.",
+      "features": "Czarny goniec na b4 i skoczek na bd7; białe grają O-O i Gxc4. Uważaj na ...Se4 i ...Gxc3.",
+      "match": [
+        "wariant gellera",
+        "słowiański geller"
+      ]
+    },
+    "albin-countergambit": {
+      "term": "Kontrgambit Albina",
+      "what": "Po 1 d4 d5 2 c4 czarne grają 2...e5, poświęcając pionka za duże centrum i szybką grę.",
+      "why": "To ostra niespodzianka: jeśli białe biją na e5, pionek ...d4 i ...Gb4+ dają czarnym paskudne sztuczki; znaj plany ...Sge7 i ...Gg4.",
+      "features": "Czarne często dostają pionka na d4, który krępuje białe; związanie ...Gb4+ i ustawienie ...Sge7/...Gg4 są typowe. Białe powinny oddać pionka przez Sf3 i e3.",
+      "match": [
+        "kontrgambit albina"
+      ]
+    },
+    "chigorin-defence": {
+      "term": "Obrona Czigorina",
+      "what": "Czarne odpowiadają na 2 c4 przez 2...Sc6, rozwijając skoczka i zachęcając białe do zajęcia centrum.",
+      "why": "To aktywna, niekonwencjonalna ODG: skoczek na c6 atakuje d4 i wspiera ...e5, ale może być przepędzony przez d5.",
+      "features": "Czarne dążą do ...e5 i ...Gg4; białe często grają cxd5 i d5. Uważaj na taktyki ...Sb4 i ...Sxd4.",
+      "match": [
+        "obrona czigorina",
+        "obrona chigorin",
+        "wariant czigorina"
+      ]
+    },
+    "baltic-defence": {
+      "term": "Obrona Bałtycka",
+      "what": "Czarne rozwijają od razu gońca białopolowego na f5, przed ...e6, aby rozwiązać problem gońca w ODG.",
+      "why": "To praktyczna ODG: goniec jest aktywny, ale ...Gf5 może być zaatakowany przez cxd5 i Hb3, a d5 może stać się słabe.",
+      "features": "Czarny goniec na f5 patrzy na c2; białe grają cxd5, Hb3 i Sc3. Uważaj na ...e6 i ...Sf6 przechodzące do Słowiańskiego.",
+      "match": [
+        "obrona bałtycka",
+        "wariant bałtycki"
+      ]
+    },
+    "marshall-defence": {
+      "term": "Obrona Marshalla",
+      "what": "Czarne odpowiadają na 2 c4 przez 2...Sf6, poświęcając pionka c4 i dążąc do szybkiego rozwoju.",
+      "why": "To linia poboczna: jeśli białe utrzymają pionka przez e4, czarne dostaną presję ...Gg4 i ...e6; jeśli nie, przejdzie to do ODG.",
+      "features": "Czarne mogą grać ...Gg4 i ...e6, atakując d4 i c4; białe mogą oddać pionka dla bezpiecznej przewagi. Uważaj na plany ...Sbd7 i ...c5.",
+      "match": [
+        "obrona marshalla"
+      ]
+    },
+    "grunfeld-defence": {
+      "term": "Obrona Grünfelda",
+      "what": "Czarne pozwalają białym zbudować duże centrum przez 1 d4 Sf6 2 c4 g6 3 Sc3 d5, a następnie atakują je figurami i ...c5.",
+      "why": "To hipernowoczesna linia główna: czarne oddają przestrzeń, ale dostają parę gońców i walec pionków; białe muszą wykorzystać centrum, zanim zostanie podważone.",
+      "features": "Czarne ...Gg7 i ...c5 uderzają w d4; białe pionki na c4, d4 i e4 są silne, ale mogą stać się celami. Uważaj na ...Sxc3 i ...Ha5+.",
+      "match": [
+        "obrona grünfelda",
+        "obrona grunfeld"
+      ]
+    },
+    "grunfeld-exchange": {
+      "term": "Wariant wymienny obrony Grünfelda",
+      "what": "Białe biją na d5, czarne odbijają skoczkiem, potem białe grają e4 i budują szerokie centrum.",
+      "why": "To główna próba białych: duże centrum pionkowe jest silne, ale czarne dostają parę gońców i celują w nie przez ...c5 i ...Gg7.",
+      "features": "Białe mają pionki na c3, d4 i e4; czarne mają ...c5 i ...Gg7 wymierzone w d4. Wymiany ...Ha5+ i ...Sxc3 są typowe.",
+      "match": [
+        "grünfeld wymiana",
+        "wymiana grünfeld",
+        "wariant wymienny grünfeld"
+      ]
+    },
+    "grunfeld-russian": {
+      "term": "System rosyjski",
+      "what": "Białe rozwijają się przez Nf3 i Qb3, wywierając presję na d5 i skrzydło hetmańskie, zanim zaangażują centrum.",
+      "why": "To pozycyjny Grünfeld: białe unikają ogromnego centrum pionowego i grają przeciw d5, więc czarne muszą znaleźć aktywną grę figurami.",
+      "features": "Biała hetman na b3 atakuje d5 i b7; czarne odpowiadają ...dxc4, ...Bg7 i ...Nc6. Plany ...Qb6 i ...Na5 są typowe.",
+      "match": [
+        "system rosyjski grünfeld",
+        "grünfeld system rosyjski",
+        "grünfeld rosyjski"
+      ]
+    },
+    "grunfeld-samisch": {
+      "term": "Wariant Sämischa w Grünfeldzie",
+      "what": "Białe grają 4 f3, wspierając e4 i przygotowując ogromne centrum pionowe.",
+      "why": "To bezpośrednie zajęcie przestrzeni: czarne muszą natychmiast uderzyć w centrum przez ...c5 lub ...dxc4, inaczej białe zaleją szachownicę.",
+      "features": "Białe piony na c4, d4, e4 i f3; czarne ...c5 i ...Bg7 atakują d4. Uważaj na ...dxc4 i ...Qa5+.",
+      "match": [
+        "grünfeld sämisch",
+        "sämisch grünfeld",
+        "grunfeld samisch"
+      ]
+    },
+    "anti-grunfeld": {
+      "term": "Anty-Grünfeld",
+      "what": "Białe unikają głównego Grünfelda przez 3 f3, dążąc do centrum w stylu Sämischa bez zwykłej gry figurowej.",
+      "why": "To praktyczna niespodzianka: czarne muszą zmienić plany, a wczesne f3 może być zarówno wsparciem, jak i celem.",
+      "features": "Białe piony na c4, d4, e4 i f3; czarne ...c5 i ...Bg7 nadal uderzają w d4. Uważaj na ...dxc4 i ...Qa5+.",
+      "match": [
+        "anty-grünfeld",
+        "anty grunfeld",
+        "anty-grunfeld"
+      ]
+    },
+    "ki-classical": {
+      "term": "Indyjska królewska klasyczna",
+      "what": "Białe budują szerokie centrum przez e4 i d5, podczas gdy czarne fianchettują i przygotowują ...e5 lub ...c5.",
+      "why": "To główna Indyjska królewska: czarne oddają przestrzeń, a potem uderzają w centrum; białe muszą zdecydować, czy zamknąć je przez d5, czy zachować płynność.",
+      "features": "Białe piony na c4, d4 i e4; czarne ...e5 i ...c5 uderzają w nie. Układ ...Nc6/...Ne7 i przełamanie ...f5 są typowe.",
+      "match": [
+        "indyjska królewska klasyczna",
+        "klasyczna indyjska królewska",
+        "kid klasyczna"
+      ]
+    },
+    "ki-mar-del-plata": {
+      "term": "Wariant Mar del Plata",
+      "what": "Najostrzejsza Indyjska królewska: czarne grają ...Nc6 i ...Ne7, a następnie szturmują skrzydło króla przez ...f5 i ...g5.",
+      "why": "To wyścig: czarne atakują króla, białe atakują skrzydło hetmańskie przez c5 i b4. Kto szybszy, wygrywa.",
+      "features": "Czarne piony toczą się przez ...f5 i ...g5; białe grają c5 i b4. Uważaj na przełamania ...f4 i ...g4 oraz białe kontrgra ...dxc5.",
+      "match": [
+        "wariant mar del plata",
+        "mar del plata"
+      ]
+    },
+    "ki-samisch": {
+      "term": "Indyjska królewska Sämischa",
+      "what": "Białe grają f3 i Be3, budując solidne centrum i przygotowując pionowy szturm na skrzydle króla.",
+      "why": "To bojowa Indyjska królewska: białe utrzymują elastyczne centrum i atakują, podczas gdy czarne muszą odpowiedzieć przez ...c5 i ...e5.",
+      "features": "Białe piony na c4, d4, e4 i f3; czarne ...c5 i ...e5 celują w d4. Układ ...Nc6/...a6 i plan ...b5 są typowe.",
+      "match": [
+        "indyjska królewska sämisch",
+        "sämisch indyjska królewska",
+        "kid samisch",
+        "samisch indyjska królewska"
+      ]
+    },
+    "ki-four-pawns": {
+      "term": "Atak czterech pionów",
+      "what": "Białe pchają także f4, ustawiając cztery piony obok siebie w centrum i dążąc do szybkiego zmiażdżenia.",
+      "why": "To najbardziej ambitna linia Indyjskiej królewskiej: białe chwytają przestrzeń, ale piony mogą stać się celami, jeśli czarne uderzą przez ...c5 i ...e5.",
+      "features": "Białe piony na c4, d4, e4 i f4; czarne ...c5 i ...e5 uderzają w łańcuch. Uważaj na ...Nbd7 i ...Qa5+.",
+      "match": [
+        "atak czterech pionów",
+        "cztery piony",
+        "atak czteropionowy"
+      ]
+    },
+    "ki-averbakh": {
+      "term": "System Averbacha",
+      "what": "Białe rozwijają Be2 i Bg5, wiążąc skoczka i przygotowując plan na skrzydle hetmańskim bez wczesnego d5.",
+      "why": "To elastyczna Indyjska królewska: białe zachowują opcje, więc czarne muszą unikać pasywnego ...e5 i znaleźć ...c5 lub ...Nbd7.",
+      "features": "Biały goniec na g5 wiąże skoczka f6; czarne grają ...c5 i ...Nbd7. Uważaj na plany ...Qb6 i ...h6.",
+      "match": [
+        "system averbacha",
+        "wariant averbacha"
+      ]
+    },
+    "ki-fianchetto": {
+      "term": "Fianchetto w Obronie Królewsko-Indyjskiej",
+      "what": "Białe fianchettują gońca przez g3 i Bg2, traktując Obronę Królewsko-Indyjską jak odwróconego Benoni.",
+      "why": "To wolna, strategiczna linia: Białe naciskają na d5 i długą diagonalę, więc Czarne muszą szukać gry przez ...e5 lub ...c5.",
+      "features": "Goniec białych na g2 celuje w d5 i b7; ...e5 i ...c5 czarnych uderzają w d4. Typowy jest układ ...Nbd7/...Re8.",
+      "match": [
+        "fianchetto w Królewsko-Indyjskiej",
+        "wariant fianchetto Królewsko-Indyjskiej",
+        "fianchetto kid"
+      ]
+    },
+    "ki-petrosian": {
+      "term": "System Petrosjana",
+      "what": "Białe wcześnie zamykają centrum przez d5, a następnie rozszerzają się na skrzydle hetmańskim przez c5 i b4.",
+      "why": "To pozycyjna Obrona Królewsko-Indyjska: Białe zamykają centrum i grają na skrzydle hetmańskim, więc Czarne muszą atakować króla przez ...f5.",
+      "features": "Piony białych na c4, d5 i e4; ...f5 i ...g5 czarnych atakują króla. Uważaj na plany ...Nc6/...Ne7 i ...Bf6.",
+      "match": [
+        "Petrosjan w Królewsko-Indyjskiej",
+        "system Petrosjana kid",
+        "Petrosjan kid"
+      ]
+    },
+    "ki-bayonet": {
+      "term": "Atak bagnetowy",
+      "what": "Białe grają b4 w klasycznej Obronie Królewsko-Indyjskiej, zdobywając przestrzeń na skrzydle hetmańskim przed burzą ...f5 czarnych.",
+      "why": "To bezpośredni wyścig: Białe pchają b4-b5 i c5, Czarne pchają ...f5 i ...g5. Precyzja liczy się bardziej niż materiał.",
+      "features": "Piony białych na b4, c4, d5 i e4; ...f5 i ...g5 czarnych atakują króla. Uważaj na ...Nf6 i ...f4.",
+      "match": [
+        "atak bagnetowy",
+        "wariant bagnetowy"
+      ]
+    },
+    "ki-exchange": {
+      "term": "Obrona Królewsko-Indyjska, wariant wymienny",
+      "what": "Białe wymieniają hetmany na d8 po ...exd5, zmierzając do symetrycznej końcówki z niewielką przewagą przestrzenną.",
+      "why": "To bezpieczny sposób gry o niewielką przewagę: Czarne łatwo wyrównują, ale muszą unikać pasywnej końcówki.",
+      "features": "Piony białych na c4, d4 i e4 pozostają; Czarne mają ...c5 i ...Bg7. Typowy jest układ ...Nbd7/...Rfe8.",
+      "match": [
+        "Królewsko-Indyjska wymienna",
+        "wariant wymienny Królewsko-Indyjskiej",
+        "wymiana kid"
+      ]
+    },
+    "nimzo-rubinstein": {
+      "term": "System Rubinsteina",
+      "what": "Białe grają e3 i Bd3, rozwijając się solidnie i przygotowując odpowiedź bxc3 na ...Bxc3.",
+      "why": "To główna Obrona Nimzowitscha: Białe akceptują zdwojone piony w zamian za parę gońców i silne centrum, więc Czarne muszą blokować c4.",
+      "features": "Piony białych na c3, c4, d4 i e3; ...Bxc3 i ...c5 czarnych uderzają w centrum. Typowy jest układ ...d5/...Nc6 i plan ...b6.",
+      "match": [
+        "system Rubinsteina",
+        "wariant Rubinsteina",
+        "Nimzo Rubinstein"
+      ]
+    },
+    "nimzo-classical": {
+      "term": "Obrona Nimzowitscha, wariant klasyczny",
+      "what": "Białe grają Qc2, unikając zdwojonych pionów i przygotowując e4 z hetmanem wspierającym centrum.",
+      "why": "To klasyczna odpowiedź: Białe zachowują parę gońców i dążą do e4, a Czarne muszą uderzyć w d4 przez ...c5 lub ...d5.",
+      "features": "Hetman białych na c2 wspiera e4; Czarne grają ...c5, ...d5 lub ...O-O. Uważaj na plany ...Bxc3 i ...Nc6.",
+      "match": [
+        "Nimzo klasyczna",
+        "Nimzowitsch klasyczny",
+        "wariant Capablanki"
+      ]
+    },
+    "nimzo-samisch": {
+      "term": "Obrona Nimzowitscha, wariant Sämischa",
+      "what": "Białe grają od razu a3, zmuszając gońca do decyzji, zanim Białe zbudują centrum.",
+      "why": "To linia zdobywająca przestrzeń: Białe dostają parę gońców lub duże centrum, ale ruch a3 kosztuje tempo i osłabia b3.",
+      "features": "Po ...Bxc3+ bxc3 Białe mają zdwojone piony c, ale parę gońców; Czarne uderzają w d4 przez ...c5. Typowy jest plan ...b6/...Ba6.",
+      "match": [
+        "Nimzo Sämischa",
+        "Sämisch Nimzo",
+        "Nimzo Samisch"
+      ]
+    },
+    "nimzo-leningrad": {
+      "term": "Obrona Nimzowitscha, wariant leningradzki",
+      "what": "Białe rozwijają Bg5, wiążąc skoczka i przygotowując e3 i Bd3 przy aktywnej grze figur.",
+      "why": "To ostry wariant Obrony Nimzowitscha: Białe trzymają gońca poza łańcuchem pionów, ale Czarne mogą go zaatakować przez ...h6 i ...Bxc3.",
+      "features": "Goniec białych na g5 wiąże skoczka f6; Czarne grają ...h6 i ...Bxc3. Uważaj na plany ...Qa5 i ...Ne4.",
+      "match": [
+        "Nimzo leningradzka",
+        "wariant leningradzki Nimzo"
+      ]
+    },
+    "nimzo-hubner": {
+      "term": "Wariant Hübnera",
+      "what": "Czarne grają ...Gxc3 i ...d6, oddając parę gońców w zamian za niezwykle solidny łańcuch pionów.",
+      "why": "To wybór strategiczny: czarne akceptują ciasną, ale nie do przełamania pozycję, więc białe muszą znaleźć sposób na wykorzystanie gońców.",
+      "features": "Piony czarnych na c5, d6 i e6; zdwojone piony c i para gońców białych. Typowe są przełamania ...e5 i ...f5.",
+      "match": [
+        "wariant hübnera",
+        "wariant hubnera",
+        "wariant huebnera"
+      ]
+    },
+    "nimzo-fianchetto": {
+      "term": "Wariant fianchetto obrony Nimzowitscha",
+      "what": "Białe grają fianchetto przez g3 i Gg2, zachowują parę gońców i celują w długą przekątną.",
+      "why": "To spokojna obrona Nimzowitscha: białe unikają zdwojonych pionów i grają na dłuższą metę, więc czarne muszą wytworzyć aktywność przez ...c5 lub ...d5.",
+      "features": "Goniec białych na g2 patrzy na d5 i b7; ...c5 i ...d5 czarnych uderzają w d4. Typowe jest ustawienie ...Sc6/...Se4.",
+      "match": [
+        "fianchetto obrony nimzowitscha",
+        "wariant fianchetto nimzowitscha"
+      ]
+    },
+    "nimzo-noa": {
+      "term": "Wariant Noa",
+      "what": "Białe grają f3, wspierają e4 i przygotowują duży centrum, zachowując elastycznego gońca.",
+      "why": "To bezpośrednie zajęcie przestrzeni: czarne muszą uderzyć w centrum przez ...d5 lub ...c5, zanim białe dokończą budowę.",
+      "features": "Piony białych na c4, d4, e4 i f3; ...d5 i ...c5 czarnych atakują je. Uwaga na ...Gxc3 i ...Ha5+.",
+      "match": [
+        "wariant noa",
+        "obrona noa"
+      ]
+    },
+    "queens-indian-defence": {
+      "term": "Obrona hetmańsko-indyjska",
+      "what": "Czarne grają ...b6 i ...Gb7, kontrolując długą przekątną i zachowując elastyczny centrum pionowe.",
+      "why": "To solidna odpowiedź na 1 d4: czarne unikają związania z obrony Nimzowitscha i walczą o e4, ale muszą być gotowe na długą grę manewrową.",
+      "features": "Goniec czarnych na b7 patrzy na e4 i g2; białe grają g3, Gg2 i O-O. Typowe są plany ...Ga6 i ...c5.",
+      "match": [
+        "obrona hetmańsko-indyjska",
+        "hetmańsko-indyjska"
+      ]
+    },
+    "queens-indian-classical": {
+      "term": "Obrona hetmańsko-indyjska klasyczna",
+      "what": "Białe grają g3 i Gg2, potem d5, zdobywając przestrzeń i zamykając długą przekątną.",
+      "why": "To główna linia obrony hetmańsko-indyjskiej: białe zdobywają przewagę przestrzenną, więc czarne muszą uwolnić pozycję przez ...c5 lub ...e5.",
+      "features": "Piony białych na c4, d4 i d5; ...c5 i ...e5 czarnych uderzają w łańcuch. Typowe są plany ...Sa6/...Sc7 i ...b5.",
+      "match": [
+        "hetmańsko-indyjska klasyczna",
+        "klasyczna hetmańsko-indyjska"
+      ]
+    },
+    "queens-indian-petrosian": {
+      "term": "Obrona hetmańsko-indyjska Petrosjana",
+      "what": "Białe grają a3, powstrzymując ...Gb4 i przygotowując ekspansję na skrzydle hetmańskim przez b4.",
+      "why": "To system zajmowania przestrzeni: białe wprowadzają b4, ale ruch a3 kosztuje tempo, a czarne mogą uderzyć w centrum przez ...c5.",
+      "features": "Piony białych na a3, b4 i c4; ...c5 i ...d5 czarnych uderzają w d4. Typowe są plany ...Ga6 i ...Sc6.",
+      "match": [
+        "system Petrosjana obrony hetmańsko-indyjskiej",
+        "hetmańsko-indyjska Petrosjana"
+      ]
+    },
+    "queens-indian-kasparov": {
+      "term": "Wariant Kasparowa",
+      "what": "Czarne grają ...Ga6, atakując piona c4 i wymuszając decyzję w centrum.",
+      "why": "To aktywna obrona hetmańsko-indyjska: czarne naciskają na c4 i e2, ale goniec na a6 może zostać odcięty od skrzydła królewskiego.",
+      "features": "Goniec czarnych na a6 atakuje c4; białe grają Hc2 lub Sbd2 oraz e4. Uwaga na plany ...Gb7 i ...c5.",
+      "match": [
+        "wariant kasparowa",
+        "hetmańsko-indyjska kasparowa"
+      ]
+    },
+    "bogo-indian": {
+      "term": "Obrona bogoindyjska",
+      "what": "Czarne odpowiadają na 3 Sf3 przez ...Gb4+, rozwijając gońca i przygotowując ...d5 lub ...c5.",
+      "why": "To solidna odpowiedź o małej teorii: czarne unikają głównych linii obrony hetmańsko-indyjskiej, ale muszą ostrożnie obchodzić się z gońcem na b4.",
+      "features": "Goniec czarnych na b4 wiąże skoczka; białe grają Gd2 lub Sbd2. Typowe są plany ...He7/...Gxd2+ i ...d5.",
+      "match": [
+        "bogoindyjska",
+        "obrona bogoindyjska"
+      ]
+    },
+    "catalan-open": {
+      "term": "Otwarta katalońska",
+      "what": "Białe fianchettują gońca przez g3 i Bg2; Czarne biją na c4, a Białe odbijają gońcem.",
+      "why": "To ostra katalońska: Białe dostają długą diagonalę i silne centrum, ale Czarne zachowują dodatkowego piona i mogą go utrzymać przez ...b5.",
+      "features": "Goniec białych na g2 kontroluje długą diagonalę; ...b5 i ...Bb7 czarnych bronią c4. Typowe jest ustawienie ...a6/...Nc6.",
+      "match": [
+        "otwarta katalońska",
+        "katalońska otwarta"
+      ]
+    },
+    "catalan-closed": {
+      "term": "Zamknięta katalońska",
+      "what": "Czarne utrzymują piona d5 i budują solidny mur; Białe fianchettują i wywierają presję na centrum.",
+      "why": "To strategiczna katalońska: Białe mają trwałą przewagę przestrzenną, więc Czarne muszą uwolnić pozycję przez ...e5 lub ...c5.",
+      "features": "Goniec białych na g2 celuje w d5; typowy jest plan czarnych ...c6/...Nbd7 i ...e5. Uważaj na ustawienie ...b6/...Bb7.",
+      "match": [
+        "zamknięta katalońska",
+        "katalońska zamknięta"
+      ]
+    },
+    "benoni-modern": {
+      "term": "Nowoczesna benoni",
+      "what": "Czarne odpowiadają na 1 d4 Nf6 2 c4 c5 3 d5 e6, pozwalając białym na przewagę przestrzenną i atak przez ...b5 oraz przewagę pionową na skrzydle hetmańskim.",
+      "why": "To ostra asymetryczna walka: Białe atakują na skrzydle królewskim, Czarne na hetmańskim. Wiedza, czyja przewaga pionowa jest szybsza, decyduje o partii.",
+      "features": "...a6, ...b5 i ...Re8 czarnych uderzają na skrzydle hetmańskim; plan białych e4, Bd3 i h3/g4 atakuje króla. Uważaj na blokadę ...Nbd7/...Ne5.",
+      "match": [
+        "nowoczesna benoni",
+        "benoni nowoczesna"
+      ]
+    },
+    "benoni-czech": {
+      "term": "Czeska benoni",
+      "what": "Czarne grają ...e5, blokując centrum i budując solidny łańcuch pionów z ...d6.",
+      "why": "To zamknięta, strategiczna benoni: Białe mają więcej przestrzeni, więc Czarne muszą uwolnić grę przez ...f5 lub ...b5.",
+      "features": "Piony czarnych na c5, d6 i e5; pion białych d5 je ogranicza. Typowy jest plan ...Be7/...O-O/...Ne8/...f5.",
+      "match": [
+        "czeska benoni",
+        "benoni czeska"
+      ]
+    },
+    "benoni-snake": {
+      "term": "Wężowa benoni",
+      "what": "Czarne rozwijają gońca na d6 przed ...d6, celując w pole h2 po przekątnej a7-g1.",
+      "why": "To podstępna benoni: goniec na d6 jest aktywny, ale wystawiony, więc Czarne muszą być gotowe na e4-e5 uderzające w niego.",
+      "features": "Goniec czarnych na d6 celuje w h2; Białe grają e4 i e5. Typowe są plany ...b5 i ...Nbd7.",
+      "match": [
+        "wężowa benoni",
+        "benoni wężowa"
+      ]
+    },
+    "benoni-classical": {
+      "term": "Klasyczna benoni",
+      "what": "Obie strony rozwijają się normalnie: Białe przez e4, Be2 i O-O, Czarne przez ...g6, ...Bg7 i ...Re8.",
+      "why": "To główna struktura benoni: Białe mają przewagę przestrzenną, Czarne parę gońców i przełamanie ...b5; wyścig trwa.",
+      "features": "Piony białych na c4, d5 i e4; ...b5 i ...Re8 czarnych uderzają na skrzydle hetmańskim. Typowe są plany ...Na6/...Nc7 i ...a6.",
+      "match": [
+        "klasyczna benoni",
+        "benoni klasyczna"
+      ]
+    },
+    "benoni-four-pawns": {
+      "term": "Benoni atak czterech pionów",
+      "what": "Białe grają także f4, budując ogromne centrum pionowe i celując w e5.",
+      "why": "To najbardziej agresywna linia benoni: Białe chcą zmiażdżyć Czarne, zanim nadejdzie kontrgra ...b5.",
+      "features": "Piony białych na c4, d5, e4 i f4; ...b5 i ...Re8 czarnych uderzają na skrzydle hetmańskim. Uważaj na ...Nbd7 i ...a6.",
+      "match": [
+        "benoni czterech pionów",
+        "cztery piony benoni"
+      ]
+    },
+    "benoni-fianchetto": {
+      "term": "Benoni fianchetto",
+      "what": "Białe fianchettują przez g3 i Bg2, wywierając presję na d5 i długą diagonalę.",
+      "why": "To pozycyjna benoni: Białe unikają wczesnego e4 i grają na ciemnych polach, więc Czarne muszą znaleźć przełamania ...b5 i ...e5.",
+      "features": "Goniec białych na g2 celuje w d5 i b7; typowy jest plan czarnych ...a6/...b5 i ...Re8. Uważaj na blokadę ...Ne5.",
+      "match": [
+        "benoni fianchetto",
+        "fianchetto benoni"
+      ]
+    },
+    "benko-gambit": {
+      "term": "Gambit Benko",
+      "what": "Czarne odpowiadają na 3 d5 przez 3...b5, poświęcając pionka za otwarte linie hetmańskie i trwałą presję.",
+      "why": "To jeden z najzdrowszych gambitów: Czarne dostają ...bxc4, ...g6/...Bg7 i presję ...Rb8, więc Białe muszą oddać pionka w odpowiednim momencie.",
+      "features": "Czarne ...bxc4 i ...Rb8 uderzają na b2; Białe grają b3 i Bxa6. Plany ...Qa5 i ...Rfb8 są typowe.",
+      "match": [
+        "gambit Benko",
+        "Benko"
+      ]
+    },
+    "benko-declined": {
+      "term": "Benko odrzucony",
+      "what": "Białe odrzucają pionka b5 i grają b6, ograniczając Czarne, ale zostawiając pionka trudnego do obrony.",
+      "why": "To ostra próba uzyskania przewagi: pionek b6 ogranicza Czarne, ale Czarne dostają grę ...Nbd7 i ...Qxb6 przeciwko niemu.",
+      "features": "Pionek białych na b6; czarne ...Nbd7 i ...Qxb6 celują w niego. Ustawienie ...g6/...Bg7 i ...Rb8 jest nadal typowe.",
+      "match": [
+        "Benko odrzucony",
+        "gambit Benko odrzucony"
+      ]
+    },
+    "budapest-gambit": {
+      "term": "Gambit Budapeszteński",
+      "what": "Czarne odpowiadają na 2 c4 przez 2...e5, oferując pionka za szybki rozwój i atak na centrum.",
+      "why": "To podstępny gambit: jeśli Białe zbiją dxe5, Czarne dostają ...Ng4 i ...Nxe5 z aktywnymi figurami; Białe powinny oddać pionka dla bezpiecznej przewagi.",
+      "features": "Czarne ...Ng4 i ...Bc5 uderzają na d4; Białe grają Nf3 i e3. Ustawienie ...Nc6/...d6/...O-O jest typowe.",
+      "match": [
+        "gambit budapeszteński",
+        "Budapeszt"
+      ]
+    },
+    "budapest-fajarowicz": {
+      "term": "Gambit Fajarowicza",
+      "what": "Zamiast ...Ng4, Czarne grają ...Bb4+ po 3 dxe5, rozwijając się i uderzając na centrum.",
+      "why": "To ostrzejszy Budapeszt: goniec na b4 wiąże, a ustawienie ...Nc6/...d6/...Qe7 daje Czarnym szybką grę, ale pionek wciąż jest stracony.",
+      "features": "Goniec czarnych na b4 i ...Nc6 uderzają na d4/e5; Białe grają Bd2 i Nf3. Plany ...Qe7/...O-O i ...Bf5 są typowe.",
+      "match": [
+        "Fajarowicz",
+        "wariant Fajarowicza"
+      ]
+    },
+    "old-indian": {
+      "term": "Obrona staroindyjskа",
+      "what": "Czarne grają ...d6 i ...e5, budując ustawienie królewsko-indyjskie bez fianchetto ...Bg7.",
+      "why": "To solidna, mniej teoretyczna indyjska: Czarne rozwijają gońca na e7 i uderzają na centrum przez ...e5, ale mają mniej aktywnych planów.",
+      "features": "Pionki czarnych na d6 i e5; centrum białych na c4/d4/e4. Plany ...Be7/...O-O/...Nbd7 i ...c6 są typowe.",
+      "match": [
+        "staroindyjska",
+        "obrona staroindyjska"
+      ]
+    },
+    "dutch-leningrad": {
+      "term": "Holenderska Leningradzka",
+      "what": "Czarne grają ...f5, ...g6, ...Bg7 i ...O-O, a następnie uderzają przez ...e5 lub ...c5.",
+      "why": "To najostrzejsza holenderska: Czarne dostają długą diagonalę i atak na skrzydle królewskim, ale pole e6 może być słabe.",
+      "features": "Czarne ...e5 lub ...c5 uderzają na centrum; Białe grają d5 i e4. Plany ...Nc6/...a6 i ...Rb8 są typowe.",
+      "match": [
+        "holenderska leningradzka",
+        "Leningradzka holenderska",
+        "system leningradzki"
+      ]
+    },
+    "dutch-classical": {
+      "term": "Holenderska klasyczna",
+      "what": "Czarne grają ...e6, ...Be7 i ...O-O, utrzymując elastyczne centrum i przygotowując ...e5.",
+      "why": "To solidna holenderska: Czarne unikają ostrej leningradzkiej i grają partię typu Stonewall, ale muszą rozwiązać problem jasnego gońca.",
+      "features": "Czarne ...e5 lub ...c5 uderzają na centrum; Białe grają d5 i e4. Ustawienie ...d6/...Nbd7/...Qe8 jest typowe.",
+      "match": [
+        "holenderska klasyczna",
+        "klasyczna holenderska"
+      ]
+    },
+    "dutch-stonewall": {
+      "term": "Holenderska Stonewall",
+      "what": "Czarne budują mur z ...d5 i ...e6, stawiają skoczka na e4 i atakują skrzydło królewskie.",
+      "why": "To holenderska zdobywająca przestrzeń: skoczek na e4 jest potworem, ale pole e6 i ciemne pola mogą stać się słabe.",
+      "features": "Skoczek czarnych na e4 i ...Bd6 uderzają na skrzydło królewskie; Białe grają Bd3 i Ne5. Plany ...b6/...Bb7 i ...Qe8 są typowe.",
+      "match": [
+        "holenderska Stonewall",
+        "Stonewall holenderska"
+      ]
+    },
+    "dutch-staunton": {
+      "term": "Gambit Stauntona",
+      "what": "Białe odpowiadają na 1 d4 f5 przez 2 e4, poświęcając piona za szybki rozwój i otwarte linie.",
+      "why": "To najostrzejsza próba antyholenderska: białe dostają e4 i Bg5, ale czarne mogą się skonsolidować przez ...d5 i ...e6.",
+      "features": "Biały pion na e4 i goniec na g5 atakują f6/d8; czarne grają ...fxe4, ...Nf6 i ...d5. Uważaj na taktykę ...e3 i ...Bg4.",
+      "match": [
+        "gambit Stauntona",
+        "Staunton"
+      ]
+    },
+    "dutch-anti-dutch": {
+      "term": "Antyholenderska",
+      "what": "Białe unikają głównych linii holenderskiej przez 2 Bg5, rozwijając gońca i przygotowując e4.",
+      "why": "To praktyczna próba: białe omijają teorię i grają o e4, ale goniec na g5 może być atakowany przez ...h6 i ...Nf6.",
+      "features": "Biały goniec na g5 i plan e4; czarne grają ...Nf6, ...e6 i ...Be7. Uważaj na pomysły ...h6 i ...Ne4.",
+      "match": [
+        "antyholenderska",
+        "anty-holenderska"
+      ]
+    },
+    "trompowsky-attack": {
+      "term": "Atak Trompowsky'ego",
+      "what": "Białe grają 2 Bg5 po 1 d4 Nf6, rozwijając gońca i przygotowując jego wymianę za skoczka.",
+      "why": "To praktyczny system antyindyjski: białe unikają teorii głównych linii i grają e4, ale oddają parę gońców.",
+      "features": "Biały goniec na g5 wiąże/wymienia skoczka f6; czarne grają ...Ne4, ...d5 lub ...c5. Plany e4 i c4 są typowe.",
+      "match": [
+        "atak Trompowsky'ego",
+        "Trompowsky",
+        "Trompovsky"
+      ]
+    },
+    "trompowsky-pseudo": {
+      "term": "Pseudo-Trompowsky",
+      "what": "Czarne odpowiadają na 2 Bg5 przez ...e6 i ...h6, zmuszając gońca do bicia na f6.",
+      "why": "To solidna odpowiedź: czarne dostają parę gońców i dobry środek, ale muszą unikać zbyt wczesnego otwierania pozycji.",
+      "features": "Czarna hetman na f6 i plan ...d5/...c5; białe grają e4 i Nf3. Ustawienie ...g6/...Bg7 jest typowe.",
+      "match": [
+        "pseudo-Trompowsky",
+        "pseudo Trompowsky"
+      ]
+    },
+    "torre-attack": {
+      "term": "Atak Torrego",
+      "what": "Białe grają d4, Nf3 i Bg5, rozwijając gońca aktywnie i przygotowując e4.",
+      "why": "To solidny system: białe dostają bezpieczny środek i jasny plan, ale czarne mogą wyrównać przez ...d5 i ...Be7.",
+      "features": "Biały goniec na g5 i plan e4; czarne grają ...e6, ...Be7 i ...d5. Ustawienie Nbd2/c3 jest typowe.",
+      "match": [
+        "atak Torrego"
+      ]
+    },
+    "colle-system": {
+      "term": "System Colle'a",
+      "what": "Białe budują zwarte ustawienie z e3, Bd3, Nbd2 i c3, a następnie przebijają się przez e4.",
+      "why": "To system przyjazny początkującym: białe mają jasny plan i bezpiecznego króla, ale czarne mogą wyrównać, jeśli białe grają zbyt wolno.",
+      "features": "Białe piony na c3, d4 i e3; ...c5 i ...e5 czarnych uderzają w środek. Plany ...b6/...Bb7 i ...Ne4 są typowe.",
+      "match": [
+        "system Colle'a",
+        "Colle"
+      ]
+    },
+    "colle-zukertort": {
+      "term": "System Colle-Zukertorta",
+      "what": "Białe umieszczają gońca na b2 i dążą do Ne5, f4 i ataku na skrzydle królewskim.",
+      "why": "To agresywny Colle: białe dostają silnego skoczka na e5 i burzę pionową, ale czarne mogą wymienić gońca i wyrównać.",
+      "features": "Biały goniec na b2 i skoczek na e5; ...Bd6 i ...Qe7 czarnych rzucają im wyzwanie. Plany f4 i Rf3 są typowe.",
+      "match": [
+        "Colle-Zukertort",
+        "Zukertort",
+        "Colle Zukertort"
+      ]
+    },
+    "jobava-london": {
+      "term": "London Jobavy",
+      "what": "Białe grają Nc3 i Bf4, rozwijając gońca poza łańcuchem pionów i przygotowując e3 i Nf3.",
+      "why": "To agresywny London: goniec na f4 atakuje c7 i d6, ale skoczek na c3 blokuje pionka c i może być atakowany przez ...c5.",
+      "features": "Biały goniec na f4 i plan Ne5; czarne grają ...c5 i ...Nc6. Ustawienie e3/Bd3 jest typowe.",
+      "match": [
+        "London Jobavy",
+        "Jobava"
+      ]
+    },
+    "veresov-attack": {
+      "term": "Atak Veresova",
+      "what": "Białe grają Nc3 i Bg5, rozwijają się aktywnie i przygotowują e4 oraz O-O-O.",
+      "why": "To ostry system: białe uzyskują szybką grę figurami, ale goniec na g5 może zostać wymieniony, a centrum może stać się luźne.",
+      "features": "Goniec białych na g5 i plan e4; czarne grają ...Nbd7 i ...c5. Typowy jest układ Bxf6/Qd2/O-O-O.",
+      "match": [
+        "atak Veresova",
+        "Veresov"
+      ]
+    },
+    "richter-veresov": {
+      "term": "Atak Richtera-Veresova",
+      "what": "Ten sam system Nc3/Bg5 osiągnięty przez 1 d4 Nf6 2 Nc3 d5, z unikaniem wczesnych linii z ...e6.",
+      "why": "To broń kolejności posunięć: białe utrzymują partię w nurtach Veresova, ale czarne mogą wybrać korzystny układ z ...c5 lub ...Nbd7.",
+      "features": "Goniec białych na g5 i plan e4; czarne grają ...Nbd7 i ...c5. Typowy jest układ Bxf6/Qd2/O-O-O.",
+      "match": [
+        "Richter-Veresov",
+        "Richter Veresov"
+      ]
+    },
+    "blackmar-diemer-gambit": {
+      "term": "Gambit Blackmara-Diemera",
+      "what": "Białe grają 2 e4 i 4 f3, poświęcając pionka za otwarte linie i szybki atak.",
+      "why": "To romantyczny gambit: białe uzyskują Bc4, O-O i atak na skrzydle królewskim, ale czarne mogą się skonsolidować i utrzymać pionka.",
+      "features": "Goniec białych na c4 i hetman na e1 atakują skrzydło królewskie; czarne grają ...e6 i ...Be7. Uważaj na taktykę ...Nxd4 i ...Qxd4.",
+      "match": [
+        "Blackmar-Diemer",
+        "gambit Blackmara-Diemera",
+        "Blackmar Diemer"
+      ]
+    },
+    "englund-gambit": {
+      "term": "Gambit Englunda",
+      "what": "Czarne odpowiadają na 1 d4 przez 1...e5, oferując pionka za szybki rozwój i pułapki.",
+      "why": "To gambit pełen pułapek: jeśli białe przyjmą, ...Qe7 i ...Qb4+ mogą wygrać pionka b2, więc białe muszą rozwijać się ostrożnie.",
+      "features": "Hetman czarnych na e7 i ...Qb4+ atakują b2; białe grają Nf3 i Bf4. Uważaj na ...Nc6 i ...Qxb2.",
+      "match": [
+        "gambit Englunda",
+        "Englund"
+      ]
+    },
+    "levitsky-attack": {
+      "term": "Atak Levitsky'ego",
+      "what": "Białe grają 2 Bg5 przeciw 1 d4 d5, rozwijając gońca przed ...Nf6.",
+      "why": "To rzadka, ale podstępna linia: białe unikają głównej teorii i grają o e4, ale czarne mogą zaatakować gońca przez ...h6 i ...Nf6.",
+      "features": "Goniec białych na g5 i plan e4; czarne grają ...h6, ...Nf6 i ...e6. Uważaj na idee ...Ne4 i ...c5.",
+      "match": [
+        "atak Levitsky'ego",
+        "Levitsky"
+      ]
+    },
+    "english-symmetrical": {
+      "term": "Symetryczny angielski",
+      "what": "Czarne naśladują 1 c4 przez 1...c5, utrzymując pozycję zrównoważoną i elastyczną.",
+      "why": "To solidna, strategiczna odpowiedź: obie strony walczą o d4 i czarne pola, więc pierwszy gracz, który przełamie symetrię, zdobywa inicjatywę.",
+      "features": "Białe grają Nc3, g3 i Bg2; czarne grają ...Nf6, ...g6 i ...Bg7 lub ...e6/...d5. Typowy jest układ ...b6/...Bb7.",
+      "match": [
+        "symetryczny angielski",
+        "angielski symetryczny",
+        "wariant symetryczny angielskiego"
+      ]
+    },
+    "english-reversed-sicilian": {
+      "term": "Odwrócona sycylijska",
+      "what": "Czarne grają 1...e5 przeciw angielskiemu, dając białym sycylijską w odwróconych kolorach z dodatkowym tempem.",
+      "why": "To waleczny angielski: białe atakują na skrzydle hetmańskim, czarne na skrzydle królewskim; dodatkowe tempo przyspiesza atak białych.",
+      "features": "Białe grają Nc3, g3 i Bg2, potem d4 lub b4; czarne grają ...Nf6, ...d5 i ...Bb4. Uważaj na plany ...d4 i ...Bxc3.",
+      "match": [
+        "odwrócona sycylijska",
+        "angielski odwrócona sycylijska"
+      ]
+    },
+    "english-botvinnik": {
+      "term": "Układ Botwinnika",
+      "what": "Białe grają g3, Bg2 i Nc3, budując elastyczny układ fianchetto przed wyborem d4 lub e4.",
+      "why": "To uniwersalny angielski: białe utrzymują elastyczne centrum, ale muszą unikać pasywnej gry, jeśli czarne zdobędą przestrzeń przez ...e5 lub ...d5.",
+      "features": "Goniec białych na g2 i pionki na c4/e3; ...e5 i ...d5 czarnych uderzają w centrum. Typowe są plany Nf3/d4 i b4.",
+      "match": [
+        "układ Botwinnika",
+        "system Botwinnika angielski",
+        "angielski Botwinnik"
+      ]
+    },
+    "english-hedgehog": {
+      "term": "Jeż angielski",
+      "what": "Czarne budują zwartego jeża z pionami na a6, b6, d6 i e6, następnie czekają i kontratakują.",
+      "why": "To system kontratakujący: czarne ustępują przestrzeni, ale nie mają słabości, więc białe muszą unikać nadmiernego rozciągania.",
+      "features": "Piony czarnych na a6, b6, d6 i e6; przestrzeń białych na c4/d4/e4. Ustawienie ...Gb7/...Ge7/...O-O i przełamania ...b5/...d5 są typowe.",
+      "match": [
+        "jeż angielski",
+        "angielski jeż"
+      ]
+    },
+    "english-mikenas": {
+      "term": "Atak Mikenasa-Carlsa",
+      "what": "Białe wcześnie grają e4 przeciwko angielskiej, zajmując centrum i dążąc do silnego ataku.",
+      "why": "To najostrzejsza angielska: białe uzyskują przewagę przestrzenną, ale pion e4 może stać się celem po ...d5 lub ...Gb4.",
+      "features": "Piony białych na c4, d4 i e4; ...d5 i ...Gb4 czarnych uderzają w centrum. Ustawienie ...Sc6/...Ge7 i ...O-O jest typowe.",
+      "match": [
+        "mikenas",
+        "mikenas-carls",
+        "atak mikenasa"
+      ]
+    },
+    "english-four-knights": {
+      "term": "Angielska czterech skoczków",
+      "what": "Obie strony rozwijają skoczki na naturalne pola, osiągając symetryczną, strategiczną angielską.",
+      "why": "To spokojna linia: białe grają g3 i Gg2, czarne naśladują; pierwszy gracz, który stworzy słabość, zdobywa przewagę.",
+      "features": "Goniec białych na g2 i piony na c4/e3; ...Gb4 i ...d5 czarnych są typowe. Plany d4 i b4 mają znaczenie.",
+      "match": [
+        "angielska czterech skoczków",
+        "czterech skoczków angielska"
+      ]
+    },
+    "english-closed": {
+      "term": "Angielska zamknięta",
+      "what": "Obie strony fianchettują i manewrują za swoimi łańcuchami pionów, powoli przygotowując przełamania.",
+      "why": "To pozycyjna angielska: białe grają na skrzydle hetmańskim z b4 i Wb1, czarne na skrzydle królewskim z ...f5 lub ...b5.",
+      "features": "Piony białych na c4/d3/e4; ...d6/...e5 czarnych. Ustawienie ...Sge7/...Ge6 i ...Hd7 jest typowe.",
+      "match": [
+        "angielska zamknięta",
+        "zamknięta angielska"
+      ]
+    },
+    "english-anglo-dutch": {
+      "term": "Angielsko-holenderska",
+      "what": "Czarne odpowiadają na 1 c4 przez 1...f5, osiągając obronę holenderską, w której białe nie zobowiązały się do d4.",
+      "why": "To elastyczna holenderska: czarne uzyskują zwykłą grę na skrzydle królewskim, ale białe mogą wybrać d4, e4 lub b4, by z nią walczyć.",
+      "features": "...f5 i ...Sf6 czarnych; c4 i d4/e4 białych. Ustawienie ...e6/...Ge7 i ...O-O jest typowe.",
+      "match": [
+        "angielsko-holenderska",
+        "anglo-holenderska"
+      ]
+    },
+    "english-anglo-indian": {
+      "term": "Angielsko-indyjska",
+      "what": "Czarne odpowiadają na 1 c4 przez 1...Sf6, zachowując opcję ...e6/...d5 lub ...g6/...Gg7.",
+      "why": "To elastyczna indyjska: czarne czekają, by zobaczyć ustawienie białych, ale muszą unikać przejścia w złą obronę hetmańsko-indyjską.",
+      "features": "Plany czarnych ...e6/...d5 i ...g6/...Gg7; Sc3 i e4 białych. Uważaj na idee ...Gb4 i ...c5.",
+      "match": [
+        "angielsko-indyjska",
+        "anglo-indyjska"
+      ]
+    },
+    "english-anti-benoni": {
+      "term": "Anty-Benoni",
+      "what": "Białe unikają głównego Benoni przez 3 Sf3, zachowując opcję d5 lub Sc3 i czekając na zobowiązanie czarnych.",
+      "why": "To elastyczny porządek posunięć: białe mogą przejść do Benoni, symetrycznej angielskiej lub obrony hetmańsko-indyjskiej, więc czarne muszą wybrać plan.",
+      "features": "Piony białych na c4 i d4; ...cxd4 i ...e6 czarnych. Plany d5 i Sc3 są typowe.",
+      "match": [
+        "anty-benoni",
+        "anty benoni"
+      ]
+    },
+    "english-queens-gambit": {
+      "term": "Angielski gambit hetmański",
+      "what": "Białe grają c4, Sc3 i d4, przechodząc do gambitu hetmańskiego, zachowując dodatkowe opcje.",
+      "why": "To narzędzie porządku posunięć: białe mogą skierować partię do korzystnych linii QGD lub zachować porządek posunięć angielskiej.",
+      "features": "Piony białych na c4 i d4; ...d5 i ...e6 czarnych. Ustawienia Sc3/Gg5 i e3 są typowe.",
+      "match": [
+        "angielski gambit hetmański",
+        "transpozycja gambit hetmański angielska"
+      ]
+    },
+    "reti-opening": {
+      "term": "Otwarcie Rétiego",
+      "what": "Białe zaczynają od 1 Sf3 i kontynuują c4, fianchettując i wywierając presję na d5 ze skrzydła.",
+      "why": "To elastyczne otwarcie hipernowoczesne: Białe atakują centrum ze skrzydeł, ale muszą unikać dryfowania bez planu.",
+      "features": "Goniec białych na g2 i pion c4; ...d5 i ...e6 czarnych. Typowy jest układ b3/Gb2 i O-O.",
+      "match": [
+        "otwarcie rétiego",
+        "réti",
+        "otwarcie retiego",
+        "reti"
+      ]
+    },
+    "reti-main": {
+      "term": "Réti, główny wariant",
+      "what": "Czarne grają ...e6 i ...Sf6; Białe fianchettują i budują układ na skrzydle królewskim, zanim uderzą w centrum.",
+      "why": "To strategiczny Réti: Białe mają długoterminową przewagę przestrzenną, więc Czarne muszą uwolnić pozycję przez ...c5 lub ...e5.",
+      "features": "Goniec białych na g2 i piony c4/e3; przełamania czarnych ...c5 i ...e5. Typowy jest plan b3/Gb2.",
+      "match": [
+        "główny wariant rétiego",
+        "réti główny wariant"
+      ]
+    },
+    "reti-accepted": {
+      "term": "Réti przyjęte",
+      "what": "Czarne biją na c4, zdobywając piona, ale dając białym wielką diagonalę i presję w centrum.",
+      "why": "To ostre Réti: Białe uzyskują łatwy rozwój i silne centrum, więc Czarne muszą ostrożnie utrzymać dodatkowego piona.",
+      "features": "Goniec białych na g2 i pomysły Hd4+; ...b5 i ...Gb7 czarnych bronią c4. Typowy jest układ ...a6/...Sc6.",
+      "match": [
+        "réti przyjęte",
+        "réti przyjęty"
+      ]
+    },
+    "kings-indian-attack": {
+      "term": "Atak królewsko-indyjski",
+      "what": "Białe budują odwróconą Obronę królewsko-indyjską z Sf3, g3, Gg2, O-O i d3, a następnie grają e4.",
+      "why": "To uniwersalny system: Białe mają bezpiecznego króla i jasny plan e4, ale muszą unikać pasywnej gry, jeśli Czarne zdobędą przestrzeń.",
+      "features": "Piony białych na d3/e4 i goniec na g2; ...c5 i ...b6 czarnych. Typowe są plany Sbd2/Wh1 i e5.",
+      "match": [
+        "atak królewsko-indyjski",
+        "atak królewsko indyjski",
+        "kia"
+      ]
+    },
+    "nimzo-larsen-attack": {
+      "term": "Atak Nimzo-Larsena",
+      "what": "Białe otwierają 1 b3 i fianchettują gońca na b2, kontrolując centrum ze skrzydła.",
+      "why": "To elastyczny system: Białe unikają głównej teorii i grają na wielkiej diagonali, ale muszą unikać pasywnej hetmana.",
+      "features": "Goniec białych na b2 i piony b3/e3; ...e5 i ...d5 czarnych. Typowy jest układ Sf3/Ge2/O-O.",
+      "match": [
+        "nimzo-larsen",
+        "atak nimzo-larsena",
+        "atak nimzo larsena"
+      ]
+    },
+    "larsen-opening": {
+      "term": "Otwarcie Larsena",
+      "what": "Białe grają 1 b3 i 2 Gb2, często kontynuując e3, Sf3 i Ge2 przeciwko fianchetto na skrzydle królewskim.",
+      "why": "To broń zaskoczenia: goniec na b2 atakuje g7 i wielką diagonalę, ale pion b3 może stać się celem.",
+      "features": "Goniec białych na b2 i układ e3/Sf3/Ge2; ...e5 i ...d5 czarnych. Typowe są plany ...Sc6/...d6 i ...Ge7.",
+      "match": [
+        "otwarcie larsena",
+        "atak larsena"
+      ]
+    },
+    "bird-opening": {
+      "term": "Otwarcie Birda",
+      "what": "Białe otwierają 1 f4, zdobywając przestrzeń na skrzydle królewskim i przygotowując Sf3, e3 i b3.",
+      "why": "To odwrócona Holenderska: Białe mają przewagę przestrzenną na skrzydle królewskim, ale pion f4 może stać się celem po ...e5 lub ...d5.",
+      "features": "Pion białych na f4 i goniec na b2; ...d5 i ...e5 czarnych. Typowy jest układ Sf3/e3/Ge2.",
+      "match": [
+        "otwarcie birda",
+        "bird"
+      ]
+    },
+    "froms-gambit": {
+      "term": "Gambit Froma",
+      "what": "Czarne odpowiadają na 1 f4 przez 1...e5, oferując piona za otwarte linie i szybki rozwój.",
+      "why": "To ostra pułapka: jeśli Białe biją, Czarne uzyskują ...d6 i ...Gxd6 z silną inicjatywą; Białe muszą ostrożnie oddać piona.",
+      "features": "Goniec czarnych na d6 i ...Sf6; dodatkowy pion e5 białych. Typowe są plany ...O-O/...Gg4 i ...Sc6.",
+      "match": [
+        "gambit froma",
+        "gambit from"
+      ]
+    },
+    "polish-opening": {
+      "term": "Otwarcie polskie",
+      "what": "Białe zaczynają 1 b4, zdobywając przestrzeń na skrzydle hetmańskim i przygotowując Bb2 oraz b5.",
+      "why": "To rzadkie zdobywanie przestrzeni: pion b4 może być siłą lub celem, więc Białe muszą szybko się rozwijać i unikać nadmiernego rozciągnięcia.",
+      "features": "Goniec białego na b2 i pion na b4; ...e5 i ...d5 czarnych. Ustawienie b5 i e3/Nf3 jest typowe.",
+      "match": [
+        "otwarcie polskie",
+        "polskie"
+      ]
+    },
+    "sokolsky-attack": {
+      "term": "Atak Sokolskiego",
+      "what": "Białe po 1 b4 grają 2 Bb2 i 3 b5, atakując skoczka i zdobywając przestrzeń na skrzydle hetmańskim.",
+      "why": "To najostrzejsza linia polska: Białe uzyskują uciskanie, ale pion b5 może być podważony przez ...a6 i ...c6.",
+      "features": "Pion białego na b5 i goniec na b2; ...a6 i ...c6 czarnych go atakują. Plany e3/Nf3 i Be2 są typowe.",
+      "match": [
+        "sokolski",
+        "otwarcie sokolskiego",
+        "atak sokolskiego"
+      ]
+    },
+    "grob-attack": {
+      "term": "Atak Groba",
+      "what": "Białe zaczynają 1 g4, zdobywając przestrzeń na skrzydle królewskim i przygotowując Bg2 oraz h3.",
+      "why": "To prowokacyjny gambit: Białe uzyskują długą diagonalę, ale pion g4 osłabia króla i może być natychmiast atakowany.",
+      "features": "Goniec białego na g2 i pion na g4; ...d5 i ...Bxg4 czarnych. Plany h3/Bg2 i d4 są typowe.",
+      "match": [
+        "grob",
+        "atak groba",
+        "otwarcie groba"
+      ]
+    },
+    "dunst-opening": {
+      "term": "Otwarcie Dunsta",
+      "what": "Białe zaczynają 1 Nc3, rozwijając skoczka i zachowując wszystkie ruchy pionów centralnych.",
+      "why": "To elastyczne otwarcie o małej teorii: Białe mogą przejść do wielu systemów, ale skoczek na c3 może stać się celem.",
+      "features": "Skoczek białego na c3 i elastyczne piony; ...d5 i ...e5 czarnych. Plany e4/d4 i Bf4 są typowe.",
+      "match": [
+        "dunst",
+        "otwarcie dunsta"
+      ]
+    },
+    "hippopotamus-defence": {
+      "term": "Obrona hipopotama",
+      "what": "Czarne budują głębokie, zwarte ustawienie z ...g6, ...Bg7, ...b6, ...Bb7, ...d6 i ...e6, a następnie czekają.",
+      "why": "To prowokacyjny system: Czarne oddają cały centrum, ale czynią je trudnym do ataku; Białe muszą unikać nadmiernego rozciągnięcia.",
+      "features": "Piony czarnych na b6, d6, e6 i g6; duże centrum białych. Przełamania ...Ne7/...O-O i ...c5/...e5 są typowe.",
+      "match": [
+        "hipopotam",
+        "obrona hipopotama"
+      ]
+    },
+    "hedgehog-setup": {
+      "term": "Ustawienie jeża",
+      "what": "Czarne umieszczają piony na a6, b6, d6 i e6 oraz figury na b7, e7 i d7, a następnie kontratakują.",
+      "why": "To uniwersalna struktura kontratakująca: Czarne nie mają słabości, ale mają mało przestrzeni, więc wyczucie czasu przełamania ...b5 lub ...d5 jest wszystkim.",
+      "features": "Piony czarnych na a6, b6, d6 i e6; przestrzeń białych. Ustawienie ...Bb7/...Be7/...O-O i przełamania ...b5/...d5 są typowe.",
+      "match": [
+        "jeż",
+        "ustawienie jeża",
+        "struktura jeża"
+      ]
+    },
+    "modern-defence-d4": {
+      "term": "Obrona nowoczesna przeciwko 1 d4",
+      "what": "Czarne grają ...g6 i ...Bg7 przeciwko 1 d4, opóźniając ...Nf6 i zachowując elastyczne centrum.",
+      "why": "To elastyczna obrona hipernowoczesna: Czarne zapraszają Białe do nadmiernego rozciągnięcia, a następnie uderzają w centrum przez ...c5 lub ...e5.",
+      "features": "Goniec czarnych na g7 i piony na d6/e6; centrum białych. Plany ...Nd7/...e5 i ...c5 są typowe.",
+      "match": [
+        "obrona nowoczesna d4",
+        "obrona nowoczesna przeciwko d4",
+        "nowoczesna d4"
+      ]
+    }
+  }
+}

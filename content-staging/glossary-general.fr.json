@@ -1,0 +1,1053 @@
+{
+  "glossary": {
+    "castling": {
+      "term": "Roque",
+      "what": "Un coup qui déplace le roi de deux cases vers une tour et fait sauter la tour de l'autre côté. Ni le roi ni la tour ne doivent avoir bougé, et le roi ne peut pas roquer en étant en échec, en traversant une case attaquée ou en y arrivant.",
+      "why": "Il cache le roi derrière les pions et active une tour en un coup : le développement le moins cher. Roquez tôt et vérifiez les trois cases interdites avant de toucher le roi.",
+      "match": [
+        "roque",
+        "roques",
+        "roquer",
+        "roqué"
+      ]
+    },
+    "kingside-castling": {
+      "term": "Petit roque (O-O)",
+      "what": "Le roque avec la tour h : le roi va de e1 à g1 et la tour de h1 à f1 (noirs : e8-g8, h8-f8). Il s'écrit O-O.",
+      "why": "C'est le roque le plus sûr et le plus rapide : la tour arrive sur la colonne f et le roi n'a besoin que de trois coups de pions. Faites-le avant l'ouverture du centre.",
+      "match": [
+        "petit roque",
+        "roque côté roi",
+        "roque court"
+      ]
+    },
+    "queenside-castling": {
+      "term": "Grand roque (O-O-O)",
+      "what": "Le roque avec la tour a : le roi va de e1 à c1 et la tour de a1 à d1 (noirs : e8-c8, a8-d8). Il s'écrit O-O-O.",
+      "why": "Il place la tour sur la colonne d face au centre ennemi, mais le roi finit sur la colonne c où le pion b est souvent faible. Utilisez-le centre fermé ou côté dame à vous.",
+      "match": [
+        "grand roque",
+        "roque côté dame",
+        "roque long"
+      ]
+    },
+    "castling-rights": {
+      "term": "Droit de roquer",
+      "what": "L'autorisation de roquer d'un côté, perdue définitivement dès que le roi ou cette tour bouge. Bouger la tour suffit à perdre ce côté, même si elle revient.",
+      "why": "Sans droits, le roi reste au centre pour le reste de la partie. Comptez les droits avant d'échanger les tours et réfléchissez avant de soulever une tour qui vous les fait perdre.",
+      "match": [
+        "droit de roquer",
+        "droits de roque"
+      ]
+    },
+    "en-passant": {
+      "term": "Prise en passant",
+      "what": "Un pion qui vient d'avancer de deux cases peut être pris comme s'il n'avait avancé que d'une, par un pion ennemi placé à côté sur la cinquième rangée. La prise n'est légale qu'au coup suivant.",
+      "why": "Elle empêche un pion de dépasser un pion ennemi gratuitement et décide les courses de pions. Surveillez la case en passant après chaque double poussée : l'oublier coûte un pion ou la partie.",
+      "match": [
+        "en passant",
+        "prise en passant"
+      ]
+    },
+    "promotion": {
+      "term": "Promotion",
+      "what": "Un pion qui atteint la dernière rangée doit devenir dame, tour, fou ou cavalier de sa couleur : le pion disparaît et la nouvelle pièce apparaît sur la case.",
+      "why": "Un pion à une case de la promotion vaut plus qu'une tour. Poussez les pions passés, dégagez leur chemin et rappelez-vous que vous pouvez promouvoir autre chose qu'une dame.",
+      "match": [
+        "promotion",
+        "promotions",
+        "promu",
+        "promouvoir",
+        "promotionne"
+      ]
+    },
+    "underpromotion": {
+      "term": "Sous-promotion",
+      "what": "Promouvoir en tour, fou ou cavalier au lieu d'une dame. Le cavalier est le choix habituel, car il donne échec ou attaque une case que la dame ne voit pas.",
+      "why": "Une nouvelle dame peut provoquer un pat ou permettre la nulle ; une fourchette de cavalier ou une tour qui évite le pat gagne. Avant de promouvoir, demandez-vous si la dame est vraiment sûre.",
+      "match": [
+        "sous-promotion",
+        "sous-promotions",
+        "promotion mineure"
+      ]
+    },
+    "check": {
+      "term": "Échec",
+      "what": "Une attaque contre le roi ennemi. Le camp en échec doit répondre tout de suite : déplacer le roi, bloquer la ligne ou prendre la pièce qui donne échec.",
+      "why": "Un échec est forcing, donc il gagne un temps, mais seulement s'il fait quelque chose. Les échecs faciles à parer ne font que placer votre pièce plus mal : calculez la réponse avant d'en donner un.",
+      "match": [
+        "en échec",
+        "donne échec",
+        "échec au roi"
+      ]
+    },
+    "checkmate": {
+      "term": "Échec et mat",
+      "what": "Le roi est en échec et aucune issue légale n'existe : pas de case de fuite, pas de blocage, pas de prise. La partie s'arrête immédiatement.",
+      "why": "Le mat termine la partie quel que soit le matériel : une position perdue peut encore se gagner par un filet de mat. Quand vous gagnez, regardez les cases de fuite du roi avant de prendre plus de matériel.",
+      "match": [
+        "échec et mat",
+        "mat",
+        "mater"
+      ]
+    },
+    "stalemate": {
+      "term": "Pat",
+      "what": "Le camp au trait n'est pas en échec mais n'a aucun coup légal. La partie est nulle, même si un camp a une dame et l'autre un roi nu.",
+      "why": "Il transforme des victoires en nulles plus que toute autre règle. Quand vous gagnez, laissez toujours une case au roi ennemi, ou donnez échec à chaque coup jusqu'au mat.",
+      "match": [
+        "pat",
+        "pats",
+        "paté"
+      ]
+    },
+    "threefold-repetition": {
+      "term": "Triple répétition",
+      "what": "La même position (mêmes pièces, même trait, mêmes droits de roque et de prise en passant) apparaît trois fois. Chaque joueur peut alors réclamer la nulle.",
+      "why": "C'est une bouée quand vous êtes mal et un piège quand vous êtes mieux : ne répétez pas dans une position gagnante. Si vous avez besoin de la nulle, répétez exprès et réclamez-la.",
+      "match": [
+        "triple répétition",
+        "répétition triple",
+        "répétition de position"
+      ]
+    },
+    "dead-position": {
+      "term": "Position morte",
+      "what": "Une position où aucune suite de coups légaux ne peut produire un mat : roi contre roi, roi et fou contre roi, etc. La partie est nulle immédiatement, sans réclamation.",
+      "why": "On ne gagne pas une position morte : arrêtez de calculer et proposez la nulle. Les connaître évite aussi d'y échanger quand un pion ou une tour gagnerait encore.",
+      "match": [
+        "position morte",
+        "nulle morte"
+      ]
+    },
+    "draw-by-agreement": {
+      "term": "Nulle par accord",
+      "what": "Un joueur propose la nulle et l'autre accepte ; la partie est nulle. L'offre se fait après votre coup et ne peut pas être retirée.",
+      "why": "Proposer la nulle est une décision, pas une politesse : proposez quand la position est équilibrée et le temps court, refusez quand vous êtes mieux. Ne proposez jamais juste parce que la partie est longue.",
+      "match": [
+        "nulle par accord",
+        "offre de nulle",
+        "propose la nulle",
+        "demi-point"
+      ]
+    },
+    "touch-move": {
+      "term": "Pièce touchée",
+      "what": "Si vous touchez une pièce volontairement, vous devez la jouer si un coup légal existe. Touchez une pièce ennemie et vous devez la prendre si vous pouvez.",
+      "why": "La règle transforme « je regardais seulement » en pièce perdue. Décidez votre coup avant que la main quitte la table et, en partie amicale, fixez la règle avant de commencer.",
+      "match": [
+        "pièce touchée",
+        "touche une pièce",
+        "règle de la pièce touchée"
+      ]
+    },
+    "jadoube": {
+      "term": "J'adoube",
+      "what": "La formule française (« j'ajuste ») dite avant de toucher une pièce seulement pour la recentrer. Elle annule la règle de la pièce touchée pour ce contact.",
+      "why": "Dites-le clairement et avant de toucher, sinon l'arbitre prendra le contact pour un coup. Utilisez-le pour redresser une pièce, jamais pour tester un coup.",
+      "match": [
+        "j'adoube",
+        "jadoube",
+        "j’adoube"
+      ]
+    },
+    "flag-fall": {
+      "term": "Chute du drapeau",
+      "what": "Tomber à court de temps sur la pendule. En partie classée, vous perdez au temps sauf si l'adversaire ne peut pas mater, auquel cas c'est nulle.",
+      "why": "La pendule fait partie de la position : avec une position gagnante et un drapeau qui tombe, simplifiez et matez. Avec une position perdue, jouez vite et espérez que l'autre tombe d'abord.",
+      "match": [
+        "chute du drapeau",
+        "tombe au temps",
+        "perd au temps",
+        "manque de temps"
+      ]
+    },
+    "time-control": {
+      "term": "Cadence",
+      "what": "Le temps accordé à chaque joueur pour la partie, souvent écrit « 5+3 » : cinq minutes plus trois secondes par coup.",
+      "why": "La cadence décide quelles erreurs sont punies : les parties rapides récompensent les coups sûrs et vifs, les lentes le calcul profond. Choisissez celle qui correspond à ce que vous travaillez.",
+      "match": [
+        "cadence",
+        "cadences"
+      ]
+    },
+    "bullet": {
+      "term": "Bullet",
+      "what": "La cadence la plus rapide, souvent une ou deux minutes par joueur sans incrément ou avec un tout petit.",
+      "why": "Le bullet entraîne la reconnaissance de motifs et la vitesse de la souris, pas la réflexion. Jouez-y pour le plaisir, sans attendre de progrès en calcul ou en classement lent.",
+      "match": [
+        "bullet",
+        "bullet chess"
+      ]
+    },
+    "blitz": {
+      "term": "Blitz",
+      "what": "Le jeu rapide, généralement trois à cinq minutes par joueur, souvent avec un petit incrément.",
+      "why": "Le blitz révèle sous pression les habitudes d'ouverture et les réflexes tactiques. Bon pour tester une ouverture, mauvais pour l'apprendre : les erreurs arrivent trop vite pour être étudiées.",
+      "match": [
+        "blitz",
+        "blitz chess"
+      ]
+    },
+    "rapid": {
+      "term": "Rapide",
+      "what": "Une cadence intermédiaire, souvent dix à trente minutes par joueur, avec ou sans incrément.",
+      "why": "Le rapide laisse le temps de calculer quelques coups tout en punissant les mauvaises habitudes. C'est le meilleur compromis pour tester un répertoire contre un vrai adversaire.",
+      "match": [
+        "rapide",
+        "cadence rapide",
+        "parties rapides"
+      ]
+    },
+    "classical-time-control": {
+      "term": "Classique (cadence)",
+      "what": "Le jeu lent, au moins une heure par joueur en général, où les deux camps ont le temps de calculer et de jouer une partie complète.",
+      "why": "C'est là que se jouent les plans profonds et les longs calculs, et qu'une mauvaise ouverture se répare coup par coup. Jouez ces parties pour apprendre, pas seulement pour gagner.",
+      "match": [
+        "classique",
+        "cadence classique",
+        "partie classique"
+      ]
+    },
+    "correspondence": {
+      "term": "Par correspondance",
+      "what": "Le jeu étalé sur des jours, les coups étant envoyés par message ou joués sur un serveur, souvent avec des jours par coup.",
+      "why": "Il donne un temps de réflexion illimité et permet de consulter livres et moteurs si les règles l'autorisent. C'est le meilleur format pour apprendre une ouverture à fond, le pire pour la vitesse.",
+      "match": [
+        "par correspondance",
+        "correspondance"
+      ]
+    },
+    "increment": {
+      "term": "Incrément",
+      "what": "Des secondes ajoutées à votre pendule après chaque coup joué, notées après le temps de base : « 3+2 » signifie trois minutes plus deux secondes par coup.",
+      "why": "Avec un incrément, vous ne pouvez plus perdre au temps tant que vous jouez, ce qui récompense la technique plutôt que la panique. Préférez-le quand le jeu doit décider, pas la pendule.",
+      "match": [
+        "incrément",
+        "incréments"
+      ]
+    },
+    "delay": {
+      "term": "Délai",
+      "what": "Un mode de pendule qui gèle le temps principal pendant les premières secondes de chaque coup ; seul le temps au-delà du délai est décompté.",
+      "why": "Le délai offre quelques secondes gratuites de réflexion à chaque coup, ce qui favorise un jeu calme. Vérifiez le mode de la pendule avant de commencer.",
+      "match": [
+        "délai",
+        "délais"
+      ]
+    },
+    "zeitnot": {
+      "term": "Zeitnot",
+      "what": "L'allemand pour « manque de temps » : l'état d'avoir très peu de temps à la pendule, souvent avec beaucoup de coups à jouer.",
+      "why": "En zeitnot on arrête de calculer et on devine, donc celui qui a plus de temps gagne des points. Économisez du temps en ouverture et simplifiez avant la bousculade.",
+      "match": [
+        "zeitnot",
+        "manque de temps",
+        "pression du temps"
+      ]
+    },
+    "clock": {
+      "term": "Pendule",
+      "what": "Un minuteur à deux cadrans qui décompte le temps du joueur au trait ; appuyer sur le bouton arrête votre pendule et lance celle de l'adversaire.",
+      "why": "La pendule change ce que « meilleur coup » veut dire : un bon coup maintenant vaut mieux qu'un coup génial après le drapeau. Appuyez avec la main qui joue et regardez la pendule avant chaque longue réflexion.",
+      "match": [
+        "pendule",
+        "pendules"
+      ]
+    },
+    "legal-move": {
+      "term": "Coup légal",
+      "what": "Un coup autorisé par les règles : la pièce se déplace correctement et ne laisse pas votre roi en échec.",
+      "why": "La moitié des gaffes sont des idées illégales qui ressemblent à des coups normaux. Avant de jouer, demandez-vous ce que la pièce défendait et si votre roi reste sûr.",
+      "match": [
+        "coup légal",
+        "coups légaux",
+        "coup illégal",
+        "coups illégaux"
+      ]
+    },
+    "resign": {
+      "term": "Abandon",
+      "what": "Renoncer avant le mat ; l'adversaire gagne. On peut abandonner à tout moment, et c'est poli quand la position est clairement perdue.",
+      "why": "Abandonner économise du temps et de l'énergie pour la partie suivante, mais jamais une position où l'adversaire doit encore prouver la victoire. Continuez s'il reste une forteresse, un piège de pat ou un drapeau à exploiter.",
+      "match": [
+        "abandonner",
+        "abandonne",
+        "abandon",
+        "résignation"
+      ]
+    },
+    "piece-values": {
+      "term": "Valeur des pièces",
+      "what": "L'échelle approximative pour comparer le matériel : pion 1, cavalier 3, fou 3, tour 5, dame 9. Le roi n'a pas de valeur car il ne s'échange pas.",
+      "why": "C'est un premier filtre, pas une loi : deux fous peuvent battre tour et pion, et un cavalier bien placé vaut plus que trois. Comptez avant chaque échange, puis regardez la position.",
+      "match": [
+        "valeur des pièces",
+        "valeur de pièce",
+        "compte des points"
+      ]
+    },
+    "material": {
+      "term": "Matériel",
+      "what": "La valeur totale des pièces et pions restants de chaque camp, comparée à l'échelle des points.",
+      "why": "Un pion de plus gagne beaucoup de finales ; une pièce de plus gagne presque toutes les parties. Mais le matériel ne compte que si vous le gardez : ne prenez pas un pion qui ouvre votre roi.",
+      "match": [
+        "matériel",
+        "avantage matériel"
+      ]
+    },
+    "the-exchange": {
+      "term": "La qualité",
+      "what": "Échanger une tour contre un fou ou un cavalier. Le camp qui garde la tour a « la qualité », qui vaut environ deux pions.",
+      "why": "Gagner la qualité est souvent bon, sauf si le fou restant domine le tablier ou si votre tour n'a rien à attaquer. Prenez-la quand vous pouvez ouvrir une colonne pour la tour.",
+      "match": [
+        "la qualité",
+        "gagne la qualité",
+        "gain de qualité"
+      ]
+    },
+    "minor-piece": {
+      "term": "Pièce mineure",
+      "what": "Un fou ou un cavalier, les deux pièces qui valent environ trois pions.",
+      "why": "Les fous veulent des positions ouvertes et de longues diagonales ; les cavaliers, des positions fermées et des avant-postes protégés. Savoir quelle pièce mineure est la plus forte décide la plupart des échanges.",
+      "match": [
+        "pièce mineure",
+        "pièces mineures"
+      ]
+    },
+    "major-piece": {
+      "term": "Pièce majeure",
+      "what": "Une dame ou une tour, les pièces qui valent environ cinq et neuf pions.",
+      "why": "Les pièces majeures ont besoin de colonnes ouvertes et de cibles ; une tour derrière un pion passé vaut plus qu'une tour sur la dernière rangée. Échangez-les quand vous êtes mieux, gardez-les pour attaquer.",
+      "match": [
+        "pièce majeure",
+        "pièces majeures"
+      ]
+    },
+    "centipawn": {
+      "term": "Centipion",
+      "what": "Un centième de pion, l'unité des moteurs : +0,35 signifie que les blancs sont environ un tiers de pion mieux.",
+      "why": "Les centipions rendent visible le petit avantage, mais +0,3 n'est pas « gagnant » : c'est un indice. Servez-vous du nombre pour comparer des coups, pas pour conclure qu'une partie est finie.",
+      "match": [
+        "centipion",
+        "centipions",
+        "centipawn"
+      ]
+    },
+    "algebraic-notation": {
+      "term": "Notation algébrique (SAN)",
+      "what": "La façon standard d'écrire les coups : lettre de la pièce plus case d'arrivée, avec x pour une prise, + pour échec et # pour mat — Cf3, exd5, Fb5+, Dh7#.",
+      "why": "C'est la langue de tous les livres, bases et leçons : la lire n'est pas optionnel. Apprenez d'abord les lettres, puis lisez des parties à voix haute jusqu'à voir des images.",
+      "match": [
+        "notation algébrique",
+        "algébrique",
+        "notation algébrique standard",
+        "SAN"
+      ]
+    },
+    "long-algebraic-notation": {
+      "term": "Notation algébrique longue (LAN)",
+      "what": "Un coup écrit avec sa case de départ : Cg1-f3 au lieu de Cf3, et e2-e4 au lieu de e4.",
+      "why": "Elle supprime l'ambiguïté que la SAN cache, d'où son usage par les moteurs. Quand un coup SAN vous trouble, réécrivez-le en forme longue et la pièce devient évidente.",
+      "match": [
+        "notation algébrique longue",
+        "notation longue",
+        "LAN"
+      ]
+    },
+    "uci": {
+      "term": "UCI",
+      "what": "Universal Chess Interface : le protocole que parlent les moteurs et le format de coup qu'il utilise — case de départ, case d'arrivée, pièce de promotion, comme e2e4 ou e7e8q.",
+      "why": "C'est ce que l'app envoie à Stockfish et ce que vous voyez dans les lignes du moteur. Apprenez à le lire et vous suivrez n'importe quelle sortie sans traduire chaque coup.",
+      "match": [
+        "UCI",
+        "interface universelle"
+      ]
+    },
+    "descriptive-notation": {
+      "term": "Notation descriptive",
+      "what": "Une ancienne notation anglaise qui nomme les coups par la pièce et la colonne quittée, comme P-K4 pour e4. On la trouve encore dans de vieux livres.",
+      "why": "Elle est utile pour lire les classiques, jamais pour écrire. Quand un diagramme dit P-QB4, traduisez une fois en c4 et continuez.",
+      "match": [
+        "notation descriptive",
+        "descriptive"
+      ]
+    },
+    "pgn": {
+      "term": "PGN",
+      "what": "Portable Game Notation : le format texte d'une partie complète, avec des balises pour les joueurs et le résultat, puis les coups en SAN.",
+      "why": "C'est ainsi que les parties circulent entre apps, bases et entraîneurs. Enregistrez vos parties en PGN pour les revoir plus tard ou les importer dans l'app.",
+      "match": [
+        "PGN",
+        "notation de partie portable"
+      ]
+    },
+    "fen": {
+      "term": "FEN",
+      "what": "Forsyth-Edwards Notation : une ligne qui décrit une position — placement des pièces, trait, droits de roque, case en passant et compteurs de coups.",
+      "why": "C'est l'adresse d'une position : vous pouvez stocker, partager ou recharger un problème à l'identique. Quand vous composez une position sur l'échiquier d'analyse, l'app enregistre son FEN.",
+      "match": [
+        "FEN",
+        "Forsyth-Edwards"
+      ]
+    },
+    "eco": {
+      "term": "Codes ECO",
+      "what": "La classification de l'Encyclopédie des ouvertures : une lettre A-E et un numéro, comme B90 pour la Najdorf, qui regroupent les ouvertures par coups et structure.",
+      "why": "Les codes ECO permettent de trouver le bon chapitre d'un livre ou d'une base en secondes. Ils classent, ils n'évaluent pas : un B90 n'est pas meilleur qu'un C50.",
+      "match": [
+        "ECO",
+        "code ECO",
+        "codes ECO",
+        "encyclopédie des ouvertures"
+      ]
+    },
+    "annotation-symbols": {
+      "term": "Symboles d'annotation (!, ?, !!, ??, !?, ?!)",
+      "what": "Des marques après un coup : ! bon, !! brillant, ? mauvais, ?? gaffe, !? intéressant, ?! douteux. Elles jugent le coup, pas la position.",
+      "why": "C'est le résumé d'un entraîneur : lisez les marques pour trouver les tournants. Mais les marques sont des opinions : vérifiez le coup vous-même avant de croire un !!.",
+      "match": [
+        "symboles d'annotation",
+        "marques d'annotation",
+        "annotations"
+      ]
+    },
+    "evaluation-symbols": {
+      "term": "Symboles d'évaluation (=, ±, ∓, +-, -+, ∞)",
+      "what": "Des marques qui jugent la position : = égale, ± blancs un peu mieux, ∓ noirs un peu mieux, +- blancs gagnants, -+ noirs gagnants, ∞ peu claire.",
+      "why": "Ils disent ce qu'un livre pense avant l'analyse. Servez-vous-en pour choisir les parties à étudier, puis vérifiez avec un moteur si le jugement tient.",
+      "match": [
+        "symboles d'évaluation",
+        "signes d’évaluation"
+      ]
+    },
+    "check-and-mate-marks": {
+      "term": "Signes d'échec et de mat (+, #)",
+      "what": "Un plus après un coup signifie échec (Fb5+) ; un dièse signifie mat (Dh7#). La marque fait partie de la notation, ce n'est pas un coup séparé.",
+      "why": "Voir + ou # à la fin d'une ligne indique qu'elle est forcing : lisez-la plus attentivement. Quand vous écrivez vos coups, n'oubliez jamais le +, c'est la différence entre un coup et un coup de mat.",
+      "match": [
+        "signe d'échec",
+        "signe de mat"
+      ]
+    },
+    "evaluation": {
+      "term": "Évaluation",
+      "what": "Un jugement sur qui est mieux et de combien, souvent en pions ou centipions : +1,2 signifie que les blancs ont un peu plus d'un pion d'avance.",
+      "why": "L'évaluation sert à comparer des coups, pas à rendre un verdict. Demandez pourquoi le nombre bouge : une chute de 0,4 due à une mauvaise structure compte plus qu'une due à un échec inoffensif.",
+      "match": [
+        "évaluation",
+        "évaluations",
+        "eval"
+      ]
+    },
+    "evaluation-bar": {
+      "term": "Barre d'évaluation",
+      "what": "Une barre verticale à côté de l'échiquier qui se remplit selon l'évaluation du moteur : le côté clair montre qui mène, sa longueur montre de combien.",
+      "why": "Elle transforme un nombre en image : vous repérez le coup exact où la partie a basculé. Regardez la barre sauter, puis cherchez pourquoi — c'est la leçon de la partie.",
+      "match": [
+        "barre d'évaluation",
+        "barre d’avantage"
+      ]
+    },
+    "engine": {
+      "term": "Moteur",
+      "what": "Un programme d'échecs qui calcule des millions de positions et renvoie le meilleur coup et une note. Stockfish est celui utilisé par l'app.",
+      "why": "Un moteur montre ce qui est vrai, pas ce qui est facile à jouer. Utilisez-le pour vérifier votre analyse après l'avoir faite vous-même, et demandez pourquoi son coup marche avant de le copier.",
+      "match": [
+        "moteur",
+        "moteurs",
+        "moteur d’échecs"
+      ]
+    },
+    "stockfish": {
+      "term": "Stockfish",
+      "what": "Un moteur d'échecs libre et open source, l'un des plus forts du monde. L'app en fait tourner une version dans votre navigateur.",
+      "why": "C'est l'arbitre de l'analyse, de la barre et des flèches du meilleur coup. Quand Stockfish n'est pas d'accord avec vous, c'est le moment d'apprendre — mais sa ligne peut être trop dure à jouer.",
+      "match": [
+        "Stockfish"
+      ]
+    },
+    "depth": {
+      "term": "Profondeur",
+      "what": "Le nombre de coups d'avance que le moteur a cherchés, affiché comme « profondeur 18 ». Plus profond est généralement plus juste mais plus lent.",
+      "why": "Un moteur peu profond peut manquer une tactique à un coup près : ne croyez pas un verdict à profondeur 8 dans une position tendue. Laissez l'analyse finir avant de conclure qu'un coup est mauvais.",
+      "match": [
+        "profondeur",
+        "profondeur de recherche"
+      ]
+    },
+    "principal-variation": {
+      "term": "Variante principale (PV)",
+      "what": "La ligne que le moteur attend avec le meilleur jeu des deux camps, donnée comme une liste de coups. C'est sa réponse principale, pas une prophétie.",
+      "why": "La PV montre le plan derrière l'évaluation : lisez-la, pas seulement le score. Si la ligne paraît artificielle, la position demande sans doute un autre plan, pas un autre nombre.",
+      "match": [
+        "variante principale",
+        "variantes principales",
+        "PV",
+        "ligne du moteur"
+      ]
+    },
+    "best-move": {
+      "term": "Meilleur coup",
+      "what": "Le coup que le moteur classe premier dans une position, montré par une flèche dans l'analyse.",
+      "why": "Le meilleur coup n'est pas toujours le plus pratique : un coup calme qui garde le gain peut être plus dur qu'un coup forcing. Apprenez l'idée derrière, puis décidez ce que vous pourriez jouer.",
+      "match": [
+        "meilleur coup",
+        "meilleurs coups",
+        "coup du moteur"
+      ]
+    },
+    "book-move": {
+      "term": "Coup de livre",
+      "what": "Un coup encore dans la théorie connue, joué avant que les joueurs commencent à réfléchir par eux-mêmes.",
+      "why": "Les coups de livre sont du temps et du savoir gratuits, mais les mémoriser sans les idées s'effondre au dixième coup. Apprenez le plan, pas seulement l'ordre des coups.",
+      "match": [
+        "coup de livre",
+        "coups de livre",
+        "théorie"
+      ]
+    },
+    "opening-book": {
+      "term": "Livre d'ouvertures",
+      "what": "Un recueil de coups d'ouverture connus et de leurs évaluations, utilisé par les moteurs et les joueurs pour ne pas réfléchir dès le premier coup.",
+      "why": "Le livre vous mène vite à une position jouable, mais il cache aussi les idées. Servez-vous-en comme d'une carte, puis étudiez les structures pour savoir quoi faire quand il s'arrête.",
+      "match": [
+        "livre d'ouvertures",
+        "livres d’ouvertures"
+      ]
+    },
+    "accuracy": {
+      "term": "Précision",
+      "what": "Un pourcentage qui mesure la proximité de vos coups avec le meilleur du moteur, pondéré par l'importance de chaque coup. L'app affiche une note par joueur.",
+      "why": "La précision est un résumé, pas un diagnostic : 85 % avec une gaffe peut être pire que 80 % sans. Utilisez-la pour suivre vos progrès sur beaucoup de parties, jamais pour juger une seule.",
+      "match": [
+        "précision",
+        "précisions"
+      ]
+    },
+    "move-classification": {
+      "term": "Classification des coups",
+      "what": "L'étiquette donnée à chaque coup — brillant, grand coup, meilleur, excellent, bon, livre, imprécision, erreur, occasion manquée, gaffe ou forcé — selon la chance de gagner cédée.",
+      "why": "Les étiquettes disent où regarder, pas quoi penser : un coup « bon » peut être le gagnant pratique. Lisez la raison derrière chaque étiquette avant de changer votre jeu.",
+      "match": [
+        "classification des coups",
+        "qualité du coup",
+        "note du coup"
+      ]
+    },
+    "brilliant-move": {
+      "term": "Coup brillant",
+      "what": "L'étiquette suprême de l'app : un coup qui sacrifie du matériel exprès et vous laisse quand même nettement mieux. C'est le « !! » de l'analyse.",
+      "why": "Un coup brillant est un sacrifice qui marche, pas un sacrifice qui semble courageux. Avant de le jouer, calculez la réponse jusqu'au bout : s'il échoue, ce n'est qu'une gaffe.",
+      "match": [
+        "brillant",
+        "coup brillant"
+      ]
+    },
+    "great-move": {
+      "term": "Grand coup",
+      "what": "Un coup qui est le seul à garder un vrai avantage, nettement meilleur que le deuxième choix. C'est le « ! » de l'analyse.",
+      "why": "Les grands coups signifient souvent que la position était sur le fil et que vous avez trouvé le seul chemin. Notez ce qui l'a rendu unique : c'est le motif à reconnaître la prochaine fois.",
+      "match": [
+        "grand coup",
+        "grands coups"
+      ]
+    },
+    "excellent-move": {
+      "term": "Coup excellent",
+      "what": "Un coup presque aussi bon que celui du moteur, qui ne cède qu'une infime chance de gagner.",
+      "why": "Le bon jeu est fait de coups excellents, pas de coups brillants. Si vous les produisez régulièrement, vos résultats progressent plus qu'en cherchant des sacrifices.",
+      "match": [
+        "coup excellent",
+        "coups excellents"
+      ]
+    },
+    "good-move": {
+      "term": "Bon coup",
+      "what": "Un coup sain qui garde l'essentiel de votre avantage sans être le premier choix du moteur. L'analyse le marque sans symbole.",
+      "why": "Les bons coups gagnent contre les humains car ils sont faciles à jouer et difficiles à réfuter. Ne courez pas après le « meilleur » du moteur quand un bon coup garde le plan simple.",
+      "match": [
+        "bon coup",
+        "bons coups"
+      ]
+    },
+    "inaccuracy": {
+      "term": "Imprécision",
+      "what": "Un coup qui ne perd pas mais laisse passer mieux : il cède un peu de chance de gagner, environ un demi-pion. Marqué « ?! ».",
+      "why": "Les imprécisions sont les petites fuites qui décident les parties égales. Corrigez-les en comparant votre coup à une alternative avant de jouer, pas en étudiant des lignes plus dures.",
+      "match": [
+        "imprécision",
+        "imprécisions"
+      ]
+    },
+    "mistake": {
+      "term": "Erreur",
+      "what": "Un coup qui cède un vrai avantage, environ un à deux pions. La partie reste sauvable, mais elle coûte désormais quelque chose. Marqué « ? ».",
+      "why": "Les erreurs viennent presque toujours d'une menace adverse manquée, pas d'un manque de connaissances. Avant chaque coup, demandez deux secondes ce que veut l'adversaire.",
+      "match": [
+        "erreur",
+        "erreurs",
+        "erreur de calcul"
+      ]
+    },
+    "blunder": {
+      "term": "Gaffe",
+      "what": "Un coup qui perd gros : une pièce, la partie, ou entre dans un mat. Marqué « ?? ».",
+      "why": "Presque toutes les gaffes sont une pièce en prise ou un roi ouvert. Servez-vous de l'analyse pour trouver l'habitude derrière — souvent jouer trop vite dans une position calme.",
+      "match": [
+        "gaffe",
+        "gaffes",
+        "gaffé"
+      ]
+    },
+    "miss": {
+      "term": "Occasion manquée",
+      "what": "Un coup qui ne punit pas l'erreur de l'adversaire : l'occasion était là et vous ne l'avez pas prise. L'analyse le marque quand la position reste assez bonne.",
+      "why": "Les occasions manquées concernent le dernier coup adverse, pas votre plan. Après chaque coup ennemi, demandez ce qu'il a affaibli avant de poursuivre votre idée.",
+      "match": [
+        "occasion manquée",
+        "occasions manquées",
+        "occasion ratée"
+      ]
+    },
+    "forced-move": {
+      "term": "Coup forcé",
+      "what": "Un coup qui est le seul légal, souvent parce que le roi est en échec. L'analyse l'étiquette « forcé » et ne le note pas.",
+      "why": "Les coups forcés ne sont pas des décisions, mais la position qui suit l'est. Regardez où la séquence forcée laisse vos pièces avant d'y entrer.",
+      "match": [
+        "coup forcé",
+        "coups forcés",
+        "seul coup légal"
+      ]
+    },
+    "key-moment": {
+      "term": "Moment clé",
+      "what": "Un tournant de la partie : une trouvaille ou une faute grave qui a changé le résultat. L'analyse les marque sur le graphique et dans le résumé.",
+      "why": "On apprend plus de trois moments clés qu'en rejouant tous les coups. Étudiez ce que vous avez vu et manqué à chacun, puis entraînez ce motif.",
+      "match": [
+        "moment clé",
+        "moments clés",
+        "tournant"
+      ]
+    },
+    "game-review": {
+      "term": "Analyse de la partie",
+      "what": "L'analyse par l'app d'une partie finie : chaque coup noté, un pourcentage de précision, un graphique d'évaluation et une liste de moments clés.",
+      "why": "C'est là que les parties deviennent des leçons. Faites-le une fois, lentement, et choisissez une habitude à corriger : analyser dix parties vite n'apprend presque rien.",
+      "match": [
+        "analyse de la partie",
+        "analyser la partie",
+        "revoir la partie"
+      ]
+    },
+    "notation-gym": {
+      "term": "Gymnase de notation",
+      "what": "Les exercices d'une minute de l'app pour la vision de l'échiquier : toucher la case nommée, puis jouer le coup écrit sur un vrai échiquier.",
+      "why": "Ils transforment les noms de cases et la SAN en réflexes, pour que lire un coup cesse d'être une traduction. Quelques tours par jour suffisent : la vitesse vient de la répétition, pas des longues séances.",
+      "match": [
+        "gymnase de notation",
+        "sprint des cases",
+        "joue la notation"
+      ]
+    },
+    "move-number": {
+      "term": "Numéro de coup et demi-coup",
+      "what": "Un numéro de coup compte les coups des deux camps (1. e4 e5 est le coup un). Un demi-coup (ply) est un seul coup : 1. e4 e5 fait deux demis-coups.",
+      "why": "Les demis-coups permettent de parler précisément de « après le troisième coup des noirs », où arrivent la plupart des erreurs d'ouverture. En analyse, comptez-les pour ne pas confondre coup 3 et troisième coup noir.",
+      "match": [
+        "numéro de coup",
+        "numéros de coup",
+        "demi-coup",
+        "ply"
+      ]
+    },
+    "elo": {
+      "term": "Classement Elo",
+      "what": "Un nombre qui estime la force de jeu. Un écart de 200 points signifie que le plus fort devrait marquer environ 75 %.",
+      "why": "Votre classement est un retour, pas une identité : il bouge lentement et retarde sur votre progression. Servez-vous-en pour trouver des adversaires du bon niveau, pas pour juger une partie.",
+      "match": [
+        "Elo",
+        "classement Elo",
+        "classement"
+      ]
+    },
+    "glicko": {
+      "term": "Glicko",
+      "what": "Un système de classement comme Elo qui mesure aussi sa certitude : un nouveau joueur a une forte déviation (RD), et le nombre se stabilise au fil des parties.",
+      "why": "Glicko explique pourquoi vos premières parties bougent beaucoup et les suivantes peu. Ne paniquez pas sur un grand écart initial : le système apprend encore qui vous êtes.",
+      "match": [
+        "Glicko",
+        "Glicko-2",
+        "déviation de classement"
+      ]
+    },
+    "provisional-rating": {
+      "term": "Classement provisoire",
+      "what": "Un classement affiché tant que le système a trop peu de parties pour y croire ; dans l'app il est marqué d'un « ? » et se stabilise à mesure que vous jouez.",
+      "why": "Un classement provisoire peut sauter fort : ne vous en servez pas encore pour vous comparer. Jouez d'abord les parties requises, puis regardez le nombre.",
+      "match": [
+        "provisoire",
+        "classement provisoire"
+      ]
+    },
+    "fide": {
+      "term": "FIDE",
+      "what": "La Fédération internationale des échecs, qui écrit les règles officielles et décerne les titres internationaux.",
+      "why": "Les règles FIDE font référence quand une règle locale est floue : roque, pièce touchée, chute du drapeau. Les connaître évite les disputes et fait de vous un meilleur joueur de tournoi.",
+      "match": [
+        "FIDE"
+      ]
+    },
+    "grandmaster": {
+      "term": "Grand maître (GM)",
+      "what": "Le plus haut titre décerné par la FIDE, obtenu avec des normes et un classement de 2500. Seuls quelques milliers de joueurs le possèdent.",
+      "why": "Le titre marque un niveau, pas un style : les grands maîtres gagnent autant avec des coups simples qu'avec des coups brillants. Étudiez leurs parties pour la technique, pas seulement pour le feu d'artifice.",
+      "match": [
+        "grand maître",
+        "grands maîtres",
+        "GM"
+      ]
+    },
+    "international-master": {
+      "term": "Maître international (MI)",
+      "what": "Le titre juste en dessous de grand maître, obtenu avec des normes et un classement de 2400.",
+      "why": "Les MI punissent chaque petite erreur, ce qui rend leurs parties excellentes à étudier. Regardez comment ils convertissent un petit avantage sans prendre de risques.",
+      "match": [
+        "maître international",
+        "maîtres internationaux",
+        "MI"
+      ]
+    },
+    "fide-master": {
+      "term": "Maître FIDE (MF)",
+      "what": "Un titre FIDE en dessous de maître international, souvent obtenu avec un classement de 2300.",
+      "why": "Les parties de MF font le pont entre le club et le professionnalisme : les plans sont clairs et les erreurs restent humaines. Servez-vous-en pour voir comment les forts traitent les positions normales.",
+      "match": [
+        "maître FIDE",
+        "maîtres FIDE",
+        "MF"
+      ]
+    },
+    "candidate-master": {
+      "term": "Candidat maître (CM)",
+      "what": "Le plus bas titre international de la FIDE, souvent obtenu avec un classement de 2200.",
+      "why": "CM est le premier échelon international et un objectif réaliste pour un joueur de club sérieux. Il récompense la régularité, pas un coup de génie : exactement l'habitude à construire.",
+      "match": [
+        "candidat maître",
+        "candidate maître",
+        "CM"
+      ]
+    },
+    "woman-grandmaster": {
+      "term": "Grand maître féminin (WGM)",
+      "what": "Le plus haut titre féminin décerné par la FIDE ; ses exigences sont inférieures à celles du grand maître mixte, mais c'est un accomplissement majeur.",
+      "why": "Les parties de WGM sont une source riche d'échecs clairs et techniques. Suivez les meilleures joueuses pour voir des plans expliqués sans complications inutiles.",
+      "match": [
+        "grand maître féminin",
+        "grande maîtresse",
+        "WGM"
+      ]
+    },
+    "national-master": {
+      "term": "Maître national (MN)",
+      "what": "Un titre de fédération nationale, souvent autour de 2200, décerné par un pays et non par la FIDE.",
+      "why": "Le MN est souvent le plus fort du club local : ses parties montrent ce qui marche contre les gens que vous affrontez vraiment. Étudiez-les avant les professionnels.",
+      "match": [
+        "maître national",
+        "maîtres nationaux",
+        "MN"
+      ]
+    },
+    "norm": {
+      "term": "Norme",
+      "what": "Un résultat fort dans un tournoi qui compte pour un titre FIDE : il faut marquer un pourcentage donné contre un plateau de classement moyen requis.",
+      "why": "Les normes se gagnent en battant des adversaires forts, pas en jouant sûr. Si vous en visez une, prévoyez un plan pour les dernières rondes, où la nulle peut suffire ou non.",
+      "match": [
+        "norme",
+        "normes",
+        "norme de titre"
+      ]
+    },
+    "simul": {
+      "term": "Simultanée",
+      "what": "Une exhibition simultanée : un joueur fort affronte plusieurs adversaires à la fois, passant d'échiquier en échiquier.",
+      "why": "En simultanée, le maître joue vite et s'appuie sur la routine : votre meilleure chance est une ligne tranchante et bien préparée. C'est aussi le moyen le moins cher d'affronter plus fort que vous.",
+      "match": [
+        "simultanée",
+        "simultanées"
+      ]
+    },
+    "blindfold": {
+      "term": "À l'aveugle",
+      "what": "Jouer sans voir l'échiquier, les coups étant annoncés et la position gardée en tête.",
+      "why": "L'aveugle entraîne la visualisation, la même compétence que le calcul. Commencez par une pièce et une ligne courte, sans tenter une partie entière avant de tenir une position.",
+      "match": [
+        "à l’aveugle",
+        "partie à l’aveugle",
+        "échecs à l’aveugle"
+      ]
+    },
+    "chess960": {
+      "term": "Chess960 (Fischer Random)",
+      "what": "Une variante où les pièces de la dernière rangée sont mélangées en l'une des 960 positions initiales légales, avec des règles de roque adaptées.",
+      "why": "Elle supprime la mémorisation des ouvertures et vous force à penser dès le premier coup. Jouez-la pour voir si vos échecs reposent sur la théorie ou sur la compréhension.",
+      "match": [
+        "Chess960",
+        "Fischer Random",
+        "échecs aléatoires"
+      ]
+    },
+    "variant": {
+      "term": "Variante",
+      "what": "Un jeu proche des échecs aux règles modifiées : position initiale différente, sans roque, autre échiquier ou tour de pendule.",
+      "why": "Les variantes amusent et entraînent des compétences précises, mais ne remplacent pas les échecs classiques si c'est ce que vous voulez progresser. Prenez-les comme une pause, pas comme l'entraînement principal.",
+      "match": [
+        "variante",
+        "variantes"
+      ]
+    },
+    "swindle": {
+      "term": "Vol de partie",
+      "what": "Gagner ou annuler une partie complètement perdue, souvent en tendant un piège dans une position désespérée.",
+      "why": "Un vol ne marche que si l'adversaire a quelque chose à perdre : continuez à poser des problèmes au lieu d'abandonner. Mais ne comptez pas dessus : le même piège échoue contre un joueur prudent.",
+      "match": [
+        "vol de partie",
+        "voler la partie",
+        "partie volée"
+      ]
+    },
+    "patzer": {
+      "term": "Patzer",
+      "what": "Argot pour un joueur faible ou négligent. Le mot se dit généralement avec affection, pas comme une insulte sérieuse.",
+      "why": "Tout le monde est un patzer en quelque chose : le mot rappelle de vérifier ses propres habitudes, pas de moquer les adversaires. Corrigez d'abord les coups de patzer, le classement suivra.",
+      "match": [
+        "patzer",
+        "patzers"
+      ]
+    },
+    "fish": {
+      "term": "Poisson",
+      "what": "Argot des échecs pour un joueur faible, surtout facile à piéger ou qui joue sans plan.",
+      "why": "La bonne question n'est pas « qui est le poisson ? » mais « quel coup de poisson viens-je de jouer ? ». Cherchez le coup sans plan dans votre partie et remplacez-le par une idée concrète.",
+      "match": [
+        "poisson",
+        "poissons"
+      ]
+    },
+    "kibitzer": {
+      "term": "Kibitz",
+      "what": "Quelqu'un qui regarde une partie et la commente, souvent en donnant des conseils que personne n'a demandés.",
+      "why": "Les kibitz voient parfois ce que vous manquez, mais leur conseil n'est pas votre calcul. Écoutez, puis vérifiez sur l'échiquier — et ne laissez jamais un spectateur choisir votre coup.",
+      "match": [
+        "kibitz",
+        "kibitzer",
+        "spectateur"
+      ]
+    },
+    "kingside": {
+      "term": "Aile roi",
+      "what": "La moitié de l'échiquier de la colonne e à la colonne h, où commencent les rois. Le petit roque et la plupart des attaques de mat s'y déroulent.",
+      "why": "Quand vous attaquez, comptez les pièces que vous pouvez amener à l'aile roi et les défenseurs que l'adversaire peut amener. Si vous en avez moins, l'attaque n'est pas encore là.",
+      "match": [
+        "aile roi",
+        "côté roi"
+      ]
+    },
+    "queenside": {
+      "term": "Aile dame",
+      "what": "La moitié de l'échiquier de la colonne a à la colonne d, où commencent les dames. Le grand roque, les attaques de minorité et la plupart des pions passés y vivent.",
+      "why": "Une majorité de pions à l'aile dame est un atout de finale ; une attaque y est plus lente mais plus dure à parer. Décidez de quel côté vous jouez avant de pousser des pions.",
+      "match": [
+        "aile dame",
+        "côté dame"
+      ]
+    },
+    "long-diagonal": {
+      "term": "Grande diagonale",
+      "what": "La diagonale a1-h8 ou h1-a8, la plus longue de l'échiquier. Un fou qui y est voit les deux ailes à la fois.",
+      "why": "Un fou sur la grande diagonale vaut plus que ses points, surtout centre ouvert. Placez le vôtre et bloquez celui de l'adversaire avec un pion de sa couleur.",
+      "match": [
+        "grande diagonale",
+        "longue diagonale"
+      ]
+    },
+    "light-squares": {
+      "term": "Cases blanches",
+      "what": "Les 32 cases d'une couleur, dont a8 et h1. Un fou de cases blanches ne peut se déplacer que sur elles.",
+      "why": "Une faiblesse de couleur est permanente : si vos cases blanches sont sans défense, le fou blanc ennemi y règne. Gardez un fou ou un pion de cette couleur pour les couvrir.",
+      "match": [
+        "cases blanches",
+        "case blanche",
+        "fou de cases blanches"
+      ]
+    },
+    "dark-squares": {
+      "term": "Cases noires",
+      "what": "Les 32 cases de l'autre couleur, dont a1 et h8. Un fou de cases noires y est enfermé.",
+      "why": "Les pions ne changent pas de couleur : chaque poussée affaiblit une couleur pour toujours. Quand vous avancez un pion, voyez quelle couleur il laisse et couvrez-la avec une pièce.",
+      "match": [
+        "cases noires",
+        "case noire",
+        "fou de cases noires"
+      ]
+    },
+    "file": {
+      "term": "Colonne",
+      "what": "Une ligne verticale de huit cases, nommée par une lettre de a à h. La colonne a est le bord gauche pour les blancs.",
+      "why": "Les tours vont sur les colonnes ouvertes et les pions avancent pour les ouvrir. Comptez les colonnes que vous contrôlez avant d'échanger les tours : le camp qui a la colonne ouverte prend souvent l'initiative.",
+      "match": [
+        "colonne a",
+        "colonne b",
+        "colonne c",
+        "colonne d",
+        "colonne e",
+        "colonne f",
+        "colonne g",
+        "colonne h"
+      ]
+    },
+    "rank": {
+      "term": "Rangée",
+      "what": "Une ligne horizontale de huit cases, numérotée de 1 à 8 depuis le camp blanc. La rangée 1 est la dernière des blancs, la 8 celle des noirs.",
+      "why": "La septième rangée est celle où les tours dévorent les pions, la huitième celle des mats. Vérifiez votre dernière rangée avant d'éloigner le dernier défenseur.",
+      "match": [
+        "première rangée",
+        "deuxième rangée",
+        "troisième rangée",
+        "quatrième rangée",
+        "cinquième rangée",
+        "sixième rangée",
+        "septième rangée",
+        "huitième rangée"
+      ]
+    },
+    "coordinates": {
+      "term": "Coordonnées",
+      "what": "La lettre de colonne et le numéro de rangée qui nomment chaque case, comme e4 — et les repères sur le bord de l'échiquier.",
+      "why": "Si vous ne nommez pas une case instantanément, chaque coup de livre vous coûte une traduction. Apprenez d'abord les quatre coins (a1, h1, a8, h8), puis les cases de vos ouvertures.",
+      "match": [
+        "coordonnées",
+        "nom des cases"
+      ]
+    },
+    "sides": {
+      "term": "Camps (blancs et noirs)",
+      "what": "Les blancs jouent en premier et voient la rangée 1 au plus près ; les noirs jouent en second et voient l'échiquier retourné, la rangée 8 au plus près.",
+      "why": "L'échiquier tourne mais les noms restent : a1 est toujours a1. Travaillez les deux camps dès le début — un répertoire jouable seulement avec les blancs est un demi-répertoire.",
+      "match": [
+        "jouer avec les blancs",
+        "jouer avec les noirs",
+        "avec les blancs",
+        "avec les noirs"
+      ]
+    },
+    "spaced-repetition": {
+      "term": "Répétition espacée",
+      "what": "Une méthode d'étude qui ramène chaque élément juste avant que vous l'oubliiez : demain, puis dans quelques jours, puis dans quelques semaines.",
+      "why": "Elle bat le bachotage car elle fait rappeler, pas relire. Faites la révision quotidienne même quand elle semble facile : c'est l'espacement qui construit la mémoire.",
+      "match": [
+        "répétition espacée",
+        "révision espacée"
+      ]
+    },
+    "streak": {
+      "term": "Série",
+      "what": "Le nombre de jours consécutifs de pratique. Un jour manqué la remet à zéro, et aujourd'hui ne compte qu'une fois l'entraînement fait.",
+      "why": "La série est un outil de motivation, pas une compétence : cinq minutes par jour battent une longue séance par semaine. Protégez-la avec un petit objectif quotidien, pas avec des rattrapages héroïques.",
+      "match": [
+        "série",
+        "séries",
+        "jours de suite"
+      ]
+    },
+    "daily-review": {
+      "term": "Révision quotidienne",
+      "what": "La file de l'app des éléments dus aujourd'hui en répétition espacée : problèmes, questions et coups de leçon déjà vus.",
+      "why": "C'est l'entraînement le plus rentable en cinq minutes, car il cible exactement ce que vous allez oublier. Videz-la avant de commencer du nouveau.",
+      "match": [
+        "révision quotidienne",
+        "révisions dues",
+        "révision due"
+      ]
+    },
+    "exam": {
+      "term": "Examen",
+      "what": "Le test final de l'app pour un système : une ronde mixte de positions de tous les niveaux plus des variantes entières dès le premier coup, réussi à 85 % du premier coup.",
+      "why": "L'examen montre si vous connaissez le système ou seulement le reconnaissez. Passez-le quand les exercices semblent faciles, puis repassez-le une semaine après pour voir ce qui est resté.",
+      "match": [
+        "examen",
+        "examens",
+        "examen final"
+      ]
+    },
+    "drill": {
+      "term": "Exercice",
+      "what": "Une courte ronde de pratique sur une leçon ou un système, qui pose ses positions jusqu'à l'automatisme. Les erreurs reviennent plus tard dans la même ronde.",
+      "why": "Les exercices créent le réflexe qui permet de jouer un plan sans le redémontrer. Entraînez-vous un peu chaque jour et arrêtez quand c'est encore facile : la fatigue enseigne les erreurs.",
+      "match": [
+        "exercice",
+        "exercices",
+        "entraîner"
+      ]
+    },
+    "walk": {
+      "term": "Parcours",
+      "what": "La relecture guidée d'une ligne entière par l'app : d'abord avec des flèches (« suis les flèches »), puis de mémoire (« de mémoire »), coup par coup.",
+      "why": "Un parcours enseigne l'ordre d'un plan, pas seulement une position. Si vous manquez un coup, il repart du premier — c'est le but, donc ne le précipitez pas.",
+      "match": [
+        "parcours",
+        "parcours guidé",
+        "parcours de mémoire"
+      ]
+    },
+    "lotus-rule": {
+      "term": "Règle du lotus",
+      "what": "La règle de l'app : une ligne jouée avec une seule erreur est rejouée depuis le premier coup, jusqu'à ce qu'elle soit propre. Son nom vient du lotus qui ne s'ouvre que si toute la tige est droite.",
+      "why": "Elle impose toute la ligne, pas seulement le coup difficile : vous ne pouvez pas cacher un début fragile derrière une belle fin. Attendez-vous à répéter — la répétition est l'entraînement.",
+      "match": [
+        "règle du lotus",
+        "parcours propre",
+        "depuis le premier coup"
+      ]
+    },
+    "xp": {
+      "term": "XP",
+      "what": "Points d'expérience : le score cumulé de l'app pour l'entraînement, gagné aux problèmes, leçons, parties et exercices. Il ne baisse jamais.",
+      "why": "La XP mesure l'effort, pas la force : c'est un bon signal d'habitude et un mauvais outil de comparaison. Visez la séance quotidienne, pas le nombre.",
+      "match": [
+        "XP",
+        "points d’expérience"
+      ]
+    },
+    "level": {
+      "term": "Niveau",
+      "what": "Le rang de l'app selon la XP cumulée : le niveau 1 part de zéro, le 2 à 100 XP, le 3 à 400, et chaque niveau demande plus que le précédent.",
+      "why": "Les niveaux sont une barre de régularité, pas un classement d'échecs. Utilisez-les pour garder l'habitude et vos parties pour mesurer les échecs.",
+      "match": [
+        "niveau",
+        "niveaux",
+        "monter de niveau"
+      ]
+    },
+    "league": {
+      "term": "Ligue",
+      "what": "L'échelle de rivaux robots de l'app, avec noms et styles, où chaque partie fait bouger votre classement de ligue et prépare l'adversaire suivant.",
+      "why": "La ligue donne des adversaires de votre niveau à la demande, idéal pour tester une ouverture en conditions réelles. Traitez chaque partie comme matière à analyser, pas seulement comme un résultat.",
+      "match": [
+        "ligue",
+        "ligues",
+        "partie de ligue"
+      ]
+    },
+    "puzzle-rating": {
+      "term": "Classement puzzles",
+      "what": "Un classement séparé qui mesure la difficulté des problèmes que vous résolvez encore, mis à jour après chaque tentative.",
+      "why": "Il monte plus vite quand vous résolvez des problèmes juste au-dessus de votre zone de confort et ralentissez sur ceux que vous manquez. N'enchaînez pas les faciles : ni le classement ni vous ne bougerez.",
+      "match": [
+        "classement puzzles",
+        "classement des puzzles",
+        "elo puzzles"
+      ]
+    }
+  }
+}

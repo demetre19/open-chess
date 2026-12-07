@@ -1,0 +1,1054 @@
+{
+  "glossary": {
+    "castling": {
+      "term": "Arrocco",
+      "what": "Una mossa che porta il re due case verso una torre e fa saltare la torre oltre il re. Nessuno dei due pezzi deve essersi mosso prima, e il re non può arroccare sotto scacco, attraverso una casa attaccata o su una casa attaccata.",
+      "why": "Nasconde il re dietro i pedoni e attiva una torre in una mossa: lo sviluppo più economico. Arrocca presto e controlla le tre case vietate prima di toccare il re.",
+      "match": [
+        "arrocco",
+        "arrocchi",
+        "arroccare",
+        "arroccato"
+      ]
+    },
+    "kingside-castling": {
+      "term": "Arrocco corto (O-O)",
+      "what": "L'arrocco con la torre h: il re va da e1 a g1 e la torre da h1 a f1 (nero: e8-g8, h8-f8). Si scrive O-O.",
+      "why": "È l'arrocco più sicuro e veloce: la torre arriva sulla colonna f e al re bastano tre mosse di pedone. Fallo prima che il centro si apra.",
+      "match": [
+        "arrocco corto",
+        "arrocco lato re",
+        "arrocca corto"
+      ]
+    },
+    "queenside-castling": {
+      "term": "Arrocco lungo (O-O-O)",
+      "what": "L'arrocco con la torre a: il re va da e1 a c1 e la torre da a1 a d1 (nero: e8-c8, a8-d8). Si scrive O-O-O.",
+      "why": "Mette la torre sulla colonna d contro il centro nemico, ma il re finisce sulla colonna c dove il pedone b è spesso debole. Usalo a centro chiuso o con il lato donna tuo.",
+      "match": [
+        "arrocco lungo",
+        "arrocco lato donna",
+        "arrocca lungo"
+      ]
+    },
+    "castling-rights": {
+      "term": "Diritto di arroccare",
+      "what": "Il permesso di arroccare da un lato, perso per sempre appena il re o quella torre si muove. Basta muovere la torre per perdere quel lato, anche se poi torna.",
+      "why": "Senza diritti il re resta al centro per il resto della partita. Conta i diritti prima di scambiare le torri e pensaci due volte prima di sollevare una torre che te li toglie.",
+      "match": [
+        "diritto di arroccare",
+        "diritti di arrocco"
+      ]
+    },
+    "en-passant": {
+      "term": "Presa en passant",
+      "what": "Un pedone che ha appena avanzato di due case può essere catturato come se ne avesse avanzata una, da un pedone nemico di fianco sulla quinta traversa. La presa è legale solo alla mossa successiva.",
+      "why": "Impedisce a un pedone di superare gratis un pedone nemico e decide le corse dei pedoni. Controlla la casa en passant dopo ogni doppio passo: saltarla costa un pedone o la partita.",
+      "match": [
+        "en passant",
+        "presa en passant"
+      ]
+    },
+    "promotion": {
+      "term": "Promozione",
+      "what": "Un pedone che raggiunge l'ultima traversa deve diventare donna, torre, alfiere o cavallo del suo colore: il pedone sparisce e il nuovo pezzo appare su quella casa.",
+      "why": "Un pedone a una casa dalla promozione vale più di una torre. Spingi i pedoni passati, libera la strada e ricorda che puoi promuovere qualsiasi pezzo, non solo la donna.",
+      "match": [
+        "promozione",
+        "promozioni",
+        "promosso",
+        "promuovere"
+      ]
+    },
+    "underpromotion": {
+      "term": "Sottopromozione",
+      "what": "Promuovere a torre, alfiere o cavallo invece che a donna. Di solito si sceglie il cavallo, perché dà scacco o attacca una casa che la donna non vede.",
+      "why": "Una donna nuova può creare stallo o regalare la patta; una forchetta di cavallo o una torre che evita lo stallo vincono. Prima di promuovere, chiediti se la donna è davvero sicura.",
+      "match": [
+        "sottopromozione",
+        "sottopromozioni",
+        "promozione minore"
+      ]
+    },
+    "check": {
+      "term": "Scacco",
+      "what": "Un attacco al re nemico. Chi è sotto scacco deve rispondere subito: muovere il re, bloccare la linea o catturare il pezzo che dà scacco.",
+      "why": "Lo scacco è forzante, quindi guadagna un tempo, ma solo se fa qualcosa. Gli scacchi facili da parare spostano solo il pezzo peggio: calcola la risposta prima di darlo.",
+      "match": [
+        "sotto scacco",
+        "dà scacco",
+        "scacco al re"
+      ]
+    },
+    "checkmate": {
+      "term": "Scacco matto",
+      "what": "Il re è sotto scacco e non esiste via legale: nessuna casa di fuga, nessun blocco, nessuna cattura. La partita finisce subito.",
+      "why": "Il matto chiude la partita qualunque sia il materiale: una posizione persa può ancora vincersi con una rete di matto. Quando vinci, guarda le case di fuga del re prima di prendere altro materiale.",
+      "match": [
+        "scacco matto",
+        "matto",
+        "dare matto"
+      ]
+    },
+    "stalemate": {
+      "term": "Stallo",
+      "what": "Chi deve muovere non è sotto scacco ma non ha nessuna mossa legale. La partita è patta, anche se un lato ha una donna e l'altro il solo re.",
+      "why": "Trasforma vittorie in patte più di ogni altra regola. Quando vinci, lascia sempre una casa al re nemico, oppure dai scacco a ogni mossa fino al matto.",
+      "match": [
+        "stallo",
+        "stalli",
+        "stallo forzato"
+      ]
+    },
+    "threefold-repetition": {
+      "term": "Triplice ripetizione",
+      "what": "La stessa posizione (stessi pezzi, stesso tratto, stessi diritti di arrocco ed en passant) appare tre volte. Ciascun giocatore può allora chiedere la patta.",
+      "why": "È un salvagente quando stai peggio e una trappola quando stai meglio: non ripetere in una posizione vinta. Se ti serve la patta, ripeti apposta e richiedila.",
+      "match": [
+        "triplice ripetizione",
+        "ripetizione tripla",
+        "ripetizione di posizione"
+      ]
+    },
+    "dead-position": {
+      "term": "Posizione morta",
+      "what": "Una posizione in cui nessuna sequenza di mosse legali può produrre matto: re contro re, re e alfiere contro re e simili. La partita è patta subito, senza richiesta.",
+      "why": "Una posizione morta non si vince: smetti di calcolare e offri la patta. Conoscerle evita anche di scambiare verso di esse quando un pedone o una torre vincerebbero ancora.",
+      "match": [
+        "posizione morta",
+        "patta morta"
+      ]
+    },
+    "draw-by-agreement": {
+      "term": "Patta d’accordo",
+      "what": "Un giocatore offre la patta e l'altro accetta; la partita finisce pari. L'offerta si fa dopo la propria mossa e non si può ritirare.",
+      "why": "Offrire la patta è una decisione, non una cortesia: offri quando la posizione è equilibrata e hai poco tempo, rifiuta quando stai meglio. Non offrirla solo perché la partita è lunga.",
+      "match": [
+        "patta d’accordo",
+        "offerta di patta",
+        "offre la patta",
+        "mezzo punto"
+      ]
+    },
+    "touch-move": {
+      "term": "Pezzo toccato",
+      "what": "Se tocchi un pezzo di proposito, devi muoverlo se esiste una mossa legale. Se tocchi un pezzo nemico, devi catturarlo se puoi.",
+      "why": "La regola trasforma «guardavo soltanto» in un pezzo perso. Decidi la mossa prima che la mano lasci il tavolo e, in partita amichevole, concorda la regola prima di iniziare.",
+      "match": [
+        "pezzo toccato",
+        "tocca un pezzo",
+        "regola del pezzo toccato"
+      ]
+    },
+    "jadoube": {
+      "term": "J'adoube",
+      "what": "La frase francese («aggiusto») detta prima di toccare un pezzo solo per centrarlo. Annulla la regola del pezzo toccato per quel contatto.",
+      "why": "Dilla chiara e prima di toccare, altrimenti l'arbitro prende il contatto per una mossa. Usala per raddrizzare un pezzo, mai per provare una mossa.",
+      "match": [
+        "j'adoube",
+        "jadoube",
+        "aggiusto"
+      ]
+    },
+    "flag-fall": {
+      "term": "Caduta della bandierina",
+      "what": "Restare senza tempo sull'orologio. In partita omologata perdi per tempo, a meno che l'avversario non possa matare in nessun modo: allora è patta.",
+      "why": "L'orologio fa parte della posizione: con posizione vinta e bandierina che cade, semplifica e mata. Con posizione persa, gioca veloce e spera che cada prima l'altro.",
+      "match": [
+        "caduta della bandierina",
+        "cade la bandierina",
+        "perde per tempo",
+        "senza tempo"
+      ]
+    },
+    "time-control": {
+      "term": "Controllo del tempo",
+      "what": "Il tempo dato a ciascun giocatore per la partita, spesso scritto «5+3»: cinque minuti più tre secondi a mossa.",
+      "why": "Il controllo decide quali errori vengono puniti: le partite veloci premiano mosse sicure e rapide, quelle lente il calcolo profondo. Scegli quello che corrisponde a ciò che alleni.",
+      "match": [
+        "controllo del tempo",
+        "controlli del tempo",
+        "cadenza"
+      ]
+    },
+    "bullet": {
+      "term": "Bullet",
+      "what": "Il controllo più veloce, di solito uno o due minuti a giocatore senza incremento o con pochissimo.",
+      "why": "Il bullet allena il riconoscimento di schemi e la velocità del mouse, non il pensiero. Giocalo per divertimento, senza aspettarti miglioramenti nel calcolo o nel rating delle partite lunghe.",
+      "match": [
+        "bullet",
+        "bullet chess"
+      ]
+    },
+    "blitz": {
+      "term": "Blitz",
+      "what": "Gioco veloce, di solito tre-cinque minuti a giocatore, spesso con un piccolo incremento.",
+      "why": "Il blitz mostra sotto pressione le abitudini d'apertura e i riflessi tattici. Va bene per provare un'apertura, male per impararla: gli errori arrivano troppo in fretta per studiarli.",
+      "match": [
+        "blitz",
+        "blitz chess"
+      ]
+    },
+    "rapid": {
+      "term": "Rapid",
+      "what": "Un controllo intermedio, di solito dieci-trenta minuti a giocatore, con o senza incremento.",
+      "why": "Il rapid lascia il tempo di calcolare qualche mossa ma punisce le cattive abitudini. È il miglior compromesso per provare un repertorio contro un avversario vero.",
+      "match": [
+        "rapid",
+        "partita rapida",
+        "partite rapide"
+      ]
+    },
+    "classical-time-control": {
+      "term": "Classica (controllo del tempo)",
+      "what": "Gioco lento, di solito almeno un'ora a giocatore, dove entrambi i lati hanno il tempo di calcolare e giocare una partita intera.",
+      "why": "Nelle classiche si vedono davvero i piani profondi e i calcoli lunghi, e un'apertura sbagliata si ripara mossa per mossa. Giocale per imparare, non solo per vincere.",
+      "match": [
+        "classica",
+        "partita classica",
+        "cadenza classica"
+      ]
+    },
+    "correspondence": {
+      "term": "Per corrispondenza",
+      "what": "Scacchi giocati nell'arco di giorni, con mosse inviate per messaggio o su un server, spesso con giorni a mossa.",
+      "why": "Dà tempo di riflessione illimitato e permette di consultare libri e motori se le regole lo consentono. È il formato migliore per imparare a fondo un'apertura, il peggiore per la velocità.",
+      "match": [
+        "per corrispondenza",
+        "corrispondenza"
+      ]
+    },
+    "increment": {
+      "term": "Incremento",
+      "what": "Secondi aggiunti all'orologio dopo ogni mossa, scritti dopo il tempo base: «3+2» significa tre minuti più due secondi a mossa.",
+      "why": "Con l'incremento non puoi perdere per tempo finché muovi, quindi premia la tecnica invece del panico. Preferiscilo quando vuoi che decida il gioco, non l'orologio.",
+      "match": [
+        "incremento",
+        "incrementi"
+      ]
+    },
+    "delay": {
+      "term": "Ritardo",
+      "what": "Un modo dell'orologio che congela il tempo principale per i primi secondi di ogni mossa; si scala solo il tempo oltre il ritardo.",
+      "why": "Il ritardo regala qualche secondo di riflessione a ogni mossa senza perdere tempo, favorendo un gioco calmo. Controlla quale modo usa l'orologio prima di iniziare.",
+      "match": [
+        "ritardo",
+        "ritardi"
+      ]
+    },
+    "zeitnot": {
+      "term": "Zeitnot",
+      "what": "Tedesco per «mancanza di tempo»: avere pochissimo tempo all'orologio, spesso con molte mosse ancora da giocare.",
+      "why": "In zeitnot smetti di calcolare e inizi a indovinare, quindi chi ha più tempo guadagna punti. Risparmia tempo in apertura e semplifica prima della mischia.",
+      "match": [
+        "zeitnot",
+        "mancanza di tempo",
+        "pressione del tempo"
+      ]
+    },
+    "clock": {
+      "term": "Orologio",
+      "what": "Un timer a due quadranti che scala il tempo di chi deve muovere; premendo il pulsante fermi il tuo orologio e avvii quello avversario.",
+      "why": "L'orologio cambia cosa significa «mossa migliore»: una buona mossa ora batte una mossa geniale dopo la bandierina. Premi con la mano con cui muovi e guarda l'orologio prima di ogni pensata lunga.",
+      "match": [
+        "orologio",
+        "orologi",
+        "orologio da scacchi"
+      ]
+    },
+    "legal-move": {
+      "term": "Mossa legale",
+      "what": "Una mossa permessa dalle regole: il pezzo si muove come deve e non lascia il tuo re sotto scacco.",
+      "why": "Metà degli errori gravi sono idee illegali che sembrano mosse normali. Prima di muovere, chiediti cosa difendeva quel pezzo e se il re è ancora al sicuro.",
+      "match": [
+        "mossa legale",
+        "mosse legali",
+        "mossa illegale",
+        "mosse illegali"
+      ]
+    },
+    "resign": {
+      "term": "Abbandono",
+      "what": "Rinunciare prima del matto; vince l'avversario. Puoi abbandonare in qualsiasi momento, ed è educato farlo quando la posizione è chiaramente persa.",
+      "why": "Abbandonare risparmia tempo ed energie per la partita dopo, ma mai una posizione in cui l'avversario deve ancora dimostrare la vittoria. Continua finché c'è una fortezza, un trucco di stallo o una bandierina da sfruttare.",
+      "match": [
+        "abbandonare",
+        "abbandona",
+        "abbandono",
+        "ritirarsi"
+      ]
+    },
+    "piece-values": {
+      "term": "Valore dei pezzi",
+      "what": "La scala approssimativa per confrontare il materiale: pedone 1, cavallo 3, alfiere 3, torre 5, donna 9. Il re non ha valore perché non si scambia.",
+      "why": "È un primo filtro, non una legge: due alfieri possono battere torre e pedone, e un cavallo in una gran casa vale più di tre. Conta prima di ogni scambio, poi guarda la posizione.",
+      "match": [
+        "valore dei pezzi",
+        "valore del pezzo",
+        "conteggio dei punti"
+      ]
+    },
+    "material": {
+      "term": "Materiale",
+      "what": "Il valore totale dei pezzi e pedoni rimasti a ciascun lato, confrontato con la scala dei punti.",
+      "why": "Un pedone in più vince molti finali; un pezzo in più vince quasi tutte le partite. Ma il materiale conta solo se lo tieni: non prendere un pedone che apre il tuo re.",
+      "match": [
+        "materiale",
+        "vantaggio materiale"
+      ]
+    },
+    "the-exchange": {
+      "term": "La qualità",
+      "what": "Scambiare una torre per un alfiere o un cavallo. Chi tiene la torre ha «la qualità», che vale circa due pedoni.",
+      "why": "Vincere la qualità è di solito buono, ma non se l'alfiere rimasto domina la scacchiera o la torre non ha bersagli. Prendila quando puoi aprire una colonna per la torre.",
+      "match": [
+        "la qualità",
+        "vince la qualità",
+        "guadagno di qualità"
+      ]
+    },
+    "minor-piece": {
+      "term": "Pezzo minore",
+      "what": "Un alfiere o un cavallo, i due pezzi che valgono circa tre pedoni.",
+      "why": "Gli alfieri vogliono posizioni aperte e diagonali lunghe; i cavalli, posizioni chiuse e avamposti protetti. Sapere quale pezzo minore è più forte decide quasi tutti gli scambi.",
+      "match": [
+        "pezzo minore",
+        "pezzi minori"
+      ]
+    },
+    "major-piece": {
+      "term": "Pezzo maggiore",
+      "what": "Una donna o una torre, i pezzi che valgono circa cinque e nove pedoni.",
+      "why": "I pezzi maggiori hanno bisogno di colonne aperte e bersagli; una torre dietro un pedone passato vale più di una torre sull'ultima traversa. Scambiali quando sei avanti, tienili quando devi attaccare.",
+      "match": [
+        "pezzo maggiore",
+        "pezzi maggiori"
+      ]
+    },
+    "centipawn": {
+      "term": "Centipedone",
+      "what": "Un centesimo di pedone, l'unità dei motori: +0,35 significa che il Bianco sta circa un terzo di pedone meglio.",
+      "why": "I centipedoni rendono visibile il piccolo vantaggio, ma +0,3 non è «vinto»: è un indizio. Usa il numero per confrontare mosse, non per decidere che la partita è finita.",
+      "match": [
+        "centipedone",
+        "centipedoni",
+        "centipawn"
+      ]
+    },
+    "algebraic-notation": {
+      "term": "Notazione algebrica (SAN)",
+      "what": "Il modo standard di scrivere le mosse: lettera del pezzo più casa d'arrivo, con x per la cattura, + per scacco e # per matto — Cf3, exd5, Ab5+, Dh7#.",
+      "why": "È la lingua di ogni libro, database e lezione: leggerla non è opzionale. Impara prima le lettere, poi leggi partite ad alta voce finché le mosse diventano immagini.",
+      "match": [
+        "notazione algebrica",
+        "algebrica",
+        "notazione algebrica standard",
+        "SAN"
+      ]
+    },
+    "long-algebraic-notation": {
+      "term": "Notazione algebrica lunga (LAN)",
+      "what": "Una mossa scritta anche con la casa di partenza: Cg1-f3 invece di Cf3, e e2-e4 invece di e4.",
+      "why": "Toglie l'ambiguità che la SAN nasconde, per questo la usano i motori. Quando una mossa SAN ti confonde, riscrivila in forma lunga e il pezzo diventa ovvio.",
+      "match": [
+        "notazione algebrica lunga",
+        "notazione lunga",
+        "LAN"
+      ]
+    },
+    "uci": {
+      "term": "UCI",
+      "what": "Universal Chess Interface: il protocollo dei motori e il formato di mossa che usa — casa di partenza, casa d'arrivo, pezzo di promozione, come e2e4 o e7e8q.",
+      "why": "È ciò che l'app manda a Stockfish e ciò che vedi nelle linee del motore. Impara a leggerlo e seguirai qualsiasi output senza tradurre ogni mossa.",
+      "match": [
+        "UCI",
+        "interfaccia universale"
+      ]
+    },
+    "descriptive-notation": {
+      "term": "Notazione descrittiva",
+      "what": "Una vecchia notazione inglese che nomina le mosse per il pezzo e la colonna lasciata, come P-K4 per e4. Si trova ancora nei libri antichi.",
+      "why": "Serve per leggere i classici, mai per scrivere. Quando un diagramma dice P-QB4, traducilo una volta in c4 e continua.",
+      "match": [
+        "notazione descrittiva",
+        "descrittiva"
+      ]
+    },
+    "pgn": {
+      "term": "PGN",
+      "what": "Portable Game Notation: il formato di testo di una partita intera, con tag per giocatori e risultato, poi le mosse in SAN.",
+      "why": "È così che le partite viaggiano tra app, database e allenatori. Salva le tue partite in PGN per rivederle o importarle nell'app.",
+      "match": [
+        "PGN",
+        "notazione di partita portatile"
+      ]
+    },
+    "fen": {
+      "term": "FEN",
+      "what": "Forsyth-Edwards Notation: una riga che descrive una posizione — disposizione dei pezzi, tratto, diritti di arrocco, casa en passant e contatori di mosse.",
+      "why": "È l'indirizzo di una posizione: puoi salvare, condividere o ricaricare un problema identico. Quando componi una posizione nella scacchiera di analisi, l'app salva il suo FEN.",
+      "match": [
+        "FEN",
+        "Forsyth-Edwards"
+      ]
+    },
+    "eco": {
+      "term": "Codici ECO",
+      "what": "La classificazione dell'Enciclopedia delle aperture: una lettera A-E più un numero, come B90 per la Najdorf, che raggruppa le aperture per mosse e struttura.",
+      "why": "I codici ECO ti fanno trovare il capitolo giusto di un libro o database in secondi. Classificano, non valutano: un B90 non è meglio di un C50.",
+      "match": [
+        "ECO",
+        "codice ECO",
+        "codici ECO",
+        "enciclopedia delle aperture"
+      ]
+    },
+    "annotation-symbols": {
+      "term": "Simboli di annotazione (!, ?, !!, ??, !?, ?!)",
+      "what": "Segni dopo una mossa: ! buona, !! brillante, ? cattiva, ?? errore grave, !? interessante, ?! dubbia. Giudicano la mossa, non la posizione.",
+      "why": "Sono il riassunto di un allenatore: leggi i segni per trovare i momenti chiave. Ma i segni sono opinioni: controlla tu la mossa prima di credere a un !!.",
+      "match": [
+        "simboli di annotazione",
+        "segni di annotazione",
+        "annotazioni"
+      ]
+    },
+    "evaluation-symbols": {
+      "term": "Simboli di valutazione (=, ±, ∓, +-, -+, ∞)",
+      "what": "Segni che giudicano la posizione: = pari, ± Bianco un po' meglio, ∓ Nero un po' meglio, +- Bianco vince, -+ Nero vince, ∞ poco chiara.",
+      "why": "Dicono cosa pensa un libro prima dell'analisi. Usali per scegliere le partite da studiare, poi verifica col motore se il giudizio regge.",
+      "match": [
+        "simboli di valutazione",
+        "segni di valutazione"
+      ]
+    },
+    "check-and-mate-marks": {
+      "term": "Segni di scacco e matto (+, #)",
+      "what": "Un più dopo una mossa significa scacco (Ab5+); un cancelletto significa matto (Dh7#). Il segno fa parte della notazione, non è una mossa separata.",
+      "why": "Vedere + o # alla fine di una linea dice che è forzante: leggila con più attenzione. Quando scrivi le tue mosse, non dimenticare il +: è la differenza tra una mossa e una mossa di matto.",
+      "match": [
+        "segno di scacco",
+        "segno di matto"
+      ]
+    },
+    "evaluation": {
+      "term": "Valutazione",
+      "what": "Un giudizio su chi sta meglio e di quanto, di solito in pedoni o centipedoni: +1,2 significa che il Bianco ha poco più di un pedone di vantaggio.",
+      "why": "La valutazione serve a confrontare mosse, non a emettere verdetti. Chiediti perché il numero si muove: un calo di 0,4 per una brutta struttura conta più di uno per uno scacco innocuo.",
+      "match": [
+        "valutazione",
+        "valutazioni",
+        "eval"
+      ]
+    },
+    "evaluation-bar": {
+      "term": "Barra di valutazione",
+      "what": "Una barra verticale accanto alla scacchiera che si riempie secondo la valutazione del motore: il lato chiaro mostra chi è avanti, la lunghezza di quanto.",
+      "why": "Trasforma un numero in immagine: vedi la mossa esatta in cui la partita è girata. Guarda la barra saltare, poi cerca il perché — è la lezione della partita.",
+      "match": [
+        "barra di valutazione",
+        "barra del vantaggio"
+      ]
+    },
+    "engine": {
+      "term": "Motore",
+      "what": "Un programma di scacchi che calcola milioni di posizioni e restituisce la mossa migliore e un punteggio. Stockfish è quello usato dall'app.",
+      "why": "Un motore mostra ciò che è vero, non ciò che è facile da giocare. Usalo per controllare la tua analisi dopo averla fatta, e chiediti perché la sua mossa funziona prima di copiarla.",
+      "match": [
+        "motore",
+        "motori",
+        "motore di scacchi"
+      ]
+    },
+    "stockfish": {
+      "term": "Stockfish",
+      "what": "Un motore di scacchi libero e open source, uno dei più forti al mondo. L'app ne esegue una versione nel browser.",
+      "why": "È l'arbitro dell'analisi, della barra e delle frecce della mossa migliore. Quando Stockfish non è d'accordo con te, è il momento di imparare — ma la sua linea può essere troppo difficile da giocare.",
+      "match": [
+        "Stockfish"
+      ]
+    },
+    "depth": {
+      "term": "Profondità",
+      "what": "Quante mosse avanti ha cercato il motore, mostrato come «profondità 18». Più profondo è di solito più preciso ma più lento.",
+      "why": "Un motore poco profondo può perdere una tattica di una mossa: non fidarti di un verdetto a profondità 8 in una posizione acuta. Lascia finire l'analisi prima di concludere che una mossa è brutta.",
+      "match": [
+        "profondità",
+        "profondità di ricerca"
+      ]
+    },
+    "principal-variation": {
+      "term": "Variante principale (PV)",
+      "what": "La linea che il motore si aspetta con il miglior gioco da entrambi i lati, data come lista di mosse. È la sua risposta principale, non una profezia.",
+      "why": "La PV mostra il piano dietro la valutazione: leggila, non solo il punteggio. Se la linea sembra innaturale, la posizione chiede forse un altro piano, non un altro numero.",
+      "match": [
+        "variante principale",
+        "varianti principali",
+        "PV",
+        "linea del motore"
+      ]
+    },
+    "best-move": {
+      "term": "Mossa migliore",
+      "what": "La mossa che il motore mette al primo posto in una posizione, mostrata con una freccia nell'analisi.",
+      "why": "La mossa migliore non è sempre la più pratica: una mossa tranquilla che mantiene la vittoria può essere più difficile di una forzante. Impara l'idea che c'è dietro, poi decidi cosa giocheresti davvero.",
+      "match": [
+        "mossa migliore",
+        "mosse migliori",
+        "mossa del motore"
+      ]
+    },
+    "book-move": {
+      "term": "Mossa di libro",
+      "what": "Una mossa ancora nella teoria nota, giocata prima che i giocatori inizino a pensare da soli.",
+      "why": "Le mosse di libro sono tempo e conoscenza gratis, ma memorizzarle senza le idee crolla alla decima mossa. Impara il piano, non solo l'ordine delle mosse.",
+      "match": [
+        "mossa di libro",
+        "mosse di libro",
+        "teoria"
+      ]
+    },
+    "opening-book": {
+      "term": "Libro di aperture",
+      "what": "Una raccolta di mosse d'apertura note e delle loro valutazioni, usata da motori e giocatori per non pensare dalla prima mossa.",
+      "why": "Il libro ti porta presto a una posizione giocabile, ma nasconde anche le idee. Usalo come mappa, poi studia le strutture per sapere cosa fare quando finisce.",
+      "match": [
+        "libro di aperture",
+        "libri di aperture"
+      ]
+    },
+    "accuracy": {
+      "term": "Precisione",
+      "what": "Una percentuale che misura quanto le tue mosse si avvicinano alla migliore del motore, pesata per l'importanza di ogni mossa. L'app mostra un valore per giocatore.",
+      "why": "La precisione è un riassunto, non una diagnosi: 85% con un errore grave può essere peggio di 80% senza. Usala per seguire i progressi su molte partite, mai per giudicarne una sola.",
+      "match": [
+        "precisione",
+        "precisioni"
+      ]
+    },
+    "move-classification": {
+      "term": "Classificazione delle mosse",
+      "what": "L'etichetta data a ogni mossa — brillante, grande mossa, migliore, eccellente, buona, libro, imprecisione, errore, occasione mancata, errore grave o forzata — in base alla probabilità di vittoria ceduta.",
+      "why": "Le etichette dicono dove guardare, non cosa pensare: una mossa «buona» può essere la vincitrice pratica. Leggi la ragione dietro ogni etichetta prima di cambiare il tuo gioco.",
+      "match": [
+        "classificazione delle mosse",
+        "qualità della mossa",
+        "voto della mossa"
+      ]
+    },
+    "brilliant-move": {
+      "term": "Mossa brillante",
+      "what": "L'etichetta più alta dell'app: una mossa che sacrifica materiale di proposito e ti lascia comunque nettamente meglio. È il «!!» dell'analisi.",
+      "why": "Una mossa brillante è un sacrificio che funziona, non uno che sembra coraggioso. Prima di giocarla, calcola la risposta fino in fondo: se fallisce, è solo un errore grave.",
+      "match": [
+        "brillante",
+        "mossa brillante"
+      ]
+    },
+    "great-move": {
+      "term": "Grande mossa",
+      "what": "Una mossa che è l'unica a mantenere un vero vantaggio, nettamente migliore della seconda scelta. È il «!» dell'analisi.",
+      "why": "Le grandi mosse spesso significano che la posizione era sul filo e hai trovato l'unica via. Nota cosa l'ha resa unica: è lo schema da riconoscere la prossima volta.",
+      "match": [
+        "grande mossa",
+        "grandi mosse"
+      ]
+    },
+    "excellent-move": {
+      "term": "Mossa eccellente",
+      "what": "Una mossa quasi buona come quella del motore, che cede solo una minima probabilità di vittoria.",
+      "why": "Il buon gioco è fatto di mosse eccellenti, non brillanti. Se le produci con costanza, i risultati migliorano più che cercando sacrifici.",
+      "match": [
+        "mossa eccellente",
+        "mosse eccellenti"
+      ]
+    },
+    "good-move": {
+      "term": "Buona mossa",
+      "what": "Una mossa sana che conserva la maggior parte del vantaggio senza essere la prima scelta del motore. L'analisi la segna senza simbolo.",
+      "why": "Le buone mosse vincono contro gli umani perché sono facili da giocare e difficili da confutare. Non inseguire la «migliore» del motore quando una buona mossa mantiene il piano semplice.",
+      "match": [
+        "buona mossa",
+        "buone mosse"
+      ]
+    },
+    "inaccuracy": {
+      "term": "Imprecisione",
+      "what": "Una mossa che non perde ma lascia sfuggire di meglio: cede un po' di probabilità di vittoria, circa mezzo pedone. Segnata «?!».",
+      "why": "Le imprecisioni sono le piccole perdite che decidono le partite equilibrate. Correggile confrontando la tua mossa con un'alternativa prima di giocare, non studiando linee più difficili.",
+      "match": [
+        "imprecisione",
+        "imprecisioni"
+      ]
+    },
+    "mistake": {
+      "term": "Errore",
+      "what": "Una mossa che cede un vantaggio reale, circa uno o due pedoni. La partita è ancora salvabile, ma ora costa. Segnata «?».",
+      "why": "Gli errori vengono quasi sempre da una minaccia avversaria mancata, non da poca conoscenza. Prima di ogni mossa, chiediti per due secondi cosa vuole l'avversario.",
+      "match": [
+        "errore",
+        "errori",
+        "errore di calcolo"
+      ]
+    },
+    "blunder": {
+      "term": "Errore grave",
+      "what": "Una mossa che perde grosso: un pezzo, la partita, o entra in un matto. Segnata «??».",
+      "why": "Quasi tutti gli errori gravi sono un pezzo in presa o un re aperto. Usa l'analisi per trovare l'abitudine dietro, spesso giocare troppo in fretta in una posizione tranquilla.",
+      "match": [
+        "errore grave",
+        "errori gravi",
+        "blunder"
+      ]
+    },
+    "miss": {
+      "term": "Occasione mancata",
+      "what": "Una mossa che non punisce l'errore avversario: l'occasione c'era e non l'hai presa. L'analisi la segna quando la posizione resta abbastanza buona.",
+      "why": "Le occasioni mancate riguardano l'ultima mossa avversaria, non il tuo piano. Dopo ogni mossa nemica, chiediti cosa ha indebolito prima di proseguire con la tua idea.",
+      "match": [
+        "occasione mancata",
+        "occasioni mancate",
+        "opportunità mancata"
+      ]
+    },
+    "forced-move": {
+      "term": "Mossa forzata",
+      "what": "Una mossa che è l'unica legale, di solito perché il re è sotto scacco. L'analisi la etichetta «forzata» e non la valuta.",
+      "why": "Le mosse forzate non sono decisioni, ma la posizione che lasciano sì. Guarda dove la sequenza forzata porta i tuoi pezzi prima di entrarci.",
+      "match": [
+        "mossa forzata",
+        "mosse forzate",
+        "unica mossa legale"
+      ]
+    },
+    "key-moment": {
+      "term": "Momento chiave",
+      "what": "Una svolta della partita: una trovata o un errore serio che ha cambiato il risultato. L'analisi li segna sul grafico e nel riassunto.",
+      "why": "Si impara più da tre momenti chiave che ripercorrendo tutte le mosse. Studia cosa hai visto e cosa hai perso in ciascuno, poi allena quello schema.",
+      "match": [
+        "momento chiave",
+        "momenti chiave",
+        "svolta"
+      ]
+    },
+    "game-review": {
+      "term": "Analisi della partita",
+      "what": "L'analisi dell'app di una partita finita: ogni mossa valutata, una percentuale di precisione, un grafico di valutazione e un elenco di momenti chiave.",
+      "why": "È qui che le partite diventano lezioni. Fallo una volta, lentamente, e scegli un'abitudine da correggere: analizzare dieci partite in fretta non insegna quasi nulla.",
+      "match": [
+        "analisi della partita",
+        "rivedere la partita",
+        "riepilogo della partita"
+      ]
+    },
+    "notation-gym": {
+      "term": "Palestra di notazione",
+      "what": "Gli esercizi da un minuto dell'app per la visione della scacchiera: tocca la casa nominata, poi gioca la mossa scritta su una scacchiera vera.",
+      "why": "Trasformano nomi delle case e SAN in riflessi, così leggere una mossa smette di essere una traduzione. Bastano poche serie al giorno: la velocità viene dalla ripetizione, non dalle sedute lunghe.",
+      "match": [
+        "palestra di notazione",
+        "sprint delle case",
+        "gioca la notazione"
+      ]
+    },
+    "move-number": {
+      "term": "Numero di mossa e semimossa",
+      "what": "Un numero di mossa conta le mosse di entrambi i lati (1. e4 e5 è la mossa uno). Una semimossa (ply) è una sola mossa: 1. e4 e5 sono due semimosse.",
+      "why": "Le semimosse permettono di parlare con precisione di «dopo la terza mossa del Nero», dove nascono quasi tutti gli errori d'apertura. In analisi, contale per non confondere la mossa 3 con la terza del Nero.",
+      "match": [
+        "numero di mossa",
+        "numeri di mossa",
+        "semimossa",
+        "ply"
+      ]
+    },
+    "elo": {
+      "term": "Punteggio Elo",
+      "what": "Un numero che stima la forza di gioco. Un divario di 200 punti significa che il più forte dovrebbe segnare circa il 75%.",
+      "why": "Il punteggio è un feedback, non un'identità: si muove lentamente e resta indietro rispetto ai miglioramenti. Usalo per trovare avversari del livello giusto, non per giudicare una partita.",
+      "match": [
+        "Elo",
+        "punteggio Elo",
+        "rating"
+      ]
+    },
+    "glicko": {
+      "term": "Glicko",
+      "what": "Un sistema di punteggio come l'Elo che misura anche quanto è sicuro: un nuovo giocatore ha una deviazione alta (RD) e il numero si stabilizza giocando.",
+      "why": "Glicko spiega perché le prime partite muovono molto il punteggio e le seguenti poco. Non spaventarti per un salto iniziale: il sistema sta ancora imparando chi sei.",
+      "match": [
+        "Glicko",
+        "Glicko-2",
+        "deviazione del rating"
+      ]
+    },
+    "provisional-rating": {
+      "term": "Punteggio provvisorio",
+      "what": "Un punteggio mostrato finché il sistema ha troppe poche partite per fidarsi; nell'app è segnato con un «?» e si stabilizza giocando.",
+      "why": "Un punteggio provvisorio può saltare molto: non usarlo ancora per confrontarti. Gioca prima le partite richieste, poi guarda il numero.",
+      "match": [
+        "provvisorio",
+        "punteggio provvisorio"
+      ]
+    },
+    "fide": {
+      "term": "FIDE",
+      "what": "La Federazione Internazionale degli Scacchi, che scrive le regole ufficiali e assegna i titoli internazionali.",
+      "why": "Le regole FIDE sono il riferimento quando una regola locale è poco chiara: arrocco, pezzo toccato, caduta della bandierina. Conoscerle evita discussioni e ti rende un giocatore da torneo migliore.",
+      "match": [
+        "FIDE"
+      ]
+    },
+    "grandmaster": {
+      "term": "Grande maestro (GM)",
+      "what": "Il titolo più alto assegnato dalla FIDE, ottenuto con norme e un punteggio di 2500. Lo possiedono solo poche migliaia di giocatori al mondo.",
+      "why": "Il titolo segna un livello, non uno stile: i grandi maestri vincono con mosse semplici quanto con colpi brillanti. Studia le loro partite per la tecnica, non solo per i fuochi d'artificio.",
+      "match": [
+        "grande maestro",
+        "grandi maestri",
+        "GM"
+      ]
+    },
+    "international-master": {
+      "term": "Maestro internazionale (MI)",
+      "what": "Il titolo appena sotto il grande maestro, ottenuto con norme e un punteggio di 2400.",
+      "why": "I MI puniscono ogni piccolo errore, il che rende le loro partite ottimo materiale di studio. Guarda come convertono un vantaggio minimo senza rischi.",
+      "match": [
+        "maestro internazionale",
+        "maestri internazionali",
+        "MI"
+      ]
+    },
+    "fide-master": {
+      "term": "Maestro FIDE (MF)",
+      "what": "Un titolo FIDE sotto il maestro internazionale, di solito ottenuto con un punteggio di 2300.",
+      "why": "Le partite dei MF fanno da ponte tra il club e il professionismo: i piani sono chiari e gli errori restano umani. Usale per vedere come i forti trattano le posizioni normali.",
+      "match": [
+        "maestro FIDE",
+        "maestri FIDE",
+        "MF"
+      ]
+    },
+    "candidate-master": {
+      "term": "Candidato maestro (CM)",
+      "what": "Il titolo internazionale più basso della FIDE, di solito ottenuto con un punteggio di 2200.",
+      "why": "CM è il primo gradino internazionale e un obiettivo realistico per un giocatore di club serio. Premia la costanza, non una partita brillante: esattamente l'abitudine da costruire.",
+      "match": [
+        "candidato maestro",
+        "candidata maestra",
+        "CM"
+      ]
+    },
+    "woman-grandmaster": {
+      "term": "Grande maestra (WGM)",
+      "what": "Il titolo femminile più alto della FIDE; i requisiti sono inferiori a quelli del grande maestro assoluto, ma è un traguardo importante.",
+      "why": "Le partite delle WGM sono una fonte ricca di scacchi chiari e tecnici. Segui le migliori giocatrici per vedere piani spiegati senza complicazioni inutili.",
+      "match": [
+        "grande maestra",
+        "grande maestra femminile",
+        "WGM"
+      ]
+    },
+    "national-master": {
+      "term": "Maestro nazionale (MN)",
+      "what": "Un titolo di federazione nazionale, di solito intorno a 2200, assegnato da un paese e non dalla FIDE.",
+      "why": "Il MN è spesso il più forte del club locale: le sue partite mostrano cosa funziona contro chi giochi davvero. Studiale prima dei professionisti.",
+      "match": [
+        "maestro nazionale",
+        "maestri nazionali",
+        "MN"
+      ]
+    },
+    "norm": {
+      "term": "Norma",
+      "what": "Un risultato forte in un torneo che conta per un titolo FIDE: bisogna segnare una percentuale contro un gruppo con il punteggio medio richiesto.",
+      "why": "Le norme si guadagnano battendo avversari forti, non giocando sicuro. Se ne cerchi una, pianifica le ultime rondate, dove la patta può bastare o no.",
+      "match": [
+        "norma",
+        "norme",
+        "norma di titolo"
+      ]
+    },
+    "simul": {
+      "term": "Simultanea",
+      "what": "Un'esibizione simultanea: un giocatore forte affronta molti avversari insieme, passando da una scacchiera all'altra.",
+      "why": "In simultanea il maestro gioca veloce e si affida alla routine: la tua miglior chance è una linea tagliente e ben preparata. È anche il modo più economico di affrontare chi è molto più forte.",
+      "match": [
+        "simultanea",
+        "simultanee"
+      ]
+    },
+    "blindfold": {
+      "term": "Alla cieca",
+      "what": "Giocare senza vedere la scacchiera, con le mosse annunciate e la posizione tenuta in testa.",
+      "why": "L'alla cieca allena la visualizzazione, la stessa abilità del calcolo. Inizia con un pezzo e una linea breve, senza tentare una partita intera prima di tenere una posizione.",
+      "match": [
+        "alla cieca",
+        "partita alla cieca",
+        "scacchi alla cieca"
+      ]
+    },
+    "chess960": {
+      "term": "Chess960 (Fischer Random)",
+      "what": "Una variante in cui i pezzi dell'ultima traversa sono mescolati in una delle 960 posizioni iniziali legali, con regole di arrocco adattate.",
+      "why": "Toglie la memorizzazione delle aperture e ti costringe a pensare dalla prima mossa. Giocala per capire se i tuoi scacchi dipendono dalla teoria o dalla comprensione.",
+      "match": [
+        "Chess960",
+        "Fischer Random",
+        "scacchi casuali"
+      ]
+    },
+    "variant": {
+      "term": "Variante",
+      "what": "Un gioco simile agli scacchi con regole cambiate: posizione iniziale diversa, senza arrocco, un'altra scacchiera o un trucco d'orologio.",
+      "why": "Le varianti divertono e allenano abilità precise, ma non sostituiscono gli scacchi standard se è quello che vuoi migliorare. Prendile come pausa, non come allenamento principale.",
+      "match": [
+        "variante",
+        "varianti"
+      ]
+    },
+    "swindle": {
+      "term": "Partita rubata",
+      "what": "Vincere o pareggiare una partita completamente persa, di solito tendendo una trappola in una posizione disperata.",
+      "why": "Una partita rubata riesce solo se l'avversario ha qualcosa da perdere: continua a creare problemi invece di abbandonare. Ma non contarci: la stessa trappola fallisce contro un giocatore attento.",
+      "match": [
+        "partita rubata",
+        "rubare la partita",
+        "vittoria rubata"
+      ]
+    },
+    "patzer": {
+      "term": "Patzer",
+      "what": "Gergo per un giocatore debole o distratto. Di solito si dice con affetto, non come insulto serio.",
+      "why": "Tutti sono patzer in qualcosa: la parola ricorda di controllare le proprie abitudini, non di deridere gli avversari. Correggi prima le mosse da patzer e il punteggio segue.",
+      "match": [
+        "patzer",
+        "patzers"
+      ]
+    },
+    "fish": {
+      "term": "Pesce",
+      "what": "Gergo scacchistico per un giocatore debole, soprattutto facile da intrappolare o che gioca senza piano.",
+      "why": "La domanda utile non è «chi è il pesce?» ma «quale mossa da pesce ho appena fatto?». Cerca la mossa senza piano nella tua partita e sostituiscila con un'idea concreta.",
+      "match": [
+        "pesce",
+        "pesci"
+      ]
+    },
+    "kibitzer": {
+      "term": "Spettatore",
+      "what": "Qualcuno che guarda una partita e la commenta, spesso dando consigli che nessuno ha chiesto.",
+      "why": "Gli spettatori a volte vedono ciò che tu perdi, ma il loro consiglio non è il tuo calcolo. Ascolta, poi verifica sulla scacchiera — e non lasciare mai a uno spettatore la scelta della mossa.",
+      "match": [
+        "spettatore",
+        "spettatori",
+        "kibitzer"
+      ]
+    },
+    "kingside": {
+      "term": "Lato di re",
+      "what": "La metà della scacchiera dalla colonna e alla h, dove partono i re. L'arrocco corto e la maggior parte degli attacchi al matto avvengono lì.",
+      "why": "Quando attacchi, conta i pezzi che puoi portare sul lato di re e i difensori che l'avversario può portare. Se ne hai meno, l'attacco non c'è ancora.",
+      "match": [
+        "lato di re",
+        "ala di re"
+      ]
+    },
+    "queenside": {
+      "term": "Lato di donna",
+      "what": "La metà della scacchiera dalla colonna a alla d, dove partono le donne. L'arrocco lungo, gli attacchi di minoranza e quasi tutti i pedoni passati vivono lì.",
+      "why": "Una maggioranza di pedoni sul lato di donna è una risorsa di finale; un attacco lì è più lento ma più difficile da parare. Decidi da che parte giochi prima di spingere i pedoni.",
+      "match": [
+        "lato di donna",
+        "ala di donna"
+      ]
+    },
+    "long-diagonal": {
+      "term": "Grande diagonale",
+      "what": "La diagonale a1-h8 o h1-a8, la più lunga della scacchiera. Un alfiere lì vede entrambe le ali insieme.",
+      "why": "Un alfiere sulla grande diagonale vale più dei suoi punti, soprattutto a centro aperto. Metti il tuo e blocca quello avversario con un pedone del suo colore.",
+      "match": [
+        "grande diagonale",
+        "diagonale lunga"
+      ]
+    },
+    "light-squares": {
+      "term": "Case bianche",
+      "what": "Le 32 case di un colore, comprese a8 e h1. Un alfiere delle case bianche può muoversi solo su quelle.",
+      "why": "Una debolezza di colore è permanente: se le tue case bianche sono indifese, l'alfiere bianco nemico le domina. Tieni un alfiere o un pedone di quel colore per coprirle.",
+      "match": [
+        "case bianche",
+        "casa bianca",
+        "alfiere delle case bianche"
+      ]
+    },
+    "dark-squares": {
+      "term": "Case nere",
+      "what": "Le 32 case dell'altro colore, comprese a1 e h8. Un alfiere delle case nere è confinato lì.",
+      "why": "I pedoni non cambiano colore: ogni spinta indebolisce un colore per sempre. Quando spingi un pedone, guarda quale colore lascia e coprilo con un pezzo.",
+      "match": [
+        "case nere",
+        "casa nera",
+        "alfiere delle case nere"
+      ]
+    },
+    "file": {
+      "term": "Colonna",
+      "what": "Una linea verticale di otto case, nominata con una lettera da a a h. La colonna a è il bordo sinistro per il Bianco.",
+      "why": "Le torri vanno sulle colonne aperte e i pedoni avanzano per aprirle. Conta le colonne che controlli prima di scambiare le torri: chi ha la colonna aperta di solito prende l'iniziativa.",
+      "match": [
+        "colonna a",
+        "colonna b",
+        "colonna c",
+        "colonna d",
+        "colonna e",
+        "colonna f",
+        "colonna g",
+        "colonna h"
+      ]
+    },
+    "rank": {
+      "term": "Traversa",
+      "what": "Una linea orizzontale di otto case, numerata da 1 a 8 dal lato del Bianco. La traversa 1 è l'ultima del Bianco, la 8 quella del Nero.",
+      "why": "La settima traversa è dove le torri divorano i pedoni, l'ottava dove arrivano i matti. Controlla la tua ultima traversa prima di allontanare l'ultimo difensore.",
+      "match": [
+        "prima traversa",
+        "seconda traversa",
+        "terza traversa",
+        "quarta traversa",
+        "quinta traversa",
+        "sesta traversa",
+        "settima traversa",
+        "ottava traversa"
+      ]
+    },
+    "coordinates": {
+      "term": "Coordinate",
+      "what": "La lettera di colonna e il numero di traversa che nominano ogni casa, come e4 — e le etichette sul bordo della scacchiera.",
+      "why": "Se non nomini una casa all'istante, ogni mossa di libro ti costa una traduzione. Impara prima i quattro angoli (a1, h1, a8, h8), poi le case delle tue aperture.",
+      "match": [
+        "coordinate",
+        "nomi delle case"
+      ]
+    },
+    "sides": {
+      "term": "Lati (Bianco e Nero)",
+      "what": "Il Bianco muove per primo e vede la traversa 1 vicina; il Nero muove secondo e vede la scacchiera girata, con la traversa 8 vicina.",
+      "why": "La scacchiera gira ma i nomi no: a1 è sempre a1. Allena entrambi i lati dal primo giorno: un repertorio che giochi solo col Bianco è mezzo repertorio.",
+      "match": [
+        "giocare col Bianco",
+        "giocare col Nero",
+        "col Bianco",
+        "col Nero"
+      ]
+    },
+    "spaced-repetition": {
+      "term": "Ripetizione dilazionata",
+      "what": "Un metodo di studio che riporta ogni elemento appena prima che lo dimentichi: domani, poi fra qualche giorno, poi fra settimane.",
+      "why": "Battiche il ripasso intenso perché ti fa ricordare, non rileggere. Fai il ripasso quotidiano anche quando sembra facile: è la distanza a costruire la memoria.",
+      "match": [
+        "ripetizione dilazionata",
+        "ripasso dilazionato",
+        "ripetizione spaziata"
+      ]
+    },
+    "streak": {
+      "term": "Serie",
+      "what": "Il numero di giorni consecutivi di pratica. Un giorno saltato la azzera, e oggi conta solo dopo l'allenamento.",
+      "why": "La serie è uno strumento di motivazione, non un'abilità: cinque minuti al giorno battono una seduta lunga a settimana. Proteggila con un piccolo obiettivo quotidiano, non con recuperi eroici.",
+      "match": [
+        "serie",
+        "giorni di fila"
+      ]
+    },
+    "daily-review": {
+      "term": "Ripasso giornaliero",
+      "what": "La coda dell'app degli elementi in scadenza oggi con la ripetizione dilazionata: problemi, domande e mosse di lezione già viste.",
+      "why": "È l'allenamento più redditizio in cinque minuti, perché colpisce esattamente ciò che stai per dimenticare. Svuotala prima di iniziare qualcosa di nuovo.",
+      "match": [
+        "ripasso giornaliero",
+        "ripassi in scadenza",
+        "ripasso in scadenza"
+      ]
+    },
+    "exam": {
+      "term": "Esame",
+      "what": "Il test finale dell'app per un sistema: un round misto di posizioni di tutti i livelli più varianti intere dalla prima mossa, superato con l'85% di risposte giuste al primo colpo.",
+      "why": "L'esame mostra se conosci il sistema o lo riconosci soltanto. Fallo quando gli esercizi sembrano facili, poi ripetilo dopo una settimana per vedere cosa è rimasto.",
+      "match": [
+        "esame",
+        "esami",
+        "esame finale"
+      ]
+    },
+    "drill": {
+      "term": "Esercizio",
+      "what": "Un breve round di pratica su una lezione o un sistema, che chiede le sue posizioni finché le risposte diventano automatiche. Gli errori tornano più tardi nello stesso round.",
+      "why": "Gli esercizi creano il riflesso che ti fa giocare un piano senza ridefinirlo. Allenati un po' ogni giorno e fermati quando è ancora facile: la stanchezza insegna gli errori.",
+      "match": [
+        "esercizio",
+        "esercizi",
+        "allenare"
+      ]
+    },
+    "walk": {
+      "term": "Percorso",
+      "what": "La rilettura guidata di un'intera linea da parte dell'app: prima con le frecce («segui le frecce»), poi a memoria («a memoria»), mossa per mossa.",
+      "why": "Un percorso insegna l'ordine di un piano, non solo una posizione. Se sbagli una mossa, riparte dalla prima — è il senso, quindi non affrettarlo.",
+      "match": [
+        "percorso",
+        "percorso guidato",
+        "percorso a memoria"
+      ]
+    },
+    "lotus-rule": {
+      "term": "Regola del loto",
+      "what": "La regola dell'app: una linea giocata con un solo errore va rigiocata dalla prima mossa, finché non è pulita. Il nome viene dal loto, che si apre solo se tutto lo stelo è dritto.",
+      "why": "Impone l'intera linea, non solo la mossa difficile: non puoi nascondere un inizio traballante dietro un bel finale. Aspettati di ripetere — la ripetizione è l'allenamento.",
+      "match": [
+        "regola del loto",
+        "percorso pulito",
+        "dalla prima mossa"
+      ]
+    },
+    "xp": {
+      "term": "XP",
+      "what": "Punti esperienza: il punteggio accumulato dell'app per l'allenamento, guadagnato con problemi, lezioni, partite ed esercizi. Non scende mai.",
+      "why": "La XP misura lo sforzo, non la forza: è un buon segnale di abitudine e un cattivo strumento di confronto. Insegui la sessione quotidiana, non il numero.",
+      "match": [
+        "XP",
+        "punti esperienza"
+      ]
+    },
+    "level": {
+      "term": "Livello",
+      "what": "Il grado dell'app in base alla XP accumulata: il livello 1 parte da zero, il 2 a 100 XP, il 3 a 400, e ogni livello ne chiede più del precedente.",
+      "why": "I livelli sono una barra di costanza, non un punteggio scacchistico. Usali per mantenere l'abitudine e le tue partite per misurare gli scacchi.",
+      "match": [
+        "livello",
+        "livelli",
+        "salire di livello"
+      ]
+    },
+    "league": {
+      "term": "Lega",
+      "what": "La scala di rivali bot dell'app, con nomi e stili, dove ogni partita muove il tuo punteggio di lega e prepara l'avversario successivo.",
+      "why": "La lega dà avversari del tuo livello su richiesta, ideale per provare un'apertura in condizioni reali. Tratta ogni partita come materiale da analizzare, non solo come risultato.",
+      "match": [
+        "lega",
+        "leghe",
+        "partita di lega"
+      ]
+    },
+    "puzzle-rating": {
+      "term": "Punteggio puzzle",
+      "what": "Un punteggio separato che misura quanto devono essere difficili i problemi che risolvi ancora, aggiornato dopo ogni tentativo.",
+      "why": "Sale più in fretta quando risolvi problemi appena sopra la tua zona di comfort e rallenti su quelli che sbagli. Non accumulare problemi facili: non si muovono né il punteggio né tu.",
+      "match": [
+        "punteggio puzzle",
+        "punteggio dei puzzle",
+        "elo puzzle"
+      ]
+    }
+  }
+}

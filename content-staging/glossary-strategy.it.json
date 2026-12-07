@@ -1,0 +1,1336 @@
+{
+  "glossary": {
+    "development": {
+      "term": "Sviluppo",
+      "what": "Il processo di portare i pezzi dalle case iniziali a posizioni utili, soprattutto cavalli e alfieri, prima che inizi la lotta.",
+      "why": "Ogni pezzo lasciato a casa è un pezzo che l'avversario può ignorare; sviluppa con una minaccia o un obiettivo chiaro per non perdere tempi.",
+      "match": [
+        "sviluppo",
+        "sviluppare",
+        "sviluppa",
+        "sviluppato",
+        "sottosviluppato",
+        "sottosviluppo"
+      ]
+    },
+    "tempo": {
+      "term": "Tempo",
+      "what": "Un'unità di tempo — in pratica una mossa — guadagnata quando costringi l'avversario a rispondere a te invece di portare avanti il proprio piano.",
+      "why": "Guadagna tempi con mosse forzanti e con lo sviluppo; li perdi muovendo due volte lo stesso pezzo o andando a caccia di pedoni con la donna.",
+      "match": [
+        "tempo",
+        "tempi",
+        "guadagnare tempi",
+        "perdere tempi"
+      ]
+    },
+    "initiative": {
+      "term": "Iniziativa",
+      "what": "Il lato che crea le minacce e costringe l'avversario a reagire detiene l'iniziativa.",
+      "why": "Usa l'iniziativa per migliorare la posizione mentre l'avversario si difende; se non riesci a continuare a minacciare, l'iniziativa può passare a lui in una mossa.",
+      "match": [
+        "iniziativa",
+        "l'iniziativa",
+        "avere l'iniziativa",
+        "prendere l'iniziativa"
+      ]
+    },
+    "centre-control": {
+      "term": "Controllo del centro",
+      "what": "Attaccare o occupare le quattro case centrali (d4, e4, d5, e5) così che i tuoi pezzi possano muoversi liberamente e quelli dell'avversario no.",
+      "why": "I pezzi piazzati al centro raggiungono entrambe le ali; controlla il centro prima di lanciare un attacco sull'ala, altrimenti il tuo attacco resterà senza spazio.",
+      "match": [
+        "controllo del centro",
+        "controllare il centro",
+        "controllo centrale",
+        "padroneggiare il centro"
+      ]
+    },
+    "classical-centre": {
+      "term": "Centro classico",
+      "what": "Un centro formato dai pedoni in d4 ed e4 (o d5 ed e5), una larga muraglia che conquista spazio e apre linee per i pezzi dietro di essa.",
+      "why": "Un centro classico ti dà spazio e sviluppo facile, ma è anche un bersaglio; preparati alle rotture di pedone che ne attaccano la base.",
+      "match": [
+        "centro classico",
+        "centro di pedoni completo",
+        "centro pieno di pedoni",
+        "due pedoni affiancati"
+      ]
+    },
+    "hypermodern-centre": {
+      "term": "Centro ipermoderno",
+      "what": "Un approccio moderno che lascia costruire all'avversario un grande centro di pedoni, per poi attaccarlo con i pezzi e con rotture di pedone dalle ali.",
+      "why": "Non occupare il centro in modo automatico; se riesci a colpire il centro avversario con ...c5 o ...e5, il suo spazio può diventare un peso.",
+      "match": [
+        "ipermoderno",
+        "ipermodernismo",
+        "centro ipermoderno",
+        "scuola ipermoderna"
+      ]
+    },
+    "space-advantage": {
+      "term": "Vantaggio di spazio",
+      "what": "Avere più spazio per i propri pezzi perché i tuoi pedoni sono più avanzati o quelli dell'avversario sono arretrati.",
+      "why": "Lo spazio ti permette di spostare i pezzi da un'ala all'altra; se hai meno spazio, scambia pezzi e libera case con rotture di pedone invece di affollare il tuo esercito.",
+      "match": [
+        "vantaggio di spazio",
+        "più spazio",
+        "spazio extra",
+        "vantaggio spaziale"
+      ]
+    },
+    "castle-early": {
+      "term": "Arroccare presto",
+      "what": "Arroccare entro le prime dieci mosse circa, di solito per togliere il re dal centro e collegare le torri.",
+      "why": "Un re non arroccato è un bersaglio; arrocca prima di aprire le linee, a meno che la posizione non ti dia un motivo concreto per tenere il re al centro.",
+      "match": [
+        "arroccare presto",
+        "arroccare subito",
+        "mettere al sicuro il re",
+        "re al sicuro"
+      ]
+    },
+    "knights-before-bishops": {
+      "term": "Prima i cavalli degli alfieri",
+      "what": "Una regola d'apertura: sviluppare i cavalli prima degli alfieri perché la casa migliore di un cavallo è più chiara di quella di un alfiere.",
+      "why": "Gli alfieri hanno diverse diagonali buone e possono aspettare; impegnare un alfiere troppo presto permette all'avversario di guadagnare un tempo colpendolo.",
+      "match": [
+        "prima i cavalli degli alfieri",
+        "cavalli prima degli alfieri",
+        "sviluppare prima i cavalli",
+        "sviluppa prima i cavalli"
+      ]
+    },
+    "dont-move-piece-twice": {
+      "term": "Non muovere due volte lo stesso pezzo",
+      "what": "Una regola che sconsiglia di spendere due mosse sullo stesso pezzo in apertura mentre gli altri pezzi sono ancora da sviluppare.",
+      "why": "Ogni mossa in più con un pezzo regala all'avversario una mossa libera altrove; ripeti la mossa di un pezzo solo se guadagni materiale o fermi una minaccia reale.",
+      "match": [
+        "muovere due volte lo stesso pezzo",
+        "stesso pezzo due volte",
+        "non muovere lo stesso pezzo",
+        "muovere un pezzo due volte"
+      ]
+    },
+    "early-queen": {
+      "term": "Donna in anticipo",
+      "what": "Portare fuori la donna prima dei pezzi minori, dove i cavalli e gli alfieri nemici possono attaccarla e guadagnare tempo.",
+      "why": "Una donna inseguita per la scacchiera perde tempi e può diventare un bersaglio; sviluppala solo quando ha una casa sicura e uno scopo concreto.",
+      "match": [
+        "donna in anticipo",
+        "donna fuori presto",
+        "portare fuori la donna presto",
+        "donna prematura"
+      ]
+    },
+    "connect-rooks": {
+      "term": "Collegare le torri",
+      "what": "Liberare la traversa di base tra le torri, di solito arroccando e sviluppando donna e alfieri, così che le torri si difendano a vicenda.",
+      "why": "Le torri collegate sono pronte a contendersi le colonne aperte; finché non sono collegate, una tattica sulla traversa di base può farne vincere una.",
+      "match": [
+        "collegare le torri",
+        "torri collegate",
+        "collegamento delle torri",
+        "torri non collegate"
+      ]
+    },
+    "repertoire": {
+      "term": "Repertorio",
+      "what": "Un insieme preparato di aperture che conosci abbastanza bene da raggiungere un mediogioco giocabile senza inventare mosse alla scacchiera.",
+      "why": "Un repertorio piccolo e ben compreso batte uno vasto e superficiale; conosci i piani tipici, non solo le prime dieci mosse.",
+      "match": [
+        "repertorio",
+        "repertori",
+        "repertorio di aperture",
+        "repertori di aperture"
+      ]
+    },
+    "transposition": {
+      "term": "Trasposizione",
+      "what": "Raggiungere la stessa posizione con un ordine di mosse diverso, spesso passando da un'apertura all'altra.",
+      "why": "Le trasposizioni ti permettono di orientarti verso il tuo repertorio ed evitare linee che non ti piacciono; verifica che l'ordine di mosse non offra all'avversario un'opzione in più.",
+      "match": [
+        "trasposizione",
+        "trasposizioni",
+        "trasporre",
+        "trasposto",
+        "trasponendo"
+      ]
+    },
+    "theory": {
+      "term": "Teoria",
+      "what": "Analisi pubblicate delle mosse d'apertura, dei piani e delle trappole note.",
+      "why": "La teoria fa risparmiare tempo e insegna i piani tipici, ma memorizzare mosse senza capirle crolla quando l'avversario esce dal libro.",
+      "match": [
+        "teoria",
+        "teorico",
+        "teoria delle aperture",
+        "linea teorica",
+        "linee teoriche"
+      ]
+    },
+    "novelty": {
+      "term": "Novità",
+      "what": "Una mossa nuova in una posizione d'apertura nota, non presente nella teoria pubblicata.",
+      "why": "Una novità conta solo se porta a una posizione che capisci; non giocare una mossa strana solo per uscire dal libro.",
+      "match": [
+        "novità",
+        "novità teorica",
+        "mossa nuova",
+        "nuova idea in apertura"
+      ]
+    },
+    "move-order": {
+      "term": "Ordine di mosse",
+      "what": "La sequenza con cui giochi le mosse d'apertura, che può cambiare quali strutture e opzioni sono disponibili.",
+      "why": "Le stesse mosse in un ordine diverso possono consentire o impedire una trasposizione; sappi da quali ordini di mosse dipende il tuo repertorio.",
+      "match": [
+        "ordine di mosse",
+        "ordini di mosse",
+        "sequenza di mosse",
+        "ordine delle mosse"
+      ]
+    },
+    "gambit": {
+      "term": "Gambetto",
+      "what": "Un'apertura in cui un lato cede un pedone o più per uno sviluppo più rapido e linee aperte.",
+      "why": "Un gambetto è un compenso, non magia; accettalo solo se riesci a completare lo sviluppo e a fronteggiare la minaccia, e offrilo solo se sai come usare il tempo.",
+      "match": [
+        "gambetto",
+        "gambetti",
+        "linea di gambetto",
+        "linee di gambetto"
+      ]
+    },
+    "opening-principles": {
+      "term": "Principi d'apertura",
+      "what": "Le regole pratiche per le prime mosse: controllare il centro, sviluppare i pezzi, arroccare, collegare le torri ed evitare mosse di pedone inutili.",
+      "why": "Seguire i principi mantiene il re al sicuro e i pezzi attivi; infrangili solo per una tattica concreta o un motivo teorico noto.",
+      "match": [
+        "principi d'apertura",
+        "principi dell'apertura",
+        "regole d'apertura",
+        "regole dell'apertura"
+      ]
+    },
+    "fianchetto": {
+      "term": "Fianchetto",
+      "what": "Sviluppare un alfiere sulla grande diagonale avanzando di una casa il pedone del cavallo (g3/Ag2, b3/Ab2, ...g6/...Ag7).",
+      "why": "L'alfiere spazza tutta la grande diagonale e protegge il suo re; ma la mossa di pedone lascia buchi (f3/h3 o f6/h6): se quel alfiere viene scambiato, quelle case si indeboliscono.",
+      "match": [
+        "fianchetto",
+        "fianchettare",
+        "fianchettato",
+        "alfiere in fianchetto"
+      ]
+    },
+    "lead-in-development": {
+      "term": "Vantaggio di sviluppo",
+      "what": "Avere sviluppato più pezzi dell'avversario, così il proprio esercito è pronto ad attaccare mentre quello avversario è ancora a casa.",
+      "why": "Il vantaggio di sviluppo è temporaneo; usalo per aprire linee e attaccare, perché quando l'avversario recupera l'attività extra svanisce.",
+      "match": [
+        "vantaggio di sviluppo",
+        "in vantaggio di sviluppo",
+        "sviluppo più rapido",
+        "più sviluppato"
+      ]
+    },
+    "centralisation": {
+      "term": "Centralizzazione",
+      "what": "Muovere i pezzi verso il centro, dove controllano più caselle e possono trasferirsi su entrambe le ali.",
+      "why": "Un pezzo centralizzato vale di solito più di un pezzo sul bordo; centralizza prima di impegnarti in un attacco sull'ala.",
+      "match": [
+        "centralizzazione",
+        "centralizzare",
+        "centralizzato",
+        "centralizzati"
+      ]
+    },
+    "main-line": {
+      "term": "Linea principale",
+      "what": "La continuazione di apertura più conosciuta e maggiormente analizzata.",
+      "why": "Le linee principali sono un punto di riferimento, non un obiettivo; conosci le idee che stanno dietro per gestire le varianti secondarie che gli avversari giocano davvero.",
+      "match": [
+        "linea principale",
+        "linee principali",
+        "variante principale",
+        "varianti principali"
+      ]
+    },
+    "sideline": {
+      "term": "Linea secondaria",
+      "what": "Una continuazione di apertura meno analizzata, spesso giocata per evitare la teoria delle linee principali.",
+      "why": "Le linee secondarie possono essere forti se ne conosci i piani; non dare per scontato che una linea secondaria sia cattiva solo perché non è la principale.",
+      "match": [
+        "linea secondaria",
+        "linee secondarie",
+        "variante secondaria",
+        "varianti secondarie"
+      ]
+    },
+    "countergambit": {
+      "term": "Controgambetto",
+      "what": "Un gambetto giocato dal lato che affronta un gambetto, offrendo materiale in cambio per prendere l'iniziativa.",
+      "why": "Un controgambetto può ritorcere la preparazione dell'avversario contro di lui, ma solo se sai dove vanno i tuoi pezzi dopo la restituzione del materiale.",
+      "match": [
+        "controgambetto",
+        "controgambetti",
+        "controgambetto"
+      ]
+    },
+    "king-in-the-centre": {
+      "term": "Re al centro",
+      "what": "Un re che non ha arroccato e si trova ancora sulla casella di partenza o al centro della scacchiera.",
+      "why": "Il centro è il posto più pericoloso per un re quando si aprono le linee; arrocca presto o mantieni chiuso il centro finché non lo fai.",
+      "match": [
+        "re al centro",
+        "re non arroccato",
+        "re bloccato al centro",
+        "re nel centro"
+      ]
+    },
+    "pawn-centre": {
+      "term": "Centro di pedoni",
+      "what": "Un centro formato da pedoni, tipicamente su d4/e4 o d5/e5, anziché solo da pezzi.",
+      "why": "Un centro di pedoni rivendica spazio ma può essere attaccato; decidi se mantenerlo con i pezzi o sfidarlo con una rottura di pedone.",
+      "match": [
+        "centro di pedoni",
+        "centro pedonale",
+        "pedoni centrali",
+        "centro con i pedoni"
+      ]
+    },
+    "big-centre": {
+      "term": "Grande centro",
+      "what": "Un ampio centro di pedoni, spesso tre o quattro pedoni affiancati, che occupa molto spazio.",
+      "why": "Un grande centro è forte finché resiste, ma ogni avanzata di pedone lascia caselle dietro; abbi un piano per le rotture di pedone che lo colpiranno.",
+      "match": [
+        "grande centro",
+        "centro ampio",
+        "largo centro di pedoni",
+        "grande centro di pedoni"
+      ]
+    },
+    "strong-centre": {
+      "term": "Centro solido",
+      "what": "Un centro ben difeso e difficile da sfidare, di solito sostenuto dai pezzi e non troppo esteso.",
+      "why": "Un centro solido ti dà libertà di attaccare su entrambe le ali; non indebolirlo con mosse di pedone inutili.",
+      "match": [
+        "centro solido",
+        "centro forte",
+        "centro robusto",
+        "centro ben difeso"
+      ]
+    },
+    "flank-opening": {
+      "term": "Apertura d'ala",
+      "what": "Un'apertura in cui le prime mosse sono sulle ali anziché al centro, come 1.b3, 1.g3 o 1.b4.",
+      "why": "Le aperture d'ala spesso mirano a controllare il centro da lontano; se occupi il centro con leggerezza, l'alfiere d'ala può diventare un mostro.",
+      "match": [
+        "apertura d'ala",
+        "aperture d'ala",
+        "apertura sull'ala",
+        "aperture sull'ala"
+      ]
+    },
+    "closed-opening": {
+      "term": "Apertura chiusa",
+      "what": "Un'apertura in cui i pedoni sono bloccati o il centro resta chiuso, quindi il gioco è più lento e i piani contano più della tattica.",
+      "why": "Nelle posizioni chiuse, la manovra e le rotture di pedone decidono la partita; non affrettarti ad aprire linee se i tuoi pezzi non sono pronti.",
+      "match": [
+        "apertura chiusa",
+        "aperture chiuse",
+        "partita chiusa",
+        "gioco chiuso"
+      ]
+    },
+    "open-opening": {
+      "term": "Apertura aperta",
+      "what": "Un'apertura con linee aperte e pochi pedoni al centro, dove dominano l'attività dei pezzi e la tattica.",
+      "why": "Le posizioni aperte puniscono lo sviluppo lento; sviluppa con tempo e arrocca prima che le linee si aprano.",
+      "match": [
+        "apertura aperta",
+        "aperture aperte",
+        "partita aperta",
+        "gioco aperto"
+      ]
+    },
+    "semi-open-opening": {
+      "term": "Apertura semiaperta",
+      "what": "Un'apertura in cui un lato avanza un pedone e l'altro risponde in modo asimmetrico, lasciando un centro semiaperto o squilibrato.",
+      "why": "Le aperture semiaperte portano spesso a strutture come la Siciliana o la Francese; impara le tipiche rotture di pedone per entrambi i lati.",
+      "match": [
+        "apertura semiaperta",
+        "aperture semiaperte",
+        "partita semiaperta",
+        "gioco semiaperto"
+      ]
+    },
+    "pawn-structure": {
+      "term": "Struttura dei pedoni",
+      "what": "La disposizione dei pedoni, che fissa le caselle che controllano e le linee che aprono o bloccano.",
+      "why": "La struttura dei pedoni è lo scheletro della posizione; i piani devono seguire la struttura, perché i pedoni non possono tornare indietro.",
+      "match": [
+        "struttura dei pedoni",
+        "struttura pedonale",
+        "strutture di pedoni",
+        "scheletro di pedoni"
+      ]
+    },
+    "pawn-chain": {
+      "term": "Catena di pedoni",
+      "what": "Una linea diagonale di pedoni che si difendono a vicenda, come d4-e5 del Bianco o d5-e6 del Nero.",
+      "why": "Una catena punta verso il lato che attacca; attacca la sua base, non la testa, e sfrutta lo spazio che ti dà sull'altra ala.",
+      "match": [
+        "catena di pedoni",
+        "catene di pedoni",
+        "catena pedonale",
+        "catene pedonali"
+      ]
+    },
+    "base-of-the-chain": {
+      "term": "Base della catena",
+      "what": "Il pedone più arretrato di una catena di pedoni, quello che sostiene gli altri e non può essere difeso da un altro pedone.",
+      "why": "La base è il punto debole della catena; attaccala con i pedoni o con i pezzi per far crollare l'intera catena.",
+      "match": [
+        "base della catena",
+        "base di una catena",
+        "base della catena di pedoni",
+        "piede della catena"
+      ]
+    },
+    "head-of-the-chain": {
+      "term": "Testa della catena",
+      "what": "Il pedone avanzato di una catena di pedoni, quello che guida l'avanzata e controlla più spazio.",
+      "why": "La testa è forte ma può essere bloccata; se non riesci ad attaccare la base, blocca la testa e impedisci alla catena di avanzare.",
+      "match": [
+        "testa della catena",
+        "testa di una catena",
+        "testa della catena di pedoni",
+        "punta della catena"
+      ]
+    },
+    "pawn-break": {
+      "term": "Rottura di pedone",
+      "what": "Una mossa di pedone che sfida la struttura pedonale avversaria e apre linee, come ...c5 o ...f6.",
+      "why": "Le rotture di pedone sono il modo per cambiare la struttura; preparale con i pezzi e scegli il momento in cui le linee aperte ti favoriscono.",
+      "match": [
+        "rottura di pedone",
+        "rotture di pedone",
+        "rottura pedonale",
+        "mossa di rottura"
+      ]
+    },
+    "pawn-lever": {
+      "term": "Leva di pedone",
+      "what": "Una mossa di pedone che attacca un pedone nemico e forza uno scambio o un cambiamento strutturale, spesso al margine del centro.",
+      "why": "Una leva è uno strumento per aprire la posizione; calcola quale ricattura di pedone ti lascia con la struttura migliore.",
+      "match": [
+        "leva di pedone",
+        "leve di pedone",
+        "leva pedonale",
+        "mosse di leva"
+      ]
+    },
+    "isolated-queens-pawn": {
+      "term": "Pedone di donna isolato",
+      "what": "Un pedone di donna senza pedoni amici sulle colonne adiacenti, quindi non difendibile da un altro pedone.",
+      "why": "Il pedone di donna isolato dà gioco attivo ai pezzi e linee aperte, ma nel finale diventa un bersaglio; attaccalo o sfrutta l'attività prima del finale.",
+      "match": [
+        "pedone di donna isolato",
+        "pedone isolato di donna",
+        "PDI",
+        "isolano",
+        "pedone d isolato"
+      ]
+    },
+    "hanging-pawns": {
+      "term": "Pedoni sospesi",
+      "what": "Due pedoni adiacenti, di solito su c5 e d5, che non sono difesi da altri pedoni e possono diventare deboli o avanzare insieme.",
+      "why": "I pedoni sospesi controllano molte case e possono avanzare in massa, ma sono anche bersagli; bloccarli e costringere uno ad avanzare o a essere catturato.",
+      "match": [
+        "pedoni sospesi",
+        "coppia di pedoni sospesi",
+        "centro con pedoni sospesi"
+      ]
+    },
+    "backward-pawn": {
+      "term": "Pedone arretrato",
+      "what": "Un pedone rimasto indietro rispetto ai pedoni vicini su una colonna semiaperta e che non può essere difeso da un altro pedone.",
+      "why": "Un pedone arretrato è un bersaglio permanente; occupare la casa davanti a esso con un pezzo e attaccarlo con le torri.",
+      "match": [
+        "pedone arretrato",
+        "pedoni arretrati",
+        "pedone arretrato sulla colonna aperta"
+      ]
+    },
+    "doubled-pawns": {
+      "term": "Pedoni doppiati",
+      "what": "Due pedoni dello stesso colore sulla stessa colonna, di solito dopo una cattura.",
+      "why": "I pedoni doppiati non possono difendersi a vicenda e possono bloccare la colonna; sfruttare la colonna aperta che creano, o attaccare i pedoni prima che avanzino.",
+      "match": [
+        "pedoni doppiati",
+        "pedone doppiato",
+        "complessi di pedoni doppiati"
+      ]
+    },
+    "passed-pawn": {
+      "term": "Pedone passato",
+      "what": "Un pedone senza pedoni avversari sulla sua colonna o sulle colonne adiacenti davanti a sé.",
+      "why": "Un pedone passato vuole correre; sostenerlo con il re e la torre, e bloccare il passato avversario prima che diventi pericoloso.",
+      "match": [
+        "pedone passato",
+        "pedoni passati",
+        "passato",
+        "passati"
+      ]
+    },
+    "protected-passed-pawn": {
+      "term": "Pedone passato protetto",
+      "what": "Un pedone passato difeso da un altro pedone, quindi non può essere vinto da un solo pezzo.",
+      "why": "Un passato protetto lega i pezzi avversari; usarlo per guadagnare spazio e costringere l'avversario a una difesa passiva.",
+      "match": [
+        "pedone passato protetto",
+        "pedoni passati protetti",
+        "passato protetto",
+        "passato sostenuto"
+      ]
+    },
+    "outside-passed-pawn": {
+      "term": "Pedone passato esterno",
+      "what": "Un pedone passato lontano dall'azione principale, di solito su un'ala dove l'avversario non ha pedoni per fermarlo.",
+      "why": "Un passato esterno vince i finali trascinando via il re avversario; nel mediogioco può distrarre i pezzi dal vero attacco.",
+      "match": [
+        "pedone passato esterno",
+        "pedoni passati esterni",
+        "passato esterno",
+        "passati esterni",
+        "pedone passato lontano"
+      ]
+    },
+    "connected-passed-pawns": {
+      "term": "Pedoni passati collegati",
+      "what": "Due o più pedoni passati su colonne adiacenti che si sostengono a vicenda mentre avanzano.",
+      "why": "I passati collegati sono molto forti perché non possono essere bloccati da un solo pezzo; spingerli insieme e usare i pezzi per liberare la strada.",
+      "match": [
+        "pedoni passati collegati",
+        "passati collegati",
+        "pedone passato collegato",
+        "pedoni passati uniti"
+      ]
+    },
+    "pawn-majority": {
+      "term": "Maggioranza di pedoni",
+      "what": "Avere più pedoni dell'avversario su un'ala o in una parte della scacchiera.",
+      "why": "Una maggioranza di pedoni può creare un pedone passato; spingere prima il pedone senza opposizione e usare la maggioranza come vantaggio a lungo termine.",
+      "match": [
+        "maggioranza di pedoni",
+        "maggioranze di pedoni",
+        "maggioranza all'ala di re"
+      ]
+    },
+    "pawn-minority": {
+      "term": "Minoranza di pedoni",
+      "what": "Avere meno pedoni dell'avversario su un'ala, spesso usata come strumento d'attacco piuttosto che come debolezza.",
+      "why": "Una minoranza può attaccare una maggioranza con un attacco di minoranza; lo scopo è creare un pedone debole nel campo avversario, non vincere il conteggio dei pedoni.",
+      "match": [
+        "minoranza di pedoni",
+        "minoranze di pedoni",
+        "attacco di minoranza"
+      ]
+    },
+    "minority-attack": {
+      "term": "Attacco di minoranza",
+      "what": "Un attacco di una minoranza di pedoni contro la maggioranza di pedoni avversaria, tipico della struttura Carlsbad con b4-b5.",
+      "why": "L'attacco di minoranza fissa i pedoni avversari e crea un pedone arretrato; avviarlo prima che l'avversario inizi il gioco al centro.",
+      "match": [
+        "attacco di minoranza",
+        "attacchi di minoranza",
+        "attacco di minoranza dei pedoni"
+      ]
+    },
+    "pawn-storm": {
+      "term": "Tempesta di pedoni",
+      "what": "Un rapido avanzamento di diversi pedoni verso il re nemico, spesso con arrocchi opposti.",
+      "why": "Una tempesta di pedoni guadagna spazio e apre linee, ma ogni mossa di pedone indebolisce case; scatenarla solo quando il proprio re è al sicuro e i pezzi sostengono l'avanzata.",
+      "match": [
+        "tempesta di pedoni",
+        "tempeste di pedoni",
+        "valanga di pedoni"
+      ]
+    },
+    "pawn-islands": {
+      "term": "Isole di pedoni",
+      "what": "Gruppi separati di pedoni, contati dal numero di catene di pedoni sulla scacchiera.",
+      "why": "Meno isole di pedoni significa meno debolezze; cercare di mantenere i pedoni collegati e costringere l'avversario a creare isole.",
+      "match": [
+        "isole di pedoni",
+        "isola di pedoni",
+        "gruppi isolati di pedoni"
+      ]
+    },
+    "weak-pawn": {
+      "term": "Pedone debole",
+      "what": "Un pedone difficile da difendere e probabile bersaglio di attacchi, spesso isolato, arretrato o doppiato.",
+      "why": "I pedoni deboli legano i pezzi alla difesa; attaccarli con più pezzi di quanti l'avversario possa difenderli, ed evitare di crearli nel proprio campo.",
+      "match": [
+        "pedone debole",
+        "pedoni deboli",
+        "debolezza di pedoni",
+        "debolezze di pedoni",
+        "struttura di pedoni debole"
+      ]
+    },
+    "pawn-hook": {
+      "term": "Pedone gancio",
+      "what": "Un pedone sulla terza traversa che può essere attaccato da un pedone nemico che avanza di due case, creando un gancio per una tempesta di pedoni.",
+      "why": "I pedoni gancio indicano dove spingere i pedoni; un gancio su h3 o g3 invita ...h5 o ...g5 e apre la posizione del re.",
+      "match": [
+        "pedone gancio",
+        "pedoni gancio",
+        "gancio di pedone"
+      ]
+    },
+    "carlsbad-structure": {
+      "term": "Struttura Carlsbad",
+      "what": "Una struttura del Gambetto di Donna con pedoni bianchi su d4/e3 e pedoni neri su d5/e6/c6, spesso dopo un precoce cxd5.",
+      "why": "I piani Carlsbad sono concreti: il Bianco gioca b4-b5 per l'attacco di minoranza, il Nero gioca ...e5 o ...c5 per il controgioco centrale.",
+      "match": [
+        "struttura Carlsbad",
+        "strutture Carlsbad",
+        "formazione Carlsbad",
+        "formazione di pedoni Carlsbad"
+      ]
+    },
+    "maroczy-bind": {
+      "term": "Legatura Maróczy",
+      "what": "Una struttura in cui i pedoni bianchi su c4 ed e4 bloccano d5, limitando i pezzi neri, tipica della Siciliana con un precoce c4.",
+      "why": "La legatura dà spazio al Bianco e impedisce ...d5; il Nero deve scalfirla con ...b5 o ...f5 prima che i pezzi siano soffocati.",
+      "match": [
+        "legatura Maróczy",
+        "legatura Maroczy",
+        "struttura Maróczy",
+        "struttura Maroczy"
+      ]
+    },
+    "stonewall-structure": {
+      "term": "Struttura Stonewall",
+      "what": "Una formazione di pedoni con pedoni su d4, e3 e f4 (o ...d5, ...e6, ...f5), che crea un muro solido e un buco su e5/e4.",
+      "why": "Lo Stonewall dà un centro forte e spazio sull'ala di re, ma il buco in e5/e4 e l'alfiere cattivo sono permanenti; sfruttare lo spazio prima che le debolezze siano esposte.",
+      "match": [
+        "struttura Stonewall",
+        "strutture Stonewall",
+        "formazione Stonewall",
+        "impianto Stonewall"
+      ]
+    },
+    "hedgehog-structure": {
+      "term": "Struttura Riccio",
+      "what": "Un impianto apparentemente passivo con pedoni neri su a6, b6, d6 ed e6, pezzi sulle prime tre traverse, in attesa di rompere con ...b5 o ...d5.",
+      "why": "Il Riccio è elastico: invita l'avversario ad avanzare, poi colpisce i pedoni avanzati con ...b5 o ...d5; non scambiarlo per pura difesa.",
+      "match": [
+        "struttura Riccio",
+        "strutture Riccio",
+        "formazione Riccio",
+        "impianto Riccio"
+      ]
+    },
+    "boleslavsky-hole": {
+      "term": "Buco Boleslavsky",
+      "what": "La casa d5 indebolita nella variante Boleslavsky della Siciliana quando il Nero gioca ...e5 e poi ...d6.",
+      "why": "Il buco dà al Bianco un avamposto permanente per un cavallo; il Nero deve mantenere i pezzi attivi ed evitare cambi che permettano al Bianco di occupare d5.",
+      "match": [
+        "buco Boleslavsky",
+        "buchi Boleslavsky",
+        "casa Boleslavsky",
+        "debolezza Boleslavsky"
+      ]
+    },
+    "sicilian-structures": {
+      "term": "Strutture Siciliane",
+      "what": "La famiglia di strutture di pedoni della Difesa Siciliana, di solito con pedoni neri su d6/e6 e una maggioranza sull'ala di donna dopo ...cxd4.",
+      "why": "Le strutture Siciliane sono sbilanciate: il Nero attacca sull'ala di donna, il Bianco sull'ala di re; sapere quale lato favoriscono i propri pedoni e pezzi.",
+      "match": [
+        "struttura Siciliana",
+        "strutture Siciliane",
+        "struttura di pedoni Siciliana",
+        "strutture di pedoni Siciliane"
+      ]
+    },
+    "french-structure": {
+      "term": "Struttura francese",
+      "what": "Una catena di pedoni che deriva dalla Difesa Francese, tipicamente con i pedoni bianchi in d4/e5 contro i pedoni neri in d5/e6, con la base in d4 ed e6.",
+      "why": "La catena francese indirizza il gioco del Bianco verso l'ala di re e quello del Nero verso l'ala di donna; attacca la base e sfrutta lo spazio sulla tua ala forte.",
+      "match": [
+        "struttura francese",
+        "strutture francesi",
+        "catena francese",
+        "catena di pedoni francese"
+      ]
+    },
+    "queenside-majority": {
+      "term": "Maggioranza sull'ala di donna",
+      "what": "Avere più pedoni sull'ala di donna, di solito creato da una cattura ...cxd4 nella Siciliana o da uno scambio nel Gambetto di Donna.",
+      "why": "Una maggioranza sull'ala di donna può creare un pedone passato nel finale; nel mediogioco sostiene l'espansione sull'ala di donna e il gioco dei pezzi.",
+      "match": [
+        "maggioranza sull'ala di donna",
+        "maggioranza di pedoni sull'ala di donna",
+        "maggioranza all'ala di donna"
+      ]
+    },
+    "central-tension": {
+      "term": "Tensione centrale",
+      "what": "Una posizione in cui pedoni o pezzi di entrambi i colori si attaccano a vicenda al centro, così ogni mossa può cambiare la struttura.",
+      "why": "La tensione tiene l'avversario incerto; mantienila finché i tuoi pezzi sono piazzati meglio e scioglila solo quando la struttura risultante ti favorisce.",
+      "match": [
+        "tensione centrale",
+        "tensione al centro",
+        "tensione dei pedoni centrali",
+        "tensione nel centro"
+      ]
+    },
+    "overextension": {
+      "term": "Sovraestensione",
+      "what": "Spingere i pedoni troppo avanti senza sufficiente sostegno, così diventano deboli e difficili da difendere.",
+      "why": "Ogni spinta di pedone lascia case vuote dietro; se non riesci a sostenere i pedoni avanzati, l'avversario li attaccherà e la tua posizione crollerà.",
+      "match": [
+        "sovraestensione",
+        "sovraesteso",
+        "sovraestendere",
+        "pedoni sovraestesi"
+      ]
+    },
+    "cramp": {
+      "term": "Posizione costretta",
+      "what": "Una mancanza di spazio che rende difficile muovere i pezzi senza che si intralcino a vicenda.",
+      "why": "Quando sei costretto, scambia pezzi e cerca una rottura di pedoni; non limitarti a mosse passive aspettando che l'avversario ti stringa.",
+      "match": [
+        "posizione costretta",
+        "posizioni costrette",
+        "mancanza di spazio",
+        "spazio ristretto"
+      ]
+    },
+    "clamp": {
+      "term": "Blocco",
+      "what": "Un pedone o un pezzo che fissa un pedone nemico e gli impedisce di avanzare, di solito controllando la casa davanti a esso.",
+      "why": "Un blocco limita i pezzi dell'avversario; sostienilo e sfrutta la libertà che ti concede sull'altra ala.",
+      "match": [
+        "blocco",
+        "bloccare",
+        "pedone bloccante",
+        "blocco del pedone"
+      ]
+    },
+    "bind": {
+      "term": "Morsa",
+      "what": "Una restrizione duratura dei pezzi e dei pedoni dell'avversario, così non ha buone mosse né rotture.",
+      "why": "Una morsa vince senza tatticismi; mantienila evitando scambi che allentano la pressione e attacca sull'ala dove sei libero.",
+      "match": [
+        "morsa",
+        "morsa posizionale",
+        "posizione in morsa",
+        "stringere in una morsa"
+      ]
+    },
+    "squeeze": {
+      "term": "Stretta",
+      "what": "Aumentare lentamente la pressione e ridurre lo spazio dell'avversario finché non esaurisce le buone mosse.",
+      "why": "Una stretta non richiede un attacco diretto; migliora ogni pezzo, evita il contrattacco e lascia che la posizione avversaria crolli.",
+      "match": [
+        "stretta",
+        "stretta lenta",
+        "stretta posizionale",
+        "stringere la posizione"
+      ]
+    },
+    "pawn-wedge": {
+      "term": "Cuneo di pedoni",
+      "what": "Una coppia di pedoni avanzati nella posizione avversaria, che divide il loro schieramento e controlla case chiave.",
+      "why": "Un cuneo è difficile da attaccare e offre una base ai tuoi pezzi; sostienilo con i pezzi e sfrutta lo spazio dietro di esso.",
+      "match": [
+        "cuneo di pedoni",
+        "cuneo",
+        "cuneo pedonale"
+      ]
+    },
+    "outpost": {
+      "term": "Avamposto",
+      "what": "Una casa nel campo nemico o vicino a esso che nessun pedone nemico può più attaccare, di solito sostenuta da un tuo pedone.",
+      "why": "Un cavallo su un avamposto non può essere scacciato: attacca in profondità nel campo nemico per il resto della partita.",
+      "match": [
+        "avamposto",
+        "avamposti",
+        "casa d'avamposto"
+      ]
+    },
+    "weak-square": {
+      "term": "Casa debole",
+      "what": "Una casa che nessun pedone può difendere e che i pezzi nemici possono usare come base.",
+      "why": "Le case deboli sono permanenti; mettici un cavallo o un alfiere e costruisci il tuo piano attorno alla pressione che creano.",
+      "match": [
+        "casa debole",
+        "case deboli",
+        "complesso di case deboli",
+        "debolezza di casa"
+      ]
+    },
+    "hole": {
+      "term": "Buco",
+      "what": "Una casa debole davanti a un pedone avanzato, soprattutto una che non può essere difesa da un altro pedone.",
+      "why": "Un buco è un invito per un pezzo nemico; evita di creare buchi e, se ne hai uno, tienilo coperto con i pezzi.",
+      "match": [
+        "buco",
+        "buchi",
+        "buco di pedone",
+        "buco nella posizione"
+      ]
+    },
+    "colour-complex": {
+      "term": "Complesso di colore",
+      "what": "L'insieme delle case di un colore, soprattutto quando una parte controlla la maggior parte delle case scure o chiare.",
+      "why": "Se l'avversario controlla un complesso di colore, i tuoi pezzi su quel colore diventano passivi; scambiali o cambia la struttura dei pedoni.",
+      "match": [
+        "complesso di colore",
+        "complessi di colore",
+        "complesso delle case scure",
+        "complesso delle case chiare"
+      ]
+    },
+    "good-bishop": {
+      "term": "Alfiere buono",
+      "what": "Un alfiere i cui pedoni sono sul colore opposto, così può muoversi liberamente e attaccare case chiave.",
+      "why": "Un alfiere buono è un pezzo attivo; conservalo, scambia l'alfiere buono dell'avversario e cerca posizioni in cui il tuo alfiere ha diagonali aperte.",
+      "match": [
+        "alfiere buono",
+        "alfieri buoni",
+        "alfiere attivo"
+      ]
+    },
+    "bad-bishop": {
+      "term": "Alfiere cattivo",
+      "what": "Un alfiere bloccato dai propri pedoni, di solito perché quei pedoni stanno sullo stesso colore dell'alfiere.",
+      "why": "Un alfiere cattivo vale quasi un pedone; liberalo con mosse di pedone o scambialo, ed evita di mettere i pedoni sul suo colore.",
+      "match": [
+        "alfiere cattivo",
+        "alfieri cattivi",
+        "alfiere dietro i propri pedoni",
+        "alfiere passivo"
+      ]
+    },
+    "bishop-pair": {
+      "term": "Coppia degli alfieri",
+      "what": "Avere entrambi gli alfieri mentre l'avversario ha almeno un cavallo, soprattutto in una posizione aperta.",
+      "why": "La coppia degli alfieri controlla più case man mano che le linee si aprono; conserva entrambi gli alfieri, evita di chiudere la posizione e scambia un cavallo con un alfiere quando puoi.",
+      "match": [
+        "coppia degli alfieri",
+        "coppia di alfieri",
+        "i due alfieri"
+      ]
+    },
+    "opposite-coloured-bishops": {
+      "term": "Alfieri di colore opposto",
+      "what": "Una posizione in cui ogni parte ha un alfiere e gli alfieri si muovono su colori diversi.",
+      "why": "Gli alfieri di colore opposto rendono probabili le patte nei finali e favoriscono l'attaccante nel mediogioco; gioca per il colore che il tuo alfiere controlla.",
+      "match": [
+        "alfieri di colore opposto",
+        "alfieri di colori opposti",
+        "alfieri su colori opposti"
+      ]
+    },
+    "knight-vs-bishop": {
+      "term": "Cavallo contro alfiere",
+      "what": "La scelta strategica tra un cavallo e un alfiere quando la posizione offre uno scambio.",
+      "why": "I cavalli preferiscono posizioni chiuse e pedoni fissi; gli alfieri preferiscono linee aperte e il gioco su entrambe le ali. Scambia verso il pezzo che la tua struttura favorisce.",
+      "match": [
+        "cavallo contro alfiere",
+        "cavallo versus alfiere",
+        "alfiere contro cavallo",
+        "alfiere versus cavallo"
+      ]
+    },
+    "open-file": {
+      "term": "Colonna aperta",
+      "what": "Una colonna senza pedoni di nessuno dei due colori, che dà alle torri una via diretta nella posizione avversaria.",
+      "why": "Le torri appartengono alle colonne aperte; raddoppiale lì e invadi, ma assicurati che la colonna porti a un obiettivo reale.",
+      "match": [
+        "colonna aperta",
+        "colonne aperte",
+        "aprire una colonna",
+        "aprire la colonna"
+      ]
+    },
+    "half-open-file": {
+      "term": "Colonna semiaperta",
+      "what": "Una colonna senza pedoni tuoi ma con almeno un pedone nemico, che dà alla tua torre un obiettivo.",
+      "why": "Una colonna semiaperta è una strada verso il pedone debole dell'avversario; occupala con una torre e attacca il pedone frontalmente.",
+      "match": [
+        "colonna semiaperta",
+        "colonne semiaperte",
+        "colonna semi-aperta"
+      ]
+    },
+    "seventh-rank": {
+      "term": "Settima traversa",
+      "what": "La traversa adiacente all'ottava dell'avversario, dove una torre attacca i pedoni e intrappola il re.",
+      "why": "Una torre in settima vale un pedone; taglia fuori il re e attacca i pedoni alle spalle.",
+      "match": [
+        "torre in settima",
+        "settima traversa",
+        "torre in settima traversa",
+        "torre sulla settima"
+      ]
+    },
+    "rook-lift": {
+      "term": "Sollevamento della torre",
+      "what": "Portare una torre in terza traversa o su un'altra casa attiva prima di spostarla su una colonna o verso l'ala di re.",
+      "why": "Il sollevamento della torre porta la torre nell'attacco senza aspettare l'apertura di una colonna; cercalo quando il centro è stabile.",
+      "match": [
+        "sollevamento della torre",
+        "torre sollevata",
+        "sollevare la torre",
+        "manovra di sollevamento della torre"
+      ]
+    },
+    "doubling-rooks": {
+      "term": "Torri raddoppiate",
+      "what": "Collocare entrambe le torri sulla stessa colonna o traversa perché si sostengano a vicenda e moltiplichino la pressione.",
+      "why": "Le torri raddoppiate possono sfondare un difensore singolo; scegli la colonna che porta al punto più debole dell'avversario.",
+      "match": [
+        "torri raddoppiate",
+        "raddoppiare le torri",
+        "raddoppio delle torri",
+        "torri in batteria"
+      ]
+    },
+    "battery": {
+      "term": "Batteria",
+      "what": "Due o più pezzi allineati sulla stessa colonna o diagonale, che sommano la loro forza contro un punto.",
+      "why": "Una batteria è un piano, non solo una formazione; puntala su un pedone debole o sul re e preparati ad aprire la linea.",
+      "match": [
+        "batteria",
+        "batteria di pezzi",
+        "batteria sulla colonna",
+        "batteria sulla diagonale"
+      ]
+    },
+    "piece-activity": {
+      "term": "Attività dei pezzi",
+      "what": "Quanto lavoro utile può svolgere ogni pezzo: il numero di case che controlla e le minacce che crea.",
+      "why": "L'attività spesso vale più di un pedone; calcola con pezzi attivi ed evita posizioni in cui i tuoi pezzi non hanno spazio.",
+      "match": [
+        "attività dei pezzi",
+        "pezzi attivi",
+        "gioco attivo dei pezzi",
+        "pezzi passivi"
+      ]
+    },
+    "coordination": {
+      "term": "Coordinazione",
+      "what": "Pezzi che lavorano insieme, si difendono a vicenda e coprono gli stessi obiettivi.",
+      "why": "Pezzi scoordinati perdono contro un esercito coordinato anche a materiale pari; prima di attaccare, rendi ogni pezzo parte del piano.",
+      "match": [
+        "coordinazione",
+        "coordinazione dei pezzi",
+        "pezzi coordinati",
+        "gioco coordinato"
+      ]
+    },
+    "harmony": {
+      "term": "Armonia",
+      "what": "Una posizione in cui pezzi e pedoni si sostengono senza intralciarsi.",
+      "why": "L'armonia è l'opposto dell'attività casuale; un assetto armonioso può sopravvivere a un deficit materiale temporaneo.",
+      "match": [
+        "armonia",
+        "armonia dei pezzi",
+        "posizione armoniosa",
+        "gioco armonioso"
+      ]
+    },
+    "mobility": {
+      "term": "Mobilità",
+      "what": "La libertà di un pezzo di muoversi verso molte case utili.",
+      "why": "La mobilità è una misura pratica dell'attività; limita i pezzi avversari e aumenta la tua prima di attaccare.",
+      "match": [
+        "mobilità",
+        "mobilità dei pezzi",
+        "libertà di movimento",
+        "mobilità limitata"
+      ]
+    },
+    "regrouping": {
+      "term": "Raggruppamento",
+      "what": "Spostare i pezzi su case migliori al cambiare della struttura pedonale, senza cercare di vincere materiale subito.",
+      "why": "I piani spesso richiedono un raggruppamento; non temere di muovere un pezzo all'indietro se ne migliora il futuro.",
+      "match": [
+        "raggruppamento",
+        "raggruppare i pezzi",
+        "riposizionamento",
+        "riposizionare i pezzi"
+      ]
+    },
+    "passive-position": {
+      "term": "Posizione passiva",
+      "what": "Una posizione in cui i tuoi pezzi difendono e hanno poca libertà, spesso per pedoni deboli o mancanza di spazio.",
+      "why": "Le posizioni passive perdono lentamente; scambia pezzi, libera case con una rottura di pedone ed evita mosse d'attesa che lasciano migliorare l'avversario.",
+      "match": [
+        "posizione passiva",
+        "gioco passivo",
+        "partita passiva",
+        "assetto passivo"
+      ]
+    },
+    "active-position": {
+      "term": "Posizione attiva",
+      "what": "Una posizione in cui i tuoi pezzi hanno spazio e possono creare minacce, anche a materiale pari.",
+      "why": "L'attività è una risorsa; in una posizione attiva, cerca mosse forzanti e linee aperte prima che l'avversario recuperi.",
+      "match": [
+        "posizione attiva",
+        "gioco attivo",
+        "partita attiva",
+        "assetto attivo"
+      ]
+    },
+    "plan": {
+      "term": "Piano",
+      "what": "Una sequenza concreta di miglioramenti o attacchi basata sulla struttura pedonale e sulle debolezze dell'avversario.",
+      "why": "Un piano trasforma i pezzi in una squadra; senza, vaghi e l'avversario sceglie il campo di battaglia.",
+      "match": [
+        "piano strategico",
+        "piano di gioco",
+        "piano a lungo termine",
+        "piani di gioco"
+      ]
+    },
+    "prophylaxis": {
+      "term": "Profilassi",
+      "what": "Prevenire il piano dell'avversario prima che inizi, spesso con una mossa tranquilla che gli toglie la migliore continuazione.",
+      "why": "La profilassi vince partite senza tatticismi; chiediti cosa vuole fare l'avversario, poi rendi quella mossa più difficile.",
+      "match": [
+        "profilassi",
+        "mossa profilattica",
+        "mosse profilattiche",
+        "gioco profilattico"
+      ]
+    },
+    "overprotection": {
+      "term": "Sovraprotezione",
+      "what": "Difendere una casa o un pezzo chiave con più forza del necessario, così resta solido dopo gli scambi.",
+      "why": "La sovraprotezione tiene sotto controllo un punto centrale e libera i tuoi pezzi; l'idea è far fallire l'attacco avversario prima che inizi.",
+      "match": [
+        "sovraprotezione",
+        "sovraproteggere",
+        "sovraprotetto",
+        "casa sovraprotetta"
+      ]
+    },
+    "restriction": {
+      "term": "Restrizione",
+      "what": "Limitare i pezzi avversari su case cattive e togliere loro le rotture di pedone.",
+      "why": "La restrizione costa meno dell'attacco; se l'avversario non ha buone mosse, la sua posizione crollerà senza un sacrificio diretto.",
+      "match": [
+        "restrizione",
+        "limitazione dei pezzi",
+        "restringere",
+        "pezzo ristretto"
+      ]
+    },
+    "blockade": {
+      "term": "Blocco",
+      "what": "Fermare un pedone, soprattutto uno passato, mettendo un pezzo direttamente davanti a esso.",
+      "why": "Un pedone passato bloccato è innocuo; il cavallo è il miglior bloccatore perché attacca anche le case vicine.",
+      "match": [
+        "blocco",
+        "bloccare il pedone",
+        "pezzo bloccante",
+        "pedone bloccato"
+      ]
+    },
+    "king-safety": {
+      "term": "Sicurezza del re",
+      "what": "Quanto bene il re è protetto da pedoni e pezzi, e quante linee sono aperte verso di lui.",
+      "why": "La sicurezza del re decide le partite; mantieni uno scudo di pedoni, evita mosse di pedone inutili vicino al re e apri linee solo quando il tuo re è più al sicuro.",
+      "match": [
+        "sicurezza del re",
+        "re al sicuro",
+        "re esposto",
+        "re vulnerabile"
+      ]
+    },
+    "pawn-shield": {
+      "term": "Scudo di pedoni",
+      "what": "I pedoni davanti al re arroccato, di solito su f2/g2/h2 o f7/g7/h7.",
+      "why": "Uno scudo di pedoni assorbe gli attacchi; non avanzare quei pedoni senza un motivo concreto e attacca lo scudo avversario con i pedoni.",
+      "match": [
+        "scudo di pedoni",
+        "scudo pedonale",
+        "copertura di pedoni",
+        "pedoni di copertura"
+      ]
+    },
+    "luft": {
+      "term": "Luft",
+      "what": "Una piccola mossa di pedone che dà al re una casa di fuga, come h3 o g3.",
+      "why": "Il luft previene i matti dell'ultima traversa; fallo in un momento tranquillo, non quando l'avversario sta attaccando.",
+      "match": [
+        "luft",
+        "mossa di luft",
+        "casa di fuga",
+        "spazio per il re"
+      ]
+    },
+    "opposite-side-castling": {
+      "term": "Arrocco eterolaterale",
+      "what": "Arroccare su ali opposte, così ogni lato attacca il re avversario con pedoni e pezzi.",
+      "why": "L'arrocco eterolaterale trasforma la partita in una corsa; conta i tempi, tieni il re più al sicuro e attacca con il pedone davanti al re nemico.",
+      "match": [
+        "arrocco eterolaterale",
+        "arrocchi eterolaterali",
+        "corsa all'arrocco eterolaterale",
+        "arroccati su ali opposte"
+      ]
+    },
+    "kingside-attack": {
+      "term": "Attacco sull'ala di re",
+      "what": "Un attacco contro il re avversario, di solito dopo l'arrocco corto, condotto con pezzi e pedoni.",
+      "why": "Un attacco sull'ala di re richiede linee aperte e superiorità numerica; se il centro non è stabile, il contrattacco avversario può essere più rapido.",
+      "match": [
+        "attacco sull'ala di re",
+        "attacco all'ala di re",
+        "attaccare l'ala di re",
+        "attacco al re"
+      ]
+    },
+    "queenside-expansion": {
+      "term": "Espansione sull'ala di donna",
+      "what": "Guadagnare spazio e creare minacce sull'ala di donna, spesso con avanzate di pedoni e torri sulla colonna c o b.",
+      "why": "L'espansione sull'ala di donna è un piano a lungo termine; usala quando la tua maggioranza di pedoni e i tuoi pezzi puntano in quella direzione.",
+      "match": [
+        "espansione sull'ala di donna",
+        "gioco sull'ala di donna",
+        "spazio sull'ala di donna",
+        "avanzata sull'ala di donna"
+      ]
+    },
+    "open-lines": {
+      "term": "Linee aperte",
+      "what": "Colonne, traverse e diagonali libere da pedoni, attraverso le quali i pezzi possono attaccare.",
+      "why": "Le linee aperte sono autostrade per i tuoi pezzi; creale quando i pezzi sono pronti ed evita di aprire linee verso il tuo re.",
+      "match": [
+        "linee aperte",
+        "aprire linee",
+        "colonne e diagonali aperte",
+        "linee di attacco"
+      ]
+    },
+    "tension": {
+      "term": "Tensione",
+      "what": "Una situazione in cui pedoni o pezzi avversari si attaccano a vicenda e nessuna delle due parti ha risolto il contatto.",
+      "why": "La tensione è una fonte di opzioni; mantienila quando sei meglio preparato e risolvila quando la struttura risultante ti favorisce.",
+      "match": [
+        "tensione",
+        "mantenere la tensione",
+        "sciogliere la tensione",
+        "risolvere la tensione"
+      ]
+    },
+    "simplification": {
+      "term": "Semplificazione",
+      "what": "Scambiare pezzi per raggiungere una posizione più semplice, di solito quando sei in vantaggio materiale o vuoi ridurre l'attività avversaria.",
+      "why": "La semplificazione è uno strumento, non un fine; semplifica quando conserva il tuo vantaggio ed evitala quando ti serve attività.",
+      "match": [
+        "semplificazione",
+        "semplificare",
+        "semplificare la posizione",
+        "posizione semplificata"
+      ]
+    },
+    "liquidation": {
+      "term": "Liquidazione",
+      "what": "Una serie forzata di scambi che trasforma la posizione in una struttura nota o favorevole.",
+      "why": "La liquidazione può eliminare il controgioco in una sola sequenza; calcola la struttura di pedoni risultante prima di iniziarla.",
+      "match": [
+        "liquidazione",
+        "liquidare",
+        "liquidare la posizione",
+        "liquidazione forzata"
+      ]
+    },
+    "trading-when-ahead": {
+      "term": "Scambiare quando si è in vantaggio",
+      "what": "Scambiare pezzi quando hai materiale in più, perché con meno pezzi il vantaggio è più facile da convertire.",
+      "why": "Quando sei in vantaggio, scambia i pezzi ma non i pedoni; conserva materiale sufficiente per vincere ed evita di dare controgioco all'avversario.",
+      "match": [
+        "scambiare quando si è in vantaggio",
+        "scambiare in vantaggio",
+        "semplificare in vantaggio",
+        "cambiare pezzi in vantaggio"
+      ]
+    },
+    "transition-to-endgame": {
+      "term": "Transizione verso il finale",
+      "what": "Il momento in cui il mediogioco diventa finale, di solito dopo lo scambio delle donne o di diversi pezzi.",
+      "why": "Nella transizione si vincono o si perdono i vantaggi; controlla attività del re, struttura di pedoni e pedoni passati prima di scambiare.",
+      "match": [
+        "transizione verso il finale",
+        "passaggio al finale",
+        "entrare nel finale",
+        "transizione al finale"
+      ]
+    },
+    "dynamic-static": {
+      "term": "Dinamico contro statico",
+      "what": "L'equilibrio tra elementi permanenti (statici: struttura di pedoni, case deboli) e temporanei (dinamici: attività, iniziativa, attacco al re).",
+      "why": "I vantaggi statici vincono i finali; quelli dinamici vincono i mediogiochi. Sappi quale hai e agisci prima che l'equilibrio cambi.",
+      "match": [
+        "dinamico contro statico",
+        "fattori dinamici",
+        "fattori statici",
+        "vantaggio dinamico"
+      ]
+    },
+    "time-material-space": {
+      "term": "Tempo, materiale e spazio",
+      "what": "Le tre risorse del gioco degli scacchi: mosse (tempo), pezzi e pedoni (materiale) e spazio per manovrare (spazio).",
+      "why": "Ogni mossa costa tempo; decidi se ti servono velocità, materiale o spazio e non cercare di ottenere tutti e tre insieme.",
+      "match": [
+        "tempo materiale e spazio",
+        "tempo contro materiale",
+        "materiale contro tempo",
+        "spazio e tempo"
+      ]
+    },
+    "counterplay": {
+      "term": "Controgioco",
+      "what": "Le possibilità attive dell'avversario, di solito sull'altra ala o al centro, mentre tu attacchi.",
+      "why": "Non ignorare mai il controgioco; calcolane la velocità e mantieni difese sufficienti prima di lanciare il tuo attacco.",
+      "match": [
+        "controgioco",
+        "possibilità di controgioco",
+        "controgioco attivo",
+        "ottenere controgioco"
+      ]
+    },
+    "compensation": {
+      "term": "Compensazione",
+      "what": "L'attività, lo spazio o i vantaggi strutturali che ottieni in cambio del materiale sacrificato.",
+      "why": "La compensazione deve essere concreta; se non sai indicare il seguito, il sacrificio è solo una perdita di materiale.",
+      "match": [
+        "compensazione",
+        "piena compensazione",
+        "compensazione sufficiente",
+        "compensazione materiale"
+      ]
+    },
+    "imbalance": {
+      "term": "Squilibrio",
+      "what": "Una differenza tra i due schieramenti — materiale, struttura di pedoni, alfiere contro cavallo, spazio — che dà a ciascuna parte piani diversi.",
+      "why": "Gli squilibri rendono le partite interessanti; gioca verso il tuo vantaggio ed evita gli scambi che lo trasformano in quello dell'avversario.",
+      "match": [
+        "squilibrio",
+        "squilibrio materiale",
+        "squilibrio posizionale",
+        "posizione squilibrata"
+      ]
+    },
+    "positional-sacrifice": {
+      "term": "Sacrificio posizionale",
+      "what": "Cedere materiale per un vantaggio posizionale duraturo, come una casa forte, una struttura migliore o un re più sicuro.",
+      "why": "Un sacrificio posizionale è un investimento a lungo termine; assicurati che la compensazione sia permanente, non una tattica di una sola mossa.",
+      "match": [
+        "sacrificio posizionale",
+        "sacrificio strategico",
+        "sacrificio di qualità posizionale",
+        "sacrificio a lungo termine"
+      ]
+    },
+    "exchange-sacrifice": {
+      "term": "Sacrificio di qualità",
+      "what": "Cedere una torre per un alfiere o un cavallo per ottenere una casa forte, un pedone o possibilità d'attacco.",
+      "why": "Il sacrificio di qualità conviene quando il pezzo minore è passivo o la torre non ha colonne aperte; calcola la struttura risultante, non solo il materiale.",
+      "match": [
+        "sacrificio di qualità",
+        "sacrificare la qualità",
+        "sacrificio di scambio",
+        "sacrificio di torre"
+      ]
+    },
+    "exchange-value": {
+      "term": "Qualità (materiale)",
+      "what": "Il rapporto materiale tra una torre e un pezzo minore: una torre vale circa un pedone e mezzo in più.",
+      "why": "Vincere la qualità non è sempre positivo; una torre senza colonne aperte può valere meno di un alfiere o un cavallo attivo.",
+      "match": [
+        "valore della qualità",
+        "torre contro alfiere",
+        "torre contro cavallo",
+        "pezzo minore per una torre"
+      ]
+    },
+    "two-weaknesses": {
+      "term": "Principio delle due debolezze",
+      "what": "Il principio secondo cui una sola debolezza è difficile da sfruttare, ma due debolezze su lati opposti mettono in crisi la difesa.",
+      "why": "Crea una seconda debolezza prima che l'avversario si consolidi; poi alterna l'attacco tra i due bersagli.",
+      "match": [
+        "due debolezze",
+        "principio delle due debolezze",
+        "seconda debolezza",
+        "creare una seconda debolezza"
+      ]
+    },
+    "zugzwang-middlegame": {
+      "term": "Zugzwang",
+      "what": "Una posizione in cui ogni mossa legale peggiora la tua situazione, per cui avere il tratto è uno svantaggio.",
+      "why": "Lo zugzwang compare di solito dopo la semplificazione; conserva un tempo di riserva ed evita posizioni in cui tutti i tuoi pezzi sono bloccati.",
+      "match": [
+        "zugzwang",
+        "in zugzwang",
+        "mettere in zugzwang",
+        "trovarsi in zugzwang"
+      ]
+    },
+    "strategic-retreat": {
+      "term": "Ritirata strategica",
+      "what": "Riportare un pezzo su una casa migliore o a difendere una debolezza, anche se sembra passivo.",
+      "why": "Una ritirata può salvare un pezzo o preparare un piano migliore; non confondere l'attività con il correre in avanti.",
+      "match": [
+        "ritirata strategica",
+        "ritirata con uno scopo",
+        "ritirata temporanea",
+        "ritirata volontaria"
+      ]
+    },
+    "undermine": {
+      "term": "Minare",
+      "what": "Attaccare la base o il sostegno della catena di pedoni avversaria, così che l'intera struttura perda le fondamenta.",
+      "why": "Minare è spesso meglio che attaccare la testa; elimina il difensore e i pedoni avanzati cadranno.",
+      "match": [
+        "minare",
+        "minare il centro",
+        "minare la catena di pedoni",
+        "attaccare la base della catena"
+      ]
+    },
+    "central-break": {
+      "term": "Rottura centrale",
+      "what": "Una rottura di pedoni al centro che apre colonne e diagonali e modifica la struttura dei pedoni.",
+      "why": "La rottura centrale è il modo più incisivo per cambiare il corso della partita; preparala con i pezzi e scegli il momento in cui i tuoi pezzi sono piazzati meglio.",
+      "match": [
+        "rottura centrale",
+        "rotture centrali",
+        "rottura al centro",
+        "rottura di pedoni al centro"
+      ]
+    },
+    "strategic-exchange": {
+      "term": "Scambio strategico",
+      "what": "Lo scambio di un pezzo per migliorare la propria struttura o eliminare il pezzo migliore dell'avversario, anziché per guadagnare materiale.",
+      "why": "Uno scambio strategico deve lasciarti con la struttura migliore o il pezzo migliore; valuta la posizione dopo lo scambio, non il conteggio del materiale.",
+      "match": [
+        "scambio strategico",
+        "scambi strategici",
+        "scambio mirato",
+        "scambio favorevole"
+      ]
+    }
+  }
+}

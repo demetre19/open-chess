@@ -1,0 +1,994 @@
+{
+  "glossary": {
+    "pin": {
+      "term": "Wiązanie",
+      "what": "Figura jest związana, gdy jej ruch odsłoniłby cenniejszą figurę za nią na tej samej linii, więc nie może odejść — albo nie powinna.",
+      "why": "Związana figura to tylko pół obrońcy: zaatakuj ją ponownie, a pada, bo nie może się odsunąć. Zanim ruszysz związaną figurę, sprawdź, co osłaniała.",
+      "match": [
+        "wiązanie",
+        "wiązania",
+        "związana",
+        "związany",
+        "wiązać"
+      ]
+    },
+    "absolute-pin": {
+      "term": "Wiązanie absolutne",
+      "what": "Wiązanie względem króla: związana figura w ogóle nie może się ruszyć, bo zostawiłaby własnego króla w szachu.",
+      "why": "Absolutnie związana figura nie może uciec, więc jest darmowym celem: atakuj ją pionem lub drugą figurą. Może jeszcze bronić, ale nie uratuje się sama.",
+      "match": [
+        "wiązanie absolutne",
+        "wiązania absolutne",
+        "związana absolutnie"
+      ]
+    },
+    "relative-pin": {
+      "term": "Wiązanie względne",
+      "what": "Wiązanie względem cennej figury innej niż król, jak hetman czy wieża: związana figura może się ruszyć, ale tylko kosztem figury za nią.",
+      "why": "Wiązanie względne zamraża figurę tylko dopóki ta za nią jest cenniejsza. Atakuj związaną figurę, ale licz się z tym, że odda się w zamian za zysk materiału.",
+      "match": [
+        "wiązanie względne",
+        "wiązania względne",
+        "związana względnie"
+      ]
+    },
+    "skewer": {
+      "term": "Przebitka",
+      "what": "Figura liniowa atakuje cenną figurę, która musi się ruszyć; gdy się odsunie, figura za nią na tej samej linii zostaje zbijana.",
+      "why": "Szukaj króla i hetmana (albo wieży i gońca) na jednej linii: szach to najszybsza przebitka, bo król musi się ruszyć i zostawia za sobą większą zdobycz.",
+      "match": [
+        "przebitka",
+        "przebitki",
+        "przebicie"
+      ]
+    },
+    "fork": {
+      "term": "Widły",
+      "what": "Jedna figura atakuje dwa lub więcej wrogich celów naraz, więc przeciwnik może uratować tylko jeden.",
+      "why": "Każde widły zaczynają się od liczenia celów: przed ruchem sprawdź, czy jedno pole bije dwie wrogie figury. Skoczki robią to najlepiej, bo ich ataki trudno zauważyć.",
+      "match": [
+        "widły",
+        "widelce",
+        "widłami"
+      ]
+    },
+    "knight-fork": {
+      "term": "Widły skoczka",
+      "what": "Skoczek atakuje dwie wrogie figury naraz; ponieważ ruch skoczka jest nieregularny, oba ataki łatwo przeoczyć.",
+      "why": "Szukaj widłów skoczka, gdy dwie wrogie figury stoją w odległości jednego skoku, zwłaszcza król i hetman. Szach zmusza króla do ruchu, a druga figura pada.",
+      "match": [
+        "widły skoczka",
+        "widelce skoczka"
+      ]
+    },
+    "pawn-fork": {
+      "term": "Widły pionka",
+      "what": "Pion atakuje dwie wrogie figury na dwóch polach po przekątnej przed sobą.",
+      "why": "Piony to najtańsze widły: jedno posunięcie może wygrać wieżę i skoczka. Szukaj widłów pionka, zanim popchniesz pion, który zdaje się nic nie atakować.",
+      "match": [
+        "widły pionka",
+        "widły piona",
+        "widelce pionka"
+      ]
+    },
+    "royal-fork": {
+      "term": "Widły królewskie",
+      "what": "Skoczek robi widły na króla i hetmana: szach zmusza króla do ruchu, a potem hetman zostaje zbity.",
+      "why": "To najczęstsze wygrywające widły. Śledź pola, z których skoczek bije jednocześnie króla i hetmana; szach sprawia, że widły są bez odpowiedzi.",
+      "match": [
+        "widły królewskie",
+        "widelce królewskie"
+      ]
+    },
+    "family-fork": {
+      "term": "Widły rodzinne",
+      "what": "Skoczek robi widły na króla, hetmana i wieżę (lub więcej) jednocześnie — cała rodzina królewska w jednym skoku.",
+      "why": "Widły rodzinne wygrywają co najmniej wieżę. Gdy król, hetman i wieża stoją razem, szukaj skoku, który bije wszystkie trzy; szach kupuje czas.",
+      "match": [
+        "widły rodzinne",
+        "widelce rodzinne"
+      ]
+    },
+    "double-attack": {
+      "term": "Podwójny atak",
+      "what": "Jeden ruch tworzy dwa zagrożenia naraz, więc przeciwnik nie może odpowiedzieć na oba.",
+      "why": "Podwójne ataki są szersze niż widły: hetman może w jednym ruchu grozić matem i wolną wieżą. Zanim zagrasz, zapytaj, jakie drugie zagrożenie tworzy twój ruch.",
+      "match": [
+        "podwójny atak",
+        "podwójne ataki",
+        "atak podwójny"
+      ]
+    },
+    "discovered-attack": {
+      "term": "Atak odkryty",
+      "what": "Figura schodzi z linii i odsłania atak przyjacielskiej figury liniowej, która kryła się za nią.",
+      "why": "Ruszająca się figura może swobodnie szkodzić, podczas gdy ukryta figura atakuje. Szukaj gońca lub wieży celującej przez własną figurę — a potem rusz tę figurę z tempem.",
+      "match": [
+        "atak odkryty",
+        "ataki odkryte",
+        "odkrycie"
+      ]
+    },
+    "discovered-check": {
+      "term": "Szach odkryty",
+      "what": "Figura rusza się i odsłania szach od przyjacielskiej figury liniowej; ruszająca się figura może zrobić cokolwiek, bo najpierw trzeba odpowiedzieć na szacha.",
+      "why": "Szach odkryty to darmowy ruch: użyj go, by zbić figurę lub stworzyć drugie zagrożenie, gdy przeciwnik radzi sobie z szachem. Nie marnuj go na przypadkowe pole.",
+      "match": [
+        "szach odkryty",
+        "szachy odkryte"
+      ]
+    },
+    "double-check": {
+      "term": "Szach podwójny",
+      "what": "Dwie figury szachują jednocześnie, zwykle ta, która się właśnie ruszyła, i figura liniowa, którą odsłoniła.",
+      "why": "Przy podwójnym szachu król musi się ruszyć: zablokowanie lub zbicie jednego szachującego nie zatrzymuje drugiego. To najsilniejsze narzędzie szachowe w kombinacji.",
+      "match": [
+        "szach podwójny",
+        "szachy podwójne",
+        "podwójny szach"
+      ]
+    },
+    "deflection": {
+      "term": "Odciągnięcie",
+      "what": "Ofiara lub groźba zwabia broniącą figurę z dala od pola lub figury, którą pilnowała.",
+      "why": "Gdy jedynym filarem pozycji jest jeden obrońca, zaatakuj go albo zaproponuj coś większego. Gdy odejdzie, pierwotny cel pada.",
+      "match": [
+        "odciągnięcie",
+        "odciągnięcia",
+        "odciągnąć",
+        "odciąga"
+      ]
+    },
+    "decoy": {
+      "term": "Przynęta",
+      "what": "Przynęta zwabia wrogą figurę na złe pole, gdzie może zostać rozbita widłami, złapana lub zamatowana.",
+      "why": "Zaproponuj figurze pole, którego chce; jeśli przyjmie, to pole staje się celem. Szukaj przynęt, gdy wrogi król lub hetman ma kuszące bicie.",
+      "match": [
+        "przynęta",
+        "przynęty",
+        "wabik"
+      ]
+    },
+    "attraction": {
+      "term": "Przyciągnięcie",
+      "what": "Przyciągnięcie zmusza wrogą figurę — często króla — do wejścia na konkretne pole przez ofiarę, tak by zadziałała kolejna taktyka.",
+      "why": "Gdy mat wymaga króla na pewnym polu, oddaj figurę, by go tam wciągnąć. Ofiara się opłaca, jeśli mat następuje; policz kontynuację, zanim ją zaproponujesz.",
+      "match": [
+        "przyciągnięcie",
+        "przyciągnięcia",
+        "przyciągnąć"
+      ]
+    },
+    "overloading": {
+      "term": "Przeciążenie",
+      "what": "Obrońca ma za dużo zadań: pilnuje dwóch figur lub dwóch pól matowych, a jeszcze jeden atak zmusza go do wyboru.",
+      "why": "Policz, co pilnuje każdy obrońca. Jeśli jedna figura pilnuje dwóch rzeczy, zaatakuj jedną z tempem; obrońca nie uratuje obu i drugi cel pada.",
+      "match": [
+        "przeciążenie",
+        "przeciążenia",
+        "przeciążony",
+        "przeciążona"
+      ]
+    },
+    "interference": {
+      "term": "Interferencja",
+      "what": "Figura zostaje ustawiona na linii między obrońcą a figurą, którą pilnuje, przecinając obronę.",
+      "why": "Jeśli wieża lub goniec bronią wzdłuż linii, szukaj na niej pola, na którym możesz się wstawić. Nawet poświęcona figura może zablokować obrońcę wystarczająco długo, by wygrać.",
+      "match": [
+        "interferencja",
+        "interferencje",
+        "przesłonięcie",
+        "wstawienie"
+      ]
+    },
+    "x-ray": {
+      "term": "Atak rentgenowski",
+      "what": "Atak rentgenowski działa przez wrogą figurę: gdy ta figura się ruszy lub zostanie zbita, figura liniowa za nią atakuje to, co było ukryte.",
+      "why": "Patrz przez wrogie figury, nie tylko na nie. Wieża lub goniec celujące przez obrońcę mogą po wymianie wygrać figurę za nim, a także bronić przez własne figury.",
+      "match": [
+        "rentgen",
+        "atak rentgenowski",
+        "promień x"
+      ]
+    },
+    "zwischenzug": {
+      "term": "Zwischenzug",
+      "what": "Ruch pośredni wykonany przed spodziewanym odbiciem lub odpowiedzią, zwykle szach albo groźba.",
+      "why": "Zanim odbijesz, zapytaj, czy masz szacha lub większą groźbę. Wtrącenie jej najpierw może wygrać tempo, figurę albo całą partię; pominięcie jej może wyrzucić zwycięstwo.",
+      "match": [
+        "zwischenzug",
+        "ruch pośredni",
+        "ruchy pośrednie",
+        "wtrącenie"
+      ]
+    },
+    "desperado": {
+      "term": "Figura desperacka",
+      "what": "Figura, która i tak zostanie stracona, najpierw wykonuje jedno lub więcej bić, zyskując maksimum przed zniknięciem.",
+      "why": "Gdy figura jest uwięziona, nie czekaj: zabierz coś razem z nią, najlepiej z szachem. Skazana figura, która coś zbija, nie jest naprawdę stracona.",
+      "match": [
+        "desperado",
+        "figura desperacka",
+        "desperacka figura"
+      ]
+    },
+    "clearance": {
+      "term": "Odsłonięcie linii",
+      "what": "Ruch zwalnia pole lub linię, tak by inna figura mogła jej użyć.",
+      "why": "Zanim ruszysz figurę, zapytaj, jakie pole blokuje. Ofiara odsłonowa może otworzyć kolumnę lub przekątną, która pozwala twojemu hetmanowi lub wieży dać mata.",
+      "match": [
+        "odsłonięcie",
+        "ofiarowanie odsłony",
+        "oczyszczenie linii"
+      ]
+    },
+    "line-opening": {
+      "term": "Otwarcie linii",
+      "what": "Ofiara lub ruch pionem otwiera kolumnę, rząd lub przekątną, której twoje ciężkie figury potrzebują do ataku.",
+      "why": "Ataki potrzebują otwartych linii. Jeśli twoja wieża lub goniec wpatruje się w zablokowaną linię, szukaj przełomu pionowego lub ofiary, która usunie blokadę — to często cały plan.",
+      "match": [
+        "otwarcie linii",
+        "otwieranie linii",
+        "otwarcie kolumny"
+      ]
+    },
+    "removing-the-defender": {
+      "term": "Usunięcie obrońcy",
+      "what": "Zbij lub przepędź figurę pilnującą celu, a potem zabierz cel.",
+      "why": "Każda broniona figura ma obrońcę. Najpierw policz obrońców; jeśli możesz usunąć ostatniego ofiarą, cel pada, a ofiara się zwraca.",
+      "match": [
+        "usunięcie obrońcy",
+        "usunąć obrońcę",
+        "zbicie obrońcy",
+        "przepędzenie obrońcy"
+      ]
+    },
+    "trapped-piece": {
+      "term": "Uwięziona figura",
+      "what": "Figura bez bezpiecznego pola: każda ucieczka jest kontrolowana lub zajęta.",
+      "why": "Zanim zaatakujesz figurę, sprawdź jej pola ucieczki. Uwięziony hetman lub wieża jest wart więcej niż pion, więc nie spiesz się z biciem — pokryj wyjścia.",
+      "match": [
+        "uwięziona figura",
+        "uwięzione figury",
+        "uwięziony hetman",
+        "uwięziona wieża"
+      ]
+    },
+    "hanging-piece": {
+      "term": "Wisząca figura",
+      "what": "Nieobroniona figura, którą można zbić za darmo.",
+      "why": "Po każdym ruchu szukaj wiszących figur — najpierw własnych. Większość przegranych początkujących to jeden ruch: figura zostawiona bez obrony albo rozproszony obrońca.",
+      "match": [
+        "wisząca figura",
+        "wiszące figury",
+        "wiszący hetman",
+        "wisząca wieża"
+      ]
+    },
+    "loose-pieces": {
+      "term": "Luźne figury",
+      "what": "Luźne figury to figury nieobronione; skrót LPDO oznacza 'loose pieces drop off' — luźne figury odpadają.",
+      "why": "Luźne figury to surowiec taktyki: widły, wiązania i podwójne ataki żywią się nimi. Trzymaj własne figury obronione i poluj na luźne figury przeciwnika.",
+      "match": [
+        "luźne figury",
+        "luźna figura",
+        "lpdo"
+      ]
+    },
+    "windmill": {
+      "term": "Młyn",
+      "what": "Powtarzający się mechanizm szachów bezpośrednich i odkrytych: wieża szachuje, bije na następnym polu, znowu odsłania ten sam szach i powtarza.",
+      "why": "Gdy wieża i goniec mogą szachować na zmianę, nie poprzestawaj na jednym biciu: kręć młynem i zbieraj wszystko. Przeciwnik może tylko ruszać królem, gdy ty rozbierasz szachownicę.",
+      "match": [
+        "młyn",
+        "młyny",
+        "huśtawka"
+      ]
+    },
+    "perpetual-check": {
+      "term": "Szach wieczny",
+      "what": "Powtarzana seria szachów, przed którą przeciwnik nie może uciec, wymuszająca remis przez powtórzenie.",
+      "why": "Gdy przegrywasz, szukaj wiecznego szacha: dwa powtarzające się szachy są warte pół punktu. Gdy wygrywasz, trzymaj króla z dala od linii, na których szachy mogą się powtarzać.",
+      "match": [
+        "szach wieczny",
+        "wieczny szach",
+        "szachy wieczne"
+      ]
+    },
+    "greek-gift": {
+      "term": "Dar grecki",
+      "what": "Klasyczna ofiara gońca na h7 (Bxh7+), po której następuje Ng5+ i Qh5, polujące na zroszowanego króla.",
+      "why": "Nie graj Bxh7+ automatycznie: sprawdź, czy skoczek może wejść na g5, hetman dojść na h5, a figury obronne są daleko. Gdy działa, to atak wymuszony.",
+      "match": [
+        "dar grecki",
+        "ofiara grecka",
+        "grecki dar"
+      ]
+    },
+    "double-bishop-sacrifice": {
+      "term": "Podwójna ofiara gońców",
+      "what": "Ofiara matowa, w której oddaje się oba gońce: Bxh7+, a później Bxg7, wyciągając króla na otwarte pole.",
+      "why": "To cięższa wersja daru greckiego. Graj ją tylko, gdy każdy szach jest wymuszony, a twój hetman może dołączyć; inaczej jesteś po prostu dwa gońce w plecy.",
+      "match": [
+        "podwójna ofiara gońców",
+        "ofiara obu gońców",
+        "podwójna ofiara gońca"
+      ]
+    },
+    "sacrifice": {
+      "term": "Ofiara",
+      "what": "Celowy oddanie materiału, by zyskać coś cenniejszego: mata, wygrywający atak, promocję lub decydujący zysk strukturalny.",
+      "why": "Ofiara to rachunek, nie gest. Zanim oddasz figurę, zobacz wymuszoną kontynuację; jeśli nie umiesz nazwać dalszego ciągu, to prawdopodobnie zwykły błąd.",
+      "match": [
+        "ofiara",
+        "ofiary",
+        "poświęcenie",
+        "poświęcić"
+      ]
+    },
+    "combination": {
+      "term": "Kombinacja",
+      "what": "Wymuszająca sekwencja ruchów, zwykle z ofiarą, której punktem jest zysk, którego przeciwnik nie może uniknąć.",
+      "why": "Kombinacje się liczy, nie zgaduje: zacznij od szachów i bić, zobacz wymuszone odpowiedzi i dopiero wtedy zdecyduj. Jeśli sekwencja nie jest wymuszająca, nie jest kombinacją.",
+      "match": [
+        "kombinacja",
+        "kombinacje",
+        "sekwencja taktyczna"
+      ]
+    },
+    "candidate-moves": {
+      "term": "Ruchy kandydujące",
+      "what": "Krótka lista sensownych ruchów, które porównujesz przed wyborem; rachunek zaczyna się od znalezienia kandydatów, a nie od zakochania się w pierwszym pomyśle.",
+      "why": "Zmusić się do wymienienia dwóch lub trzech kandydatów, w tym cichego ruchu i szacha. Ruch widziany jako pierwszy często nie jest najlepszy; lista powstrzymuje błędy jednej idei.",
+      "match": [
+        "ruch kandydujący",
+        "ruchy kandydujące",
+        "kandydaci"
+      ]
+    },
+    "forcing-move": {
+      "term": "Ruch wymuszający",
+      "what": "Ruch ograniczający odpowiedzi przeciwnika: szach, bicie lub bezpośrednia groźba, na którą trzeba odpowiedzieć.",
+      "why": "Najpierw licz ruchy wymuszające, bo zawężają drzewo. Jeśli wariant nie ma ruchów wymuszających, zgadujesz; szukaj szacha lub bicia, które czyni odpowiedź jedyną.",
+      "match": [
+        "ruch wymuszający",
+        "ruchy wymuszające",
+        "wariant wymuszony",
+        "linia wymuszająca"
+      ]
+    },
+    "checks-captures-threats": {
+      "term": "Szachy, bicia, groźby",
+      "what": "Kolejność rachunku: zobacz każdego szacha, potem każde bicie, potem każdą bezpośrednią groźbę, zanim rozważysz ciche ruchy.",
+      "why": "Ta kolejność szybko znajduje taktykę, bo odpowiedzi przeciwnika są najwęższe. Stosuj ją w każdej pozycji, zwłaszcza gdy wydaje się, że nie ma co robić.",
+      "match": [
+        "szachy bicia groźby",
+        "szachy, bicia i groźby",
+        "cct"
+      ]
+    },
+    "blunder-check": {
+      "term": "Kontrola błędów",
+      "what": "Ostatnie spojrzenie przed ruchem: po wybraniu ruchu sprawdź go pod kątem wrogich szachów, bić i groźb.",
+      "why": "Większość błędów to nie zawiechany rachunek, lecz pominięte sprawdzenie. Zanim puścisz figurę, zapytaj, jaka jest najlepsza odpowiedź przeciwnika; pięć sekund tu ratuje całe partie.",
+      "match": [
+        "kontrola błędów",
+        "sprawdzenie błędu",
+        "ostatnie sprawdzenie"
+      ]
+    },
+    "quiet-move": {
+      "term": "Cichy ruch",
+      "what": "Silny ruch bez szacha i bez bicia, często najtrudniejszy ruch kombinacji.",
+      "why": "Gdy wszystkie ruchy wymuszające zawodzą, szukaj cichego ruchu tworzącego nieuchronną groźbę. Początkujący je odrzucają, bo nic się nie dzieje od razu — i właśnie dlatego działają.",
+      "match": [
+        "cichy ruch",
+        "ciche ruchy",
+        "spokojny ruch"
+      ]
+    },
+    "counter-attack": {
+      "term": "Kontratak",
+      "what": "Odpowiedź na atak własnym, większym atakiem zamiast biernej obrony.",
+      "why": "Pod presją licz groźby: czasem najszybszą obroną jest szach lub groźba mata w obozie przeciwnika. Bierna obrona przegrywa powoli; kontratak może wygrać od razu.",
+      "match": [
+        "kontratak",
+        "kontrataki",
+        "kontratakowanie"
+      ]
+    },
+    "tempo-gain": {
+      "term": "Zysk tempa",
+      "what": "Ruch zmuszający przeciwnika do poświęcenia ruchu na reakcję, więc w praktyce dostajesz dwa ruchy z rzędu.",
+      "why": "Szachy, groźby i ataki na figury zyskują tempo. Używaj ich do rozwoju lub poprawy figury, gdy przeciwnik odpowiada; darmowe tempo to często różnica między atakiem, który działa, a takim, który zdycha.",
+      "match": [
+        "zysk tempa",
+        "zyskanie tempa",
+        "z tempem",
+        "wygrane tempo"
+      ]
+    },
+    "back-rank-mate": {
+      "term": "Mat na pierwszym rzędzie",
+      "what": "Wieża lub hetman matuje króla na jego pierwszym rzędzie, gdzie własne piony blokują każdą ucieczkę.",
+      "why": "To najczęstszy mat w szachach klubowych. Zrób królowi luft zanim będzie potrzebny i uważaj na wieżę lub hetmana lądującego na pierwszym rzędzie, gdy piony przeciwnika nie ruszyły się.",
+      "match": [
+        "mat na pierwszym rzędzie",
+        "mat pierwszego rzędu",
+        "mat na ostatniej linii"
+      ]
+    },
+    "smothered-mate": {
+      "term": "Mat duszony",
+      "what": "Skoczek matuje króla otoczonego własnymi figurami, który nie ma pola ucieczki i nie może zbić skoczka.",
+      "why": "Skoczki to jedyne figury, które mogą zmatować całkowicie duszonego króla. Uważaj na skoki Nf7 lub Nh6, gdy wrogi król jest zamknięty przez własne figury.",
+      "match": [
+        "mat duszony",
+        "maty duszone",
+        "duszony mat"
+      ]
+    },
+    "anastasia-mate": {
+      "term": "Mat Anastazji",
+      "what": "Wieża matuje wzdłuż kolumny h, a skoczek pilnuje pól ucieczki króla na g7 i g5; król jest uwięziony przy krawędzi.",
+      "why": "Jeśli wrogi król jest na h6 lub h7, a twoja wieża może dojść do kolumny h, sprawdź, czy skoczek pilnuje g7. To często cały schemat matowy.",
+      "match": [
+        "mat anastazji",
+        "mat anastazia"
+      ]
+    },
+    "arabian-mate": {
+      "term": "Mat arabski",
+      "what": "Wieża matuje w rogu, a skoczek chroni wieżę i pilnuje pola ucieczki króla.",
+      "why": "Wieża i skoczek to zabójcza para w rogu. Gdy król jest na h8, szukaj Rh7 lub Rg8 wspartych skoczkiem na f6 lub g6.",
+      "match": [
+        "mat arabski",
+        "maty arabskie"
+      ]
+    },
+    "boden-mate": {
+      "term": "Mat Bodena",
+      "what": "Dwa gońce na krzyżujących się przekątnych matują króla blokowanego przez własne figury, zwykle wieżę i piona.",
+      "why": "Mat Bodena pojawia się, gdy wrogi król jest ciasny, a oba twoje gońce na niego celują. Szukaj Bxe6 lub Ba6, gdy pola ucieczki zajmują własne figury obrońcy.",
+      "match": [
+        "mat bodena",
+        "mat boden"
+      ]
+    },
+    "legals-mate": {
+      "term": "Mat Legala",
+      "what": "Pułapka z ofiarą hetmana: hetman zostaje oddany, po czym dwa skoczki i goniec matują odsłoniętego króla.",
+      "why": "Mat Legala karze chciwość. Jeśli przeciwnik zabiera twojego hetmana, a twój goniec i skoczki sięgają króla, policz wymuszonego mata, zanim pożegnasz się z hetmanem.",
+      "match": [
+        "mat legala",
+        "mat legal",
+        "pułapka legala",
+        "pułapka blackburne'a"
+      ]
+    },
+    "damianos-mate": {
+      "term": "Mat Damiana",
+      "what": "Hetman matuje na h7, a pion lub goniec go broni, a własna wieża obrońcy blokuje ostatnie pole ucieczki.",
+      "why": "Gdy kolumna h jest otwarta, a pion może wspierać h7, ofiara hetmana na h7 często jest matem. Sprawdź, czy własne figury obrońcy blokują pola ucieczki.",
+      "match": [
+        "mat damiana",
+        "mat damiano"
+      ]
+    },
+    "grecos-mate": {
+      "term": "Mat Greca",
+      "what": "Wieża matuje wzdłuż kolumny h, goniec pilnuje g8, a własny pion obrońcy zajmuje g7.",
+      "why": "Mat Greca to gońcowa wersja matu Anastazji. Jeśli król jest zapędzony na h8, a twój goniec kontroluje g8, wieża na kolumnie h kończy robotę.",
+      "match": [
+        "mat greca",
+        "mat greco"
+      ]
+    },
+    "lollis-mate": {
+      "term": "Mat Lollego",
+      "what": "Hetman matuje na g7, broniony przez piona, po infiltracji zniszczonego fianchetta.",
+      "why": "Gdy wrogi król chowa się za g7, a pion może tam wesprzeć twojego hetmana, mat Lollego jest często o ruch. Pion jest bohaterem: bez niego hetman ginie.",
+      "match": [
+        "mat lollego",
+        "mat lolli"
+      ]
+    },
+    "epaulette-mate": {
+      "term": "Mat z naramiennikami",
+      "what": "Król zostaje zmatowany między dwiema własnymi figurami (często wieżami), które blokują oba pola ucieczki, jak naramienniki na mundurze.",
+      "why": "Własne figury mogą być dozorcami. Zanim schowasz króla między wieże, pamiętaj, że szach wzdłuż kolumny może zamienić te wieże w ozdobę mata.",
+      "match": [
+        "mat z naramiennikami",
+        "mat epaulette",
+        "naramienniki"
+      ]
+    },
+    "gueridon-mate": {
+      "term": "Mat jaskółczy ogon",
+      "what": "Hetman matuje obok króla, a własne figury króla blokują pola ucieczki; zwany też matem guéridon.",
+      "why": "Jaskółczy ogon to mat z naramiennikami z hetmanem. Gdy wrogi król jest zamknięty przez własne figury, szach hetmanem obok niego może być matem nawet przy małej liczbie atakujących.",
+      "match": [
+        "mat jaskółczy ogon",
+        "jaskółczy ogon",
+        "mat gueridon"
+      ]
+    },
+    "opera-mate": {
+      "term": "Mat operowy",
+      "what": "Wieża matuje niezroszowanego króla na pierwszym rzędzie, goniec broni wieży, a własne figury króla blokują wyjścia.",
+      "why": "Mat operowy to schemat z słynnej paryskiej partii Morphy'ego. Pokazuje, dlaczego niezroszowany król i goniec na wielkiej przekątnej to niebezpieczne połączenie.",
+      "match": [
+        "mat operowy",
+        "mat opery"
+      ]
+    },
+    "morphys-mate": {
+      "term": "Mat Morphy'ego",
+      "what": "Wieża matuje wzdłuż kolumny g, a goniec odcina ucieczkę króla, przy czym własny pion obrońcy blokuje róg.",
+      "why": "Mat Morphy'ego to klasyczne zakończenie wieżą i gońcem. Gdy król jest na h7/h8, a twój goniec kontroluje g7/g8, szukaj szacha wieżą na kolumnie g.",
+      "match": [
+        "mat morphy'ego",
+        "mat morphy"
+      ]
+    },
+    "pillsburys-mate": {
+      "term": "Mat Pillsbury'ego",
+      "what": "Wieża matuje wzdłuż kolumny g, a goniec na h6 lub b2 odcina króla; schemat to bliski kuzyn mata Morphy'ego.",
+      "why": "Mat Pillsbury'ego często pojawia się po ofierze otwierającej kolumnę g. Sprawdź schematy Morphy'ego i Pillsbury'ego, gdy twoja wieża dojdzie na g7, a goniec patrzy w róg.",
+      "match": [
+        "mat pillsbury'ego",
+        "mat pillsbury"
+      ]
+    },
+    "retis-mate": {
+      "term": "Mat Rétiego",
+      "what": "Goniec matuje z d8 (lub podobnego pola), a własne piony obrońcy blokują pola ucieczki, a promieniowanie gońca pilnuje kolejnego pola ucieczki.",
+      "why": "Mat Rétiego przypomina, że goniec może zmatować zatłoczonego króla. Szukaj Bd8, gdy wrogi król jest na c7, a własne piony odbierają mu wyjścia.",
+      "match": [
+        "mat rétiego",
+        "mat reti"
+      ]
+    },
+    "hook-mate": {
+      "term": "Mat hakowy",
+      "what": "Wieża matuje obok króla, skoczek broni wieży, a pion broni skoczka i pilnuje pola ucieczki.",
+      "why": "Mat hakowy pokazuje, jak trzy figury współpracują przy niemal zerowym materiale. Gdy wieża, skoczek i pion tworzą hak przy wrogim królu, mat może pojawić się znikąd.",
+      "match": [
+        "mat hakowy",
+        "mat haka"
+      ]
+    },
+    "blackburnes-mate": {
+      "term": "Mat Blackburne'a",
+      "what": "Dwa gońce i skoczek matują zroszowanego króla: jeden goniec szachuje na h7, drugi pilnuje pól ucieczki, a skoczek broni szachującego gońca.",
+      "why": "Mat Blackburne'a jest rzadki, ale zapadający w pamięć. Gdy oba gońce i skoczek celują w zroszowanego króla, policz Bh7+, nawet jeśli wygląda jak ofiara.",
+      "match": [
+        "mat blackburne'a",
+        "mat blackburne"
+      ]
+    },
+    "dovetail-mate": {
+      "term": "Mat w ogon jaskółki",
+      "what": "Hetman matuje króla zamkniętego z trzech stron, sam będąc bronionym, a własne figury króla zamykają ostatnie wyjścia; zwany też matem Cozia.",
+      "why": "Ogon jaskółki to mat hetmanem prawie bez wsparcia. Gdy wrogi król jest przy bandzie, a jego własne figury blokują przekątne, szukaj szacha hetmanem obok niego.",
+      "match": [
+        "mat w ogon jaskółki",
+        "mat cozia",
+        "ogon jaskółki"
+      ]
+    },
+    "corridor-mate": {
+      "term": "Mat korytarzowy",
+      "what": "Król zostaje zmatowany wzdłuż rzędu, kolumny lub przekątnej, której nie może opuścić, bo korytarz jest zamknięty z obu końców.",
+      "why": "Mat na pierwszym rzędzie to mat korytarzowy, ale korytarze biegną we wszystkich kierunkach. Zanim się rozluźnisz, sprawdź, czy twój król nie jest uwięziony też na kolumnie lub przekątnej.",
+      "match": [
+        "mat korytarzowy",
+        "maty korytarzowe"
+      ]
+    },
+    "max-langes-mate": {
+      "term": "Mat Maxa Langego",
+      "what": "Hetman matuje na g8, a goniec go broni i pilnuje g6; własny pion obrońcy blokuje h6.",
+      "why": "Mat Maxa Langego to finisz hetmanem i gońcem. Gdy król jest na h7, a twój goniec kontroluje g6/g8, szukaj Qg8+ — goniec robi cichą robotę.",
+      "match": [
+        "mat maxa langego",
+        "mat max lange"
+      ]
+    },
+    "mayets-mate": {
+      "term": "Mat Mayeta",
+      "what": "Wieża matuje obok króla, broniona przez odległego gońca, a własne piony króla blokują pola ucieczki.",
+      "why": "Mat Mayeta to wersja matu operowego na kolumnie h. Gdy wieża ląduje obok króla, a goniec broni ją z daleka, własne piony obrońcy często domykają pułapkę.",
+      "match": [
+        "mat mayeta",
+        "mat mayet"
+      ]
+    },
+    "david-and-goliath-mate": {
+      "term": "Mat Dawida i Goliata",
+      "what": "Skromny pion daje szach-mata, a własne piony wrogiego króla i atakujące figury odbierają każdą ucieczkę.",
+      "why": "Nigdy nie zakładaj, że matują tylko wielkie figury. Gdy wrogi król jest na g5 lub h5, a twój pion może iść do przodu z szachem, policz ucieczki — najmniejsza figura może skończyć partię.",
+      "match": [
+        "mat dawida i goliata",
+        "dawid i goliat",
+        "mat pionem",
+        "mat piona"
+      ]
+    },
+    "kill-box-mate": {
+      "term": "Mat skrzyni",
+      "what": "Wieża matuje obok króla, a hetman ją wspiera, tworząc skrzynię trzy na trzy bez pól ucieczki.",
+      "why": "Skrzynia to schemat hetman-wieża. Gdy wrogi król jest przy bandzie, a twój hetman i wieża mogą go otoczyć, szukaj szacha wieżą bronionego przez hetmana.",
+      "match": [
+        "mat skrzyni",
+        "skrzynia śmierci"
+      ]
+    },
+    "scholars-mate": {
+      "term": "Mat szkolny",
+      "what": "Mat w cztery ruchy z Qh5 i Bc4 przeciw f7, najsłabszemu polu czarnego obozu.",
+      "why": "Mat szkolny to nie silne otwarcie, ale groźba jest realna. Broń f7, nie blokuj ucieczki własnego hetmana i ukarz przeciwnika rozwijając się z tempem.",
+      "match": [
+        "mat szkolny",
+        "mat pasterski",
+        "mat w cztery ruchy"
+      ]
+    },
+    "fools-mate": {
+      "term": "Mat głupca",
+      "what": "Najszybszy możliwy mat: białe osłabiają króla ruchami f3 i g4, a czarne matują przez Qh4.",
+      "why": "Mat głupca to ostrzeżenie w dwa ruchy: nie pchaj pionów przed własnym królem bez powodu. Jeśli widzisz f3/g4, natychmiast szukaj Qh4.",
+      "match": [
+        "mat głupca",
+        "mat w dwa ruchy"
+      ]
+    },
+    "mate-in-n": {
+      "term": "Mat w N",
+      "what": "Wymuszony mat w określonej liczbie ruchów, cokolwiek spróbuje obrońca.",
+      "why": "Problemy matowe w N ruchach trenują dokładny rachunek: każdy ruch musi być wymuszającym szachem lub groźbą, a każda odpowiedź obrońcy musi być pokryta. Licz ruchy, nie figury.",
+      "match": [
+        "mat w n",
+        "mat w 2",
+        "mat w 3",
+        "mat w dwa",
+        "mat w trzy"
+      ]
+    },
+    "self-stalemate": {
+      "term": "Samopat",
+      "what": "Gracz bez legalnego ruchu i bez szacha jest w pacie; samopat to celowe zmierzanie do takiej pozycji, by uratować przegraną partię.",
+      "why": "Gdy przegrywasz, pat to pół punktu. Szukaj sposobu, by oddać ostatnią ruchliwą figurę albo zablokować własnego króla, tak by nadmiarowy materiał przeciwnika stał się bezużyteczny.",
+      "match": [
+        "samopat",
+        "samopatowanie"
+      ]
+    },
+    "king-attraction": {
+      "term": "Przyciągnięcie króla",
+      "what": "Ofiara wyciągająca króla na pole, na którym stają się możliwe widły, atak odkryty lub schemat matowy.",
+      "why": "Król to cel, który nie może odmówić bicia. Gdy potrzebujesz go na h7, g7 lub innym polu, zaproponuj coś na tym polu i policz kontynuację.",
+      "match": [
+        "przyciągnięcie króla",
+        "przyciągnąć króla",
+        "wyciągnięcie króla"
+      ]
+    },
+    "battery": {
+      "term": "Bateria",
+      "what": "Dwie lub więcej twoich figur na tej samej linii, celujących w ten sam cel, tak że przednia figura wspiera tylną.",
+      "why": "Bateria podwaja siłę na linii. Przed atakiem ustaw hetmana za gońcem lub wieżą na tej samej kolumnie lub przekątnej; przednia figura staje się znacznie trudniejsza do obrony.",
+      "match": [
+        "bateria",
+        "baterie",
+        "bateria hetmańska"
+      ]
+    },
+    "alignment": {
+      "term": "Ustawienie w linii",
+      "what": "Dwie wrogie figury na tej samej linii, gotowe do uderzenia wiązaniem, przebitką lub rentgenem.",
+      "why": "Zanim szukać taktyki, popatrz na linie: król i hetman na jednej kolumnie, wieża i goniec na jednej przekątnej. Ustawienie w linii to surowiec taktyki liniowej.",
+      "match": [
+        "ustawienie w linii",
+        "figury w linii",
+        "jedna linia"
+      ]
+    },
+    "poisoned-pawn": {
+      "term": "Zatruty pion",
+      "what": "Pion, który wygląda na darmowy do zbicia, ale wprowadza chciwą stronę w przegrywającą taktykę lub przegraną pozycję.",
+      "why": "Darmowy pion to pytanie, nie prezent. Zanim go zabierzesz, sprawdź, co się otwiera: kolumna, przekątna, widły. Jeśli pion jest broniony taktycznie, a nie przez figury, zostaw go.",
+      "match": [
+        "zatrute piony",
+        "zatruty pion b2",
+        "zatruty pion g2"
+      ]
+    },
+    "trap": {
+      "term": "Pułapka",
+      "what": "Pozycja, w której naturalnie wyglądający ruch przegrywa wymuszenie przez ukrytą taktykę.",
+      "why": "Pułapki to nie szczęście: to pozycje, w których najbardziej kuszący ruch przeciwnika jest zły. Zastawiaj je kontrolując kuszące pole i sprawdzaj je, zanim złapiesz przynętę.",
+      "match": [
+        "pułapka",
+        "pułapki",
+        "zastawić pułapkę",
+        "zastawienie pułapki"
+      ]
+    },
+    "cross-check": {
+      "term": "Szach zwrotny",
+      "what": "Odpowiedź na szacha własnym szachem, często jedyny sposób utrzymania inicjatywy.",
+      "why": "Gdy jesteś w szachu, nie tylko uciekaj: zobacz, czy możesz oddać szacha. Szach zwrotny może zyskać tempo potrzebne do ucieczki, a nawet zamienić obronę w atak.",
+      "match": [
+        "szach zwrotny",
+        "szachy zwrotne",
+        "kontraszacha",
+        "kontraszach"
+      ]
+    },
+    "mating-net": {
+      "term": "Sieć matowa",
+      "what": "Zestaw kontrolowanych pól i figur, który nie zostawia wrogiemu królowi ucieczki, zanim jeszcze padnie ostatni szach.",
+      "why": "Buduj sieć przed szachem. Jeśli najpierw pokryte jest każde pole ucieczki, mat staje się formalnością; jeśli nie, król wymyka się.",
+      "match": [
+        "sieć matowa",
+        "sieci matowe",
+        "siatka matowa"
+      ]
+    },
+    "king-hunt": {
+      "term": "Polowanie na króla",
+      "what": "Wymuszający atak goniący wrogiego króla przez szachownicę szachami i ofiarami, aż do mata lub zysku materiału.",
+      "why": "Polowanie na króla to rachunek, nie odwaga. Każdy szach musi być bezpieczny dla twojego króla; jeśli polowaniu zabraknie szachów, poświęcony materiał po prostu znika.",
+      "match": [
+        "polowanie na króla",
+        "polowanie na krola",
+        "gonitwa króla"
+      ]
+    },
+    "mate-threat": {
+      "term": "Groźba mata",
+      "what": "Pozycja, w której mat grozi w następnym ruchu, zmuszając przeciwnika do poświęcenia ruchu na obronę.",
+      "why": "Groźba mata to maszyna do tempa: gdy przeciwnik się broni, ty poprawiasz inną figurę lub wygrywasz materiał gdzie indziej. Zawsze licz, czy groźba naprawdę jest nie do zatrzymania.",
+      "match": [
+        "groźba mata",
+        "groźby mata",
+        "grożąc matem"
+      ]
+    },
+    "sham-sacrifice": {
+      "term": "Pozorna ofiara",
+      "what": "Ofiara, która nie jest naprawdę ofiarą: materiał wraca natychmiast, zwykle z odsetkami.",
+      "why": "Nie odrzucaj ruchu tylko dlatego, że przez chwilę traci figurę. Jeśli odbicie jest wymuszone i kończysz na plusie, to pozorna ofiara — licz materiał na końcu, nie w środku.",
+      "match": [
+        "pozorna ofiara",
+        "pozorne ofiary",
+        "pseudo-ofiara",
+        "tymczasowa ofiara"
+      ]
+    },
+    "counting": {
+      "term": "Liczenie",
+      "what": "Liczenie atakujących i broniących pola lub figury, by zobaczyć, kto wygrywa sekwencję bić.",
+      "why": "Zanim rzucisz się na pole, policz: ilu atakujących, ilu broniących i w jakiej kolejności dochodzą. Strona bijąca ostatnia zwykle wygrywa wymianę.",
+      "match": [
+        "liczenie",
+        "liczenie atakujących",
+        "liczenie obrońców",
+        "policz obrońców"
+      ]
+    },
+    "en-prise": {
+      "term": "En prise",
+      "what": "Figura jest en prise, gdy jest atakowana i może zostać zbita, niezależnie od tego, czy jest broniona.",
+      "why": "Skanowanie figur en prise to najszybszy nawyk taktyczny. Przed każdym ruchem wypisz, co jest atakowane — najpierw twoje, potem przeciwnika.",
+      "match": [
+        "en prise",
+        "figura en prise",
+        "figury en prise"
+      ]
+    },
+    "self-block": {
+      "term": "Samoblokada",
+      "what": "Własna figura króla blokuje pole potrzebne mu do ucieczki, zamieniając bezpieczną pozycję w mata.",
+      "why": "Twoje własne figury są częścią więzienia króla. Zanim ustawisz wieżę lub skoczka obok króla, zapytaj, czy nie blokuje jedynego pola ucieczki.",
+      "match": [
+        "samoblokada",
+        "samoblokowanie",
+        "blokada własna"
+      ]
+    },
+    "escape-square": {
+      "term": "Pole ucieczki",
+      "what": "Pole, na które król może się ruszyć, gdy jest w szachu; pokrycie ich wszystkich zamienia szacha w mata.",
+      "why": "Atakując króla, wypisz jego pola ucieczki zanim dasz szacha. Jeśli nie możesz ich pokryć, szach to tylko szach; jeśli możesz — to mat.",
+      "match": [
+        "pole ucieczki",
+        "pola ucieczki",
+        "luka ucieczki"
+      ]
+    },
+    "luft": {
+      "term": "Luft",
+      "what": "Danie królowi pola ucieczki przez ruch piona przed nim, zwykle h6 lub h3.",
+      "why": "Luft to tanie ubezpieczenie przed matami na pierwszym rzędzie. Zrób ten ruch, zanim przyjdą ciężkie figury; gdy wieża wyląduje na pierwszym rzędzie, jest za późno.",
+      "match": [
+        "luft",
+        "ruch luft",
+        "zrobić luft",
+        "okienko dla króla"
+      ]
+    },
+    "back-rank-weakness": {
+      "term": "Słabość pierwszego rzędu",
+      "what": "Podatność powstająca, gdy własne piony króla blokują jego ucieczkę wzdłuż pierwszego rzędu.",
+      "why": "Każdy zroszowany król zaczyna ze słabością pierwszego rzędu. Napraw ją luftem lub obrońcą, zanim przyjdą wieża lub hetman przeciwnika; nie czekaj na groźbę mata.",
+      "match": [
+        "słabość pierwszego rzędu",
+        "słaby pierwszy rząd",
+        "słabość ostatniego rzędu"
+      ]
+    },
+    "tactical-motif": {
+      "term": "Motyw taktyczny",
+      "what": "Powtarzający się układ figur i pól — widły, wiązanie, przebitka, atak odkryty — który uczysz się rozpoznawać natychmiast.",
+      "why": "Silni gracze nie liczą szybciej; szybciej rozpoznają motywy. Naucz się schematów po nazwie, a ta sama pozycja sama krzyknie ci taktykę.",
+      "match": [
+        "motyw taktyczny",
+        "motywy taktyczne",
+        "schemat taktyczny"
+      ]
+    },
+    "mating-pattern": {
+      "term": "Schemat matowy",
+      "what": "Nazwany układ figur dający szach-mata, jak mat arabski, Bodena czy duszony.",
+      "why": "Znajomość schematów matowych zamienia mglisty atak w konkretne cele. Gdy widzisz układ figur, wiesz, która ofiara lub szach daje mata.",
+      "match": [
+        "schemat matowy",
+        "schematy matowe",
+        "wzór matowy"
+      ]
+    },
+    "philidors-legacy": {
+      "term": "Spuścizna Philidora",
+      "what": "Klasyczna sekwencja matu duszonego: Qg8+! Rxg8, potem Nf7#, król duszony własnymi figurami.",
+      "why": "Spuścizna Philidora to schemat do nauczenia na pamięć. Gdy wrogi król jest na h8, a jego wieża na f8, Qg8+ jest często wygrywającą ofiarą.",
+      "match": [
+        "spuścizna philidora",
+        "mat philidora",
+        "dziedzictwo philidora"
+      ]
+    },
+    "forking-check": {
+      "term": "Szach-widły",
+      "what": "Szach, który atakuje też inną figurę, więc przeciwnik musi odpowiedzieć na szacha, a potem traci drugi cel.",
+      "why": "Szach-widły to najbezpieczniejsze widły, bo przeciwnik nie ma czasu uratować drugiej figury. Szukaj najpierw szachów skoczkiem: one widlują najnaturalniej.",
+      "match": [
+        "szach-widły",
+        "szach widły",
+        "widły z szachem"
+      ]
+    },
+    "fork-trick": {
+      "term": "Sztuczka widłowa",
+      "what": "Otwarciowy pomysł, w którym posunięcie piona robi widły na dwie rozwinięte figury, odzyskując piona z lepszą pozycją.",
+      "why": "Sztuczka widłowa to powód, by nie rozwijać dwóch figur na pola, które pion może uderzyć. Gdy widzisz Bc4 i Ne4, szukaj ...d5.",
+      "match": [
+        "sztuczka widłowa",
+        "trick widłowy"
+      ]
+    },
+    "discovered-defence": {
+      "term": "Obrona odkryta",
+      "what": "Zdjęcie figury z linii odsłania obrońcę za nią, więc atakowana figura nagle jest chroniona.",
+      "why": "Obrona też może być odkryta. Gdy twoja figura jest atakowana, sprawdź, czy zdjęcie innej figury z linii za nią tworzy obrońcę — ten ruch może też stworzyć groźbę.",
+      "match": [
+        "obrona odkryta",
+        "obrony odkryte"
+      ]
+    },
+    "queen-sacrifice": {
+      "term": "Ofiara hetmana",
+      "what": "Oddanie hetmana za wymuszonego mata lub wygrywający atak; najbardziej spektakularna ofiara w szachach.",
+      "why": "Ofiara hetmana musi być policzona do końca. Jeśli kontynuacja nie jest wymuszona, po prostu straciłeś najsilniejszą figurę; jeśli jest, partia jest skończona.",
+      "match": [
+        "ofiara hetmana",
+        "ofiary hetmana",
+        "oddanie hetmana"
+      ]
+    },
+    "drawing-combination": {
+      "term": "Kombinacja remisowa",
+      "what": "Wymuszona sekwencja, której celem jest remis: wieczny szach, pat albo nierozbijalna forteca.",
+      "why": "Gdy stoisz gorzej, zmień cel: przestań grać na wygraną i licz na remis. Wieczny szach lub pat to pełny rezultat z przegranej pozycji.",
+      "match": [
+        "kombinacja remisowa",
+        "kombinacje remisowe",
+        "wariant remisowy"
+      ]
+    },
+    "mating-combination": {
+      "term": "Kombinacja matowa",
+      "what": "Wymuszająca sekwencja szachów i ofiar kończąca się szach-matem.",
+      "why": "Kombinacje matowe liczy się wstecz: zacznij od końcowego schematu matowego, potem znajdź ruchy wymuszające, które do niego prowadzą. Każdy ruch musi być szachem lub groźbą mata.",
+      "match": [
+        "kombinacja matowa",
+        "kombinacje matowe"
+      ]
+    },
+    "anderssens-mate": {
+      "term": "Mat Anderssena",
+      "what": "Wieża matuje wzdłuż ósmego rzędu, wsparta przez piona (często sam broniony), z królem uwięzionym w rogu.",
+      "why": "Mat Anderssena to mat na kolumnie h ze wsparciem piona. Gdy twoja wieża dojdzie na h8, a pion jej pilnuje, broniący się król nie ma dokąd uciec.",
+      "match": [
+        "mat anderssena",
+        "mat anderssen"
+      ]
+    },
+    "suffocation-mate": {
+      "term": "Mat duszenia",
+      "what": "Skoczek szachuje króla, a goniec lub hetman odbiera pola ucieczki, pozostawiając króla uduszonego.",
+      "why": "Duszenie to skoczkowa wersja sieci matowej. Gdy król jest zapędzony w róg, a twój skoczek może szachować, sprawdź, czy goniec lub wieża pilnuje ostatniego pola ucieczki.",
+      "match": [
+        "mat duszenia",
+        "mat zadławienia"
+      ]
+    },
+    "damianos-bishop-mate": {
+      "term": "Mat gońca Damiana",
+      "what": "Hetman matuje na h7, a goniec broni go z daleka; własne figury króla blokują ostatnie pola.",
+      "why": "Mat gońca Damiana to gońcowa wersja mata Damiana. Gdy kolumna h jest otwarta, a goniec może bronić h7, szach hetmanem może być matem.",
+      "match": [
+        "mat gońca damiana"
+      ]
+    },
+    "corner-mate": {
+      "term": "Mat w rogu",
+      "what": "Skoczek matuje króla uwięzionego w rogu, a wieża lub hetman i pion odbierają pola ucieczki.",
+      "why": "Mat w rogu to częsty finisz skoczkiem. Gdy wrogi król jest na h8/h7, a twój skoczek może dojść na f7 lub g6, policz ucieczki, zanim cokolwiek poświęcisz.",
+      "match": [
+        "mat w rogu",
+        "mat rogowy",
+        "maty w rogu"
+      ]
+    },
+    "triangle-mate": {
+      "term": "Mat trójkątny",
+      "what": "Hetman matuje obok króla, wspierany przez wieżę dwa pola dalej na tej samej kolumnie; hetman, wieża i król tworzą trójkąt.",
+      "why": "Mat trójkątny to schemat hetman-wieża. Gdy twoja wieża i hetman ustawią się na kolumnie blisko wrogiego króla, hetman może matować przed wieżą.",
+      "match": [
+        "mat trójkątny",
+        "mat trójkąta",
+        "maty trójkątne"
+      ]
+    },
+    "vukovic-mate": {
+      "term": "Mat Vukovicia",
+      "what": "Broniona wieża matuje króla przy bandzie, a skoczek pilnuje pozostałych pól ucieczki.",
+      "why": "Mat Vukovicia to schemat z Partii Stulecia Fischera. Gdy wieża może szachować króla przy bandzie, a twój skoczek pilnuje pól ucieczki, mat często jest o jeden ruch.",
+      "match": [
+        "mat vukovicia",
+        "mat vuković"
+      ]
+    },
+    "blind-swine-mate": {
+      "term": "Mat ślepych świń",
+      "what": "Dwie połączone wieże na siódmym rzędzie matują zroszowanego króla, a figury obrońcy blokują wyjścia.",
+      "why": "Dwie wieże na siódmym rzędzie nazywa się ślepymi świniami, bo zjadają wszystko. Gdy obie wieże wejdą na siódmy rząd, szukaj mata na ósmym lub bicia figur obrońcy.",
+      "match": [
+        "mat ślepych świń",
+        "ślepe świnie",
+        "ślepa świnia"
+      ]
+    },
+    "balestra-mate": {
+      "term": "Mat kuszy",
+      "what": "Goniec daje szach-mata, a hetman odcina ukośne i pionowe ucieczki króla.",
+      "why": "Kusza to mat hetmanem i gońcem: goniec szachuje, hetman otacza. Gdy twój goniec może szachować zapędzonego króla, a hetman pilnuje ucieczek, szukaj Bxf7 lub Bc6.",
+      "match": [
+        "mat kuszy",
+        "mat balestra"
+      ]
+    }
+  }
+}

@@ -1,0 +1,744 @@
+{
+  "glossary": {
+    "endgame": {
+      "term": "Finale",
+      "what": "L’ultima fase della partita, quando restano pochi pezzi e sono i re e i pedoni rimasti a decidere il risultato.",
+      "why": "La tecnica del finale trasforma un piccolo vantaggio materiale in vittoria, o una brutta posizione in patta: impara i matti elementari e i finali re-pedone prima di averne bisogno.",
+      "match": [
+        "finale",
+        "finali"
+      ]
+    },
+    "king-activity": {
+      "term": "Attività del re",
+      "what": "Usare il re come pezzo attivo, portandolo verso il centro, i pedoni passati o le debolezze avversarie, invece di lasciarlo passivo sull’ultima traversa.",
+      "why": "Nel finale il re è un pezzo combattente che vale quasi una torre: attivalo presto e non lasciarlo mai dormire mentre il re avversario occupa le case chiave.",
+      "match": [
+        "attività del re",
+        "re attivo",
+        "re attivi"
+      ]
+    },
+    "opposition": {
+      "term": "Opposizione",
+      "what": "Un duello tra re: i re sono a un numero dispari di case sulla stessa colonna o traversa, quindi chi deve muovere deve cedere.",
+      "why": "L’opposizione decide chi vince la corsa alle case chiave nei finali re-pedone: prendila quando vuoi avanzare e cedila quando difendi.",
+      "match": [
+        "opposizione"
+      ]
+    },
+    "distant-opposition": {
+      "term": "Opposizione a distanza",
+      "what": "Un’opposizione a distanza: i re sono separati da tre o cinque case sulla stessa colonna o traversa, non solo da una.",
+      "why": "È un gioco di attesa: chi mantiene l’opposizione a distanza costringe l’altro re a spostarsi per primo e poi vince l’opposizione ravvicinata.",
+      "match": [
+        "opposizione a distanza"
+      ]
+    },
+    "diagonal-opposition": {
+      "term": "Opposizione diagonale",
+      "what": "Un’opposizione con i re sulla stessa diagonale, a un numero dispari di case.",
+      "why": "Conta quando le case chiave sono su una diagonale: il re che mantiene l’opposizione diagonale arriva prima, quindi controlla anche le diagonali, non solo le colonne.",
+      "match": [
+        "opposizione diagonale"
+      ]
+    },
+    "key-squares": {
+      "term": "Case chiave",
+      "what": "Le case la cui occupazione da parte del re attaccante garantisce la promozione del pedone: per un pedone dalla seconda alla quarta traversa, le tre case due traverse più avanti.",
+      "why": "Gioca per le case chiave, non per il pedone: se il tuo re ne raggiunge una, il pedone promuove per forza; se il re difensore le controlla, la posizione è patta.",
+      "match": [
+        "casa chiave",
+        "case chiave"
+      ]
+    },
+    "critical-squares": {
+      "term": "Case critiche",
+      "what": "Le tre case due traverse davanti a un pedone dalla seconda alla quarta traversa: quelle che il re attaccante deve raggiungere per forzare la promozione.",
+      "why": "Ti dicono dove marciare: conta le case, punta alla casa critica più vicina e usa l’opposizione per arrivarci per primo.",
+      "match": [
+        "casa critica",
+        "case critiche"
+      ]
+    },
+    "rule-of-the-square": {
+      "term": "Regola del quadrato",
+      "what": "Una scorciatoia per le corse dei pedoni: disegna un quadrato dal pedone alla sua casa di promozione; se il re difensore è dentro quel quadrato e tocca a lui muovere, raggiunge il pedone.",
+      "why": "Ti risparmia il calcolo dei tempi: controlla il quadrato prima di spingere o inseguire un pedone e saprai subito se promuove.",
+      "match": [
+        "regola del quadrato",
+        "quadrato del pedone"
+      ]
+    },
+    "triangulation": {
+      "term": "Triangolazione",
+      "what": "Perdere un tempo di proposito: il re percorre un triangolo di tre case e torna sulla stessa casa con l’avversario al tratto, cedendogli lo zugzwang.",
+      "why": "È così che converti l’opposizione in vittoria: quando la strada diretta è bloccata, cerca un triangolo che faccia muovere per primo il difensore.",
+      "match": [
+        "triangolazione",
+        "triangolare",
+        "triangola"
+      ]
+    },
+    "outflanking": {
+      "term": "Aggiramento",
+      "what": "Girare attorno al re nemico per raggiungere una casa chiave invece di spingere dritto contro l’opposizione.",
+      "why": "Quando la via diretta è bloccata, l’aggiramento guadagna lo spazio necessario: fai un passo di lato, costringi il difensore a impegnarsi, poi torna verso le case chiave.",
+      "match": [
+        "aggiramento",
+        "aggirare",
+        "aggira"
+      ]
+    },
+    "shouldering": {
+      "term": "Spalla",
+      "what": "Bloccare il re nemico con il proprio re, corpo a corpo, così non può avvicinarsi al tuo pedone passato o alle case chiave.",
+      "why": "Una casa di spalla può valere un pedone intero: quando sei avanti di un pedone, metti il re sulla strada del re avversario prima di spingere il pedone passato.",
+      "match": [
+        "spalla",
+        "gioco di spalla",
+        "blocco di spalla"
+      ]
+    },
+    "zugzwang": {
+      "term": "Zugzwang",
+      "what": "Una posizione in cui ogni mossa legale peggiora le cose, ma devi muovere comunque.",
+      "why": "Lo zugzwang è l’arma del finale: se riesci a passare il tratto all’avversario, il suo re deve abbandonare una casa chiave o un pedone; conta i tempi e conserva una mossa di riserva.",
+      "match": [
+        "zugzwang"
+      ]
+    },
+    "mutual-zugzwang": {
+      "term": "Zugzwang reciproco",
+      "what": "Una posizione in cui entrambi i lati sono in zugzwang: chi ha il tratto deve danneggiare la propria posizione.",
+      "why": "Riconoscilo e conosci il risultato: se raggiungi uno zugzwang reciproco con l’avversario al tratto, vinci; evita di caderci tu.",
+      "match": [
+        "zugzwang reciproco",
+        "zugzwang mutuo"
+      ]
+    },
+    "corresponding-squares": {
+      "term": "Case corrispondenti",
+      "what": "Coppie di case legate dal duello dei re: quando il re difensore sta su una, il re attaccante deve raggiungere l’altra per progredire.",
+      "why": "Trasformano le manovre vaghe del re in una mappa: impara le coppie, evita la casa sbagliata e usa la triangolazione per perdere un tempo quando il difensore le controlla tutte.",
+      "match": [
+        "case corrispondenti",
+        "casa corrispondente"
+      ]
+    },
+    "waiting-move": {
+      "term": "Mossa di attesa",
+      "what": "Una mossa tranquilla che non cambia nulla tranne il tratto: un tempo di riserva che usi per mettere l’avversario in zugzwang.",
+      "why": "Conserva una mossa di pedone o di re: chi ha una mossa di attesa vince la battaglia dell’opposizione, quindi non spendere l’ultimo tempo troppo presto.",
+      "match": [
+        "mossa di attesa",
+        "tempo di riserva"
+      ]
+    },
+    "pawn-race": {
+      "term": "Corsa dei pedoni",
+      "what": "Entrambi i lati spingono un pedone passato verso la promozione, e vince il pedone più veloce, o quello che promuove dando scacco.",
+      "why": "In una corsa conta le mosse, non il materiale: un solo tempo decide, e un pedone che promuove con scacco spesso recupera il pedone avversario e la partita.",
+      "match": [
+        "corsa dei pedoni",
+        "corsa di pedoni"
+      ]
+    },
+    "promotion-square": {
+      "term": "Casa di promozione",
+      "what": "La casa dell’ultima traversa dove un pedone diventa donna, torre, alfiere o cavallo.",
+      "why": "Controllala prima di spingere: se il difensore blocca o sorveglia la casa di promozione, il pedone non va da nessuna parte; elimina il guardiano o sostieni la casa prima.",
+      "match": [
+        "casa di promozione",
+        "casa di promozione del pedone"
+      ]
+    },
+    "underpromotion-endgame": {
+      "term": "Sottopromozione",
+      "what": "Promuovere un pedone a torre, alfiere o cavallo invece che a donna, di solito perché la donna darebbe stallo al difensore o perché un cavallo dà una forchetta vincente.",
+      "why": "La donna non è sempre la scelta migliore: controlla lo stallo, la forchetta di cavallo e la torre che evita la patta, e salverai o vincerai partite che la donna perderebbe.",
+      "match": [
+        "sottopromozione",
+        "sottopromozioni",
+        "sottopromuovere"
+      ]
+    },
+    "breakthrough": {
+      "term": "Sfondamento",
+      "what": "Un sacrificio di pedone che apre la strada ai pedoni rimasti, di solito due o tre pedoni contro una catena bloccata.",
+      "why": "Trasforma una maggioranza bloccata in un pedone passato: calcola le mosse di pedone fino in fondo, perché un ordine sbagliato permette al difensore di fermare tutto.",
+      "match": [
+        "sfondamento",
+        "sfondamenti"
+      ]
+    },
+    "outside-passer": {
+      "term": "Pedone esterno",
+      "what": "Un pedone passato lontano dalla massa principale, di solito su un lato, che attira il re difensore.",
+      "why": "È un diversivo: spingilo per portare il re nemico sul bordo, poi sposta il tuo re sull’altro lato e vinci i pedoni che ci sono.",
+      "match": [
+        "pedone esterno",
+        "pedoni esterni"
+      ]
+    },
+    "protected-passer": {
+      "term": "Pedone passato protetto",
+      "what": "Un pedone passato difeso da un altro pedone, quindi nessun pezzo può catturarlo e continua ad avanzare.",
+      "why": "È il pedone più forte che puoi avere: libera i tuoi pezzi e vince avanzando; crealo con una maggioranza di pedoni e blocca il contrattacco avversario.",
+      "match": [
+        "pedone passato protetto",
+        "pedoni passati protetti"
+      ]
+    },
+    "connected-passers": {
+      "term": "Pedoni passati collegati",
+      "what": "Due o più pedoni passati su colonne adiacenti che si proteggono avanzando.",
+      "why": "Sono quasi inarrestabili: spingi la coppia insieme, tieni il re dietro e non lasciare mai che il difensore blocchi uno mentre l’altro viene cambiato.",
+      "match": [
+        "pedoni passati collegati",
+        "pedone passato collegato"
+      ]
+    },
+    "pawn-on-the-seventh": {
+      "term": "Pedone in settima",
+      "what": "Un pedone arrivato in penultima traversa, a un passo dalla promozione: spesso è il pezzo più pericoloso sulla scacchiera.",
+      "why": "Un pedone in settima mette sotto pressione il difensore: sostienilo, blocca il pedone avversario e ricorda che il re difensore deve stare sulla casa di promozione prima che il pedone arrivi.",
+      "match": [
+        "pedone in settima",
+        "pedoni in settima"
+      ]
+    },
+    "king-and-pawn-vs-king": {
+      "term": "Re e pedone contro re",
+      "what": "Il finale vincente più elementare: un re e un pedone contro un re solo.",
+      "why": "Ogni finale di pedoni si riduce a questo: impara le case chiave e l’opposizione, e saprai subito se il pedone in più vince o vale solo patta.",
+      "match": [
+        "re e pedone contro re",
+        "re e pedone versus re"
+      ]
+    },
+    "rook-pawn-draw": {
+      "term": "Patta del pedone di torre",
+      "what": "La regola di patta dei pedoni di torre: se il re difensore raggiunge l’angolo davanti al pedone, l’attaccante non può forzare la promozione nemmeno con un alfiere o un cavallo.",
+      "why": "Salva mezzo punto: con un pedone di torre e l’alfiere sbagliato, corri all’angolo; se attacchi, evita di cambiare verso un pedone di torre se il tuo re non controlla la casa di promozione.",
+      "match": [
+        "pedone di torre",
+        "pedoni di torre",
+        "patta del pedone di torre"
+      ]
+    },
+    "wrong-coloured-bishop": {
+      "term": "Alfiere del colore sbagliato",
+      "what": "Un alfiere che non può controllare la casa di promozione del proprio pedone di torre perché si muove sull’altro colore.",
+      "why": "Trasforma un finale che sembrava vinto in patta: con un pedone di torre in settima e l’alfiere sbagliato, non puoi cacciare il re difensore dall’angolo; conosci la patta ed evitala.",
+      "match": [
+        "alfiere sbagliato",
+        "alfiere del colore sbagliato"
+      ]
+    },
+    "pawn-endgame": {
+      "term": "Finale di pedoni",
+      "what": "Un finale in cui restano solo i re e i pedoni.",
+      "why": "I finali di pedoni sono puro calcolo: l’attività del re, l’opposizione e il pedone esterno decidono tutto, quindi esercitati più che su qualsiasi altro finale.",
+      "match": [
+        "finale di pedoni",
+        "finali di pedoni"
+      ]
+    },
+    "lucena-position": {
+      "term": "Posizione di Lucena",
+      "what": "La posizione vincente di torre e pedone: il tuo re è davanti al pedone in settima, la tua torre può proteggerlo e la torre avversaria dà scacco di lato.",
+      "why": "È l’obiettivo di ogni finale torre e pedone: raggiungi Lucena e vinci costruendo un ponte, quindi indirizza la partita verso di essa quando sei più forte.",
+      "match": [
+        "lucena",
+        "posizione di lucena"
+      ]
+    },
+    "building-the-bridge": {
+      "term": "Costruire un ponte",
+      "what": "La tecnica di Lucena: metti la torre sulla quarta traversa, poi sali con il re così la torre lo protegge dagli scacchi, un ponte verso la promozione.",
+      "why": "È il metodo esatto che vince Lucena: torre in quarta, re in quinta, torre in quinta; impara l’ordine e convertirai il finale di torri più comune.",
+      "match": [
+        "costruire un ponte",
+        "costruzione del ponte",
+        "ponte di lucena"
+      ]
+    },
+    "philidor-position": {
+      "term": "Posizione di Philidor",
+      "what": "La posizione di patta di torre e pedone: il re difensore sta davanti al pedone e la torre sulla terza traversa impedisce al re attaccante di avanzare.",
+      "why": "È l’obiettivo del difensore: tieni la torre sulla terza traversa finché il pedone avanza, poi dai scacco da dietro; raggiungi Philidor e il mezzo punto è tuo.",
+      "match": [
+        "posizione di philidor",
+        "posizioni di philidor"
+      ]
+    },
+    "third-rank-defence": {
+      "term": "Difesa della terza traversa",
+      "what": "Il metodo Philidor, chiamato così per la posizione della torre difensiva: sulla terza traversa impedisce al re attaccante di entrarci finché il pedone avanza.",
+      "why": "È la metà difensiva di Philidor: metti la torre sulla terza traversa, aspetta, poi passa agli scacchi da dietro appena il pedone avanza.",
+      "match": [
+        "difesa della terza traversa",
+        "difesa di terza traversa"
+      ]
+    },
+    "vancura-position": {
+      "term": "Posizione di Vancura",
+      "what": "Una posizione di patta contro un pedone di torre: la torre difensiva attacca di lato sulla sesta traversa mentre il re sorveglia il cammino del pedone.",
+      "why": "È l’alternativa a Philidor quando il pedone è su colonna di torre: metti la torre sulla sesta traversa, dai scacchi laterali e non lasciare mai che il re attaccante sfugga agli scacchi.",
+      "match": [
+        "vancura",
+        "posizione di vancura",
+        "difesa vancura"
+      ]
+    },
+    "short-side-defence": {
+      "term": "Difesa del lato corto",
+      "what": "Nei finali torre e pedone, il re difensore va sul lato corto del pedone, quello con meno colonne fino al bordo, per non bloccare gli scacchi della propria torre.",
+      "why": "Il lato della scacchiera conta: con il re sul lato corto, la torre ha libero il lato lungo per dare scacco, e spesso è la differenza tra patta e sconfitta.",
+      "match": [
+        "lato corto",
+        "difesa del lato corto"
+      ]
+    },
+    "long-side-defence": {
+      "term": "Difesa del lato lungo",
+      "what": "Lo specchio della difesa del lato corto: il re difensore va sul lato lungo del pedone, quello con più colonne fino al bordo.",
+      "why": "Di solito perde: il re ostacola la distanza di scacco della torre e il re attaccante entra; preferisci il lato corto e, se attacchi, spingi il difensore sul lato lungo.",
+      "match": [
+        "lato lungo",
+        "difesa del lato lungo"
+      ]
+    },
+    "tarrasch-rule": {
+      "term": "Regola di Tarrasch",
+      "what": "La regola di Tarrasch: metti la torre dietro un pedone passato — il tuo per spingerlo, quello avversario per fermarlo.",
+      "why": "Una torre davanti a un pedone passato è passiva; dietro, ogni passo del pedone apre linee per la torre, quindi segui la regola in ogni finale di torri.",
+      "match": [
+        "regola di tarrasch",
+        "torri dietro i pedoni passati"
+      ]
+    },
+    "cutting-off-the-king": {
+      "term": "Tagliare fuori il re",
+      "what": "Usare una torre o un alfiere per separare il re nemico dai pedoni o dalle case chiave, così non può aiutare.",
+      "why": "Prima taglia fuori il re, poi attacca: una mossa tranquilla di torre può decidere più di uno scacco, quindi cerca la linea che separa il re dall’azione.",
+      "match": [
+        "tagliare fuori il re",
+        "tagliando fuori il re"
+      ]
+    },
+    "checking-distance": {
+      "term": "Distanza di scacco",
+      "what": "Dare scacco da lontano così il re nemico non può avvicinarsi e attaccare la torre: il modo sicuro di continuare a scaccare un re senza riparo.",
+      "why": "La distanza è sicurezza: scacca dal lato lontano della scacchiera e, se il re si avvicina, scacca di nuovo dall’altro lato; non dare mai uno scacco vicino che non puoi sostenere.",
+      "match": [
+        "distanza di scacco",
+        "scacco a distanza"
+      ]
+    },
+    "active-rook": {
+      "term": "Torre attiva",
+      "what": "Una torre che attacca, dà scacco e crea minacce, di solito dietro un pedone passato o su una colonna aperta, invece di difendere passivamente.",
+      "why": "I finali di torri si vincono con la torre attiva: mettila dietro il pedone passato o in settima traversa, e accetta debolezze di pedoni se comprano attività.",
+      "match": [
+        "torre attiva",
+        "torri attive"
+      ]
+    },
+    "passive-rook": {
+      "term": "Torre passiva",
+      "what": "Una torre bloccata sull’ultima traversa o davanti al proprio pedone, che difende invece di attaccare.",
+      "why": "Una torre passiva perde i finali di torri: liberala con una spinta di pedone o una salita di torre, ed evita posizioni in cui la torre deve guardare per sempre un pedone debole.",
+      "match": [
+        "torre passiva",
+        "torri passive"
+      ]
+    },
+    "rook-on-seventh": {
+      "term": "Torre in settima",
+      "what": "Una torre in settima traversa che attacca i pedoni sulla loro seconda traversa e intrappola il re nemico sull’ultima.",
+      "why": "La torre in settima è un mostro: mangia pedoni e taglia fuori il re, quindi cambia verso un finale di torri dove puoi metterla lì.",
+      "match": [
+        "torre in settima",
+        "torre sulla settima"
+      ]
+    },
+    "rook-vs-pawn": {
+      "term": "Torre contro pedone",
+      "what": "Una torre contro un pedone solo, di solito in settima: la torre vince tranne se il pedone è di torre o di alfiere in settima e il suo re è vicino.",
+      "why": "Conosci i casi di patta: un pedone di torre o di alfiere in settima può pattare contro una torre se il re difensore è davanti, quindi spingi il pedone e tieni il re vicino.",
+      "match": [
+        "torre contro pedone",
+        "torre versus pedone"
+      ]
+    },
+    "rook-vs-bishop": {
+      "term": "Torre contro alfiere",
+      "what": "Una torre contro un alfiere, di solito senza pedoni: la torre vince in generale, ma una fortezza può salvare l’alfiere.",
+      "why": "La torre è più forte, ma non sempre vince: tieni l’alfiere attivo e il re in una fortezza d’angolo, e sappi quando cercare la patta.",
+      "match": [
+        "torre contro alfiere",
+        "torre versus alfiere"
+      ]
+    },
+    "rook-vs-knight": {
+      "term": "Torre contro cavallo",
+      "what": "Una torre contro un cavallo, di solito senza pedoni: la torre vince tranne se il difensore costruisce una fortezza o vince la torre con una forchetta.",
+      "why": "Il cavallo è goffo contro una torre: tienilo centralizzato e attento alle forchette, ma con la torre devi vincere tagliando fuori il re e catturando il cavallo.",
+      "match": [
+        "torre contro cavallo",
+        "torre versus cavallo"
+      ]
+    },
+    "rook-and-pawn-vs-rook": {
+      "term": "Torre e pedone contro torre",
+      "what": "Il finale di torri pratico più comune: un lato ha torre e pedone, l’altro solo torre.",
+      "why": "Si riduce a Lucena o Philidor: impara entrambi e saprai se giocare per vincere o per pattare invece di indovinare.",
+      "match": [
+        "torre e pedone contro torre",
+        "torre e pedone versus torre"
+      ]
+    },
+    "frontal-attack": {
+      "term": "Attacco frontale",
+      "what": "Attaccare un pedone passato di fronte con la torre: il metodo di patta usuale quando il pedone è molto avanzato e il re difensore è davanti.",
+      "why": "È il modo più semplice per fermare un pedone passato: metti la torre davanti sulla colonna del pedone e passa agli scacchi da dietro solo quando il pedone raggiunge la tua torre.",
+      "match": [
+        "attacco frontale",
+        "attacchi frontali"
+      ]
+    },
+    "rook-endgame": {
+      "term": "Finale di torri",
+      "what": "Un finale in cui le torri sono i pezzi principali, di solito con pedoni da entrambi i lati.",
+      "why": "I finali di torri sono i più comuni in pratica: l’attività, la settima traversa e le posizioni Lucena/Philidor decidono la maggior parte, quindi studiali per primi.",
+      "match": [
+        "finale di torri",
+        "finali di torri"
+      ]
+    },
+    "bishop-vs-knight-endings": {
+      "term": "Finali alfiere contro cavallo",
+      "what": "Finali con un alfiere contro un cavallo, spesso con pedoni.",
+      "why": "L’alfiere preferisce posizioni aperte e pedoni passati su entrambi i lati; il cavallo preferisce posizioni bloccate e un solo lato: cambia verso il tipo che preferisce il tuo pezzo.",
+      "match": [
+        "alfiere contro cavallo",
+        "alfiere versus cavallo"
+      ]
+    },
+    "opposite-coloured-bishop-endings": {
+      "term": "Finali di alfieri di colori opposti",
+      "what": "Finali con alfieri su colori opposti, quindi nessun alfiere può attaccare l’altro o le stesse case.",
+      "why": "Gli alfieri opposti rendono probabile la patta anche con uno o due pedoni in meno: blocca la posizione, metti i pedoni sul colore dell’alfiere nemico e cerca la fortezza.",
+      "match": [
+        "finali di alfieri di colori opposti",
+        "finale di alfieri di colori opposti"
+      ]
+    },
+    "same-coloured-bishop-endings": {
+      "term": "Finali di alfieri dello stesso colore",
+      "what": "Finali con entrambi gli alfieri sullo stesso colore, quindi possono attaccarsi e lottare per le stesse case.",
+      "why": "Gli alfieri dello stesso colore rendono la posizione più concreta: un alfiere che controlla le case chiave e quella di promozione può vincere, mentre il difensore cerca il blocco.",
+      "match": [
+        "finali di alfieri dello stesso colore",
+        "finale di alfieri dello stesso colore"
+      ]
+    },
+    "bishop-vs-pawn": {
+      "term": "Alfiere contro pedone",
+      "what": "Un alfiere contro un pedone solo, di solito in settima.",
+      "why": "L’alfiere patta se controlla la casa di promozione o può sacrificarsi per il pedone; se hai il pedone, vai verso il colore che l’alfiere non controlla.",
+      "match": [
+        "alfiere contro pedone",
+        "alfiere versus pedone"
+      ]
+    },
+    "knight-vs-pawn": {
+      "term": "Cavallo contro pedone",
+      "what": "Un cavallo contro un pedone solo, di solito in settima: il cavallo patta solo se arriva in tempo o blocca il pedone.",
+      "why": "Il cavallo è a corto raggio: controlla la linea di Troitsky e conta il percorso del cavallo prima di cambiare verso questo finale, perché un cavallo in ritardo di un tempo perde.",
+      "match": [
+        "cavallo contro pedone",
+        "cavallo versus pedone"
+      ]
+    },
+    "two-bishops-mate": {
+      "term": "Matto dei due alfieri",
+      "what": "Il matto forzato con re e due alfieri contro un re solo, spingendolo in un angolo lungo le diagonali.",
+      "why": "È un matto elementare che devi conoscere: gli alfieri tagliano la scacchiera in due e il re stringe il difensore; esercitalo fino a farlo in automatico.",
+      "match": [
+        "matto dei due alfieri",
+        "matto con due alfieri"
+      ]
+    },
+    "bishop-knight-mate": {
+      "term": "Matto di alfiere e cavallo",
+      "what": "Il matto forzato con re, alfiere e cavallo contro un re solo: il matto elementare più difficile, che spinge il re nell’angolo del colore dell’alfiere.",
+      "why": "Richiede fino a 33 mosse e un percorso preciso del cavallo a W: impara il metodo una volta e non temerai più di avere un pezzo in più in un finale nudo.",
+      "match": [
+        "matto di alfiere e cavallo",
+        "matto con alfiere e cavallo"
+      ]
+    },
+    "two-knights-draw": {
+      "term": "Patta con due cavalli",
+      "what": "La regola per cui re e due cavalli non possono forzare matto contro un re solo, perché il difensore è sempre stallo nel momento critico.",
+      "why": "Non cambiare verso questo finale sperando di vincere: con due cavalli dai matto solo se il difensore ha un pedone o sbaglia nell’angolo, quindi conserva un pedone.",
+      "match": [
+        "patta con due cavalli",
+        "due cavalli non possono dare matto"
+      ]
+    },
+    "minor-piece-endgame": {
+      "term": "Finale di pezzi minori",
+      "what": "Un finale in cui restano solo alfieri e cavalli, oltre ai pedoni.",
+      "why": "I finali di pezzi minori premiano la coppia di alfieri e il re attivo: apri linee per gli alfieri, cerca avamposti per i cavalli e cambia verso il pezzo adatto alla posizione.",
+      "match": [
+        "finale di pezzi minori",
+        "finali di pezzi minori"
+      ]
+    },
+    "queen-vs-pawn": {
+      "term": "Donna contro pedone",
+      "what": "Una donna contro un pedone solo, di solito in settima: la donna vince dando scacco e avvicinandosi, ma i trucchi di stallo possono salvare il pedone.",
+      "why": "Non è automatico: scacca da lontano, evita lo stallo e avvicinati solo quando il re ha una mossa legale; altrimenti il pedone si salva con la patta.",
+      "match": [
+        "donna contro pedone",
+        "donna versus pedone"
+      ]
+    },
+    "queen-vs-pawn-seventh": {
+      "term": "Donna contro pedone in settima",
+      "what": "Il caso speciale donna contro pedone quando il pedone è in settima: la donna vince contro un pedone centrale o di cavallo, ma un pedone di torre o di alfiere può pattare per stallo.",
+      "why": "Il trucco di patta è preciso: contro un pedone di torre o di alfiere, il re difensore nell’angolo può andare in stallo, quindi sappi quali pedoni sono sicuri e non permettere mai la patta.",
+      "match": [
+        "donna contro pedone in settima",
+        "donna versus pedone in settima"
+      ]
+    },
+    "queen-vs-rook": {
+      "term": "Donna contro torre",
+      "what": "La donna contro una torre sola: vittoria generale della donna, ma il difensore può pattare in alcune fortezze e la tecnica richiede cura.",
+      "why": "Non dare per scontato che vinca: tieni il re al sicuro dagli scacchi, spingi la torre sul bordo e usa il metodo Philidor per evitare scacchi perpetui.",
+      "match": [
+        "donna contro torre",
+        "donna versus torre"
+      ]
+    },
+    "stalemate-trick": {
+      "term": "Trucco dello stallo",
+      "what": "Una risorsa difensiva in cui il lato perdente raggiunge di proposito una posizione senza mosse legali, trasformando una sconfitta in patta.",
+      "why": "Cercalo quando sei un pedone sotto: un pedone di torre o di alfiere in settima può dare stallo al re nemico, e anche una donna può essere deviata per dare stallo.",
+      "match": [
+        "trucco dello stallo",
+        "risorsa dello stallo"
+      ]
+    },
+    "queen-endgame": {
+      "term": "Finale di donne",
+      "what": "Un finale in cui le donne sono ancora sulla scacchiera, di solito con pedoni.",
+      "why": "I finali di donne ruotano attorno alla sicurezza del re: centralizza la donna, tieni disponibili gli scacchi e ricorda che un solo pedone può decidere, perché le donne creano minacce perpetue.",
+      "match": [
+        "finale di donne",
+        "finali di donne"
+      ]
+    },
+    "basic-mate-queen": {
+      "term": "Matto della donna",
+      "what": "Il matto elementare con re e donna contro un re solo, usando la donna per ridurre lo spazio e il re per proteggerla.",
+      "why": "È il matto che raggiungerai più spesso: tieni la donna a distanza di cavallo dal re nemico, sali con il re e non dare mai stallo al difensore.",
+      "match": [
+        "matto della donna",
+        "matto con donna"
+      ]
+    },
+    "basic-mate-rook": {
+      "term": "Matto della torre",
+      "what": "Il matto elementare con re e torre contro un re solo, usando la torre per tagliare le traverse e il re per prendere l’opposizione.",
+      "why": "È il matto di riserva: taglia fuori il re con la torre, sali con il re e dai matto sul bordo, ma attento allo stallo nell’angolo.",
+      "match": [
+        "matto della torre",
+        "matto con torre"
+      ]
+    },
+    "ladder-mate": {
+      "term": "Matto della scala",
+      "what": "Dare matto con due torri (o donna e torre) spingendo il re sul bordo con scacchi alternati: la scala.",
+      "why": "È il matto elementare più veloce: due torri danno scacco traversa per traversa, senza lasciare avvicinare il re, e il matto arriva prima di aver bisogno del tuo re.",
+      "match": [
+        "matto della scala",
+        "matto a scala"
+      ]
+    },
+    "box-method": {
+      "term": "Metodo della scatola",
+      "what": "La tecnica di ridurre la scatola del re nemico con donna o torre, una traversa o colonna alla volta, fino al matto.",
+      "why": "Ti dà un piano ripetibile invece di scacchi a caso: rimpicciolisci la scatola a ogni mossa, tieni il re al sicuro e il matto arriva da solo.",
+      "match": [
+        "metodo della scatola",
+        "ridurre la scatola"
+      ]
+    },
+    "theoretical-draw": {
+      "term": "Patta teorica",
+      "what": "Una posizione che è patta con gioco perfetto, indipendentemente dall’aspetto o da chi ha il tratto.",
+      "why": "Conoscere le patte teoriche ti evita di continuare in una posizione morta e ti salva in quelle brutte: impara le principali — re nudi, alfiere sbagliato, Philidor — e fidati.",
+      "match": [
+        "patta teorica",
+        "patte teoriche"
+      ]
+    },
+    "theoretical-win": {
+      "term": "Vittoria teorica",
+      "what": "Una posizione che è vinta con gioco perfetto, anche se la vittoria è lunga o difficile da trovare.",
+      "why": "Ti dice di non accettare la patta: se sai che la posizione è teoricamente vinta, continua il piano; e se difendi, sappi quando è davvero persa.",
+      "match": [
+        "vittoria teorica",
+        "vittorie teoriche"
+      ]
+    },
+    "insufficient-material": {
+      "term": "Materiale insufficiente",
+      "what": "Quando nessuno dei due lati ha materiale sufficiente per forzare matto: re nudi, re e alfiere, o re e cavallo.",
+      "why": "La partita è patta subito: conosci la lista e non cambiare verso re e alfiere contro re sperando di vincere, perché nessun matto è possibile.",
+      "match": [
+        "materiale insufficiente"
+      ]
+    },
+    "tablebase": {
+      "term": "Tablebase",
+      "what": "Una base di dati che memorizza il risultato esatto di ogni posizione con pochi pezzi, così un computer può giocarla perfettamente.",
+      "why": "Usala per controllare se un finale è davvero vinto o patto: risolve le discussioni e mostra l’unica mossa vincente, quindi prova la tua tecnica contro di essa.",
+      "match": [
+        "tablebase",
+        "basi di dati di finali"
+      ]
+    },
+    "fifty-move-rule": {
+      "term": "Regola delle cinquanta mosse",
+      "what": "La regola per cui la partita è patta se passano cinquanta mosse senza catture né mosse di pedone.",
+      "why": "Nei finali decide vittorie tecniche lunghe: conta le mosse e, se difendi, mantieni la posizione chiusa così il conteggio scade.",
+      "match": [
+        "regola delle cinquanta mosse",
+        "regola dei 50 movimenti"
+      ]
+    },
+    "stalemate-defence": {
+      "term": "Difesa dello stallo",
+      "what": "Salvare una posizione persa cercando lo stallo invece di permettere il matto.",
+      "why": "È l’ultima risorsa del difensore: quando il tuo re non ha scampo, cerca la mossa che non gli lascia nessuna mossa legale; mezzo punto invece di zero.",
+      "match": [
+        "difesa dello stallo",
+        "salvarsi per stallo"
+      ]
+    },
+    "fortress": {
+      "term": "Fortezza",
+      "what": "Una posizione in cui il lato debole tiene la patta perché il lato forte non può progredire, nemmeno con materiale in più.",
+      "why": "Salva partite che sembravano perse: costruisci un muro che il re nemico non può attraversare, metti i pezzi sulle case giuste e il materiale in più non conta più.",
+      "match": [
+        "fortezza",
+        "fortezze"
+      ]
+    },
+    "trebuchet": {
+      "term": "Trebuchet",
+      "what": "Uno zugzwang reciproco con due pedoni bloccati: il re che deve muovere perde terreno e il pedone.",
+      "why": "È una risorsa precisa di patta o vittoria: riconosci la struttura di pedoni bloccati, conta chi deve muovere e conosci il risultato senza calcolare.",
+      "match": [
+        "trebuchet"
+      ]
+    },
+    "saavedra-position": {
+      "term": "Posizione di Saavedra",
+      "what": "Il famoso studio in cui un pedone di torre in settima patta sottopromuovendo a torre invece che a donna.",
+      "why": "Mostra perché la sottopromozione conta: una donna perderebbe, una torre salva la patta; ricorda l’idea quando il tuo ultimo pedone è di torre.",
+      "match": [
+        "saavedra",
+        "posizione di saavedra"
+      ]
+    },
+    "troitsky-line": {
+      "term": "Linea di Troitsky",
+      "what": "In due cavalli contro un pedone, la frontiera a zigzag (a4, d4, e4, h4, c5, f5, b6, g6): se un cavallo blocca il pedone sulla linea o oltre, i cavalli vincono.",
+      "why": "Ti dice se il finale è vinto: metti un cavallo davanti al pedone prima che superi la linea, e i due cavalli possono forzare matto nonostante la regola delle cinquanta mosse.",
+      "match": [
+        "linea di troitsky",
+        "troitsky"
+      ]
+    },
+    "reti-manoeuvre": {
+      "term": "Manovra di Réti",
+      "what": "Il percorso del re di Réti che insegue un pedone passato nemico e allo stesso tempo si avvicina per sostenere il proprio: due minacce con una mossa.",
+      "why": "Mostra che un re può fare due lavori insieme: quando il tuo pedone e il pedone passato avversario sono lontani, prendi la via diagonale che tiene vive entrambe le opzioni.",
+      "match": [
+        "manovra di réti",
+        "manovra di reti"
+      ]
+    },
+    "deflection-in-endgames": {
+      "term": "Deviazione nel finale",
+      "what": "Attirare un pezzo difensivo lontano dalla casa che sorveglia, così il tuo pedone promuove o il tuo re entra.",
+      "why": "È la versione di finale della deviazione: offri un sacrificio su un lato e, quando il difensore lo prende, la casa di promozione o quella chiave resta improvvisamente incustodita.",
+      "match": [
+        "deviazione nel finale",
+        "deviare il difensore"
+      ]
+    },
+    "distant-passer": {
+      "term": "Pedone passato distante",
+      "what": "Un pedone passato lontano da entrambi i re e dalla massa principale di pedoni.",
+      "why": "La distanza è la sua forza: il re nemico deve viaggiare per fermarlo e, mentre è lontano, il tuo re attacca l’altro lato; tieni vivo il pedone distante come diversivo.",
+      "match": [
+        "pedone passato distante",
+        "pedoni passati distanti"
+      ]
+    },
+    "doubled-pawns-endgame": {
+      "term": "Pedoni doppi nel finale",
+      "what": "Due pedoni dello stesso lato sulla stessa colonna, che non possono proteggersi né creare un pedone passato da soli.",
+      "why": "Nei finali i pedoni doppi sono un bersaglio: il pedone in più spesso non crea un passato e il re nemico può attaccare quello arretrato; evita di raddoppiare i pedoni quando vai verso un finale.",
+      "match": [
+        "pedoni doppi nel finale",
+        "pedoni doppi"
+      ]
+    },
+    "knight-endgame": {
+      "term": "Finale di cavalli",
+      "what": "Un finale in cui i cavalli sono i pezzi minori principali, di solito con pedoni.",
+      "why": "I cavalli hanno bisogno di avamposti e posizioni bloccate: tienili centrali, evita scacchiere aperte e ricorda che un cavallo è peggiore quando l’avversario ha un alfiere e linee aperte.",
+      "match": [
+        "finale di cavalli",
+        "finali di cavalli"
+      ]
+    },
+    "bishop-endgame": {
+      "term": "Finale di alfieri",
+      "what": "Un finale in cui gli alfieri sono i pezzi minori principali, di solito con pedoni.",
+      "why": "Gli alfieri amano le diagonali aperte e i pedoni passati su entrambi i lati: apri la posizione, metti i pedoni sul colore opposto al tuo alfiere e cambia verso il finale di alfieri che preferisce il tuo alfiere.",
+      "match": [
+        "finale di alfieri",
+        "finali di alfieri"
+      ]
+    },
+    "king-march": {
+      "term": "Marcia del re",
+      "what": "Un lungo viaggio del re attraverso la scacchiera per sostenere un pedone, attaccare una debolezza o fermare il pedone passato avversario.",
+      "why": "Il re è lento ma decisivo: inizia la marcia presto, usa l’opposizione per non farti bloccare e ricorda che ogni tempo conta quando due re corrono.",
+      "match": [
+        "marcia del re",
+        "re in marcia"
+      ]
+    },
+    "queen-and-pawn-vs-queen": {
+      "term": "Donna e pedone contro donna",
+      "what": "Il finale donna e pedone contro donna: di solito vince il lato del pedone, ma è pieno di scacchi perpetui e trucchi di stallo.",
+      "why": "È uno dei finali pratici più difficili: tieni il re al sicuro, evita di esporlo agli scacchi e sappi che molte posizioni sono patte nonostante il pedone in più.",
+      "match": [
+        "donna e pedone contro donna",
+        "donna e pedone versus donna"
+      ]
+    }
+  }
+}

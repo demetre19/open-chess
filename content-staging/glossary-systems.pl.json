@@ -1,0 +1,330 @@
+{
+  "glossary": {
+    "london-system": {
+      "term": "System londyński",
+      "what": "System białych po 1.d4: goniec wychodzi na f4 przed e3, potem piony c3–d4–e3 tworzą piramidę, a skoczki stoją na f3 i d2 — ta sama struktura przeciw prawie wszystkiemu, co grają czarne.",
+      "why": "Dostajesz bezpieczną, aktywną pozycję bez wkuwania długich wariantów: goniec pozostaje poza łańcuchem pionów, a walka o e5 i nacisk na h7 dają ci plan w każdej partii.",
+      "features": "Rozpoznasz go po pionach c3/d4/e3, gońcach g3 i d3, skoczkach f3/d2 i krótkiej roszadzie. Plany białych: Se5 z f4 paraliżuje czarne, potem Hf3/Hh5, Wf3–h3 i Gxh7; przeciw …g6 przechodzi się na Sc3–e4, Hd2, Gh6 i długą roszadę. Czarne szukają …c5 i …Hb6 przeciw d4/b2, …Gf5 dla wymiany dobrego gońca, …Sh5 na gonienie gońca z g3 i wyzwalającego …e5. Kolejność ruchów tworzy system: Gf4 przed e3 i Sbd2 (nie Sc3), dopóki c3 trzyma pion. Pułapki: …Hxb2 przegrywa po Sd5–Wb1–Sc7+, Gxh7+ działa, gdy f6 jest puste, a …Gf5 przed …Sf6 zostawia d5 słabe.",
+      "match": [
+        "system londyński",
+        "londyński",
+        "londyn",
+        "atak londyński"
+      ]
+    },
+    "stonewall-system": {
+      "term": "Atak Stonewall",
+      "what": "Biała struktura atakująca z pionami d4, e3 i f4 (plus c3), gońcem d3, skoczkami f3/d2 oraz hetmanem i wieżami wymierzonymi w króla.",
+      "why": "Mur daje ci trwałą kontrolę e5 i gotowy atak na skrzydło królewskie: uczysz się, jak sztywna struktura pionów staje się planem (Se5, Wf3–h3), a nie przypadkowymi ruchami.",
+      "features": "Rozpoznasz go po łańcuchu d4–e3–f4, Gd3 patrzącym na h7, skoczkach f3 i d2 oraz krótkiej roszadzie. Plany białych: Se5 dusi i atakuje f7/c6/g6, wejście Wf3–h3, Hf3/Hh5 i poświęcenia Gxh7+; jeśli czarne nigdy nie zagrają …d5, przechodzi się na c3 i e4. Czarne próbują wymienić gońce ciemnopolowe (…Gd6/…Ga3), uderzyć w d4 przez …c5 i uwolnić się przez …e5 lub …b6/…Gb7. Kolejność: c3 wzmacnia d4 zamiast zwalniać napięcie, a skoczek idzie na d2, by zostawić c3 pionowi. Pułapki: Sxg6 i Gxh7+ wchodzą, gdy f6 zniknie; mury …g6/…f6 pękają.",
+      "match": [
+        "stonewall",
+        "atak stonewall",
+        "system stonewall"
+      ]
+    },
+    "queens-gambit-system": {
+      "term": "Gambit hetmański",
+      "what": "Białe 1.d4 d5 2.c4: pion skrzydłowy ofiarowany za centrum i trwały nacisk; główny wariant buduje klasyczne centrum z Sc3, Gg5, e3, Gd3 i krótką roszadą.",
+      "why": "Uczy różnicy między prawdziwym gambitem a naciskiem: czarne mogą wziąć c4, ale nie utrzymają go wygodnie, więc uczysz się grać przeciw słabym pionom i wykorzystywać linie c i e.",
+      "features": "Rozpoznasz go po pionach d4/c4 przeciw …d5/…e6, Gg5 wiążącym Sf6, skoczkach c3/f3, Gd3 i krótkiej roszadzie; po cxd5 exd5 powstaje struktura Carlsbad. Plany białych: atak mniejszością b4–b5 na c6, przełamania e4/e5 i przyjęcie izolowanego piona d w zamian za aktywność. Czarne trzymają d5 przez …c6 lub …e6, rozwijają …Ge7/…Sbd7, uderzają w c4 przez …dxc4 i …b5 i używają linii e po wymianach. Kolejność: c4 w drugim ruchu od razu zadaje pytanie, a Sc3 przed Sf3 utrzymuje pion c ruchliwy. Pułapki: Pułapka słonia (…Sxd5!, gdy związanie f6 jest pozorne), Cambridge Springs …Ha5 i zachłanne wypady …Hb6/…Hxb2.",
+      "match": [
+        "gambit hetmański",
+        "gambit damy",
+        "gambit królowej"
+      ]
+    },
+    "catalan-system": {
+      "term": "Partia katalońska",
+      "what": "Gambit hetmański, w którym białe fianchettują: d4, c4, g3, Gg2, Sf3 i krótka roszada, wykorzystując wielką przekątną do nacisku na d5 i c4.",
+      "why": "Dostajesz system niskiego ryzyka z trwałym atutem strategicznym — gońcem g2 — i uczysz się odzyskiwać piona gambitowego, zachowując inicjatywę.",
+      "features": "Rozpoznasz ją po pionach d4/c4/g3, gońcu g2, skoczku f3 i krótkiej roszadzie, często z Hc2 i Sbd2. Plany białych: odzyskać c4 przez Hc2/Hxc4, przygotować e4 przez Hc2, Sbd2 i Wd1, zająć linię c i uderzyć w b7/a8, gdy …b5/…a6 osłabią skrzydło hetmańskie. Czarne próbują trzymać c4 przez …a6/…b5/…Gb7, uwolnić się przez …c5 lub …e5 i wymienić gońca g2. Kolejność: katalońska zamknięta używa …Ge7 i …O-O, a …dxc4 oddaje piona z procentem. Pułapki: Se5/Sxc6 otwierające wielką przekątną na a8, bxa6 rozrywające skrzydło i łapczywość karana przez e4.",
+      "match": [
+        "katalońska",
+        "kataloński",
+        "partia katalońska"
+      ]
+    },
+    "italian-system": {
+      "term": "Partia włoska",
+      "what": "Białe 1.e4 e5 2.Sf3 Sc6 3.Gc4: rozwój gońca na przekątną a2–g8, potem przygotowanie c3 i d4.",
+      "why": "To najczystsza lekcja rozwoju i napięcia w centrum: celuj w f7, buduj przez c3 i d4 i przechodź od spokojnego Pianissimo do ostrych gambitów bez utraty wątku.",
+      "features": "Rozpoznasz ją po pionach e4 i d4 (lub d3), gońcu c4, skoczku f3, często c3 i krótkiej roszadzie, przeciw …Gc5/…Sf6. Plany białych: c3 i d4 otwierające centrum, Gg5 i Sd5, a3 chroniące gońca przed …Sa5 i trasa skoczka b1–d2–f1–g3. Czarne grają …d6 i …O-O, …Sa5/…c6 dla stępienia gońca, …d5 przeciw e4 i nacisk figur na d4. Kolejność: Gc4 przed c3 trzyma gońca aktywnego, a d3 utrzymuje napięcie. Pułapki: Wątroba po Sg5, Traxler …Gxf2+, Szyling Blackburne'a i Gambit Evansa b4.",
+      "match": [
+        "partia włoska",
+        "włoska",
+        "giuoco piano",
+        "pianissimo"
+      ]
+    },
+    "vienna-system": {
+      "term": "Partia wiedeńska",
+      "what": "Białe 1.e4 e5 2.Sc3, odkładające Sf3, by f4 uderzyło od razu, często z poświęceniem piona na e5.",
+      "why": "Pokazuje, jak kolejność ruchów tworzy szanse ataku: te same figury co w gambicie królewskim, ale bezpieczniejszą drogą, oraz jasne lekcje przyjmowania i odrzucania gambitu.",
+      "features": "Rozpoznasz ją po skoczku c3, pionie f4, hetmanie często na f3 i pionie na e5, przeciw …Sf6/…d5. Plany białych: fxe5 i d4 budujące łańcuch, Hg3 bijące g7, gdy …c5 atakuje, i nacisk na linii f. Czarne grają …d5 przeciw f4, …Sxe4 i …Sxc3 dla stępienia ataku, …c5 przeciw centrum i oddają materiał, by nadgonić rozwój. Kolejność: Sc3 przed Sf3 to cały sens, a bxc3 wspiera d4. Pułapki: sieć na hetmana (Hg4, Sd5, Kd1, Sh3, d3) i taktyka …Sxe4/…d5 z Frankensteina–Draculi.",
+      "match": [
+        "partia wiedeńska",
+        "wiedeńska",
+        "wiedeń"
+      ]
+    },
+    "english-system": {
+      "term": "Otwarcie angielskie",
+      "what": "Białe 1.c4, kontrolujące d5 ze skrzydła i często przechodzące w odwróconą sycylijkę z g3, Gg2, Sc3 i Sge2.",
+      "why": "Uczysz się elastycznej gry: jeden pierwszy ruch może stać się fianchetto, odwróconą sycylijką albo gambitem hetmańskim, a wszystkie plany krążą wokół pola d5.",
+      "features": "Rozpoznasz je po pionie c4, fianchetto Gg2, skoczkach c3/e2 i pionach e3/d3 lub e4/d4 zależnie od czarnych. Plany białych: d4 w odpowiednim momencie, ekspansja Wb1–a3–b4 na skrzydle hetmańskim, placówka na d5 i Gh1 ratujący gońca fianchetto przed …Gh3. Czarne grają …e5, robiąc odwróconą sycylijkę, …d5 uderzające w skrzydło, …Gb4 wiążące c3 i …e4/…b5 dla zdobycia przestrzeni. Kolejność: najpierw g3 i Gg2, potem wybór między e3/d3 i e4/d4. Pułapki: Sxd5, gdy czarne biją hetmanem, cxd5 przeciw przestrzelonemu …e4 i cxb5 przeciw ślepemu …b5.",
+      "match": [
+        "otwarcie angielskie",
+        "angielskie",
+        "system angielski"
+      ]
+    },
+    "caro-kann-system": {
+      "term": "Obrona Caro-Kann",
+      "what": "Czarne 1…c6 przeciw 1.e4, wspierające …d5 pionem, by centrum zostało solidne; goniec jasnopolowy wychodzi na f5 przed …e6.",
+      "why": "Dostajesz bardzo solidną obronę, łatwą do nauczenia i trudną do rozbicia, i uczysz się rozwiązywać problem złego gońca, zanim zostanie zamknięty.",
+      "features": "Rozpoznasz ją po pionach c6/d5/e6, gońcu na f5/g6 poza łańcuchem, skoczkach f6/d7 oraz klasycznej grze białych e4/d4 lub avançzie e5. Plany czarnych: nacisk na d4 przez …Sc6/…Gg4, wymiana skoczka f3, atak na izolowanego piona d4 w Panowie i uwolnienie przez …c5 lub …e5. Plany białych: łańcuch avançzy, atak Panowa z c4, wymiana i dwa skoczki. Kolejność: …c6 przed …d5, …Gf5 przed …e6 i …h6 dla utrzymania gońca. Pułapki: mat duszony na d6, gdy …Sgf6?? go ignoruje, i …Hh4+ przeciw f3 w Fantasy.",
+      "match": [
+        "caro-kann",
+        "caro kann",
+        "obrona caro-kann"
+      ]
+    },
+    "sicilian-system": {
+      "term": "Obrona sycylijska",
+      "what": "Czarne 1…c5 przeciw 1.e4: pion skrzydłowy wymieniony za piona d białych, co daje czarnym linię c i nierówną walkę.",
+      "why": "Uczy gry walczącej: przyjmij deficyt przestrzeni za aktywne figury i półotwarte linie i zrozum, dlaczego linia c i przełamanie …d5 znaczą więcej niż kopiowanie.",
+      "features": "Rozpoznasz ją po czarnych pionach c5/d6/e6 lub …g6/…Gg7, białych pionach e4/d4 i skoczku na f3/d4; Najdorf dodaje …a6 i …e5. Plany czarnych: …a6 kontrolujące b5 i przygotowujące …b5, …e5 spychające skoczka z d4, …d5 jako przełamanie wyzwalające i …Hb6 bijące d4/b2; smok używa linii c i poświęcenia jakości Wxc3. Plany białych: otwarta sycylijska z Ge2/Ge3 i f4 albo antysycylijskie (Alapin, zamknięta, Grand Prix, Morra, Moskwa). Kolejność: …d6 najpierw utrzymuje elastyczność …e5 i …a6, a …a6 przed …e5 unika sztuczek na b5. Pułapki: taktyka luźnego hetmana z Gxf3, …b5 przeciw Alapinowi i …d5 przeciw gambitom skrzydłowym.",
+      "match": [
+        "sycylijska",
+        "obrona sycylijska",
+        "sycylijska otwarta"
+      ]
+    },
+    "french-system": {
+      "term": "Obrona francuska",
+      "what": "Czarne 1…e6 i …d5 przeciw 1.e4, budujące twardy mur pionów i atakujące łańcuch białych e5/d4 od podstawy.",
+      "why": "Uczy cierpliwości i struktury: graj mniejszą przestrzenią, rozwiąż problem złego gońca i uderzaj w podstawę łańcucha zamiast bronić się biernie.",
+      "features": "Rozpoznasz ją po czarnych pionach e6/d5, często …c5, przeciw białym pionom e5/d4; Winawer dodaje …Gb4 i zdwojone piony c. Plany czarnych: …c5 w d4, nacisk …Sc6/…Hb6, …Sh6–f5 duszący d4, …f6 bijące e5 i gra na ciemnych polach w Winawerze; struktura wymiany wymaga aktywnych figur. Plany białych: avançza e5, Tarrasch Sd2, Winawer Hg4, wymiana i Sge2. Kolejność: …e6 przed …d5, …c5 przed …Sc6 w Winawerze i …Gd7 przeciw sztuczkom Gb5+. Pułapki: Sxd4, gdy d4 jest luźne, Ha5+ bijące dwa skoczki i grecki podarunek Gxh7+, jeśli nie zagrano …f5.",
+      "match": [
+        "francuska",
+        "obrona francuska"
+      ]
+    },
+    "pirc-system": {
+      "term": "Obrona Pirca",
+      "what": "Czarne 1…d6, …Sf6 i …g6 przeciw 1.e4, pozwalające białym zbudować duże centrum, a potem atakujące je figurami i przełamaniami pionów.",
+      "why": "Uczysz się bronić kontrgrą, a nie blokadą: przestrzeń jest siłą tylko wtedy, gdy przetrwa, a przełamania …c5/…e5/…b5 dają ci jasne cele.",
+      "features": "Rozpoznasz ją po czarnych pionach d6/e5 lub …c5, fianchetto Gg7, skoczku f6 i roszadzie, przeciw szerokiemu centrum białych e4/d4. Plany czarnych: …c5 przeciw austriackiej, …e5 w d4, ekspansja …c6/…b5, …b4 spychające skoczka z c3 i odwroty …Sfd7 przed …c5. Plany białych: klasyczna Ge2/O-O, austriacka f4, fianchetto g3, atak 150 Ge3/Hd2 i wczesne wypady e5. Kolejność: …d6 i …Sf6 najpierw, …g6 i …Gg7 potem, a …Sfd7 tylko gdy trzeba odpowiedzieć na e5. Pułapki: …Gxb5/…Ha5+ przeciw luźnemu b5, …dxe5 zbierające e5 i taktyka …Sxe4/…Gxe5.",
+      "match": [
+        "pirc",
+        "obrona pirca",
+        "system pirca"
+      ]
+    },
+    "slav-system": {
+      "term": "Obrona słowiańska",
+      "what": "Czarne 1…d5 i …c6 przeciw 1.d4, trzymające d5 przy otwartej przekątnej gońca c8 — siostra Caro-Kann.",
+      "why": "Dostajesz zdrową obronę z realnymi szansami na wygraną: plan …dxc4/…b5 uczy wyczucia czasu, a ty uczysz się kontratakować, gdy białe się przestrzelą.",
+      "features": "Rozpoznasz ją po czarnych pionach d5/c6/e6, gońcu na f5 poza łańcuchem i białych pionach d4/c4. Plany czarnych: …dxc4 jako odmierzona liberacja, …b5 wspierające c4, …Ga6 pilnujące c4 z daleka, …Sa5 przeciw hetmanowi na b3, …b4 zdobywające przestrzeń i nacisk na d4 w wymianie. Plany białych: główny wariant z a4, wypad Gellera e4, spokojna struktura e3/Ge2, Hc2 i wymiana. Kolejność: …c6 przed …e6 trzyma gońca wolnego, a …dxc4 tylko wtedy, gdy odbicie kosztuje białe tempo. Pułapki: …Sa5 przeciw Hb3, …Ga6/…Gxc4 i …Gxe4/…Sxe4/…Hxd4 rozrywające szerokie centrum.",
+      "match": [
+        "słowiańska",
+        "obrona słowiańska",
+        "słowiański"
+      ]
+    },
+    "kings-indian-system": {
+      "term": "Obrona królewsko-indyjska",
+      "what": "Czarne 1…Sf6, …g6, …Gg7, …d6 i …e5 przeciw 1.d4, oddające centrum, by potem uderzyć w nie pionami i figurami.",
+      "why": "Uczy najważniejszej lekcji ataku: gdy centrum jest zamknięte, atakuj tam, gdzie wskazuje twój łańcuch pionów, i umiej wyczuć czas burzy na skrzydle królewskim przeciw wyścigowi na skrzydle hetmańskim.",
+      "features": "Rozpoznasz ją po czarnych pionach d6/e5/f5, fianchetto Gg7, skoczku f6 i roszadzie, przeciw łańcuchowi białych d4/e4/c4. Plany czarnych: …e5 w d4, przestawienia …Sc6/…Sd7, burza Mar del Plata …f5–f4–g5–g4 i …c5/…e6 otwierające centrum przeciw Sämischowi. Plany białych: klasyczna Ge2/O-O, Sämisch f3/Ge3, cztery piony, fianchetto i struktura londyńska. Kolejność: …d6 i …e5 po …Gg7, a …Sd7 zwalnia f6 przed …f5. Pułapki: …Sxe4 przeciw czterem pionom, …Sxe4/…Hh4+ przeciw Gh6 i …g3 przeciw zroszowanemu królowi.",
+      "match": [
+        "królewsko-indyjska",
+        "indyjska królewska",
+        "obrona królewsko-indyjska"
+      ]
+    },
+    "nimzo-system": {
+      "term": "Obrona nimzo-indyjska",
+      "what": "Czarne 1…Sf6, …e6 i …Gb4 przeciw 1.d4, wiążące skoczka c3 i walczące o e4; czarne często biorą zdwojone piony za parę gońców i pola.",
+      "why": "Uczysz się najgłębszej transakcji pozycyjnej debiutów: oddaj parę gońców, weź strukturę — i atakuj zdwojone piony figurami, zamiast czekać na końcówkę.",
+      "features": "Rozpoznasz ją po czarnym gońcu na b4 wiążącym Sc3, pionach d5/e6, skoczkach f6/d7 i gońcu b7 w „złotej strukturze”; białe mają często zdwojone piony c po …Gxc3. Plany czarnych: …Se4 z …f5 przyklejające placówkę, …c5 jako dźwignię przeciw c4, …Sa6 odzyskujące c5, …Ga6/…Sa5/…Wc8 narastające na c4 i …e5 zamykające centrum w strukturze Hübnera. Plany białych: Hc2, a3, f3, Sf3 i przejścia do obrony hetmańsko-indyjskiej lub fianchetto. Kolejność: …Gb4 tylko po Sc3, a …b6/…Gb7 przed …Se4. Pułapki: …Sxe4, gdy c3 jest związane, widełki …Sb3 i …Gxc4, gdy obrońcy się skończą.",
+      "match": [
+        "nimzo-indyjska",
+        "nimzo-india",
+        "obrona nimzo-indyjska"
+      ]
+    },
+    "dutch-system": {
+      "term": "Obrona holenderska",
+      "what": "Czarne 1…f5 przeciw 1.d4, walczące o e4 od pierwszego ruchu; dwie główne formy to Leningrad (…g6/…Gg7/…d6/…e5) i Stonewall (…e6/…d5/…Gd6).",
+      "why": "Daje ci agresywną odpowiedź na 1.d4 z jasnym planem — i uczy ceny wczesnego piona skrzydłowego: trzeba pilnować przekątnej króla.",
+      "features": "Rozpoznasz ją po pionie f5, skoczku f6 i fianchetto Gg7 w Leningradzie; po pionach d5/e6/f5 i Gd6 w Stonewallu. Plany czarnych: …e5 w Leningradzie otwierające wielką przekątną, …He8, …Sc6; w Stonewallu …Se4/…Sd7/…Hh6 z …g5/…h5 i …g4 wykorzystujące h3 jako hak. Plany białych: gambit Stauntona e4, Gg5, ataki g4/h4 i wymiana gońca ciemnopolowego. Kolejność: najpierw …f5, potem wybór struktury; …d6 przed …e5. Pułapki: …Sxe4, gdy e4 jest przeciążone, …d5 oddające piona gambitowego za centrum i …g4 przeciw h3.",
+      "match": [
+        "holenderska",
+        "obrona holenderska"
+      ]
+    },
+    "anti-london-system": {
+      "term": "Kontra system londyński",
+      "what": "Czarny antidotum na Londyn: struktura w stylu Grünfelda z …Sf6, …d5, …g6, …Gg7, …O-O i …c5, bijąca w d4 i b2 i polująca na gońca f4.",
+      "why": "Pokazuje, jak grać przeciw systemowi, zamiast go podziwiać: dostajesz konkretny plan (…c5, …Hb6, …Sh5, …e5) i uczysz się karać automatyczne kolejności ruchów.",
+      "features": "Rozpoznasz ją po czarnych pionach d5/c5/g6, fianchetto Gg7, wieży na c8, hetmanie na b6 lub d7 i skoczku na h5. Plany czarnych: …c5 w d4, …Hb6 bijące b2, gdy brakuje Sbd2, klamra …c4 z …b5–b4, …Sh5 plus …f6 przeciw skoczkowi e5 i gońcowi g3 oraz …e5 biorące centrum. Plany białych: piramida, Se5 i f4, przestrzeń e4–e5 i gra na skrzydle hetmańskim. Kolejność: …Sf6 przed …Gf5, …Hd7 zamiast …Hb6 w liniach przyspieszonych i …Ge7 przeciw wczesnemu e5. Pułapki: odciągnięcia …Gd3, …Sb4 przeciw b4 i karanie Hxa7 przez …Gd3.",
+      "match": [
+        "kontra system londyński",
+        "anti-londyn",
+        "przeciw londynowi"
+      ]
+    },
+    "beat-english-system": {
+      "term": "Pokonać otwarcie angielskie",
+      "what": "Czarna odpowiedź na 1.c4: traktować je jak odwróconą sycylijkę z …e5, …Sf6, …d5 i …Sc6, bijąc w d5 i c3.",
+      "why": "Daje ci gotowy plan przeciw elastycznemu otwarciu: weź centrum przez …d5, zwiąż c3 przez …Gb4 i karz powolną grę fianchetto.",
+      "features": "Rozpoznasz ją po czarnych pionach e5/d5, skoczku c6, gońcu e7 lub b4, przeciw białym c4/g3/Gg2. Plany czarnych: …d5 bijące skrzydło, …Sb6 kwestionujące skoczka z d5, …Gb4 wiążące c3, …e4, gdy taktyka pozwala, i …Ge7/…O-O. Plany białych: Sc3/g3/Gg2, d4, ekspansja b4 i Sd5. Kolejność: najpierw …e5, potem …d5, zanim białe utrwalą d4, a …Gb4 tylko gdy związanie działa. Pułapki: karanie Hxd5 przez Sxd5, …b5 przeciw ślepej ekspansji i lekkomyślne skoki skoczka.",
+      "match": [
+        "pokonać otwarcie angielskie",
+        "anti-angielskie",
+        "przeciw angielskiemu"
+      ]
+    },
+    "beat-italian-system": {
+      "term": "Pokonać partię włoską",
+      "what": "Czarna odpowiedź na partię włoską: odpowiedzieć na Gc4 przez …Sf6 i …Gc5, grać …d6/…O-O i uderzyć w centrum c3–d4 przez …d5 lub …Sxe4.",
+      "why": "Uczysz się, że centrum włoskie kosztuje tempo: kontratakuj w centrum, oddawaj materiał, gdy trzeba, i nigdy nie broń się biernie przed sztuczkami na f7.",
+      "features": "Rozpoznasz ją po …Sf6/…Gc5/…d6/…O-O przeciw Gc4/c3/d4. Plany czarnych: …d5 przeciw wczesnemu d4, …Sxe4 z …d5, …Sa5/…c6 dla stępienia gońca i wariant dwóch skoczków …Sa5/…c6. Plany białych: Pianissimo d3, c3/d4, Wątroba z Sg5 i Evans b4. Kolejność: …Sf6 przed …Gc5 w dwóch skoczkach, a …d6 wspiera zarówno …O-O, jak i …d5. Pułapki: Traxler …Gxf2+, …Sxd5 przeciw Wątrobie i …Hg5 przeciw Szylingowi Blackburne'a.",
+      "match": [
+        "pokonać partię włoską",
+        "anti-włoska",
+        "przeciw włoskiej"
+      ]
+    },
+    "beat-vienna-system": {
+      "term": "Pokonać partię wiedeńską",
+      "what": "Czarna odpowiedź na partię wiedeńską: odpowiedzieć na f4 przez …d5, rozbroić Hh5 przez …Sxe4/…Sd6 i pozostać aktywnym przeciw spokojnym strukturom.",
+      "why": "Uczy cię odpowiadać na agresję kontrą w centrum: f4 w partii wiedeńskiej osłabia króla, a …d5/…Sxe4 zamieniają ten koszt w twoją inicjatywę.",
+      "features": "Rozpoznasz ją po białych Sc3/f4, hetmanie na f3 lub h5, przeciw …Sf6/…d5/…Ge7. Plany czarnych: …d5 przeciw f4, …f5 i …Ge7 przeciw gambitowi, …Sxe4/…Sd6 przeciw Hh5 (Frankenstein–Dracula) i …d6/…O-O przeciw Sf3. Plany białych: fxe5, d4, Hg3 i sieć na hetmana. Kolejność: …d5 natychmiast przeciw f4, a …Sxe4 tylko gdy następuje …d5. Pułapki: …d5 widłami po nieostrożnym Sxe4 i …Hd4/…Hxf2+ w linii kopiowania.",
+      "match": [
+        "pokonać partię wiedeńską",
+        "anti-wiedeńska",
+        "przeciw wiedeńskiej"
+      ]
+    },
+    "beat-caro-kann-system": {
+      "term": "Pokonać Caro-Kann",
+      "what": "Plan białych przeciw Caro-Kann: dwa skoczki z Sf3 i Sc3, Ge2 przeciw związaniu, d4 i e5, potem Sg5 bijący osłabione e6/f7.",
+      "why": "Pokazuje, jak karać solidną obronę, odrzucając jej spokojny scenariusz: zdobądź przestrzeń przez e5, wymień dobrego gońca czarnych i graj przeciw murowi c6/d5.",
+      "features": "Rozpoznasz po białych Sf3/Sc3, pionach e4/d4/e5, Ge2 i Sg5, przeciw czarnym c6/d5/e6 i związaniu …Gg4. Plany białych: Ge2 nie osłabia h3 i pozwala skoczkowi odbić, d4 wchodzi tylko z podparciem, e5 spycha Sf6 i odbiera mu f6/d6, a Sg5 celuje w e6/f7; jeśli król czarnych zostanie w centrum, linia e staje się siecią matową. Plany czarnych: …dxe4 i …Sf6/…Sd7, …Gxf3 psujące piony, …c5 w d4 oraz …Ge7/…O-O. Kolejność: Sf3 przed Sc3, Ge2 przed d4 przy związaniu i e5, zanim czarne uwolnią się przez …c5. Pułapki: czarny uścisk …Gxf3 i białe sieci Sg5/Sd6 po otwarciu linii e.",
+      "match": [
+        "pokonać caro-kann",
+        "przeciw caro-kann",
+        "anti-caro-kann"
+      ]
+    },
+    "beat-queens-gambit-system": {
+      "term": "Pokonać gambit hetmański",
+      "what": "Czarna odpowiedź na gambit hetmański: wziąć c4 i oddać go na własnych warunkach, trzymać d5 przez …c6/…e6, potem uderzyć w d4 przez …c5 lub …dxc4.",
+      "why": "Uczy, jak odpowiadać na otwarcie nacisku konkretnymi planami zamiast biernej obrony, i jak radzić sobie z atakiem mniejszością Carlsbad przez …Se4.",
+      "features": "Rozpoznasz po czarnych pionach d5/c6/e6, …dxc4 i …b5, …Ge7/…O-O, …Sbd7 i …Wc8, przeciw białemu Gg5 i jego pionowi c4. Plany czarnych: …dxc4, gdy Gxc4 kosztuje białe tempo, …b5 zdobywające przestrzeń, …c5 w d4 (Tarrasch), …Se4 przeciw atakowi mniejszością i wymiana właściwych figur. Plany białych: atak mniejszością b4–b5, centralne e4 i izolowany pion d. Kolejność: …dxc4 po zobowiązaniu się gońca białych, …c6 przed …e6, jeśli goniec ma pozostać wolny, i …Se4, zanim dotrze b5. Pułapki: przedwczesne bicie c5 białych, kuszące bicie na e4 i związania skoczka f6.",
+      "match": [
+        "pokonać gambit hetmański",
+        "przeciw gambitowi hetmańskiemu",
+        "anti-gambit hetmański"
+      ]
+    },
+    "beat-slav-system": {
+      "term": "Pokonać Słowiańską",
+      "what": "Biała odpowiedź na słowiańską: wolna słowiańska z e3, cxd5, Hb3 i Gb5+, która fiksuje d5, wymienia dobrego gońca czarnych i przełamuje przez e4.",
+      "why": "Pokazuje, jak atakować solidną strukturę przez fiksowanie słabego piona i użycie linii c oraz przełamania e4, zamiast pozwolić …b5–…c4 uwięzić gońca.",
+      "features": "Rozpoznasz po białych pionach d4/c4/e3, Sf3/Sc3, Gb5+ lub Gc4 i Hb3, przeciw czarnym d5/c6 i Gf5. Plany białych: cxd5 fiksuje d5 jako cel, Hb3 bije b7 i d5, Gb5+ wymienia skoczka c6 lub wymusza …Sc6, Gc2 cofa się przed …c4, a e4 jest wyzwalającym przełamaniem. Plany czarnych: …Gf5 przed …e6, …dxc4 z …b5–…c4 więżącym gońca, …e6/…Ge7/…O-O i …Sbd7. Kolejność: e3 najpierw utrzymuje wolną słowiańską, cxd5 przed konsolidacją czarnych i Gc2 przed …c4. Pułapki: pułapka na gońca …b5–…c4, …Hb6 wymieniające hetmany i skoki …Se4.",
+      "match": [
+        "pokonać słowiańską",
+        "przeciw słowiańskiej",
+        "anti-słowiańska"
+      ]
+    },
+    "beat-french-system": {
+      "term": "Pokonać Francuską",
+      "what": "Biała odpowiedź na francuską: Tarrasch z 3.Sd2, który wspiera e4, zostawia c3 wolne i omija związanie …Gb4, a potem wymienia na d5, by atakować izolowanego piona.",
+      "why": "Pokazuje, jak kazać zapłacić solidnemu murowi: uniknij związania, zostaw czarnym piona d5 bez partnera i kontroluj pole przed nim.",
+      "features": "Rozpoznasz po białych Sd2/Sgf3, pionach e4/d4, Gb5 i roszadzie, przeciw czarnym e6/d5/c5. Plany białych: exd5 fiksuje izolowanego piona d5, Gb5 naciska, dxc5 i Sb3 blokują pole przed nim, a gra toczy się na linii e i przekątnej h7. Plany czarnych: …Ha5+ jako widełki, …cxd4 otwierające centrum, …Sge7/…Gd6 i …f6 przeciw e5. Kolejność: Sd2 przed Sf3 unika …Gb4, exd5 tylko gdy odbicie zostawia izolaka, a c3 pozostaje wolne dla piona. Pułapki: czarne …Ha5+ i białe ataki na linii e i h7.",
+      "match": [
+        "pokonać francuską",
+        "przeciw francuskiej",
+        "anti-francuska"
+      ]
+    },
+    "beat-kings-indian-system": {
+      "term": "Pokonać królewsko-indyjską",
+      "what": "Biała odpowiedź na królewsko-indyjską: klasyczny zacisk z d5 zamykającym centrum, Se1–d3 przestawiającym skoczka i plan na skrzydle hetmańskim przed burzą czarnych.",
+      "why": "Uczy cierpliwego wykorzystania przewagi przestrzeni: zamknij centrum, przestaw najgorszą figurę i ścigaj się na skrzydle hetmańskim, zamiast panikować na …f5.",
+      "features": "Rozpoznasz po białych pionach d5/e4/c4, Ge2/Ge3 i Se1–d3, przeciw …e5/…f5, Gg7 i Se7/Sd7 czarnych. Plany białych: d5 zamyka centrum, Se1–d3 broni i uwalnia figury, ekspansja b4/c5 na skrzydle hetmańskim, exf5 lub h3 przeciw burzy, Ge3 wymienia goniec ciemnopolowy. Plany czarnych: …f5–f4 i …g5–g4, przestawienia …Sf6/…Sd7 oraz …c5/…e6 otwierające centrum przeciw zaciskowi. Kolejność: d5 przed …f5, Se1 przed burzą i Ge3 przed sztuczkami …Sg4. Pułapki: …Sxe4/…Hh4+ przeciw Gh6, poświęcenia …g3 i białe przełamanie na skrzydle hetmańskim.",
+      "match": [
+        "pokonać królewsko-indyjską",
+        "przeciw królewsko-indyjskiej",
+        "anti-królewsko-indyjska"
+      ]
+    },
+    "beat-nimzo-system": {
+      "term": "Pokonać nimzo-indyjską",
+      "what": "Biała odpowiedź na nimzo-indyjską: 4.Hc2 i a3, które utrzymują zdrowe piony, wygrywają parę gońców i pozwalają grać na linii c oraz w centrum.",
+      "why": "Pokazuje, jak odmówić nimzo-indyjskiej transakcji: jeśli piony pozostaną zdrowe, dwa gońce stają się bronią długoterminową, a piony hetmańskie czarnych celem.",
+      "features": "Rozpoznasz po białych Hc2, a3 i Hxc3, Ge2/O-O oraz ekspansji b4/e4, przeciw …Gxc3, …b6/…Gb7 i …d6/…Sbd7. Plany białych: a3 wymusza wymianę na twoich warunkach, Hxc3 odbija, ekspansja b4 i e4, nacisk na linii c oraz Sh3/Ge2 przeciw …Se4/…f5. Plany czarnych: …c5/…Sa6, …Se4–…f5 duszące gońca, …d5 i …e5. Kolejność: Hc2 przed a3, a3 tylko po …O-O i b4, zanim czarne zablokują c5. Pułapki: przynęta …c5–…Sa6, zacisk …Se4–…f5 i szkody strukturalne …Gxc3.",
+      "match": [
+        "pokonać nimzo-indyjską",
+        "przeciw nimzo-indyjskiej",
+        "anti-nimzo-indyjska"
+      ]
+    },
+    "beat-sicilian-system": {
+      "term": "Pokonać sycylijską",
+      "what": "Biała odpowiedź na sycylijską: 2.c3, które wspiera d4, odpowiada na …cxd4 przez cxd4 i omija teorię otwartej sycylijskiej.",
+      "why": "Jeden ruch daje pełne centrum i wyprowadza czarne z przygotowanych linii; uczysz się rozpoznawać izolowanego piona d, łańcuch z e5 i mur w stylu francuskim.",
+      "features": "Rozpoznasz po białych pionach e4/d4, wymienionym pionie c3, Sf3/Sc3 i Ge2, przeciw …d5/…Sc6/…Gg4/…e6 czarnych. Plany białych: exd5 i d4 dla izolaka, e5 przeciw …Sf6, Gc4/Gb3 przeciw …Sc6 oraz pułapki Ha4+/Gb5+. Plany czarnych: …d5, …Sf6 z …Sd5, …e6, pułapka na gońca …c4 i polowanie na hetmana …Ha4+. Kolejność: c3 w drugim ruchu, d4 przed blokadą czarnych i Sf3 przed e5. Pułapki: pułapka na gońca …c4, …Ha4+ oraz białe widełki Ha4+, pułapka materialna Gb5+ i mat wędrującego skoczka.",
+      "match": [
+        "pokonać sycylijską",
+        "przeciw sycylijskiej",
+        "anti-sycylijska"
+      ]
+    },
+    "beat-dutch-system": {
+      "term": "Pokonać Holenderską",
+      "what": "Biała odpowiedź na holenderską: g3 i Gg2 na wielkiej przekątnej, c4 i d5 zaciskające centrum oraz gra na skrzydle hetmańskim przeciw ciemnym polom osłabionym przez …f5.",
+      "why": "Pokazuje, jak karać agresywny system skrzydłowy: …f5 oddaje e5 i ciemne pola, więc zaciskaj d5, wymieniaj gońce ciemnopolowe i rozwijaj się na skrzydle hetmańskim.",
+      "features": "Rozpoznasz po białych pionach d4/c4, fianchetto Gg2, Sf3/Sc3 i zacisku d5, przeciw …f5/…Sf6/…g6/…Gg7 lub …e6/…d5. Plany białych: d5 zaciska e6/c6, ekspansja b3/a4/b4 na skrzydle hetmańskim, Gg5/Ge3 do wymiany gońca ciemnopolowego, dxe5 przeciw …e5 i b5 przeciw …Hh5/…g5. Plany czarnych: przełamanie …e5, …He8/…Sc6, atak …Hh5 i …g5 oraz …Se4 ze Stonewalla. Kolejność: g3 przed c4, d5 przed …e5 czarnych i b3 dla utrzymania gońca. Pułapki: …Sxe4, gdy e4 jest słabe, …g4 przeciw h3, oraz dxe5 wygrywające piona, gdy …e5 jest przedwczesne.",
+      "match": [
+        "pokonać holenderską",
+        "przeciw holenderskiej"
+      ]
+    },
+    "beat-pirc-system": {
+      "term": "Pokonać Pirca",
+      "what": "Biała odpowiedź na Pirca: fianchetto-Pirc z g3, Gg2, Sge2, h3 i Ge3 — elastyczny zacisk, który utrzymuje centrum i wielką przekątną.",
+      "why": "Pokazuje, jak odebrać Pircowi kontrgrę: nie przestrzelaj centrum, utrzymuj je solidne, zaciskaj d5 i używaj wielkiej przekątnej oraz skrzydła hetmańskiego.",
+      "features": "Rozpoznasz po białych pionach e4/d4, fianchetto Gg2, Sge2, h3/Ge3 i roszadzie, przeciw …d6/…g6/…Gg7/…e5/…Sc6/…We8 czarnych. Plany białych: h3 powstrzymuje …Gg4, Ge3 wspiera d4 i przygotowuje d5, po …exd4 Sxd4, zacisk d5 i gra na skrzydle hetmańskim. Plany czarnych: …e5 w d4, …exd4 i nacisk …We8, …c6/…b5–…b4, …Gg4 wymieniające skoczka i …Sbd7. Kolejność: g3 przed Sf3 dla wielkiej przekątnej, Sge2 dla elastyczności f4/d4 i h3 przed …Gg4. Pułapki: przynęta …b5–…b4, …Gg4 i biały zacisk e5/d5.",
+      "match": [
+        "pokonać pirca",
+        "przeciw pircowi"
+      ]
+    },
+    "beat-stonewall-system": {
+      "term": "Pokonać Stonewall",
+      "what": "Czarna odpowiedź na Stonewall: uderzyć w d4 przez …c5, wyzwać atakującego Gd3 przez …Gd6 i wykorzystać dziurę na e4, którą zostawiają piony e3/f4.",
+      "why": "Pokazuje, jak rozbroić stałą strukturę atakującą: wymień gońca celującego w h7, ustaw d4 jako cel i postaw figurę na e4, zanim nadejdzie atak.",
+      "features": "Rozpoznasz po białych pionach d4/e3/f4, Gd3, Sf3/Sd2, przeciw …d5/…e6/…c5/…Gd6/…b6 i roszadzie czarnych. Plany czarnych: …c5 w d4, …cxd4 i …Gxd3 usuwające atakującego, …Se4/…Sd7 do e4, …b6/…Gb7 oraz …f5/…e5 w odpowiednim momencie. Plany białych: Se5, Wf3–h3, Hf3/Hh5, Gxh7+ i g4. Kolejność: …c5 przed ukończeniem muru, …Gd6 przed …b6 i …Se4 tylko gdy e4 naprawdę jest dziurą. Pułapki: grecki podarunek Gxh7+ i burza g4; taktyka …Sxe4 przeciw luźnemu centrum.",
+      "match": [
+        "pokonać stonewall",
+        "przeciw stonewallowi"
+      ]
+    },
+    "beat-catalan-system": {
+      "term": "Pokonać Katalońską",
+      "what": "Czarna odpowiedź na katalońską: przyjąć c4, oddać je na własnych warunkach, wymienić silnego Gg2 przez …Gc6 i przełamać …c5.",
+      "why": "Pokazuje, jak neutralizować system wielkiej przekątnej: usuń gońca dającego katalońskiej nacisk, ustaw d4 przez …c5 i wykorzystaj dziury, które …a6/…b5 zostawiają na skrzydle hetmańskim.",
+      "features": "Rozpoznasz po białych pionach d4/c4/g3, Gg2 i Hc2, przeciw …d5/…e6/…dxc4/…a6/…Gd7/…Gc6 czarnych. Plany czarnych: …dxc4 otwiera przekątną i oddaje piona, …Gc6 wymienia Gg2, …c5 w d4, …b5/…Gb7 daje przestrzeń na skrzydle hetmańskim, …Sd7/…Wc8. Plany białych: Hxc4, e4, Wd1, Se5 i dziury po a4. Kolejność: …dxc4 dopiero po …Ge7/O-O, …a6/…Gd7 przygotowuje …Gc6, a …c5 przed e4 białych. Pułapki: białe poświęcenie jakości Se5/Sxc6 i bxa6; trzymanie c4 przez …b5 to przynęta, której trzeba unikać.",
+      "match": [
+        "pokonać katalońską",
+        "przeciw katalońskiej"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1375 @@
+{
+  "glossary": {
+    "development": {
+      "term": "Rozwój figur",
+      "what": "Wyprowadzanie figur z pól startowych na użyteczne pozycje, zwłaszcza skoczków i gońców, zanim rozpocznie się walka.",
+      "why": "Każda figura pozostawiona w domu to figura, którą przeciwnik może zignorować; rozwijaj się z groźbą lub jasnym celem, aby nie tracić tempa.",
+      "match": [
+        "rozwój figur",
+        "rozwój",
+        "rozwinięty",
+        "nierozwinięty",
+        "opóźniony rozwój"
+      ]
+    },
+    "tempo": {
+      "term": "Tempo",
+      "what": "Jedna jednostka czasu — w praktyce jeden ruch — zyskana, gdy zmuszasz przeciwnika do reakcji zamiast realizacji własnego planu.",
+      "why": "Zyskuj tempa ruchami forsującymi i rozwojem; trać je, ruszając tę samą figurę dwa razy lub goniąc pionki hetmanem.",
+      "match": [
+        "tempo",
+        "tempa",
+        "zyskać tempo",
+        "tracić tempo",
+        "w tempie"
+      ]
+    },
+    "initiative": {
+      "term": "Inicjatywa",
+      "what": "Strona, która stawia groźby i zmusza przeciwnika do reakcji, posiada inicjatywę.",
+      "why": "Wykorzystuj inicjatywę, by poprawiać pozycję, gdy przeciwnik się broni; jeśli nie możesz dalej grozić, inicjatywa może przejść na niego jednym ruchem.",
+      "match": [
+        "inicjatywa",
+        "przejąć inicjatywę",
+        "utrzymać inicjatywę",
+        "stracić inicjatywę",
+        "posiadać inicjatywę"
+      ]
+    },
+    "centre-control": {
+      "term": "Kontrola centrum",
+      "what": "Atakowanie lub zajmowanie czterech centralnych pól (d4, e4, d5, e5), aby twoje figury mogły poruszać się swobodnie, a figury przeciwnika nie.",
+      "why": "Figury umieszczone w centrum docierają na oba skrzydła; kontroluj centrum, zanim rozpoczniesz atak na skrzydle, inaczej twój atak zabraknie przestrzeni.",
+      "match": [
+        "kontrola centrum",
+        "kontrolować centrum",
+        "walka o centrum",
+        "opanowanie centrum",
+        "centrum"
+      ]
+    },
+    "classical-centre": {
+      "term": "Centrum klasyczne",
+      "what": "Centrum zbudowane z pionków na d4 i e4 (lub d5 i e5), tworzące szeroki mur, który zajmuje przestrzeń i otwiera linie dla figur za nim.",
+      "why": "Centrum klasyczne daje przestrzeń i łatwy rozwój, ale jest też celem; bądź gotów na przebicia pionkowe, które podważą jego podstawę.",
+      "match": [
+        "centrum klasyczne",
+        "klasyczne centrum",
+        "pełne centrum pionkowe",
+        "dwa pionki obok siebie",
+        "centrum pionkowe"
+      ]
+    },
+    "hypermodern-centre": {
+      "term": "Centrum hipernowoczesne",
+      "what": "Nowoczesne podejście, które pozwala przeciwnikowi zbudować duże centrum pionkowe, a następnie atakuje je figurami i przebiciami pionkowymi ze skrzydeł.",
+      "why": "Nie zajmuj centrum automatycznie; jeśli możesz uderzyć w centrum przeciwnika przez ...c5 lub ...e5, jego przestrzeń może stać się ciężarem.",
+      "match": [
+        "hipernowoczesność",
+        "centrum hipernowoczesne",
+        "szkoła hipernowoczesna",
+        "podejście hipernowoczesne",
+        "hipermodernizm"
+      ]
+    },
+    "space-advantage": {
+      "term": "Przewaga przestrzenna",
+      "what": "Posiadanie więcej miejsca dla figur, ponieważ twoje pionki są bardziej wysunięte lub pionki przeciwnika są cofnięte.",
+      "why": "Przestrzeń pozwala przerzucać figury między skrzydłami; jeśli masz mniej przestrzeni, wymieniaj figury i uwalniaj pola przebiciami pionkowymi zamiast tłoczyć własną armię.",
+      "match": [
+        "przewaga przestrzenna",
+        "więcej przestrzeni",
+        "przewaga w przestrzeni",
+        "zyskać przestrzeń",
+        "ograniczona przestrzeń"
+      ]
+    },
+    "castle-early": {
+      "term": "Wczesna roszada",
+      "what": "Roszada w ciągu pierwszych około dziesięciu ruchów, zwykle po to, by wyprowadzić króla z centrum i połączyć wieże.",
+      "why": "Król bez roszady jest celem; zrób roszadę, zanim otworzysz linie, chyba że pozycja daje konkretny powód, by trzymać króla w centrum.",
+      "match": [
+        "wczesna roszada",
+        "roszować wcześnie",
+        "zrobić roszadę",
+        "schować króla",
+        "król w bezpiecznym miejscu"
+      ]
+    },
+    "knights-before-bishops": {
+      "term": "Skoczki przed gońcami",
+      "what": "Zasada debiutowa: rozwijaj skoczki przed gońcami, ponieważ najlepsze pole skoczka jest jaśniejsze niż pole gońca.",
+      "why": "Gońce mają kilka dobrych przekątnych i mogą poczekać; zbyt wczesne wyprowadzenie gońca pozwala przeciwnikowi zyskać tempo przez atak na niego.",
+      "match": [
+        "skoczki przed gońcami",
+        "skoczek przed gońcem",
+        "najpierw skoczki",
+        "rozwijać skoczki najpierw",
+        "rozwój skoczków"
+      ]
+    },
+    "dont-move-piece-twice": {
+      "term": "Nie ruszaj tej samej figury dwa razy",
+      "what": "Zasada przeciw marnowaniu dwóch ruchów na tę samą figurę w debiucie, gdy inne figury pozostają nierozwinięte.",
+      "why": "Każdy dodatkowy ruch jedną figurą daje przeciwnikowi wolny ruch gdzie indziej; powtarzaj ruch figury tylko wtedy, gdy wygrywa materiał lub powstrzymuje realną groźbę.",
+      "match": [
+        "ruszać figurę dwa razy",
+        "ta sama figura dwa razy",
+        "ruch tą samą figurą",
+        "nie ruszać tej samej figury",
+        "powtarzanie ruchu figury"
+      ]
+    },
+    "early-queen": {
+      "term": "Wczesny hetman",
+      "what": "Wyprowadzenie hetmana przed lekkimi figurami, gdzie skoczki i gońce przeciwnika mogą go atakować i zyskiwać czas.",
+      "why": "Hetman goniony po całej szachownicy traci tempa i może stać się celem; rozwijaj go tylko wtedy, gdy ma bezpieczne pole i konkretny cel.",
+      "match": [
+        "wczesny hetman",
+        "hetman wychodzi wcześnie",
+        "wyprowadzać hetmana",
+        "przedwczesny hetman",
+        "hetman w debiucie"
+      ]
+    },
+    "connect-rooks": {
+      "term": "Połączyć wieże",
+      "what": "Oczyszczenie ostatniej linii między wieżami, zwykle przez roszadę oraz rozwój hetmana i gońców, aby wieże broniły się nawzajem.",
+      "why": "Połączone wieże są gotowe walczyć o otwarte linie; dopóki nie są połączone, taktyka na ostatniej linii może wygrać jedną z nich.",
+      "match": [
+        "połączyć wieże",
+        "połączone wieże",
+        "połączenie wież",
+        "wieże połączone",
+        "niepołączone wieże"
+      ]
+    },
+    "repertoire": {
+      "term": "Repertuar debiutowy",
+      "what": "Przygotowany zestaw debiutów, które znasz na tyle dobrze, by bez wymyślania ruchów przy szachownicy dojść do grywalnej gry środkowej.",
+      "why": "Mały, dobrze zrozumiały repertuar bije szeroki i powierzchowny; znaj typowe plany, nie tylko pierwszych dziesięć ruchów.",
+      "match": [
+        "repertuar debiutowy",
+        "repertuar",
+        "repertuary",
+        "własny repertuar",
+        "dobór debiutów"
+      ]
+    },
+    "transposition": {
+      "term": "Transpozycja",
+      "what": "Osiągnięcie tej samej pozycji przez inną kolejność ruchów, często przechodząc między debiutami.",
+      "why": "Transpozycje pozwalają kierować grę do swojego repertuaru i unikać niechcianych wariantów; sprawdź, czy kolejność ruchów nie daje przeciwnikowi dodatkowej opcji.",
+      "match": [
+        "transpozycja",
+        "transpozycje",
+        "transponować",
+        "przechodzić przez transpozycję",
+        "droga transpozycyjna"
+      ]
+    },
+    "theory": {
+      "term": "Teoria debiutów",
+      "what": "Opublikowana analiza ruchów debiutowych, planów i znanych pułapek.",
+      "why": "Teoria oszczędza czas i uczy typowych planów, ale pamięciowe opanowanie ruchów bez zrozumienia zawodzi, gdy przeciwnik wychodzi z książki.",
+      "match": [
+        "teoria debiutów",
+        "teoria",
+        "wariant teoretyczny",
+        "linia teoretyczna",
+        "teoretyczne analizy"
+      ]
+    },
+    "novelty": {
+      "term": "Nowinka teoretyczna",
+      "what": "Nowy ruch w znanej pozycji debiutowej, nieodnotowany w publikowanej teorii.",
+      "why": "Nowinka ma znaczenie tylko wtedy, gdy prowadzi do pozycji, którą rozumiesz; nie graj dziwnego ruchu tylko po to, by wyjść z książki.",
+      "match": [
+        "nowinka teoretyczna",
+        "nowinka",
+        "nowość teoretyczna",
+        "nowy pomysł w debiucie",
+        "odkrycie teoretyczne"
+      ]
+    },
+    "move-order": {
+      "term": "Kolejność ruchów",
+      "what": "Sekwencja, w jakiej grasz ruchy debiutowe, która może zmienić dostępne struktury i opcje.",
+      "why": "Te same ruchy w innej kolejności mogą umożliwić lub uniemożliwić transpozycję; znaj kolejności ruchów, od których zależy twój repertuar.",
+      "match": [
+        "kolejność ruchów",
+        "porządek ruchów",
+        "kolejność posunięć",
+        "dobra kolejność ruchów",
+        "zmiana kolejności ruchów"
+      ]
+    },
+    "gambit": {
+      "term": "Gambit",
+      "what": "Debiut, w którym jedna strona oddaje pionka lub więcej za szybszy rozwój i otwarte linie.",
+      "why": "Gambit to rekompensata, nie magia; przyjmuj go tylko wtedy, gdy możesz dokończyć rozwój i sprostać groźbie, a dawaj go tylko wtedy, gdy wiesz, jak wykorzystać czas.",
+      "match": [
+        "gambit",
+        "gambity",
+        "wariant gambitowy",
+        "linia gambitowa",
+        "gra gambitowa"
+      ]
+    },
+    "opening-principles": {
+      "term": "Zasady debiutu",
+      "what": "Praktyczne reguły pierwszych ruchów: kontroluj centrum, rozwijaj figury, rób roszadę, łącz wieże i unikaj niepotrzebnych ruchów pionkami.",
+      "why": "Przestrzeganie zasad chroni króla i utrzymuje figury aktywne; łam je tylko dla konkretnej taktyki lub znanego powodu teoretycznego.",
+      "match": [
+        "zasady debiutu",
+        "zasady gry debiutowej",
+        "reguły debiutu",
+        "podstawowe zasady debiutu",
+        "pryncypia debiutu"
+      ]
+    },
+    "fianchetto": {
+      "term": "Fianchetto",
+      "what": "Rozwinięcie gońca na długą przekątną przez ruch pionkiem skoczka o jedno pole (g3/Gg2, b3/Gb2, ...g6/...Gg7).",
+      "why": "Goniec panuje nad całą długą przekątną i broni króla; ale ruch pionkiem zostawia dziury (f3/h3 lub f6/h6) — wymień tego gońca, a te pola staną się słabe.",
+      "match": [
+        "fianchetto",
+        "fianchettować",
+        "goniec fianchettowany",
+        "rozwój fianchetto",
+        "gra fianchetto"
+      ]
+    },
+    "lead-in-development": {
+      "term": "Przewaga w rozwoju",
+      "what": "Posiadanie większej liczby rozwiniętych bierek niż przeciwnik, dzięki czemu twoja armia jest gotowa do ataku, podczas gdy jego bierki wciąż stoją na początkowych polach.",
+      "why": "Przewaga w rozwoju jest tymczasowa; wykorzystaj ją, aby otworzyć linie i zaatakować, ponieważ gdy przeciwnik dogoni cię w rozwoju, dodatkowa aktywność znika.",
+      "match": [
+        "przewaga w rozwoju",
+        "wyprzedzenie w rozwoju",
+        "lepszy rozwój",
+        "szybszy rozwój",
+        "więcej rozwiniętych bierek"
+      ]
+    },
+    "centralisation": {
+      "term": "Centralizacja",
+      "what": "Przesuwanie bierek w stronę centrum, gdzie kontrolują więcej pól i mogą szybko przenosić się na oba skrzydła.",
+      "why": "Zcentralizowana bierka jest zwykle warta więcej niż bierka na skraju; centralizuj, zanim zdecydujesz się na atak na skrzydle.",
+      "match": [
+        "centralizacja",
+        "centralizować",
+        "zcentralizowana bierka",
+        "kontrola centrum",
+        "bierki w centrum"
+      ]
+    },
+    "main-line": {
+      "term": "Wariant główny",
+      "what": "Najbardziej znane i najczęściej analizowane rozwinięcie debiutu.",
+      "why": "Warianty główne to punkt odniesienia, a nie cel; poznaj idee, które za nimi stoją, aby radzić sobie z wariantami pobocznymi, które przeciwnicy faktycznie grają.",
+      "match": [
+        "wariant główny",
+        "warianty główne",
+        "linia główna",
+        "główna kontynuacja"
+      ]
+    },
+    "sideline": {
+      "term": "Wariant poboczny",
+      "what": "Mniej analizowane rozwinięcie debiutu, często wybierane, aby uniknąć teorii wariantu głównego.",
+      "why": "Warianty poboczne mogą być silne, jeśli znasz plany; nie zakładaj, że wariant poboczny jest zły tylko dlatego, że nie jest główny.",
+      "match": [
+        "wariant poboczny",
+        "warianty poboczne",
+        "linia poboczna",
+        "rzadki wariant"
+      ]
+    },
+    "countergambit": {
+      "term": "Kontrgambit",
+      "what": "Gambit zagrany przez stronę, która staje w obliczu gambitu, polegający na oddaniu materiału w zamian za przejęcie inicjatywy.",
+      "why": "Kontrgambit może obrócić przygotowanie przeciwnika przeciwko niemu, ale tylko jeśli wiesz, gdzie trafią twoje bierki po zwrocie materiału.",
+      "match": [
+        "kontrgambit",
+        "kontrgambity",
+        "kontr-gambit",
+        "przeciwgambit"
+      ]
+    },
+    "king-in-the-centre": {
+      "term": "Król w centrum",
+      "what": "Król, który nie zrobił roszady i wciąż stoi na polu startowym lub w środku szachownicy.",
+      "why": "Centrum to najniebezpieczniejsze miejsce dla króla, gdy otwierają się linie; rób roszadę wcześnie lub utrzymuj centrum zamknięte, dopóki tego nie zrobisz.",
+      "match": [
+        "król w centrum",
+        "król bez roszady",
+        "król w środku",
+        "niezroszowany król"
+      ]
+    },
+    "pawn-centre": {
+      "term": "Centrum pionowe",
+      "what": "Centrum utworzone przez piony, zwykle na d4/e4 lub d5/e5, a nie tylko przez bierki.",
+      "why": "Centrum pionowe zajmuje przestrzeń, ale może być atakowane; zdecyduj, czy utrzymać je bierkami, czy podważyć przełamaniem pionowym.",
+      "match": [
+        "centrum pionowe",
+        "centrum z pionów",
+        "piony centralne",
+        "pionowe centrum"
+      ]
+    },
+    "big-centre": {
+      "term": "Duże centrum",
+      "what": "Rozległe centrum pionowe, często z trzema lub czterema pionami w rzędzie, zajmujące dużo przestrzeni.",
+      "why": "Duże centrum jest silne, dopóki stoi, ale każde posunięcie pionem zostawia za sobą słabe pola; miej plan na przełamania pionowe, które je uderzą.",
+      "match": [
+        "duże centrum",
+        "szerokie centrum",
+        "rozległe centrum pionowe",
+        "masywne centrum"
+      ]
+    },
+    "strong-centre": {
+      "term": "Silne centrum",
+      "what": "Centrum dobrze bronione i trudne do podważenia, zwykle wspierane bierkami i niezbyt rozciągnięte.",
+      "why": "Silne centrum daje swobodę ataku na oba skrzydła; nie osłabiaj go niepotrzebnymi posunięciami pionów.",
+      "match": [
+        "silne centrum",
+        "solidne centrum",
+        "mocne centrum",
+        "stabilne centrum"
+      ]
+    },
+    "flank-opening": {
+      "term": "Debiut skrzydłowy",
+      "what": "Debiut, w którym pierwsze posunięcia są na skrzydłach, a nie w centrum, np. 1.b3, 1.g3 lub 1.b4.",
+      "why": "Debiuty skrzydłowe często dążą do kontroli centrum z dystansu; jeśli lekkomyślnie zajmiesz centrum, skrzydłowy goniec może stać się potworem.",
+      "match": [
+        "debiut skrzydłowy",
+        "debiuty skrzydłowe",
+        "otwarcie skrzydłowe",
+        "gra na skrzydle"
+      ]
+    },
+    "closed-opening": {
+      "term": "Debiut zamknięty",
+      "what": "Debiut, w którym piony są zablokowane lub centrum pozostaje zamknięte, więc gra jest wolniejsza, a plany ważniejsze niż taktyka.",
+      "why": "W pozycjach zamkniętych o grze decyduje manewrowanie i przełamania pionowe; nie spiesz się z otwieraniem linii, jeśli bierki nie są gotowe.",
+      "match": [
+        "debiut zamknięty",
+        "debiuty zamknięte",
+        "gra zamknięta",
+        "pozycja zamknięta"
+      ]
+    },
+    "open-opening": {
+      "term": "Debiut otwarty",
+      "what": "Debiut z otwartymi liniami i niewielu pionami w centrum, gdzie dominuje aktywność bierek i taktyka.",
+      "why": "Pozycje otwarte karzą powolny rozwój; rozwijaj bierki z tempem i rób roszadę, zanim otworzą się linie.",
+      "match": [
+        "debiut otwarty",
+        "debiuty otwarte",
+        "gra otwarta",
+        "pozycja otwarta"
+      ]
+    },
+    "semi-open-opening": {
+      "term": "Debiut półotwarty",
+      "what": "Debiut, w którym jedna strona wysuwa pion, a druga odpowiada asymetrycznie, pozostawiając półotwarte lub niezrównoważone centrum.",
+      "why": "Debiuty półotwarte często prowadzą do struktur takich jak sycylijska czy francuska; poznaj typowe przełamania pionowe dla obu stron.",
+      "match": [
+        "debiut półotwarty",
+        "debiuty półotwarte",
+        "gra półotwarta",
+        "pozycja półotwarta"
+      ]
+    },
+    "pawn-structure": {
+      "term": "Struktura pionów",
+      "what": "Układ pionów, który ustala kontrolowane pola oraz linie, które otwierają lub blokują.",
+      "why": "Struktura pionów to szkielet pozycji; plany powinny wynikać ze struktury, ponieważ piony nie cofają się.",
+      "match": [
+        "struktura pionów",
+        "struktury pionów",
+        "szkielet pionowy",
+        "układ pionów"
+      ]
+    },
+    "pawn-chain": {
+      "term": "Łańcuch pionów",
+      "what": "Ukośna linia pionów, które się wzajemnie bronią, np. białe d4-e5 lub czarne d5-e6.",
+      "why": "Łańcuch wskazuje kierunek ataku; atakuj jego podstawę, a nie głowę, i wykorzystuj przestrzeń, którą daje na drugim skrzydle.",
+      "match": [
+        "łańcuch pionów",
+        "łańcuchy pionów",
+        "łańcuch pionowy",
+        "pionowy łańcuch"
+      ]
+    },
+    "base-of-the-chain": {
+      "term": "Podstawa łańcucha",
+      "what": "Najbardziej cofnięty pion łańcucha, ten, który wspiera resztę i nie może być broniony przez inny pion.",
+      "why": "Podstawa jest słabym punktem łańcucha; atakuj ją pionami lub bierkami, aby cały łańcuch się zawalił.",
+      "match": [
+        "podstawa łańcucha",
+        "podstawa łańcucha pionów",
+        "tylny pion łańcucha",
+        "baza łańcucha"
+      ]
+    },
+    "head-of-the-chain": {
+      "term": "Głowa łańcucha",
+      "what": "Przedni pion łańcucha, ten, który prowadzi natarcie i kontroluje najwięcej przestrzeni.",
+      "why": "Głowa jest silna, ale można ją zablokować; jeśli nie możesz atakować podstawy, blokuj głowę i powstrzymaj postęp łańcucha.",
+      "match": [
+        "głowa łańcucha",
+        "głowa łańcucha pionów",
+        "czoło łańcucha",
+        "przedni pion łańcucha"
+      ]
+    },
+    "pawn-break": {
+      "term": "Przełamanie pionowe",
+      "what": "Posunięcie pionem, które podważa strukturę pionów przeciwnika i otwiera linie, np. ...c5 lub ...f6.",
+      "why": "Przełamania pionowe zmieniają strukturę; przygotuj je bierkami i wybierz moment, gdy otwarte linie sprzyjają tobie.",
+      "match": [
+        "przełamanie pionowe",
+        "przełamania pionowe",
+        "ruch przełamujący",
+        "podważenie pionowe"
+      ]
+    },
+    "pawn-lever": {
+      "term": "Dźwignia pionowa",
+      "what": "Posunięcie pionem, które atakuje wrogiego piona i wymusza wymianę lub zmianę struktury, często na skraju centrum.",
+      "why": "Dźwignia to narzędzie do otwierania pozycji; oblicz, które bicie pionem zostawia ci lepszą strukturę.",
+      "match": [
+        "dźwignia pionowa",
+        "dźwignie pionowe",
+        "dźwignia",
+        "ruch dźwigniowy"
+      ]
+    },
+    "isolated-queens-pawn": {
+      "term": "Odosobniony pion hetmański",
+      "what": "Pion hetmański bez własnych pionów na sąsiednich kolumnach, więc nie może być broniony przez innego piona.",
+      "why": "Odosobniony pion hetmański daje aktywną grę bierkami i otwarte linie, ale w końcówce staje się celem; atakuj go lub wykorzystaj aktywność przed końcówką.",
+      "match": [
+        "odosobniony pion hetmański",
+        "odosobniony pion hetmana",
+        "odosobniony pion",
+        "izolowany pion hetmański"
+      ]
+    },
+    "hanging-pawns": {
+      "term": "Wiszące pionki",
+      "what": "Dwa sąsiadujące pionki, zwykle na c5 i d5, które nie są bronione przez inne pionki i mogą stać się słabe lub ruszyć razem do przodu.",
+      "why": "Wiszące pionki kontrolują wiele pól i mogą iść do przodu, ale są też celem; blokuj je i zmuszaj jeden do ruchu lub do stracenia.",
+      "match": [
+        "wiszące pionki",
+        "para wiszących pionków",
+        "wiszące centrum pionkowe",
+        "wiszące pionki centralne"
+      ]
+    },
+    "backward-pawn": {
+      "term": "Pionek cofnięty",
+      "what": "Pionek pozostający za sąsiednimi pionkami na półotwartej linii, którego nie może obronić inny pionek.",
+      "why": "Pionek cofnięty to trwały cel; zajmij pole przed nim figurą i atakuj go wieżami.",
+      "match": [
+        "pionek cofnięty",
+        "pionki cofnięte",
+        "cofnięty pionek",
+        "słaby pionek cofnięty"
+      ]
+    },
+    "doubled-pawns": {
+      "term": "Pionki zdwojone",
+      "what": "Dwa pionki tego samego koloru na tej samej linii, zwykle po biciu.",
+      "why": "Zdwojone pionki nie mogą się wzajemnie bronić i mogą blokować linię; wykorzystaj otwartą linię, którą tworzą, albo atakuj je, zanim ruszą.",
+      "match": [
+        "pionki zdwojone",
+        "zdwojone pionki",
+        "pionek zdwojony",
+        "kompleks zdwojonych pionków"
+      ]
+    },
+    "passed-pawn": {
+      "term": "Pionek wolny",
+      "what": "Pionek, przed którym na jego linii i na sąsiednich liniach nie ma wrogich pionków.",
+      "why": "Wolny pionek chce biec; wspieraj go królem i wieżą, a pionka wolnego przeciwnika blokuj, zanim stanie się groźny.",
+      "match": [
+        "pionek wolny",
+        "pionki wolne",
+        "wolny pionek",
+        "pionek przechodni"
+      ]
+    },
+    "protected-passed-pawn": {
+      "term": "Chroniony pionek wolny",
+      "what": "Pionek wolny broniony przez inny pionek, którego nie można zdobyć samą figurą.",
+      "why": "Chroniony pionek wolny wiąże figury przeciwnika; używaj go do zdobywania przestrzeni i zmuszania rywala do biernej obrony.",
+      "match": [
+        "chroniony pionek wolny",
+        "chronione pionki wolne",
+        "wspierany pionek wolny",
+        "pionek wolny z obroną pionkową"
+      ]
+    },
+    "outside-passed-pawn": {
+      "term": "Skrzydłowy pionek wolny",
+      "what": "Pionek wolny z dala od głównych działań, zwykle na skrzydle, gdzie przeciwnik nie ma pionków, by go zatrzymać.",
+      "why": "Skrzydłowy pionek wolny wygrywa końcówki, odciągając króla przeciwnika; w grze środkowej może odwracać figury od prawdziwego ataku.",
+      "match": [
+        "skrzydłowy pionek wolny",
+        "skrzydłowe pionki wolne",
+        "pionek wolny na skrzydle",
+        "oddalony pionek wolny"
+      ]
+    },
+    "connected-passed-pawns": {
+      "term": "Połączone pionki wolne",
+      "what": "Dwa lub więcej pionków wolnych na sąsiednich liniach, które wspierają się nawzajem podczas marszu.",
+      "why": "Połączone pionki wolne są bardzo silne, bo jedna figura nie zablokuje ich wszystkich; pchaj je razem i oczyszczaj drogę figurami.",
+      "match": [
+        "połączone pionki wolne",
+        "połączone wolne pionki",
+        "złączone pionki wolne",
+        "pionki wolne połączone"
+      ]
+    },
+    "pawn-majority": {
+      "term": "Przewaga pionkowa",
+      "what": "Posiadanie większej liczby pionków niż przeciwnik na jednym skrzydle lub w jednej części szachownicy.",
+      "why": "Przewaga pionkowa może stworzyć pionka wolnego; najpierw pchaj pionka bez przeciwstawnego pionka i traktuj przewagę jako atut długoterminowy.",
+      "match": [
+        "przewaga pionkowa",
+        "przewagi pionkowe",
+        "przewaga w pionkach",
+        "przewaga pionkowa na skrzydle królewskim"
+      ]
+    },
+    "pawn-minority": {
+      "term": "Mniejszość pionkowa",
+      "what": "Posiadanie mniejszej liczby pionków niż przeciwnik na skrzydle, często używane jako narzędzie ataku, a nie słabość.",
+      "why": "Mniejszość może atakować większość atakiem mniejszościowym; celem jest stworzenie słabego pionka w obozie przeciwnika, a nie wygranie liczby pionków.",
+      "match": [
+        "mniejszość pionkowa",
+        "mniejszości pionkowe",
+        "mniejszość w pionkach"
+      ]
+    },
+    "minority-attack": {
+      "term": "Atak mniejszościowy",
+      "what": "Atak mniejszości pionkowej na przewagę pionkową przeciwnika, typowy dla struktury Carlsbada z b4-b5.",
+      "why": "Atak mniejszościowy ustala pionki przeciwnika i tworzy pionka cofniętego; przeprowadź go, zanim rywal zacznie grę w centrum.",
+      "match": [
+        "atak mniejszościowy",
+        "ataki mniejszościowe",
+        "atak mniejszością pionkową",
+        "atak mniejszości pionkowej"
+      ]
+    },
+    "pawn-storm": {
+      "term": "Szturm pionkowy",
+      "what": "Szybkie natarcie kilku pionków w stronę króla przeciwnika, często przy roszadach na przeciwnych skrzydłach.",
+      "why": "Szturm pionkowy zdobywa przestrzeń i otwiera linie, ale każdy ruch pionkiem osłabia pola; szturmuj tylko wtedy, gdy twój król jest bezpieczny, a figury wspierają natarcie.",
+      "match": [
+        "szturm pionkowy",
+        "szturmy pionkowe",
+        "szturm pionków",
+        "lawina pionkowa"
+      ]
+    },
+    "pawn-islands": {
+      "term": "Wyspy pionkowe",
+      "what": "Oddzielne grupy pionków, liczone jako liczba łańcuchów pionków na szachownicy.",
+      "why": "Mniej wysp pionkowych oznacza mniej słabości; staraj się utrzymywać pionki połączone i zmuszaj przeciwnika do tworzenia wysp.",
+      "match": [
+        "wyspy pionkowe",
+        "wyspa pionkowa",
+        "wyspy pionków",
+        "izolowane grupy pionków"
+      ]
+    },
+    "weak-pawn": {
+      "term": "Słaby pionek",
+      "what": "Pionek trudny do obrony i narażony na atak, często izolowany, cofnięty lub zdwojony.",
+      "why": "Słabe pionki wiążą figury z obroną; atakuj je większą liczbą figur, niż przeciwnik może bronić, i unikaj tworzenia ich we własnym obozie.",
+      "match": [
+        "słaby pionek",
+        "słabe pionki",
+        "słabość pionkowa",
+        "słabości pionkowe",
+        "słaba struktura pionkowa"
+      ]
+    },
+    "pawn-hook": {
+      "term": "Hak pionkowy",
+      "what": "Pionek na trzeciej linii, którego może zaatakować wrogi pionek ruszający o dwa pola, tworząc zaczep dla szturmu pionkowego.",
+      "why": "Haki pionkowe podpowiadają, gdzie pchać pionki; hak na h3 lub g3 zaprasza ...h5 lub ...g5 i otwiera pozycję króla.",
+      "match": [
+        "hak pionkowy",
+        "haki pionkowe",
+        "pionek-hak",
+        "pionki-haki"
+      ]
+    },
+    "carlsbad-structure": {
+      "term": "Struktura Carlsbada",
+      "what": "Struktura gambitu hetmańskiego z białymi pionkami na d4/e3 i czarnymi na d5/e6/c6, często po wczesnym cxd5.",
+      "why": "Plany w strukturze Carlsbada są konkretne: białe grają b4-b5 dla ataku mniejszościowego, czarne ...e5 lub ...c5 dla kontrgry w centrum.",
+      "match": [
+        "struktura Carlsbada",
+        "struktury Carlsbada",
+        "formacja Carlsbada",
+        "uformowanie pionkowe Carlsbada"
+      ]
+    },
+    "maroczy-bind": {
+      "term": "Wiązanie Maróczego",
+      "what": "Struktura, w której białe pionki na c4 i e4 uciskają d5, ograniczając figury czarnych, typowa dla obrony sycylijskiej z wczesnym c4.",
+      "why": "Wiązanie daje białym przestrzeń i blokuje ...d5; czarne muszą je podkopywać przez ...b5 lub ...f5, zanim figury zostaną zduszone.",
+      "match": [
+        "wiązanie Maróczego",
+        "wiązanie Maroczy'ego",
+        "struktura Maróczego",
+        "układ Maróczego"
+      ]
+    },
+    "stonewall-structure": {
+      "term": "Struktura Stonewall",
+      "what": "Formacja pionkowa z pionkami na d4, e3 i f4 (lub ...d5, ...e6, ...f5), tworząca solidny mur i dziurę na e5/e4.",
+      "why": "Kamienny mur daje silne centrum i przestrzeń na skrzydle królewskim, ale dziura na e5/e4 i zły goniec są trwałe; wykorzystaj przestrzeń, zanim słabości zostaną obnażone.",
+      "match": [
+        "struktura Stonewall",
+        "formacja Stonewall",
+        "mur Stonewall",
+        "układ Stonewall"
+      ]
+    },
+    "hedgehog-structure": {
+      "term": "Struktura jeża",
+      "what": "Pozornie bierny układ z czarnymi pionkami na a6, b6, d6 i e6, figurami na trzech pierwszych liniach, czekający na przełamanie przez ...b5 lub ...d5.",
+      "why": "Jeż jest elastyczny: zaprasza przeciwnika do przodu, a potem uderza w wysunięte pionki przez ...b5 lub ...d5; nie myl go z czystą obroną.",
+      "match": [
+        "struktura jeża",
+        "struktury jeża",
+        "jeż pionkowy",
+        "formacja jeża"
+      ]
+    },
+    "boleslavsky-hole": {
+      "term": "Dziura Boleslavsky'ego",
+      "what": "Osłabione pole d5 w sycylijskim wariancie Boleslavsky'ego, gdy czarne grają ...e5, a później ...d6.",
+      "why": "Dziura daje białym trwały punkt zaczepienia dla skoczka; czarne muszą utrzymywać figury aktywne i unikać wymian, które pozwolą białym zająć d5.",
+      "match": [
+        "dziura Boleslavsky'ego",
+        "dziury Boleslavsky'ego",
+        "pole Boleslavsky'ego",
+        "słabość Boleslavsky'ego"
+      ]
+    },
+    "sicilian-structures": {
+      "term": "Struktury sycylijskie",
+      "what": "Rodzina struktur pionkowych z obrony sycylijskiej, zwykle z czarnymi pionkami na d6/e6 i przewagą na skrzydle hetmańskim po ...cxd4.",
+      "why": "Struktury sycylijskie są niezrównoważone: czarne atakują na skrzydle hetmańskim, białe na skrzydle królewskim; wiedz, której stronie sprzyjają twoje pionki i figury.",
+      "match": [
+        "struktury sycylijskie",
+        "struktura sycylijska",
+        "sycylijskie struktury pionkowe",
+        "sycylijska struktura pionkowa"
+      ]
+    },
+    "french-structure": {
+      "term": "struktura francuska",
+      "what": "Łańcuch pionków charakterystyczny dla obrony francuskiej, zazwyczaj białe d4/e5 przeciwko czarnym d5/e6, z bazą na d4 i e6.",
+      "why": "Łańcuch francuski kieruje grę białych na skrzydło królewskie, a czarnych na skrzydło hetmańskie; atakuj bazę łańcucha i wykorzystuj przestrzeń na swoim silnym skrzydle.",
+      "match": [
+        "struktura francuska",
+        "struktury francuskie",
+        "łańcuch francuski",
+        "łańcuch pionków obrony francuskiej"
+      ]
+    },
+    "queenside-majority": {
+      "term": "przewaga pionkowa na skrzydle hetmańskim",
+      "what": "Większa liczba pionków na skrzydle hetmańskim, zwykle powstająca po sicylijskim ...cxd4 lub wymianie w gambicie hetmańskim.",
+      "why": "Przewaga pionkowa na skrzydle hetmańskim może dać wolnego pionka w końcówce; w grze środkowej wspiera ekspansję na skrzydle hetmańskim i grę figur.",
+      "match": [
+        "przewaga na skrzydle hetmańskim",
+        "przewaga pionkowa na skrzydle hetmańskim",
+        "większość pionków na skrzydle hetmańskim"
+      ]
+    },
+    "central-tension": {
+      "term": "napięcie w centrum",
+      "what": "Pozycja, w której pionki lub figury obu stron atakują się wzajemnie w centrum, więc każdy ruch może zmienić strukturę.",
+      "why": "Napięcie trzyma przeciwnika w niepewności; utrzymuj je, gdy twoje figury są lepiej ustawione, i zwalniaj tylko wtedy, gdy powstała struktura ci sprzyja.",
+      "match": [
+        "napięcie w centrum",
+        "napięcie centralne",
+        "napięcie pionkowe w centrum"
+      ]
+    },
+    "overextension": {
+      "term": "przesilenie pionkowe",
+      "what": "Zbyt dalekie wysunięcie pionków bez wystarczającego wsparcia, przez co stają się słabe i trudne do obrony.",
+      "why": "Każde pchnięcie pionka zostawia słabe pola z tyłu; jeśli nie potrafisz wesprzeć wysuniętych pionków, przeciwnik je zaatakuje i twoja pozycja się zawali.",
+      "match": [
+        "przesilenie pionkowe",
+        "przesilenie",
+        "przesilone pionki",
+        "przesilona pozycja"
+      ]
+    },
+    "cramp": {
+      "term": "ciasnota",
+      "what": "Brak przestrzeni utrudniający poruszanie figurami bez wzajemnego blokowania się.",
+      "why": "W ciasnej pozycji wymieniaj figury i szukaj przełamania pionkowego; nie przestawiaj figur biernie i nie czekaj, aż przeciwnik cię zmiażdży.",
+      "match": [
+        "ciasnota",
+        "ciasna pozycja",
+        "brak przestrzeni",
+        "stłoczona pozycja"
+      ]
+    },
+    "clamp": {
+      "term": "zablokowanie",
+      "what": "Pionek lub figura, która unieruchamia wrogiego pionka i nie pozwala mu ruszyć, zwykle przez kontrolę pola przed nim.",
+      "why": "Zablokowanie ogranicza figury przeciwnika; wspieraj je i wykorzystaj swobodę, którą daje ci na drugim skrzydle.",
+      "match": [
+        "zablokowanie",
+        "zablokowany pionek",
+        "blokowanie pionka",
+        "unieruchomienie pionka"
+      ]
+    },
+    "bind": {
+      "term": "okowanie",
+      "what": "Trwałe ograniczenie figur i pionków przeciwnika, tak że nie ma on dobrych ruchów ani przełamań.",
+      "why": "Okowanie wygrywa bez taktyki; utrzymuj je, unikając wymian, które zwalniają nacisk, i atakuj na skrzydle, gdzie masz swobodę.",
+      "match": [
+        "okowanie",
+        "okowana pozycja",
+        "okowanie pozycji",
+        "związanie pozycyjne"
+      ]
+    },
+    "squeeze": {
+      "term": "duszenie pozycyjne",
+      "what": "Powolne zwiększanie nacisku i ograniczanie przestrzeni przeciwnika, aż zabraknie mu dobrych ruchów.",
+      "why": "Duszenie nie wymaga bezpośredniego ataku; poprawiaj każdą figurę, nie dopuszczaj do kontrgry i pozwól, by pozycja przeciwnika się zawaliła.",
+      "match": [
+        "duszenie pozycyjne",
+        "duszenie",
+        "powolne duszenie",
+        "duszenie przeciwnika"
+      ]
+    },
+    "pawn-wedge": {
+      "term": "klin pionkowy",
+      "what": "Para pionków wysunięta w pozycję przeciwnika, rozdzielająca jego obóz i kontrolująca kluczowe pola.",
+      "why": "Klin jest trudny do zaatakowania i daje figurom bazę; wspieraj go figurami i wykorzystuj przestrzeń za nim.",
+      "match": [
+        "klin pionkowy",
+        "klin pionków",
+        "pionki klinowe",
+        "klin z pionków"
+      ]
+    },
+    "outpost": {
+      "term": "placówka",
+      "what": "Pole w obozie przeciwnika lub blisko niego, którego żaden wrogi pionek nie może już zaatakować, zwykle wspierane przez własnego pionka.",
+      "why": "Skoczek na placówce nie da się przegonić — atakuje głęboko w pozycję przeciwnika do końca partii.",
+      "match": [
+        "placówka",
+        "placówki",
+        "skoczek na placówce",
+        "placówka dla skoczka"
+      ]
+    },
+    "weak-square": {
+      "term": "słabe pole",
+      "what": "Pole, którego żaden pionek nie może obronić i które figury przeciwnika mogą wykorzystać jako bazę.",
+      "why": "Słabe pola są trwałe; postaw na nich skoczka lub gońca i zbuduj plan wokół nacisku, który tworzą.",
+      "match": [
+        "słabe pole",
+        "słabe pola",
+        "kompleks słabych pól",
+        "osłabienie pola"
+      ]
+    },
+    "hole": {
+      "term": "dziura",
+      "what": "Słabe pole przed wysuniętym pionkiem, zwłaszcza takie, którego nie może obronić inny pionek.",
+      "why": "Dziura to zaproszenie dla wrogiej figury; unikaj tworzenia dziur, a jeśli już ją masz, osłaniaj ją figurami.",
+      "match": [
+        "dziura",
+        "dziury",
+        "dziura pionkowa",
+        "dziura w pozycji"
+      ]
+    },
+    "colour-complex": {
+      "term": "kompleks pól jednego koloru",
+      "what": "Zbiór pól jednego koloru, zwłaszcza gdy jedna strona kontroluje większość pól ciemnych lub jasnych.",
+      "why": "Jeśli przeciwnik kontroluje kompleks pól jednego koloru, twoje figury na tym kolorze stają się bierne; wymień je lub zmień strukturę pionków.",
+      "match": [
+        "kompleks pól jednego koloru",
+        "kompleks pól ciemnych",
+        "kompleks pól jasnych",
+        "słabe pola jednego koloru"
+      ]
+    },
+    "good-bishop": {
+      "term": "dobry goniec",
+      "what": "Goniec, którego własne pionki stoją na przeciwnym kolorze, więc może swobodnie się poruszać i atakować kluczowe pola.",
+      "why": "Dobry goniec to aktywna figura; zachowaj go, wymień dobrego gońca przeciwnika i dąż do pozycji z otwartymi przekątnymi dla swojego gońca.",
+      "match": [
+        "dobry goniec",
+        "aktywny goniec",
+        "dobrzy gońcy",
+        "goniec z wolnymi przekątnymi"
+      ]
+    },
+    "bad-bishop": {
+      "term": "zły goniec",
+      "what": "Goniec zablokowany przez własne pionki, zwykle dlatego że stoją one na tym samym kolorze co goniec.",
+      "why": "Zły goniec jest prawie pionkiem; uwolnij go ruchami pionków lub wymień i nie stawiaj pionków na jego kolorze.",
+      "match": [
+        "zły goniec",
+        "zli gońcy",
+        "goniec za własnymi pionkami",
+        "goniec na tym samym kolorze co pionki"
+      ]
+    },
+    "bishop-pair": {
+      "term": "para gońców",
+      "what": "Posiadanie obu gońców, gdy przeciwnik ma co najmniej jednego skoczka, zwłaszcza w otwartej pozycji.",
+      "why": "Para gońców kontroluje więcej pól w miarę otwierania linii; zachowaj oba gońce, unikaj zamykania pozycji i wymieniaj skoczka na gońca, gdy możesz.",
+      "match": [
+        "para gońców",
+        "dwa gońce",
+        "przewaga pary gońców",
+        "posiadanie pary gońców"
+      ]
+    },
+    "opposite-coloured-bishops": {
+      "term": "gońce różnokolorowe",
+      "what": "Pozycja, w której każda strona ma jednego gońca, a gońce poruszają się po różnych kolorach pól.",
+      "why": "Gońce różnokolorowe sprzyjają remisom w końcówkach, a w grze środkowej faworyzują atakującego; graj na kolor, który kontroluje twój goniec.",
+      "match": [
+        "gońce różnokolorowe",
+        "gońce na różnych kolorach",
+        "różnokolorowe gońce",
+        "gońce przeciwnego koloru"
+      ]
+    },
+    "knight-vs-bishop": {
+      "term": "skoczek kontra goniec",
+      "what": "Strategiczny wybór między skoczkiem a gońcem, gdy pozycja oferuje wymianę.",
+      "why": "Skoczki lubią zamknięte pozycje i ustalone pionki; gońce lubią otwarte linie i grę na obu skrzydłach. Wymieniaj w stronę figury, której sprzyja twoja struktura.",
+      "match": [
+        "skoczek kontra goniec",
+        "skoczek versus goniec",
+        "goniec kontra skoczek",
+        "wybór między skoczkiem a gońcem"
+      ]
+    },
+    "open-file": {
+      "term": "otwarta kolumna",
+      "what": "Kolumna bez pionków obu stron, dająca wieżom bezpośrednią drogę w pozycję przeciwnika.",
+      "why": "Wieże należą na otwarte kolumny; podwajaj je tam i wchodź do gry, ale upewnij się, że kolumna prowadzi do prawdziwego celu.",
+      "match": [
+        "otwarta kolumna",
+        "otwarte kolumny",
+        "walka o otwartą kolumnę",
+        "opanowanie otwartej kolumny"
+      ]
+    },
+    "half-open-file": {
+      "term": "półotwarta kolumna",
+      "what": "Kolumna bez własnych pionków, ale z co najmniej jednym pionkiem przeciwnika, dająca wieży cel.",
+      "why": "Półotwarta kolumna to droga do słabego pionka przeciwnika; zajmij ją wieżą i atakuj pionka z przodu.",
+      "match": [
+        "półotwarta kolumna",
+        "półotwarte kolumny",
+        "nacisk na półotwartej kolumnie",
+        "wieża na półotwartej kolumnie"
+      ]
+    },
+    "seventh-rank": {
+      "term": "Siódma linia",
+      "what": "Linia sąsiadująca z linią bazową przeciwnika, na której wieża atakuje piony i osacza króla.",
+      "why": "Wieża na siódmej linii jest warta piona; odcina króla i atakuje piony od tyłu.",
+      "match": [
+        "siódma linia",
+        "siódmej linii",
+        "wieża na siódmej",
+        "wieża na 7. linii"
+      ]
+    },
+    "rook-lift": {
+      "term": "Podniesienie wieży",
+      "what": "Przestawienie wieży na trzecią linię lub inne aktywne pole przed przerzuceniem jej na kolumnę lub skrzydło królewskie.",
+      "why": "Podniesienie wieży wprowadza ją do ataku bez czekania na otwarcie kolumny; szukaj tego, gdy centrum jest stabilne.",
+      "match": [
+        "podniesienie wieży",
+        "podnieść wieżę",
+        "manewr podniesienia wieży",
+        "wieża na trzeciej linii"
+      ]
+    },
+    "doubling-rooks": {
+      "term": "Podwojenie wież",
+      "what": "Ustawienie obu wież na tej samej kolumnie lub linii, aby się wzajemnie wspierały i zwielokrotniały presję.",
+      "why": "Podwojone wieże potrafią przełamać pojedynczego obrońcę; wybierz kolumnę prowadzącą do najsłabszego punktu przeciwnika.",
+      "match": [
+        "podwojenie wież",
+        "podwoić wieże",
+        "podwojone wieże",
+        "wieże na jednej kolumnie"
+      ]
+    },
+    "battery": {
+      "term": "Bateria",
+      "what": "Dwie lub więcej figur ustawionych na tej samej kolumnie lub przekątnej, sumujących swoją siłę przeciw jednemu punktowi.",
+      "why": "Bateria to plan, nie tylko formacja; celuj nią w słaby pion lub króla i bądź gotów otworzyć linię.",
+      "match": [
+        "bateria",
+        "baterie",
+        "bateria hetmana",
+        "bateria wież",
+        "bateria gońców"
+      ]
+    },
+    "piece-activity": {
+      "term": "Aktywność figur",
+      "what": "Ile pożytecznej pracy może wykonać każda figura — liczba kontrolowanych pól i tworzonych zagrożeń.",
+      "why": "Aktywność jest często warta więcej niż pion; licz z aktywnymi figurami i unikaj pozycji, w których twoje figury nie mają przestrzeni.",
+      "match": [
+        "aktywność figur",
+        "aktywne figury",
+        "aktywna gra figurami",
+        "pasywne figury"
+      ]
+    },
+    "coordination": {
+      "term": "Koordynacja",
+      "what": "Figury współpracujące ze sobą, broniące się nawzajem i pokrywające te same cele.",
+      "why": "Nieskoordynowane figury przegrywają ze skoordynowaną armią nawet przy równowadze materialnej; przed atakiem włącz każdą figurę do planu.",
+      "match": [
+        "koordynacja",
+        "skoordynowane figury",
+        "skoordynowana gra",
+        "koordynacja figur"
+      ]
+    },
+    "harmony": {
+      "term": "Harmonia",
+      "what": "Pozycja, w której figury i piony wspierają się nawzajem, nie przeszkadzając sobie.",
+      "why": "Harmonia to przeciwieństwo przypadkowej aktywności; harmonijne ustawienie potrafi przetrwać chwilowy deficyt materialny.",
+      "match": [
+        "harmonia",
+        "harmonijny",
+        "harmonia figur",
+        "harmonijna pozycja",
+        "harmonijna gra"
+      ]
+    },
+    "mobility": {
+      "term": "Mobilność",
+      "what": "Swoboda figury w przemieszczaniu się na wiele użytecznych pól.",
+      "why": "Mobilność to praktyczna miara aktywności; ograniczaj figury przeciwnika i zwiększaj własną, zanim zaatakujesz.",
+      "match": [
+        "mobilność",
+        "mobilność figur",
+        "swoboda ruchu",
+        "ograniczona mobilność"
+      ]
+    },
+    "regrouping": {
+      "term": "Przegrupowanie",
+      "what": "Przestawianie figur na lepsze pola w miarę zmian struktury pionowej, bez próby natychmiastowego zdobycia materiału.",
+      "why": "Plany często wymagają przegrupowania; nie bój się cofnąć figury, jeśli poprawia to jej przyszłość.",
+      "match": [
+        "przegrupowanie",
+        "przegrupować",
+        "przegrupowuje",
+        "przegrupowane",
+        "zmiana ustawienia figur"
+      ]
+    },
+    "passive-position": {
+      "term": "Pozycja pasywna",
+      "what": "Pozycja, w której twoje figury bronią i mają mało swobody, często z powodu słabych pionów lub braku przestrzeni.",
+      "why": "Pozycje pasywne przegrywają powoli; wymieniaj figury, uwalniaj pola przełamaniem pionowym i unikaj ruchów oczekujących, które pozwalają przeciwnikowi się poprawić.",
+      "match": [
+        "pozycja pasywna",
+        "pozycje pasywne",
+        "pasywna gra",
+        "pasywne ustawienie"
+      ]
+    },
+    "active-position": {
+      "term": "Pozycja aktywna",
+      "what": "Pozycja, w której twoje figury mają przestrzeń i mogą tworzyć zagrożenia, nawet przy równym materiale.",
+      "why": "Aktywność to zasób; w aktywnej pozycji szukaj forsownych posunięć i otwierania linii, zanim przeciwnik nadgoni.",
+      "match": [
+        "pozycja aktywna",
+        "pozycje aktywne",
+        "aktywna gra",
+        "aktywne ustawienie"
+      ]
+    },
+    "plan": {
+      "term": "Plan",
+      "what": "Konkretna sekwencja ulepszeń lub ataków oparta na strukturze pionowej i słabościach przeciwnika.",
+      "why": "Plan zamienia figury w zespół; bez niego dryfujesz, a przeciwnik wybiera pole bitwy.",
+      "match": [
+        "plan strategiczny",
+        "plany strategiczne",
+        "plan gry",
+        "plany gry",
+        "plan długoterminowy"
+      ]
+    },
+    "prophylaxis": {
+      "term": "Profilaktyka",
+      "what": "Zapobieganie planowi przeciwnika, zanim się zacznie, często cichym posunięciem odbierającym mu najlepszą kontynuację.",
+      "why": "Profilaktyka wygrywa partie bez taktyki; zapytaj, co przeciwnik chce zrobić dalej, i utrudnij mu to posunięcie.",
+      "match": [
+        "profilaktyka",
+        "profilaktyczny",
+        "posunięcie profilaktyczne",
+        "ruchy profilaktyczne"
+      ]
+    },
+    "overprotection": {
+      "term": "Nadchrona",
+      "what": "Bronienie kluczowego pola lub figury większą siłą, niż wydaje się konieczne, aby pozostało silne po wymianach.",
+      "why": "Nad ochroną utrzymuje kontrolę nad centralnym punktem i uwalnia figury; chodzi o to, by atak przeciwnika załamał się, zanim się zacznie.",
+      "match": [
+        "nadchrona",
+        "nadchronić",
+        "nadchroniona",
+        "nadmierna ochrona"
+      ]
+    },
+    "restriction": {
+      "term": "Ograniczanie",
+      "what": "Sprowadzanie figur przeciwnika na złe pola i odbieranie mu przełamań pionowych.",
+      "why": "Ograniczanie jest tańsze niż atak; jeśli przeciwnik nie ma dobrych posunięć, jego pozycja upadnie bez bezpośredniej ofiary.",
+      "match": [
+        "ograniczanie",
+        "ograniczać",
+        "ogranicza",
+        "ograniczona figura",
+        "gra na ograniczenie"
+      ]
+    },
+    "blockade": {
+      "term": "Blokada",
+      "what": "Zatrzymanie piona, zwłaszcza wolnego, przez ustawienie figury bezpośrednio przed nim.",
+      "why": "Zablokowany wolny pion jest nieszkodliwy; skoczek jest najlepszym blokującym, bo atakuje także pobliskie pola.",
+      "match": [
+        "blokada",
+        "blokady",
+        "blokujący",
+        "blokowanie",
+        "zablokowany pion"
+      ]
+    },
+    "king-safety": {
+      "term": "Bezpieczeństwo króla",
+      "what": "Jak dobrze król jest chroniony przez piony i figury oraz ile otwartych linii do niego prowadzi.",
+      "why": "Bezpieczeństwo króla rozstrzyga partie; utrzymuj osłonę pionową, unikaj niepotrzebnych ruchów pionami przy królu i otwieraj linie tylko wtedy, gdy twój król jest bezpieczniejszy.",
+      "match": [
+        "bezpieczeństwo króla",
+        "bezpieczny król",
+        "niebezpieczny król",
+        "słabe bezpieczeństwo króla",
+        "odsłonięty król"
+      ]
+    },
+    "pawn-shield": {
+      "term": "Osłona pionowa",
+      "what": "Piony przed królem po roszadzie, zwykle na f2/g2/h2 lub f7/g7/h7.",
+      "why": "Osłona pionowa pochłania ataki; nie ruszaj tych pionów bez konkretnego powodu, a osłonę przeciwnika atakuj pionami.",
+      "match": [
+        "osłona pionowa",
+        "osłona z pionów",
+        "piony osłaniające",
+        "osłona króla",
+        "rozbita osłona"
+      ]
+    },
+    "luft": {
+      "term": "Luft",
+      "what": "Niewielki ruch pionem dający królowi pole ucieczki, na przykład h3 lub g3.",
+      "why": "Luft zapobiega matom na ostatniej linii; zrób go w spokojnym momencie, nie gdy przeciwnik atakuje.",
+      "match": [
+        "luft",
+        "pole ucieczki",
+        "pola ucieczki",
+        "okienko dla króla",
+        "zrobienie luftu"
+      ]
+    },
+    "opposite-side-castling": {
+      "term": "Roszada na przeciwne strony",
+      "what": "Roszada na przeciwnych skrzydłach, po której każda strona atakuje króla przeciwnika pionami i figurami.",
+      "why": "Roszada na przeciwne strony zamienia partię w wyścig; licz tempa, dbaj o bezpieczeństwo króla i atakuj pionem przed królem przeciwnika.",
+      "match": [
+        "roszada na przeciwne strony",
+        "przeciwne roszady",
+        "wyścig z roszadami na przeciwne strony",
+        "królowie na przeciwnych skrzydłach"
+      ]
+    },
+    "kingside-attack": {
+      "term": "Atak na skrzydle królewskim",
+      "what": "Atak wymierzony w króla przeciwnika, zwykle po roszadzie królewskiej, prowadzony figurami i pionami.",
+      "why": "Atak na skrzydle królewskim wymaga otwartych linii i przewagi liczebnej; jeśli centrum nie jest stabilne, kontratak przeciwnika może być szybszy.",
+      "match": [
+        "atak na skrzydle królewskim",
+        "atak na skrzydło królewskie",
+        "atak skrzydłem królewskim",
+        "akcja na skrzydle królewskim"
+      ]
+    },
+    "queenside-expansion": {
+      "term": "Ekspansja na skrzydle hetmańskim",
+      "what": "Zdobywanie przestrzeni i tworzenie zagrożeń na skrzydle hetmańskim, często przez posunięcia pionów i wieże na linii c lub b.",
+      "why": "Ekspansja na skrzydle hetmańskim to plan długofalowy; stosuj ją, gdy twoja przewaga pionowa i figury wskazują w tym kierunku.",
+      "match": [
+        "ekspansja na skrzydle hetmańskim",
+        "gra na skrzydle hetmańskim",
+        "przestrzeń na skrzydle hetmańskim",
+        "posunięcia na skrzydle hetmańskim"
+      ]
+    },
+    "open-lines": {
+      "term": "Otwarte linie",
+      "what": "Linie, rzędy i przekątne wolne od pionów, przez które figury mogą atakować.",
+      "why": "Otwarte linie to autostrady dla twoich figur; twórz je, gdy figury są gotowe, i unikaj otwierania linii w stronę własnego króla.",
+      "match": [
+        "otwarte linie",
+        "otwieranie linii",
+        "otwarta linia i przekątna",
+        "linie ataku"
+      ]
+    },
+    "tension": {
+      "term": "Napięcie",
+      "what": "Stan, w którym przeciwne piony lub figury atakują się nawzajem i żadna ze stron nie rozstrzygnęła kontaktu.",
+      "why": "Napięcie daje możliwości; utrzymuj je, gdy jesteś lepiej przygotowany, a rozładowuj, gdy powstała struktura ci służy.",
+      "match": [
+        "napięcie",
+        "utrzymanie napięcia",
+        "rozładowanie napięcia",
+        "rozstrzygnięcie napięcia"
+      ]
+    },
+    "simplification": {
+      "term": "Uproszczenie pozycji",
+      "what": "Wymiana figur prowadząca do prostszej pozycji, zwykle gdy masz przewagę materialną lub chcesz zmniejszyć aktywność przeciwnika.",
+      "why": "Uproszczenie to narzędzie, nie cel; upraszczaj, gdy zachowuje twoją przewagę, i unikaj go, gdy potrzebujesz aktywności.",
+      "match": [
+        "uproszczenie pozycji",
+        "uproszczenie gry",
+        "uprościć pozycję",
+        "dążenie do uproszczeń"
+      ]
+    },
+    "liquidation": {
+      "term": "Likwidacja",
+      "what": "Wymuszona seria wymian, która przekształca pozycję w znaną lub korzystną strukturę.",
+      "why": "Likwidacja może jednym ciągiem zniszczyć kontrgrę; przed jej rozpoczęciem oblicz powstałą strukturę pionową.",
+      "match": [
+        "likwidacja",
+        "likwidacja centrum",
+        "wymuszona likwidacja",
+        "likwidować napięcie"
+      ]
+    },
+    "trading-when-ahead": {
+      "term": "Wymiany przy przewadze",
+      "what": "Wymiana figur, gdy masz dodatkowy materiał, ponieważ mniej figur ułatwia wykorzystanie przewagi.",
+      "why": "Mając przewagę, wymieniaj figury, ale nie piony; zachowaj dość materiału do wygrania i nie dawaj przeciwnikowi kontrgy.",
+      "match": [
+        "wymiany przy przewadze",
+        "wymieniać figury przy przewadze",
+        "uproszczenia przy przewadze",
+        "wymiana figur przy przewadze"
+      ]
+    },
+    "transition-to-endgame": {
+      "term": "Przejście do końcówki",
+      "what": "Moment, w którym gra środkowa zamienia się w końcówkę, zwykle po wymianie hetmanów lub kilku figur.",
+      "why": "W przejściu wygrywa się lub traci przewagę; przed wymianą sprawdź aktywność króla, strukturę pionów i wolne piony.",
+      "match": [
+        "przejście do końcówki",
+        "przejście do gry końcowej",
+        "wejście w końcówkę",
+        "moment przejścia do końcówki"
+      ]
+    },
+    "dynamic-static": {
+      "term": "Czynniki dynamiczne a statyczne",
+      "what": "Równowaga między cechami trwałymi (statyczne: struktura pionów, słabe pola) a tymczasowymi (dynamiczne: aktywność, inicjatywa, atak na króla).",
+      "why": "Przewagi statyczne wygrywają końcówki, dynamiczne — grę środkową. Wiedz, którą masz, i działaj, zanim równowaga się zmieni.",
+      "match": [
+        "czynniki dynamiczne a statyczne",
+        "przewaga dynamiczna",
+        "przewaga statyczna",
+        "elementy dynamiczne i statyczne"
+      ]
+    },
+    "time-material-space": {
+      "term": "Czas, materiał i przestrzeń",
+      "what": "Trzy zasoby szachów: posunięcia (czas), figury i piony (materiał) oraz swoboda manewru (przestrzeń).",
+      "why": "Każde posunięcie zużywa czas; zdecyduj, czy potrzebujesz szybkości, materiału czy przestrzeni, i nie próbuj wygrać wszystkich trzech naraz.",
+      "match": [
+        "czas, materiał i przestrzeń",
+        "czas i materiał",
+        "materiał i przestrzeń",
+        "przewaga w czasie"
+      ]
+    },
+    "counterplay": {
+      "term": "Kontrgra",
+      "what": "Aktywne szanse przeciwnika, zwykle na drugim skrzydle lub w centrum, podczas gdy ty atakujesz.",
+      "why": "Nigdy nie ignoruj kontrgy; policz jej tempo i zapewnij dość obrony u siebie, zanim rozpoczniesz własny atak.",
+      "match": [
+        "kontrgra",
+        "szanse kontrgy",
+        "aktywna kontrgra",
+        "kontrgra przeciwnika"
+      ]
+    },
+    "compensation": {
+      "term": "Rekompensata",
+      "what": "Aktywność, przestrzeń lub przewagi strukturalne otrzymane w zamian za poświęcony materiał.",
+      "why": "Rekompenasata musi być konkretna; jeśli nie potrafisz wskazać kontynuacji, ofiara jest tylko stratą materiału.",
+      "match": [
+        "rekompensata",
+        "pełna rekompensata",
+        "wystarczająca rekompensata",
+        "rekompensata materialna"
+      ]
+    },
+    "imbalance": {
+      "term": "Nierównowaga",
+      "what": "Różnica między stronami — materiał, struktura pionów, goniec przeciw skoczkowi, przestrzeń — dająca każdej stronie inne plany.",
+      "why": "Nierównowagi czynią partie ciekawymi; graj ku swojej przewadze i unikaj wymian, które zamieniają ją w przewagę przeciwnika.",
+      "match": [
+        "nierównowaga",
+        "nierównowaga materialna",
+        "nierównowaga pozycyjna",
+        "nierównowaga strukturalna"
+      ]
+    },
+    "positional-sacrifice": {
+      "term": "Ofiara pozycyjna",
+      "what": "Oddanie materiału za trwałą przewagę pozycyjną, taką jak silne pole, lepsza struktura lub bezpieczniejszy król.",
+      "why": "Ofiara pozycyjna to inwestycja długoterminowa; upewnij się, że rekompensata jest trwała, a nie jednorazowym taktycznym motywem.",
+      "match": [
+        "ofiara pozycyjna",
+        "ofiara pozycyjna materiału",
+        "ofiara strategiczna",
+        "ofiara za inicjatywę"
+      ]
+    },
+    "exchange-sacrifice": {
+      "term": "Ofiara jakości",
+      "what": "Oddanie wieży za gońca lub skoczka w zamian za silne pole, piona lub szanse atakowe.",
+      "why": "Ofiara jakości opłaca się, gdy figura minorowa jest pasywna lub wieża nie ma otwartej linii; oblicz powstałą strukturę, nie tylko materiał.",
+      "match": [
+        "ofiara jakości",
+        "ofiary jakości",
+        "poświęcenie jakości",
+        "ofiara wymiany"
+      ]
+    },
+    "exchange-value": {
+      "term": "Jakość (materiał)",
+      "what": "Relacja materialna między wieżą a figurą minorową: wieża jest warta około półtora piona więcej.",
+      "why": "Zdobycie jakości nie zawsze jest dobre; wieża bez otwartej linii może być gorsza od aktywnego gońca lub skoczka.",
+      "match": [
+        "wartość jakości",
+        "wieża za gońca",
+        "wieża za skoczka",
+        "figura minorowa za wieżę"
+      ]
+    },
+    "two-weaknesses": {
+      "term": "Zasada dwóch słabości",
+      "what": "Zasada mówiąca, że jedną słabość trudno wykorzystać, ale dwie słabości na przeciwnych skrzydłach rozciągają obronę.",
+      "why": "Stwórz drugą słabość, zanim przeciwnik się skonsoliduje; potem przenoś atak między dwoma celami.",
+      "match": [
+        "zasada dwóch słabości",
+        "dwie słabości",
+        "druga słabość",
+        "tworzenie drugiej słabości"
+      ]
+    },
+    "zugzwang-middlegame": {
+      "term": "Zugzwang",
+      "what": "Pozycja, w której każde legalne posunięcie pogarsza twoją pozycję, więc obowiązek ruchu jest wadą.",
+      "why": "Zugzwang pojawia się zwykle po uproszczeniach; zachowaj zapasowe tempo i unikaj pozycji, w których wszystkie figury są zablokowane.",
+      "match": [
+        "zugzwang",
+        "w zugzwangu",
+        "postawić w zugzwangu",
+        "pozycja zugzwangowa"
+      ]
+    },
+    "strategic-retreat": {
+      "term": "Odwrót strategiczny",
+      "what": "Cofnięcie figury na lepsze pole lub do obrony słabości, nawet jeśli wygląda pasywnie.",
+      "why": "Odwrót może uratować figurę lub przygotować lepszy plan; nie myl aktywności z biegiem naprzód.",
+      "match": [
+        "odwrót strategiczny",
+        "odwrót z celem",
+        "tymczasowy odwrót",
+        "dobrowolny odwrót"
+      ]
+    },
+    "undermine": {
+      "term": "Podkopywanie",
+      "what": "Atak na podstawę lub wsparcie łańcucha pionów przeciwnika, tak by cała struktura straciła fundament.",
+      "why": "Podkopywanie jest często lepsze niż atak na czoło; usuń obrońcę, a wysunięte piony upadną.",
+      "match": [
+        "podkopywanie",
+        "podkopać centrum",
+        "podkopywanie centrum",
+        "atak na podstawę łańcucha pionów"
+      ]
+    },
+    "central-break": {
+      "term": "Przełamanie centralne",
+      "what": "Przełamanie pionkiem w centrum, które otwiera linie i przekątne oraz zmienia strukturę pionków.",
+      "why": "Przełamanie centralne to najbardziej wymuszający sposób zmiany gry; przygotuj je figurami i wybierz moment, gdy twoje figury są lepiej ustawione.",
+      "match": [
+        "przełamanie centralne",
+        "przełamania centralne",
+        "przełamanie w centrum",
+        "przełamanie pionkiem w centrum"
+      ]
+    },
+    "strategic-exchange": {
+      "term": "Wymiana strategiczna",
+      "what": "Wymiana figury w celu poprawy własnej struktury lub usunięcia najlepszej figury przeciwnika, a nie w celu zdobycia materiału.",
+      "why": "Wymiana strategiczna powinna pozostawić ci lepszą strukturę lub lepszą figurę; oceniaj pozycję po wymianie, a nie liczbę materiału.",
+      "match": [
+        "wymiana strategiczna",
+        "wymiany strategiczne",
+        "wymiana z celem",
+        "korzystna wymiana"
+      ]
+    }
+  }
+}

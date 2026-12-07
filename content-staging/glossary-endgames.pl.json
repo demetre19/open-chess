@@ -1,0 +1,685 @@
+{
+  "glossary": {
+    "endgame": {
+      "term": "Końcówka",
+      "what": "Ostatnia faza partii, gdy większość bierek zniknęła, a o wyniku decydują króle i pozostałe pionki.",
+      "why": "Technika końcówek zamienia niewielką przewagę materialną w wygraną, a złą pozycję w remis: naucz się podstawowych matów i końcówek król z pionkiem, zanim będą potrzebne.",
+      "match": [
+        "końcówka",
+        "końcówki",
+        "końcówek"
+      ]
+    },
+    "king-activity": {
+      "term": "Aktywność króla",
+      "what": "Używanie króla jako aktywnej bierki — marsz do centrum, do wolnych pionków lub do słabości przeciwnika — zamiast trzymania go biernie na ostatniej linii.",
+      "why": "W końcówce król jest bierką bojową wartą prawie wieżę: aktywizuj go wcześnie i nigdy nie zostawiaj go śpiącego, gdy król przeciwnika zajmuje kluczowe pola.",
+      "match": [
+        "aktywność króla",
+        "aktywny król",
+        "aktywne króle"
+      ]
+    },
+    "opposition": {
+      "term": "Opozycja",
+      "what": "Pojedynek królów: króle stoją w nieparzystej odległości na tej samej linii lub szeregu, więc strona, która musi ruszyć, ustępuje.",
+      "why": "Opozycja decyduje, kto wygra wyścig do kluczowych pól w końcówkach król z pionkiem: bierz ją, gdy chcesz iść naprzód, a oddawaj, gdy się bronisz.",
+      "match": [
+        "opozycja"
+      ]
+    },
+    "distant-opposition": {
+      "term": "Opozycja na odległość",
+      "what": "Opozycja z dystansu: króle dzieli trzy lub pięć pól na tej samej linii albo szeregu, a nie tylko jedno.",
+      "why": "To gra na czekanie: strona, która utrzymuje opozycję na odległość, zmusza przeciwnika do ustąpienia pierwszemu, a potem zdobywa bliską opozycję.",
+      "match": [
+        "opozycja na odległość"
+      ]
+    },
+    "diagonal-opposition": {
+      "term": "Opozycja po przekątnej",
+      "what": "Opozycja, w której króle stoją na tej samej przekątnej w nieparzystej odległości.",
+      "why": "Ma znaczenie, gdy kluczowe pola leżą na przekątnej: król utrzymujący opozycję po przekątnej dociera tam pierwszy, więc sprawdzaj też przekątne, nie tylko linie.",
+      "match": [
+        "opozycja po przekątnej"
+      ]
+    },
+    "key-squares": {
+      "term": "Kluczowe pola",
+      "what": "Pola, których zajęcie przez atakującego króla gwarantuje promocję pionka — dla pionka z drugiego do czwartego szeregu to trzy pola dwa szeregi przed nim.",
+      "why": "Graj o kluczowe pola, nie o samego pionka: jeśli twój król dotrze na jedno z nich, pionek promuje siłą; jeśli król obrońcy je trzyma, pozycja jest remisowa.",
+      "match": [
+        "kluczowe pole",
+        "kluczowe pola"
+      ]
+    },
+    "critical-squares": {
+      "term": "Pola krytyczne",
+      "what": "Trzy pola dwa szeregi przed pionkiem z drugiego do czwartego szeregu — pola, na które musi dotrzeć atakujący król, by wymusić promocję.",
+      "why": "Mówią, dokąd masz maszerować: policz pola, idź do najbliższego pola krytycznego i użyj opozycji, by dotrzeć tam pierwszy.",
+      "match": [
+        "pole krytyczne",
+        "pola krytyczne"
+      ]
+    },
+    "rule-of-the-square": {
+      "term": "Reguła kwadratu",
+      "what": "Skrót w wyścigu pionków: narysuj kwadrat od pionka do jego pola promocji; jeśli król obrońcy jest w tym kwadracie i przypada jego ruch, dogoni pionka.",
+      "why": "Oszczędza liczenie tempa: sprawdź kwadrat, zanim ruszysz pionkiem lub zaczniesz go gonić, i od razu wiedz, czy pionek promuje.",
+      "match": [
+        "reguła kwadratu"
+      ]
+    },
+    "triangulation": {
+      "term": "Triangulacja",
+      "what": "Celowa strata tempa: król obchodzi trójkąt z trzech pól i wraca na to samo pole, ale z ruchem przeciwnika, oddając mu zugzwang.",
+      "why": "Tak zamieniasz opozycję w wygraną: gdy prosta droga jest zablokowana, szukaj trójkąta, który zmusi obrońcę do ruszenia się pierwszym.",
+      "match": [
+        "triangulacja",
+        "triangulować"
+      ]
+    },
+    "outflanking": {
+      "term": "Obejście",
+      "what": "Obejście króla przeciwnika z boku, by dotrzeć do kluczowego pola zamiast pchać się prosto w opozycję.",
+      "why": "Gdy prosta droga jest zablokowana, obejście daje potrzebną przestrzeń: zrób krok w bok, zmus obrońcę do decyzji, a potem wróć do kluczowych pól.",
+      "match": [
+        "obejście",
+        "obejść"
+      ]
+    },
+    "shouldering": {
+      "term": "Blokowanie barkiem",
+      "what": "Zastawianie drogi królowi przeciwnika własnym królem, ciało przy ciele, żeby nie mógł zbliżyć się do twojego wolnego pionka ani do kluczowych pól.",
+      "why": "Jedno pole blokady barkiem może być warte całego pionka: gdy masz pionka więcej, postaw króla na drodze króla przeciwnika, zanim ruszysz wolnego pionka.",
+      "match": [
+        "blokowanie barkiem",
+        "barkiem"
+      ]
+    },
+    "zugzwang": {
+      "term": "Zugzwang",
+      "what": "Pozycja, w której każdy legalny ruch pogarsza sytuację, ale i tak trzeba ruszyć.",
+      "why": "Zugzwang to broń końcówki: gdy możesz oddać ruch przeciwnikowi, jego król musi opuścić kluczowe pole albo pionka — licz tempa i zachowaj zapasowy ruch.",
+      "match": [
+        "zugzwang"
+      ]
+    },
+    "mutual-zugzwang": {
+      "term": "Wzajemny zugzwang",
+      "what": "Pozycja, w której obie strony są w zugzwangu: kto ma ruch, musi pogorszyć własną pozycję.",
+      "why": "Rozpoznaj go i znasz wynik: jeśli doprowadzisz do wzajemnego zugzwangu z ruchem przeciwnika, wygrywasz; sam do niego nie wchodź.",
+      "match": [
+        "wzajemny zugzwang"
+      ]
+    },
+    "corresponding-squares": {
+      "term": "Pola odpowiadające",
+      "what": "Pary pól połączonych pojedynkiem królów: gdy król obrońcy stoi na jednym, król atakujący musi dotrzeć na drugie, by zrobić postęp.",
+      "why": "Zamieniają mgliste manewry króla w mapę: poznaj pary, nie wchodź na złe pole i używaj triangulacji, by stracić tempo, gdy obrońca trzyma wszystkie.",
+      "match": [
+        "pola odpowiadające",
+        "pole odpowiadające"
+      ]
+    },
+    "waiting-move": {
+      "term": "Ruch oczekujący",
+      "what": "Cichy ruch, który nie zmienia niczego poza kolejnością — zapasowe tempo, którym wprowadzasz przeciwnika w zugzwang.",
+      "why": "Zachowaj ruch pionkiem lub królem w rezerwie: strona z ruchem oczekującym wygrywa walkę o opozycję, więc nie wydawaj ostatniego tempa zbyt wcześnie.",
+      "match": [
+        "ruch oczekujący",
+        "tempo zapasowe"
+      ]
+    },
+    "pawn-race": {
+      "term": "Wyścig pionków",
+      "what": "Obie strony pędzą wolnego pionka do promocji, a wygrywa szybszy pionek — albo ten, który promuje z szachem.",
+      "why": "W wyścigu licz ruchy, nie materiał: jedno tempo decyduje, a pionek, który promuje z szachem, często odbija pionka przeciwnika i wygrywa partię.",
+      "match": [
+        "wyścig pionków"
+      ]
+    },
+    "promotion-square": {
+      "term": "Pole promocji",
+      "what": "Pole na ostatnim szeregu, na którym pionek staje się hetmanem, wieżą, gońcem lub skoczkiem.",
+      "why": "Kontroluj je, zanim ruszysz: jeśli obrońca blokuje lub pilnuje pola promocji, pionek nigdzie nie dojdzie; najpierw usuń strażnika albo wesprzyj pole.",
+      "match": [
+        "pole promocji"
+      ]
+    },
+    "underpromotion-endgame": {
+      "term": "Podpromocja",
+      "what": "Promowanie pionka na wieżę, gońca lub skoczka zamiast hetmana — zwykle dlatego, że hetman dawałby pat obrońcy albo skoczek daje wygrywający widełki.",
+      "why": "Hetman nie zawsze jest najlepszy: sprawdź pata, widełki skoczka i wieżę, która unika remisu, a uratujesz lub wygrasz partie, które hetman by przegrał.",
+      "match": [
+        "podpromocja",
+        "podpromocje"
+      ]
+    },
+    "breakthrough": {
+      "term": "Przełamanie",
+      "what": "Poświęcenie pionka, które otwiera drogę pozostałym pionkom — zwykle dwa lub trzy pionki przeciw zablokowanemu łańcuchowi.",
+      "why": "Zamienia zablokowaną większość w wolnego pionka: policz ruchy pionków do końca, bo jedna nieostrożna kolejność pozwala obrońcy zatrzymać wszystko.",
+      "match": [
+        "przełamanie",
+        "przełamania"
+      ]
+    },
+    "outside-passer": {
+      "term": "Zewnętrzny wolny pionek",
+      "what": "Wolny pionek daleko od głównej masy pionków, zwykle na skrzydle, który odciąga króla obrońcy.",
+      "why": "To wabik: popchnij go, by ściągnąć króla przeciwnika na brzeg, a potem przenieś własnego króla na drugie skrzydło i wygraj tam pionki.",
+      "match": [
+        "zewnętrzny wolny pionek",
+        "zewnętrzne wolne pionki"
+      ]
+    },
+    "protected-passer": {
+      "term": "Chroniony wolny pionek",
+      "what": "Wolny pionek broniony przez innego pionka, więc żadna bierka nie może go zbić i pionek idzie naprzód.",
+      "why": "To najsilniejszy pionek, jakiego możesz mieć: uwalnia bierki i wygrywa marszem; stwórz go z przewagą pionków i zablokuj kontrgę przeciwnika.",
+      "match": [
+        "chroniony wolny pionek"
+      ]
+    },
+    "connected-passers": {
+      "term": "Połączone wolne pionki",
+      "what": "Dwa lub więcej wolnych pionków na sąsiednich liniach, które w marszu nawzajem się bronią.",
+      "why": "Są prawie nie do zatrzymania: pchaj parę razem, trzymaj króla z tyłu i nigdy nie pozwól obrońcy zablokować jednego, gdy drugi jest wymieniany.",
+      "match": [
+        "połączone wolne pionki"
+      ]
+    },
+    "pawn-on-the-seventh": {
+      "term": "Pionek na siódmym szeregu",
+      "what": "Pionek, który dotarł na przedostatni szereg, o krok od promocji — często najgroźniejsza bierka na szachownicy.",
+      "why": "Pionek na siódmym wiąże obrońcę: wspieraj go, blokuj wolnego pionka przeciwnika i pamiętaj, że król obrońcy musi być na polu promocji, zanim pionek dotrze.",
+      "match": [
+        "pionek na siódmym szeregu"
+      ]
+    },
+    "king-and-pawn-vs-king": {
+      "term": "Król z pionkiem przeciw królowi",
+      "what": "Najprostsza wygrywająca końcówka: król i pionek przeciw samotnemu królowi.",
+      "why": "Każda końcówka pionkowa sprowadza się do tego: naucz się kluczowych pól i opozycji, a od razu będziesz wiedzieć, czy dodatkowy pionek wygrywa, czy tylko remisuje.",
+      "match": [
+        "król z pionkiem przeciw królowi"
+      ]
+    },
+    "rook-pawn-draw": {
+      "term": "Remis z pionkiem wieżowym",
+      "what": "Zasada remisu z pionkiem wieżowym: jeśli król obrońcy dotrze do rogu przed pionkiem, atakujący nie wymusi promocji nawet z gońcem lub skoczkiem.",
+      "why": "Ratuje pół punktu: z pionkiem wieżowym i złym gońcem pędź do rogu; jeśli atakujesz, unikaj wymian do pionka wieżowego, chyba że twój król kontroluje pole promocji.",
+      "match": [
+        "remis z pionkiem wieżowym"
+      ]
+    },
+    "wrong-coloured-bishop": {
+      "term": "Goniec złego koloru",
+      "what": "Goniec, który nie kontroluje pola promocji własnego pionka wieżowego, bo porusza się po drugim kolorze.",
+      "why": "Zamienia pozornie wygraną końcówkę w remis: z pionkiem wieżowym na siódmym i złym gońcem nie wypędzisz króla obrońcy z rogu; znaj remis i go unikaj.",
+      "match": [
+        "goniec złego koloru"
+      ]
+    },
+    "pawn-endgame": {
+      "term": "Końcówka pionkowa",
+      "what": "Końcówka, w której zostały tylko króle i pionki.",
+      "why": "Końcówki pionkowe to czysta kalkulacja: aktywność króla, opozycja i zewnętrzny wolny pionek decydują o wszystkim, więc ćwicz je więcej niż inne końcówki.",
+      "match": [
+        "końcówka pionkowa",
+        "końcówki pionkowe"
+      ]
+    },
+    "lucena-position": {
+      "term": "Pozycja Luceny",
+      "what": "Wygrywająca pozycja wieża i pionek: twój król stoi przed pionkiem na siódmym szeregu, wieża może go osłaniać, a wieża obrońcy szachuje z boku.",
+      "why": "To cel każdej końcówki wieża i pionek: osiągnij Lucenę i wygrywaj budując most, więc prowadź grę w jej stronę, gdy masz przewagę.",
+      "match": [
+        "lucena",
+        "pozycja luceny"
+      ]
+    },
+    "building-the-bridge": {
+      "term": "Budowanie mostu",
+      "what": "Technika Luceny: postaw wieżę na czwartym szeregu, potem prowadź króla w górę, żeby wieża osłaniała go przed szachami — most do promocji.",
+      "why": "To dokładna metoda wygrywania Luceny: wieża na czwarty, król na piąty, wieża na piąty; poznaj kolejność i wygrywaj najczęstszą końcówkę wieżową.",
+      "match": [
+        "budowanie mostu"
+      ]
+    },
+    "philidor-position": {
+      "term": "Pozycja Philidora",
+      "what": "Remisowa pozycja wieża i pionek: król obrońcy stoi przed pionkiem, a wieża na trzecim szeregu blokuje marsz króla atakującego.",
+      "why": "To cel obrońcy: trzymaj wieżę na trzecim szeregu, aż pionek ruszy, potem szachuj z tyłu — osiągnij Philidora i pół punktu jest twoje.",
+      "match": [
+        "pozycja philidora"
+      ]
+    },
+    "third-rank-defence": {
+      "term": "Obrona trzeciego szeregu",
+      "what": "Metoda Philidora nazwana od miejsca wieży obrońcy: na trzecim szeregu nie wpuszcza króla atakującego na ten szereg, dopóki pionek nie ruszy.",
+      "why": "To defensywna połowa Philidora: postaw wieżę na trzecim szeregu, czekaj, a gdy pionek ruszy, przejdź do szachów z tyłu.",
+      "match": [
+        "obrona trzeciego szeregu"
+      ]
+    },
+    "vancura-position": {
+      "term": "Pozycja Vančury",
+      "what": "Remisowe ustawienie przeciw pionkowi wieżowemu: wieża obrońcy atakuje z boku na szóstym szeregu, a król pilnuje drogi pionka.",
+      "why": "To alternatywa dla Philidora, gdy pionek jest na linii wieżowej: postaw wieżę na szóstym szeregu, szachuj z boku i nie pozwól królowi atakującemu uciec od szachów.",
+      "match": [
+        "vancura",
+        "pozycja vančury"
+      ]
+    },
+    "short-side-defence": {
+      "term": "Obrona krótkiej strony",
+      "what": "W końcówkach wieża i pionek król obrońcy idzie na krótszą stronę pionka — tę z mniejszą liczbą linii do brzegu — żeby nie blokować szachów własnej wieży.",
+      "why": "Strona szachownicy ma znaczenie: z królem na krótszej stronie wieża ma wolną dłuższą stronę do szachowania, co często decyduje o remisie lub przegranej.",
+      "match": [
+        "obrona krótkiej strony"
+      ]
+    },
+    "long-side-defence": {
+      "term": "Obrona długiej strony",
+      "what": "Lustro obrony krótkiej strony: król obrońcy idzie na dłuższą stronę pionka, tę z większą liczbą linii do brzegu.",
+      "why": "Zwykle przegrywa: król blokuje dystans szachowania wieży i król atakującego wchodzi; wybieraj krótszą stronę, a atakując, spychaj obrońcę na dłuższą.",
+      "match": [
+        "obrona długiej strony"
+      ]
+    },
+    "tarrasch-rule": {
+      "term": "Reguła Tarrascha",
+      "what": "Reguła Tarrascha: postaw wieżę za wolnym pionkiem — za własnym, by go pchać, za przeciwnika, by go zatrzymać.",
+      "why": "Wieża przed wolnym pionkiem jest bierna; za nim każdy krok pionka otwiera linie dla wieży, więc stosuj tę regułę w każdej końcówce wieżowej.",
+      "match": [
+        "reguła tarrascha"
+      ]
+    },
+    "cutting-off-the-king": {
+      "term": "Odcinanie króla",
+      "what": "Używanie wieży lub gońca do odgrodzenia króla przeciwnika od pionków lub kluczowych pól, żeby nie mógł pomóc.",
+      "why": "Najpierw odetnij króla, potem atakuj: jeden cichy ruch wieży może rozstrzygnąć pewniej niż szach, więc szukaj linii oddzielającej króla od akcji.",
+      "match": [
+        "odcinanie króla",
+        "odciąć króla"
+      ]
+    },
+    "checking-distance": {
+      "term": "Dystans szachowania",
+      "what": "Szachowanie z daleka, żeby król przeciwnika nie mógł podejść i zaatakować wieży — bezpieczny sposób szachowania króla bez schronienia.",
+      "why": "Dystans to bezpieczeństwo: szachuj z dalekiej strony szachownicy, a gdy król się zbliży, szachuj z drugiej strony; nigdy nie dawaj bliskiego szacha, którego nie możesz wesprzeć.",
+      "match": [
+        "dystans szachowania"
+      ]
+    },
+    "active-rook": {
+      "term": "Aktywna wieża",
+      "what": "Wieża, która atakuje, szachuje i stwarza groźby — zwykle za wolnym pionkiem lub na otwartej linii — zamiast biernie bronić.",
+      "why": "Końcówki wieżowe wygrywa aktywna wieża: postaw ją za wolnym pionkiem lub na siódmym szeregu i akceptuj słabości pionków, jeśli kupują aktywność.",
+      "match": [
+        "aktywna wieża"
+      ]
+    },
+    "passive-rook": {
+      "term": "Bierna wieża",
+      "what": "Wieża uwięziona na ostatnim szeregu lub przed własnym pionkiem, która broni zamiast atakować.",
+      "why": "Bierna wieża przegrywa końcówki wieżowe: uwolnij ją przebiciem pionka lub podniesieniem wieży i unikaj pozycji, w których wieża musi wiecznie pilnować słabego pionka.",
+      "match": [
+        "bierna wieża"
+      ]
+    },
+    "rook-on-seventh": {
+      "term": "Wieża na siódmym szeregu",
+      "what": "Wieża na siódmym szeregu, która atakuje pionki na ich drugim szeregu i zamyka króla przeciwnika na ostatnim.",
+      "why": "Wieża na siódmym to potwór: zjada pionki i odcina króla, więc wymieniaj do końcówki wieżowej, w której możesz ją tam postawić.",
+      "match": [
+        "wieża na siódmym szeregu"
+      ]
+    },
+    "rook-vs-pawn": {
+      "term": "Wieża przeciw pionkowi",
+      "what": "Wieża przeciw samotnemu pionkowi, zwykle na siódmym szeregu — wieża wygrywa, chyba że pionek jest wieżowy lub goniec na siódmym, a jego król jest blisko.",
+      "why": "Znaj przypadki remisowe: pionek wieżowy lub goniec na siódmym może zremisować z wieżą, jeśli król obrońcy stoi z przodu; pchaj pionka i trzymaj króla blisko.",
+      "match": [
+        "wieża przeciw pionkowi"
+      ]
+    },
+    "rook-vs-bishop": {
+      "term": "Wieża przeciw gońcowi",
+      "what": "Wieża przeciw gońcowi, zwykle bez pionków — wieża generalnie wygrywa, ale forteca może uratować gońca.",
+      "why": "Wieża jest silniejsza, ale nie zawsze wygrywa: utrzymuj gońca aktywnego, a króla w fortecy w rogu, i wiedz, kiedy dążyć do remisu.",
+      "match": [
+        "wieża przeciw gońcowi"
+      ]
+    },
+    "rook-vs-knight": {
+      "term": "Wieża przeciw skoczkowi",
+      "what": "Wieża przeciw skoczkowi, zwykle bez pionków — wieża wygrywa, chyba że obrońca zbuduje fortecę albo zdobędzie wieżę widełkami.",
+      "why": "Skoczek jest niezgrabny przeciw wieży: trzymaj go w centrum i uważaj na widełki, ale mając wieżę, powinieneś wygrać przez odcięcie króla i zdobycie skoczka.",
+      "match": [
+        "wieża przeciw skoczkowi"
+      ]
+    },
+    "rook-and-pawn-vs-rook": {
+      "term": "Wieża z pionkiem przeciw wieży",
+      "what": "Najczęstsza praktyczna końcówka wieżowa: jedna strona ma wieżę i pionka, druga tylko wieżę.",
+      "why": "Sprowadza się do Luceny albo Philidora: naucz się obu i będziesz wiedzieć, czy grać o wygraną, czy o remis, zamiast zgadywać.",
+      "match": [
+        "wieża z pionkiem przeciw wieży"
+      ]
+    },
+    "frontal-attack": {
+      "term": "Atak frontalny",
+      "what": "Atakowanie wolnego pionka z przodu wieżą — standardowa metoda remisowa, gdy pionek jest daleko wysunięty, a król obrońcy stoi z przodu.",
+      "why": "To najprostszy sposób zatrzymania wolnego pionka: postaw wieżę z przodu na linii pionka i przejdź do szachów z tyłu dopiero, gdy pionek dotrze do wieży.",
+      "match": [
+        "atak frontalny"
+      ]
+    },
+    "rook-endgame": {
+      "term": "Końcówka wieżowa",
+      "what": "Końcówka, w której głównymi bierkami są wieże, zwykle z pionkami po obu stronach.",
+      "why": "Końcówki wieżowe są najczęstsze w praktyce: aktywność, siódmy szereg oraz pozycje Luceny i Philidora decydują o większości, więc ucz się ich najpierw.",
+      "match": [
+        "końcówka wieżowa",
+        "końcówki wieżowe"
+      ]
+    },
+    "bishop-vs-knight-endings": {
+      "term": "Końcówki goniec przeciw skoczkowi",
+      "what": "Końcówki z gońcem przeciw skoczkowi, często z pionkami.",
+      "why": "Goniec lubi otwarte pozycje i wolne pionki na obu skrzydłach; skoczek lubi zablokowane pozycje i jedno skrzydło — wymieniaj do typu, który woli twoja bierka.",
+      "match": [
+        "goniec przeciw skoczkowi"
+      ]
+    },
+    "opposite-coloured-bishop-endings": {
+      "term": "Końcówki gońców różnopolowych",
+      "what": "Końcówki z gońcami na różnych kolorach, więc żaden goniec nie atakuje drugiego ani tych samych pól.",
+      "why": "Gońce różnopolowe czynią remis prawdopodobnym nawet przy jednym lub dwóch pionkach mniej: blokuj pozycję, stawiaj pionki na kolorze gońca przeciwnika i dąż do fortecy.",
+      "match": [
+        "końcówki gońców różnopolowych"
+      ]
+    },
+    "same-coloured-bishop-endings": {
+      "term": "Końcówki gońców jednopolowych",
+      "what": "Końcówki z oboma gońcami na tym samym kolorze, więc mogą się atakować i walczyć o te same pola.",
+      "why": "Gońce jednopolowe czynią pozycję bardziej konkretną: goniec kontrolujący kluczowe pola i pole promocji może wygrać, a obrońca szuka blokady.",
+      "match": [
+        "końcówki gońców jednopolowych"
+      ]
+    },
+    "bishop-vs-pawn": {
+      "term": "Goniec przeciw pionkowi",
+      "what": "Goniec przeciw samotnemu pionkowi, zwykle na siódmym szeregu.",
+      "why": "Goniec remisuje, jeśli kontroluje pole promocji albo może poświęcić się za pionka; jeśli masz pionka, idź w kolor, którego goniec nie kontroluje.",
+      "match": [
+        "goniec przeciw pionkowi"
+      ]
+    },
+    "knight-vs-pawn": {
+      "term": "Skoczek przeciw pionkowi",
+      "what": "Skoczek przeciw samotnemu pionkowi, zwykle na siódmym szeregu — skoczek remisuje tylko, jeśli zdąży do pionka lub go zablokuje.",
+      "why": "Skoczek działa blisko: sprawdź linię Troickiego i policz drogę skoczka, zanim wymienisz do tej końcówki, bo skoczek spóźniony o tempo przegrywa.",
+      "match": [
+        "skoczek przeciw pionkowi"
+      ]
+    },
+    "two-bishops-mate": {
+      "term": "Mat dwoma gońcami",
+      "what": "Wymuszony mat królem i dwoma gońcami przeciw samotnemu królowi, spychanie go do rogu po przekątnych.",
+      "why": "To podstawowy mat, który musisz znać: gońce przecinają szachownicę na pół, a król spycha obrońcę do brzegu; ćwicz go do automatu.",
+      "match": [
+        "mat dwoma gońcami"
+      ]
+    },
+    "bishop-knight-mate": {
+      "term": "Mat gońcem i skoczkiem",
+      "what": "Wymuszony mat królem, gońcem i skoczkiem przeciw samotnemu królowi — najtrudniejszy podstawowy mat, spychający króla do rogu w kolorze gońca.",
+      "why": "Wymaga do 33 posunięć i dokładnej trasy skoczka w kształcie W: naucz się metody raz i nigdy nie będziesz się bać przewagi jednej bierki w nagiej końcówce.",
+      "match": [
+        "mat gońcem i skoczkiem"
+      ]
+    },
+    "two-knights-draw": {
+      "term": "Remis z dwoma skoczkami",
+      "what": "Zasada, że król i dwa skoczki nie wymuszą mata na samotnym królu, bo obrońca w krytycznym momencie zawsze dostaje pata.",
+      "why": "Nie wymieniaj do tej końcówki licząc na wygraną: z dwoma skoczkami matujesz tylko, gdy obrońca ma pionka albo myli się w rogu, więc zachowaj pionka.",
+      "match": [
+        "remis z dwoma skoczkami"
+      ]
+    },
+    "minor-piece-endgame": {
+      "term": "Końcówka lekkich bierek",
+      "what": "Końcówka, w której zostały tylko gońce i skoczki (oraz pionki).",
+      "why": "Końcówki lekkich bierek nagradzają parę gońców i aktywnego króla: otwieraj linie dla gońców, szukaj placówek dla skoczków i wymieniaj do bierki pasującej do pozycji.",
+      "match": [
+        "końcówka lekkich bierek"
+      ]
+    },
+    "queen-vs-pawn": {
+      "term": "Hetman przeciw pionkowi",
+      "what": "Hetman przeciw samotnemu pionkowi, zwykle na siódmym szeregu — hetman wygrywa szachując i podchodząc, ale sztuczki z patem mogą uratować pionka.",
+      "why": "To nie jest automatyczne: szachuj z dystansu, unikaj pata i podchodź tylko wtedy, gdy król ma legalny ruch — inaczej pionek ucieka remisem.",
+      "match": [
+        "hetman przeciw pionkowi"
+      ]
+    },
+    "queen-vs-pawn-seventh": {
+      "term": "Hetman przeciw pionkowi na siódmym",
+      "what": "Szczególny przypadek hetmana przeciw pionkowi na siódmym: hetman wygrywa z pionkiem centralnym lub skoczkowym, ale pionek wieżowy lub goniec może zremisować przez pata.",
+      "why": "Sztuczka remisowa jest precyzyjna: przeciw pionkowi wieżowemu lub gońcowi król obrońcy w rogu może dostać pata, więc wiedz, które pionki są bezpieczne, i nigdy nie dopuść do remisu.",
+      "match": [
+        "hetman przeciw pionkowi na siódmym"
+      ]
+    },
+    "queen-vs-rook": {
+      "term": "Hetman przeciw wieży",
+      "what": "Hetman przeciw samotnej wieży — generalnie wygrywa hetman, ale obrońca może zremisować w kilku fortecach, a technika wymaga staranności.",
+      "why": "Nie zakładaj, że to wygrane: trzymaj króla poza szachami, spychaj wieżę na brzeg i używaj metody Philidora, by uniknąć wiecznego szachowania.",
+      "match": [
+        "hetman przeciw wieży"
+      ]
+    },
+    "stalemate-trick": {
+      "term": "Sztuczka z patem",
+      "what": "Środek obronny, w którym przegrywająca strona celowo osiąga pozycję bez legalnego ruchu, zamieniając przegraną w remis.",
+      "why": "Szukaj jej, gdy jesteś pionka mniej: pionek wieżowy lub goniec na siódmym może dać pat królowi przeciwnika, a nawet hetmana można odciągnąć, by dał pata.",
+      "match": [
+        "sztuczka z patem"
+      ]
+    },
+    "queen-endgame": {
+      "term": "Końcówka hetmańska",
+      "what": "Końcówka, w której hetmany są jeszcze na szachownicy, zwykle z pionkami.",
+      "why": "W końcówkach hetmańskich chodzi o bezpieczeństwo króla: centralizuj hetmana, utrzymuj możliwość szachów i pamiętaj, że jeden pionek może rozstrzygnąć, bo hetmany tworzą wieczne groźby.",
+      "match": [
+        "końcówka hetmańska",
+        "końcówki hetmańskie"
+      ]
+    },
+    "basic-mate-queen": {
+      "term": "Mat hetmanem",
+      "what": "Elementarny mat królem i hetmanem przeciw samotnemu królowi: hetman zmniejsza przestrzeń, a król go chroni.",
+      "why": "To mat, do którego dojdziesz najczęściej: trzymaj hetmana w odległości skoczka od króla przeciwnika, podchodź królem i nigdy nie dawaj pata.",
+      "match": [
+        "mat hetmanem"
+      ]
+    },
+    "basic-mate-rook": {
+      "term": "Mat wieżą",
+      "what": "Elementarny mat królem i wieżą przeciw samotnemu królowi: wieża odcina szeregi, a król zdobywa opozycję.",
+      "why": "To mat odwodowy: odetnij króla wieżą, podejdź królem i matuj na brzegu — ale uważaj na pata w rogu.",
+      "match": [
+        "mat wieżą"
+      ]
+    },
+    "ladder-mate": {
+      "term": "Mat drabinkowy",
+      "what": "Mat dwiema wieżami (lub hetmanem i wieżą) przez spychanie króla na brzeg naprzemiennymi szachami — drabinka.",
+      "why": "To najszybszy podstawowy mat: dwie wieże szachują szereg po szeregu, nie pozwalają królowi podejść, a mat przychodzi, zanim potrzebny będzie twój król.",
+      "match": [
+        "mat drabinkowy"
+      ]
+    },
+    "box-method": {
+      "term": "Metoda pudełka",
+      "what": "Technika zmniejszania pudełka króla przeciwnika hetmanem lub wieżą, szereg po szeregu lub linia po linii, aż do mata.",
+      "why": "Daje powtarzalny plan zamiast przypadkowych szachów: zmniejszaj pudełko każdym ruchem, trzymaj króla bezpiecznie, a mat pojawi się sam.",
+      "match": [
+        "metoda pudełka"
+      ]
+    },
+    "theoretical-draw": {
+      "term": "Remis teoretyczny",
+      "what": "Pozycja, która przy najlepszej grze jest remisowa, niezależnie od wyglądu i tego, kto ma ruch.",
+      "why": "Znajomość remisów teoretycznych powstrzymuje cię od grania martwej pozycji i ratuje w złych: naucz się głównych — nagie króle, zły goniec, Philidor — i im ufaj.",
+      "match": [
+        "remis teoretyczny"
+      ]
+    },
+    "theoretical-win": {
+      "term": "Wygrana teoretyczna",
+      "what": "Pozycja, która przy najlepszej grze jest wygrana, nawet jeśli wygrana jest długa lub trudna do znalezienia.",
+      "why": "Mówi ci, żeby nie przyjmować remisu: jeśli wiesz, że pozycja jest teoretycznie wygrana, kontynuuj plan; a jeśli się bronisz, wiedz, kiedy jest naprawdę przegrana.",
+      "match": [
+        "wygrana teoretyczna"
+      ]
+    },
+    "insufficient-material": {
+      "term": "Niewystarczający materiał",
+      "what": "Gdy żadna strona nie ma dość materiału, by wymusić mata: nagie króle, król i goniec albo król i skoczek.",
+      "why": "Partia jest natychmiast remisowa: znaj listę i nie wymieniaj do króla z gońcem przeciw królowi licząc na wygraną, bo mat nie jest możliwy.",
+      "match": [
+        "niewystarczający materiał"
+      ]
+    },
+    "tablebase": {
+      "term": "Baza końcówek",
+      "what": "Baza danych przechowująca dokładny wynik każdej pozycji z kilkoma bierkami, dzięki czemu komputer gra ją doskonale.",
+      "why": "Używaj jej, by sprawdzić, czy końcówka naprawdę jest wygrana lub remisowa: rozstrzyga spory i pokazuje jedyny wygrywający ruch, więc testuj na niej swoją technikę.",
+      "match": [
+        "baza końcówek",
+        "bazy końcówek"
+      ]
+    },
+    "fifty-move-rule": {
+      "term": "Reguła pięćdziesięciu posunięć",
+      "what": "Zasada, że partia jest remisowa, jeśli minie pięćdziesiąt posunięć bez bicia i bez ruchu pionka.",
+      "why": "W końcówkach rozstrzyga długie techniczne wygrane: licz posunięcia, a jeśli się bronisz, utrzymuj zamkniętą pozycję, żeby licznik się wyczerpał.",
+      "match": [
+        "reguła pięćdziesięciu posunięć"
+      ]
+    },
+    "stalemate-defence": {
+      "term": "Obrona przez pata",
+      "what": "Ratowanie przegranej pozycji przez dążenie do pata zamiast pozwolenia na mata.",
+      "why": "To ostatni środek obrońcy: gdy twój król nie ma ucieczki, szukaj ruchu, który nie zostawia mu żadnego legalnego ruchu — pół punktu zamiast zera.",
+      "match": [
+        "obrona przez pata"
+      ]
+    },
+    "fortress": {
+      "term": "Forteca",
+      "what": "Ustawienie, w którym słabsza strona utrzymuje remis, bo silniejsza nie może zrobić postępu, nawet z przewagą materialną.",
+      "why": "Ratuje pozornie przegrane partie: zbuduj mur, którego król przeciwnika nie przejdzie, postaw bierki na właściwych polach, a przewaga materialna przestaje mieć znaczenie.",
+      "match": [
+        "forteca",
+        "fortece"
+      ]
+    },
+    "trebuchet": {
+      "term": "Trebuchet",
+      "what": "Wzajemny zugzwang z dwoma zablokowanymi pionkami: którego króla ruch, ten traci teren i pionka.",
+      "why": "To precyzyjny środek remisowy lub wygrywający: rozpoznaj strukturę zablokowanych pionków, policz, kto musi ruszyć, i znasz wynik bez liczenia.",
+      "match": [
+        "trebuchet"
+      ]
+    },
+    "saavedra-position": {
+      "term": "Pozycja Saavedry",
+      "what": "Słynna kompozycja, w której pionek wieżowy na siódmym remisuje przez podpromocję na wieżę zamiast hetmana.",
+      "why": "Pokazuje, dlaczego podpromocja ma znaczenie: hetman przegrywałby, wieża ratuje remis — pamiętaj o tym, gdy twój ostatni pionek jest wieżowy.",
+      "match": [
+        "saavedra",
+        "pozycja saavedry"
+      ]
+    },
+    "troitsky-line": {
+      "term": "Linia Troickiego",
+      "what": "W końcówce dwóch skoczków przeciw pionkowi zygzakowata granica (a4, d4, e4, h4, c5, f5, b6, g6): jeśli skoczek blokuje pionka na niej lub wyżej, skoczki wygrywają.",
+      "why": "Mówi, czy końcówka jest wygrana: postaw skoczka przed pionkiem, zanim przekroczy linię, a dwa skoczki wymuszą mata mimo reguły pięćdziesięciu posunięć.",
+      "match": [
+        "linia troickiego"
+      ]
+    },
+    "reti-manoeuvre": {
+      "term": "Manewr Rétiego",
+      "what": "Trasa króla Rétiego, która ściga wolnego pionka przeciwnika i jednocześnie zbliża się, by wesprzeć własnego — dwa zagrożenia jednym ruchem.",
+      "why": "Pokazuje, że król może robić dwie rzeczy naraz: gdy twój pionek i wolny pionek przeciwnika są daleko, wybierz przekątną, która zostawia obie opcje.",
+      "match": [
+        "manewr rétiego"
+      ]
+    },
+    "deflection-in-endgames": {
+      "term": "Odciąganie w końcówce",
+      "what": "Wabienie broniącej bierki z pola, którego pilnuje, żeby twój pionek promował albo król wszedł.",
+      "why": "To końcówkowa wersja odciągania: złóż ofiarę na jednym skrzydle, a gdy obrońca ją przyjmie, pole promocji lub kluczowe pole nagle zostaje bez opieki.",
+      "match": [
+        "odciąganie w końcówce"
+      ]
+    },
+    "distant-passer": {
+      "term": "Odległy wolny pionek",
+      "what": "Wolny pionek daleko od obu królów i od głównej masy pionków.",
+      "why": "Jego siłą jest odległość: król przeciwnika musi wędrować, by go zatrzymać, a gdy jest daleko, twój król atakuje drugie skrzydło — utrzymuj odległego pionka jako wabik.",
+      "match": [
+        "odległy wolny pionek"
+      ]
+    },
+    "doubled-pawns-endgame": {
+      "term": "Zdwojone pionki w końcówce",
+      "what": "Dwa pionki tej samej strony na tej samej linii, które nie mogą się bronić ani same stworzyć wolnego pionka.",
+      "why": "W końcówkach zdwojone pionki są celem: dodatkowy pionek często nie tworzy wolnego, a król przeciwnika atakuje cofniętego — unikaj zdwajania pionków, gdy zmierzasz do końcówki.",
+      "match": [
+        "zdwojone pionki w końcówce"
+      ]
+    },
+    "knight-endgame": {
+      "term": "Końcówka skoczkowa",
+      "what": "Końcówka, w której skoczki są głównymi lekkimi bierkami, zwykle z pionkami.",
+      "why": "Skoczki potrzebują placówek i zablokowanych pozycji: trzymaj je w centrum, unikaj otwartych szachownic i pamiętaj, że skoczek jest najgorszy, gdy przeciwnik ma gońca i otwarte linie.",
+      "match": [
+        "końcówka skoczkowa",
+        "końcówki skoczkowe"
+      ]
+    },
+    "bishop-endgame": {
+      "term": "Końcówka goniec",
+      "what": "Końcówka, w której gońce są głównymi lekkimi bierkami, zwykle z pionkami.",
+      "why": "Gońce lubią otwarte przekątne i wolne pionki na obu skrzydłach: otwieraj pozycję, stawiaj pionki na kolorze przeciwnym do gońca i wymieniaj do końcówki, którą twój goniec lubi.",
+      "match": [
+        "końcówka goniec",
+        "końcówki gońcowe"
+      ]
+    },
+    "king-march": {
+      "term": "Marsz króla",
+      "what": "Długa podróż króla przez szachownicę, by wesprzeć pionka, zaatakować słabość lub zatrzymać wolnego pionka przeciwnika.",
+      "why": "Król jest wolny, ale decydujący: rozpocznij marsz wcześnie, używaj opozycji, by nie dać się zablokować, i pamiętaj, że gdy dwa króle ścigają się, każde tempo się liczy.",
+      "match": [
+        "marsz króla"
+      ]
+    },
+    "queen-and-pawn-vs-queen": {
+      "term": "Hetman z pionkiem przeciw hetmanowi",
+      "what": "Końcówka hetman i pionek przeciw hetmanowi — zwykle wygrywa strona pionka, ale pełna jest wiecznych szachów i sztuczek z patem.",
+      "why": "To jedna z najtrudniejszych praktycznych końcówek: trzymaj króla bezpiecznie, nie wystawiaj go na szachy i wiedz, że wiele pozycji jest remisowych mimo dodatkowego pionka.",
+      "match": [
+        "hetman z pionkiem przeciw hetmanowi"
+      ]
+    }
+  }
+}

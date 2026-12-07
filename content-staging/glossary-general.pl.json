@@ -1,0 +1,1086 @@
+{
+  "glossary": {
+    "castling": {
+      "term": "Roszada",
+      "what": "Ruch, w którym król idzie o dwa pola w stronę wieży, a wieża przeskakuje na pole, które król minął. Ani król, ani ta wieża nie mogą wcześniej się ruszyć, a król nie może roszować będąc w szachu, przechodząc przez atakowane pole ani stając na nim.",
+      "why": "Chowa króla za pionkami i w jednym ruchu włącza wieżę — najtańszy rozwój. Roszuj wcześnie i sprawdź trzy zakazane pola, zanim dotkniesz króla.",
+      "match": [
+        "roszada",
+        "roszady",
+        "roszować",
+        "zroszowany"
+      ]
+    },
+    "kingside-castling": {
+      "term": "Krótka roszada (O-O)",
+      "what": "Roszada z wieżą h: król z e1 na g1, wieża z h1 na f1 (czarne: e8-g8, h8-f8). Zapisuje się O-O.",
+      "why": "Krótka roszada jest bezpieczniejsza i szybsza: wieża trafia na kolumnę f, a królowi wystarczą trzy ruchy pionków. Zrób ją, zanim otworzy się centrum.",
+      "match": [
+        "krótka roszada",
+        "roszada krótka",
+        "roszada na skrzydle króla"
+      ]
+    },
+    "queenside-castling": {
+      "term": "Długa roszada (O-O-O)",
+      "what": "Roszada z wieżą a: król z e1 na c1, wieża z a1 na d1 (czarne: e8-c8, a8-d8). Zapisuje się O-O-O.",
+      "why": "Stawia wieżę na kolumnie d przeciw centrum, ale król ląduje na kolumnie c, gdzie pion b bywa słaby. Używaj jej przy zamkniętym centrum albo gdy skrzydło hetmana jest twoje.",
+      "match": [
+        "długa roszada",
+        "roszada długa",
+        "roszada na skrzydle hetmana"
+      ]
+    },
+    "castling-rights": {
+      "term": "Prawo do roszady",
+      "what": "Zgoda na roszadę na jedną stronę, tracona na zawsze, gdy król lub ta wieża się ruszy. Sam ruch wieży wystarczy, by stracić tę stronę, nawet jeśli wróci.",
+      "why": "Bez praw król zostaje w centrum do końca partii. Licz prawa przed wymianą wież i pomyśl dwa razy przed podniesieniem wieży, która je oddaje.",
+      "match": [
+        "prawo do roszady",
+        "prawa do roszady"
+      ]
+    },
+    "en-passant": {
+      "term": "Bicie w przelocie",
+      "what": "Pion, który właśnie ruszył się o dwa pola, można zbić tak, jakby ruszył się o jedno — pionem wroga stojącym obok na piątej linii. Bicie jest legalne tylko w następnym ruchu.",
+      "why": "Nie pozwala pionkowi prześliznąć się obok wrogiego pionka za darmo i rozstrzyga wyścigi pionków. Po każdym podwójnym ruchu sprawdzaj pole bicia w przelocie: przeoczenie kosztuje pionka albo partię.",
+      "match": [
+        "bicie w przelocie",
+        "w przelocie",
+        "en passant"
+      ]
+    },
+    "promotion": {
+      "term": "Promocja",
+      "what": "Pionek, który dotrze do ostatniej linii, musi stać się hetmanem, wieżą, gońcem lub skoczkiem tego samego koloru: pionek znika, a nowa figura pojawia się na tym polu.",
+      "why": "Pionek o jedno pole od promocji jest wart więcej niż wieża. Pchaj pionki wolne, oczyszczaj im drogę i pamiętaj, że można promować na dowolną figurę, nie tylko hetmana.",
+      "match": [
+        "promocja",
+        "promocje",
+        "promować",
+        "promowany"
+      ]
+    },
+    "underpromotion": {
+      "term": "Podpromocja",
+      "what": "Promocja na wieżę, gońca lub skoczka zamiast hetmana. Zwykle wybiera się skoczka, bo daje szacha albo atakuje pole, którego hetman nie widzi.",
+      "why": "Nowy hetman może dać pata albo remis; widełki skoczka lub wieża unikająca pata wygrywają. Przed promocją zapytaj, czy hetman jest naprawdę bezpieczny.",
+      "match": [
+        "podpromocja",
+        "podpromocje",
+        "promocja mniejsza"
+      ]
+    },
+    "check": {
+      "term": "Szach",
+      "what": "Atak na króla wroga. Strona w szachu musi odpowiedzieć natychmiast: ruszyć króla, zasłonić linię albo zbić figurę szachującą.",
+      "why": "Szach jest wymuszający, więc daje tempo, ale tylko gdy coś robi. Łatwe do odparcia szachy tylko przenoszą figurę na gorsze pole — najpierw policz odpowiedź.",
+      "match": [
+        "szach",
+        "szachy",
+        "szachować",
+        "w szachu"
+      ]
+    },
+    "checkmate": {
+      "term": "Mat",
+      "what": "Król jest w szachu i nie ma legalnego wyjścia: żadnego pola ucieczki, zasłony ani bicia. Partia kończy się natychmiast.",
+      "why": "Mat kończy partię niezależnie od materiału, więc przegraną pozycję można jeszcze wygrać siatką matową. Gdy wygrywasz, patrz na pola ucieczki króla, zanim weźmiesz kolejny materiał.",
+      "match": [
+        "mat",
+        "maty",
+        "zamalować",
+        "matować"
+      ]
+    },
+    "stalemate": {
+      "term": "Pat",
+      "what": "Strona na posunięciu nie jest w szachu, ale nie ma żadnego legalnego ruchu. Partia jest remisowa, nawet gdy jedna strona ma hetmana, a druga samego króla.",
+      "why": "Zamienia wygrane w remisy częściej niż każda inna reguła. Gdy wygrywasz, zawsze zostawiaj królowi wroga jedno pole albo szachuj w każdym ruchu do mata.",
+      "match": [
+        "pat",
+        "paty",
+        "zapatowany"
+      ]
+    },
+    "threefold-repetition": {
+      "term": "Trzykrotne powtórzenie",
+      "what": "Ta sama pozycja (te same figury, ten sam ruch, te same prawa do roszady i bicia w przelocie) pojawia się trzy razy. Każdy gracz może wtedy zażądać remisu.",
+      "why": "To koło ratunkowe, gdy jesteś gorszy, i pułapka, gdy jesteś lepszy: nie powtarzaj pozycji w wygranej partii. Jeśli potrzebujesz remisu, powtórz celowo i zażądaj go.",
+      "match": [
+        "trzykrotne powtórzenie",
+        "potrójne powtórzenie",
+        "powtórzenie pozycji"
+      ]
+    },
+    "dead-position": {
+      "term": "Martwa pozycja",
+      "what": "Pozycja, w której żaden ciąg legalnych ruchów nie może dać mata: król przeciw królowi, król i goniec przeciw królowi i podobne. Partia jest remisowa od razu, bez czyjegokolwiek żądania.",
+      "why": "Martwej pozycji nie da się wygrać, więc przestań liczyć i zaproponuj remis. Znajomość martwych pozycji chroni też przed wymianami do nich, gdy pionek lub wieża jeszcze wygrywa.",
+      "match": [
+        "martwa pozycja",
+        "martwy remis",
+        "pozycja martwa"
+      ]
+    },
+    "draw-by-agreement": {
+      "term": "Remis za zgodą",
+      "what": "Jeden gracz proponuje remis, drugi przyjmuje; partia kończy się remisem. Propozycję składa się po swoim ruchu i nie można jej cofnąć.",
+      "why": "Propozycja remisu to decyzja szachowa, nie uprzejmość: proponuj, gdy pozycja jest równa i masz mało czasu, odmawiaj, gdy jesteś lepszy. Nie proponuj tylko dlatego, że partia jest długa.",
+      "match": [
+        "remis za zgodą",
+        "propozycja remisu",
+        "proponuje remis",
+        "pół punktu"
+      ]
+    },
+    "touch-move": {
+      "term": "Dotknięta figura",
+      "what": "Jeśli świadomie dotkniesz figury, musisz nią ruszyć, o ile istnieje legalny ruch. Dotkniesz figury wroga — musisz ją zbić, jeśli możesz.",
+      "why": "Ta reguła sprawia, że „tylko patrzyłem” kosztuje figurę. Zdecyduj ruch, zanim ręka opuści stół, a w partii towarzyskiej ustal przed startem, czy reguła obowiązuje.",
+      "match": [
+        "dotknięta figura",
+        "dotknięcie figury",
+        "figura dotknięta"
+      ]
+    },
+    "jadoube": {
+      "term": "J'adoube",
+      "what": "Francuskie „poprawiam”, mówione przed dotknięciem figury tylko po to, by ustawić ją na środku pola. Anuluje regułę dotkniętej figury dla tego kontaktu.",
+      "why": "Powiedz to wyraźnie i przed dotknięciem, inaczej sędzia potraktuje kontakt jako ruch. Używaj do prostowania figury, nigdy do sprawdzania ruchu.",
+      "match": [
+        "j'adoube",
+        "jadoube",
+        "poprawiam"
+      ]
+    },
+    "flag-fall": {
+      "term": "Spadnięcie chorągiewki",
+      "what": "Skończenie się czasu na zegarze. W partii rankingowej przegrywasz na czas, chyba że przeciwnik nie może w żaden sposób dać mata — wtedy jest remis.",
+      "why": "Zegar jest częścią pozycji: przy wygranej i spadającej chorągiewce upraszczaj i daj mata. Przy przegranej graj szybko i licz, że przeciwnik spadnie pierwszy.",
+      "match": [
+        "spadnięcie chorągiewki",
+        "spada chorągiewka",
+        "przegrywa na czas",
+        "brak czasu"
+      ]
+    },
+    "time-control": {
+      "term": "Kontrola czasu",
+      "what": "Czas przyznany każdemu graczowi na partię, zwykle zapisywany jak „5+3”: pięć minut plus trzy sekundy na ruch.",
+      "why": "Kontrola czasu decyduje, które błędy są karane: szybkie partie nagradzają szybkie i bezpieczne ruchy, wolne — głębokie liczenie. Wybierz taką, która pasuje do tego, co trenujesz.",
+      "match": [
+        "kontrola czasu",
+        "tempo gry",
+        "limit czasu"
+      ]
+    },
+    "bullet": {
+      "term": "Bullet",
+      "what": "Najszybsza kontrola czasu, zwykle minuta lub dwie na gracza, bez dodatku albo z minimalnym.",
+      "why": "Bullet trenuje rozpoznawanie wzorców i szybkość myszy, nie myślenie. Graj dla zabawy, ale nie oczekuj poprawy liczenia ani rankingu w dłuższych partiach.",
+      "match": [
+        "bullet",
+        "bullet chess",
+        "minutówki"
+      ]
+    },
+    "blitz": {
+      "term": "Blitz",
+      "what": "Szybkie szachy, zwykle trzy do pięciu minut na gracza, często z małym dodatkiem.",
+      "why": "Blitz pokazuje pod presją nawyki debiutowe i refleks taktyczny. Dobry do testowania nowego debiutu, zły do nauki: błędy przychodzą za szybko, by je zbadać.",
+      "match": [
+        "blitz",
+        "blitz chess",
+        "szybkie szachy"
+      ]
+    },
+    "rapid": {
+      "term": "Rapid",
+      "what": "Średnia kontrola czasu, zwykle dziesięć do trzydziestu minut na gracza, z dodatkiem lub bez.",
+      "why": "Rapid zostawia czas na policzenie kilku ruchów, ale wciąż karze powolne nawyki. To najlepszy kompromis, by przetestować nowy repertuar z prawdziwym przeciwnikiem.",
+      "match": [
+        "rapid",
+        "rapid chess",
+        "partie szybkie"
+      ]
+    },
+    "classical-time-control": {
+      "term": "Klasyczne (kontrola czasu)",
+      "what": "Wolne szachy, zwykle co najmniej godzina na gracza, gdzie obie strony mają czas na liczenie i rozegranie całej partii.",
+      "why": "W klasycznych naprawdę dzieją się głębokie plany i długie obliczenia, a zły debiut można naprawiać ruchem po ruchu. Graj je, by się uczyć, nie tylko by wygrywać.",
+      "match": [
+        "klasyczne",
+        "partia klasyczna",
+        "tempo klasyczne"
+      ]
+    },
+    "correspondence": {
+      "term": "Gra korespondencyjna",
+      "what": "Szachy rozgrywane przez dni, z ruchami wysyłanymi wiadomością albo granymi na serwerze, często z dniami na ruch.",
+      "why": "Daje nieograniczony czas myślenia i pozwala korzystać z książek oraz silników, jeśli regulamin na to pozwala. To najlepszy format do głębokiej nauki debiutu i najgorszy do treningu szybkości.",
+      "match": [
+        "gra korespondencyjna",
+        "korespondencyjne",
+        "korespondencja"
+      ]
+    },
+    "increment": {
+      "term": "Przyrost",
+      "what": "Sekundy dodawane do zegara po każdym ruchu, zapisane po czasie podstawowym: „3+2” to trzy minuty plus dwie sekundy na ruch.",
+      "why": "Z przyrostem nie przegrasz na czas, dopóki się ruszasz, więc nagradza technikę zamiast paniki. Wybieraj go, gdy o partii ma decydować gra, nie zegar.",
+      "match": [
+        "przyrost",
+        "przyrosty",
+        "dodatek czasowy"
+      ]
+    },
+    "delay": {
+      "term": "Opóźnienie",
+      "what": "Tryb zegara, który zamraża czas główny na pierwszych kilka sekund każdego ruchu; odejmowany jest tylko czas ponad opóźnienie.",
+      "why": "Opóźnienie daje kilka darmowych sekund na myślenie w każdym ruchu bez straty czasu, co sprzyja spokojnej grze. Sprawdź tryb zegara przed partią.",
+      "match": [
+        "opóźnienie",
+        "opóźnienia",
+        "delay"
+      ]
+    },
+    "zeitnot": {
+      "term": "Zeitnot",
+      "what": "Niemieckie „brak czasu”: stan, w którym na zegarze zostało bardzo mało czasu, często przy wielu ruchach do wykonania.",
+      "why": "W zeitnocie przestajesz liczyć i zaczynasz zgadywać, więc gracz z większym czasem zyskuje punkty. Oszczędzaj czas w debiucie i upraszczaj przed szarpaniną.",
+      "match": [
+        "zeitnot",
+        "brak czasu",
+        "presja czasu"
+      ]
+    },
+    "clock": {
+      "term": "Zegar szachowy",
+      "what": "Zegar z dwoma tarczami, który odlicza czas gracza na posunięciu; naciśnięcie przycisku zatrzymuje twój zegar i uruchamia zegar przeciwnika.",
+      "why": "Zegar zmienia znaczenie „najlepszego ruchu”: dobry ruch teraz bije genialny po spadnięciu chorągiewki. Naciskaj tą samą ręką, którą ruszasz, i patrz na zegar przed każdym długim namysłem.",
+      "match": [
+        "zegar",
+        "zegary",
+        "zegar szachowy"
+      ]
+    },
+    "legal-move": {
+      "term": "Legalny ruch",
+      "what": "Ruch dozwolony przez zasady: figura porusza się jak powinna i nie zostawia twojego króla w szachu.",
+      "why": "Połowa poważnych błędów to nielegalne pomysły, które wyglądają jak normalne ruchy. Przed ruchem zapytaj, czego broniła ta figura i czy król jest nadal bezpieczny.",
+      "match": [
+        "legalny ruch",
+        "legalne ruchy",
+        "nielegalny ruch",
+        "nielegalne ruchy"
+      ]
+    },
+    "resign": {
+      "term": "Poddanie",
+      "what": "Rezygnacja przed matem; przeciwnik wygrywa. Można poddać się w każdej chwili, a przy wyraźnie przegranej pozycji wypada to zrobić.",
+      "why": "Poddanie oszczędza czas i energię na następną partię, ale nigdy nie poddawaj pozycji, w której przeciwnik musi jeszcze udowodnić wygraną. Graj dalej, póki jest twierdza, fortel patowy albo chorągiewka do wykorzystania.",
+      "match": [
+        "poddanie",
+        "poddaje",
+        "poddawać",
+        "rezygnacja"
+      ]
+    },
+    "piece-values": {
+      "term": "Wartość figur",
+      "what": "Przybliżona skala porównywania materiału: pionek 1, skoczek 3, goniec 3, wieża 5, hetman 9. Król nie ma wartości, bo nie można go wymienić.",
+      "why": "To pierwszy filtr, nie prawo: dwa gońce mogą pobić wieżę i pionka, a skoczek na świetnym polu jest wart więcej niż trzy. Licz przed każdą wymianą, potem patrz na pozycję.",
+      "match": [
+        "wartość figur",
+        "wartość figury",
+        "punktacja materialu"
+      ]
+    },
+    "material": {
+      "term": "Materiał",
+      "what": "Łączna wartość figur i pionków, które zostały każdej stronie, porównywana skalą punktową.",
+      "why": "Pionek przewagi wygrywa wiele końcówek; figura przewagi wygrywa prawie każdą partię. Ale materiał liczy się tylko wtedy, gdy go utrzymasz: nie bierz pionka, który otwiera twojego króla.",
+      "match": [
+        "materiał",
+        "przewaga materialna",
+        "przewaga w materiale"
+      ]
+    },
+    "the-exchange": {
+      "term": "Jakość",
+      "what": "Wymiana wieży na gońca lub skoczka. Strona, która zachowuje wieżę, ma „jakość”, wartą około dwóch pionków.",
+      "why": "Zdobycie jakości jest zwykle dobre, ale nie wtedy, gdy pozostały goniec dominuje szachownicę albo twoja wieża nie ma celu. Bierz ją, gdy możesz otworzyć kolumnę dla wieży.",
+      "match": [
+        "jakość",
+        "zdobycie jakości",
+        "przewaga jakości"
+      ]
+    },
+    "minor-piece": {
+      "term": "Figura lekka",
+      "what": "Goniec albo skoczek, dwie figury warte po około trzy pionki.",
+      "why": "Gońce chcą otwartych pozycji i długich przekątnych; skoczki — zamkniętych pozycji i chronionych placówek. Wiedza, która figura lekka jest silniejsza, rozstrzyga większość wymian.",
+      "match": [
+        "figura lekka",
+        "figury lekkie",
+        "lekkie figury"
+      ]
+    },
+    "major-piece": {
+      "term": "Figura ciężka",
+      "what": "Hetman albo wieża, figury warte około pięciu i dziewięciu pionków.",
+      "why": "Ciężkie figury potrzebują otwartych kolumn i celów; wieża za wolnym pionkiem jest warta więcej niż wieża na ostatniej linii. Wymieniaj je, gdy prowadzisz, i trzymaj, gdy musisz atakować.",
+      "match": [
+        "figura ciężka",
+        "figury ciężkie",
+        "ciężkie figury"
+      ]
+    },
+    "centipawn": {
+      "term": "Centypion",
+      "what": "Setna część pionka, jednostka oceny silników: +0,35 oznacza, że białe są o około jedną trzecią pionka lepsze.",
+      "why": "Centypiony pokazują małą przewagę, ale +0,3 to nie „wygrana”, tylko wskazówka. Używaj liczby do porównywania ruchów, nie do ogłaszania końca partii.",
+      "match": [
+        "centypion",
+        "centypiony",
+        "centipawn"
+      ]
+    },
+    "algebraic-notation": {
+      "term": "Notacja algebraiczna (SAN)",
+      "what": "Standardowy zapis ruchów: litera figury plus pole docelowe, z x przy biciu, + przy szachu i # przy macie — Nf3, exd5, Bb5+, Qh7#.",
+      "why": "To język wszystkich książek, baz i lekcji, więc czytanie go nie jest opcjonalne. Najpierw poznaj litery, potem czytaj partie na głos, aż ruchy staną się obrazami.",
+      "match": [
+        "notacja algebraiczna",
+        "algebraiczna",
+        "standardowa notacja algebraiczna",
+        "SAN"
+      ]
+    },
+    "long-algebraic-notation": {
+      "term": "Długa notacja algebraiczna (LAN)",
+      "what": "Ruch zapisany także z polem początkowym: Ng1-f3 zamiast Nf3 i e2-e4 zamiast e4.",
+      "why": "Usuwa niejednoznaczność, którą SAN ukrywa, dlatego używają jej silniki. Gdy ruch SAN cię myli, zapisz go w długiej formie, a figura stanie się oczywista.",
+      "match": [
+        "długa notacja algebraiczna",
+        "notacja długa",
+        "LAN"
+      ]
+    },
+    "uci": {
+      "term": "UCI",
+      "what": "Universal Chess Interface: protokół, którym mówią silniki, i używany przez nie format ruchu — pole startowe, pole docelowe, figura promocji, jak e2e4 albo e7e8q.",
+      "why": "To aplikacja wysyła do Stockfisha i co widzisz w liniach silnika. Naucz się tego czytać, a zrozumiesz każdy wynik bez tłumaczenia ruchu po ruchu.",
+      "match": [
+        "UCI",
+        "uniwersalny interfejs szachowy"
+      ]
+    },
+    "descriptive-notation": {
+      "term": "Notacja opisowa",
+      "what": "Stary angielski zapis, który nazywa ruchy figurą i kolumną, z której schodzi, jak P-K4 dla e4. Wciąż bywa w starych książkach.",
+      "why": "Potrzebna do czytania klasyków, nigdy do pisania. Gdy diagram mówi P-QB4, przetłumacz raz na c4 i czytaj dalej.",
+      "match": [
+        "notacja opisowa",
+        "opisowa",
+        "stary zapis"
+      ]
+    },
+    "pgn": {
+      "term": "PGN",
+      "what": "Portable Game Notation: format tekstowy całej partii, z tagami graczy i wyniku, a potem ruchami w SAN.",
+      "why": "Tak partie wędrują między aplikacjami, bazami i trenerami. Zapisuj partie w PGN, żeby je później przejrzeć albo zaimportować do aplikacji.",
+      "match": [
+        "PGN",
+        "notacja przenośna",
+        "format PGN"
+      ]
+    },
+    "fen": {
+      "term": "FEN",
+      "what": "Forsyth-Edwards Notation: jedna linia opisująca pozycję — rozmieszczenie figur, stronę na posunięciu, prawa do roszady, pole bicia w przelocie i liczniki ruchów.",
+      "why": "To adres pozycji, więc możesz dokładnie zapisać, udostępnić i wczytać każde zadanie. Gdy układasz pozycję na szachownicy analizy, aplikacja zapisuje właśnie jej FEN.",
+      "match": [
+        "FEN",
+        "Forsyth-Edwards",
+        "notacja FEN"
+      ]
+    },
+    "eco": {
+      "term": "Kody ECO",
+      "what": "Klasyfikacja Encyklopedii Otworzeń Szachowych: litera A–E plus numer, jak B90 dla Najdorfa, grupująca debiuty według ruchów i struktury.",
+      "why": "Kody ECO pozwalają w sekundy znaleźć właściwy rozdział książki lub bazy. Klasyfikują, nie oceniają: B90 nie jest lepszy od C50.",
+      "match": [
+        "ECO",
+        "kod ECO",
+        "kody ECO",
+        "encyklopedia debiutów"
+      ]
+    },
+    "annotation-symbols": {
+      "term": "Symbole adnotacji (!, ?, !!, ??, !?, ?!)",
+      "what": "Znaki po ruchu: ! dobry, !! genialny, ? zły, ?? poważny błąd, !? interesujący, ?! wątpliwy. Oceniają ruch, nie pozycję.",
+      "why": "To streszczenie trenera: czytaj znaki, by znaleźć punkty zwrotne. Ale znaki to opinie — sprawdź ruch sam, zanim uwierzysz w !!.",
+      "match": [
+        "symbole adnotacji",
+        "znaki adnotacji",
+        "adnotacje"
+      ]
+    },
+    "evaluation-symbols": {
+      "term": "Symbole oceny (=, ±, ∓, +-, -+, ∞)",
+      "what": "Znaki oceniające pozycję: = równa, ± białe trochę lepsze, ∓ czarne trochę lepsze, +- białe wygrywają, -+ czarne wygrywają, ∞ niejasna.",
+      "why": "Mówią, co książka myśli przed analizą. Używaj ich do wyboru partii do nauki, potem sprawdź silnikiem, czy ocena się trzyma.",
+      "match": [
+        "symbole oceny",
+        "znaki oceny"
+      ]
+    },
+    "check-and-mate-marks": {
+      "term": "Znaki szacha i mata (+, #)",
+      "what": "Plus po ruchu oznacza szacha (Bb5+), a krzyżyk mata (Qh7#). Znak jest częścią zapisu, nie osobnym ruchem.",
+      "why": "Widok + lub # na końcu linii mówi, że jest wymuszająca, więc czytaj ją uważniej. Zapisując własne ruchy, nie zapominaj o +: to różnica między ruchem a matującym ruchem.",
+      "match": [
+        "znak szacha",
+        "znak mata",
+        "plus i krzyżyk"
+      ]
+    },
+    "evaluation": {
+      "term": "Ocena",
+      "what": "Osąd, kto stoi lepiej i o ile, zwykle w pionkach lub centypionach: +1,2 znaczy, że białe mają nieco ponad pionka przewagi.",
+      "why": "Ocena służy do porównywania ruchów, nie do wydawania wyroków. Pytaj, dlaczego liczba się zmienia: spadek o 0,4 przez złą strukturę pionków waży więcej niż przez nieszkodliwego szacha.",
+      "match": [
+        "ocena",
+        "oceny",
+        "ewaluacja"
+      ]
+    },
+    "evaluation-bar": {
+      "term": "Pasek oceny",
+      "what": "Pionowy pasek obok szachownicy wypełniany według oceny silnika: jaśniejsza strona pokazuje, kto prowadzi, a długość — o ile.",
+      "why": "Zamienia liczbę w obraz, więc widzisz dokładny ruch, w którym partia się przechyliła. Patrz na skok paska, potem szukaj przyczyny — to lekcja tej partii.",
+      "match": [
+        "pasek oceny",
+        "pasek przewagi",
+        "eval bar"
+      ]
+    },
+    "engine": {
+      "term": "Silnik",
+      "what": "Program szachowy, który liczy miliony pozycji i zwraca najlepszy ruch oraz ocenę. Aplikacja używa Stockfisha.",
+      "why": "Silnik pokazuje, co jest prawdą, nie co jest łatwe do zagrania. Używaj go do sprawdzenia własnej analizy, a przed skopiowaniem ruchu zapytaj, dlaczego działa.",
+      "match": [
+        "silnik",
+        "silniki",
+        "silnik szachowy"
+      ]
+    },
+    "stockfish": {
+      "term": "Stockfish",
+      "what": "Darmowy silnik szachowy o otwartym kodzie, jeden z najsilniejszych na świecie. Aplikacja uruchamia jego wersję w przeglądarce.",
+      "why": "To arbiter analizy, paska oceny i strzałek najlepszego ruchu. Gdy Stockfish się z tobą nie zgadza, to moment nauki — ale jego linia może być zbyt trudna do zagrania.",
+      "match": [
+        "Stockfish"
+      ]
+    },
+    "depth": {
+      "term": "Głębokość",
+      "what": "Jak wiele ruchów do przodu przeliczył silnik, pokazywane jak „głębokość 18”. Głębiej zwykle dokładniej, ale wolniej.",
+      "why": "Płytki silnik może przeoczyć taktykę o jeden ruch dalej, więc nie ufaj ocenie na głębokości 8 w ostrej pozycji. Poczekaj na koniec analizy, zanim uznasz ruch za zły.",
+      "match": [
+        "głębokość",
+        "głębokość przeszukiwania"
+      ]
+    },
+    "principal-variation": {
+      "term": "Wariant główny (PV)",
+      "what": "Linia, której silnik oczekuje przy najlepszej grze obu stron, podana jako lista ruchów. To główna odpowiedź silnika, nie proroctwo.",
+      "why": "PV pokazuje plan za oceną, więc czytaj ją, nie tylko wynik. Jeśli linia wygląda nienaturalnie, pozycja potrzebuje chyba innego planu, a nie innej liczby.",
+      "match": [
+        "wariant główny",
+        "warianty główne",
+        "PV",
+        "linia silnika"
+      ]
+    },
+    "best-move": {
+      "term": "Najlepszy ruch",
+      "what": "Ruch, który silnik stawia na pierwszym miejscu w pozycji, pokazywany strzałką w analizie.",
+      "why": "Najlepszy ruch nie zawsze jest najbardziej praktyczny: cichy ruch utrzymujący wygraną bywa trudniejszy niż wymuszający. Poznaj ideę, potem zdecyduj, co naprawdę mógłbyś zagrać.",
+      "match": [
+        "najlepszy ruch",
+        "najlepsze ruchy",
+        "ruch silnika"
+      ]
+    },
+    "book-move": {
+      "term": "Ruch książkowy",
+      "what": "Ruch wciąż w znanej teorii debiutowej, zagrany zanim gracze zaczynają myśleć sami.",
+      "why": "Ruchy książkowe to darmowy czas i wiedza, ale wkuwanie ich bez idei załamuje się w dziesiątym ruchu. Ucz się planu, nie tylko kolejności ruchów.",
+      "match": [
+        "ruch książkowy",
+        "ruchy książkowe",
+        "teoria"
+      ]
+    },
+    "opening-book": {
+      "term": "Książka debiutowa",
+      "what": "Zbiór znanych ruchów debiutowych i ich ocen, używany przez silniki i graczy, by nie myśleć od pierwszego ruchu.",
+      "why": "Książka szybko prowadzi do grywalnej pozycji, ale też ukrywa idee. Używaj jej jak mapy, potem studiuj struktury, by wiedzieć, co robić, gdy się skończy.",
+      "match": [
+        "książka debiutowa",
+        "książki debiutowe",
+        "debiutowa książka"
+      ]
+    },
+    "accuracy": {
+      "term": "Dokładność",
+      "what": "Procent mierzący, jak blisko najlepszych ruchów silnika były twoje ruchy, ważony znaczeniem każdego ruchu. Aplikacja pokazuje jedną liczbę na gracza.",
+      "why": "Dokładność to podsumowanie, nie diagnoza: 85% z jednym poważnym błędem może być gorsze niż 80% bez niego. Używaj jej do śledzenia postępu w wielu partiach, nigdy do oceny jednej.",
+      "match": [
+        "dokładność",
+        "precyzja",
+        "celność"
+      ]
+    },
+    "move-classification": {
+      "term": "Klasyfikacja ruchów",
+      "what": "Etykieta, którą analiza daje każdemu ruchowi — genialny, świetny, najlepszy, doskonały, dobry, książkowy, nieścisłość, błąd, przegapiona szansa, poważny błąd lub wymuszony — zależnie od oddanej szansy na wygraną.",
+      "why": "Etykiety mówią, gdzie patrzeć, nie co myśleć: „dobry” ruch może być praktycznym zwycięzcą. Przeczytaj powód za każdą etykietą, zanim zmienisz grę.",
+      "match": [
+        "klasyfikacja ruchów",
+        "jakość ruchu",
+        "ocena ruchu"
+      ]
+    },
+    "brilliant-move": {
+      "term": "Genialny ruch",
+      "what": "Najwyższa etykieta aplikacji: ruch, który celowo oddaje materiał, a mimo to zostawia cię wyraźnie lepszym. To „!!” analizy.",
+      "why": "Genialny ruch to poświęcenie, które działa, nie takie, które wygląda odważnie. Przed zagraniem policz odpowiedź do końca: jeśli zawiedzie, to tylko poważny błąd.",
+      "match": [
+        "genialny",
+        "genialny ruch",
+        "genialne posunięcie"
+      ]
+    },
+    "great-move": {
+      "term": "Świetny ruch",
+      "what": "Ruch, który jako jedyny utrzymuje prawdziwą przewagę, wyraźnie lepszy od drugiego wyboru. To „!” analizy.",
+      "why": "Świetne ruchy zwykle znaczą, że pozycja wisiała na włosku, a ty znalazłeś jedyną drogę. Zapisz, co go uczyniło wyjątkowym — to wzorzec do rozpoznania następnym razem.",
+      "match": [
+        "świetny ruch",
+        "świetne ruchy",
+        "świetne posunięcie"
+      ]
+    },
+    "excellent-move": {
+      "term": "Doskonały ruch",
+      "what": "Ruch prawie tak dobry jak ruch silnika, oddający tylko odrobinę szansy na wygraną.",
+      "why": "Dobra gra składa się z doskonałych ruchów, nie genialnych. Jeśli produkujesz je regularnie, wyniki rosną bardziej niż przy polowaniu na poświęcenia.",
+      "match": [
+        "doskonały ruch",
+        "doskonałe ruchy"
+      ]
+    },
+    "good-move": {
+      "term": "Dobry ruch",
+      "what": "Zdrowy ruch, który zachowuje większość przewagi, ale nie jest pierwszym wyborem silnika. Analiza oznacza go bez symbolu.",
+      "why": "Dobre ruchy wygrywają z ludźmi, bo są łatwe do zagrania i trudne do obalenia. Nie gonić za „najlepszym” silnika, gdy dobry ruch utrzymuje prosty plan.",
+      "match": [
+        "dobry ruch",
+        "dobre ruchy"
+      ]
+    },
+    "inaccuracy": {
+      "term": "Nieścisłość",
+      "what": "Ruch, który nie przegrywa, ale wypuszcza lepszy: oddaje trochę szansy na wygraną, około pół pionka. Oznaczony „?!”.",
+      "why": "Nieścisłości to małe wycieki, które decydują równe partie. Naprawiaj je, porównując swój ruch z alternatywą przed zagraniem, nie przez naukę trudniejszych linii.",
+      "match": [
+        "nieścisłość",
+        "nieścisłości",
+        "niedokładność"
+      ]
+    },
+    "mistake": {
+      "term": "Błąd",
+      "what": "Ruch, który oddaje prawdziwą przewagę, około jednego do dwóch pionków. Partię można jeszcze uratować, ale teraz kosztuje. Oznaczony „?”.",
+      "why": "Błędy biorą się prawie zawsze z przeoczonej groźby przeciwnika, nie z braku wiedzy. Przed każdym ruchem poświęć dwie sekundy na pytanie, czego chce przeciwnik.",
+      "match": [
+        "błąd",
+        "błędy",
+        "błąd obliczeniowy"
+      ]
+    },
+    "blunder": {
+      "term": "Poważny błąd",
+      "what": "Ruch, który dużo traci: figurę, partię albo wchodzi w mata. Oznaczony „??”.",
+      "why": "Prawie każdy poważny błąd to figura na wyciągnięcie albo otwarty król. Użyj analizy, by znaleźć nawyk za nim — zwykle zbyt szybką grę w spokojnej pozycji.",
+      "match": [
+        "poważny błąd",
+        "poważne błędy",
+        "blunder"
+      ]
+    },
+    "miss": {
+      "term": "Przegapiona szansa",
+      "what": "Ruch, który nie karze błędu przeciwnika: szansa była i jej nie wziąłeś. Analiza oznacza to, gdy pozycja pozostaje wystarczająco dobra.",
+      "why": "Przegapione szanse dotyczą ostatniego ruchu przeciwnika, nie twojego planu. Po każdym ruchu wroga zapytaj, co osłabił, zanim pójdziesz swoją ideą.",
+      "match": [
+        "przegapiona szansa",
+        "przegapione szanse",
+        "stracona szansa"
+      ]
+    },
+    "forced-move": {
+      "term": "Ruch wymuszony",
+      "what": "Ruch, który jest jedynym legalnym, zwykle bo król jest w szachu. Analiza oznacza go „wymuszony” i nie ocenia.",
+      "why": "Wymuszone ruchy nie są decyzjami, ale pozycja po nich tak. Patrz, gdzie wymuszona sekwencja zostawia twoje figury, zanim w nią wejdziesz.",
+      "match": [
+        "ruch wymuszony",
+        "ruchy wymuszone",
+        "jedyny legalny ruch"
+      ]
+    },
+    "key-moment": {
+      "term": "Kluczowy moment",
+      "what": "Punkt zwrotny partii: wielkie znalezisko albo poważny błąd, który zmienił wynik. Analiza oznacza je na wykresie i w podsumowaniu.",
+      "why": "Więcej nauczysz się z trzech kluczowych momentów niż z odtwarzania każdego ruchu. Zbadaj, co widziałeś i co przeoczyłeś w każdym, potem trenuj ten wzorzec.",
+      "match": [
+        "kluczowy moment",
+        "kluczowe momenty",
+        "punkt zwrotny"
+      ]
+    },
+    "game-review": {
+      "term": "Analiza partii",
+      "what": "Analiza zakończonej partii przez aplikację: każdy ruch oceniony, procent dokładności, wykres oceny i lista kluczowych momentów.",
+      "why": "To tutaj partie stają się lekcjami. Zrób to raz, powoli, i wybierz jeden nawyk do naprawy: szybkie przejrzenie dziesięciu partii prawie niczego nie uczy.",
+      "match": [
+        "analiza partii",
+        "przejrzenie partii",
+        "omówienie partii"
+      ]
+    },
+    "notation-gym": {
+      "term": "Siłownia notacji",
+      "what": "Minutowe ćwiczenia aplikacji na widzenie szachownicy: dotknij nazwanego pola, potem zagraj zapisany ruch na prawdziwej szachownicy.",
+      "why": "Zamieniają nazwy pól i SAN w refleks, więc czytanie ruchu przestaje być tłumaczeniem. Wystarczy kilka rund dziennie: szybkość bierze się z powtórzeń, nie z długich sesji.",
+      "match": [
+        "siłownia notacji",
+        "sprint pól",
+        "zagraj notację"
+      ]
+    },
+    "move-number": {
+      "term": "Numer ruchu i półruch",
+      "what": "Pełny numer ruchu liczy ruchy obu stron (1. e4 e5 to ruch pierwszy). Półruch (ply) to jeden ruch jednej strony, więc 1. e4 e5 to dwa półruchy.",
+      "why": "Półruchy pozwalają mówić precyzyjnie „po trzecim ruchu czarnych”, gdzie powstaje większość błędów debiutowych. W analizie licz je, by nie mylić ruchu 3 z trzecim ruchem czarnych.",
+      "match": [
+        "numer ruchu",
+        "numery ruchów",
+        "półruch",
+        "ply"
+      ]
+    },
+    "elo": {
+      "term": "Ranking Elo",
+      "what": "Liczba szacująca siłę gry. Różnica 200 punktów oznacza, że silniejszy powinien zdobyć około 75% punktów.",
+      "why": "Ranking to informacja zwrotna, nie tożsamość: zmienia się wolno i zostaje za rzeczywistym postępem. Używaj go do znajdowania przeciwników na właściwym poziomie, nie do oceny jednej partii.",
+      "match": [
+        "Elo",
+        "ranking Elo",
+        "ranking"
+      ]
+    },
+    "glicko": {
+      "term": "Glicko",
+      "what": "System rankingu jak Elo, który śledzi też swoją pewność: nowy gracz ma wysokie odchylenie (RD), a liczba stabilizuje się z kolejnymi partiami.",
+      "why": "Glicko wyjaśnia, czemu pierwsze partie mocno ruszają ranking, a późniejsze prawie nie. Nie panikuj przy dużym skoku na starcie: system wciąż uczy się, kim jesteś.",
+      "match": [
+        "Glicko",
+        "Glicko-2",
+        "odchylenie rankingu"
+      ]
+    },
+    "provisional-rating": {
+      "term": "Ranking tymczasowy",
+      "what": "Ranking pokazywany, gdy system ma zbyt mało partii, by mu ufać; w aplikacji oznaczony „?” i stabilizuje się w miarę gry.",
+      "why": "Ranking tymczasowy może mocno skakać, więc nie porównuj się nim jeszcze z innymi. Najpierw rozegraj wymagane partie, potem patrz na liczbę.",
+      "match": [
+        "tymczasowy",
+        "ranking tymczasowy",
+        "ranking prowizoryczny"
+      ]
+    },
+    "fide": {
+      "term": "FIDE",
+      "what": "Międzynarodowa Federacja Szachowa, która pisze oficjalne zasady i przyznaje tytuły międzynarodowe.",
+      "why": "Przepisy FIDE są odniesieniem, gdy lokalna zasada jest niejasna: roszada, dotknięta figura, spadnięcie chorągiewki. Znajomość ich unika kłótni i czyni cię lepszym graczem turniejowym.",
+      "match": [
+        "FIDE"
+      ]
+    },
+    "grandmaster": {
+      "term": "Arcymistrz (GM)",
+      "what": "Najwyższy tytuł FIDE, zdobywany normami i rankingiem 2500. Ma go tylko kilka tysięcy graczy na świecie.",
+      "why": "Tytuł oznacza poziom, nie styl: arcymistrzowie wygrywają prostymi ruchami tak samo często jak błyskotliwymi. Studiuj ich partie dla techniki, nie tylko dla fajerwerków.",
+      "match": [
+        "arcymistrz",
+        "arcymistrzowie",
+        "GM"
+      ]
+    },
+    "international-master": {
+      "term": "Mistrz międzynarodowy (IM)",
+      "what": "Tytuł tuż poniżej arcymistrza, zdobywany normami i rankingiem 2400.",
+      "why": "IM karzą każdy mały błąd, co czyni ich partie świetnym materiałem do nauki. Patrz, jak zamieniają minimalną przewagę bez ryzyka.",
+      "match": [
+        "mistrz międzynarodowy",
+        "mistrzowie międzynarodowi",
+        "IM"
+      ]
+    },
+    "fide-master": {
+      "term": "Mistrz FIDE (FM)",
+      "what": "Tytuł FIDE poniżej mistrza międzynarodowego, zwykle zdobywany rankingiem 2300.",
+      "why": "Partie FM to most między szachami klubowymi a zawodowymi: plany są jasne, a błędy wciąż ludzkie. Ucz się z nich, jak silni gracze traktują zwykłe pozycje.",
+      "match": [
+        "mistrz FIDE",
+        "mistrzowie FIDE",
+        "FM"
+      ]
+    },
+    "candidate-master": {
+      "term": "Kandydat na mistrza (CM)",
+      "what": "Najniższy międzynarodowy tytuł FIDE, zwykle zdobywany rankingiem 2200.",
+      "why": "CM to pierwszy międzynarodowy stopień i realny cel dla poważnego gracza klubowego. Nagradza stałe wyniki, nie jedną genialną partię — czyli dokładnie ten nawyk, który warto budować.",
+      "match": [
+        "kandydat na mistrza",
+        "kandydatka na mistrzynię",
+        "CM"
+      ]
+    },
+    "woman-grandmaster": {
+      "term": "Arcymistrzyni (WGM)",
+      "what": "Najwyższy tytuł kobiecy FIDE; wymagania są niższe niż w tytule arcymistrza otwartego, ale to duże osiągnięcie.",
+      "why": "Partie WGM to bogate źródło jasnych, technicznych szachów. Śledź najlepsze zawodniczki, by widzieć plany wyjaśniane bez zbędnych komplikacji.",
+      "match": [
+        "arcymistrzyni",
+        "arcymistrzynie",
+        "WGM"
+      ]
+    },
+    "national-master": {
+      "term": "Mistrz krajowy (NM)",
+      "what": "Tytuł federacji narodowej, zwykle około 2200, przyznawany przez kraj, nie przez FIDE.",
+      "why": "Mistrz krajowy bywa najsilniejszym graczem lokalnego klubu, więc jego partie pokazują, co działa przeciw ludziom, z którymi naprawdę grasz. Studiuj ich przed zawodowcami.",
+      "match": [
+        "mistrz krajowy",
+        "mistrzowie krajowi",
+        "NM"
+      ]
+    },
+    "norm": {
+      "term": "Norma",
+      "what": "Mocny wynik w turnieju liczący się do tytułu FIDE: trzeba zdobyć ustalony procent punktów przeciw stawce o wymaganym średnim rankingu.",
+      "why": "Normy zdobywa się, bijąc silnych przeciwników, nie grając bezpiecznie. Jeśli o nią walczysz, zaplanuj końcowe rundy, gdy remis może wystarczyć albo nie.",
+      "match": [
+        "norma",
+        "normy",
+        "norma tytułowa"
+      ]
+    },
+    "simul": {
+      "term": "Symultana",
+      "what": "Pokaz jednoczesny: jeden silny gracz rozgrywa partie z wieloma przeciwnikami naraz, przechodząc od szachownicy do szachownicy.",
+      "why": "Na symultanie mistrz gra szybko i opiera się na rutynie, więc najlepszą szansą jest ostra, dobrze przygotowana linia. To też najtańszy sposób zmierzenia się z dużo silniejszym graczem.",
+      "match": [
+        "symultana",
+        "symultany",
+        "gra jednoczesna"
+      ]
+    },
+    "blindfold": {
+      "term": "Gra na ślepo",
+      "what": "Gra bez patrzenia na szachownicę, z ruchami wywoływanymi i pozycją trzymaną w głowie.",
+      "why": "Gra na ślepo trenuje wyobraźnię przestrzenną, tę samą umiejętność co liczenie. Zacznij od jednej figury i krótkiej linii, nie próbuj całej partii, zanim utrzymasz pozycję.",
+      "match": [
+        "gra na ślepo",
+        "na ślepo",
+        "szachy na ślepo"
+      ]
+    },
+    "chess960": {
+      "term": "Chess960 (Fischer Random)",
+      "what": "Wariant, w którym figury ostatniej linii są przetasowane w jednej z 960 legalnych pozycji startowych, z dostosowanymi zasadami roszady.",
+      "why": "Usuwa wkuwanie debiutów i zmusza do myślenia od pierwszego ruchu. Graj, by sprawdzić, czy twoje szachy zależą od teorii, czy od zrozumienia.",
+      "match": [
+        "Chess960",
+        "Fischer Random",
+        "szachy losowe"
+      ]
+    },
+    "variant": {
+      "term": "Wariant",
+      "what": "Gra podobna do szachów ze zmienionymi zasadami: inna pozycja startowa, brak roszady, inna szachownica albo zegarowy trik.",
+      "why": "Warianty bawią i trenują konkretne umiejętności, ale nie zastąpią szachów standardowych, jeśli to chcesz poprawić. Traktuj je jak przerwę, nie główny trening.",
+      "match": [
+        "wariant",
+        "warianty",
+        "odmiana szachów"
+      ]
+    },
+    "swindle": {
+      "term": "Ukradnięta partia",
+      "what": "Wygranie lub zremisowanie partii całkowicie przegranej, zwykle przez zastawienie pułapki w beznadziejnej pozycji.",
+      "why": "Kradzież działa tylko wtedy, gdy przeciwnik ma coś do stracenia, więc stawiaj problemy zamiast się poddawać. Ale nie licz na nią: ta sama pułapka zawodzi przeciw uważnemu graczowi.",
+      "match": [
+        "ukradnięta partia",
+        "ukraść partię",
+        "kradzież partii"
+      ]
+    },
+    "patzer": {
+      "term": "Patzer",
+      "what": "Slang na słabego lub niedbałego gracza. Zwykle mówi się z sympatią, nie jako poważną obrazę.",
+      "why": "Każdy jest patzerem w czymś: słowo przypomina, by sprawdzać własne nawyki, nie wyśmiewać przeciwników. Najpierw napraw ruchy patzera, a ranking podąży.",
+      "match": [
+        "patzer",
+        "patzerzy",
+        "słaby gracz"
+      ]
+    },
+    "fish": {
+      "term": "Ryba",
+      "what": "Szachowy slang na słabego gracza, zwłaszcza łatwego do zastawienia pułapki albo grającego bez planu.",
+      "why": "Użyteczne pytanie to nie „kto jest rybą?”, tylko „jaki ruch ryby właśnie zagrałem?”. Znajdź w swojej partii ruch bez planu i zamień go na konkretny pomysł.",
+      "match": [
+        "ryba",
+        "ryby",
+        "słaby gracz"
+      ]
+    },
+    "kibitzer": {
+      "term": "Kibic",
+      "what": "Ktoś, kto ogląda partię i ją komentuje, często udzielając rad, o które nikt nie prosił.",
+      "why": "Kibice czasem widzą to, co ty przeoczysz, ale ich rada nie jest twoim liczeniem. Słuchaj, potem sprawdź na szachownicy — i nigdy nie pozwól widzowi wybrać ruchu.",
+      "match": [
+        "kibic",
+        "kibice",
+        "komentujący"
+      ]
+    },
+    "kingside": {
+      "term": "Skrzydło króla",
+      "what": "Połowa szachownicy od kolumny e do h, gdzie startują królowie. Tam dzieje się krótka roszada i większość ataków matowych.",
+      "why": "Atakując, licz figury, które możesz sprowadzić na skrzydło króla, i obrońców, których może sprowadzić przeciwnik. Jeśli masz ich mniej, ataku jeszcze nie ma.",
+      "match": [
+        "skrzydło króla",
+        "strona króla",
+        "na skrzydle króla"
+      ]
+    },
+    "queenside": {
+      "term": "Skrzydło hetmana",
+      "what": "Połowa szachownicy od kolumny a do d, gdzie startują hetmany. Tam żyją długa roszada, ataki mniejszością i większość wolnych pionków.",
+      "why": "Przewaga pionków na skrzydle hetmana to atut końcówki; atak tam jest wolniejszy, ale trudniejszy do odparcia. Zdecyduj, po której stronie grasz, zanim ruszysz pionki.",
+      "match": [
+        "skrzydło hetmana",
+        "strona hetmana",
+        "na skrzydle hetmana"
+      ]
+    },
+    "long-diagonal": {
+      "term": "Długa przekątna",
+      "what": "Przekątna a1-h8 albo h1-a8, najdłuższa na szachownicy. Goniec na niej widzi oba skrzydła naraz.",
+      "why": "Goniec na długiej przekątnej jest wart więcej niż jego punkty, zwłaszcza przy otwartym centrum. Postaw tam swojego i zablokuj przeciwnika pionkiem w tym samym kolorze.",
+      "match": [
+        "długa przekątna",
+        "długie przekątne",
+        "przekątna a1-h8"
+      ]
+    },
+    "light-squares": {
+      "term": "Białe pola",
+      "what": "32 pola jednego koloru, w tym a8 i h1. Goniec na białych polach może chodzić tylko po nich.",
+      "why": "Słabość koloru jest trwała: jeśli twoje białe pola są bez obrony, rządzi nimi goniec przeciwnika na białych polach. Zostaw gońca lub pionka tego koloru, by je kryć.",
+      "match": [
+        "białe pola",
+        "białe pole",
+        "goniec na białych polach"
+      ]
+    },
+    "dark-squares": {
+      "term": "Czarne pola",
+      "what": "32 pola drugiego koloru, w tym a1 i h8. Goniec na czarnych polach jest do nich ograniczony.",
+      "why": "Pionki nie zmieniają koloru, więc każdy ruch pionka trwale osłabia jeden kolor. Ruszając pionek, zauważ, jaki kolor zostawia, i kryj go figurą.",
+      "match": [
+        "czarne pola",
+        "czarne pole",
+        "goniec na czarnych polach"
+      ]
+    },
+    "file": {
+      "term": "Kolumna",
+      "what": "Pionowa linia ośmiu pól, nazwana literą od a do h. Kolumna a to lewa krawędź dla białych.",
+      "why": "Wieże należą do otwartych kolumn, a pionki idą, by je otwierać. Policz kolumny, które kontrolujesz, przed wymianą wież: strona z otwartą kolumną zwykle zdobywa inicjatywę.",
+      "match": [
+        "kolumna a",
+        "kolumna b",
+        "kolumna c",
+        "kolumna d",
+        "kolumna e",
+        "kolumna f",
+        "kolumna g",
+        "kolumna h"
+      ]
+    },
+    "rank": {
+      "term": "Rząd",
+      "what": "Pozioma linia ośmiu pól, numerowana od 1 do 8 od strony białych. Rząd 1 to ostatni rząd białych, rząd 8 — czarnych.",
+      "why": "Siódmy rząd to miejsce, gdzie wieże pożerają pionki, a ósmy — gdzie powstają maty. Sprawdź swój ostatni rząd, zanim odsuniesz ostatniego obrońcę.",
+      "match": [
+        "pierwszy rząd",
+        "drugi rząd",
+        "trzeci rząd",
+        "czwarty rząd",
+        "piąty rząd",
+        "szósty rząd",
+        "siódmy rząd",
+        "ósmy rząd"
+      ]
+    },
+    "coordinates": {
+      "term": "Współrzędne",
+      "what": "Litera kolumny i numer rzędu, które nazywają każde pole, jak e4 — oraz oznaczenia na brzegu szachownicy.",
+      "why": "Jeśli nie nazywasz pola natychmiast, każdy ruch z książki kosztuje tłumaczenie. Naucz się najpierw czterech rogów (a1, h1, a8, h8), potem pól swoich debiutów.",
+      "match": [
+        "współrzędne",
+        "nazwy pól",
+        "koordynaty"
+      ]
+    },
+    "sides": {
+      "term": "Strony (białe i czarne)",
+      "what": "Białe ruszają pierwsze i widzą rząd 1 najbliżej; czarne ruszają drugie i widzą szachownicę obróconą, z rzędem 8 najbliżej.",
+      "why": "Szachownica się obraca, ale nazwy nie: a1 zawsze zostaje a1. Ćwicz obie strony od pierwszego dnia — repertuar tylko na białe to pół repertuaru.",
+      "match": [
+        "grać białymi",
+        "grać czarnymi",
+        "biała strona",
+        "czarna strona"
+      ]
+    },
+    "spaced-repetition": {
+      "term": "Powtórki rozłożone",
+      "what": "Metoda nauki, która przywraca każdy element tuż przed zapomnieniem: jutro, potem za kilka dni, potem za tygodnie.",
+      "why": "Biję wkuwanie, bo każe przypominać, a nie czytać ponownie. Rób codzienną powtórkę, nawet gdy wydaje się łatwa: to odstępy budują pamięć.",
+      "match": [
+        "powtórki rozłożone",
+        "powtarzanie rozłożone",
+        "spaced repetition"
+      ]
+    },
+    "streak": {
+      "term": "Seria",
+      "what": "Liczba kolejnych dni ćwiczeń. Opuszczony dzień zeruje ją, a dzisiaj liczy się dopiero po treningu.",
+      "why": "Seria to narzędzie motywacji, nie umiejętność: pięć minut dziennie bije jedną długą sesję tygodniowo. Chroń ją małym codziennym celem, nie heroicznym nadrabianiem.",
+      "match": [
+        "seria",
+        "serie",
+        "dni z rzędu"
+      ]
+    },
+    "daily-review": {
+      "term": "Codzienna powtórka",
+      "what": "Kolejka aplikacji z elementami zaplanowanymi na dziś w powtórkach rozłożonych: zadania, pytania i ruchy lekcji, które już znasz.",
+      "why": "To najbardziej opłacalny trening w pięć minut, bo celuje dokładnie w to, co zaraz zapomnisz. Opróżnij ją, zanim zaczniesz coś nowego.",
+      "match": [
+        "codzienna powtórka",
+        "zaległe powtórki",
+        "powtórka na dziś"
+      ]
+    },
+    "exam": {
+      "term": "Egzamin",
+      "what": "Końcowy test systemu w aplikacji: mieszana runda pozycji ze wszystkich poziomów plus całe warianty od pierwszego ruchu, zdany przy 85% trafień za pierwszym razem.",
+      "why": "Egzamin pokazuje, czy znasz system, czy tylko go rozpoznajesz. Zdawaj go, gdy ćwiczenia wydają się łatwe, potem powtórz po tygodniu, by sprawdzić, co zostało.",
+      "match": [
+        "egzamin",
+        "egzaminy",
+        "egzamin końcowy"
+      ]
+    },
+    "drill": {
+      "term": "Trening",
+      "what": "Krótka runda ćwiczeń na jedną lekcję lub system, pytająca o pozycje aż odpowiedzi staną się automatyczne. Błędne elementy wracają później w tej samej rundzie.",
+      "why": "Treningi budują refleks, który pozwala grać planem bez wyprowadzania go od nowa. Ćwicz trochę codziennie i przestań, gdy jest jeszcze łatwo: zmęczenie uczy błędów.",
+      "match": [
+        "trening",
+        "treningi",
+        "ćwiczyć"
+      ]
+    },
+    "walk": {
+      "term": "Przejście",
+      "what": "Prowadzone przez aplikację odtworzenie całej linii: najpierw ze strzałkami („podążaj za strzałkami”), potem z pamięci („z pamięci”), ruch po ruchu.",
+      "why": "Przejście uczy kolejności planu, nie jednej pozycji. Jeśli pomylisz ruch, zaczyna się od pierwszego — o to chodzi, więc nie spiesz się.",
+      "match": [
+        "przejście",
+        "przejście z przewodnikiem",
+        "przejście z pamięci"
+      ]
+    },
+    "lotus-rule": {
+      "term": "Reguła lotosu",
+      "what": "Zasada aplikacji: linia zagrana z jakimkolwiek błędem jest grana od nowa od pierwszego ruchu, aż będzie czysta. Nazwa od lotosu, który otwiera się tylko wtedy, gdy cała łodyga jest prosta.",
+      "why": "Wymusza całą linię, nie tylko trudny ruch, więc nie ukryjesz chwiejnego początku za dobrym końcem. Spodziewaj się powtórek — powtarzanie jest treningiem.",
+      "match": [
+        "reguła lotosu",
+        "czyste przejście",
+        "od pierwszego ruchu"
+      ]
+    },
+    "xp": {
+      "term": "XP",
+      "what": "Punkty doświadczenia: życiowy wynik aplikacji za trening, dodawany za zadania, lekcje, partie i ćwiczenia. Nigdy nie maleje.",
+      "why": "XP mierzy wysiłek, nie siłę, więc jest dobrym sygnałem nawyku i złym narzędziem porównań. Ścigaj codzienną sesję, nie liczbę.",
+      "match": [
+        "XP",
+        "punkty doświadczenia"
+      ]
+    },
+    "level": {
+      "term": "Poziom",
+      "what": "Ranga aplikacji zależna od łącznego XP: poziom 1 startuje od zera, 2 przy 100 XP, 3 przy 400, a każdy kolejny wymaga więcej niż poprzedni.",
+      "why": "Poziomy to pasek regularności, nie ranking szachowy. Używaj ich, by utrzymać nawyk, a partii — by mierzyć szachy.",
+      "match": [
+        "poziom",
+        "poziomy",
+        "awans na poziom"
+      ]
+    },
+    "league": {
+      "term": "Liga",
+      "what": "Drabinka botów-rywali w aplikacji, z nazwami i stylami, gdzie każda partia rusza ranking ligowy i ustawia następnego przeciwnika.",
+      "why": "Liga daje przeciwników na twoim poziomie na żądanie, idealnie do testowania debiutu w realnych warunkach. Traktuj każdą partię jak materiał do analizy, nie tylko wynik.",
+      "match": [
+        "liga",
+        "ligi",
+        "partia ligowa"
+      ]
+    },
+    "puzzle-rating": {
+      "term": "Ranking zadań",
+      "what": "Osobny ranking śledzący, jak trudne zadania jeszcze rozwiązujesz, aktualizowany po każdej próbie.",
+      "why": "Rośnie najszybciej, gdy rozwiązujesz zadania tuż powyżej strefy komfortu i zwalniasz na tych, które przegrywasz. Nie farm łatwych zadań: ani ranking, ani ty się nie ruszycie.",
+      "match": [
+        "ranking zadań",
+        "ranking puzzli",
+        "elo zadań"
+      ]
+    }
+  }
+}

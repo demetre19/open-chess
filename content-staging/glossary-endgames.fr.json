@@ -1,0 +1,746 @@
+{
+  "glossary": {
+    "endgame": {
+      "term": "Finale",
+      "what": "La dernière phase de la partie, quand la plupart des pièces ont disparu et que les rois et les pions restants décident du résultat.",
+      "why": "La technique de finale transforme un petit avantage matériel en victoire, ou une mauvaise position en nulle : apprends les mats de base et les finales roi-pion avant d’en avoir besoin.",
+      "match": [
+        "finale",
+        "finales"
+      ]
+    },
+    "king-activity": {
+      "term": "Activité du roi",
+      "what": "Utiliser le roi comme une pièce active — le faire marcher vers le centre, les pions passés ou les faiblesses ennemies — au lieu de le laisser passif sur la dernière rangée.",
+      "why": "En finale, le roi est une pièce de combat qui vaut presque une tour : active-le tôt, et ne le laisse jamais dormir pendant que le roi adverse s’empare des cases clés.",
+      "match": [
+        "activité du roi",
+        "roi actif",
+        "rois actifs"
+      ]
+    },
+    "opposition": {
+      "term": "Opposition",
+      "what": "Un duel de rois : les rois sont séparés d’un nombre impair de cases sur la même colonne ou rangée, donc celui qui doit jouer doit céder.",
+      "why": "L’opposition décide qui gagne la course aux cases clés dans les finales roi-pion : prends-la pour avancer, et cède-la quand tu défends.",
+      "match": [
+        "opposition"
+      ]
+    },
+    "distant-opposition": {
+      "term": "Opposition à distance",
+      "what": "Une opposition à distance : les rois sont séparés de trois ou cinq cases sur la même colonne ou rangée, pas seulement d’une.",
+      "why": "C’est un jeu d’attente : celui qui garde l’opposition à distance force l’autre roi à s’écarter le premier, puis gagne l’opposition rapprochée.",
+      "match": [
+        "opposition à distance"
+      ]
+    },
+    "diagonal-opposition": {
+      "term": "Opposition diagonale",
+      "what": "Une opposition avec les rois sur la même diagonale, séparés d’un nombre impair de cases.",
+      "why": "Elle compte quand les cases clés sont sur une diagonale : le roi qui garde l’opposition diagonale y arrive le premier, alors vérifie aussi les diagonales, pas seulement les colonnes.",
+      "match": [
+        "opposition diagonale"
+      ]
+    },
+    "key-squares": {
+      "term": "Cases clés",
+      "what": "Les cases dont l’occupation par le roi attaquant garantit la promotion du pion — pour un pion de la deuxième à la quatrième rangée, les trois cases deux rangées devant.",
+      "why": "Joue pour les cases clés, pas pour le pion : si ton roi en atteint une, le pion promeut de force ; si le roi défenseur les tient, la position est nulle.",
+      "match": [
+        "case clé",
+        "cases clés"
+      ]
+    },
+    "critical-squares": {
+      "term": "Cases critiques",
+      "what": "Les trois cases deux rangées devant un pion de la deuxième à la quatrième rangée — celles que le roi attaquant doit atteindre pour forcer la promotion.",
+      "why": "Elles te disent où marcher : compte les cases, vise la case critique la plus proche et sers-toi de l’opposition pour y arriver le premier.",
+      "match": [
+        "case critique",
+        "cases critiques"
+      ]
+    },
+    "rule-of-the-square": {
+      "term": "Règle du carré",
+      "what": "Un raccourci pour les courses de pions : trace un carré du pion à sa case de promotion ; si le roi défenseur est dans ce carré et que c’est à lui de jouer, il rattrape le pion.",
+      "why": "Elle t évite de compter chaque tempo : vérifie le carré avant de lancer ou de poursuivre un pion, et sache tout de suite si le pion promeut.",
+      "match": [
+        "règle du carré",
+        "carré du pion"
+      ]
+    },
+    "triangulation": {
+      "term": "Triangulation",
+      "what": "Perdre un tempo exprès : le roi parcourt un triangle de trois cases et revient sur la même case avec l’adversaire au trait, en lui donnant le zugzwang.",
+      "why": "C’est ainsi que tu convertis l’opposition en victoire : quand le chemin direct est bloqué, cherche un triangle qui fait bouger le défenseur le premier.",
+      "match": [
+        "triangulation",
+        "trianguler",
+        "triangule"
+      ]
+    },
+    "outflanking": {
+      "term": "Débordement",
+      "what": "Contourner le roi ennemi par le côté pour atteindre une case clé au lieu de pousser tout droit dans l’opposition.",
+      "why": "Quand la route directe est bloquée, le débordement gagne l’espace nécessaire : fais un pas de côté, oblige le défenseur à s’engager, puis reviens vers les cases clés.",
+      "match": [
+        "débordement",
+        "déborder",
+        "déborde"
+      ]
+    },
+    "shouldering": {
+      "term": "Épaule",
+      "what": "Bloquer le roi ennemi avec ton propre roi, corps à corps, pour qu’il ne puisse pas s’approcher de ton pion passé ou des cases clés.",
+      "why": "Une case d’épaule peut valoir un pion entier : quand tu as un pion de plus, mets ton roi sur le chemin du roi adverse avant de pousser le pion passé.",
+      "match": [
+        "épaule",
+        "jouer de l’épaule",
+        "blocage par l’épaule"
+      ]
+    },
+    "zugzwang": {
+      "term": "Zugzwang",
+      "what": "Une position où chaque coup légal aggrave les choses, mais où il faut jouer quand même.",
+      "why": "Le zugzwang est l’arme de la finale : si tu peux donner le trait à l’adversaire, son roi doit abandonner une case clé ou un pion — compte les temps et garde un coup de réserve.",
+      "match": [
+        "zugzwang"
+      ]
+    },
+    "mutual-zugzwang": {
+      "term": "Zugzwang mutuel",
+      "what": "Une position où les deux camps sont en zugzwang : celui qui a le trait doit abîmer sa propre position.",
+      "why": "Reconnais-le et tu connais le résultat : si tu atteins un zugzwang mutuel avec l’adversaire au trait, tu gagnes ; évite d’y tomber toi-même.",
+      "match": [
+        "zugzwang mutuel",
+        "zugzwang réciproque"
+      ]
+    },
+    "corresponding-squares": {
+      "term": "Cases correspondantes",
+      "what": "Des paires de cases liées par le duel des rois : quand le roi défenseur est sur l’une, le roi attaquant doit atteindre l’autre pour progresser.",
+      "why": "Elles transforment les manoeuvres vagues du roi en carte : apprends les paires, évite la mauvaise case et utilise la triangulation pour perdre un tempo quand le défenseur les tient toutes.",
+      "match": [
+        "cases correspondantes",
+        "case correspondante"
+      ]
+    },
+    "waiting-move": {
+      "term": "Coup d’attente",
+      "what": "Un coup tranquille qui ne change rien sauf le trait — un tempo de réserve pour mettre l’adversaire en zugzwang.",
+      "why": "Garde un coup de pion ou de roi en réserve : celui qui a un coup d’attente gagne la bataille de l’opposition, alors ne dépense pas ton dernier tempo trop tôt.",
+      "match": [
+        "coup d’attente",
+        "tempo de réserve"
+      ]
+    },
+    "pawn-race": {
+      "term": "Course de pions",
+      "what": "Les deux camps poussent un pion passé vers la promotion, et le pion le plus rapide — ou celui qui promeut avec échec — gagne.",
+      "why": "Dans une course, compte les coups, pas le matériel : un seul tempo décide, et un pion qui promeut avec échec reprend souvent le pion adverse et la partie.",
+      "match": [
+        "course de pions",
+        "course de pion"
+      ]
+    },
+    "promotion-square": {
+      "term": "Case de promotion",
+      "what": "La case de la dernière rangée où un pion devient dame, tour, fou ou cavalier.",
+      "why": "Contrôle-la avant de pousser : si le défenseur bloque ou surveille la case de promotion, le pion n’avance à rien ; élimine le gardien ou soutiens la case d’abord.",
+      "match": [
+        "case de promotion",
+        "case de promotion du pion"
+      ]
+    },
+    "underpromotion-endgame": {
+      "term": "Sous-promotion",
+      "what": "Promouvoir un pion en tour, fou ou cavalier au lieu d’une dame — souvent parce qu’une dame ferait pat au défenseur ou parce qu’un cavalier donne une fourchette gagnante.",
+      "why": "La dame n’est pas toujours le meilleur choix : vérifie le pat, la fourchette de cavalier et la tour qui évite la nulle, et tu sauveras ou gagneras des parties que la dame perdrait.",
+      "match": [
+        "sous-promotion",
+        "sous-promotions",
+        "sous-promouvoir"
+      ]
+    },
+    "breakthrough": {
+      "term": "Percement",
+      "what": "Un sacrifice de pion qui ouvre un chemin aux pions restants — souvent deux ou trois pions contre une chaîne bloquée.",
+      "why": "Il transforme une majorité bloquée en pion passé : calcule les coups de pion jusqu’au bout, car un ordre négligent permet au défenseur de tout arrêter.",
+      "match": [
+        "percement",
+        "percements"
+      ]
+    },
+    "outside-passer": {
+      "term": "Pion extérieur",
+      "what": "Un pion passé loin de la masse principale, souvent sur une aile, qui attire le roi défenseur.",
+      "why": "C’est un leurre : pousse-le pour attirer le roi ennemi sur l’aile, puis ramène ton roi sur l’autre aile et gagne les pions qui s’y trouvent.",
+      "match": [
+        "pion extérieur",
+        "pions extérieurs"
+      ]
+    },
+    "protected-passer": {
+      "term": "Pion passé protégé",
+      "what": "Un pion passé défendu par un autre pion : aucune pièce ne peut le prendre et il continue d’avancer.",
+      "why": "C’est le pion le plus fort : il libère tes pièces et gagne en marchant ; crée-le avec une majorité de pions et bloque la contre-attaque adverse.",
+      "match": [
+        "pion passé protégé",
+        "pions passés protégés"
+      ]
+    },
+    "connected-passers": {
+      "term": "Pions passés liés",
+      "what": "Deux pions passés ou plus sur des colonnes voisines qui se protègent en avançant.",
+      "why": "Ils sont presque imparables : pousse la paire ensemble, garde le roi derrière et ne laisse jamais le défenseur bloquer l’un pendant que l’autre est échangé.",
+      "match": [
+        "pions passés liés",
+        "pion passé lié"
+      ]
+    },
+    "pawn-on-the-seventh": {
+      "term": "Pion en septième",
+      "what": "Un pion arrivé à l’avant-dernière rangée, à un pas de la promotion — souvent la pièce la plus dangereuse de l’échiquier.",
+      "why": "Un pion en septième met le défenseur sous pression : soutiens-le, bloque le pion adverse et souviens-toi que le roi défenseur doit être sur la case de promotion avant l’arrivée du pion.",
+      "match": [
+        "pion en septième",
+        "pions en septième"
+      ]
+    },
+    "king-and-pawn-vs-king": {
+      "term": "Roi et pion contre roi",
+      "what": "La finale gagnante la plus élémentaire : un roi et un pion contre un roi seul.",
+      "why": "Toute finale de pions se réduit à cela : apprends les cases clés et l’opposition, et tu sauras tout de suite si ton pion de plus gagne ou seulement annule.",
+      "match": [
+        "roi et pion contre roi",
+        "roi et pion versus roi"
+      ]
+    },
+    "rook-pawn-draw": {
+      "term": "Nulle du pion de tour",
+      "what": "La règle de nulle des pions de tour : si le roi défenseur atteint le coin devant le pion, l’attaquant ne peut pas forcer la promotion, même avec un fou ou un cavalier.",
+      "why": "Elle sauve un demi-point : avec un pion de tour et le mauvais fou, file au coin ; si tu attaques, évite d’échanger vers un pion de tour sauf si ton roi contrôle la case de promotion.",
+      "match": [
+        "pion de tour",
+        "pions de tour",
+        "nulle du pion de tour"
+      ]
+    },
+    "wrong-coloured-bishop": {
+      "term": "Fou de la mauvaise couleur",
+      "what": "Un fou qui ne peut pas contrôler la case de promotion de son propre pion de tour parce qu’il se déplace sur l’autre couleur.",
+      "why": "Il transforme une finale gagnante en nulle : avec un pion de tour en septième et le mauvais fou, tu ne peux pas chasser le roi défenseur du coin ; connais la nulle et évite-la.",
+      "match": [
+        "mauvais fou",
+        "fou de la mauvaise couleur"
+      ]
+    },
+    "pawn-endgame": {
+      "term": "Finale de pions",
+      "what": "Une finale où il ne reste que les rois et les pions.",
+      "why": "Les finales de pions sont du calcul pur : l’activité du roi, l’opposition et le pion extérieur décident de tout, alors travaille-les plus que toute autre finale.",
+      "match": [
+        "finale de pions",
+        "finales de pions"
+      ]
+    },
+    "lucena-position": {
+      "term": "Position de Lucena",
+      "what": "La position gagnante de tour et pion : ton roi est devant le pion en septième, ta tour peut le protéger et la tour adverse donne des échecs de côté.",
+      "why": "C’est le but de toute finale tour et pion : atteins Lucena et tu gagnes en construisant un pont, alors oriente la partie vers elle quand tu es le plus fort.",
+      "match": [
+        "lucena",
+        "position de lucena"
+      ]
+    },
+    "building-the-bridge": {
+      "term": "Construire un pont",
+      "what": "La technique de Lucena : mets la tour sur la quatrième rangée, puis fais monter le roi pour que la tour le protège des échecs — un pont vers la promotion.",
+      "why": "C’est la méthode exacte qui gagne Lucena : tour en quatrième, roi en cinquième, tour en cinquième ; apprends l’ordre et tu convertiras la finale de tours la plus courante.",
+      "match": [
+        "construire un pont",
+        "construction du pont",
+        "pont de lucena"
+      ]
+    },
+    "philidor-position": {
+      "term": "Position de Philidor",
+      "what": "La position de nulle de tour et pion : le roi défenseur est devant le pion et la tour sur la troisième rangée empêche le roi attaquant d’avancer.",
+      "why": "C’est le but du défenseur : garde la tour sur la troisième rangée jusqu’à ce que le pion avance, puis donne des échecs par derrière — atteins Philidor et le demi-point est à toi.",
+      "match": [
+        "position de philidor",
+        "positions de philidor"
+      ]
+    },
+    "third-rank-defence": {
+      "term": "Défense de la troisième rangée",
+      "what": "La méthode Philidor, nommée d’après la place de la tour défensive : sur sa troisième rangée, elle empêche le roi attaquant d’y entrer jusqu’à ce que le pion avance.",
+      "why": "C’est la moitié défensive de Philidor : mets la tour sur la troisième rangée, attends, puis passe aux échecs par derrière dès que le pion avance.",
+      "match": [
+        "défense de la troisième rangée",
+        "défense de troisième rangée"
+      ]
+    },
+    "vancura-position": {
+      "term": "Position de Vancura",
+      "what": "Une position de nulle contre un pion de tour : la tour défensive attaque de côté sur la sixième rangée pendant que le roi surveille le chemin du pion.",
+      "why": "C’est l’alternative à Philidor quand le pion est sur une colonne de tour : mets la tour sur la sixième rangée, donne des échecs latéraux et ne laisse jamais le roi attaquant échapper aux échecs.",
+      "match": [
+        "vancura",
+        "position de vancura",
+        "défense vancura"
+      ]
+    },
+    "short-side-defence": {
+      "term": "Défense du petit côté",
+      "what": "Dans les finales tour et pion, le roi défenseur va du petit côté du pion — le côté avec le moins de colonnes jusqu’au bord — pour ne pas gêner les échecs de sa propre tour.",
+      "why": "Le côté du plateau compte : avec le roi du petit côté, la tour a le grand côté libre pour donner des échecs, ce qui fait souvent la différence entre nulle et défaite.",
+      "match": [
+        "petit côté",
+        "défense du petit côté"
+      ]
+    },
+    "long-side-defence": {
+      "term": "Défense du grand côté",
+      "what": "Le miroir de la défense du petit côté : le roi défenseur va sur le grand côté du pion, celui avec plus de colonnes jusqu’au bord.",
+      "why": "Elle perd généralement : le roi gêne la distance d’échec de la tour et le roi attaquant entre ; préfère le petit côté et, si tu attaques, pousse le défenseur du grand côté.",
+      "match": [
+        "grand côté",
+        "défense du grand côté"
+      ]
+    },
+    "tarrasch-rule": {
+      "term": "Règle de Tarrasch",
+      "what": "La règle de Tarrasch : mets ta tour derrière un pion passé — le tien pour le pousser, celui de l’adversaire pour l’arrêter.",
+      "why": "Une tour devant un pion passé est passive ; derrière, chaque pas du pion ouvre des lignes pour la tour, alors suis la règle dans toute finale de tours.",
+      "match": [
+        "règle de tarrasch",
+        "tours derrière les pions passés"
+      ]
+    },
+    "cutting-off-the-king": {
+      "term": "Couper le roi",
+      "what": "Utiliser une tour ou un fou pour séparer le roi ennemi des pions ou des cases clés, afin qu’il ne puisse pas aider.",
+      "why": "Coupe d’abord le roi, puis attaque : un coup tranquille de tour peut décider plus sûrement qu’un échec, alors cherche la ligne qui sépare le roi de l’action.",
+      "match": [
+        "couper le roi",
+        "coupant le roi"
+      ]
+    },
+    "checking-distance": {
+      "term": "Distance d’échec",
+      "what": "Donner échec de loin pour que le roi ennemi ne puisse pas s’approcher et attaquer la tour — la façon sûre de continuer à échec un roi sans abri.",
+      "why": "La distance, c’est la sécurité : échec depuis le côté opposé, et si le roi approche, échec de l’autre côté ; ne donne jamais un échec proche que tu ne peux pas soutenir.",
+      "match": [
+        "distance d’échec",
+        "échec à distance"
+      ]
+    },
+    "active-rook": {
+      "term": "Tour active",
+      "what": "Une tour qui attaque, donne des échecs et crée des menaces — souvent derrière un pion passé ou sur une colonne ouverte — au lieu de défendre passivement.",
+      "why": "Les finales de tours se gagnent avec la tour active : mets-la derrière le pion passé ou sur la septième rangée, et accepte des faiblesses de pions si elles achètent de l’activité.",
+      "match": [
+        "tour active",
+        "tours actives"
+      ]
+    },
+    "passive-rook": {
+      "term": "Tour passive",
+      "what": "Une tour coincée sur la dernière rangée ou devant son propre pion, qui défend au lieu d’attaquer.",
+      "why": "Une tour passive perd les finales de tours : libère-la par une poussée de pion ou une montée de tour, et évite les positions où ta tour doit garder éternellement un pion faible.",
+      "match": [
+        "tour passive",
+        "tours passives"
+      ]
+    },
+    "rook-on-seventh": {
+      "term": "Tour en septième",
+      "what": "Une tour sur la septième rangée, qui attaque les pions sur leur deuxième rangée et enferme le roi ennemi sur la dernière.",
+      "why": "La tour en septième est un monstre : elle mange les pions et coupe le roi, alors échange vers une finale de tours où tu peux la placer là.",
+      "match": [
+        "tour en septième",
+        "tour sur la septième"
+      ]
+    },
+    "rook-vs-pawn": {
+      "term": "Tour contre pion",
+      "what": "Une tour contre un pion seul, souvent en septième — la tour gagne sauf si le pion est un pion de tour ou de fou en septième avec son roi proche.",
+      "why": "Connais les cas de nulle : un pion de tour ou de fou en septième peut annuler contre une tour si le roi défenseur est devant, alors pousse le pion et garde ton roi près.",
+      "match": [
+        "tour contre pion",
+        "tour versus pion"
+      ]
+    },
+    "rook-vs-bishop": {
+      "term": "Tour contre fou",
+      "what": "Une tour contre un fou, souvent sans pions — la tour gagne en général, mais une forteresse peut sauver le fou.",
+      "why": "La tour est plus forte, mais pas toujours gagnante : garde le fou actif et le roi dans une forteresse de coin, et sache quand chercher la nulle.",
+      "match": [
+        "tour contre fou",
+        "tour versus fou"
+      ]
+    },
+    "rook-vs-knight": {
+      "term": "Tour contre cavalier",
+      "what": "Une tour contre un cavalier, souvent sans pions — la tour gagne sauf si le défenseur construit une forteresse ou gagne la tour par une fourchette.",
+      "why": "Le cavalier est maladroit contre une tour : garde-le centralisé et surveille les fourchettes, mais avec une tour tu dois gagner en coupant le roi et en prenant le cavalier.",
+      "match": [
+        "tour contre cavalier",
+        "tour versus cavalier"
+      ]
+    },
+    "rook-and-pawn-vs-rook": {
+      "term": "Tour et pion contre tour",
+      "what": "La finale de tours pratique la plus courante : un camp a une tour et un pion, l’autre seulement une tour.",
+      "why": "Elle se réduit à Lucena ou Philidor : apprends les deux et tu sauras s’il faut jouer la victoire ou la nulle au lieu de deviner.",
+      "match": [
+        "tour et pion contre tour",
+        "tour et pion versus tour"
+      ]
+    },
+    "frontal-attack": {
+      "term": "Attaque frontale",
+      "what": "Attaquer un pion passé de face avec la tour — la méthode de nulle habituelle quand le pion est très avancé et le roi défenseur est devant.",
+      "why": "C’est le moyen le plus simple d’arrêter un pion passé : place la tour devant sur la colonne du pion, et ne passe aux échecs par derrière que lorsque le pion atteint ta tour.",
+      "match": [
+        "attaque frontale",
+        "attaques frontales"
+      ]
+    },
+    "rook-endgame": {
+      "term": "Finale de tours",
+      "what": "Une finale où les tours sont les pièces principales, souvent avec des pions des deux côtés.",
+      "why": "Les finales de tours sont les plus fréquentes en pratique : l’activité, la septième rangée et les positions Lucena/Philidor décident la plupart, alors étudie-les en premier.",
+      "match": [
+        "finale de tours",
+        "finales de tours"
+      ]
+    },
+    "bishop-vs-knight-endings": {
+      "term": "Finales fou contre cavalier",
+      "what": "Des finales avec un fou contre un cavalier, souvent avec des pions.",
+      "why": "Le fou aime les positions ouvertes et les pions passés sur les deux ailes ; le cavalier aime les positions bloquées et une seule aile — échange vers ce que ta pièce préfère.",
+      "match": [
+        "fou contre cavalier",
+        "fou versus cavalier"
+      ]
+    },
+    "opposite-coloured-bishop-endings": {
+      "term": "Finales de fous de couleurs opposées",
+      "what": "Des finales avec des fous de couleurs opposées : aucun fou ne peut attaquer l’autre ni les mêmes cases.",
+      "why": "Les fous opposés rendent la nulle probable même avec un ou deux pions de moins : bloque la position, mets tes pions sur la couleur du fou ennemi et cherche la forteresse.",
+      "match": [
+        "finales de fous de couleurs opposées",
+        "finale de fous de couleurs opposées"
+      ]
+    },
+    "same-coloured-bishop-endings": {
+      "term": "Finales de fous de même couleur",
+      "what": "Des finales avec les deux fous sur la même couleur : ils peuvent s’attaquer et se disputer les mêmes cases.",
+      "why": "Les fous de même couleur rendent la position plus concrète : un fou qui contrôle les cases clés et la case de promotion peut gagner, tandis que le défenseur cherche le blocage.",
+      "match": [
+        "finales de fous de même couleur",
+        "finale de fous de même couleur"
+      ]
+    },
+    "bishop-vs-pawn": {
+      "term": "Fou contre pion",
+      "what": "Un fou contre un pion seul, souvent en septième.",
+      "why": "Le fou annule s’il contrôle la case de promotion ou peut se sacrifier pour le pion ; si tu as le pion, va vers la couleur que le fou ne contrôle pas.",
+      "match": [
+        "fou contre pion",
+        "fou versus pion"
+      ]
+    },
+    "knight-vs-pawn": {
+      "term": "Cavalier contre pion",
+      "what": "Un cavalier contre un pion seul, souvent en septième — le cavalier n’annule que s’il atteint le pion à temps ou le bloque.",
+      "why": "Le cavalier est une pièce à courte portée : vérifie la ligne de Troitsky et compte la route du cavalier avant d’échanger vers cette finale, car un cavalier en retard d’un tempo perd.",
+      "match": [
+        "cavalier contre pion",
+        "cavalier versus pion"
+      ]
+    },
+    "two-bishops-mate": {
+      "term": "Mat des deux fous",
+      "what": "Le mat forcé avec roi et deux fous contre un roi seul, en poussant le roi vers un coin le long des diagonales.",
+      "why": "C’est un mat de base à connaître : les fous coupent l’échiquier en deux et le roi accule le défenseur ; travaille-le jusqu’à l’automatisme.",
+      "match": [
+        "mat des deux fous",
+        "mat avec deux fous"
+      ]
+    },
+    "bishop-knight-mate": {
+      "term": "Mat du fou et du cavalier",
+      "what": "Le mat forcé avec roi, fou et cavalier contre un roi seul — le mat de base le plus difficile, qui pousse le roi vers le coin de la couleur du fou.",
+      "why": "Il demande jusqu’à 33 coups et une route précise du cavalier en W : apprends la méthode une fois et tu ne craindras plus d’avoir une pièce de plus dans une finale nue.",
+      "match": [
+        "mat du fou et du cavalier",
+        "mat avec fou et cavalier"
+      ]
+    },
+    "two-knights-draw": {
+      "term": "Nulle avec deux cavaliers",
+      "what": "La règle selon laquelle roi et deux cavaliers ne peuvent pas forcer le mat contre un roi seul, car le défenseur est toujours pat au moment critique.",
+      "why": "N’échange pas vers cette finale en espérant gagner : avec deux cavaliers tu ne mates que si le défenseur a un pion ou se trompe dans le coin, alors garde un pion.",
+      "match": [
+        "nulle avec deux cavaliers",
+        "deux cavaliers ne peuvent pas mater"
+      ]
+    },
+    "minor-piece-endgame": {
+      "term": "Finale de pièces mineures",
+      "what": "Une finale où il ne reste que des fous et des cavaliers, plus les pions.",
+      "why": "Les finales de pièces mineures récompensent la paire de fous et le roi actif : ouvre des lignes pour les fous, cherche des avant-postes pour les cavaliers et échange vers la pièce qui convient.",
+      "match": [
+        "finale de pièces mineures",
+        "finales de pièces mineures"
+      ]
+    },
+    "queen-vs-pawn": {
+      "term": "Dame contre pion",
+      "what": "Une dame contre un pion seul, souvent en septième — la dame gagne en donnant des échecs et en s’approchant, mais des pièges de pat peuvent sauver le pion.",
+      "why": "Ce n’est pas automatique : échec de loin, évite le pat et n’approche que lorsque le roi a un coup légal — sinon le pion s’échappe par la nulle.",
+      "match": [
+        "dame contre pion",
+        "dame versus pion"
+      ]
+    },
+    "queen-vs-pawn-seventh": {
+      "term": "Dame contre pion en septième",
+      "what": "Le cas particulier dame contre pion quand le pion est en septième : la dame gagne contre un pion central ou de cavalier, mais un pion de tour ou de fou peut annuler par pat.",
+      "why": "Le piège de nulle est précis : contre un pion de tour ou de fou, le roi défenseur dans le coin peut être pat, alors sache quels pions sont sûrs et ne permets jamais la nulle.",
+      "match": [
+        "dame contre pion en septième",
+        "dame versus pion en septième"
+      ]
+    },
+    "queen-vs-rook": {
+      "term": "Dame contre tour",
+      "what": "La dame contre une tour seule — victoire générale de la dame, mais le défenseur peut annuler dans quelques forteresses et la technique demande du soin.",
+      "why": "Ne suppose pas que c’est gagné : garde ton roi à l’abri des échecs, pousse la tour vers le bord et utilise la méthode Philidor pour éviter les échecs perpétuels.",
+      "match": [
+        "dame contre tour",
+        "dame versus tour"
+      ]
+    },
+    "stalemate-trick": {
+      "term": "Piège du pat",
+      "what": "Une ressource défensive où le camp perdant atteint volontairement une position sans coup légal, transformant une défaite en nulle.",
+      "why": "Cherche-le quand tu as un pion de moins : un pion de tour ou de fou en septième peut pat le roi ennemi, et même une dame peut être détournée pour donner le pat.",
+      "match": [
+        "piège du pat",
+        "piège de pat",
+        "ressource du pat"
+      ]
+    },
+    "queen-endgame": {
+      "term": "Finale de dames",
+      "what": "Une finale où les dames sont encore sur l’échiquier, souvent avec des pions.",
+      "why": "Les finales de dames tournent autour de la sécurité du roi : centralise la dame, garde des échecs disponibles et souviens-toi qu’un seul pion peut décider, car les dames créent des menaces perpétuelles.",
+      "match": [
+        "finale de dames",
+        "finales de dames"
+      ]
+    },
+    "basic-mate-queen": {
+      "term": "Mat de la dame",
+      "what": "Le mat élémentaire avec roi et dame contre un roi seul, en utilisant la dame pour réduire l’espace et le roi pour la protéger.",
+      "why": "C’est le mat que tu atteindras le plus souvent : garde la dame à une case de cavalier du roi ennemi, fais monter ton roi et ne pat jamais le défenseur.",
+      "match": [
+        "mat de la dame",
+        "mat avec dame"
+      ]
+    },
+    "basic-mate-rook": {
+      "term": "Mat de la tour",
+      "what": "Le mat élémentaire avec roi et tour contre un roi seul, en utilisant la tour pour couper les rangées et le roi pour prendre l’opposition.",
+      "why": "C’est le mat de secours : coupe le roi avec la tour, fais monter ton roi et mate sur le bord — mais attention au pat dans le coin.",
+      "match": [
+        "mat de la tour",
+        "mat avec tour"
+      ]
+    },
+    "ladder-mate": {
+      "term": "Mat de l’escalier",
+      "what": "Mater avec deux tours (ou dame et tour) en poussant le roi vers le bord par des échecs alternés — l’escalier.",
+      "why": "C’est le mat de base le plus rapide : deux tours donnent échec rangée par rangée, sans laisser le roi approcher, et le mat arrive avant d’avoir besoin de ton roi.",
+      "match": [
+        "mat de l’escalier",
+        "mat escalier"
+      ]
+    },
+    "box-method": {
+      "term": "Méthode de la boîte",
+      "what": "La technique qui réduit la boîte du roi ennemi avec la dame ou la tour, une rangée ou colonne à la fois, jusqu’au mat.",
+      "why": "Elle te donne un plan répétable au lieu d’échecs au hasard : rétrécis la boîte à chaque coup, garde ton roi en sécurité et le mat vient tout seul.",
+      "match": [
+        "méthode de la boîte",
+        "réduire la boîte"
+      ]
+    },
+    "theoretical-draw": {
+      "term": "Nulle théorique",
+      "what": "Une position qui est nulle avec le meilleur jeu, quel que soit son aspect ou le trait.",
+      "why": "Connaître les nulles théoriques t évite de jouer une position morte et te sauve dans les mauvaises : apprends les principales — rois nus, mauvais fou, Philidor — et fais-leur confiance.",
+      "match": [
+        "nulle théorique",
+        "nulles théoriques"
+      ]
+    },
+    "theoretical-win": {
+      "term": "Victoire théorique",
+      "what": "Une position qui est gagnante avec le meilleur jeu, même si la victoire est longue ou difficile à trouver.",
+      "why": "Elle te dit de ne pas accepter la nulle : si tu sais que la position est théoriquement gagnante, continue le plan — et si tu défends, sache quand elle est vraiment perdue.",
+      "match": [
+        "victoire théorique",
+        "victoires théoriques"
+      ]
+    },
+    "insufficient-material": {
+      "term": "Matériel insuffisant",
+      "what": "Quand aucun camp n’a assez de matériel pour forcer le mat : rois nus, roi et fou, ou roi et cavalier.",
+      "why": "La partie est nulle immédiatement : connais la liste et n’échange pas vers roi et fou contre roi en espérant gagner, car aucun mat n’est possible.",
+      "match": [
+        "matériel insuffisant"
+      ]
+    },
+    "tablebase": {
+      "term": "Base de tables",
+      "what": "Une base de données qui stocke le résultat exact de chaque position avec peu de pièces, pour qu’un ordinateur la joue parfaitement.",
+      "why": "Sers-toi-en pour vérifier si une finale est vraiment gagnée ou nulle : elle tranche les débats et montre le seul coup gagnant, alors teste ta technique contre elle.",
+      "match": [
+        "base de tables",
+        "tables de finales"
+      ]
+    },
+    "fifty-move-rule": {
+      "term": "Règle des cinquante coups",
+      "what": "La règle selon laquelle la partie est nulle si cinquante coups passent sans capture ni coup de pion.",
+      "why": "En finale, elle décide des victoires techniques longues : compte les coups et, si tu défends, garde la position fermée pour que le compte s’épuise.",
+      "match": [
+        "règle des cinquante coups",
+        "règle des 50 coups"
+      ]
+    },
+    "stalemate-defence": {
+      "term": "Défense par le pat",
+      "what": "Sauver une position perdue en cherchant le pat au lieu de permettre le mat.",
+      "why": "C’est la dernière ressource du défenseur : quand ton roi n’a plus d’échappatoire, cherche le coup qui ne lui laisse aucun coup légal — un demi-point au lieu de zéro.",
+      "match": [
+        "défense par le pat",
+        "sauvé par le pat"
+      ]
+    },
+    "fortress": {
+      "term": "Forteresse",
+      "what": "Une position où le camp faible tient la nulle parce que le camp fort ne peut pas progresser, même avec du matériel de plus.",
+      "why": "Elle sauve des parties qui semblaient perdues : construis un mur infranchissable pour le roi ennemi, place tes pièces sur les bonnes cases et le matériel de plus ne compte plus.",
+      "match": [
+        "forteresse",
+        "forteresses"
+      ]
+    },
+    "trebuchet": {
+      "term": "Trébuchet",
+      "what": "Un zugzwang mutuel avec deux pions bloqués : le roi qui doit jouer perd du terrain et le pion.",
+      "why": "C’est une ressource précise de nulle ou de victoire : reconnais la structure de pions bloqués, compte qui doit jouer et tu connais le résultat sans calculer.",
+      "match": [
+        "trébuchet",
+        "trébuchets"
+      ]
+    },
+    "saavedra-position": {
+      "term": "Position de Saavedra",
+      "what": "La célèbre étude où un pion de tour en septième annule en sous-promouvant en tour au lieu d’une dame.",
+      "why": "Elle montre pourquoi la sous-promotion compte : une dame perdrait, une tour sauve la nulle — souviens-toi de l’idée quand ton dernier pion est un pion de tour.",
+      "match": [
+        "saavedra",
+        "position de saavedra"
+      ]
+    },
+    "troitsky-line": {
+      "term": "Ligne de Troitsky",
+      "what": "Dans deux cavaliers contre un pion, la frontière en zigzag (a4, d4, e4, h4, c5, f5, b6, g6) : si un cavalier bloque le pion sur ou au-dessus, les cavaliers gagnent.",
+      "why": "Elle te dit si la finale est gagnée : place un cavalier devant le pion avant qu’il ne franchisse la ligne, et les deux cavaliers peuvent forcer le mat malgré la règle des cinquante coups.",
+      "match": [
+        "ligne de troitsky",
+        "troitsky"
+      ]
+    },
+    "reti-manoeuvre": {
+      "term": "Manœuvre de Réti",
+      "what": "La route du roi de Réti qui poursuit un pion passé ennemi tout en s’approchant pour soutenir son propre pion — deux menaces en un coup.",
+      "why": "Elle montre qu’un roi peut faire deux choses à la fois : quand ton pion et le pion passé adverse sont éloignés, prends le chemin diagonal qui garde les deux options.",
+      "match": [
+        "manoeuvre de réti",
+        "manœuvre de réti"
+      ]
+    },
+    "deflection-in-endgames": {
+      "term": "Déviation en finale",
+      "what": "Attirer une pièce défensive loin de la case qu’elle surveille, pour que ton pion promeuve ou que ton roi entre.",
+      "why": "C’est la version finale de la déviation : offre un sacrifice sur une aile et, quand le défenseur le prend, la case de promotion ou la case clé n’est plus gardée.",
+      "match": [
+        "déviation en finale",
+        "détourner le défenseur"
+      ]
+    },
+    "distant-passer": {
+      "term": "Pion passé distant",
+      "what": "Un pion passé loin des deux rois et de la masse principale de pions.",
+      "why": "Sa distance est sa force : le roi ennemi doit voyager pour l’arrêter, et pendant qu’il est loin, ton roi attaque l’autre aile — garde le pion distant en vie comme leurre.",
+      "match": [
+        "pion passé distant",
+        "pions passés distants"
+      ]
+    },
+    "doubled-pawns-endgame": {
+      "term": "Pions doublés en finale",
+      "what": "Deux pions du même camp sur la même colonne, qui ne peuvent ni se protéger ni créer un pion passé à eux seuls.",
+      "why": "En finale, les pions doublés sont une cible : le pion de plus ne crée souvent pas de passé et le roi ennemi peut attaquer celui qui est en retard — évite de doubler tes pions quand tu vas vers une finale.",
+      "match": [
+        "pions doublés en finale",
+        "pions doublés"
+      ]
+    },
+    "knight-endgame": {
+      "term": "Finale de cavaliers",
+      "what": "Une finale où les cavaliers sont les pièces mineures principales, souvent avec des pions.",
+      "why": "Les cavaliers ont besoin d’avant-postes et de positions bloquées : garde-les au centre, évite les échiquiers ouverts et souviens-toi qu’un cavalier est pire quand l’adversaire a un fou et des lignes ouvertes.",
+      "match": [
+        "finale de cavaliers",
+        "finales de cavaliers"
+      ]
+    },
+    "bishop-endgame": {
+      "term": "Finale de fous",
+      "what": "Une finale où les fous sont les pièces mineures principales, souvent avec des pions.",
+      "why": "Les fous aiment les diagonales ouvertes et les pions passés sur les deux ailes : ouvre la position, mets tes pions sur la couleur opposée à ton fou et échange vers la finale de fous que ton fou préfère.",
+      "match": [
+        "finale de fous",
+        "finales de fous"
+      ]
+    },
+    "king-march": {
+      "term": "Marche du roi",
+      "what": "Un long voyage du roi à travers l’échiquier pour soutenir un pion, attaquer une faiblesse ou arrêter le pion passé adverse.",
+      "why": "Le roi est lent mais décisif : commence la marche tôt, utilise l’opposition pour ne pas être bloqué et souviens-toi que chaque tempo compte quand deux rois courent.",
+      "match": [
+        "marche du roi",
+        "roi en marche"
+      ]
+    },
+    "queen-and-pawn-vs-queen": {
+      "term": "Dame et pion contre dame",
+      "what": "La finale dame et pion contre dame — souvent gagnante pour le camp du pion, mais pleine d’échecs perpétuels et de pièges de pat.",
+      "why": "C’est l’une des finales pratiques les plus difficiles : garde ton roi en sécurité, évite de l’exposer aux échecs et sache que beaucoup de positions sont nulles malgré le pion de plus.",
+      "match": [
+        "dame et pion contre dame",
+        "dame et pion versus dame"
+      ]
+    }
+  }
+}

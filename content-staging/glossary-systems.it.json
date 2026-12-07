@@ -1,0 +1,330 @@
+{
+  "glossary": {
+    "london-system": {
+      "term": "Sistema Londra",
+      "what": "Un sistema bianco dopo 1.d4: l'alfiere va in f4 prima di e3, poi i pedoni c3–d4–e3 formano una piramide con i cavalli in f3 e d2 — la stessa struttura contro quasi tutto ciò che giocano i neri.",
+      "why": "Ottieni una posizione sicura e attiva senza memorizzare lunghe varianti: l'alfiere resta fuori dalla catena di pedoni, e la lotta per e5 più la pressione su h7 ti danno un piano in ogni partita.",
+      "features": "Si riconosce dai pedoni c3/d4/e3, dagli alfieri g3 e d3, dai cavalli f3/d2 e dall'arrocco corto. Piani bianchi: Ce5 con f4 paralizza i neri, poi Df3/Dh5, Tf3–h3 e Axh7; contro …g6 si passa a Cc3–e4, Dd2, Ah6 e arrocco lungo. I neri cercano …c5 e …Db6 contro d4/b2, …Af5 per scambiare il buon alfiere, …Ch5 per cacciare l'alfiere di g3 e la spinta liberatoria …e5. L'ordine di mosse è il sistema: Af4 prima di e3, e Cbd2 (non Cc3) finché c3 sostiene il pedone. Trappole: …Dxb2 perde su Cd5–Tb1–Cc7+, Axh7+ funziona quando f6 è vuota, e …Af5 prima di …Cf6 lascia d5 debole.",
+      "match": [
+        "sistema londra",
+        "londra",
+        "sistema london",
+        "attacco londra"
+      ]
+    },
+    "stonewall-system": {
+      "term": "Attacco Stonewall",
+      "what": "Una struttura d'attacco bianca con i pedoni d4, e3 e f4 (più c3), l'alfiere d3, i cavalli f3/d2, e donna e torri puntate sul re.",
+      "why": "Il muro ti dà una presa permanente su e5 e un attacco al re già pronto: impari come una struttura di pedoni fissa diventa un piano (Ce5, Tf3–h3) invece di mosse a caso.",
+      "features": "Si riconosce dalla catena d4–e3–f4, dall'Ad3 che guarda h7, dai cavalli f3 e d2 e dall'arrocco corto. Piani bianchi: Ce5 per soffocare e attaccare f7/c6/g6, la salita Tf3–h3, Df3/Dh5 e i sacrifici Axh7+; se i neri non giocano mai …d5, si passa a c3 ed e4. I neri provano a scambiare gli alfieri di case nere (…Ad6/…Aa3), a colpire d4 con …c5 e a liberarsi con …e5 o …b6/…Ab7. Ordine: c3 rinforza d4 invece di allentare la tensione, e il cavallo va in d2 per lasciare c3 al pedone. Trappole: Cxg6 e Axh7+ entrano quando f6 è sparito; i muri …g6/…f6 vengono sfondati.",
+      "match": [
+        "stonewall",
+        "attacco stonewall",
+        "sistema stonewall"
+      ]
+    },
+    "queens-gambit-system": {
+      "term": "Gambetto di Donna",
+      "what": "L'1.d4 d5 2.c4 del bianco: un pedone di ala offerto per conquistare il centro e una pressione duratura; la linea principale costruisce un centro classico con Cc3, Ag5, e3, Ad3 e arrocco corto.",
+      "why": "Insegna la differenza tra un vero gambetto e la pressione: il nero può prendere c4 ma non può tenerlo comodamente, così impari a giocare contro i pedoni deboli e a usare le colonne c ed e.",
+      "features": "Si riconosce dai pedoni d4/c4 contro …d5/…e6, dall'Ag5 che inchioda Cf6, dai cavalli c3/f3, dall'Ad3 e dall'arrocco corto; dopo cxd5 exd5 compare la struttura Carlsbad. Piani bianchi: l'attacco di minoranza b4–b5 contro c6, le rotture centrali e4/e5 e l'accettazione di un pedone d isolato in cambio di attività. I neri tengono d5 con …c6 o …e6, sviluppano …Ae7/…Cbd7, colpiscono c4 con …dxc4 e …b5 e usano la colonna e dopo gli scambi. Ordine: c4 alla seconda mossa pone subito la domanda, e Cc3 prima di Cf3 mantiene mobile il pedone c. Trappole: la Trappola dell'Elefante (…Cxd5! quando l'inchiodatura di f6 è falsa), Cambridge Springs …Da5 e le razzie ingorde …Db6/…Dxb2.",
+      "match": [
+        "gambetto di donna",
+        "gambetto donna",
+        "gambetto della donna"
+      ]
+    },
+    "catalan-system": {
+      "term": "Catalana",
+      "what": "Un Gambetto di Donna in cui il bianco fianchetta: d4, c4, g3, Ag2, Cf3 e arrocco corto, usando la grande diagonale per pressare d5 e c4.",
+      "why": "Ottieni un sistema a basso rischio con un vantaggio strategico permanente — l'alfiere di g2 — e impari a recuperare un pedone di gambetto mantenendo l'iniziativa.",
+      "features": "Si riconosce dai pedoni d4/c4/g3, dall'alfiere g2, dal cavallo f3 e dall'arrocco corto, spesso con Dc2 e Cbd2. Piani bianchi: recuperare c4 con Dc2/Dxc4, preparare e4 con Dc2, Cbd2 e Td1, occupare la colonna c e colpire b7/a8 quando …b5/…a6 indeboliscono l'ala di donna. I neri provano a tenere c4 con …a6/…b5/…Ab7, a liberarsi con …c5 o …e5 e a scambiare l'alfiere g2. Ordine: la Catalana chiusa usa …Ae7 e …O-O, mentre …dxc4 restituisce il pedone con gli interessi. Trappole: Ce5/Cxc6 che apre la grande diagonale verso a8, bxa6 che squarcia l'ala di donna e l'ingordigia di pedoni punita da e4.",
+      "match": [
+        "catalana",
+        "catalano",
+        "apertura catalana"
+      ]
+    },
+    "italian-system": {
+      "term": "Partita Italiana",
+      "what": "L'1.e4 e5 2.Cf3 Cc6 3.Ac4 del bianco: sviluppare l'alfiere sulla diagonale a2–g8, poi preparare c3 e d4.",
+      "why": "È la lezione più chiara su sviluppo e tensione centrale: punta a f7, costruisci con c3 e d4 e passa dal Pianissimo tranquillo ai gambetti taglienti senza perdere il filo.",
+      "features": "Si riconosce dai pedoni e4 e d4 (o d3), dall'alfiere c4, dal cavallo f3, spesso c3 e arrocco corto, contro …Ac5/…Cf6. Piani bianchi: c3 e d4 per aprire il centro, Ag5 e Cd5, a3 per impedire che …Ca5 scambi l'alfiere, e la rotta b1–d2–f1–g3. I neri giocano …d6 e …O-O, …Ca5/…c6 per smussare l'alfiere, …d5 contro e4 e la pressione dei pezzi su d4. Ordine: Ac4 prima di c3 tiene l'alfiere attivo, e d3 mantiene la tensione. Trappole: il Fegato Fritto dopo Cg5, il Traxler …Axf2+, lo Scellino di Blackburne e il Gambetto Evans b4.",
+      "match": [
+        "partita italiana",
+        "italiana",
+        "giuoco piano",
+        "pianissimo"
+      ]
+    },
+    "vienna-system": {
+      "term": "Partita Viennese",
+      "what": "L'1.e4 e5 2.Cc3 del bianco, che ritarda Cf3 perché f4 colpisca subito, spesso con un sacrificio di pedone in e5.",
+      "why": "Mostra come l'ordine di mosse crea occasioni d'attacco: gli stessi pezzi di un Gambetto di Re ma per una via più sicura, e lezioni chiare sull'accettare o rifiutare un gambetto.",
+      "features": "Si riconosce dal cavallo c3, dal pedone f4, dalla donna spesso in f3 e da un pedone in e5, contro …Cf6/…d5. Piani bianchi: fxe5 e d4 per costruire una catena, Dg3 che colpisce g7 quando …c5 attacca, e la pressione sulla colonna f. I neri giocano …d5 contro f4, …Cxe4 e …Cxc3 per smussare l'attacco, …c5 contro il centro, e restituiscono materiale per recuperare sviluppo. Ordine: Cc3 prima di Cf3 è tutto il punto, e bxc3 sostiene d4. Trappole: la rete di donna (Dg4, Cd5, Rd1, Ch3, d3) e le tattiche …Cxe4/…d5 del Frankenstein–Dracula.",
+      "match": [
+        "viennese",
+        "partita viennese",
+        "vienna"
+      ]
+    },
+    "english-system": {
+      "term": "Apertura Inglese",
+      "what": "L'1.c4 del bianco, che controlla d5 dal fianco e spesso traspone in una siciliana invertita con g3, Ag2, Cc3 e Cge2.",
+      "why": "Impari il gioco flessibile: una sola prima mossa può diventare un fianchetto, una siciliana invertita o un Gambetto di Donna, e ogni piano ruota attorno alla casa d5.",
+      "features": "Si riconosce dal pedone c4, dal fianchetto Ag2, dai cavalli c3/e2 e dai pedoni e3/d3 o e4/d4 a seconda dei neri. Piani bianchi: d4 al momento giusto, l'espansione Tb1–a3–b4 sull'ala di donna, un avamposto in d5 e Ah1 per salvare l'alfiere del fianchetto da …Ah3. I neri giocano …e5 per farne una siciliana invertita, …d5 per colpire il fianco, …Ab4 per inchiodare c3 e …e4/…b5 per guadagnare spazio. Ordine: prima g3 e Ag2, poi scegliere tra e3/d3 ed e4/d4. Trappole: Cxd5 quando i neri riprendono di donna, cxd5 contro un …e4 troppo avanzato e cxb5 contro un …b5 cieco.",
+      "match": [
+        "apertura inglese",
+        "inglese",
+        "sistema inglese"
+      ]
+    },
+    "caro-kann-system": {
+      "term": "Difesa Caro-Kann",
+      "what": "L'1…c6 del nero contro 1.e4, che sostiene …d5 con un pedone per mantenere solido il centro; l'alfiere di case chiare esce in f5 prima di …e6.",
+      "why": "Ottieni una difesa solidissima, facile da imparare e difficile da scalfire, e impari a risolvere il problema dell'alfiere cattivo prima che resti chiuso.",
+      "features": "Si riconosce dai pedoni c6/d5/e6, dall'alfiere in f5/g6 fuori dalla catena, dai cavalli f6/d7 e dal gioco classico bianco e4/d4 o dall'Avanzata e5. Piani neri: pressare d4 con …Cc6/…Ag4, scambiare il cavallo f3, attaccare il pedone d4 isolato nel Panov e liberarsi con …c5 o …e5. Piani bianchi: la catena dell'Avanzata, l'attacco Panov con c4, lo Scambio e i Due Cavalli. Ordine: …c6 prima di …d5, …Af5 prima di …e6 e …h6 per conservare l'alfiere. Trappole: il matto soffocato in d6 quando …Cgf6?? lo ignora, e …Dh4+ contro il f3 della Fantasy.",
+      "match": [
+        "caro-kann",
+        "caro kann",
+        "difesa caro-kann"
+      ]
+    },
+    "sicilian-system": {
+      "term": "Difesa Siciliana",
+      "what": "L'1…c5 del nero contro 1.e4: un pedone di ala scambiato con il pedone d bianco, che dà al nero la colonna c e una lotta sbilanciata.",
+      "why": "Insegna il gioco di lotta: accetta uno svantaggio di spazio per pezzi attivi e colonne semiaperte, e capisci perché la colonna c e la rottura …d5 contano più del copiare.",
+      "features": "Si riconosce dai pedoni neri c5/d6/e6 o …g6/…Ag7, dai pedoni bianchi e4/d4 e da un cavallo in f3/d4; il Najdorf aggiunge …a6 e …e5. Piani neri: …a6 per controllare b5 e preparare …b5, …e5 per cacciare il cavallo da d4, …d5 come rottura liberatoria e …Db6 che colpisce d4/b2; il Drago usa la colonna c e il sacrificio di scambio Txc3. Piani bianchi: la Siciliana aperta con Ae2/Ae3 e f4, oppure le antisiciliane (Alapin, chiusa, Grand Prix, Morra, Mosca). Ordine: …d6 prima mantiene flessibili …e5 e …a6, e …a6 prima di …e5 evita trucchi su b5. Trappole: tattiche di donna indifesa con Axf3, …b5 contro l'Alapin e …d5 contro i gambetti d'ala.",
+      "match": [
+        "siciliana",
+        "difesa siciliana",
+        "siciliana aperta"
+      ]
+    },
+    "french-system": {
+      "term": "Difesa Francese",
+      "what": "L'1…e6 e …d5 del nero contro 1.e4, che costruisce un muro di pedoni duro e attacca la catena bianca e5/d4 dalla base.",
+      "why": "Insegna pazienza e struttura: giocare con meno spazio, risolvere il problema dell'alfiere cattivo e colpire la base di una catena invece di difendersi passivamente.",
+      "features": "Si riconosce dai pedoni neri e6/d5, spesso …c5, contro i pedoni bianchi e5/d4; il Winawer aggiunge …Ab4 e pedoni c doppi. Piani neri: …c5 contro d4, la pressione …Cc6/…Db6, …Ch6–f5 per strangolare d4, …f6 contro e5 e il gioco sulle case nere del Winawer; la struttura dello Scambio esige pezzi attivi. Piani bianchi: l'Avanzata e5, il Tarrasch Cd2, il Winawer Dg4, lo Scambio e Cge2. Ordine: …e6 prima di …d5, …c5 prima di …Cc6 nel Winawer e …Ad7 per evitare trucchi con Ab5+. Trappole: Cxd4 quando d4 è debole, Da5+ che colpisce due cavalli e il dono greco Axh7+ se …f5 non è stata giocata.",
+      "match": [
+        "francese",
+        "difesa francese"
+      ]
+    },
+    "pirc-system": {
+      "term": "Difesa Pirc",
+      "what": "L'1…d6, …Cf6 e …g6 del nero contro 1.e4, che lasciano al bianco un grande centro per poi attaccarlo con pezzi e rotture di pedoni.",
+      "why": "Impari a difenderti con il controgioco invece che con il blocco: lo spazio è forza solo se sopravvive, e le rotture …c5/…e5/…b5 ti danno obiettivi chiari.",
+      "features": "Si riconosce dai pedoni neri d6/e5 o …c5, dal fianchetto Ag7, dal cavallo f6 e dall'arrocco, contro il largo centro bianco e4/d4. Piani neri: …c5 contro l'Austriaca, …e5 contro d4, l'espansione …c6/…b5, …b4 che caccia il cavallo da c3 e le ritirate …Cfd7 prima di …c5. Piani bianchi: la Classica Ae2/O-O, l'Austriaca f4, il fianchetto g3, l'Attacco 150 Ae3/Dd2 e le spinte precoci e5. Ordine: …d6 e …Cf6 prima, …g6 e …Ag7 poi, e …Cfd7 solo quando e5 va affrontata. Trappole: …Axb5/…Da5+ contro un b5 debole, …dxe5 che raccoglie e5 e le tattiche …Cxe4/…Axe5.",
+      "match": [
+        "pirc",
+        "difesa pirc",
+        "sistema pirc"
+      ]
+    },
+    "slav-system": {
+      "term": "Difesa Slava",
+      "what": "L'1…d5 e …c6 del nero contro 1.d4, che tengono d5 lasciando aperta la diagonale dell'alfiere c8 — la sorella della Caro-Kann.",
+      "why": "Ottieni una difesa sana con vere possibilità di vittoria: il piano …dxc4/…b5 insegna il tempismo, e impari a contrattaccare quando il bianco si estende troppo.",
+      "features": "Si riconosce dai pedoni neri d5/c6/e6, dall'alfiere in f5 fuori dalla catena e dai pedoni bianchi d4/c4. Piani neri: …dxc4 come liberazione dosata, …b5 che sostiene c4, …Aa6 che guarda c4 da lontano, …Ca5 contro una donna in b3, …b4 che guadagna spazio e la pressione su d4 nello Scambio. Piani bianchi: la linea principale con a4, la spinta Geller e4, la struttura tranquilla e3/Ae2, Dc2 e lo Scambio. Ordine: …c6 prima di …e6 tiene libero l'alfiere, e …dxc4 solo quando la ripresa costa tempo al bianco. Trappole: …Ca5 contro Db3, …Aa6/…Axc4 e …Axe4/…Cxe4/…Dxd4 che squarciano un centro largo.",
+      "match": [
+        "slava",
+        "difesa slava",
+        "slavo"
+      ]
+    },
+    "kings-indian-system": {
+      "term": "Difesa Indiana di Re",
+      "what": "L'1…Cf6, …g6, …Ag7, …d6 e …e5 del nero contro 1.d4, che cedono il centro per poi colpirlo con pedoni e pezzi.",
+      "why": "Insegna la lezione d'attacco più importante: quando il centro è chiuso, attacca dove punta la tua catena di pedoni, e impara a cronometrare una tempesta sull'ala di re contro una corsa sull'ala di donna.",
+      "features": "Si riconosce dai pedoni neri d6/e5/f5, dal fianchetto Ag7, dal cavallo f6 e dall'arrocco, contro la catena bianca d4/e4/c4. Piani neri: …e5 contro d4, i riordini …Cc6/…Cd7, la tempesta Mar del Plata …f5–f4–g5–g4 e …c5/…e6 che apre il centro contro il Sämisch. Piani bianchi: la Classica Ae2/O-O, il Sämisch f3/Ae3, i Quattro Pedoni, il fianchetto e la struttura Londra. Ordine: …d6 e …e5 dopo …Ag7, e …Cd7 libera f6 prima di …f5. Trappole: …Cxe4 contro i Quattro Pedoni, …Cxe4/…Dh4+ contro Ah6 e …g3 contro il re arroccato.",
+      "match": [
+        "indiana di re",
+        "indiana del re",
+        "difesa indiana di re"
+      ]
+    },
+    "nimzo-system": {
+      "term": "Difesa Nimzo-Indiana",
+      "what": "L'1…Cf6, …e6 e …Ab4 del nero contro 1.d4, che inchioda il cavallo c3 e lotta per e4; il nero accetta spesso pedoni doppi in cambio della coppia di alfieri e delle case.",
+      "why": "Impari il patto posizionale più profondo delle aperture: dai la coppia di alfieri, prendi la struttura — e attacca i pedoni doppi con i pezzi invece di aspettare il finale.",
+      "features": "Si riconosce dall'alfiere nero in b4 che inchioda Cc3, dai pedoni d5/e6, dai cavalli f6/d7 e dall'alfiere b7 della «struttura d'oro»; il bianco ha spesso pedoni c doppi dopo …Axc3. Piani neri: …Ce4 con …f5 per incollare l'avamposto, …c5 come leva contro c4, …Ca6 che recupera c5, …Aa6/…Ca5/…Tc8 che si accumulano su c4 e …e5 che chiude il centro nella struttura Hübner. Piani bianchi: Dc2, a3, f3, Cf3 e le transizioni verso l'Indiana di Donna o il fianchetto. Ordine: …Ab4 solo dopo Cc3, e …b6/…Ab7 prima di …Ce4. Trappole: …Cxe4 quando c3 è inchiodato, le forcelle …Cb3 e …Axc4 quando i difensori finiscono.",
+      "match": [
+        "nimzo-indiana",
+        "nimzo-india",
+        "difesa nimzo-indiana"
+      ]
+    },
+    "dutch-system": {
+      "term": "Difesa Olandese",
+      "what": "L'1…f5 del nero contro 1.d4, che lotta per e4 fin dalla prima mossa; le due forme principali sono il Leningrado (…g6/…Ag7/…d6/…e5) e lo Stonewall (…e6/…d5/…Ad6).",
+      "why": "Ti dà una risposta aggressiva a 1.d4 con un piano chiaro — e insegna il prezzo di un pedone d'ala precoce: la diagonale del re va sorvegliata.",
+      "features": "Si riconosce dal pedone f5, dal cavallo f6 e dal fianchetto Ag7 nel Leningrado; dai pedoni d5/e6/f5 e dall'Ad6 nello Stonewall. Piani neri: …e5 nel Leningrado per aprire la grande diagonale, …De8, …Cc6; nello Stonewall …Ce4/…Cd7/…Dh6 con …g5/…h5 e …g4 che usa h3 come gancio. Piani bianchi: il gambetto Staunton e4, Ag5, i colpi g4/h4 e lo scambio dell'alfiere di case nere. Ordine: …f5 prima, poi scegliere la struttura; …d6 prima di …e5. Trappole: …Cxe4 quando e4 è sovraccarico, …d5 che restituisce il pedone di gambetto per il centro e …g4 contro h3.",
+      "match": [
+        "olandese",
+        "difesa olandese"
+      ]
+    },
+    "anti-london-system": {
+      "term": "Contro il Sistema Londra",
+      "what": "L'antidoto nero al Londra: una struttura tipo Grünfeld con …Cf6, …d5, …g6, …Ag7, …O-O e …c5, che colpisce d4 e b2 e caccia l'alfiere f4.",
+      "why": "Mostra come giocare contro un sistema invece di ammirarlo: ottieni un piano concreto (…c5, …Db6, …Ch5, …e5) e impari a punire gli ordini di mosse automatici.",
+      "features": "Si riconosce dai pedoni neri d5/c5/g6, dal fianchetto Ag7, dalla torre in c8, dalla donna in b6 o d7 e da un cavallo in h5. Piani neri: …c5 contro d4, …Db6 che colpisce b2 quando manca Cbd2, il morsetto …c4 con …b5–b4, …Ch5 più …f6 contro il cavallo e5 e l'alfiere g3, e …e5 che prende il centro. Piani bianchi: la piramide, Ce5 e f4, lo spazio e4–e5 e il gioco sull'ala di donna. Ordine: …Cf6 prima di …Af5, …Dd7 invece di …Db6 nelle linee accelerate e …Ae7 contro un e5 precoce. Trappole: le deviazioni …Ad3, …Cb4 contro b4 e punire Dxa7 con …Ad3.",
+      "match": [
+        "anti-londra",
+        "contro il londra",
+        "contro il sistema londra"
+      ]
+    },
+    "beat-english-system": {
+      "term": "Battere l'Inglese",
+      "what": "La risposta nera a 1.c4: trattarla come una siciliana invertita con …e5, …Cf6, …d5 e …Cc6, colpendo d5 e c3.",
+      "why": "Ti dà un piano già pronto contro un'apertura flessibile: prendi il centro con …d5, inchioda c3 con …Ab4 e punisci il gioco lento del fianchetto.",
+      "features": "Si riconosce dai pedoni neri e5/d5, dal cavallo c6, dall'alfiere e7 o b4, contro c4/g3/Ag2 bianchi. Piani neri: …d5 che colpisce il fianco, …Cb6 che sfida il cavallo di d5, …Ab4 che inchioda c3, …e4 quando la tattica lo permette e …Ae7/…O-O. Piani bianchi: Cc3/g3/Ag2, d4, l'espansione b4 e Cd5. Ordine: …e5 prima, poi …d5 prima che il bianco consolidi d4, e …Ab4 solo quando l'inchiodatura funziona. Trappole: punire Dxd5 con Cxd5, …b5 contro un'espansione cieca e i salti di cavallo avventati.",
+      "match": [
+        "battere l'inglese",
+        "anti-inglese",
+        "contro l'inglese"
+      ]
+    },
+    "beat-italian-system": {
+      "term": "Battere l'Italiana",
+      "what": "La risposta nera all'Italiana: rispondere ad Ac4 con …Cf6 e …Ac5, giocare …d6/…O-O e colpire il centro c3–d4 con …d5 o …Cxe4.",
+      "why": "Impari che il centro italiano costa tempo: contrattacca al centro, restituisci materiale quando serve e non difenderti mai passivamente contro i trucchi su f7.",
+      "features": "Si riconosce da …Cf6/…Ac5/…d6/…O-O contro Ac4/c3/d4. Piani neri: …d5 contro un d4 precoce, …Cxe4 seguito da …d5, …Ca5/…c6 per smussare l'alfiere e la linea dei Due Cavalli …Ca5/…c6. Piani bianchi: il Pianissimo d3, c3/d4, il Fegato Fritto con Cg5 e l'Evans b4. Ordine: …Cf6 prima di …Ac5 nei Due Cavalli, e …d6 sostiene sia …O-O sia …d5. Trappole: il Traxler …Axf2+, …Cxd5 contro il Fegato Fritto e …Dg5 contro lo Scellino di Blackburne.",
+      "match": [
+        "battere l'italiana",
+        "anti-italiana",
+        "contro l'italiana"
+      ]
+    },
+    "beat-vienna-system": {
+      "term": "Battere la Viennese",
+      "what": "La risposta nera alla Viennese: rispondere a f4 con …d5, disinnescare Dh5 con …Cxe4/…Cd6 e restare attivi contro le strutture tranquille.",
+      "why": "Ti insegna a rispondere all'aggressione con il controgioco centrale: il f4 della Viennese indebolisce il re, e …d5/…Cxe4 trasformano quel costo nella tua iniziativa.",
+      "features": "Si riconosce da Cc3/f4 bianchi, dalla donna in f3 o h5, contro …Cf6/…d5/…Ae7. Piani neri: …d5 contro f4, …f5 e …Ae7 contro il gambetto, …Cxe4/…Cd6 contro Dh5 (il Frankenstein–Dracula) e …d6/…O-O contro Cf3. Piani bianchi: fxe5, d4, Dg3 e la rete di donna. Ordine: …d5 subito contro f4, e …Cxe4 solo quando segue …d5. Trappole: …d5 che forchetta dopo un Cxe4 imprudente, e …Dd4/…Dxf2+ nella linea della copia.",
+      "match": [
+        "battere la viennese",
+        "anti-viennese",
+        "contro la viennese"
+      ]
+    },
+    "beat-caro-kann-system": {
+      "term": "Battere la Caro-Kann",
+      "what": "Il piano bianco contro la Caro-Kann: i Due Cavalli con Cf3 e Cc3, Ae2 contro l'inchiodatura, d4 ed e5, poi Cg5 che colpisce e6/f7 indebolite.",
+      "why": "Mostra come punire una difesa solida rifiutandone il copione tranquillo: guadagna spazio con e5, scambia il buon alfiere nero e gioca contro il muro c6/d5.",
+      "features": "Si riconosce da Cf3/Cc3 bianchi, pedoni e4/d4/e5, Ae2 e Cg5, contro c6/d5/e6 neri e l'inchiodatura …Ag4. Piani bianchi: Ae2 evita di indebolire h3 e permette al cavallo di riprendere, d4 entra solo con sostegno, e5 caccia Cf6 e gli toglie f6/d6, e Cg5 punta e6/f7; se il re nero resta al centro, la colonna e diventa una rete di matto. Piani neri: …dxe4 e …Cf6/…Cd7, …Axf3 per rovinare i pedoni, …c5 contro d4 e …Ae7/…O-O. Ordine: Cf3 prima di Cc3, Ae2 prima di d4 se c'è l'inchiodatura, ed e5 prima che i neri si liberino con …c5. Trappole: la morsa …Axf3 nera e le reti Cg5/Cd6 bianche quando si apre la colonna e.",
+      "match": [
+        "battere la caro-kann",
+        "contro la caro-kann",
+        "anti-caro-kann"
+      ]
+    },
+    "beat-queens-gambit-system": {
+      "term": "Battere il Gambetto di Donna",
+      "what": "La risposta nera al Gambetto di Donna: prendere c4 e restituirlo alle proprie condizioni, tenere d5 con …c6/…e6, poi colpire d4 con …c5 o …dxc4.",
+      "why": "Insegna ad affrontare un'apertura di pressione con piani concreti invece della difesa passiva, e a gestire l'attacco di minoranza Carlsbad con …Ce4.",
+      "features": "Si riconosce dai pedoni neri d5/c6/e6, …dxc4 e …b5, …Ae7/…O-O, …Cbd7 e …Tc8, contro l'Ag5 bianco e il suo pedone c4. Piani neri: …dxc4 quando Axc4 costa un tempo al bianco, …b5 che guadagna spazio, …c5 contro d4 (il Tarrasch), …Ce4 contro l'attacco di minoranza e lo scambio delle pezze giuste. Piani bianchi: l'attacco di minoranza b4–b5, l'e4 centrale e il pedone d isolato. Ordine: …dxc4 dopo che l'alfiere bianco si è impegnato, …c6 prima di …e6 se l'alfiere deve restare libero, e …Ce4 prima che arrivi b5. Trappole: la presa prematura c5 bianca, la tentante cattura in e4 e le inchiodature sul cavallo f6.",
+      "match": [
+        "battere il gambetto di donna",
+        "contro il gambetto di donna",
+        "anti-gambetto di donna"
+      ]
+    },
+    "beat-slav-system": {
+      "term": "Battere la Slava",
+      "what": "La risposta bianca alla Slava: la Slava lenta con e3, cxd5, Db3 e Ab5+, che fissa d5, scambia il buon alfiere nero e rompe con e4.",
+      "why": "Mostra come attaccare una struttura solida fissandone il pedone debole e usando la colonna c e la rottura e4, invece di lasciare che …b5–…c4 intrappoli il tuo alfiere.",
+      "features": "Si riconosce dai pedoni bianchi d4/c4/e3, Cf3/Cc3, Ab5+ o Ac4 e Db3, contro d5/c6 neri e Af5. Piani bianchi: cxd5 per fissare d5 come bersaglio, Db3 che colpisce b7 e d5, Ab5+ per scambiare il cavallo c6 o forzare …Cc6, Ac2 che arretra davanti a …c4, ed e4 come rottura liberatoria. Piani neri: …Af5 prima di …e6, …dxc4 con …b5–…c4 che intrappola l'alfiere, …e6/…Ae7/…O-O e …Cbd7. Ordine: e3 prima mantiene la Slava lenta, cxd5 prima che i neri consolidino, e Ac2 prima che arrivi …c4. Trappole: la trappola d'alfiere …b5–…c4, …Db6 che scambia le donne e i salti …Ce4.",
+      "match": [
+        "battere la slava",
+        "contro la slava",
+        "anti-slava"
+      ]
+    },
+    "beat-french-system": {
+      "term": "Battere la Francese",
+      "what": "La risposta bianca alla Francese: il Tarrasch con 3.Cd2, che sostiene e4, lascia c3 libero ed evita l'inchiodatura …Ab4, poi scambia in d5 per attaccare il pedone isolato.",
+      "why": "Mostra come far pagare un muro solido: evita l'inchiodatura, lascia ai neri un pedone d5 senza compagno e controlla la casa davanti a lui.",
+      "features": "Si riconosce da Cd2/Cgf3 bianchi, pedoni e4/d4, Ab5 e arrocco, contro e6/d5/c5 neri. Piani bianchi: exd5 per fissare il pedone d5 isolato, Ab5 per pressare, dxc5 e Cb3 per bloccare la casa davanti, e gioco sulla colonna e e sulla diagonale h7. Piani neri: …Da5+ per forchettare, …cxd4 per aprire il centro, …Cge7/…Ad6 per sviluppare e …f6 contro e5. Ordine: Cd2 prima di Cf3 evita …Ab4, exd5 solo quando la ripresa lascia un isolato, e c3 resta libero per il pedone. Trappole: la forchetta …Da5+ nera e gli attacchi bianchi su colonna e e h7.",
+      "match": [
+        "battere la francese",
+        "contro la francese",
+        "anti-francese"
+      ]
+    },
+    "beat-kings-indian-system": {
+      "term": "Battere l'Indiana di Re",
+      "what": "La risposta bianca all'Indiana di Re: la morsa Classica con d5 che chiude il centro, Ce1–d3 che riorganizza e un piano sull'ala di donna prima della tempesta nera.",
+      "why": "Insegna a usare con pazienza il vantaggio di spazio: chiudi il centro, riorganizza il pezzo peggiore e corri sull'ala di donna invece di farti prendere dal panico quando arriva …f5.",
+      "features": "Si riconosce dai pedoni bianchi d5/e4/c4, Ae2/Ae3 e Ce1–d3, contro …e5/…f5, Ag7 e Ce7/Cd7 neri. Piani bianchi: d5 per chiudere il centro, Ce1–d3 per difendere e liberare pezzi, espansione b4/c5 sull'ala di donna, exf5 o h3 contro la tempesta, e Ae3 per scambiare l'alfiere di case nere. Piani neri: …f5–f4 e …g5–g4, riordini …Cf6/…Cd7 e …c5/…e6 per aprire il centro contro la morsa. Ordine: d5 prima che i neri giochino …f5, Ce1 prima della tempesta e Ae3 prima dei trucchi …Cg4. Trappole: …Cxe4/…Dh4+ contro Ah6, i sacrifici …g3 e lo sfondamento bianco sull'ala di donna.",
+      "match": [
+        "battere l'indiana di re",
+        "contro l'indiana di re",
+        "anti-indiana di re"
+      ]
+    },
+    "beat-nimzo-system": {
+      "term": "Battere la Nimzo-Indiana",
+      "what": "La risposta bianca alla Nimzo: 4.Dc2 e a3, che mantiene sani i pedoni, vince la coppia di alfieri e gioca sulla colonna c e al centro.",
+      "why": "Mostra come rifiutare il patto della Nimzo: se i pedoni restano sani, i due alfieri diventano un'arma a lungo termine e i pedoni dell'ala di donna neri diventano bersagli.",
+      "features": "Si riconosce da Dc2, a3 e Dxc3 bianchi, Ae2/O-O ed espansione b4/e4, contro …Axc3, …b6/…Ab7 e …d6/…Cbd7 neri. Piani bianchi: a3 per forzare lo scambio alle proprie condizioni, Dxc3 per riprendere, espansione b4 ed e4, pressione sulla colonna c e Ch3/Ae2 contro …Ce4/…f5. Piani neri: …c5/…Ca6, …Ce4–…f5 che soffoca l'alfiere, …d5 ed …e5. Ordine: Dc2 prima di a3, a3 solo dopo …O-O, e b4 prima che i neri blocchino c5. Trappole: l'esca …c5–…Ca6, la morsa …Ce4–…f5 e i danni strutturali …Axc3.",
+      "match": [
+        "battere la nimzo-indiana",
+        "contro la nimzo-indiana",
+        "anti-nimzo-indiana"
+      ]
+    },
+    "beat-sicilian-system": {
+      "term": "Battere la Siciliana",
+      "what": "La risposta bianca alla Siciliana: 2.c3, che sostiene d4, risponde a …cxd4 con cxd4 ed evita la teoria della Siciliana aperta.",
+      "why": "Una sola mossa ti dà un centro completo e toglie ai neri le loro linee preparate; impari a riconoscere il pedone d isolato, la catena con e5 e il muro stile francese.",
+      "features": "Si riconosce dai pedoni bianchi e4/d4, dal pedone c3 scambiato, da Cf3/Cc3 e Ae2, contro …d5/…Cc6/…Ag4/…e6 neri. Piani bianchi: exd5 e d4 per l'isolato, e5 contro …Cf6, Ac4/Ab3 contro …Cc6 e le trappole Da4+/Ab5+. Piani neri: …d5, …Cf6 con …Cd5, …e6, la trappola d'alfiere …c4 e la caccia alla donna …Da4+. Ordine: c3 alla seconda mossa, d4 prima che i neri blocchino, e Cf3 prima di e5. Trappole: la trappola d'alfiere …c4, …Da4+ e la forchetta Da4+, la trappola materiale Ab5+ e il matto del cavallo errante bianchi.",
+      "match": [
+        "battere la siciliana",
+        "contro la siciliana",
+        "anti-siciliana"
+      ]
+    },
+    "beat-dutch-system": {
+      "term": "Battere l'Olandese",
+      "what": "La risposta bianca all'Olandese: g3 e Ag2 sulla grande diagonale, c4 e d5 per serrare il centro e gioco sull'ala di donna contro le case nere indebolite da …f5.",
+      "why": "Mostra come punire un sistema d'ala aggressivo: …f5 concede e5 e le case nere, quindi serra d5, scambia gli alfieri di case nere ed espanditi sull'ala di donna.",
+      "features": "Si riconosce dai pedoni bianchi d4/c4, dal fianchetto Ag2, da Cf3/Cc3 e dal morsetto d5, contro …f5/…Cf6/…g6/…Ag7 o …e6/…d5. Piani bianchi: d5 serra e6/c6, espansione b3/a4/b4 sull'ala di donna, Ag5/Ae3 per scambiare l'alfiere di case nere, dxe5 contro …e5 e b5 contro …Dh5/…g5. Piani neri: la rottura …e5, …De8/…Cc6, l'attacco …Dh5 e …g5 e il …Ce4 dello Stonewall. Ordine: g3 prima di c4, d5 prima che i neri giochino …e5 e b3 per tenere l'alfiere. Trappole: …Cxe4 quando e4 è debole, …g4 contro h3 e dxe5 che vince un pedone quando …e5 è prematura.",
+      "match": [
+        "battere l'olandese",
+        "contro l'olandese"
+      ]
+    },
+    "beat-pirc-system": {
+      "term": "Battere la Pirc",
+      "what": "La risposta bianca alla Pirc: la Pirc fianchetto con g3, Ag2, Cge2, h3 e Ae3, un morsetto flessibile che mantiene solido il centro e la grande diagonale tua.",
+      "why": "Mostra come togliere alla Pirc il suo controgioco: mantieni solido il centro invece di estenderti, serra con d5 e usa la grande diagonale e l'ala di donna.",
+      "features": "Si riconosce dai pedoni bianchi e4/d4, dal fianchetto Ag2, da Cge2, h3/Ae3 e arrocco, contro …d6/…g6/…Ag7/…e5/…Cc6/…Te8 neri. Piani bianchi: h3 ferma …Ag4, Ae3 sostiene d4 e prepara d5, Cxd4 dopo …exd4, il morsetto d5 e il gioco sull'ala di donna. Piani neri: …e5 contro d4, …exd4 e la pressione …Te8, …c6/…b5–…b4, …Ag4 che scambia il cavallo e …Cbd7. Ordine: g3 prima di Cf3 per la grande diagonale, Cge2 per lasciare f4/d4 flessibili e h3 prima di …Ag4. Trappole: l'esca …b5–…b4, …Ag4 e il morsetto bianco e5/d5.",
+      "match": [
+        "battere la pirc",
+        "contro la pirc"
+      ]
+    },
+    "beat-stonewall-system": {
+      "term": "Battere lo Stonewall",
+      "what": "La risposta nera allo Stonewall: colpire d4 con …c5, sfidare l'Ad3 attaccante con …Ad6 e sfruttare il buco in e4 lasciato dai pedoni e3/f4.",
+      "why": "Mostra come disinnescare una struttura d'attacco fissa: scambia l'alfiere che mira a h7, fissa d4 come bersaglio e piazza un pezzo in e4 prima che l'attacco arrivi.",
+      "features": "Si riconosce dai pedoni bianchi d4/e3/f4, dall'Ad3, da Cf3/Cd2, contro …d5/…e6/…c5/…Ad6/…b6 e l'arrocco neri. Piani neri: …c5 contro d4, …cxd4 e …Axd3 per togliere l'attaccante, …Ce4/…Cd7 verso e4, …b6/…Ab7 e …f5/…e5 al momento giusto. Piani bianchi: Ce5, Tf3–h3, Df3/Dh5, Axh7+ e g4. Ordine: …c5 prima che il muro bianco sia completo, …Ad6 prima di …b6 e …Ce4 solo se e4 è davvero un buco. Trappole: il dono greco Axh7+ e la tempesta g4; le tattiche …Cxe4 contro un centro debole.",
+      "match": [
+        "battere lo stonewall",
+        "contro lo stonewall"
+      ]
+    },
+    "beat-catalan-system": {
+      "term": "Battere la Catalana",
+      "what": "La risposta nera alla Catalana: accettare c4, restituirlo alle proprie condizioni, scambiare il forte Ag2 con …Ac6 e rompere con …c5.",
+      "why": "Mostra come neutralizzare un sistema di grande diagonale: togli l'alfiere che dà pressione alla Catalana, fissa d4 con …c5 e sfrutta i buchi che …a6/…b5 lasciano sull'ala di donna.",
+      "features": "Si riconosce dai pedoni bianchi d4/c4/g3, dall'Ag2 e dalla Dc2, contro …d5/…e6/…dxc4/…a6/…Ad7/…Ac6 neri. Piani neri: …dxc4 per aprire la diagonale e restituire il pedone, …Ac6 che scambia l'Ag2, …c5 contro d4, …b5/…Ab7 per lo spazio sull'ala di donna e …Cd7/…Tc8. Piani bianchi: Dxc4, e4, Td1, Ce5 e i buchi lasciati da a4. Ordine: …dxc4 solo dopo …Ae7/O-O, …a6/…Ad7 per preparare …Ac6 e …c5 prima che il bianco giochi e4. Trappole: il sacrificio di scambio Ce5/Cxc6 e bxa6 bianchi; aggrapparsi a c4 con …b5 è un'esca da evitare.",
+      "match": [
+        "battere la catalana",
+        "contro la catalana"
+      ]
+    }
+  }
+}

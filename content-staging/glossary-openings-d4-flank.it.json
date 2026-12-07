@@ -1,0 +1,1146 @@
+{
+  "glossary": {
+    "qga": {
+      "term": "Gambetto di Donna Accettato",
+      "what": "Il Nero risponde a 1 d4 d5 2 c4 prendendo il pedone c4, concedendo il centro per svilupparsi rapidamente.",
+      "why": "Se prendi, restituisci il pedone al momento giusto o mantienilo con ...b5 — difenderlo per sempre fa perdere tempo.",
+      "features": "Il Nero ottiene ...e6 e ...c5 contro il centro bianco; il Bianco ottiene un vantaggio di sviluppo e la rottura e4. Attenzione a ...b5 e alla pressione ...Nc6 su d4.",
+      "match": [
+        "gambetto di donna accettato"
+      ]
+    },
+    "qga-classical": {
+      "term": "Gambetto di Donna Accettato Classico",
+      "what": "Il Bianco si sviluppa con Nf3, e3 e Bxc4, poi arrocca; il Nero costruisce ...c5 e ...a6.",
+      "why": "È la strada principale: il Bianco ottiene un centro fluido e mira a e4, quindi il Nero deve colpire d4 con ...c5 prima.",
+      "features": "L'alfiere bianco in c4 punta f7; ...a6 impedisce Nb5 e prepara ...b5. La rottura tipica è ...c5xd4 seguita da ...b5 e ...Bb7.",
+      "match": [
+        "gambetto di donna accettato classico"
+      ]
+    },
+    "qga-central": {
+      "term": "Variante Centrale",
+      "what": "Il Bianco risponde a ...dxc4 con 3 e4, occupando tutto il centro in una volta.",
+      "why": "Guadagna spazio ma lascia d4 indifeso e il pedone c4 non recuperato; il Nero può reagire con ...e5 o ...Nc6.",
+      "features": "Il Bianco ha pedoni in d4 ed e4; il pedone nero in più in c4 è un bersaglio e ...e5 è la mossa liberatoria. Attenzione alle tattiche su d4 e al colpo ...Qxd4.",
+      "match": [
+        "variante centrale"
+      ]
+    },
+    "qgd": {
+      "term": "Gambetto di Donna Rifiutato",
+      "what": "Il Nero mantiene d5 rispondendo a 2 c4 con 2...e6, costruendo un muro solido al centro.",
+      "why": "È la risposta più affidabile al Gambetto di Donna: il Nero accetta un alfiere chiuso per un centro solidissimo.",
+      "features": "L'alfiere chiaro nero è chiuso da ...e6, quindi il piano è ...c5 o ...b6/...Bb7; il Bianco attacca con cxd5 e l'attacco di minoranza sull'ala di donna.",
+      "match": [
+        "gambetto di donna rifiutato"
+      ]
+    },
+    "qgd-orthodox": {
+      "term": "Difesa Ortodossa",
+      "what": "Il GDR classico: ...Nf6, ...Be7, ...O-O e ...Nbd7 con un pedone in e6.",
+      "why": "È la configurazione solida da manuale; conoscerla insegna a liberare il gioco con ...c5 o ...e5.",
+      "features": "Il Bianco accumula su d5 con Bg5 e Rc1; il Nero deve scegliere il momento di ...c5 o ...Ne4. Il piano ...Nbd7/...Re8 sostiene la rottura liberatoria.",
+      "match": [
+        "difesa ortodossa",
+        "GDR ortodossa"
+      ]
+    },
+    "qgd-tartakower": {
+      "term": "Variante Tartakower",
+      "what": "Il Nero gioca ...h6 e ...b6 nell'Ortodossa, mettendo l'alfiere in b7 e mantenendo il centro flessibile.",
+      "why": "Evita il passivo ...Nbd7 e dà al Nero un gioco attivo dei pezzi; ma le mosse ...h6/...b6 possono lasciare buchi.",
+      "features": "L'alfiere va in b7 per premere su e4/d5; il Bianco spesso gioca Bxf6 ed e4. Attenzione al g6 indebolito e al tempo di ...c5.",
+      "match": [
+        "variante Tartakower",
+        "difesa Tartakower"
+      ]
+    },
+    "qgd-lasker": {
+      "term": "Difesa Lasker",
+      "what": "Il Nero risponde alla configurazione Ortodossa con ...Ne4, scambiando i cavalli e alleviando la ristrettezza.",
+      "why": "È un metodo pratico per pareggiare: il cavallo in e4 sfida il Bg5 bianco e prepara ...f5.",
+      "features": "Il cavallo nero in e4 è forte ma può essere cacciato con f3; il Nero mira a ...f5 e ...Bf6. Il Bianco può giocare Bxe7 e f3.",
+      "match": [
+        "difesa Lasker",
+        "GDR Lasker"
+      ]
+    },
+    "qgd-exchange": {
+      "term": "Variante di Cambio",
+      "what": "Il Bianco prende in d5 e il Nero ricattura con ...exd5, fissando presto la struttura dei pedoni.",
+      "why": "Elimina la ristrettezza nera e dà al Bianco un chiaro piano di attacco di minoranza; il Nero ottiene pezzi attivi e la configurazione ...c6/...Bf5.",
+      "features": "Il Bianco ha pedoni a2, b2, c4, d4 contro a7, b7, c6, d5; il Bianco gioca Rb1 e b4-b5, il Nero mette un cavallo in f5 e attacca e4.",
+      "match": [
+        "variante di cambio del GDR",
+        "GDR cambio",
+        "variante di cambio del gambetto di donna"
+      ]
+    },
+    "qgd-ragozin": {
+      "term": "Difesa Ragozin",
+      "what": "Il Nero sviluppa l'alfiere in b4 e prosegue con ...dxc4, esercitando pressione su c3 ed e4.",
+      "why": "È un QGD attivo: l'inchiodatura su c3 fa vacillare il centro bianco, ma il Nero deve essere pronto a cedere l'alfiere per il cavallo.",
+      "features": "L'Ab4 nero inchioda Cc3; ...dxc4 e ...b5 guadagnano spazio sull'ala di donna. Il Bianco gioca spesso Ag5 ed e3, mirando alla coppia degli alfieri.",
+      "match": [
+        "difesa ragozin",
+        "ragozin difesa",
+        "variante ragozin"
+      ]
+    },
+    "qgd-vienna": {
+      "term": "Variante di Vienna",
+      "what": "Il Nero cattura in c4 e risponde a e4 con ...Ab4, colpendo il centro e inchiodando il cavallo.",
+      "why": "Trasforma il QGD in una lotta tagliente: il Nero ottiene pezzi attivi, ma l'inchiodatura ...Ab4 può diventare un bersaglio dopo a3.",
+      "features": "I pedoni bianchi in d4 ed e4 sono forti; l'alfiere nero in b4 e ...b5 li attaccano. Attenzione alle tattiche su c3 e alle idee ...Da5+.",
+      "match": [
+        "variante di vienna qgd",
+        "qgd vienna",
+        "variante vienna del gambetto di donna"
+      ]
+    },
+    "qgd-semi-tarrasch": {
+      "term": "Difesa Semi-Tarrasch",
+      "what": "Il Nero gioca ...c5 dopo ...Cf6 e ...e6, colpendo d4 prima di completare lo sviluppo.",
+      "why": "È un modo solido di evitare il QGD passivo: il Nero ottiene gioco libero, ma può comparire un pedone d5 isolato.",
+      "features": "Dopo cxd5 Cxd5, il Nero ha un cavallo in d5 e un pedone in c5; il Bianco gioca e3 e Ad3. La struttura ...Cxc3/bxc3 decide il finale.",
+      "match": [
+        "semi-tarrasch",
+        "difesa semi-tarrasch",
+        "semi tarrasch difesa"
+      ]
+    },
+    "qgd-tarrasch": {
+      "term": "Difesa Tarrasch",
+      "what": "Il Nero risponde a 3 Cc3 con ...c5 immediatamente, accettando un pedone isolato per un gioco libero.",
+      "why": "È il QGD combattivo: il Nero ottiene torri e alfieri attivi, ma deve saper gestire il pedone d5 isolato.",
+      "features": "Il Nero finisce spesso con pedoni in c5 e d5 (o un pedone isolato dopo cxd5); la configurazione ...Ab4/...Af5 e la pressione ...Tc8 sono tipiche. Il Bianco blocca d5.",
+      "match": [
+        "difesa tarrasch",
+        "tarrasch difesa",
+        "variante tarrasch"
+      ]
+    },
+    "qgd-cambridge-springs": {
+      "term": "Difesa Cambridge Springs",
+      "what": "Il Nero gioca ...c6 e ...Da5, colpendo l'Ag5 e il cavallo c3 con una rapida sortita della donna.",
+      "why": "È un equalizzatore ricco di trappole: il Bianco deve badare ai trucchi ...Ce4 e ...Axc3, mentre il Nero ottiene gioco facile contro il centro.",
+      "features": "La donna nera in a5 mira a c3 ed e5; ...Ce4 e ...Ab4 sono il punto. Il Bianco dovrebbe rispondere con cxd5 e Dd2 o Axf6.",
+      "match": [
+        "cambridge springs",
+        "difesa cambridge springs",
+        "cambridge springs difesa"
+      ]
+    },
+    "qgd-carlsbad": {
+      "term": "Struttura di Carlsbad",
+      "what": "Lo scheletro di pedoni del QGD scambiato: Bianco c4/d4 contro Nero c6/d5.",
+      "why": "Dà a entrambi i lati un piano chiaro — attacco di minoranza bianco sull'ala di donna, gioco nero sull'ala di re e rotture ...e5/...c5.",
+      "features": "Il Bianco spinge b4-b5 per creare una debolezza in c6; il Nero risponde con ...Ce4, ...f5 o ...e5. Il pedone c6 è il bersaglio abituale.",
+      "match": [
+        "struttura di carlsbad",
+        "struttura pedonale di carlsbad"
+      ]
+    },
+    "slav-main-line": {
+      "term": "Linea principale slava",
+      "what": "Il Nero sostiene d5 con ...c6 e sviluppa l'alfiere chiaro in f5 prima di catturare in c4.",
+      "why": "È la slava più sana: l'alfiere esce, ma il Bianco guadagna spazio con a4 ed e3.",
+      "features": "L'Af5 nero è fuori dalla catena di pedoni; il Bianco gioca a4, e3 e Axc4. Attenzione a ...Cbd7 e alle rotture ...e5 o ...b5.",
+      "match": [
+        "linea principale slava",
+        "slava linea principale"
+      ]
+    },
+    "slav-exchange": {
+      "term": "Slava di scambio",
+      "what": "Il Bianco cattura in d5 e il Nero ricattura con ...cxd5, lasciando una struttura di pedoni simmetrica.",
+      "why": "È una linea sicura e patta per il Bianco, ma il Nero ottiene facile sviluppo e un piano di maggioranza sull'ala di donna.",
+      "features": "I pedoni sono speculari sulle colonne c e d; il Bianco gioca Cc3, Af4 ed e3, il Nero sviluppa ...Cc6, ...Af5 e ...e6. Contano i piani ...Tc8 e ...Db6.",
+      "match": [
+        "variante slava di scambio"
+      ]
+    },
+    "slav-semi-slav": {
+      "term": "Difesa Semi-Slava",
+      "what": "Il Nero gioca sia ...c6 che ...e6, mantenendo d5 e preparando ...dxc4 o ...e5.",
+      "why": "È la Slava più tagliente: il centro nero è solido ma l'alfiere campochiaro è chiuso, quindi la lotta consiste nel liberarlo.",
+      "features": "Pedoni neri in c6, d5, e6; il Bianco spesso gioca e3 e Bd3. Le linee Meran, Botvinnik e Mosca derivano tutte da qui.",
+      "match": [
+        "semi-slava",
+        "difesa semi-slava",
+        "semi-slava difesa"
+      ]
+    },
+    "slav-meran": {
+      "term": "Variante Meran",
+      "what": "Il Nero cattura in c4 e spinge ...b5, guadagnando spazio sull'ala di donna prima di sviluppare l'alfiere.",
+      "why": "È la Semi-Slava principale: il Nero ottiene una grande ala di donna, ma il pedone ...b5 può diventare un bersaglio dopo a4.",
+      "features": "Pedoni neri in b5 e c4; il Bianco gioca Bd3, e4 e Bg5. La disposizione ...a6/...Bb7 e la rottura ...c5 sono tipiche.",
+      "match": [
+        "variante meran",
+        "difesa meran",
+        "meran difesa"
+      ]
+    },
+    "slav-anti-meran": {
+      "term": "Variante Anti-Meran",
+      "what": "Il Bianco evita la Meran con 6 Qc2, tenendo l'alfiere in d3 e preparando e4.",
+      "why": "È un tentativo diretto di vantaggio: il Bianco riesce a giocare e4, ma la donna in c2 può essere colpita da ...c5 e ...dxc4.",
+      "features": "La donna bianca in c2 sostiene e4; il Nero gioca ...c5 e ...dxc4. Attenzione alle tattiche ...Nb4 e ...Bxc3 contro il centro bianco.",
+      "match": [
+        "anti-meran",
+        "variante anti-meran"
+      ]
+    },
+    "slav-botvinnik": {
+      "term": "Sistema Botvinnik",
+      "what": "La Semi-Slava tagliente in cui il Nero cattura in c4 e gioca ...b5, ...h6 e ...g5 per intrappolare l'alfiere.",
+      "why": "È una delle aperture più a doppio taglio: il Nero dà la caccia all'alfiere in h4, ma le mosse dei pedoni sull'ala di re possono esporre il re.",
+      "features": "I pedoni neri in g5 e h6 attaccano l'alfiere; il Bianco gioca e5 e exf6. La disposizione ...Nbd7/...Bb7 e ...Qb6 sostiene l'attacco.",
+      "match": [
+        "sistema botvinnik",
+        "variante botvinnik",
+        "semi-slava botvinnik"
+      ]
+    },
+    "slav-moscow": {
+      "term": "Variante Mosca",
+      "what": "Il Nero risponde a 5 Bg5 con ...h6 e ...dxc4, chiedendo all'alfiere di impegnarsi prima di catturare il pedone.",
+      "why": "È una Semi-Slava solida: il Nero ottiene la coppia degli alfieri o una buona struttura, ma deve gestire l'e4 del Bianco.",
+      "features": "Dopo Bh4 dxc4, il Nero mantiene il pedone in più; il Bianco gioca e4 e Bxc4. I piani ...b5 e ...Nbd7 sono tipici.",
+      "match": [
+        "variante mosca",
+        "difesa mosca",
+        "mosca difesa"
+      ]
+    },
+    "slav-anti-moscow": {
+      "term": "Variante Anti-Mosca",
+      "what": "Il Bianco cattura in f6 invece di ritirarsi, cedendo la coppia degli alfieri per evitare l'inseguimento ...h6/...g5.",
+      "why": "Porta a manovre tranquille: il Nero ha la coppia degli alfieri, il Bianco un vantaggio di spazio e la rottura e4.",
+      "features": "La donna nera in f6 e il piano ...e5; il Bianco gioca e4 e si sviluppa. La disposizione ...g6 e ...Bg7 è comune.",
+      "match": [
+        "anti-mosca",
+        "variante anti-mosca"
+      ]
+    },
+    "slav-chebanenko": {
+      "term": "Slava Chebanenko",
+      "what": "Il Nero gioca ...a6 presto, preparando ...b5 e ...dxc4 senza impegnare l'alfiere.",
+      "why": "È una Slava flessibile: la mossa ...a6 impedisce Nb5 e mantiene aperte le opzioni ...Bf5 e ...Bf4.",
+      "features": "Le mosse nere ...a6 e ...b5 colpiscono il pedone c4; il Bianco gioca e3 e Bd3. Attenzione ai trucchi ...Ne4 e ...dxc4.",
+      "match": [
+        "slava chebanenko",
+        "variante chebanenko",
+        "chebanenko slava"
+      ]
+    },
+    "slav-marshall-gambit": {
+      "term": "Gambetto Marshall",
+      "what": "Nella Semi-Slava, il Nero sacrifica il pedone d4 per un rapido sviluppo con ...Bb4+ e ...Qxd4.",
+      "why": "È un gambetto pericoloso: il Nero ottiene la coppia degli alfieri e un vantaggio di sviluppo, ma deve dimostrare che il pedone vale il sacrificio.",
+      "features": "La donna nera in e4 dopo ...Qxe4+; il Bianco ha pedoni in più ma il re scoperto. Attenzione a ...Ba6 e ...O-O-O.",
+      "match": [
+        "gambetto marshall",
+        "gambetto marshall semi-slava"
+      ]
+    },
+    "slav-noteboom": {
+      "term": "Variante Noteboom",
+      "what": "Il Nero cattura in c4 e fianchetta con ...Ab7, mantenendo il pedone in più e la grande diagonale.",
+      "why": "È una Slava tagliente: il Bianco ottiene un grande centro, il Nero due alfieri e pressione su c3.",
+      "features": "Il pedone nero in c4 e l'alfiere in b7; il Bianco gioca e4 e Axc4. Il piano ...Cbd7/...Tc8 punta su c3.",
+      "match": [
+        "variante noteboom",
+        "difesa noteboom"
+      ]
+    },
+    "slav-geller": {
+      "term": "Variante Geller",
+      "what": "Il Nero sviluppa ...Af5, ...e6 e ...Ab4, facendo pressione sul centro bianco con i pezzi.",
+      "why": "È una Slava vivace: il Nero evita la configurazione passiva ...e6/...Ad6 e gioca contro e4.",
+      "features": "L'alfiere nero in b4 e il cavallo in bd7; il Bianco gioca O-O e Axc4. Attenzione a ...Ce4 e ...Axc3.",
+      "match": [
+        "variante geller",
+        "slava geller"
+      ]
+    },
+    "albin-countergambit": {
+      "term": "Controgambetto Albin",
+      "what": "Dopo 1 d4 d5 2 c4, il Nero gioca 2...e5, offrendo un pedone per un grande centro e un gioco rapido.",
+      "why": "È una sorpresa tagliente: se il Bianco cattura in e5, il pedone ...d4 e ...Ab4+ danno al Nero brutti scherzi; conoscere i piani ...Cge7 e ...Ag4.",
+      "features": "Il Nero spesso ottiene un pedone in d4 che limita il Bianco; l'inchiodatura ...Ab4+ e la configurazione ...Cge7/...Ag4 sono tipiche. Il Bianco dovrebbe restituire il pedone con Cf3 ed e3.",
+      "match": [
+        "controgambetto albin"
+      ]
+    },
+    "chigorin-defence": {
+      "term": "Difesa Chigorin",
+      "what": "Il Nero risponde a 2 c4 con 2...Cc6, sviluppando un cavallo e invitando il Bianco a occupare il centro.",
+      "why": "È una DDS attiva e non convenzionale: il cavallo in c6 attacca d4 e sostiene ...e5, ma può essere scacciato con d5.",
+      "features": "Il Nero mira a ...e5 e ...Ag4; il Bianco gioca spesso cxd5 e d5. Attenzione alle tattiche ...Cb4 e ...Cxd4.",
+      "match": [
+        "difesa chigorin",
+        "variante chigorin"
+      ]
+    },
+    "baltic-defence": {
+      "term": "Difesa Baltica",
+      "what": "Il Nero sviluppa subito l'alfiere camposcuro in f5, prima di ...e6, per risolvere il problema dell'alfiere della DDS.",
+      "why": "È una DDS pratica: l'alfiere è attivo, ma ...Af5 può essere colpito da cxd5 e Db3, e d5 può diventare debole.",
+      "features": "L'alfiere nero in f5 punta su c2; il Bianco gioca cxd5, Db3 e Cc3. Attenzione a ...e6 e ...Cf6 che trasposongono in una Slava.",
+      "match": [
+        "difesa baltica",
+        "variante baltica"
+      ]
+    },
+    "marshall-defence": {
+      "term": "Difesa Marshall",
+      "what": "Il Nero risponde a 2 c4 con 2...Cf6, offrendo il pedone c4 e mirando a un rapido sviluppo.",
+      "why": "È una linea secondaria: se il Bianco mantiene il pedone con e4, il Nero ottiene pressione con ...Ag4 e ...e6; altrimenti trasposone in una DDS.",
+      "features": "Il Nero può giocare ...Ag4 e ...e6, colpendo d4 e c4; il Bianco può restituire il pedone per un vantaggio sicuro. Attenzione ai piani ...Cbd7 e ...c5.",
+      "match": [
+        "difesa marshall"
+      ]
+    },
+    "grunfeld-defence": {
+      "term": "Difesa Grünfeld",
+      "what": "Il Nero lascia che il Bianco costruisca un grande centro con 1 d4 Cf6 2 c4 g6 3 Cc3 d5, poi lo attacca con i pezzi e ...c5.",
+      "why": "È una linea principale ipermoderna: il Nero concede spazio ma ottiene la coppia degli alfieri e un rullo di pedoni; il Bianco deve usare il centro prima che venga minato.",
+      "features": "Il ...Ag7 e ...c5 neri colpiscono d4; i pedoni bianchi in c4, d4 ed e4 sono forti ma possono diventare bersagli. Attenzione a ...Cxc3 e ...Da5+.",
+      "match": [
+        "difesa grünfeld",
+        "difesa grunfeld"
+      ]
+    },
+    "grunfeld-exchange": {
+      "term": "Variante di cambio della Grünfeld",
+      "what": "Il Bianco cattura in d5 e il Nero ricattura con il cavallo, poi il Bianco gioca e4 e costruisce un ampio centro.",
+      "why": "È il tentativo principale del Bianco: il grande centro di pedoni è forte, ma il Nero ottiene la coppia degli alfieri e lo bersaglia con ...c5 e ...Ag7.",
+      "features": "Il Bianco ha pedoni in c3, d4 ed e4; il Nero ha ...c5 e ...Ag7 che puntano su d4. Gli scambi ...Da5+ e ...Cxc3 sono tipici.",
+      "match": [
+        "grünfeld cambio",
+        "cambio grünfeld",
+        "variante di cambio grünfeld"
+      ]
+    },
+    "grunfeld-russian": {
+      "term": "Sistema russo",
+      "what": "Il Bianco sviluppa con Nf3 e Qb3, pressando d5 e l'ala di donna prima di impegnarsi al centro.",
+      "why": "È un Grünfeld posizionale: il Bianco evita un enorme centro di pedoni e gioca contro d5, quindi il Nero deve trovare un gioco attivo dei pezzi.",
+      "features": "La donna bianca in b3 attacca d5 e b7; il Nero risponde con ...dxc4, ...Bg7 e ...Nc6. I piani ...Qb6 e ...Na5 sono tipici.",
+      "match": [
+        "sistema russo grünfeld",
+        "grünfeld sistema russo",
+        "grünfeld russo"
+      ]
+    },
+    "grunfeld-samisch": {
+      "term": "Variante Sämisch del Grünfeld",
+      "what": "Il Bianco gioca 4 f3, sostenendo e4 e preparando un enorme centro di pedoni.",
+      "why": "È una presa di spazio diretta: il Nero deve colpire subito il centro con ...c5 o ...dxc4, altrimenti il Bianco travolgerà la scacchiera.",
+      "features": "Pedoni bianchi in c4, d4, e4 e f3; ...c5 e ...Bg7 neri attaccano d4. Attenzione a ...dxc4 e ...Qa5+.",
+      "match": [
+        "grünfeld sämisch",
+        "sämisch grünfeld",
+        "grunfeld samisch"
+      ]
+    },
+    "anti-grunfeld": {
+      "term": "Anti-Grünfeld",
+      "what": "Il Bianco evita il Grünfeld principale con 3 f3, mirando a un centro in stile Sämisch senza concedere il solito gioco dei pezzi.",
+      "why": "È una sorpresa pratica: il Nero deve cambiare piano, e il f3 precoce può essere sia un sostegno che un bersaglio.",
+      "features": "Pedoni bianchi in c4, d4, e4 e f3; ...c5 e ...Bg7 neri colpiscono ancora d4. Attenzione a ...dxc4 e ...Qa5+.",
+      "match": [
+        "anti-grünfeld",
+        "anti grunfeld",
+        "anti-grunfeld"
+      ]
+    },
+    "ki-classical": {
+      "term": "Est-indiana classica",
+      "what": "Il Bianco costruisce un ampio centro con e4 e d5 mentre il Nero fianchetta e prepara ...e5 o ...c5.",
+      "why": "È l'Est-indiana principale: il Nero concede spazio, poi colpisce il centro; il Bianco deve decidere se chiuderlo con d5 o mantenerlo fluido.",
+      "features": "Pedoni bianchi in c4, d4 e e4; ...e5 e ...c5 neri li colpiscono. L'assetto ...Nc6/...Ne7 e la rottura ...f5 sono tipici.",
+      "match": [
+        "est-indiana classica",
+        "classica est-indiana",
+        "kid classica"
+      ]
+    },
+    "ki-mar-del-plata": {
+      "term": "Variante Mar del Plata",
+      "what": "L'Est-indiana più affilata: il Nero gioca ...Nc6 e ...Ne7, poi invade l'ala di re con ...f5 e ...g5.",
+      "why": "È una corsa: il Nero attacca il re, il Bianco attacca l'ala di donna con c5 e b4. Chi è più veloce vince.",
+      "features": "I pedoni neri avanzano con ...f5 e ...g5; il Bianco gioca c5 e b4. Attenzione alle rotture ...f4 e ...g4 e al controgioco bianco ...dxc5.",
+      "match": [
+        "variante mar del plata",
+        "mar del plata"
+      ]
+    },
+    "ki-samisch": {
+      "term": "Est-indiana Sämisch",
+      "what": "Il Bianco gioca f3 e Be3, costruendo un centro solido e preparando una tempesta di pedoni sull'ala di re.",
+      "why": "È l'Est-indiana combattiva: il Bianco mantiene il centro flessibile e attacca, mentre il Nero deve reagire con ...c5 e ...e5.",
+      "features": "Pedoni bianchi in c4, d4, e4 e f3; ...c5 e ...e5 neri mirano a d4. L'assetto ...Nc6/...a6 e il piano ...b5 sono tipici.",
+      "match": [
+        "est-indiana sämisch",
+        "sämisch est-indiana",
+        "kid samisch",
+        "samisch est-indiana"
+      ]
+    },
+    "ki-four-pawns": {
+      "term": "Attacco dei quattro pedoni",
+      "what": "Il Bianco spinge anche f4, mettendo quattro pedoni di fianco al centro e mirando a un rapido schiacciamento.",
+      "why": "È la linea Est-indiana più ambiziosa: il Bianco guadagna spazio, ma i pedoni possono diventare bersagli se il Nero colpisce con ...c5 e ...e5.",
+      "features": "Pedoni bianchi in c4, d4, e4 e f4; ...c5 e ...e5 neri colpiscono la catena. Attenzione a ...Nbd7 e ...Qa5+.",
+      "match": [
+        "attacco dei quattro pedoni",
+        "quattro pedoni",
+        "attacco quattro pedoni"
+      ]
+    },
+    "ki-averbakh": {
+      "term": "Sistema Averbakh",
+      "what": "Il Bianco sviluppa Be2 e Bg5, inchiodando il cavallo e preparando un piano sull'ala di donna senza d5 precoce.",
+      "why": "È un'Est-indiana flessibile: il Bianco mantiene le opzioni aperte, quindi il Nero deve evitare un ...e5 passivo e trovare ...c5 o ...Nbd7.",
+      "features": "L'alfiere bianco in g5 inchioda il cavallo f6; il Nero gioca ...c5 e ...Nbd7. Attenzione ai piani ...Qb6 e ...h6.",
+      "match": [
+        "sistema averbakh",
+        "variante averbakh"
+      ]
+    },
+    "ki-fianchetto": {
+      "term": "Fianchetto dell'Est-Indiana",
+      "what": "Il Bianco fianchetta con g3 e Bg2, trattando l'Est-Indiana come un Benoni invertito.",
+      "why": "È una linea lenta e strategica: il Bianco fa pressione su d5 e sulla grande diagonale, quindi il Nero deve creare gioco con ...e5 o ...c5.",
+      "features": "L'alfiere bianco in g2 punta su d5 e b7; ...e5 e ...c5 del Nero colpiscono d4. Lo schieramento ...Nbd7/...Re8 è tipico.",
+      "match": [
+        "fianchetto dell'Est-Indiana",
+        "variante fianchetto dell'Est-Indiana",
+        "fianchetto est-indiana"
+      ]
+    },
+    "ki-petrosian": {
+      "term": "Sistema Petrosian",
+      "what": "Il Bianco chiude subito il centro con d5, poi si espande sull'ala di donna con c5 e b4.",
+      "why": "È un'Est-Indiana posizionale: il Bianco chiude il centro e gioca sull'ala di donna, quindi il Nero deve attaccare il re con ...f5.",
+      "features": "Pedoni bianchi in c4, d5 ed e4; ...f5 e ...g5 del Nero attaccano il re. Attenzione ai piani ...Nc6/...Ne7 e ...Bf6.",
+      "match": [
+        "Petrosian dell'Est-Indiana",
+        "sistema Petrosian est-indiana",
+        "Petrosian est-indiana"
+      ]
+    },
+    "ki-bayonet": {
+      "term": "Attacco Baionetta",
+      "what": "Il Bianco gioca b4 nell'Est-Indiana Classica, guadagnando spazio sull'ala di donna prima della tempesta ...f5 del Nero.",
+      "why": "È una corsa diretta: il Bianco spinge b4-b5 e c5, il Nero spinge ...f5 e ...g5. La precisione conta più del materiale.",
+      "features": "Pedoni bianchi in b4, c4, d5 ed e4; ...f5 e ...g5 del Nero attaccano il re. Attenzione a ...Nf6 e ...f4.",
+      "match": [
+        "attacco baionetta",
+        "variante baionetta"
+      ]
+    },
+    "ki-exchange": {
+      "term": "Est-Indiana, variante di cambio",
+      "what": "Il Bianco cambia le donne in d8 dopo ...exd5, dirigendosi verso un finale simmetrico con un piccolo vantaggio di spazio.",
+      "why": "È un modo sicuro di giocare per un piccolo vantaggio: il Nero pareggia facilmente, ma deve evitare un finale passivo.",
+      "features": "I pedoni bianchi in c4, d4 ed e4 restano; il Nero ha ...c5 e ...Bg7. Lo schieramento ...Nbd7/...Rfe8 è tipico.",
+      "match": [
+        "Est-Indiana cambio",
+        "variante di cambio dell'Est-Indiana",
+        "cambio est-indiana"
+      ]
+    },
+    "nimzo-rubinstein": {
+      "term": "Sistema Rubinstein",
+      "what": "Il Bianco gioca e3 e Bd3, sviluppandosi solidamente e preparandosi a rispondere a ...Bxc3 con bxc3.",
+      "why": "È la principale Nimzo-Indiana: il Bianco accetta pedoni doppiati in cambio della coppia degli alfieri e di un centro forte, quindi il Nero deve bloccare c4.",
+      "features": "Pedoni bianchi in c3, c4, d4 ed e3; ...Bxc3 e ...c5 del Nero colpiscono il centro. Lo schieramento ...d5/...Nc6 e il piano ...b6 sono tipici.",
+      "match": [
+        "sistema Rubinstein",
+        "variante Rubinstein",
+        "Nimzo Rubinstein"
+      ]
+    },
+    "nimzo-classical": {
+      "term": "Nimzo-Indiana, variante classica",
+      "what": "Il Bianco gioca Qc2, evitando i pedoni doppiati e preparando e4 con la donna a sostegno del centro.",
+      "why": "È la risposta classica: il Bianco mantiene la coppia degli alfieri e mira a e4, mentre il Nero deve colpire d4 con ...c5 o ...d5.",
+      "features": "La donna bianca in c2 sostiene e4; il Nero gioca ...c5, ...d5 o ...O-O. Attenzione ai piani ...Bxc3 e ...Nc6.",
+      "match": [
+        "Nimzo classica",
+        "Nimzo-Indiana classica",
+        "variante Capablanca"
+      ]
+    },
+    "nimzo-samisch": {
+      "term": "Nimzo-Indiana, variante Sämisch",
+      "what": "Il Bianco gioca subito a3, costringendo l'alfiere a decidere prima che il Bianco costruisca il centro.",
+      "why": "È una linea che conquista spazio: il Bianco ottiene la coppia degli alfieri o un grande centro, ma la mossa a3 costa un tempo e indebolisce b3.",
+      "features": "Dopo ...Bxc3+ bxc3, il Bianco ha pedoni c doppiati ma la coppia degli alfieri; il Nero colpisce d4 con ...c5. Il piano ...b6/...Ba6 è tipico.",
+      "match": [
+        "Nimzo Sämisch",
+        "Sämisch Nimzo",
+        "Nimzo Samisch"
+      ]
+    },
+    "nimzo-leningrad": {
+      "term": "Nimzo-Indiana, variante di Leningrado",
+      "what": "Il Bianco sviluppa Bg5, inchiodando il cavallo e preparando e3 e Bd3 con un gioco di pezzi attivo.",
+      "why": "È una Nimzo-Indiana tagliente: il Bianco tiene l'alfiere fuori dalla catena di pedoni, ma il Nero può colpirlo con ...h6 e ...Bxc3.",
+      "features": "L'alfiere bianco in g5 inchioda il cavallo in f6; il Nero gioca ...h6 e ...Bxc3. Attenzione ai piani ...Qa5 e ...Ne4.",
+      "match": [
+        "Nimzo Leningrado",
+        "variante di Leningrado della Nimzo"
+      ]
+    },
+    "nimzo-hubner": {
+      "term": "Variante Hübner",
+      "what": "Il Nero gioca ...Axc3 e ...d6, cedendo la coppia degli alfieri in cambio di una catena di pedoni solidissima.",
+      "why": "È una scelta strategica: il Nero accetta una posizione ristretta ma inattaccabile, quindi il Bianco deve trovare il modo di usare gli alfieri.",
+      "features": "I pedoni neri in c5, d6 ed e6; i pedoni c doppiati e la coppia degli alfieri del Bianco. Le spinte ...e5 e ...f5 sono tipiche.",
+      "match": [
+        "variante hübner",
+        "variante hubner",
+        "variante huebner"
+      ]
+    },
+    "nimzo-fianchetto": {
+      "term": "Variante fianchetto del Nimzo-indiana",
+      "what": "Il Bianco fianchetta con g3 e Ag2, mantiene la coppia degli alfieri e mira alla grande diagonale.",
+      "why": "È una Nimzo-indiana tranquilla: il Bianco evita i pedoni doppiati e gioca sul lungo periodo, quindi il Nero deve creare attività con ...c5 o ...d5.",
+      "features": "L'alfiere bianco in g2 guarda a d5 e b7; ...c5 e ...d5 del Nero colpiscono d4. Lo schieramento ...Cc6/...Ce4 è tipico.",
+      "match": [
+        "fianchetto nimzo-indiana",
+        "variante fianchetto nimzo-indiana"
+      ]
+    },
+    "nimzo-noa": {
+      "term": "Variante Noa",
+      "what": "Il Bianco gioca f3, sostiene e4 e prepara un grande centro mantenendo l'alfiere flessibile.",
+      "why": "È una presa di spazio diretta: il Nero deve colpire il centro con ...d5 o ...c5 prima che il Bianco completi lo schieramento.",
+      "features": "I pedoni bianchi in c4, d4, e4 e f3; ...d5 e ...c5 del Nero li attaccano. Attenzione a ...Axc3 e ...Da5+.",
+      "match": [
+        "variante noa",
+        "difesa noa"
+      ]
+    },
+    "queens-indian-defence": {
+      "term": "Difesa Indiana di Donna",
+      "what": "Il Nero gioca ...b6 e ...Ab7, controllando la grande diagonale e mantenendo un centro di pedoni flessibile.",
+      "why": "È una risposta solida a 1 d4: il Nero evita l'inchiodatura della Nimzo-indiana e lotta per e4, ma deve prepararsi a una lunga partita di manovra.",
+      "features": "L'alfiere nero in b7 guarda a e4 e g2; il Bianco gioca g3, Ag2 e O-O. I piani ...Aa6 e ...c5 sono tipici.",
+      "match": [
+        "difesa indiana di donna",
+        "indiana di donna"
+      ]
+    },
+    "queens-indian-classical": {
+      "term": "Indiana di Donna classica",
+      "what": "Il Bianco gioca g3 e Ag2, poi d5, guadagnando spazio e chiudendo la grande diagonale.",
+      "why": "È la linea principale dell'Indiana di Donna: il Bianco ottiene un vantaggio di spazio, quindi il Nero deve liberare la posizione con ...c5 o ...e5.",
+      "features": "I pedoni bianchi in c4, d4 e d5; ...c5 e ...e5 del Nero colpiscono la catena. I piani ...Ca6/...Cc7 e ...b5 sono tipici.",
+      "match": [
+        "indiana di donna classica",
+        "classica indiana di donna"
+      ]
+    },
+    "queens-indian-petrosian": {
+      "term": "Indiana di Donna Petrosian",
+      "what": "Il Bianco gioca a3, impedendo ...Ab4 e preparando l'espansione sull'ala di donna con b4.",
+      "why": "È un sistema che guadagna spazio: il Bianco riesce a giocare b4, ma la mossa a3 costa un tempo e il Nero può colpire il centro con ...c5.",
+      "features": "I pedoni bianchi in a3, b4 e c4; ...c5 e ...d5 del Nero colpiscono d4. I piani ...Aa6 e ...Cc6 sono tipici.",
+      "match": [
+        "sistema Petrosian indiana di donna",
+        "indiana di donna Petrosian"
+      ]
+    },
+    "queens-indian-kasparov": {
+      "term": "Variante Kasparov",
+      "what": "Il Nero gioca ...Aa6, attaccando il pedone c4 e provocando una decisione al centro.",
+      "why": "È un'Indiana di Donna attiva: il Nero fa pressione su c4 ed e2, ma l'alfiere in a6 può restare tagliato fuori dall'ala di re.",
+      "features": "L'alfiere nero in a6 attacca c4; il Bianco gioca Dc2 o Cbd2 ed e4. Attenzione ai piani ...Ab7 e ...c5.",
+      "match": [
+        "variante kasparov",
+        "indiana di donna kasparov"
+      ]
+    },
+    "bogo-indian": {
+      "term": "Difesa Bogo-indiana",
+      "what": "Il Nero risponde a 3 Cf3 con ...Ab4+, sviluppando l'alfiere e preparando ...d5 o ...c5.",
+      "why": "È una risposta solida e con poca teoria: il Nero evita le linee principali dell'Indiana di Donna, ma deve gestire con cura l'alfiere in b4.",
+      "features": "L'alfiere nero in b4 inchioda il cavallo; il Bianco gioca Ad2 o Cbd2. I piani ...De7/...Axd2+ e ...d5 sono tipici.",
+      "match": [
+        "bogo-indiana",
+        "difesa bogo-indiana"
+      ]
+    },
+    "catalan-open": {
+      "term": "Catalana aperta",
+      "what": "Il Bianco fianchetta con g3 e Bg2; il Nero cattura in c4 e il Bianco ricattura con l'alfiere.",
+      "why": "È la Catalana tagliente: il Bianco ottiene la grande diagonale e un centro forte, ma il Nero mantiene il pedone in più e può difenderlo con ...b5.",
+      "features": "L'alfiere bianco in g2 spazza la grande diagonale; ...b5 e ...Bb7 del Nero difendono c4. La disposizione ...a6/...Nc6 è tipica.",
+      "match": [
+        "catalana aperta",
+        "aperta catalana"
+      ]
+    },
+    "catalan-closed": {
+      "term": "Catalana chiusa",
+      "what": "Il Nero mantiene il pedone d5 e costruisce un muro solido; il Bianco fianchetta e preme sul centro.",
+      "why": "È la Catalana strategica: il Bianco ha un vantaggio di spazio duraturo, quindi il Nero deve liberare la posizione con ...e5 o ...c5.",
+      "features": "L'alfiere bianco in g2 punta d5; il piano ...c6/...Nbd7 e ...e5 del Nero è tipico. Attenzione alla disposizione ...b6/...Bb7.",
+      "match": [
+        "catalana chiusa",
+        "chiusa catalana"
+      ]
+    },
+    "benoni-modern": {
+      "term": "Benoni moderna",
+      "what": "Il Nero risponde a 1 d4 Nf6 2 c4 c5 3 d5 e6, concedendo al Bianco un vantaggio di spazio per attaccare con ...b5 e la maggioranza di pedoni sull'ala di donna.",
+      "why": "È una lotta asimmetrica tagliente: il Bianco attacca sull'ala di re, il Nero sull'ala di donna. Sapere quale maggioranza di pedoni è più veloce decide la partita.",
+      "features": "...a6, ...b5 e ...Re8 del Nero colpiscono l'ala di donna; il piano e4, Bd3 e h3/g4 del Bianco attacca il re. Attenzione al blocco ...Nbd7/...Ne5.",
+      "match": [
+        "benoni moderna",
+        "moderna benoni"
+      ]
+    },
+    "benoni-czech": {
+      "term": "Benoni ceca",
+      "what": "Il Nero gioca ...e5, bloccando il centro e costruendo una solida catena di pedoni con ...d6.",
+      "why": "È una Benoni chiusa e strategica: il Bianco ha più spazio, quindi il Nero deve liberare il gioco con ...f5 o ...b5.",
+      "features": "I pedoni neri in c5, d6 e e5; il pedone bianco d5 li comprime. Il piano ...Be7/...O-O/...Ne8/...f5 è tipico.",
+      "match": [
+        "benoni ceca",
+        "ceca benoni"
+      ]
+    },
+    "benoni-snake": {
+      "term": "Benoni serpente",
+      "what": "Il Nero sviluppa l'alfiere in d6 prima di ...d6, puntandolo verso la casa h2 lungo la diagonale a7-g1.",
+      "why": "È una Benoni insidiosa: l'alfiere in d6 è attivo ma esposto, quindi il Nero deve essere pronto a e4-e5 che lo colpisce.",
+      "features": "L'alfiere nero in d6 punta h2; il Bianco gioca e4 e e5. I piani ...b5 e ...Nbd7 sono tipici.",
+      "match": [
+        "benoni serpente",
+        "serpente benoni"
+      ]
+    },
+    "benoni-classical": {
+      "term": "Benoni classica",
+      "what": "Entrambi i colori si sviluppano normalmente: il Bianco con e4, Be2 e O-O, il Nero con ...g6, ...Bg7 e ...Re8.",
+      "why": "È la struttura principale della Benoni: il Bianco ha un vantaggio di spazio, il Nero la coppia degli alfieri e la rottura ...b5; la corsa è aperta.",
+      "features": "I pedoni bianchi in c4, d5 e e4; ...b5 e ...Re8 del Nero colpiscono l'ala di donna. I piani ...Na6/...Nc7 e ...a6 sono tipici.",
+      "match": [
+        "benoni classica",
+        "classica benoni"
+      ]
+    },
+    "benoni-four-pawns": {
+      "term": "Benoni attacco dei quattro pedoni",
+      "what": "Il Bianco gioca anche f4, costruendo un enorme centro di pedoni e mirando a e5.",
+      "why": "È la linea Benoni più aggressiva: il Bianco vuole schiacciare il Nero prima che arrivi il contrattacco ...b5.",
+      "features": "I pedoni bianchi in c4, d5, e4 e f4; ...b5 e ...Re8 del Nero colpiscono l'ala di donna. Attenzione a ...Nbd7 e ...a6.",
+      "match": [
+        "benoni quattro pedoni",
+        "quattro pedoni benoni"
+      ]
+    },
+    "benoni-fianchetto": {
+      "term": "Benoni fianchetto",
+      "what": "Il Bianco fianchetta con g3 e Bg2, facendo pressione su d5 e sulla grande diagonale.",
+      "why": "È una Benoni posizionale: il Bianco evita un e4 precoce e gioca sulle case scure, quindi il Nero deve trovare le rotture ...b5 e ...e5.",
+      "features": "L'alfiere bianco in g2 punta d5 e b7; il piano ...a6/...b5 e ...Re8 del Nero è tipico. Attenzione al blocco ...Ne5.",
+      "match": [
+        "benoni fianchetto",
+        "fianchetto benoni"
+      ]
+    },
+    "benko-gambit": {
+      "term": "Gambetto Benko",
+      "what": "Il Nero risponde a 3 d5 con 3...b5, sacrificando un pedone per aprire le colonne di donna e mantenere una pressione duratura.",
+      "why": "È uno dei gambetti più solidi: il Nero ottiene ...bxc4, ...g6/...Bg7 e la pressione ...Rb8, quindi il Bianco deve restituire il pedone al momento giusto.",
+      "features": "Le mosse ...bxc4 e ...Rb8 del Nero colpiscono b2; il Bianco gioca b3 e Bxa6. I piani ...Qa5 e ...Rfb8 sono tipici.",
+      "match": [
+        "gambetto Benko",
+        "Benko"
+      ]
+    },
+    "benko-declined": {
+      "term": "Benko rifiutato",
+      "what": "Il Bianco rifiuta il pedone b5 e gioca b6, limitando il Nero ma lasciando il pedone difficile da difendere.",
+      "why": "È un tentativo tagliente per un vantaggio: il pedone b6 limita il Nero, ma il Nero ottiene ...Nbd7 e ...Qxb6 contro di esso.",
+      "features": "Il pedone bianco in b6; le mosse ...Nbd7 e ...Qxb6 del Nero lo prendono di mira. L'assetto ...g6/...Bg7 e ...Rb8 è ancora tipico.",
+      "match": [
+        "Benko rifiutato",
+        "gambetto Benko rifiutato"
+      ]
+    },
+    "budapest-gambit": {
+      "term": "Gambetto Budapest",
+      "what": "Il Nero risponde a 2 c4 con 2...e5, offrendo un pedone per svilupparsi rapidamente e attaccare il centro.",
+      "why": "È un gambetto insidioso: se il Bianco cattura con dxe5, il Nero ottiene ...Ng4 e ...Nxe5 con pezzi attivi; il Bianco dovrebbe restituire il pedone per un vantaggio sicuro.",
+      "features": "Le mosse ...Ng4 e ...Bc5 del Nero colpiscono d4; il Bianco gioca Nf3 ed e3. L'assetto ...Nc6/...d6/...O-O è tipico.",
+      "match": [
+        "gambetto Budapest",
+        "Budapest"
+      ]
+    },
+    "budapest-fajarowicz": {
+      "term": "Gambetto Fajarowicz",
+      "what": "Invece di ...Ng4, il Nero gioca ...Bb4+ dopo 3 dxe5, sviluppandosi e colpendo il centro.",
+      "why": "È un Budapest più tagliente: l'alfiere in b4 inchioda e l'assetto ...Nc6/...d6/...Qe7 dà al Nero un gioco rapido, ma il pedone è ancora perso.",
+      "features": "L'alfiere nero in b4 e ...Nc6 colpiscono d4/e5; il Bianco gioca Bd2 e Nf3. I piani ...Qe7/...O-O e ...Bf5 sono tipici.",
+      "match": [
+        "Fajarowicz",
+        "variante Fajarowicz"
+      ]
+    },
+    "old-indian": {
+      "term": "Difesa Indiana Antica",
+      "what": "Il Nero gioca ...d6 e ...e5, costruendo un assetto Indiana di Re senza il fianchetto ...Bg7.",
+      "why": "È un'Indiana solida e meno teorica: il Nero sviluppa l'alfiere in e7 e colpisce il centro con ...e5, ma ha meno piani attivi.",
+      "features": "I pedoni neri in d6 ed e5; il centro bianco in c4/d4/e4. I piani ...Be7/...O-O/...Nbd7 e ...c6 sono tipici.",
+      "match": [
+        "Indiana Antica",
+        "difesa Indiana Antica"
+      ]
+    },
+    "dutch-leningrad": {
+      "term": "Olandese di Leningrado",
+      "what": "Il Nero gioca ...f5, ...g6, ...Bg7 e ...O-O, poi colpisce con ...e5 o ...c5.",
+      "why": "È l'Olandese più tagliente: il Nero ottiene la grande diagonale e un attacco sull'ala di re, ma la casa e6 può essere debole.",
+      "features": "Le mosse ...e5 o ...c5 del Nero colpiscono il centro; il Bianco gioca d5 ed e4. I piani ...Nc6/...a6 e ...Rb8 sono tipici.",
+      "match": [
+        "Olandese di Leningrado",
+        "Olandese Leningrad",
+        "sistema Leningrad"
+      ]
+    },
+    "dutch-classical": {
+      "term": "Olandese classica",
+      "what": "Il Nero gioca ...e6, ...Be7 e ...O-O, mantenendo il centro flessibile e preparando ...e5.",
+      "why": "È l'Olandese solida: il Nero evita la tagliente Leningrad e gioca una partita tipo Stonewall, ma deve risolvere il problema dell'alfiere chiaro.",
+      "features": "Le mosse ...e5 o ...c5 del Nero colpiscono il centro; il Bianco gioca d5 ed e4. L'assetto ...d6/...Nbd7/...Qe8 è tipico.",
+      "match": [
+        "Olandese classica",
+        "classica Olandese"
+      ]
+    },
+    "dutch-stonewall": {
+      "term": "Olandese Stonewall",
+      "what": "Il Nero costruisce un muro con ...d5 e ...e6, mette un cavallo in e4 e attacca l'ala di re.",
+      "why": "È un'Olandese che guadagna spazio: il cavallo in e4 è un mostro, ma la casa e6 e le case scure possono diventare deboli.",
+      "features": "Il cavallo nero in e4 e ...Bd6 colpiscono l'ala di re; il Bianco gioca Bd3 e Ne5. I piani ...b6/...Bb7 e ...Qe8 sono tipici.",
+      "match": [
+        "Olandese Stonewall",
+        "Stonewall Olandese"
+      ]
+    },
+    "dutch-staunton": {
+      "term": "Gambetto Staunton",
+      "what": "Il Bianco risponde a 1 d4 f5 con 2 e4, sacrificando un pedone per un rapido sviluppo e linee aperte.",
+      "why": "È il tentativo anti-Olandese più tagliente: il Bianco ottiene e4 e Bg5, ma il Nero può consolidare con ...d5 e ...e6.",
+      "features": "Il pedone bianco in e4 e l'alfiere in g5 puntano su f6/d8; il Nero gioca ...fxe4, ...Nf6 e ...d5. Attenzione alle tattiche ...e3 e ...Bg4.",
+      "match": [
+        "gambetto Staunton",
+        "Staunton"
+      ]
+    },
+    "dutch-anti-dutch": {
+      "term": "Anti-Olandese",
+      "what": "Il Bianco evita le linee principali dell'Olandese con 2 Bg5, sviluppando l'alfiere e preparando e4.",
+      "why": "È un tentativo pratico: il Bianco aggira la teoria e gioca per e4, ma l'alfiere in g5 può essere attaccato con ...h6 e ...Nf6.",
+      "features": "L'alfiere bianco in g5 e il piano e4; il Nero gioca ...Nf6, ...e6 e ...Be7. Attenzione alle idee ...h6 e ...Ne4.",
+      "match": [
+        "anti-Olandese",
+        "anti Olandese"
+      ]
+    },
+    "trompowsky-attack": {
+      "term": "Attacco Trompowsky",
+      "what": "Il Bianco gioca 2 Bg5 dopo 1 d4 Nf6, sviluppando l'alfiere e preparandosi a scambiarlo con il cavallo.",
+      "why": "È un sistema anti-Indiana pratico: il Bianco evita la teoria delle linee principali e gioca e4, ma cede la coppia degli alfieri.",
+      "features": "L'alfiere bianco in g5 inchioda/scambia il cavallo f6; il Nero gioca ...Ne4, ...d5 o ...c5. I piani e4 e c4 sono tipici.",
+      "match": [
+        "attacco Trompowsky",
+        "Trompowsky",
+        "Trompovsky"
+      ]
+    },
+    "trompowsky-pseudo": {
+      "term": "Pseudo-Trompowsky",
+      "what": "Il Nero risponde a 2 Bg5 con ...e6 e ...h6, costringendo l'alfiere a prendere in f6.",
+      "why": "È una risposta solida: il Nero ottiene la coppia degli alfieri e un buon centro, ma deve evitare di aprire la posizione troppo presto.",
+      "features": "La donna nera in f6 e il piano ...d5/...c5; il Bianco gioca e4 e Nf3. L'assetto ...g6/...Bg7 è tipico.",
+      "match": [
+        "pseudo-Trompowsky",
+        "pseudo Trompowsky"
+      ]
+    },
+    "torre-attack": {
+      "term": "Attacco Torre",
+      "what": "Il Bianco gioca d4, Nf3 e Bg5, sviluppando l'alfiere attivamente e preparando e4.",
+      "why": "È un sistema solido: il Bianco ottiene un centro sicuro e un piano chiaro, ma il Nero può pareggiare con ...d5 e ...Be7.",
+      "features": "L'alfiere bianco in g5 e il piano e4; il Nero gioca ...e6, ...Be7 e ...d5. L'assetto Nbd2/c3 è tipico.",
+      "match": [
+        "attacco Torre"
+      ]
+    },
+    "colle-system": {
+      "term": "Sistema Colle",
+      "what": "Il Bianco costruisce un assetto compatto con e3, Bd3, Nbd2 e c3, poi sfonda con e4.",
+      "why": "È un sistema adatto ai principianti: il Bianco ha un piano chiaro e un re sicuro, ma il Nero può pareggiare se il Bianco gioca troppo lentamente.",
+      "features": "I pedoni bianchi in c3, d4 ed e3; ...c5 e ...e5 del Nero colpiscono il centro. I piani ...b6/...Bb7 e ...Ne4 sono tipici.",
+      "match": [
+        "sistema Colle",
+        "Colle"
+      ]
+    },
+    "colle-zukertort": {
+      "term": "Sistema Colle-Zukertort",
+      "what": "Il Bianco mette l'alfiere in b2 e mira a Ne5, f4 e a un attacco sull'ala di re.",
+      "why": "È il Colle aggressivo: il Bianco ottiene un forte cavallo in e5 e una spinta dei pedoni, ma il Nero può scambiare l'alfiere e pareggiare.",
+      "features": "L'alfiere bianco in b2 e il cavallo in e5; ...Bd6 e ...Qe7 del Nero li sfidano. I piani f4 e Rf3 sono tipici.",
+      "match": [
+        "Colle-Zukertort",
+        "Zukertort",
+        "Colle Zukertort"
+      ]
+    },
+    "jobava-london": {
+      "term": "London Jobava",
+      "what": "Il Bianco gioca Nc3 e Bf4, sviluppando l'alfiere fuori dalla catena di pedoni e preparando e3 e Nf3.",
+      "why": "È un London aggressivo: l'alfiere in f4 colpisce c7 e d6, ma il cavallo in c3 blocca il pedone c e può essere attaccato con ...c5.",
+      "features": "L'alfiere bianco in f4 e il piano Ne5; il Nero gioca ...c5 e ...Nc6. L'assetto e3/Bd3 è tipico.",
+      "match": [
+        "London Jobava",
+        "Jobava"
+      ]
+    },
+    "veresov-attack": {
+      "term": "Attacco Veresov",
+      "what": "Il Bianco gioca Nc3 e Bg5, sviluppa attivamente e prepara e4 e O-O-O.",
+      "why": "È un sistema tagliente: il Bianco ottiene un rapido gioco dei pezzi, ma l'alfiere in g5 può essere scambiato e il centro può indebolirsi.",
+      "features": "L'alfiere bianco in g5 e il piano e4; il Nero gioca ...Nbd7 e ...c5. Lo schieramento Bxf6/Qd2/O-O-O è tipico.",
+      "match": [
+        "attacco Veresov",
+        "Veresov"
+      ]
+    },
+    "richter-veresov": {
+      "term": "Attacco Richter-Veresov",
+      "what": "Lo stesso sistema Nc3/Bg5 raggiunto tramite 1 d4 Nf6 2 Nc3 d5, evitando le linee precoci con ...e6.",
+      "why": "È un'arma di ordine di mosse: il Bianco mantiene la partita nei canali Veresov, ma il Nero può scegliere uno schieramento favorevole con ...c5 o ...Nbd7.",
+      "features": "L'alfiere bianco in g5 e il piano e4; il Nero gioca ...Nbd7 e ...c5. Lo schieramento Bxf6/Qd2/O-O-O è tipico.",
+      "match": [
+        "Richter-Veresov",
+        "Richter Veresov"
+      ]
+    },
+    "blackmar-diemer-gambit": {
+      "term": "Gambetto Blackmar-Diemer",
+      "what": "Il Bianco gioca 2 e4 e 4 f3, sacrificando un pedone per aprire le linee e attaccare rapidamente.",
+      "why": "È un gambetto romantico: il Bianco ottiene Bc4, O-O e un attacco sul lato di re, ma il Nero può consolidare e mantenere il pedone.",
+      "features": "L'alfiere bianco in c4 e la donna in e1 puntano sul lato di re; il Nero gioca ...e6 e ...Be7. Attenzione alle tattiche ...Nxd4 e ...Qxd4.",
+      "match": [
+        "Blackmar-Diemer",
+        "gambetto Blackmar-Diemer",
+        "Blackmar Diemer"
+      ]
+    },
+    "englund-gambit": {
+      "term": "Gambetto Englund",
+      "what": "Il Nero risponde a 1 d4 con 1...e5, offrendo un pedone per uno sviluppo rapido e per creare trappole.",
+      "why": "È un gambetto ricco di trappole: se il Bianco accetta, ...Qe7 e ...Qb4+ possono vincere il pedone b2, quindi il Bianco deve svilupparsi con prudenza.",
+      "features": "La donna nera in e7 e ...Qb4+ puntano su b2; il Bianco gioca Nf3 e Bf4. Attenzione a ...Nc6 e ...Qxb2.",
+      "match": [
+        "gambetto Englund",
+        "Englund"
+      ]
+    },
+    "levitsky-attack": {
+      "term": "Attacco Levitsky",
+      "what": "Il Bianco gioca 2 Bg5 contro 1 d4 d5, sviluppando l'alfiere prima di ...Nf6.",
+      "why": "È una linea rara ma insidiosa: il Bianco evita la teoria principale e gioca per e4, ma il Nero può attaccare l'alfiere con ...h6 e ...Nf6.",
+      "features": "L'alfiere bianco in g5 e il piano e4; il Nero gioca ...h6, ...Nf6 e ...e6. Attenzione alle idee ...Ne4 e ...c5.",
+      "match": [
+        "attacco Levitsky",
+        "Levitsky"
+      ]
+    },
+    "english-symmetrical": {
+      "term": "Inglese simmetrica",
+      "what": "Il Nero rispecchia 1 c4 con 1...c5, mantenendo la posizione equilibrata e flessibile.",
+      "why": "È una risposta solida e strategica: entrambi i colori lottano per d4 e per le case scure, quindi il primo a rompere la simmetria guadagna l'iniziativa.",
+      "features": "Il Bianco gioca Nc3, g3 e Bg2; il Nero gioca ...Nf6, ...g6 e ...Bg7 oppure ...e6/...d5. Lo schieramento ...b6/...Bb7 è tipico.",
+      "match": [
+        "Inglese simmetrica",
+        "variante simmetrica dell'inglese"
+      ]
+    },
+    "english-reversed-sicilian": {
+      "term": "Siciliana rovesciata",
+      "what": "Il Nero gioca 1...e5 contro l'Inglese, dando al Bianco una Siciliana a colori invertiti con un tempo in più.",
+      "why": "È un'Inglese combattiva: il Bianco attacca sul lato di donna, il Nero sul lato di re; il tempo in più rende più rapido l'attacco bianco.",
+      "features": "Il Bianco gioca Nc3, g3 e Bg2, poi d4 o b4; il Nero gioca ...Nf6, ...d5 e ...Bb4. Attenzione ai piani ...d4 e ...Bxc3.",
+      "match": [
+        "Siciliana rovesciata",
+        "inglese siciliana rovesciata"
+      ]
+    },
+    "english-botvinnik": {
+      "term": "Schieramento Botvinnik",
+      "what": "Il Bianco gioca g3, Bg2 e Nc3, costruendo un flessibile schieramento fianchetto prima di scegliere d4 o e4.",
+      "why": "È un'Inglese universale: il Bianco mantiene il centro flessibile, ma deve evitare un gioco passivo se il Nero guadagna spazio con ...e5 o ...d5.",
+      "features": "L'alfiere bianco in g2 e i pedoni in c4/e3; ...e5 e ...d5 del Nero colpiscono il centro. I piani Nf3/d4 e b4 sono tipici.",
+      "match": [
+        "schieramento Botvinnik",
+        "sistema Botvinnik inglese",
+        "inglese Botvinnik"
+      ]
+    },
+    "english-hedgehog": {
+      "term": "Riccio inglese",
+      "what": "Il Nero costruisce un riccio compatto con pedoni in a6, b6, d6 ed e6, poi aspetta e contrattacca.",
+      "why": "È un sistema di contrattacco: il Nero concede spazio ma non ha debolezze, quindi il Bianco deve evitare di espandersi troppo.",
+      "features": "I pedoni neri in a6, b6, d6 ed e6; lo spazio bianco in c4/d4/e4. La configurazione ...Ab7/...Ae7/...O-O e le rotture ...b5/...d5 sono tipiche.",
+      "match": [
+        "riccio inglese",
+        "inglese riccio"
+      ]
+    },
+    "english-mikenas": {
+      "term": "Attacco Mikenas-Carls",
+      "what": "Il Bianco gioca e4 presto contro l'Inglese, occupando il centro e mirando a un forte attacco.",
+      "why": "È l'Inglese più tagliente: il Bianco ottiene un vantaggio di spazio, ma il pedone e4 può diventare un bersaglio dopo ...d5 o ...Ab4.",
+      "features": "I pedoni bianchi in c4, d4 ed e4; ...d5 e ...Ab4 neri colpiscono il centro. La configurazione ...Cc6/...Ae7 e ...O-O è tipica.",
+      "match": [
+        "mikenas",
+        "mikenas-carls",
+        "attacco mikenas"
+      ]
+    },
+    "english-four-knights": {
+      "term": "Inglese dei quattro cavalli",
+      "what": "Entrambi i giocatori sviluppano i cavalli su case naturali, raggiungendo un'Inglese simmetrica e strategica.",
+      "why": "È una linea tranquilla: il Bianco gioca g3 e Ag2, il Nero imita; il primo giocatore a creare una debolezza ottiene il vantaggio.",
+      "features": "L'alfiere bianco in g2 e i pedoni in c4/e3; ...Ab4 e ...d5 neri sono tipici. I piani d4 e b4 sono importanti.",
+      "match": [
+        "inglese dei quattro cavalli",
+        "quattro cavalli inglese"
+      ]
+    },
+    "english-closed": {
+      "term": "Inglese chiusa",
+      "what": "Entrambi i giocatori fianchettano e manovrano dietro le loro catene di pedoni, con rotture preparate lentamente.",
+      "why": "È un'Inglese posizionale: il Bianco gioca sull'ala di donna con b4 e Tb1, il Nero sull'ala di re con ...f5 o ...b5.",
+      "features": "I pedoni bianchi in c4/d3/e4; ...d6/...e5 neri. La configurazione ...Cge7/...Ae6 e ...Dd7 è tipica.",
+      "match": [
+        "inglese chiusa",
+        "chiusa inglese"
+      ]
+    },
+    "english-anglo-dutch": {
+      "term": "Anglo-olandese",
+      "what": "Il Nero risponde a 1 c4 con 1...f5, raggiungendo una Difesa olandese in cui il Bianco non si è impegnato in d4.",
+      "why": "È un'Olandese flessibile: il Nero ottiene il solito gioco sull'ala di re, ma il Bianco può scegliere d4, e4 o b4 per combatterlo.",
+      "features": "...f5 e ...Cf6 neri; c4 e d4/e4 bianchi. La configurazione ...e6/...Ae7 e ...O-O è tipica.",
+      "match": [
+        "anglo-olandese",
+        "anglo olandese"
+      ]
+    },
+    "english-anglo-indian": {
+      "term": "Anglo-indiana",
+      "what": "Il Nero risponde a 1 c4 con 1...Cf6, mantenendo l'opzione di ...e6/...d5 o ...g6/...Ag7.",
+      "why": "È un'Indiana flessibile: il Nero aspetta di vedere la configurazione bianca, ma deve evitare di trasporre in una cattiva Indiana di donna.",
+      "features": "I piani neri ...e6/...d5 e ...g6/...Ag7; Cc3 ed e4 bianchi. Attenzione alle idee ...Ab4 e ...c5.",
+      "match": [
+        "anglo-indiana",
+        "anglo indiana"
+      ]
+    },
+    "english-anti-benoni": {
+      "term": "Anti-Benoni",
+      "what": "Il Bianco evita il Benoni principale con 3 Cf3, mantenendo l'opzione di d5 o Cc3 e aspettando che il Nero si impegni.",
+      "why": "È un ordine di mosse flessibile: il Bianco può trasporre in un Benoni, in un'Inglese simmetrica o in un'Indiana di donna, quindi il Nero deve scegliere un piano.",
+      "features": "I pedoni bianchi in c4 e d4; ...cxd4 e ...e6 neri. I piani d5 e Cc3 sono tipici.",
+      "match": [
+        "anti-benoni",
+        "anti benoni"
+      ]
+    },
+    "english-queens-gambit": {
+      "term": "Gambetto di donna inglese",
+      "what": "Il Bianco gioca c4, Cc3 e d4, trasponendo in un Gambetto di donna mantenendo opzioni extra.",
+      "why": "È uno strumento di ordine di mosse: il Bianco può indirizzare la partita verso linee favorevoli del Gambetto di donna rifiutato o mantenere l'ordine di mosse dell'Inglese.",
+      "features": "I pedoni bianchi in c4 e d4; ...d5 e ...e6 neri. Le configurazioni Cc3/Ag5 ed e3 sono tipiche.",
+      "match": [
+        "gambetto di donna inglese",
+        "trasposizione gambetto di donna inglese"
+      ]
+    },
+    "reti-opening": {
+      "term": "Apertura Réti",
+      "what": "Il Bianco inizia con 1 Cf3 e prosegue con c4, fianchettando e pressando d5 dal lato.",
+      "why": "È un'apertura ipermoderna flessibile: il Bianco attacca il centro dalle ali, ma deve evitare di vagare senza un piano.",
+      "features": "L'alfiere bianco in g2 e il pedone c4; ...d5 e ...e6 neri. La disposizione b3/A b2 e O-O è tipica.",
+      "match": [
+        "apertura réti",
+        "réti",
+        "apertura reti",
+        "reti"
+      ]
+    },
+    "reti-main": {
+      "term": "Réti, linea principale",
+      "what": "Il Nero gioca ...e6 e ...Cf6; il Bianco fianchetta e costruisce una disposizione sull'ala di re prima di colpire al centro.",
+      "why": "È il Réti strategico: il Bianco ha un vantaggio di spazio a lungo termine, quindi il Nero deve liberare la posizione con ...c5 o ...e5.",
+      "features": "L'alfiere bianco in g2 e i pedoni c4/e3; le rotture nere ...c5 e ...e5. Il piano b3/A b2 è tipico.",
+      "match": [
+        "linea principale réti",
+        "réti linea principale"
+      ]
+    },
+    "reti-accepted": {
+      "term": "Réti accettata",
+      "what": "Il Nero cattura in c4, guadagnando un pedone ma dando al Bianco la grande diagonale e la pressione centrale.",
+      "why": "È un Réti tagliente: il Bianco ottiene facile sviluppo e un centro forte, quindi il Nero deve difendere con cura il pedone in più.",
+      "features": "L'alfiere bianco in g2 e le idee Da4+; ...b5 e ...Ab7 neri difendono c4. La disposizione ...a6/...Cc6 è tipica.",
+      "match": [
+        "réti accettata",
+        "réti accettato"
+      ]
+    },
+    "kings-indian-attack": {
+      "term": "Attacco indiano di re",
+      "what": "Il Bianco costruisce un'Indiana di re invertita con Cf3, g3, Ag2, O-O e d3, poi gioca e4.",
+      "why": "È un sistema universale: il Bianco ottiene un re sicuro e un chiaro piano e4, ma deve evitare un gioco passivo se il Nero guadagna spazio.",
+      "features": "I pedoni bianchi in d3/e4 e l'alfiere in g2; ...c5 e ...b6 neri. I piani Cbd2/Tf1 e e5 sono tipici.",
+      "match": [
+        "attacco indiano di re",
+        "attacco indiano del re",
+        "kia"
+      ]
+    },
+    "nimzo-larsen-attack": {
+      "term": "Attacco Nimzo-Larsen",
+      "what": "Il Bianco apre con 1 b3 e fianchetta l'alfiere in b2, controllando il centro dal lato.",
+      "why": "È un sistema flessibile: il Bianco evita la teoria principale e gioca sulla grande diagonale, ma deve evitare una donna passiva.",
+      "features": "L'alfiere bianco in b2 e i pedoni b3/e3; ...e5 e ...d5 neri. La disposizione Cf3/Ae2/O-O è tipica.",
+      "match": [
+        "nimzo-larsen",
+        "attacco nimzo-larsen",
+        "attacco nimzo larsen"
+      ]
+    },
+    "larsen-opening": {
+      "term": "Apertura Larsen",
+      "what": "Il Bianco gioca 1 b3 e 2 Ab2, spesso seguito da e3, Cf3 e Ae2 contro un fianchetto sull'ala di re.",
+      "why": "È un'arma a sorpresa: l'alfiere in b2 colpisce g7 e la grande diagonale, ma il pedone b3 può diventare un bersaglio.",
+      "features": "L'alfiere bianco in b2 e la disposizione e3/Cf3/Ae2; ...e5 e ...d5 neri. I piani ...Cc6/...d6 e ...Ae7 sono tipici.",
+      "match": [
+        "apertura larsen",
+        "attacco larsen"
+      ]
+    },
+    "bird-opening": {
+      "term": "Apertura Bird",
+      "what": "Il Bianco apre con 1 f4, guadagnando spazio sull'ala di re e preparando Cf3, e3 e b3.",
+      "why": "È un'Olandese invertita: il Bianco ottiene un vantaggio di spazio sull'ala di re, ma il pedone f4 può diventare un bersaglio dopo ...e5 o ...d5.",
+      "features": "Il pedone bianco in f4 e l'alfiere in b2; ...d5 e ...e5 neri. La disposizione Cf3/e3/Ae2 è tipica.",
+      "match": [
+        "apertura bird",
+        "bird"
+      ]
+    },
+    "froms-gambit": {
+      "term": "Gambetto From",
+      "what": "Il Nero risponde a 1 f4 con 1...e5, offrendo un pedone per aprire le linee e svilupparsi rapidamente.",
+      "why": "È una trappola tagliente: se il Bianco cattura, il Nero ottiene ...d6 e ...Axd6 con una forte iniziativa; il Bianco deve restituire il pedone con cura.",
+      "features": "L'alfiere nero in d6 e ...Cf6; il pedone e5 in più bianco. I piani ...O-O/...Ag4 e ...Cc6 sono tipici.",
+      "match": [
+        "gambetto from",
+        "gambetto di from"
+      ]
+    },
+    "polish-opening": {
+      "term": "Apertura Polacca",
+      "what": "Il Bianco apre con 1 b4, guadagnando spazio sull'ala di donna e preparando Bb2 e b5.",
+      "why": "È una rara conquista di spazio: il pedone b4 può essere una forza o un bersaglio, quindi il Bianco deve svilupparsi rapidamente ed evitare l'eccessiva estensione.",
+      "features": "L'alfiere bianco in b2 e il pedone in b4; ...e5 e ...d5 del Nero. La disposizione b5 ed e3/Nf3 è tipica.",
+      "match": [
+        "apertura polacca",
+        "polacca"
+      ]
+    },
+    "sokolsky-attack": {
+      "term": "Attacco Sokolsky",
+      "what": "Il Bianco fa seguire 1 b4 con 2 Bb2 e 3 b5, colpendo il cavallo e guadagnando spazio sull'ala di donna.",
+      "why": "È la linea polacca più tagliente: il Bianco ottiene una morsa, ma il pedone b5 può essere minato da ...a6 e ...c6.",
+      "features": "Il pedone bianco in b5 e l'alfiere in b2; ...a6 e ...c6 del Nero lo colpiscono. I piani e3/Nf3 e Be2 sono tipici.",
+      "match": [
+        "sokolsky",
+        "apertura sokolsky",
+        "attacco sokolsky"
+      ]
+    },
+    "grob-attack": {
+      "term": "Attacco Grob",
+      "what": "Il Bianco apre con 1 g4, guadagnando spazio sull'ala di re e preparando Bg2 e h3.",
+      "why": "È un gambetto provocatorio: il Bianco ottiene la grande diagonale, ma il pedone g4 indebolisce il re e può essere attaccato subito.",
+      "features": "L'alfiere bianco in g2 e il pedone in g4; ...d5 e ...Bxg4 del Nero. I piani h3/Bg2 e d4 sono tipici.",
+      "match": [
+        "grob",
+        "attacco grob",
+        "apertura grob"
+      ]
+    },
+    "dunst-opening": {
+      "term": "Apertura Dunst",
+      "what": "Il Bianco apre con 1 Nc3, sviluppando un cavallo e mantenendo disponibili tutte le mosse centrali dei pedoni.",
+      "why": "È un'apertura flessibile e con poca teoria: il Bianco può trasporre in molti sistemi, ma il cavallo in c3 può diventare un bersaglio.",
+      "features": "Il cavallo bianco in c3 e pedoni flessibili; ...d5 e ...e5 del Nero. I piani e4/d4 e Bf4 sono tipici.",
+      "match": [
+        "dunst",
+        "apertura dunst"
+      ]
+    },
+    "hippopotamus-defence": {
+      "term": "Difesa Ippopotamo",
+      "what": "Il Nero costruisce una disposizione profonda e compatta con ...g6, ...Bg7, ...b6, ...Bb7, ...d6 e ...e6, poi aspetta.",
+      "why": "È un sistema provocatorio: il Nero concede tutto il centro ma lo rende difficile da attaccare; il Bianco deve evitare l'eccessiva estensione.",
+      "features": "I pedoni neri in b6, d6, e6 e g6; il grande centro bianco. Le rotture ...Ne7/...O-O e ...c5/...e5 sono tipiche.",
+      "match": [
+        "ippopotamo",
+        "difesa ippopotamo"
+      ]
+    },
+    "hedgehog-setup": {
+      "term": "Disposizione Riccio",
+      "what": "Il Nero colloca i pedoni in a6, b6, d6 ed e6 e i pezzi in b7, e7 e d7, poi contrattacca.",
+      "why": "È una struttura di contrattacco universale: il Nero non ha debolezze ma poco spazio, quindi il tempismo della rottura ...b5 o ...d5 è tutto.",
+      "features": "I pedoni neri in a6, b6, d6 ed e6; lo spazio bianco. La disposizione ...Bb7/...Be7/...O-O e le rotture ...b5/...d5 sono tipiche.",
+      "match": [
+        "riccio",
+        "disposizione riccio",
+        "struttura riccio"
+      ]
+    },
+    "modern-defence-d4": {
+      "term": "Difesa Moderna contro 1 d4",
+      "what": "Il Nero gioca ...g6 e ...Bg7 contro 1 d4, ritardando ...Nf6 e mantenendo il centro flessibile.",
+      "why": "È una difesa ipermoderna flessibile: il Nero invita il Bianco a estendersi troppo, poi colpisce il centro con ...c5 o ...e5.",
+      "features": "L'alfiere nero in g7 e pedoni in d6/e6; il centro bianco. I piani ...Nd7/...e5 e ...c5 sono tipici.",
+      "match": [
+        "difesa moderna d4",
+        "difesa moderna contro d4",
+        "moderna d4"
+      ]
+    }
+  }
+}

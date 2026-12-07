@@ -1,0 +1,1149 @@
+{
+  "glossary": {
+    "qga": {
+      "term": "Gambit Dame accepté",
+      "what": "Les Noirs répondent à 1 d4 d5 2 c4 en prenant le pion c4, concédant le centre pour se développer rapidement.",
+      "why": "Si vous prenez, rendez le pion au bon moment ou gardez-le avec ...b5 — le défendre éternellement fait perdre du temps.",
+      "features": "Les Noirs obtiennent ...e6 et ...c5 contre le centre blanc ; les Blancs obtiennent un avantage de développement et la percée e4. Surveillez ...b5 et la pression ...Nc6 sur d4.",
+      "match": [
+        "gambit dame accepté"
+      ]
+    },
+    "qga-classical": {
+      "term": "Gambit Dame accepté classique",
+      "what": "Les Blancs se développent avec Nf3, e3 et Bxc4, puis roquent ; les Noirs construisent ...c5 et ...a6.",
+      "why": "C'est la voie principale : les Blancs obtiennent un centre solide et visent e4, donc les Noirs doivent d'abord frapper d4 avec ...c5.",
+      "features": "Le fou blanc en c4 vise f7 ; ...a6 empêche Nb5 et prépare ...b5. La percée typique est ...c5xd4 suivie de ...b5 et ...Bb7.",
+      "match": [
+        "gambit dame accepté classique"
+      ]
+    },
+    "qga-central": {
+      "term": "Variante centrale",
+      "what": "Les Blancs répondent à ...dxc4 par 3 e4, prenant tout le centre d'un coup.",
+      "why": "Cela gagne de l'espace mais laisse d4 faible et le pion c4 non repris ; les Noirs peuvent riposter par ...e5 ou ...Nc6.",
+      "features": "Les Blancs ont des pions en d4 et e4 ; le pion c4 noir supplémentaire est une cible et ...e5 est le coup libérateur. Surveillez les tactiques sur d4 et le coup ...Qxd4.",
+      "match": [
+        "variante centrale"
+      ]
+    },
+    "qgd": {
+      "term": "Gambit Dame refusé",
+      "what": "Les Noirs conservent d5 en répondant à 2 c4 par 2...e6, construisant un mur solide au centre.",
+      "why": "C'est la réponse la plus fiable au Gambit Dame : les Noirs acceptent un fou enfermé pour un centre inébranlable.",
+      "features": "Le fou clair noir est enfermé par ...e6, donc le plan est ...c5 ou ...b6/...Bb7 ; les Blancs attaquent avec cxd5 et l'attaque minoritaire à l'aile dame.",
+      "match": [
+        "gambit dame refusé"
+      ]
+    },
+    "qgd-orthodox": {
+      "term": "Défense orthodoxe",
+      "what": "Le GDR classique : ...Nf6, ...Be7, ...O-O et ...Nbd7 avec un pion en e6.",
+      "why": "C'est la configuration solide de manuel ; la connaître vous apprend à libérer le jeu par ...c5 ou ...e5.",
+      "features": "Les Blancs s'accumulent sur d5 avec Bg5 et Rc1 ; les Noirs doivent choisir le moment de ...c5 ou ...Ne4. Le plan ...Nbd7/...Re8 soutient la percée libératrice.",
+      "match": [
+        "défense orthodoxe",
+        "GDR orthodoxe"
+      ]
+    },
+    "qgd-tartakower": {
+      "term": "Variante Tartakower",
+      "what": "Les Noirs jouent ...h6 et ...b6 dans l'orthodoxe, plaçant le fou en b7 et gardant le centre flexible.",
+      "why": "Cela évite le passif ...Nbd7 et donne aux Noirs un jeu de pièces actif ; mais les coups ...h6/...b6 peuvent laisser des trous.",
+      "features": "Le fou va en b7 pour presser e4/d5 ; les Blancs jouent souvent Bxf6 et e4. Surveillez le g6 affaibli et le timing de ...c5.",
+      "match": [
+        "variante Tartakower",
+        "défense Tartakower"
+      ]
+    },
+    "qgd-lasker": {
+      "term": "Défense Lasker",
+      "what": "Les Noirs répondent à la configuration orthodoxe par ...Ne4, échangeant les cavaliers et soulageant l'étouffement.",
+      "why": "C'est une méthode pratique d'égalisation : le cavalier en e4 défie le Bg5 blanc et prépare ...f5.",
+      "features": "Le cavalier noir en e4 est fort mais peut être chassé par f3 ; les Noirs visent ...f5 et ...Bf6. Les Blancs peuvent jouer Bxe7 et f3.",
+      "match": [
+        "défense Lasker",
+        "GDR Lasker"
+      ]
+    },
+    "qgd-exchange": {
+      "term": "Variante d'échange",
+      "what": "Les Blancs prennent en d5 et les Noirs reprennent par ...exd5, fixant la structure de pions tôt.",
+      "why": "Cela tue l'étouffement noir et donne aux Blancs un plan clair d'attaque minoritaire ; les Noirs obtiennent des pièces actives et la configuration ...c6/...Bf5.",
+      "features": "Les Blancs ont des pions a2, b2, c4, d4 contre a7, b7, c6, d5 ; les Blancs jouent Rb1 et b4-b5, les Noirs placent un cavalier en f5 et attaquent e4.",
+      "match": [
+        "variante d'échange du GDR",
+        "GDR échange",
+        "variante d'échange du gambit dame"
+      ]
+    },
+    "qgd-ragozin": {
+      "term": "Défense Ragozin",
+      "what": "Les Noirs développent le fou en b4 et suivent avec ...dxc4, en pressant c3 et e4.",
+      "why": "C'est un QGD actif : le clouage sur c3 fait vaciller le centre blanc, mais les Noirs doivent être prêts à donner le fou pour le cavalier.",
+      "features": "Le Fb4 noir cloue Cc3 ; ...dxc4 et ...b5 gagnent de l'espace à l'aile dame. Les Blancs jouent souvent Fg5 et e3, visant la paire de fous.",
+      "match": [
+        "défense ragozin",
+        "ragozin défense",
+        "variante ragozin"
+      ]
+    },
+    "qgd-vienna": {
+      "term": "Variante de Vienne",
+      "what": "Les Noirs prennent en c4 et répondent à e4 par ...Fb4, frappant le centre et clouant le cavalier.",
+      "why": "Cela transforme le QGD en un combat tranchant : les Noirs obtiennent des pièces actives, mais le clouage ...Fb4 peut être une cible après a3.",
+      "features": "Les pions blancs en d4 et e4 sont forts ; le fou noir en b4 et ...b5 les attaquent. Surveillez les tactiques sur c3 et les idées ...Da5+.",
+      "match": [
+        "variante de vienne qgd",
+        "qgd vienne",
+        "variante vienne du gambit dame"
+      ]
+    },
+    "qgd-semi-tarrasch": {
+      "term": "Défense Semi-Tarrasch",
+      "what": "Les Noirs jouent ...c5 après ...Cf6 et ...e6, frappant d4 avant d'achever leur développement.",
+      "why": "C'est un moyen solide d'éviter le QGD passif : les Noirs obtiennent un jeu libre, mais un pion d5 isolé peut apparaître.",
+      "features": "Après cxd5 Cxd5, les Noirs ont un cavalier en d5 et un pion en c5 ; les Blancs jouent e3 et Fd3. La structure ...Cxc3/bxc3 décide de la finale.",
+      "match": [
+        "semi-tarrasch",
+        "défense semi-tarrasch",
+        "semi tarrasch défense"
+      ]
+    },
+    "qgd-tarrasch": {
+      "term": "Défense Tarrasch",
+      "what": "Les Noirs répondent à 3 Cc3 par ...c5 immédiatement, acceptant un pion isolé pour un jeu libre.",
+      "why": "C'est le QGD de combat : les Noirs obtiennent des tours et fous actifs, mais doivent savoir gérer le pion d5 isolé.",
+      "features": "Les Noirs finissent souvent avec des pions en c5 et d5 (ou un pion isolé après cxd5) ; la configuration ...Fb4/...Ff5 et la pression ...Tc8 sont typiques. Les Blancs bloquent d5.",
+      "match": [
+        "défense tarrasch",
+        "tarrasch défense",
+        "variante tarrasch"
+      ]
+    },
+    "qgd-cambridge-springs": {
+      "term": "Défense de Cambridge Springs",
+      "what": "Les Noirs jouent ...c6 et ...Da5, frappant le Fg5 et le cavalier c3 par une sortie rapide de la dame.",
+      "why": "C'est un égalisateur riche en pièges : les Blancs doivent surveiller les astuces ...Ce4 et ...Fxc3, tandis que les Noirs obtiennent un jeu facile contre le centre.",
+      "features": "La dame noire en a5 vise c3 et e5 ; ...Ce4 et ...Fb4 sont l'idée. Les Blancs devraient répondre par cxd5 et Dd2 ou Fxf6.",
+      "match": [
+        "cambridge springs",
+        "défense cambridge springs",
+        "cambridge springs défense"
+      ]
+    },
+    "qgd-carlsbad": {
+      "term": "Structure de Carlsbad",
+      "what": "Le squelette de pions du QGD échangé : Blancs c4/d4 contre Noirs c6/d5.",
+      "why": "Il donne aux deux camps un plan clair — attaque minoritaire blanche à l'aile dame, jeu noir à l'aile roi et percées ...e5/...c5.",
+      "features": "Les Blancs poussent b4-b5 pour créer une faiblesse en c6 ; les Noirs répondent par ...Ce4, ...f5 ou ...e5. Le pion c6 est la cible habituelle.",
+      "match": [
+        "structure de carlsbad",
+        "structure de pions de carlsbad"
+      ]
+    },
+    "slav-main-line": {
+      "term": "Ligne principale slave",
+      "what": "Les Noirs soutiennent d5 par ...c6 et développent le fou clair en f5 avant de prendre en c4.",
+      "why": "C'est le slave le plus sain : le fou sort, mais les Blancs gagnent de l'espace avec a4 et e3.",
+      "features": "Le Ff5 noir est hors de la chaîne de pions ; les Blancs jouent a4, e3 et Fxc4. Surveillez ...Cbd7 et les percées ...e5 ou ...b5.",
+      "match": [
+        "ligne principale slave",
+        "slave ligne principale"
+      ]
+    },
+    "slav-exchange": {
+      "term": "Slave échangé",
+      "what": "Les Blancs prennent en d5 et les Noirs reprennent par ...cxd5, laissant une structure de pions symétrique.",
+      "why": "C'est une ligne sûre et nulle pour les Blancs, mais les Noirs obtiennent un développement facile et un plan de majorité à l'aile dame.",
+      "features": "Les pions sont symétriques sur les colonnes c et d ; les Blancs jouent Cc3, Ff4 et e3, les Noirs développent ...Cc6, ...Ff5 et ...e6. Les plans ...Tc8 et ...Db6 comptent.",
+      "match": [
+        "variante slave échangée"
+      ]
+    },
+    "slav-semi-slav": {
+      "term": "Défense Semi-Slave",
+      "what": "Les Noirs jouent à la fois ...c6 et ...e6, en conservant d5 et en préparant ...dxc4 ou ...e5.",
+      "why": "C'est la Slave la plus tranchante : le centre noir est solide mais le fou de cases claires est enfermé, donc la lutte consiste à le libérer.",
+      "features": "Pions noirs en c6, d5, e6 ; les Blancs jouent souvent e3 et Bd3. Les lignes Meran, Botvinnik et Moscou en découlent toutes.",
+      "match": [
+        "semi-slave",
+        "défense semi-slave",
+        "semi-slave défense"
+      ]
+    },
+    "slav-meran": {
+      "term": "Variante Meran",
+      "what": "Les Noirs prennent en c4 et poussent ...b5, gagnant de l'espace à l'aile dame avant de développer le fou.",
+      "why": "C'est la Semi-Slave principale : les Noirs obtiennent une grosse aile dame, mais le pion ...b5 peut devenir une cible après a4.",
+      "features": "Pions noirs en b5 et c4 ; les Blancs jouent Bd3, e4 et Bg5. La configuration ...a6/...Bb7 et la percée ...c5 sont typiques.",
+      "match": [
+        "variante meran",
+        "défense meran",
+        "meran défense"
+      ]
+    },
+    "slav-anti-meran": {
+      "term": "Variante Anti-Meran",
+      "what": "Les Blancs évitent la Meran par 6 Qc2, en gardant le fou en d3 et en préparant e4.",
+      "why": "C'est une tentative directe d'avantage : les Blancs jouent e4, mais la dame en c2 peut être attaquée par ...c5 et ...dxc4.",
+      "features": "La dame blanche en c2 soutient e4 ; les Noirs jouent ...c5 et ...dxc4. Attention aux tactiques ...Nb4 et ...Bxc3 contre le centre blanc.",
+      "match": [
+        "anti-meran",
+        "variante anti-meran"
+      ]
+    },
+    "slav-botvinnik": {
+      "term": "Système Botvinnik",
+      "what": "La Semi-Slave tranchante où les Noirs prennent en c4 et jouent ...b5, ...h6 et ...g5 pour piéger le fou.",
+      "why": "C'est l'une des ouvertures les plus double tranchant : les Noirs chassent le Bh4, mais les pions de l'aile roi peuvent exposer le roi.",
+      "features": "Les pions noirs en g5 et h6 attaquent le fou ; les Blancs jouent e5 et exf6. La configuration ...Nbd7/...Bb7 et ...Qb6 soutient l'attaque.",
+      "match": [
+        "système botvinnik",
+        "variante botvinnik",
+        "semi-slave botvinnik"
+      ]
+    },
+    "slav-moscow": {
+      "term": "Variante Moscou",
+      "what": "Les Noirs répondent à 5 Bg5 par ...h6 et ...dxc4, demandant au fou de se déclarer avant de prendre le pion.",
+      "why": "C'est une Semi-Slave solide : les Noirs obtiennent la paire de fous ou une bonne structure, mais doivent gérer le e4 blanc.",
+      "features": "Après Bh4 dxc4, les Noirs gardent le pion de plus ; les Blancs jouent e4 et Bxc4. Les plans ...b5 et ...Nbd7 sont typiques.",
+      "match": [
+        "variante moscou",
+        "défense moscou",
+        "moscou défense"
+      ]
+    },
+    "slav-anti-moscow": {
+      "term": "Variante Anti-Moscou",
+      "what": "Les Blancs prennent en f6 au lieu de reculer, donnant la paire de fous pour éviter la chasse ...h6/...g5.",
+      "why": "Cela mène à des manœuvres calmes : les Noirs ont la paire de fous, les Blancs un avantage d'espace et la percée e4.",
+      "features": "La dame noire en f6 et le plan ...e5 ; les Blancs jouent e4 et se développent. La configuration ...g6 et ...Bg7 est courante.",
+      "match": [
+        "anti-moscou",
+        "variante anti-moscou"
+      ]
+    },
+    "slav-chebanenko": {
+      "term": "Slave Chebanenko",
+      "what": "Les Noirs jouent ...a6 tôt, préparant ...b5 et ...dxc4 sans engager le fou.",
+      "why": "C'est une Slave flexible : le coup ...a6 empêche Nb5 et garde les options ...Bf5 et ...Bf4 ouvertes.",
+      "features": "Les coups noirs ...a6 et ...b5 attaquent le pion c4 ; les Blancs jouent e3 et Bd3. Attention aux pièges ...Ne4 et ...dxc4.",
+      "match": [
+        "slave chebanenko",
+        "variante chebanenko",
+        "chebanenko slave"
+      ]
+    },
+    "slav-marshall-gambit": {
+      "term": "Gambit Marshall",
+      "what": "Dans la Semi-Slave, les Noirs donnent le pion d4 pour un développement rapide avec ...Bb4+ et ...Qxd4.",
+      "why": "C'est un gambit dangereux : les Noirs obtiennent la paire de fous et un temps d'avance au développement, mais doivent prouver que le pion en vaut la peine.",
+      "features": "La dame noire en e4 après ...Qxe4+ ; les Blancs ont des pions de plus mais un roi exposé. Attention à ...Ba6 et ...O-O-O.",
+      "match": [
+        "gambit marshall",
+        "gambit marshall semi-slave"
+      ]
+    },
+    "slav-noteboom": {
+      "term": "Variante Noteboom",
+      "what": "Les Noirs prennent en c4 et fianchettent avec ...Fb7, conservant le pion supplémentaire et la grande diagonale.",
+      "why": "C'est une Slave tranchante : les Blancs obtiennent un grand centre, les Noirs deux fous et une pression sur c3.",
+      "features": "Le pion noir en c4 et le fou en b7 ; les Blancs jouent e4 et Fxc4. Le plan ...Cbd7/...Tc8 vise c3.",
+      "match": [
+        "variante noteboom",
+        "défense noteboom"
+      ]
+    },
+    "slav-geller": {
+      "term": "Variante Geller",
+      "what": "Les Noirs développent ...Ff5, ...e6 et ...Fb4, faisant pression sur le centre blanc avec les pièces.",
+      "why": "C'est une Slave animée : les Noirs évitent la configuration passive ...e6/...Fd6 et jouent contre e4.",
+      "features": "Le fou noir en b4 et le cavalier en bd7 ; les Blancs jouent O-O et Fxc4. Attention à ...Ce4 et ...Fxc3.",
+      "match": [
+        "variante geller",
+        "slave geller"
+      ]
+    },
+    "albin-countergambit": {
+      "term": "Contre-gambit Albin",
+      "what": "Après 1 d4 d5 2 c4, les Noirs jouent 2...e5, offrant un pion pour un grand centre et un jeu rapide.",
+      "why": "C'est une surprise tranchante : si les Blancs prennent en e5, le pion ...d4 et ...Fb4+ donnent aux Noirs de vilains tours ; connaissez les plans ...Cge7 et ...Fg4.",
+      "features": "Les Noirs obtiennent souvent un pion en d4 qui gêne les Blancs ; le clouage ...Fb4+ et la configuration ...Cge7/...Fg4 sont typiques. Les Blancs devraient rendre le pion avec Cf3 et e3.",
+      "match": [
+        "contre-gambit albin",
+        "contre gambit albin"
+      ]
+    },
+    "chigorin-defence": {
+      "term": "Défense Tchigorine",
+      "what": "Les Noirs répondent à 2 c4 par 2...Cc6, développant un cavalier et invitant les Blancs à occuper le centre.",
+      "why": "C'est une DDS active et non conventionnelle : le cavalier en c6 attaque d4 et soutient ...e5, mais il peut être chassé par d5.",
+      "features": "Les Noirs visent ...e5 et ...Fg4 ; les Blancs jouent souvent cxd5 et d5. Attention aux tactiques ...Cb4 et ...Cxd4.",
+      "match": [
+        "défense tchigorine",
+        "défense chigorin",
+        "variante tchigorine"
+      ]
+    },
+    "baltic-defence": {
+      "term": "Défense Baltique",
+      "what": "Les Noirs développent immédiatement le fou clair en f5, avant ...e6, pour résoudre le problème du fou de la DDS.",
+      "why": "C'est une DDS pratique : le fou est actif, mais ...Ff5 peut être attaqué par cxd5 et Db3, et d5 peut devenir faible.",
+      "features": "Le fou noir en f5 vise c2 ; les Blancs jouent cxd5, Db3 et Cc3. Attention à ...e6 et ...Cf6 transposant dans une Slave.",
+      "match": [
+        "défense baltique",
+        "défense balte",
+        "variante baltique"
+      ]
+    },
+    "marshall-defence": {
+      "term": "Défense Marshall",
+      "what": "Les Noirs répondent à 2 c4 par 2...Cf6, offrant le pion c4 et visant un développement rapide.",
+      "why": "C'est une ligne secondaire : si les Blancs conservent le pion avec e4, les Noirs obtiennent une pression ...Fg4 et ...e6 ; sinon, cela transpose dans une DDS.",
+      "features": "Les Noirs peuvent jouer ...Fg4 et ...e6, attaquant d4 et c4 ; les Blancs peuvent rendre le pion pour un avantage sûr. Attention aux plans ...Cbd7 et ...c5.",
+      "match": [
+        "défense marshall"
+      ]
+    },
+    "grunfeld-defence": {
+      "term": "Défense Grünfeld",
+      "what": "Les Noirs laissent les Blancs construire un grand centre avec 1 d4 Cf6 2 c4 g6 3 Cc3 d5, puis l'attaquent avec les pièces et ...c5.",
+      "why": "C'est une ligne principale hypermoderne : les Noirs cèdent de l'espace mais obtiennent la paire de fous et un rouleau de pions ; les Blancs doivent utiliser le centre avant qu'il ne soit sapé.",
+      "features": "Les ...Fg7 et ...c5 noirs attaquent d4 ; les pions blancs en c4, d4 et e4 sont forts mais peuvent devenir des cibles. Attention à ...Cxc3 et ...Da5+.",
+      "match": [
+        "défense grünfeld",
+        "défense grunfeld"
+      ]
+    },
+    "grunfeld-exchange": {
+      "term": "Variante d'échange de la Grünfeld",
+      "what": "Les Blancs prennent en d5 et les Noirs reprennent du cavalier, puis les Blancs jouent e4 et construisent un large centre.",
+      "why": "C'est l'essai principal des Blancs : le grand centre de pions est fort, mais les Noirs obtiennent la paire de fous et le ciblent avec ...c5 et ...Fg7.",
+      "features": "Les Blancs ont des pions en c3, d4 et e4 ; les Noirs ont ...c5 et ...Fg7 pointés sur d4. Les échanges ...Da5+ et ...Cxc3 sont typiques.",
+      "match": [
+        "grünfeld échange",
+        "échange grünfeld",
+        "variante d'échange grünfeld"
+      ]
+    },
+    "grunfeld-russian": {
+      "term": "Système russe",
+      "what": "Les Blancs développent avec Nf3 et Qb3, en pressant d5 et l'aile dame avant de s'engager au centre.",
+      "why": "C'est un Grünfeld positionnel : les Blancs évitent un énorme centre de pions et jouent contre d5, donc les Noirs doivent trouver un jeu actif de pièces.",
+      "features": "La dame blanche en b3 attaque d5 et b7 ; les Noirs répondent par ...dxc4, ...Bg7 et ...Nc6. Les plans ...Qb6 et ...Na5 sont typiques.",
+      "match": [
+        "système russe grünfeld",
+        "grünfeld système russe",
+        "grünfeld russe"
+      ]
+    },
+    "grunfeld-samisch": {
+      "term": "Variante Sämisch du Grünfeld",
+      "what": "Les Blancs jouent 4 f3, soutenant e4 et préparant un énorme centre de pions.",
+      "why": "C'est une prise d'espace directe : les Noirs doivent frapper le centre immédiatement par ...c5 ou ...dxc4, sinon les Blancs déferleront sur l'échiquier.",
+      "features": "Pions blancs en c4, d4, e4 et f3 ; ...c5 et ...Bg7 noirs attaquent d4. Surveillez ...dxc4 et ...Qa5+.",
+      "match": [
+        "grünfeld sämisch",
+        "sämisch grünfeld",
+        "grunfeld samisch"
+      ]
+    },
+    "anti-grunfeld": {
+      "term": "Anti-Grünfeld",
+      "what": "Les Blancs évitent le Grünfeld principal par 3 f3, visant un centre de style Sämisch sans permettre le jeu de pièces habituel.",
+      "why": "C'est une surprise pratique : les Noirs doivent changer de plan, et le f3 précoce peut être à la fois un soutien et une cible.",
+      "features": "Pions blancs en c4, d4, e4 et f3 ; ...c5 et ...Bg7 noirs frappent toujours d4. Surveillez ...dxc4 et ...Qa5+.",
+      "match": [
+        "anti-grünfeld",
+        "anti grunfeld",
+        "anti-grunfeld"
+      ]
+    },
+    "ki-classical": {
+      "term": "Est-indienne classique",
+      "what": "Les Blancs construisent un large centre avec e4 et d5 tandis que les Noirs fianchettent et préparent ...e5 ou ...c5.",
+      "why": "C'est l'Est-indienne principale : les Noirs cèdent l'espace, puis frappent le centre ; les Blancs doivent décider s'ils le ferment par d5 ou le gardent fluide.",
+      "features": "Pions blancs en c4, d4 et e4 ; ...e5 et ...c5 noirs les attaquent. Le dispositif ...Nc6/...Ne7 et la poussée ...f5 sont typiques.",
+      "match": [
+        "est-indienne classique",
+        "classique est-indienne",
+        "kid classique"
+      ]
+    },
+    "ki-mar-del-plata": {
+      "term": "Variante Mar del Plata",
+      "what": "L'Est-indienne la plus tranchante : les Noirs jouent ...Nc6 et ...Ne7, puis envahissent l'aile roi par ...f5 et ...g5.",
+      "why": "C'est une course : les Noirs attaquent le roi, les Blancs attaquent l'aile dame par c5 et b4. Le plus rapide gagne.",
+      "features": "Les pions noirs avancent par ...f5 et ...g5 ; les Blancs jouent c5 et b4. Surveillez les poussées ...f4 et ...g4 et le contre-jeu blanc ...dxc5.",
+      "match": [
+        "variante mar del plata",
+        "mar del plata"
+      ]
+    },
+    "ki-samisch": {
+      "term": "Est-indienne Sämisch",
+      "what": "Les Blancs jouent f3 et Be3, bâtissant un centre solide et préparant un assaut de pions sur l'aile roi.",
+      "why": "C'est l'Est-indienne combative : les Blancs gardent le centre flexible et attaquent, tandis que les Noirs doivent riposter par ...c5 et ...e5.",
+      "features": "Pions blancs en c4, d4, e4 et f3 ; ...c5 et ...e5 noirs ciblent d4. Le dispositif ...Nc6/...a6 et le plan ...b5 sont typiques.",
+      "match": [
+        "est-indienne sämisch",
+        "sämisch est-indienne",
+        "kid samisch",
+        "samisch est-indienne"
+      ]
+    },
+    "ki-four-pawns": {
+      "term": "Attaque des quatre pions",
+      "what": "Les Blancs poussent aussi f4, alignant quatre pions au centre et visant un écrasement rapide.",
+      "why": "C'est la ligne Est-indienne la plus ambitieuse : les Blancs prennent de l'espace, mais les pions peuvent devenir des cibles si les Noirs frappent par ...c5 et ...e5.",
+      "features": "Pions blancs en c4, d4, e4 et f4 ; ...c5 et ...e5 noirs attaquent la chaîne. Surveillez ...Nbd7 et ...Qa5+.",
+      "match": [
+        "attaque des quatre pions",
+        "quatre pions",
+        "attaque quatre pions"
+      ]
+    },
+    "ki-averbakh": {
+      "term": "Système Averbakh",
+      "what": "Les Blancs développent Be2 et Bg5, clouant le cavalier et préparant un plan à l'aile dame sans d5 précoce.",
+      "why": "C'est une Est-indienne flexible : les Blancs gardent leurs options, donc les Noirs doivent éviter un ...e5 passif et trouver ...c5 ou ...Nbd7.",
+      "features": "Le fou blanc en g5 cloue le cavalier f6 ; les Noirs jouent ...c5 et ...Nbd7. Surveillez les plans ...Qb6 et ...h6.",
+      "match": [
+        "système averbakh",
+        "variante averbakh"
+      ]
+    },
+    "ki-fianchetto": {
+      "term": "Fianchetto du Roi des Indes",
+      "what": "Les Blancs fianchettent avec g3 et Bg2, traitant le Roi des Indes comme un Benoni inversé.",
+      "why": "C'est une ligne lente et stratégique : les Blancs font pression sur d5 et la grande diagonale, donc les Noirs doivent créer du jeu avec ...e5 ou ...c5.",
+      "features": "Le fou blanc en g2 vise d5 et b7 ; ...e5 et ...c5 des Noirs frappent d4. Le dispositif ...Nbd7/...Re8 est typique.",
+      "match": [
+        "fianchetto du Roi des Indes",
+        "variante fianchetto du Roi des Indes",
+        "fianchetto est-indienne"
+      ]
+    },
+    "ki-petrosian": {
+      "term": "Système Petrossian",
+      "what": "Les Blancs ferment le centre tôt avec d5, puis s'étendent à l'aile dame avec c5 et b4.",
+      "why": "C'est un Roi des Indes positionnel : les Blancs ferment le centre et jouent à l'aile dame, donc les Noirs doivent attaquer le roi avec ...f5.",
+      "features": "Pions blancs en c4, d5 et e4 ; ...f5 et ...g5 des Noirs attaquent le roi. Surveillez les plans ...Nc6/...Ne7 et ...Bf6.",
+      "match": [
+        "Petrossian du Roi des Indes",
+        "système Petrossian est-indienne",
+        "Petrossian est-indienne"
+      ]
+    },
+    "ki-bayonet": {
+      "term": "Attaque Baïonnette",
+      "what": "Les Blancs jouent b4 dans le Roi des Indes classique, gagnant de l'espace à l'aile dame avant la tempête ...f5 des Noirs.",
+      "why": "C'est une course directe : les Blancs poussent b4-b5 et c5, les Noirs poussent ...f5 et ...g5. La précision compte plus que le matériel.",
+      "features": "Pions blancs en b4, c4, d5 et e4 ; ...f5 et ...g5 des Noirs attaquent le roi. Surveillez ...Nf6 et ...f4.",
+      "match": [
+        "attaque baïonnette",
+        "variante baïonnette"
+      ]
+    },
+    "ki-exchange": {
+      "term": "Roi des Indes, variante d'échange",
+      "what": "Les Blancs échangent les dames en d8 après ...exd5, se dirigeant vers une finale symétrique avec un petit avantage d'espace.",
+      "why": "C'est une manière sûre de jouer pour un petit avantage : les Noirs égalisent facilement, mais doivent éviter une finale passive.",
+      "features": "Les pions blancs en c4, d4 et e4 restent ; les Noirs ont ...c5 et ...Bg7. Le dispositif ...Nbd7/...Rfe8 est typique.",
+      "match": [
+        "Roi des Indes échange",
+        "variante d'échange du Roi des Indes",
+        "échange est-indienne"
+      ]
+    },
+    "nimzo-rubinstein": {
+      "term": "Système Rubinstein",
+      "what": "Les Blancs jouent e3 et Bd3, se développant solidement et se préparant à répondre à ...Bxc3 par bxc3.",
+      "why": "C'est le Nimzo-Indien principal : les Blancs acceptent des pions doublés pour la paire de fous et un centre fort, donc les Noirs doivent bloquer c4.",
+      "features": "Pions blancs en c3, c4, d4 et e3 ; ...Bxc3 et ...c5 des Noirs frappent le centre. Le dispositif ...d5/...Nc6 et le plan ...b6 sont typiques.",
+      "match": [
+        "système Rubinstein",
+        "variante Rubinstein",
+        "Nimzo Rubinstein"
+      ]
+    },
+    "nimzo-classical": {
+      "term": "Nimzo-Indien, variante classique",
+      "what": "Les Blancs jouent Qc2, évitant les pions doublés et préparant e4 avec la dame soutenant le centre.",
+      "why": "C'est la réponse classique : les Blancs gardent la paire de fous et visent e4, tandis que les Noirs doivent frapper d4 par ...c5 ou ...d5.",
+      "features": "La dame blanche en c2 soutient e4 ; les Noirs jouent ...c5, ...d5 ou ...O-O. Surveillez les plans ...Bxc3 et ...Nc6.",
+      "match": [
+        "Nimzo classique",
+        "Nimzo-Indien classique",
+        "variante Capablanca"
+      ]
+    },
+    "nimzo-samisch": {
+      "term": "Nimzo-Indien, variante Sämisch",
+      "what": "Les Blancs jouent a3 immédiatement, forçant le fou à décider avant que les Blancs ne construisent le centre.",
+      "why": "C'est une ligne qui prend de l'espace : les Blancs obtiennent la paire de fous ou un grand centre, mais le coup a3 coûte un temps et affaiblit b3.",
+      "features": "Après ...Bxc3+ bxc3, les Blancs ont des pions c doublés mais la paire de fous ; les Noirs frappent d4 par ...c5. Le plan ...b6/...Ba6 est typique.",
+      "match": [
+        "Nimzo Sämisch",
+        "Sämisch Nimzo",
+        "Nimzo Samisch"
+      ]
+    },
+    "nimzo-leningrad": {
+      "term": "Nimzo-Indien, variante de Léningrad",
+      "what": "Les Blancs développent Bg5, clouant le cavalier et préparant e3 et Bd3 avec un jeu de pièces actif.",
+      "why": "C'est un Nimzo-Indien tranchant : les Blancs gardent le fou hors de la chaîne de pions, mais les Noirs peuvent l'attaquer par ...h6 et ...Bxc3.",
+      "features": "Le fou blanc en g5 cloue le cavalier f6 ; les Noirs jouent ...h6 et ...Bxc3. Surveillez les plans ...Qa5 et ...Ne4.",
+      "match": [
+        "Nimzo Léningrad",
+        "variante de Léningrad du Nimzo"
+      ]
+    },
+    "nimzo-hubner": {
+      "term": "Variante Hübner",
+      "what": "Les Noirs jouent ...Fxc3 et ...d6, échangeant le fou contre une chaîne de pions extrêmement solide.",
+      "why": "C'est un choix stratégique : les Noirs acceptent une position étriquée mais inébranlable, si bien que les Blancs doivent trouver le moyen d'utiliser la paire de fous.",
+      "features": "Les pions noirs en c5, d6 et e6 ; les pions c doublés et la paire de fous blancs. Les percées ...e5 et ...f5 sont typiques.",
+      "match": [
+        "variante hübner",
+        "variante hubner",
+        "variante huebner"
+      ]
+    },
+    "nimzo-fianchetto": {
+      "term": "Variante du fianchetto du Nimzo-indien",
+      "what": "Les Blancs fianchettent avec g3 et Fg2, conservent la paire de fous et visent la grande diagonale.",
+      "why": "C'est un Nimzo-indien tranquille : les Blancs évitent les pions doublés et jouent la longue durée, si bien que les Noirs doivent créer de l'activité par ...c5 ou ...d5.",
+      "features": "Le fou blanc en g2 vise d5 et b7 ; ...c5 et ...d5 noirs frappent d4. Le dispositif ...Cc6/...Ce4 est typique.",
+      "match": [
+        "fianchetto nimzo-indien",
+        "variante fianchetto nimzo-indien"
+      ]
+    },
+    "nimzo-noa": {
+      "term": "Variante Noa",
+      "what": "Les Blancs jouent f3, soutiennent e4 et préparent un grand centre tout en gardant le fou souple.",
+      "why": "C'est une prise d'espace directe : les Noirs doivent frapper le centre par ...d5 ou ...c5 avant que les Blancs n'achèvent leur dispositif.",
+      "features": "Les pions blancs en c4, d4, e4 et f3 ; ...d5 et ...c5 noirs les attaquent. Attention à ...Fxc3 et ...Da5+.",
+      "match": [
+        "variante noa",
+        "défense noa"
+      ]
+    },
+    "queens-indian-defence": {
+      "term": "Défense Ouest-indienne",
+      "what": "Les Noirs jouent ...b6 et ...Fb7, contrôlant la grande diagonale et conservant un centre de pions souple.",
+      "why": "C'est une réponse solide à 1 d4 : les Noirs évitent le clouage du Nimzo-indien et luttent pour e4, mais doivent se préparer à une longue partie de manœuvre.",
+      "features": "Le fou noir en b7 vise e4 et g2 ; les Blancs jouent g3, Fg2 et O-O. Les plans ...Fa6 et ...c5 sont typiques.",
+      "match": [
+        "défense ouest-indienne",
+        "défense est-indienne"
+      ]
+    },
+    "queens-indian-classical": {
+      "term": "Ouest-indienne classique",
+      "what": "Les Blancs jouent g3 et Fg2, puis d5, gagnant de l'espace et fermant la grande diagonale.",
+      "why": "C'est la ligne principale de l'Ouest-indienne : les Blancs obtiennent un avantage d'espace, si bien que les Noirs doivent libérer la position par ...c5 ou ...e5.",
+      "features": "Les pions blancs en c4, d4 et d5 ; ...c5 et ...e5 noirs frappent la chaîne. Les plans ...Ca6/...Cc7 et ...b5 sont typiques.",
+      "match": [
+        "ouest-indienne classique",
+        "classique ouest-indienne"
+      ]
+    },
+    "queens-indian-petrosian": {
+      "term": "Ouest-indienne Petrossian",
+      "what": "Les Blancs jouent a3, empêchant ...Fb4 et préparant une expansion à l'aile dame par b4.",
+      "why": "C'est un système qui prend de l'espace : les Blancs parviennent à jouer b4, mais le coup a3 coûte un temps et les Noirs peuvent frapper le centre par ...c5.",
+      "features": "Les pions blancs en a3, b4 et c4 ; ...c5 et ...d5 noirs frappent d4. Les plans ...Fa6 et ...Cc6 sont typiques.",
+      "match": [
+        "système Petrossian ouest-indienne",
+        "ouest-indienne Petrossian"
+      ]
+    },
+    "queens-indian-kasparov": {
+      "term": "Variante Kasparov",
+      "what": "Les Noirs jouent ...Fa6, attaquant le pion c4 et provoquant une décision au centre.",
+      "why": "C'est une Ouest-indienne active : les Noirs font pression sur c4 et e2, mais le fou en a6 peut être coupé de l'aile roi.",
+      "features": "Le fou noir en a6 attaque c4 ; les Blancs jouent Dc2 ou Cbd2 et e4. Attention aux plans ...Fb7 et ...c5.",
+      "match": [
+        "variante kasparov",
+        "ouest-indienne kasparov"
+      ]
+    },
+    "bogo-indian": {
+      "term": "Défense Bogo-indienne",
+      "what": "Les Noirs répondent à 3 Cf3 par ...Fb4+, développant le fou et préparant ...d5 ou ...c5.",
+      "why": "C'est une réponse solide et peu théorique : les Noirs évitent les lignes principales de l'Ouest-indienne, mais doivent manier le fou en b4 avec prudence.",
+      "features": "Le fou noir en b4 cloue le cavalier ; les Blancs jouent Fd2 ou Cbd2. Les plans ...De7/...Fxd2+ et ...d5 sont typiques.",
+      "match": [
+        "bogo-indienne",
+        "défense bogo-indienne"
+      ]
+    },
+    "catalan-open": {
+      "term": "Catalan ouvert",
+      "what": "Les Blancs fianchettent avec g3 et Bg2 ; les Noirs prennent en c4 et les Blancs reprennent du fou.",
+      "why": "C'est le Catalan tranchant : les Blancs obtiennent la grande diagonale et un centre fort, mais les Noirs conservent le pion de plus et peuvent le garder avec ...b5.",
+      "features": "Le fou blanc en g2 balaie la grande diagonale ; ...b5 et ...Bb7 des Noirs défendent c4. Le dispositif ...a6/...Nc6 est typique.",
+      "match": [
+        "catalan ouvert",
+        "ouvert catalan"
+      ]
+    },
+    "catalan-closed": {
+      "term": "Catalan fermé",
+      "what": "Les Noirs conservent le pion d5 et construisent un mur solide ; les Blancs fianchettent et font pression sur le centre.",
+      "why": "C'est le Catalan stratégique : les Blancs ont un avantage d'espace durable, donc les Noirs doivent libérer la position avec ...e5 ou ...c5.",
+      "features": "Le fou blanc en g2 vise d5 ; le plan ...c6/...Nbd7 et ...e5 des Noirs est typique. Surveillez le dispositif ...b6/...Bb7.",
+      "match": [
+        "catalan fermé",
+        "fermé catalan"
+      ]
+    },
+    "benoni-modern": {
+      "term": "Benoni moderne",
+      "what": "Les Noirs répondent à 1 d4 Nf6 2 c4 c5 3 d5 e6, laissant aux Blancs un avantage d'espace pour attaquer avec ...b5 et la majorité à l'aile dame.",
+      "why": "C'est un combat asymétrique tranchant : les Blancs attaquent à l'aile roi, les Noirs à l'aile dame. Savoir quelle majorité de pions est la plus rapide décide la partie.",
+      "features": "...a6, ...b5 et ...Re8 des Noirs frappent à l'aile dame ; le plan e4, Bd3 et h3/g4 des Blancs attaque le roi. Surveillez le blocus ...Nbd7/...Ne5.",
+      "match": [
+        "benoni moderne",
+        "moderne benoni"
+      ]
+    },
+    "benoni-czech": {
+      "term": "Benoni tchèque",
+      "what": "Les Noirs jouent ...e5, bloquant le centre et construisant une chaîne de pions solide avec ...d6.",
+      "why": "C'est un Benoni fermé et stratégique : les Blancs ont plus d'espace, donc les Noirs doivent libérer le jeu avec ...f5 ou ...b5.",
+      "features": "Les pions noirs en c5, d6 et e5 ; le pion blanc d5 les étouffe. Le plan ...Be7/...O-O/...Ne8/...f5 est typique.",
+      "match": [
+        "benoni tchèque",
+        "tchèque benoni"
+      ]
+    },
+    "benoni-snake": {
+      "term": "Benoni Serpent",
+      "what": "Les Noirs développent le fou en d6 avant ...d6, le pointant vers la case h2 le long de la diagonale a7-g1.",
+      "why": "C'est un Benoni astucieux : le fou en d6 est actif mais exposé, donc les Noirs doivent être prêts à e4-e5 qui le frappe.",
+      "features": "Le fou noir en d6 vise h2 ; les Blancs jouent e4 et e5. Les plans ...b5 et ...Nbd7 sont typiques.",
+      "match": [
+        "benoni serpent",
+        "serpent benoni"
+      ]
+    },
+    "benoni-classical": {
+      "term": "Benoni classique",
+      "what": "Les deux camps se développent normalement : les Blancs avec e4, Be2 et O-O, les Noirs avec ...g6, ...Bg7 et ...Re8.",
+      "why": "C'est la structure principale du Benoni : les Blancs ont un avantage d'espace, les Noirs la paire de fous et la percée ...b5 ; la course est lancée.",
+      "features": "Les pions blancs en c4, d5 et e4 ; ...b5 et ...Re8 des Noirs frappent à l'aile dame. Les plans ...Na6/...Nc7 et ...a6 sont typiques.",
+      "match": [
+        "benoni classique",
+        "classique benoni"
+      ]
+    },
+    "benoni-four-pawns": {
+      "term": "Benoni attaque des quatre pions",
+      "what": "Les Blancs jouent aussi f4, construisant un énorme centre de pions et visant e5.",
+      "why": "C'est la ligne Benoni la plus agressive : les Blancs veulent écraser les Noirs avant que le contre-jeu ...b5 n'arrive.",
+      "features": "Les pions blancs en c4, d5, e4 et f4 ; ...b5 et ...Re8 des Noirs frappent à l'aile dame. Surveillez ...Nbd7 et ...a6.",
+      "match": [
+        "benoni quatre pions",
+        "quatre pions benoni"
+      ]
+    },
+    "benoni-fianchetto": {
+      "term": "Benoni fianchetto",
+      "what": "Les Blancs fianchettent avec g3 et Bg2, faisant pression sur d5 et la grande diagonale.",
+      "why": "C'est un Benoni positionnel : les Blancs évitent un e4 précoce et jouent sur les cases noires, donc les Noirs doivent trouver les percées ...b5 et ...e5.",
+      "features": "Le fou blanc en g2 vise d5 et b7 ; le plan ...a6/...b5 et ...Re8 des Noirs est typique. Surveillez le blocus ...Ne5.",
+      "match": [
+        "benoni fianchetto",
+        "fianchetto benoni"
+      ]
+    },
+    "benko-gambit": {
+      "term": "Gambit Benko",
+      "what": "Noir répond à 3 d5 par 3...b5, sacrifiant un pion pour ouvrir les colonnes de l'aile dame et maintenir une pression durable.",
+      "why": "C'est l'un des gambits les plus sains : Noir obtient ...bxc4, ...g6/...Bg7 et la pression ...Rb8, donc Blanc doit rendre le pion au bon moment.",
+      "features": "Les coups ...bxc4 et ...Rb8 de Noir frappent b2 ; Blanc joue b3 et Bxa6. Les plans ...Qa5 et ...Rfb8 sont typiques.",
+      "match": [
+        "gambit Benko",
+        "Benko"
+      ]
+    },
+    "benko-declined": {
+      "term": "Benko refusé",
+      "what": "Blanc refuse le pion b5 et joue b6, ce qui gêne Noir mais laisse le pion difficile à défendre.",
+      "why": "C'est une tentative tranchante pour un avantage : le pion b6 gêne Noir, mais Noir obtient ...Nbd7 et ...Qxb6 contre lui.",
+      "features": "Le pion blanc en b6 ; les coups ...Nbd7 et ...Qxb6 de Noir le ciblent. La mise en place ...g6/...Bg7 et ...Rb8 reste typique.",
+      "match": [
+        "Benko refusé",
+        "gambit Benko refusé"
+      ]
+    },
+    "budapest-gambit": {
+      "term": "Gambit de Budapest",
+      "what": "Noir répond à 2 c4 par 2...e5, offrant un pion pour se développer rapidement et attaquer le centre.",
+      "why": "C'est un gambit piégeux : si Blanc capture avec dxe5, Noir obtient ...Ng4 et ...Nxe5 avec des pièces actives ; Blanc doit rendre le pion pour un avantage sûr.",
+      "features": "Les coups ...Ng4 et ...Bc5 de Noir frappent d4 ; Blanc joue Nf3 et e3. La mise en place ...Nc6/...d6/...O-O est typique.",
+      "match": [
+        "gambit de Budapest",
+        "Budapest"
+      ]
+    },
+    "budapest-fajarowicz": {
+      "term": "Gambit Fajarowicz",
+      "what": "Au lieu de ...Ng4, Noir joue ...Bb4+ après 3 dxe5, se développant et frappant le centre.",
+      "why": "C'est un Budapest plus tranchant : le fou en b4 cloue et la mise en place ...Nc6/...d6/...Qe7 donne à Noir un jeu rapide, mais le pion est toujours perdu.",
+      "features": "Le fou noir en b4 et ...Nc6 frappent d4/e5 ; Blanc joue Bd2 et Nf3. Les plans ...Qe7/...O-O et ...Bf5 sont typiques.",
+      "match": [
+        "Fajarowicz",
+        "variante Fajarowicz"
+      ]
+    },
+    "old-indian": {
+      "term": "Défense Est-Indienne Ancienne",
+      "what": "Noir joue ...d6 et ...e5, construisant une structure Est-Indienne sans le fianchetto ...Bg7.",
+      "why": "C'est une indienne solide et moins théorique : Noir développe le fou en e7 et frappe le centre avec ...e5, mais a moins de plans actifs.",
+      "features": "Les pions noirs en d6 et e5 ; le centre blanc en c4/d4/e4. Les plans ...Be7/...O-O/...Nbd7 et ...c6 sont typiques.",
+      "match": [
+        "Est-Indienne Ancienne",
+        "défense Est-Indienne Ancienne"
+      ]
+    },
+    "dutch-leningrad": {
+      "term": "Néerlandaise de Leningrad",
+      "what": "Noir joue ...f5, ...g6, ...Bg7 et ...O-O, puis frappe avec ...e5 ou ...c5.",
+      "why": "C'est la Néerlandaise la plus tranchante : Noir obtient la grande diagonale et une attaque sur l'aile roi, mais la case e6 peut être faible.",
+      "features": "Les coups ...e5 ou ...c5 de Noir frappent le centre ; Blanc joue d5 et e4. Les plans ...Nc6/...a6 et ...Rb8 sont typiques.",
+      "match": [
+        "Néerlandaise de Leningrad",
+        "Néerlandaise Leningrad",
+        "système Leningrad"
+      ]
+    },
+    "dutch-classical": {
+      "term": "Néerlandaise classique",
+      "what": "Noir joue ...e6, ...Be7 et ...O-O, gardant le centre flexible et préparant ...e5.",
+      "why": "C'est la Néerlandaise solide : Noir évite la tranchante Leningrad et joue une partie de type Stonewall, mais doit résoudre le problème du fou clair.",
+      "features": "Les coups ...e5 ou ...c5 de Noir frappent le centre ; Blanc joue d5 et e4. La mise en place ...d6/...Nbd7/...Qe8 est typique.",
+      "match": [
+        "Néerlandaise classique",
+        "classique Néerlandaise"
+      ]
+    },
+    "dutch-stonewall": {
+      "term": "Néerlandaise Stonewall",
+      "what": "Noir construit un mur avec ...d5 et ...e6, place un cavalier en e4 et attaque l'aile roi.",
+      "why": "C'est une Néerlandaise qui prend de l'espace : le cavalier en e4 est un monstre, mais la case e6 et les cases noires peuvent devenir faibles.",
+      "features": "Le cavalier noir en e4 et ...Bd6 frappent l'aile roi ; Blanc joue Bd3 et Ne5. Les plans ...b6/...Bb7 et ...Qe8 sont typiques.",
+      "match": [
+        "Néerlandaise Stonewall",
+        "Stonewall Néerlandaise"
+      ]
+    },
+    "dutch-staunton": {
+      "term": "Gambit Staunton",
+      "what": "Les Blancs répondent à 1 d4 f5 par 2 e4, sacrifiant un pion pour un développement rapide et des lignes ouvertes.",
+      "why": "C'est l'essai anti-Hollandaise le plus tranchant : les Blancs obtiennent e4 et Bg5, mais les Noirs peuvent consolider avec ...d5 et ...e6.",
+      "features": "Le pion blanc en e4 et le fou en g5 visent f6/d8 ; les Noirs jouent ...fxe4, ...Nf6 et ...d5. Attention aux tactiques ...e3 et ...Bg4.",
+      "match": [
+        "gambit Staunton",
+        "Staunton"
+      ]
+    },
+    "dutch-anti-dutch": {
+      "term": "Anti-Hollandaise",
+      "what": "Les Blancs évitent les lignes principales de la Hollandaise avec 2 Bg5, développant le fou et préparant e4.",
+      "why": "C'est un essai pratique : les Blancs contournent la théorie et jouent pour e4, mais le fou en g5 peut être attaqué par ...h6 et ...Nf6.",
+      "features": "Le fou blanc en g5 et le plan e4 ; les Noirs jouent ...Nf6, ...e6 et ...Be7. Attention aux idées ...h6 et ...Ne4.",
+      "match": [
+        "anti-Hollandaise",
+        "anti Hollandaise"
+      ]
+    },
+    "trompowsky-attack": {
+      "term": "Attaque Trompowsky",
+      "what": "Les Blancs jouent 2 Bg5 après 1 d4 Nf6, développant le fou et préparant à l'échanger contre le cavalier.",
+      "why": "C'est un système anti-Indienne pratique : les Blancs évitent la théorie des lignes principales et jouent e4, mais cèdent la paire de fous.",
+      "features": "Le fou blanc en g5 cloue/échange le cavalier f6 ; les Noirs jouent ...Ne4, ...d5 ou ...c5. Les plans e4 et c4 sont typiques.",
+      "match": [
+        "attaque Trompowsky",
+        "Trompowsky",
+        "Trompovsky"
+      ]
+    },
+    "trompowsky-pseudo": {
+      "term": "Pseudo-Trompowsky",
+      "what": "Les Noirs répondent à 2 Bg5 par ...e6 et ...h6, forçant le fou à prendre en f6.",
+      "why": "C'est une réponse solide : les Noirs obtiennent la paire de fous et un bon centre, mais doivent éviter d'ouvrir la position trop tôt.",
+      "features": "La dame noire en f6 et le plan ...d5/...c5 ; les Blancs jouent e4 et Nf3. Le dispositif ...g6/...Bg7 est typique.",
+      "match": [
+        "pseudo-Trompowsky",
+        "pseudo Trompowsky"
+      ]
+    },
+    "torre-attack": {
+      "term": "Attaque Torre",
+      "what": "Les Blancs jouent d4, Nf3 et Bg5, développant le fou activement et préparant e4.",
+      "why": "C'est un système solide : les Blancs obtiennent un centre sûr et un plan clair, mais les Noirs peuvent égaliser avec ...d5 et ...Be7.",
+      "features": "Le fou blanc en g5 et le plan e4 ; les Noirs jouent ...e6, ...Be7 et ...d5. Le dispositif Nbd2/c3 est typique.",
+      "match": [
+        "attaque Torre"
+      ]
+    },
+    "colle-system": {
+      "term": "Système Colle",
+      "what": "Les Blancs construisent un dispositif compact avec e3, Bd3, Nbd2 et c3, puis percent avec e4.",
+      "why": "C'est un système adapté aux débutants : les Blancs ont un plan clair et un roi en sécurité, mais les Noirs peuvent égaliser si les Blancs jouent trop lentement.",
+      "features": "Les pions blancs en c3, d4 et e3 ; ...c5 et ...e5 des Noirs frappent le centre. Les plans ...b6/...Bb7 et ...Ne4 sont typiques.",
+      "match": [
+        "système Colle",
+        "Colle"
+      ]
+    },
+    "colle-zukertort": {
+      "term": "Système Colle-Zukertort",
+      "what": "Les Blancs placent le fou en b2 et visent Ne5, f4 et une attaque sur l'aile roi.",
+      "why": "C'est le Colle agressif : les Blancs obtiennent un fort cavalier en e5 et une poussée de pions, mais les Noirs peuvent échanger le fou et égaliser.",
+      "features": "Le fou blanc en b2 et le cavalier en e5 ; ...Bd6 et ...Qe7 des Noirs les défient. Les plans f4 et Rf3 sont typiques.",
+      "match": [
+        "Colle-Zukertort",
+        "Zukertort",
+        "Colle Zukertort"
+      ]
+    },
+    "jobava-london": {
+      "term": "London Jobava",
+      "what": "Les Blancs jouent Nc3 et Bf4, développant le fou hors de la chaîne de pions et préparant e3 et Nf3.",
+      "why": "C'est un London agressif : le fou en f4 frappe c7 et d6, mais le cavalier en c3 bloque le pion c et peut être attaqué par ...c5.",
+      "features": "Le fou blanc en f4 et le plan Ne5 ; les Noirs jouent ...c5 et ...Nc6. Le dispositif e3/Bd3 est typique.",
+      "match": [
+        "London Jobava",
+        "Jobava"
+      ]
+    },
+    "veresov-attack": {
+      "term": "Attaque Veresov",
+      "what": "Les Blancs jouent Nc3 et Bg5, développent activement et préparent e4 et O-O-O.",
+      "why": "C'est un système tranchant : les Blancs obtiennent un jeu de pièces rapide, mais le fou en g5 peut être échangé et le centre peut devenir lâche.",
+      "features": "Le fou blanc en g5 et le plan e4 ; les Noirs jouent ...Nbd7 et ...c5. Le dispositif Bxf6/Qd2/O-O-O est typique.",
+      "match": [
+        "attaque Veresov",
+        "Veresov"
+      ]
+    },
+    "richter-veresov": {
+      "term": "Attaque Richter-Veresov",
+      "what": "Le même système Nc3/Bg5 atteint par 1 d4 Nf6 2 Nc3 d5, évitant les lignes précoces avec ...e6.",
+      "why": "C'est une arme d'ordre des coups : les Blancs gardent la partie dans les eaux Veresov, mais les Noirs peuvent choisir un dispositif favorable avec ...c5 ou ...Nbd7.",
+      "features": "Le fou blanc en g5 et le plan e4 ; les Noirs jouent ...Nbd7 et ...c5. Le dispositif Bxf6/Qd2/O-O-O est typique.",
+      "match": [
+        "Richter-Veresov",
+        "Richter Veresov"
+      ]
+    },
+    "blackmar-diemer-gambit": {
+      "term": "Gambit Blackmar-Diemer",
+      "what": "Les Blancs jouent 2 e4 et 4 f3, sacrifiant un pion pour ouvrir les lignes et attaquer rapidement.",
+      "why": "C'est un gambit romantique : les Blancs obtiennent Bc4, O-O et une attaque sur l'aile roi, mais les Noirs peuvent consolider et conserver le pion.",
+      "features": "Le fou blanc en c4 et la dame en e1 visent l'aile roi ; les Noirs jouent ...e6 et ...Be7. Attention aux tactiques ...Nxd4 et ...Qxd4.",
+      "match": [
+        "Blackmar-Diemer",
+        "gambit Blackmar-Diemer",
+        "Blackmar Diemer"
+      ]
+    },
+    "englund-gambit": {
+      "term": "Gambit Englund",
+      "what": "Les Noirs répondent à 1 d4 par 1...e5, offrant un pion pour un développement rapide et des pièges.",
+      "why": "C'est un gambit plein de pièges : si les Blancs acceptent, ...Qe7 et ...Qb4+ peuvent gagner le pion b2, donc les Blancs doivent se développer prudemment.",
+      "features": "La dame noire en e7 et ...Qb4+ visent b2 ; les Blancs jouent Nf3 et Bf4. Attention à ...Nc6 et ...Qxb2.",
+      "match": [
+        "gambit Englund",
+        "Englund"
+      ]
+    },
+    "levitsky-attack": {
+      "term": "Attaque Levitsky",
+      "what": "Les Blancs jouent 2 Bg5 contre 1 d4 d5, développant le fou avant ...Nf6.",
+      "why": "C'est une ligne rare mais délicate : les Blancs évitent la théorie principale et jouent pour e4, mais les Noirs peuvent attaquer le fou avec ...h6 et ...Nf6.",
+      "features": "Le fou blanc en g5 et le plan e4 ; les Noirs jouent ...h6, ...Nf6 et ...e6. Attention aux idées ...Ne4 et ...c5.",
+      "match": [
+        "attaque Levitsky",
+        "Levitsky"
+      ]
+    },
+    "english-symmetrical": {
+      "term": "Anglaise symétrique",
+      "what": "Les Noirs imitent 1 c4 par 1...c5, gardant la position équilibrée et flexible.",
+      "why": "C'est une réponse solide et stratégique : les deux camps luttent pour d4 et les cases noires, donc le premier à briser la symétrie prend l'initiative.",
+      "features": "Les Blancs jouent Nc3, g3 et Bg2 ; les Noirs jouent ...Nf6, ...g6 et ...Bg7 ou ...e6/...d5. Le dispositif ...b6/...Bb7 est typique.",
+      "match": [
+        "Anglaise symétrique",
+        "variante symétrique de l'anglaise"
+      ]
+    },
+    "english-reversed-sicilian": {
+      "term": "Sicilienne inversée",
+      "what": "Les Noirs jouent 1...e5 contre l'Anglaise, donnant aux Blancs une Sicilienne aux couleurs inversées avec un tempo de plus.",
+      "why": "C'est une Anglaise combative : les Blancs attaquent à l'aile dame, les Noirs à l'aile roi ; le tempo supplémentaire rend l'attaque blanche plus rapide.",
+      "features": "Les Blancs jouent Nc3, g3 et Bg2, puis d4 ou b4 ; les Noirs jouent ...Nf6, ...d5 et ...Bb4. Attention aux plans ...d4 et ...Bxc3.",
+      "match": [
+        "Sicilienne inversée",
+        "anglaise sicilienne inversée"
+      ]
+    },
+    "english-botvinnik": {
+      "term": "Dispositif Botvinnik",
+      "what": "Les Blancs jouent g3, Bg2 et Nc3, construisant un dispositif fianchetto flexible avant de choisir d4 ou e4.",
+      "why": "C'est une Anglaise universelle : les Blancs gardent un centre flexible, mais doivent éviter un jeu passif si les Noirs prennent de l'espace avec ...e5 ou ...d5.",
+      "features": "Le fou blanc en g2 et les pions en c4/e3 ; ...e5 et ...d5 des Noirs frappent le centre. Les plans Nf3/d4 et b4 sont typiques.",
+      "match": [
+        "dispositif Botvinnik",
+        "système Botvinnik anglaise",
+        "anglaise Botvinnik"
+      ]
+    },
+    "english-hedgehog": {
+      "term": "Hérisson anglais",
+      "what": "Les Noirs construisent un hérisson compact avec des pions en a6, b6, d6 et e6, puis attendent et contre-attaquent.",
+      "why": "C'est un système de contre-attaque : les Noirs concèdent de l'espace mais n'ont pas de faiblesses, donc les Blancs doivent éviter de trop s'étendre.",
+      "features": "Les pions noirs en a6, b6, d6 et e6 ; l'espace blanc en c4/d4/e4. La configuration ...Fb7/...Fe7/...O-O et les percées ...b5/...d5 sont typiques.",
+      "match": [
+        "hérisson anglais",
+        "anglais hérisson"
+      ]
+    },
+    "english-mikenas": {
+      "term": "Attaque Mikenas-Carls",
+      "what": "Les Blancs jouent e4 tôt contre l'Anglaise, prenant le centre et visant une grosse attaque.",
+      "why": "C'est l'Anglaise la plus tranchante : les Blancs obtiennent un avantage d'espace, mais le pion e4 peut devenir une cible après ...d5 ou ...Fb4.",
+      "features": "Les pions blancs en c4, d4 et e4 ; ...d5 et ...Fb4 noirs frappent le centre. La configuration ...Cc6/...Fe7 et ...O-O est typique.",
+      "match": [
+        "mikenas",
+        "mikenas-carls",
+        "attaque mikenas"
+      ]
+    },
+    "english-four-knights": {
+      "term": "Anglaise des quatre cavaliers",
+      "what": "Les deux camps développent leurs cavaliers sur des cases naturelles, aboutissant à une Anglaise symétrique et stratégique.",
+      "why": "C'est une ligne calme : les Blancs jouent g3 et Fg2, les Noirs imitent ; le premier joueur à créer une faiblesse prend l'avantage.",
+      "features": "Le fou blanc en g2 et les pions en c4/e3 ; ...Fb4 et ...d5 noirs sont typiques. Les plans d4 et b4 comptent.",
+      "match": [
+        "anglaise des quatre cavaliers",
+        "quatre cavaliers anglaise"
+      ]
+    },
+    "english-closed": {
+      "term": "Anglaise fermée",
+      "what": "Les deux camps fianchettent et manœuvrent derrière leurs chaînes de pions, avec des percées préparées lentement.",
+      "why": "C'est une Anglaise positionnelle : les Blancs jouent à l'aile dame avec b4 et Tb1, les Noirs à l'aile roi avec ...f5 ou ...b5.",
+      "features": "Les pions blancs en c4/d3/e4 ; ...d6/...e5 noirs. La configuration ...Cge7/...Fe6 et ...Dd7 est typique.",
+      "match": [
+        "anglaise fermée",
+        "fermée anglaise"
+      ]
+    },
+    "english-anglo-dutch": {
+      "term": "Anglo-hollandaise",
+      "what": "Les Noirs répondent à 1 c4 par 1...f5, atteignant une Défense hollandaise où les Blancs ne se sont pas engagés sur d4.",
+      "why": "C'est une Hollandaise flexible : les Noirs obtiennent le jeu habituel à l'aile roi, mais les Blancs peuvent choisir d4, e4 ou b4 pour lutter.",
+      "features": " ...f5 et ...Cf6 noirs ; c4 et d4/e4 blancs. La configuration ...e6/...Fe7 et ...O-O est typique.",
+      "match": [
+        "anglo-hollandaise",
+        "anglo hollandaise"
+      ]
+    },
+    "english-anglo-indian": {
+      "term": "Anglo-indienne",
+      "what": "Les Noirs répondent à 1 c4 par 1...Cf6, gardant l'option de ...e6/...d5 ou ...g6/...Fg7.",
+      "why": "C'est une Indienne flexible : les Noirs attendent de voir la configuration blanche, mais doivent éviter de transposer dans une mauvaise Est-indienne.",
+      "features": "Les plans noirs ...e6/...d5 et ...g6/...Fg7 ; Cc3 et e4 blancs. Surveillez les idées ...Fb4 et ...c5.",
+      "match": [
+        "anglo-indienne",
+        "anglo indienne"
+      ]
+    },
+    "english-anti-benoni": {
+      "term": "Anti-Benoni",
+      "what": "Les Blancs évitent le Benoni principal avec 3 Cf3, gardant l'option de d5 ou Cc3 et attendant que les Noirs s'engagent.",
+      "why": "C'est un ordre de coups flexible : les Blancs peuvent transposer vers un Benoni, une Anglaise symétrique ou une Indienne dame, donc les Noirs doivent choisir un plan.",
+      "features": "Les pions blancs en c4 et d4 ; ...cxd4 et ...e6 noirs. Les plans d5 et Cc3 sont typiques.",
+      "match": [
+        "anti-benoni",
+        "anti benoni"
+      ]
+    },
+    "english-queens-gambit": {
+      "term": "Gambit dame anglais",
+      "what": "Les Blancs jouent c4, Cc3 et d4, transposant dans un Gambit dame tout en gardant des options supplémentaires.",
+      "why": "C'est un outil d'ordre de coups : les Blancs peuvent orienter la partie vers des lignes favorables du Gambit dame refusé ou garder l'ordre de coups de l'Anglaise.",
+      "features": "Les pions blancs en c4 et d4 ; ...d5 et ...e6 noirs. Les configurations Cc3/Fg5 et e3 sont typiques.",
+      "match": [
+        "gambit dame anglais",
+        "transposition gambit dame anglaise"
+      ]
+    },
+    "reti-opening": {
+      "term": "Ouverture Réti",
+      "what": "Les Blancs commencent par 1 Cf3 et poursuivent avec c4, en fianchetto et en faisant pression sur d5 depuis le flanc.",
+      "why": "C'est une ouverture hypermoderne flexible : les Blancs attaquent le centre depuis les ailes, mais doivent éviter de dériver sans plan.",
+      "features": "Le fou blanc en g2 et le pion c4 ; ...d5 et ...e6 noirs. Le dispositif b3/Fb2 et O-O est typique.",
+      "match": [
+        "ouverture réti",
+        "réti",
+        "ouverture reti",
+        "reti"
+      ]
+    },
+    "reti-main": {
+      "term": "Réti, ligne principale",
+      "what": "Les Noirs jouent ...e6 et ...Cf6 ; les Blancs fianchettent et construisent un dispositif côté roi avant de frapper au centre.",
+      "why": "C'est le Réti stratégique : les Blancs ont un avantage d'espace à long terme, donc les Noirs doivent libérer la position avec ...c5 ou ...e5.",
+      "features": "Le fou blanc en g2 et les pions c4/e3 ; les percées noires ...c5 et ...e5. Le plan b3/Fb2 est typique.",
+      "match": [
+        "ligne principale réti",
+        "réti ligne principale"
+      ]
+    },
+    "reti-accepted": {
+      "term": "Réti accepté",
+      "what": "Les Noirs prennent en c4, gagnant un pion mais donnant aux Blancs la grande diagonale et la pression centrale.",
+      "why": "C'est un Réti tranchant : les Blancs obtiennent un développement facile et un centre fort, donc les Noirs doivent conserver le pion de plus avec précaution.",
+      "features": "Le fou blanc en g2 et les idées Da4+ ; ...b5 et ...Fb7 noirs défendent c4. Le dispositif ...a6/...Cc6 est typique.",
+      "match": [
+        "réti accepté",
+        "réti accepte"
+      ]
+    },
+    "kings-indian-attack": {
+      "term": "Attaque est-indienne",
+      "what": "Les Blancs construisent une Est-indienne inversée avec Cf3, g3, Fg2, O-O et d3, puis jouent e4.",
+      "why": "C'est un système universel : les Blancs obtiennent un roi sûr et un plan clair e4, mais doivent éviter un jeu passif si les Noirs prennent de l'espace.",
+      "features": "Les pions blancs en d3/e4 et le fou en g2 ; ...c5 et ...b6 noirs. Les plans Cbd2/Te1 et e5 sont typiques.",
+      "match": [
+        "attaque est-indienne",
+        "attaque est indienne",
+        "aei"
+      ]
+    },
+    "nimzo-larsen-attack": {
+      "term": "Attaque Nimzo-Larsen",
+      "what": "Les Blancs ouvrent par 1 b3 et fianchettent le fou en b2, contrôlant le centre depuis le flanc.",
+      "why": "C'est un système flexible : les Blancs évitent la théorie principale et jouent sur la grande diagonale, mais doivent éviter une dame passive.",
+      "features": "Le fou blanc en b2 et les pions b3/e3 ; ...e5 et ...d5 noirs. Le dispositif Cf3/Fe2/O-O est typique.",
+      "match": [
+        "nimzo-larsen",
+        "attaque nimzo-larsen",
+        "attaque nimzo larsen"
+      ]
+    },
+    "larsen-opening": {
+      "term": "Ouverture Larsen",
+      "what": "Les Blancs jouent 1 b3 et 2 Fb2, souvent suivis de e3, Cf3 et Fe2 contre un fianchetto côté roi.",
+      "why": "C'est une arme de surprise : le fou en b2 vise g7 et la grande diagonale, mais le pion b3 peut devenir une cible.",
+      "features": "Le fou blanc en b2 et le dispositif e3/Cf3/Fe2 ; ...e5 et ...d5 noirs. Les plans ...Cc6/...d6 et ...Fe7 sont typiques.",
+      "match": [
+        "ouverture larsen",
+        "attaque larsen"
+      ]
+    },
+    "bird-opening": {
+      "term": "Ouverture Bird",
+      "what": "Les Blancs ouvrent par 1 f4, prenant de l'espace côté roi et préparant Cf3, e3 et b3.",
+      "why": "C'est une Hollandaise inversée : les Blancs obtiennent un avantage d'espace côté roi, mais le pion f4 peut devenir une cible après ...e5 ou ...d5.",
+      "features": "Le pion blanc en f4 et le fou en b2 ; ...d5 et ...e5 noirs. Le dispositif Cf3/e3/Fe2 est typique.",
+      "match": [
+        "ouverture bird",
+        "bird"
+      ]
+    },
+    "froms-gambit": {
+      "term": "Gambit From",
+      "what": "Les Noirs répondent à 1 f4 par 1...e5, offrant un pion pour ouvrir les lignes et se développer rapidement.",
+      "why": "C'est un piège tranchant : si les Blancs prennent, les Noirs obtiennent ...d6 et ...Fxd6 avec une forte initiative ; les Blancs doivent rendre le pion avec précaution.",
+      "features": "Le fou noir en d6 et ...Cf6 ; le pion e5 de plus blanc. Les plans ...O-O/...Fg4 et ...Cc6 sont typiques.",
+      "match": [
+        "gambit from",
+        "gambit de from"
+      ]
+    },
+    "polish-opening": {
+      "term": "Ouverture Polonaise",
+      "what": "Les Blancs ouvrent par 1 b4, prenant de l'espace à l'aile dame et préparant Bb2 et b5.",
+      "why": "C'est une prise d'espace rare : le pion b4 peut être une force ou une cible, donc les Blancs doivent se développer rapidement et éviter la surextension.",
+      "features": "Le fou blanc en b2 et le pion en b4 ; ...e5 et ...d5 noirs. La configuration b5 et e3/Nf3 est typique.",
+      "match": [
+        "ouverture polonaise",
+        "polonaise"
+      ]
+    },
+    "sokolsky-attack": {
+      "term": "Attaque Sokolsky",
+      "what": "Les Blancs font suivre 1 b4 de 2 Bb2 et 3 b5, attaquant le cavalier et gagnant de l'espace à l'aile dame.",
+      "why": "C'est la ligne polonaise la plus tranchante : les Blancs obtiennent un blocage, mais le pion b5 peut être miné par ...a6 et ...c6.",
+      "features": "Le pion blanc en b5 et le fou en b2 ; ...a6 et ...c6 noirs le frappent. Les plans e3/Nf3 et Be2 sont typiques.",
+      "match": [
+        "sokolsky",
+        "ouverture sokolsky",
+        "attaque sokolsky"
+      ]
+    },
+    "grob-attack": {
+      "term": "Attaque Grob",
+      "what": "Les Blancs ouvrent par 1 g4, prenant de l'espace à l'aile roi et préparant Bg2 et h3.",
+      "why": "C'est un gambit provocateur : les Blancs obtiennent la grande diagonale, mais le pion g4 affaiblit le roi et peut être attaqué immédiatement.",
+      "features": "Le fou blanc en g2 et le pion en g4 ; ...d5 et ...Bxg4 noirs. Les plans h3/Bg2 et d4 sont typiques.",
+      "match": [
+        "grob",
+        "attaque grob",
+        "ouverture grob"
+      ]
+    },
+    "dunst-opening": {
+      "term": "Ouverture Dunst",
+      "what": "Les Blancs ouvrent par 1 Nc3, développant un cavalier et gardant tous les coups de pions centraux disponibles.",
+      "why": "C'est une ouverture flexible et pauvre en théorie : les Blancs peuvent transposer vers de nombreux systèmes, mais le cavalier en c3 peut devenir une cible.",
+      "features": "Le cavalier blanc en c3 et des pions flexibles ; ...d5 et ...e5 noirs. Les plans e4/d4 et Bf4 sont typiques.",
+      "match": [
+        "dunst",
+        "ouverture dunst"
+      ]
+    },
+    "hippopotamus-defence": {
+      "term": "Défense Hippopotame",
+      "what": "Les Noirs construisent une configuration profonde et compacte avec ...g6, ...Bg7, ...b6, ...Bb7, ...d6 et ...e6, puis attendent.",
+      "why": "C'est un système provocateur : les Noirs concèdent tout le centre mais le rendent difficile à attaquer ; les Blancs doivent éviter la surextension.",
+      "features": "Les pions noirs en b6, d6, e6 et g6 ; le grand centre blanc. Les ruptures ...Ne7/...O-O et ...c5/...e5 sont typiques.",
+      "match": [
+        "hippopotame",
+        "défense hippopotame"
+      ]
+    },
+    "hedgehog-setup": {
+      "term": "Configuration Hérisson",
+      "what": "Les Noirs placent des pions en a6, b6, d6 et e6 et des pièces en b7, e7 et d7, puis contre-attaquent.",
+      "why": "C'est une structure de contre-attaque universelle : les Noirs n'ont pas de faiblesses mais peu d'espace, donc le timing de la rupture ...b5 ou ...d5 est primordial.",
+      "features": "Les pions noirs en a6, b6, d6 et e6 ; l'espace blanc. La configuration ...Bb7/...Be7/...O-O et les ruptures ...b5/...d5 sont typiques.",
+      "match": [
+        "hérisson",
+        "configuration hérisson",
+        "structure hérisson"
+      ]
+    },
+    "modern-defence-d4": {
+      "term": "Défense Moderne contre 1 d4",
+      "what": "Les Noirs jouent ...g6 et ...Bg7 contre 1 d4, retardant ...Nf6 et gardant le centre flexible.",
+      "why": "C'est une défense hypermoderne flexible : les Noirs invitent les Blancs à se surétendre, puis frappent le centre avec ...c5 ou ...e5.",
+      "features": "Le fou noir en g7 et les pions en d6/e6 ; le centre blanc. Les plans ...Nd7/...e5 et ...c5 sont typiques.",
+      "match": [
+        "défense moderne d4",
+        "défense moderne contre d4",
+        "moderne d4"
+      ]
+    }
+  }
+}

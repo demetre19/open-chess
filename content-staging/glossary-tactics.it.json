@@ -1,0 +1,975 @@
+{
+  "glossary": {
+    "pin": {
+      "term": "Inchiodatura",
+      "what": "Un pezzo è inchiodato quando muoverlo esporrebbe un pezzo più prezioso dietro di esso sulla stessa linea, quindi non può andarsene — o non dovrebbe.",
+      "why": "Un pezzo inchiodato è solo mezzo difensore: attaccalo di nuovo e cade, perché non può scansarsi. Prima di muovere un pezzo inchiodato, controlla cosa stava proteggendo.",
+      "match": [
+        "inchiodatura",
+        "inchiodature",
+        "inchiodato",
+        "inchiodare"
+      ]
+    },
+    "absolute-pin": {
+      "term": "Inchiodatura assoluta",
+      "what": "Un'inchiodatura contro il re: il pezzo inchiodato non può muoversi affatto, perché lascerebbe il proprio re in scacco.",
+      "why": "Un pezzo inchiodato in modo assoluto non può fuggire, quindi è un bersaglio gratis: attaccalo con un pedone o con un secondo pezzo. Può ancora difendere, ma non salvare se stesso.",
+      "match": [
+        "inchiodatura assoluta",
+        "inchiodature assolute",
+        "inchiodato assolutamente"
+      ]
+    },
+    "relative-pin": {
+      "term": "Inchiodatura relativa",
+      "what": "Un'inchiodatura contro un pezzo prezioso che non è il re, come la donna o una torre: il pezzo inchiodato può muoversi, ma solo perdendo il pezzo dietro di sé.",
+      "why": "Un'inchiodatura relativa blocca il pezzo solo finché quello dietro vale di più. Attacca il pezzo inchiodato, ma aspettati che si sacrifichi se questo vince materiale.",
+      "match": [
+        "inchiodatura relativa",
+        "inchiodature relative",
+        "inchiodato relativamente"
+      ]
+    },
+    "skewer": {
+      "term": "Infilata",
+      "what": "Un pezzo di linea attacca un pezzo prezioso che deve muoversi; quando si scarta, il pezzo dietro di esso sulla stessa linea viene catturato.",
+      "why": "Cerca re e donna (o torre e alfiere) sulla stessa linea: lo scacco è l'infilata più veloce, perché il re deve muoversi e lascia dietro di sé la preda più grossa.",
+      "match": [
+        "infilata",
+        "infilate",
+        "infilare"
+      ]
+    },
+    "fork": {
+      "term": "Forchetta",
+      "what": "Un solo pezzo attacca due o più obiettivi nemici contemporaneamente, quindi l'avversario può salvarne solo uno.",
+      "why": "Ogni forchetta inizia contando gli obiettivi: prima di muovere, controlla se una casa colpisce due pezzi nemici. I cavalli sono i migliori perché i loro attacchi sono difficili da vedere.",
+      "match": [
+        "forchetta",
+        "forchette",
+        "forchettata"
+      ]
+    },
+    "knight-fork": {
+      "term": "Forchetta di cavallo",
+      "what": "Un cavallo attacca due pezzi nemici contemporaneamente; poiché il salto del cavallo è irregolare, entrambi gli attacchi sono facili da trascurare.",
+      "why": "Cerca le forchette di cavallo quando due pezzi nemici sono a distanza di un salto, specialmente re e donna. Lo scacco costringe il re a muoversi e l'altro pezzo cade.",
+      "match": [
+        "forchetta di cavallo",
+        "forchette di cavallo"
+      ]
+    },
+    "pawn-fork": {
+      "term": "Forchetta di pedone",
+      "what": "Un pedone attacca due pezzi nemici sulle due case in diagonale davanti a sé.",
+      "why": "I pedoni sono le forchette più economiche: una spinta può vincere torre e cavallo. Cerca la forchetta di pedone prima di spingere un pedone che sembra non attaccare nulla.",
+      "match": [
+        "forchetta di pedone",
+        "forchette di pedone"
+      ]
+    },
+    "royal-fork": {
+      "term": "Forchetta reale",
+      "what": "Un cavallo dà forchetta al re e alla donna: lo scacco costringe il re a muoversi e poi la donna viene catturata.",
+      "why": "È la forchetta vincente più comune. Tieni d'occhio le case da cui un cavallo colpisce sia il re sia la donna; lo scacco rende la forchetta senza risposta.",
+      "match": [
+        "forchetta reale",
+        "forchette reali"
+      ]
+    },
+    "family-fork": {
+      "term": "Forchetta familiare",
+      "what": "Un cavallo dà forchetta al re, alla donna e a una torre (o più) contemporaneamente — tutta la famiglia reale in un solo salto.",
+      "why": "Una forchetta familiare vince almeno una torre. Quando re, donna e torre sono raggruppati, cerca il salto di cavallo che colpisce tutti e tre; lo scacco compra il tempo.",
+      "match": [
+        "forchetta familiare",
+        "forchette familiari"
+      ]
+    },
+    "double-attack": {
+      "term": "Attacco doppio",
+      "what": "Una mossa crea due minacce contemporaneamente, quindi l'avversario non può rispondere a entrambe.",
+      "why": "Gli attacchi doppi sono più ampi delle forchette: una donna può minacciare matto e una torre in presa in una sola mossa. Prima di giocare, chiediti quale seconda minaccia crea la tua mossa.",
+      "match": [
+        "attacco doppio",
+        "attacchi doppi",
+        "doppio attacco"
+      ]
+    },
+    "discovered-attack": {
+      "term": "Attacco scoperto",
+      "what": "Un pezzo si sposta da una linea e scopre l'attacco di un pezzo di linea amico che era nascosto dietro.",
+      "why": "Il pezzo che si muove è libero di fare danni mentre il pezzo nascosto attacca. Cerca un alfiere o una torre che punta attraverso un tuo pezzo — poi muovi quel pezzo con tempo.",
+      "match": [
+        "attacco scoperto",
+        "attacchi scoperti",
+        "scoperta"
+      ]
+    },
+    "discovered-check": {
+      "term": "Scacco scoperto",
+      "what": "Un pezzo si muove e scopre uno scacco da un pezzo di linea amico; il pezzo che si muove può fare qualsiasi cosa, perché prima bisogna rispondere allo scacco.",
+      "why": "Uno scacco scoperto è una mossa gratis: usala per catturare un pezzo o creare una seconda minaccia mentre l'avversario risponde allo scacco. Non sprecarla su una casa qualsiasi.",
+      "match": [
+        "scacco scoperto",
+        "scacchi scoperti"
+      ]
+    },
+    "double-check": {
+      "term": "Scacco doppio",
+      "what": "Due pezzi danno scacco contemporaneamente, di solito quello appena mosso e il pezzo di linea che ha scoperto.",
+      "why": "Nello scacco doppio il re deve muoversi: bloccare o catturare un attaccante non ferma l'altro. È lo strumento di scacco più forte in una combinazione.",
+      "match": [
+        "scacco doppio",
+        "scacchi doppi"
+      ]
+    },
+    "deflection": {
+      "term": "Deviazione",
+      "what": "Un sacrificio o una minaccia attira un pezzo difensore lontano dalla casa o dal pezzo che stava proteggendo.",
+      "why": "Quando un solo difensore regge la posizione, attacca quel difensore o offrigli qualcosa di più grosso. Quando se ne va, l'obiettivo originale cade.",
+      "match": [
+        "deviazione",
+        "deviazioni",
+        "deviare",
+        "deviato"
+      ]
+    },
+    "decoy": {
+      "term": "Esca",
+      "what": "Un'esca attira un pezzo nemico su una casa cattiva, dove può essere attaccato in forchetta, intrappolato o subire matto.",
+      "why": "Offri a un pezzo la casa che desidera; se accetta, quella casa diventa l'obiettivo. Cerca le esche quando il re o la donna nemici hanno una cattura allettante.",
+      "match": [
+        "esca",
+        "esche"
+      ]
+    },
+    "attraction": {
+      "term": "Attrazione",
+      "what": "L'attrazione costringe un pezzo nemico — spesso il re — a finire su una casa precisa tramite un sacrificio, così che una tattica successiva funzioni.",
+      "why": "Quando uno schema di matto richiede il re su una certa casa, dai un pezzo per trascinarlo lì. Il sacrificio vale se segue il matto; calcola la continuazione prima di offrirlo.",
+      "match": [
+        "attrazione",
+        "attrazioni"
+      ]
+    },
+    "overloading": {
+      "term": "Sovraccarico",
+      "what": "Un difensore ha troppi compiti: protegge due pezzi o due case di matto, e un attacco in più lo costringe a scegliere.",
+      "why": "Conta cosa protegge ogni difensore. Se un pezzo difende due cose, attaccane una con tempo; il difensore non può salvarle entrambe e l'altro obiettivo cade.",
+      "match": [
+        "sovraccarico",
+        "sovraccarichi",
+        "sovraccaricare",
+        "sovraccaricato"
+      ]
+    },
+    "interference": {
+      "term": "Interferenza",
+      "what": "Un pezzo viene piazzato sulla linea tra un difensore e il pezzo che protegge, tagliando la difesa.",
+      "why": "Se una torre o un alfiere difendono lungo una linea, cerca una casa su quella linea dove interporti. Anche un pezzo sacrificato può bloccare il difensore abbastanza a lungo per vincere.",
+      "match": [
+        "interferenza",
+        "interferenze",
+        "interposizione",
+        "interporre"
+      ]
+    },
+    "x-ray": {
+      "term": "Raggi X",
+      "what": "Un attacco a raggi X funziona attraverso un pezzo nemico: quando quel pezzo si muove o viene catturato, il pezzo di linea dietro attacca ciò che era nascosto.",
+      "why": "Guarda attraverso i pezzi nemici, non solo verso di essi. Una torre o un alfiere puntati attraverso un difensore possono vincere il pezzo dietro dopo un cambio, e possono anche difendere attraverso i tuoi stessi pezzi.",
+      "match": [
+        "raggi x",
+        "raggio x",
+        "attacco a raggi x"
+      ]
+    },
+    "zwischenzug": {
+      "term": "Zwischenzug",
+      "what": "Una mossa intermedia giocata prima della ripresa o della risposta attesa, di solito uno scacco o una minaccia.",
+      "why": "Prima di riprendere, chiediti se hai uno scacco o una minaccia più grande. Inserirla prima può vincere un tempo, un pezzo o l'intera partita; saltarla può buttare via la vittoria.",
+      "match": [
+        "zwischenzug",
+        "mossa intermedia",
+        "mosse intermedie",
+        "intermezzo"
+      ]
+    },
+    "desperado": {
+      "term": "Pezzo desperado",
+      "what": "Un pezzo che sarà comunque perso fa prima una o più catture, ottenendo il massimo valore prima di sparire.",
+      "why": "Quando un pezzo è intrappolato, non aspettare: cattura qualcosa con esso, soprattutto con scacco. Un pezzo condannato che cattura qualcosa non è davvero perso.",
+      "match": [
+        "desperado",
+        "pezzo desperado",
+        "pezzo disperato"
+      ]
+    },
+    "clearance": {
+      "term": "Sgombero",
+      "what": "Una mossa libera una casa o una linea perché un altro pezzo possa usarla.",
+      "why": "Prima di muovere un pezzo, chiediti quale casa sta bloccando. Un sacrificio di sgombero può aprire la colonna o la diagonale che permette alla tua donna o torre di dare matto.",
+      "match": [
+        "sgombero",
+        "sgomberi",
+        "sacrificio di sgombero",
+        "liberazione"
+      ]
+    },
+    "line-opening": {
+      "term": "Apertura di linee",
+      "what": "Un sacrificio o una mossa di pedone apre una colonna, una traversa o una diagonale di cui i tuoi pezzi pesanti hanno bisogno per l'attacco.",
+      "why": "Gli attacchi hanno bisogno di linee aperte. Se la tua torre o il tuo alfiere fissano una linea bloccata, cerca la spinta di rottura o il sacrificio che rimuove il blocco — spesso è tutto il piano.",
+      "match": [
+        "apertura di linee",
+        "apertura di colonne",
+        "aprire le linee"
+      ]
+    },
+    "removing-the-defender": {
+      "term": "Eliminazione del difensore",
+      "what": "Catturare o scacciare il pezzo che protegge l'obiettivo, poi prendere l'obiettivo.",
+      "why": "Ogni pezzo difeso ha un difensore. Conta prima i difensori; se puoi eliminare l'ultimo con un sacrificio, l'obiettivo cade e il sacrificio si ripaga da solo.",
+      "match": [
+        "eliminare il difensore",
+        "eliminazione del difensore",
+        "catturare il difensore",
+        "scacciare il difensore"
+      ]
+    },
+    "trapped-piece": {
+      "term": "Pezzo intrappolato",
+      "what": "Un pezzo senza case sicure: ogni via di fuga è coperta o occupata.",
+      "why": "Prima di attaccare un pezzo, controlla le sue case di fuga. Una donna o una torre intrappolata vale più di un pedone: prenditi tempo e copri le uscite invece di precipitarti a catturare.",
+      "match": [
+        "pezzo intrappolato",
+        "pezzi intrappolati",
+        "donna intrappolata",
+        "torre intrappolata"
+      ]
+    },
+    "hanging-piece": {
+      "term": "Pezzo in presa",
+      "what": "Un pezzo indifeso che può essere catturato gratuitamente.",
+      "why": "Controlla i pezzi in presa dopo ogni mossa — prima i tuoi. La maggior parte delle sconfitte dei principianti è una mossa sola: un pezzo lasciato indifeso, o un difensore distratto.",
+      "match": [
+        "pezzo in presa",
+        "pezzi in presa",
+        "donna in presa",
+        "torre in presa"
+      ]
+    },
+    "loose-pieces": {
+      "term": "Pezzi scoperti",
+      "what": "I pezzi scoperti sono pezzi indifesi; il mnemonic LPDO significa 'loose pieces drop off' — i pezzi indifesi cadono.",
+      "why": "I pezzi indifesi sono la materia prima delle tattiche: forchette, inchiodature e attacchi doppi se ne nutrono. Tieni i tuoi pezzi difesi e caccia quelli indifesi dell'avversario.",
+      "match": [
+        "pezzi indifesi",
+        "pezzo indifeso",
+        "lpdo"
+      ]
+    },
+    "windmill": {
+      "term": "Mulino",
+      "what": "Un meccanismo ripetuto di scacchi diretti e scoperti: una torre dà scacco, cattura sulla casa successiva, scopre di nuovo lo stesso scacco e ripete.",
+      "why": "Quando una torre e un alfiere possono alternare gli scacchi, non fermarti a una cattura: ripeti il mulino e raccogli tutto. L'avversario può solo muovere il re mentre tu smonti la scacchiera.",
+      "match": [
+        "mulino",
+        "mulini",
+        "altalena"
+      ]
+    },
+    "perpetual-check": {
+      "term": "Scacco perpetuo",
+      "what": "Una serie ripetuta di scacchi a cui l'avversario non può sfuggire, che forza la patta per ripetizione.",
+      "why": "Quando stai perdendo, cerca lo scacco perpetuo: due scacchi che si ripetono valgono mezzo punto. Quando vinci, tieni il tuo re fuori dalle linee dove gli scacchi possono ripetersi.",
+      "match": [
+        "scacco perpetuo",
+        "scacchi perpetui",
+        "perpetuo"
+      ]
+    },
+    "greek-gift": {
+      "term": "Dono greco",
+      "what": "Il classico sacrificio di alfiere su h7 (Bxh7+), seguito da Ng5+ e Qh5, per cacciare il re arroccato.",
+      "why": "Non giocare Bxh7+ in automatico: controlla che il cavallo possa seguire su g5, che la donna arrivi su h5 e che i pezzi difensori siano lontani. Quando funziona, è un attacco forzato.",
+      "match": [
+        "dono greco",
+        "sacrificio greco"
+      ]
+    },
+    "double-bishop-sacrifice": {
+      "term": "Doppio sacrificio di alfieri",
+      "what": "Un sacrificio di matto in cui si danno entrambi gli alfieri: Bxh7+ e poi Bxg7, trascinando il re allo scoperto.",
+      "why": "È la versione pesante del dono greco. Giocalo solo quando ogni scacco è forzato e la tua donna può unirsi; altrimenti sei solo due alfieri sotto.",
+      "match": [
+        "doppio sacrificio di alfieri",
+        "sacrificio dei due alfieri",
+        "doppio sacrificio di alfiere"
+      ]
+    },
+    "sacrifice": {
+      "term": "Sacrificio",
+      "what": "Dare materiale di proposito per ottenere qualcosa di più prezioso: matto, un attacco vincente, una promozione o un guadagno strutturale decisivo.",
+      "why": "Un sacrificio è un calcolo, non un gesto. Prima di dare il pezzo, vedi la continuazione forzata; se non sai nominare il seguito, probabilmente è solo un errore.",
+      "match": [
+        "sacrificio",
+        "sacrifici",
+        "sacrificare",
+        "sacrificato"
+      ]
+    },
+    "combination": {
+      "term": "Combinazione",
+      "what": "Una sequenza forzata di mosse, di solito con un sacrificio, il cui scopo è un guadagno che l'avversario non può evitare.",
+      "why": "Le combinazioni si calcolano, non si indovinano: inizia con scacchi e catture, vedi le risposte forzate e solo allora decidi. Se la sequenza non è forzata, non è una combinazione.",
+      "match": [
+        "combinazione",
+        "combinazioni",
+        "sequenza tattica"
+      ]
+    },
+    "candidate-moves": {
+      "term": "Mosse candidate",
+      "what": "La breve lista di mosse sensate che confronti prima di sceglierne una; il calcolo inizia trovando candidate, non innamorandoti della prima idea.",
+      "why": "Costringiti a nominare due o tre candidate, inclusa una mossa tranquilla e uno scacco. La prima mossa che vedi spesso non è la migliore; la lista è ciò che ferma gli errori da un'idea sola.",
+      "match": [
+        "mossa candidata",
+        "mosse candidate",
+        "candidate"
+      ]
+    },
+    "forcing-move": {
+      "term": "Mossa forzante",
+      "what": "Una mossa che limita le risposte dell'avversario: uno scacco, una cattura o una minaccia diretta a cui bisogna rispondere.",
+      "why": "Calcola prima le mosse forzanti, perché riducono l'albero. Se una linea non ha mosse forzanti, stai indovinando; cerca uno scacco o una cattura che renda unica la risposta.",
+      "match": [
+        "mossa forzante",
+        "mosse forzanti",
+        "linea forzante",
+        "variante forzata"
+      ]
+    },
+    "checks-captures-threats": {
+      "term": "Scacchi, catture, minacce",
+      "what": "L'ordine di calcolo: guarda ogni scacco, poi ogni cattura, poi ogni minaccia diretta prima di considerare le mosse tranquille.",
+      "why": "Questo ordine trova le tattiche in fretta perché le risposte dell'avversario sono più strette. Applicalo a ogni posizione, specialmente quando pensi che non ci sia niente da fare.",
+      "match": [
+        "scacchi catture minacce",
+        "scacchi, catture e minacce",
+        "cct"
+      ]
+    },
+    "blunder-check": {
+      "term": "Controllo errori",
+      "what": "L'ultimo sguardo prima di muovere: dopo aver scelto una mossa, controllala contro scacchi, catture e minacce nemiche.",
+      "why": "La maggior parte degli errori non sono fallimenti di calcolo ma controlli saltati. Prima di lasciare il pezzo, chiediti qual è la migliore risposta dell'avversario; cinque secondi qui salvano intere partite.",
+      "match": [
+        "controllo errori",
+        "controllo finale",
+        "verifica errori"
+      ]
+    },
+    "quiet-move": {
+      "term": "Mossa tranquilla",
+      "what": "Una mossa forte che non dà scacco e non cattura, spesso la mossa più difficile di una combinazione.",
+      "why": "Quando tutte le mosse forzanti falliscono, cerca una mossa tranquilla che crea una minaccia inevitabile. I principianti le scartano perché non succede niente di immediato — ed è esattamente per questo che funzionano.",
+      "match": [
+        "mossa tranquilla",
+        "mosse tranquille",
+        "mossa silenziosa"
+      ]
+    },
+    "counter-attack": {
+      "term": "Contrattacco",
+      "what": "Rispondere a un attacco con un attacco proprio più grande invece di difendere passivamente.",
+      "why": "Sotto pressione, conta le minacce: a volte la difesa più veloce è uno scacco o una minaccia di matto nel campo nemico. La difesa passiva perde lentamente; un contrattacco può vincere subito.",
+      "match": [
+        "contrattacco",
+        "contrattacchi",
+        "contrattaccare",
+        "controattacco"
+      ]
+    },
+    "tempo-gain": {
+      "term": "Guadagno di tempo",
+      "what": "Una mossa che costringe l'avversario a spendere una mossa per reagire, così in pratica ottieni due mosse di fila.",
+      "why": "Scacchi, minacce e attacchi ai pezzi guadagnano tempi. Usali per sviluppare o migliorare un pezzo mentre l'avversario risponde; un tempo gratis è spesso la differenza tra un attacco che funziona e uno che si spegne.",
+      "match": [
+        "guadagno di tempo",
+        "guadagnare un tempo",
+        "con tempo",
+        "guadagnare tempo"
+      ]
+    },
+    "back-rank-mate": {
+      "term": "Matto della prima traversa",
+      "what": "Una torre o una donna dà matto al re sulla sua prima traversa, dove i suoi stessi pedoni bloccano ogni via di fuga.",
+      "why": "È il matto più comune negli scacchi di club. Dai aria al tuo re prima che serva, e attenzione a torre o donna che atterrano sulla prima traversa quando i pedoni avversari non si sono mossi.",
+      "match": [
+        "matto della prima traversa",
+        "matto di prima traversa",
+        "matto sulla prima traversa"
+      ]
+    },
+    "smothered-mate": {
+      "term": "Matto soffocato",
+      "what": "Un cavallo dà matto a un re circondato dai propri pezzi, che non ha case dove andare e non può catturare il cavallo.",
+      "why": "I cavalli sono gli unici pezzi che possono dare matto a un re completamente soffocato. Attenzione ai salti Nf7 o Nh6 quando il re nemico è chiuso dai propri pezzi.",
+      "match": [
+        "matto soffocato",
+        "matto di soffocamento"
+      ]
+    },
+    "anastasia-mate": {
+      "term": "Matto di Anastasia",
+      "what": "Una torre dà matto lungo la colonna h mentre un cavallo copre le case di fuga del re su g7 e g5; il re è intrappolato contro il bordo.",
+      "why": "Se il re nemico è su h6 o h7 e la tua torre può raggiungere la colonna h, controlla se il tuo cavallo copre g7. Spesso è tutto lo schema di matto.",
+      "match": [
+        "matto di anastasia",
+        "matto anastasia"
+      ]
+    },
+    "arabian-mate": {
+      "term": "Matto arabo",
+      "what": "Una torre dà matto nell'angolo mentre un cavallo protegge la torre e copre la casa di fuga del re.",
+      "why": "Torre e cavallo sono una coppia letale nell'angolo. Quando il re è su h8, cerca Rh7 o Rg8 supportate da un cavallo su f6 o g6.",
+      "match": [
+        "matto arabo",
+        "matti arabi"
+      ]
+    },
+    "boden-mate": {
+      "term": "Matto di Boden",
+      "what": "Due alfieri su diagonali incrociate danno matto a un re bloccato dai propri pezzi, di solito una torre e un pedone.",
+      "why": "Il matto di Boden appare quando il re nemico è stretto e entrambi i tuoi alfieri lo puntano. Cerca Bxe6 o Ba6 quando le case di fuga sono occupate dai pezzi stessi del difensore.",
+      "match": [
+        "matto di boden",
+        "matto boden"
+      ]
+    },
+    "legals-mate": {
+      "term": "Matto di Légal",
+      "what": "Una trappola con sacrificio di donna: la donna viene data, poi due cavalli e un alfiere danno matto al re esposto.",
+      "why": "Il matto di Légal punisce l'avidità. Se l'avversario prende la tua donna mentre il tuo alfiere e i cavalli possono raggiungere il re, calcola il matto forzato prima di rinunciare alla donna.",
+      "match": [
+        "matto di légal",
+        "matto di legal",
+        "trappola di legal",
+        "trappola di blackburne"
+      ]
+    },
+    "damianos-mate": {
+      "term": "Matto di Damiano",
+      "what": "Una donna dà matto su h7 mentre un pedone o un alfiere la protegge e la torre stessa del difensore blocca l'ultima casa di fuga.",
+      "why": "Quando la colonna h è aperta e un pedone può sostenere h7, il sacrificio di donna su h7 è spesso matto. Controlla che i pezzi stessi del difensore blocchino le case di fuga.",
+      "match": [
+        "matto di damiano",
+        "matto damiano"
+      ]
+    },
+    "grecos-mate": {
+      "term": "Matto di Greco",
+      "what": "Una torre dà matto lungo la colonna h mentre un alfiere copre g8 e un pedone del difensore occupa g7.",
+      "why": "Il matto di Greco è la versione con alfiere del matto di Anastasia. Se il re è incastrato su h8 e il tuo alfiere controlla g8, una torre sulla colonna h finisce il lavoro.",
+      "match": [
+        "matto di greco",
+        "matto greco"
+      ]
+    },
+    "lollis-mate": {
+      "term": "Matto di Lolli",
+      "what": "Una donna dà matto su g7, protetta da un pedone, dopo essersi infiltrata in una posizione di fianchetto rotta.",
+      "why": "Quando il re nemico si nasconde dietro g7 e un pedone può sostenere lì la tua donna, il matto di Lolli è spesso a una mossa. Il pedone è l'eroe: senza di esso la donna si perde.",
+      "match": [
+        "matto di lolli",
+        "matto lolli"
+      ]
+    },
+    "epaulette-mate": {
+      "term": "Matto a spalline",
+      "what": "Il re riceve matto tra due dei suoi stessi pezzi (spesso torri) che bloccano entrambe le case di fuga, come spalline su un'uniforme.",
+      "why": "I propri pezzi possono essere i carcerieri. Prima di infilare il tuo re tra le torri, ricorda che uno scacco lungo la colonna può trasformare quelle torri nella decorazione del matto.",
+      "match": [
+        "matto a spalline",
+        "matto a spallina"
+      ]
+    },
+    "gueridon-mate": {
+      "term": "Matto a coda di rondine",
+      "what": "Una donna dà matto accanto al re mentre i pezzi stessi del re bloccano le case di fuga; chiamato anche matto del guéridon.",
+      "why": "La coda di rondine è un matto a spalline con la donna. Quando il re nemico è chiuso dai propri pezzi, uno scacco di donna al suo fianco può essere matto anche con pochi attaccanti.",
+      "match": [
+        "matto a coda di rondine",
+        "coda di rondine",
+        "matto del guéridon"
+      ]
+    },
+    "opera-mate": {
+      "term": "Matto dell'opera",
+      "what": "Una torre dà matto a un re non arroccato sulla prima traversa mentre un alfiere protegge la torre e i pezzi stessi del re bloccano le uscite.",
+      "why": "Il matto dell'opera è lo schema della famosa partita di Morphy a Parigi. Mostra perché un re non arroccato e un alfiere sulla grande diagonale sono una combinazione pericolosa.",
+      "match": [
+        "matto dell'opera"
+      ]
+    },
+    "morphys-mate": {
+      "term": "Matto di Morphy",
+      "what": "Una torre dà matto lungo la colonna g mentre un alfiere taglia la fuga del re, con un pedone del difensore che blocca l'angolo.",
+      "why": "Il matto di Morphy è il classico finale di torre e alfiere. Quando il re è su h7/h8 e il tuo alfiere controlla g7/g8, cerca uno scacco di torre sulla colonna g.",
+      "match": [
+        "matto di morphy"
+      ]
+    },
+    "pillsburys-mate": {
+      "term": "Matto di Pillsbury",
+      "what": "Una torre dà matto lungo la colonna g mentre un alfiere su h6 o b2 taglia fuori il re; lo schema è un cugino stretto del matto di Morphy.",
+      "why": "Il matto di Pillsbury appare spesso dopo un sacrificio che apre la colonna g. Controlla entrambi gli schemi di Morphy e Pillsbury quando la tua torre arriva su g7 e un alfiere guarda l'angolo.",
+      "match": [
+        "matto di pillsbury"
+      ]
+    },
+    "retis-mate": {
+      "term": "Matto di Réti",
+      "what": "Un alfiere dà matto da d8 (o una casa simile) mentre i pedoni del difensore bloccano le case di fuga e i raggi X dell'alfiere coprono un'altra casa di fuga.",
+      "why": "Il matto di Réti ricorda che un alfiere può dare matto a un re affollato. Cerca Bd8 quando il re nemico è su c7 e i suoi stessi pedoni gli tolgono le uscite.",
+      "match": [
+        "matto di réti",
+        "matto di reti"
+      ]
+    },
+    "hook-mate": {
+      "term": "Matto a uncino",
+      "what": "Una torre dà matto accanto al re mentre un cavallo protegge la torre e un pedone protegge il cavallo e copre una casa di fuga.",
+      "why": "Il matto a uncino mostra come tre pezzi cooperano con quasi niente. Quando torre, cavallo e pedone formano un uncino vicino al re nemico, il matto può apparire dal nulla.",
+      "match": [
+        "matto a uncino",
+        "matto dell'uncino"
+      ]
+    },
+    "blackburnes-mate": {
+      "term": "Matto di Blackburne",
+      "what": "Due alfieri e un cavallo danno matto a un re arroccato: un alfiere dà scacco su h7 mentre l'altro copre le case di fuga e il cavallo protegge l'alfiere che dà scacco.",
+      "why": "Il matto di Blackburne è raro ma memorabile. Quando entrambi gli alfieri e un cavallo puntano al re arroccato, calcola Bh7+ anche se sembra un sacrificio.",
+      "match": [
+        "matto di blackburne"
+      ]
+    },
+    "dovetail-mate": {
+      "term": "Matto a coda di rondine",
+      "what": "Una donna dà matto a un re chiuso su tre lati, con la donna protetta e i pezzi stessi del re che chiudono le ultime uscite; chiamato anche matto di Cozio.",
+      "why": "La coda di rondine è un matto di donna che quasi non ha bisogno di supporto. Quando il re nemico è sul bordo e i suoi pezzi bloccano le diagonali, cerca uno scacco di donna al suo fianco.",
+      "match": [
+        "matto a coda di rondine",
+        "matto di cozio"
+      ]
+    },
+    "corridor-mate": {
+      "term": "Matto del corridoio",
+      "what": "Un re riceve matto lungo una traversa, colonna o diagonale da cui non può uscire perché il corridoio è chiuso a entrambe le estremità.",
+      "why": "Il matto della prima traversa è un matto del corridoio, ma i corridoi vanno in ogni direzione. Prima di rilassarti, controlla se il tuo re è intrappolato anche su una colonna o diagonale.",
+      "match": [
+        "matto del corridoio",
+        "matti del corridoio"
+      ]
+    },
+    "max-langes-mate": {
+      "term": "Matto di Max Lange",
+      "what": "Una donna dà matto su g8 mentre un alfiere la protegge e copre g6; il pedone del difensore blocca h6.",
+      "why": "Il matto di Max Lange è un finale di donna e alfiere. Quando il re è su h7 e il tuo alfiere controlla g6/g8, cerca Qg8+ — l'alfiere fa il lavoro silenzioso.",
+      "match": [
+        "matto di max lange"
+      ]
+    },
+    "mayets-mate": {
+      "term": "Matto di Mayet",
+      "what": "Una torre dà matto accanto al re, protetta da un alfiere lontano, mentre i pedoni del re bloccano le case di fuga.",
+      "why": "Il matto di Mayet è la versione sulla colonna h del matto dell'opera. Quando una torre atterra accanto al re e un alfiere la difende da lontano, i pedoni del difensore completano spesso la trappola.",
+      "match": [
+        "matto di mayet"
+      ]
+    },
+    "david-and-goliath-mate": {
+      "term": "Matto di Davide e Golia",
+      "what": "Un umile pedone dà scacco matto, con i pedoni del re nemico e i pezzi attaccanti che tolgono ogni via di fuga.",
+      "why": "Non dare mai per scontato che solo i pezzi grossi diano matto. Quando il re nemico è su g5 o h5 e il tuo pedone può avanzare con scacco, conta le uscite — il pezzo più piccolo può finire la partita.",
+      "match": [
+        "matto di davide e golia",
+        "davide e golia",
+        "matto del pedone"
+      ]
+    },
+    "kill-box-mate": {
+      "term": "Matto della scatola",
+      "what": "Una torre dà matto accanto al re mentre la donna la sostiene e forma una scatola tre per tre senza case di fuga.",
+      "why": "La scatola è uno schema di donna e torre. Quando il re nemico è sul bordo e la tua donna e torre possono circondarlo, cerca uno scacco di torre protetto dalla donna.",
+      "match": [
+        "matto della scatola",
+        "scatola mortale"
+      ]
+    },
+    "scholars-mate": {
+      "term": "Matto dello scolaro",
+      "what": "Il matto in quattro mosse con Qh5 e Bc4 contro f7, la casa più debole del campo nero.",
+      "why": "Il matto dello scolaro non è un'apertura forte, ma la minaccia è reale. Difendi f7, non bloccare l'uscita della tua donna e puniscilo sviluppando con tempo.",
+      "match": [
+        "matto dello scolaro",
+        "matto del barbiere",
+        "matto in quattro mosse"
+      ]
+    },
+    "fools-mate": {
+      "term": "Matto dello sciocco",
+      "what": "Il matto più veloce possibile: il bianco indebolisce il re con f3 e g4, e il nero dà matto con Qh4.",
+      "why": "Il matto dello sciocco è un avvertimento di due mosse: non spingere i pedoni davanti al tuo re senza motivo. Se vedi f3/g4, cerca Qh4 immediatamente.",
+      "match": [
+        "matto dello sciocco",
+        "matto in due mosse"
+      ]
+    },
+    "mate-in-n": {
+      "term": "Matto in N",
+      "what": "Un matto forzato in un numero stabilito di mosse, qualunque cosa provi il difensore.",
+      "why": "I problemi di matto in N allenano il calcolo esatto: ogni mossa deve essere uno scacco forzato o una minaccia, e ogni risposta del difensore deve essere coperta. Conta le mosse, non i pezzi.",
+      "match": [
+        "matto in n",
+        "matto in 2",
+        "matto in 3",
+        "matto in 4",
+        "matto in due",
+        "matto in tre"
+      ]
+    },
+    "self-stalemate": {
+      "term": "Stallo volontario",
+      "what": "Un giocatore senza mosse legali e non in scacco è in stallo; lo stallo volontario è dirigersi deliberatamente in quella posizione per salvare una partita persa.",
+      "why": "Quando stai perdendo, lo stallo vale mezzo punto. Cerca un modo per dare via il tuo ultimo pezzo mobile o bloccare il tuo stesso re, così che il materiale extra dell'avversario diventi inutile.",
+      "match": [
+        "stallo volontario",
+        "auto-stallo",
+        "autostallo"
+      ]
+    },
+    "king-attraction": {
+      "term": "Attrazione del re",
+      "what": "Un sacrificio che trascina il re su una casa dove una forchetta, un attacco scoperto o uno schema di matto diventa possibile.",
+      "why": "Il re è un obiettivo che non può rifiutare una cattura. Quando ti serve su h7, g7 o un'altra casa, offri qualcosa su quella casa e calcola il seguito.",
+      "match": [
+        "attrazione del re",
+        "attirare il re",
+        "trascinare il re"
+      ]
+    },
+    "battery": {
+      "term": "Batteria",
+      "what": "Due o più tuoi pezzi sulla stessa linea, puntati sullo stesso obiettivo, così che il pezzo davanti sostiene quello dietro.",
+      "why": "Una batteria raddoppia la forza su una linea. Prima di attaccare, metti la donna dietro l'alfiere o la torre sulla stessa colonna o diagonale; il pezzo davanti diventa molto più difficile da difendere.",
+      "match": [
+        "batteria",
+        "batterie",
+        "batteria di donna"
+      ]
+    },
+    "alignment": {
+      "term": "Allineamento",
+      "what": "Due pezzi nemici sulla stessa linea, pronti a essere colpiti da un'inchiodatura, un'infilata o raggi X.",
+      "why": "Prima di cercare tattiche, guarda le linee: re e donna su una colonna, torre e alfiere su una diagonale. L'allineamento è la materia prima delle tattiche di linea.",
+      "match": [
+        "allineamento",
+        "allineamenti",
+        "pezzi allineati"
+      ]
+    },
+    "poisoned-pawn": {
+      "term": "Pedone avvelenato",
+      "what": "Un pedone che sembra gratis da prendere ma porta il pezzo avido in una tattica perdente o in una posizione persa.",
+      "why": "Un pedone gratis è una domanda, non un regalo. Prima di prenderlo, controlla cosa si apre: una colonna, una diagonale, una forchetta. Se il pedone è difeso da tattiche piuttosto che da pezzi, lascialo stare.",
+      "match": [
+        "pedoni avvelenati",
+        "pedone b2 avvelenato",
+        "pedone g2 avvelenato"
+      ]
+    },
+    "trap": {
+      "term": "Trappola",
+      "what": "Una posizione in cui una mossa dall'aspetto naturale perde forzatamente contro una tattica nascosta.",
+      "why": "Le trappole non sono fortuna: sono posizioni in cui la mossa più allettante dell'avversario è cattiva. Preparale controllando la casa allettante, e controllale prima di abboccare.",
+      "match": [
+        "trappola",
+        "trappole",
+        "tendere una trappola",
+        "intrappolare"
+      ]
+    },
+    "cross-check": {
+      "term": "Controscacco",
+      "what": "Rispondere a uno scacco con uno scacco proprio, spesso l'unico modo per mantenere l'iniziativa.",
+      "why": "Quando sei in scacco, non solo fuggire: guarda se puoi restituire lo scacco. Un controscacco può guadagnare il tempo necessario per scappare e persino trasformare la difesa in attacco.",
+      "match": [
+        "controscacco",
+        "controscacchi",
+        "scacco di ritorno"
+      ]
+    },
+    "mating-net": {
+      "term": "Rete di matto",
+      "what": "Un insieme di case controllate e pezzi che non lascia scampo al re nemico, anche prima che arrivi lo scacco finale.",
+      "why": "Costruisci la rete prima di dare lo scacco. Se ogni casa di fuga è coperta prima, il matto diventa una formalità; altrimenti il re scappa.",
+      "match": [
+        "rete di matto",
+        "reti di matto",
+        "rete mattatrice"
+      ]
+    },
+    "king-hunt": {
+      "term": "Caccia al re",
+      "what": "Un attacco forzante che insegue il re nemico attraverso la scacchiera con scacchi e sacrifici fino al matto o al guadagno di materiale.",
+      "why": "La caccia al re è calcolo, non coraggio. Ogni scacco deve essere sicuro per il tuo re; se la caccia esaurisce gli scacchi, il materiale sacrificato è semplicemente perso.",
+      "match": [
+        "caccia al re",
+        "cacciare il re"
+      ]
+    },
+    "mate-threat": {
+      "term": "Minaccia di matto",
+      "what": "Una posizione in cui il matto è minacciato alla mossa successiva, costringendo l'avversario a spendere una mossa per difendersi.",
+      "why": "Una minaccia di matto è una macchina di tempi: mentre l'avversario difende, tu migliori un altro pezzo o vinci materiale altrove. Conta sempre se la minaccia è davvero inarrestabile.",
+      "match": [
+        "minaccia di matto",
+        "minacce di matto",
+        "minacciando matto"
+      ]
+    },
+    "sham-sacrifice": {
+      "term": "Finto sacrificio",
+      "what": "Un sacrificio che non è davvero un sacrificio: il materiale torna immediatamente, di solito con gli interessi.",
+      "why": "Non scartare una mossa solo perché perde un pezzo per un momento. Se la ripresa è forzata e finisci in vantaggio, è un finto sacrificio — conta il materiale alla fine, non in mezzo.",
+      "match": [
+        "finto sacrificio",
+        "pseudo-sacrificio",
+        "sacrificio temporaneo"
+      ]
+    },
+    "counting": {
+      "term": "Conteggio",
+      "what": "Contare gli attaccanti e i difensori di una casa o di un pezzo per vedere chi vince la sequenza di catture.",
+      "why": "Prima di buttarti su una casa, conta: quanti attaccanti, quanti difensori, e in che ordine arrivano. Il lato che cattura per ultimo di solito vince lo scambio.",
+      "match": [
+        "conteggio",
+        "contare gli attaccanti",
+        "contare i difensori"
+      ]
+    },
+    "en-prise": {
+      "term": "En prise",
+      "what": "Un pezzo è en prise quando è attaccato e può essere catturato, che sia difeso o no.",
+      "why": "Cercare i pezzi en prise è l'abitudine tattica più veloce. Prima di ogni mossa, elenca cosa è attaccato — prima i tuoi, poi quelli dell'avversario.",
+      "match": [
+        "en prise",
+        "pezzo en prise",
+        "pezzi en prise"
+      ]
+    },
+    "self-block": {
+      "term": "Autoblocco",
+      "what": "Un pezzo del re blocca la casa di cui ha bisogno per scappare, trasformando una posizione sicura in matto.",
+      "why": "I tuoi stessi pezzi fanno parte della prigione del re. Prima di infilare una torre o un cavallo accanto al re, chiediti se blocca l'unica casa di fuga.",
+      "match": [
+        "autoblocco",
+        "auto-blocco",
+        "blocco proprio"
+      ]
+    },
+    "escape-square": {
+      "term": "Casa di fuga",
+      "what": "Una casa su cui il re può muoversi quando è in scacco; coprirle tutte è ciò che trasforma uno scacco in matto.",
+      "why": "Quando attacchi il re, elenca le sue case di fuga prima di dare scacco. Se non puoi coprirle, lo scacco è solo uno scacco; se puoi, è matto.",
+      "match": [
+        "casa di fuga",
+        "case di fuga",
+        "casa di scampo"
+      ]
+    },
+    "luft": {
+      "term": "Luft",
+      "what": "Dare al re una casa di fuga muovendo un pedone davanti a lui, di solito h6 o h3.",
+      "why": "Il luft è un'assicurazione economica contro i matti di prima traversa. Fai la mossa prima che arrivino i pezzi pesanti; quando la torre atterra sulla prima traversa, è troppo tardi.",
+      "match": [
+        "luft",
+        "mossa di luft",
+        "fare luft",
+        "aria al re"
+      ]
+    },
+    "back-rank-weakness": {
+      "term": "Debolezza della prima traversa",
+      "what": "La vulnerabilità creata quando i pedoni del re bloccano la sua fuga lungo la prima traversa.",
+      "why": "Ogni re arroccato inizia con una debolezza di prima traversa. Correggila con il luft o un difensore prima che arrivino la torre o la donna avversaria; non aspettare la minaccia di matto.",
+      "match": [
+        "debolezza della prima traversa",
+        "prima traversa debole",
+        "debolezza di prima traversa"
+      ]
+    },
+    "tactical-motif": {
+      "term": "Motivo tattico",
+      "what": "Uno schema ricorrente di pezzi e case — forchetta, inchiodatura, infilata, attacco scoperto — che impari a riconoscere all'istante.",
+      "why": "I giocatori forti non calcolano più in fretta; riconoscono i motivi più in fretta. Impara gli schemi per nome, e la stessa posizione ti griderà la tattica.",
+      "match": [
+        "motivo tattico",
+        "motivi tattici",
+        "schema tattico"
+      ]
+    },
+    "mating-pattern": {
+      "term": "Schema di matto",
+      "what": "Una disposizione con nome di pezzi che dà scacco matto, come il matto arabo, di Boden o soffocato.",
+      "why": "Conoscere gli schemi di matto trasforma l'attacco vago in obiettivi concreti. Quando vedi la disposizione dei pezzi, sai quale sacrificio o scacco produce matto.",
+      "match": [
+        "schema di matto",
+        "schemi di matto",
+        "motivo di matto"
+      ]
+    },
+    "philidors-legacy": {
+      "term": "Lascito di Philidor",
+      "what": "La classica sequenza del matto soffocato: Qg8+! Rxg8, poi Nf7#, con il re soffocato dai propri pezzi.",
+      "why": "Il lascito di Philidor è lo schema da conoscere a memoria. Quando il re nemico è su h8 e la sua torre su f8, Qg8+ è spesso il sacrificio vincente.",
+      "match": [
+        "lascito di philidor",
+        "eredità di philidor",
+        "matto di philidor"
+      ]
+    },
+    "forking-check": {
+      "term": "Scacco-forchetta",
+      "what": "Uno scacco che attacca anche un altro pezzo, così l'avversario deve rispondere allo scacco e poi perde il secondo obiettivo.",
+      "why": "Lo scacco-forchetta è la forchetta più sicura perché l'avversario non ha tempo di salvare l'altro pezzo. Cerca prima gli scacchi di cavallo: sono quelli che fanno forchetta più naturalmente.",
+      "match": [
+        "scacco-forchetta",
+        "scacco forchetta",
+        "forchetta con scacco"
+      ]
+    },
+    "fork-trick": {
+      "term": "Trucco della forchetta",
+      "what": "Un'idea di apertura in cui una spinta di pedone dà forchetta a due pezzi sviluppati, riguadagnando il pedone con posizione migliore.",
+      "why": "Il trucco della forchetta è il motivo per cui non dovresti sviluppare due pezzi su case che un pedone può colpire. Quando vedi Bc4 e Ne4, cerca ...d5.",
+      "match": [
+        "trucco della forchetta",
+        "forchetta di pedone in apertura"
+      ]
+    },
+    "discovered-defence": {
+      "term": "Difesa scoperta",
+      "what": "Muovere un pezzo fuori da una linea scopre un difensore dietro di esso, così un pezzo attaccato è improvvisamente protetto.",
+      "why": "Anche la difesa può essere scoperta. Quando il tuo pezzo è attaccato, controlla se muovere un altro pezzo dalla linea dietro crea un difensore — quella mossa può anche creare una minaccia.",
+      "match": [
+        "difesa scoperta",
+        "difese scoperte"
+      ]
+    },
+    "queen-sacrifice": {
+      "term": "Sacrificio di donna",
+      "what": "Dare la donna per un matto forzato o un attacco vincente; il sacrificio più spettacolare degli scacchi.",
+      "why": "Un sacrificio di donna deve essere calcolato fino in fondo. Se il seguito non è forzato, hai semplicemente perso il tuo pezzo più forte; se lo è, la partita è finita.",
+      "match": [
+        "sacrificio di donna",
+        "sacrifici di donna",
+        "sacrificare la donna"
+      ]
+    },
+    "drawing-combination": {
+      "term": "Combinazione di patta",
+      "what": "Una sequenza forzata il cui obiettivo è la patta: scacco perpetuo, stallo o una fortezza che non si può rompere.",
+      "why": "Quando stai peggio, cambia obiettivo: smetti di giocare per vincere e calcola per la patta. Un perpetuo o uno stallo è un risultato pieno da una posizione persa.",
+      "match": [
+        "combinazione di patta",
+        "combinazioni di patta",
+        "linea di patta"
+      ]
+    },
+    "mating-combination": {
+      "term": "Combinazione di matto",
+      "what": "Una sequenza forzante di scacchi e sacrifici che finisce in scacco matto.",
+      "why": "Le combinazioni di matto si calcolano all'indietro: parti dallo schema di matto finale, poi trova le mosse forzanti che ci arrivano. Ogni mossa deve essere scacco o minaccia di matto.",
+      "match": [
+        "combinazione di matto",
+        "combinazioni di matto"
+      ]
+    },
+    "anderssens-mate": {
+      "term": "Matto di Anderssen",
+      "what": "Una torre dà matto lungo l'ottava traversa, sostenuta da un pedone (spesso a sua volta difeso), con il re intrappolato nell'angolo.",
+      "why": "Il matto di Anderssen è il matto della colonna h con supporto di pedone. Quando la tua torre raggiunge h8 e un pedone la protegge, il re difensore non ha dove andare.",
+      "match": [
+        "matto di anderssen"
+      ]
+    },
+    "suffocation-mate": {
+      "term": "Matto di soffocazione",
+      "what": "Un cavallo dà scacco al re mentre un alfiere o una donna tolgono le case di fuga, lasciando il re soffocato.",
+      "why": "La soffocazione è la versione con cavallo di una rete di matto. Quando il re è incastrato e il tuo cavallo può dare scacco, controlla se un alfiere o una torre copre la casa di fuga rimanente.",
+      "match": [
+        "matto di soffocazione",
+        "matto per soffocazione"
+      ]
+    },
+    "damianos-bishop-mate": {
+      "term": "Matto dell'alfiere di Damiano",
+      "what": "Una donna dà matto su h7 mentre un alfiere la protegge da lontano; i pezzi stessi del re bloccano le ultime case.",
+      "why": "Il matto dell'alfiere di Damiano è la versione con alfiere del matto di Damiano. Quando la colonna h è aperta e un alfiere può proteggere h7, lo scacco di donna può essere matto.",
+      "match": [
+        "matto dell'alfiere di damiano"
+      ]
+    },
+    "corner-mate": {
+      "term": "Matto dell'angolo",
+      "what": "Un cavallo dà matto a un re intrappolato nell'angolo, con una torre o donna e un pedone che tolgono le case di fuga.",
+      "why": "Il matto dell'angolo è un finale di cavallo comune. Quando il re nemico è su h8/h7 e il tuo cavallo può raggiungere f7 o g6, conta le uscite prima di sacrificare qualcosa.",
+      "match": [
+        "matto dell'angolo",
+        "matti dell'angolo"
+      ]
+    },
+    "triangle-mate": {
+      "term": "Matto del triangolo",
+      "what": "Una donna dà matto accanto al re, sostenuta da una torre a due case sulla stessa colonna; donna, torre e re formano un triangolo.",
+      "why": "Il matto del triangolo è uno schema di donna e torre. Quando la tua torre e la donna si allineano su una colonna vicino al re nemico, la donna può dare matto davanti alla torre.",
+      "match": [
+        "matto del triangolo",
+        "matti del triangolo"
+      ]
+    },
+    "vukovic-mate": {
+      "term": "Matto di Vuković",
+      "what": "Una torre protetta dà matto al re sul bordo mentre un cavallo copre le restanti case di fuga.",
+      "why": "Il matto di Vuković è lo schema della Partita del Secolo di Fischer. Quando una torre può dare scacco al re sul bordo e il tuo cavallo copre le case di fuga, il matto è spesso a una mossa.",
+      "match": [
+        "matto di vuković",
+        "matto di vukovic"
+      ]
+    },
+    "blind-swine-mate": {
+      "term": "Matto dei maiali ciechi",
+      "what": "Due torri connesse sulla settima traversa danno matto a un re arroccato, con i pezzi del difensore che bloccano le uscite.",
+      "why": "Due torri sulla settima traversa si chiamano maiali ciechi perché mangiano tutto. Quando entrambe le torri raggiungono la settima, cerca un matto sull'ottava o la cattura dei pezzi difensori.",
+      "match": [
+        "matto dei maiali ciechi",
+        "maiali ciechi",
+        "maiale cieco"
+      ]
+    },
+    "balestra-mate": {
+      "term": "Matto della balestra",
+      "what": "Un alfiere dà scacco matto mentre la donna taglia le uscite diagonali e verticali del re.",
+      "why": "La balestra è un matto di donna e alfiere: l'alfiere dà scacco, la donna contiene. Quando il tuo alfiere può dare scacco a un re incastrato e la tua donna copre le uscite, cerca Bxf7 o Bc6.",
+      "match": [
+        "matto della balestra",
+        "matto balestra"
+      ]
+    }
+  }
+}

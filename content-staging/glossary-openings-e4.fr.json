@@ -1,0 +1,1254 @@
+{
+  "glossary": {
+    "ruy-lopez": {
+      "term": "Espagnole",
+      "what": "L'ouverture 1.e4 e5 où les Blancs développent le fou en b5 et font pression sur le cavalier qui défend e5.",
+      "why": "Elle pose une question aux Noirs dès le troisième coup et garde le centre blanc flexible, ce qui permet de presser longtemps sans affaiblir votre roi.",
+      "features": "On la reconnaît au Fb5 qui attaque le cavalier c6. Les Blancs construisent avec c3, d4 et O-O ; les Noirs choisissent ...a6 puis ...Cf6 ou ...d6. Le fou recule souvent en a4 ou b3, et la colonne a cache le piège de l'Arche de Noé, où ...c5 et ...c4 peuvent piéger le fou.",
+      "match": [
+        "ruy lopez",
+        "ruy lópez",
+        "ouverture espagnole"
+      ]
+    },
+    "berlin-defence": {
+      "term": "Défense Berlin",
+      "what": "La ligne de la Ruy Lopez 3...Nf6, qui invite à un échange précoce en e5 et souvent à un échange de dames.",
+      "why": "Elle donne aux Noirs une structure solide et évite les lentes manœuvres de la Ruy fermée, ce qui convient aux joueurs qui préfèrent des plans clairs et des finales.",
+      "features": "Après 4.O-O Nxe4 5.d4 Nd6 6.Bxc6 dxc6 7.dxe5 Nf5 8.Qxd8+ Kxd8, le roi noir est en sécurité et la paire de fous compense les pions c doublés. Les Blancs essaient Rd1, h3 et une majorité à l'aile roi ; les Noirs visent ...Ke7, ...Be7 et ...Ne7.",
+      "match": [
+        "défense berlin",
+        "berlin",
+        "variante berlin"
+      ]
+    },
+    "marshall-attack": {
+      "term": "Attaque Marshall",
+      "what": "Le sacrifice de pion 8...d5 des Noirs contre la Ruy Lopez fermée, nommé d'après Frank Marshall.",
+      "why": "Il transforme une Ruy tranquille en course : les Noirs donnent un pion pour la paire de fous et une attaque durable, donc les Blancs ne peuvent pas jouer la Ruy fermée en pilote automatique.",
+      "features": "Après 8.c3 d5 9.exd5 Nxd5 10.Nxe5 Nxe5 11.Rxe5 c6, les Noirs obtiennent deux fous et une pression sur e1. Les Blancs doivent rendre le matériel avec d4 ou défendre précisément ; le coup 8.a4 évite le gambit.",
+      "match": [
+        "attaque marshall",
+        "gambit marshall"
+      ]
+    },
+    "ruy-lopez-exchange": {
+      "term": "Ruy Lopez échangée",
+      "what": "La ligne de la Ruy Lopez 4.Bxc6 dxc6, où les Blancs échangent fou contre cavalier et les Noirs acceptent des pions c doublés.",
+      "why": "Elle supprime la tension immédiatement et donne aux Noirs la paire de fous, donc les Blancs doivent utiliser leur saine majorité de pions 4-3 à l'aile roi en finale.",
+      "features": "Les pions c doublés des Noirs sont lents plutôt que faibles. Les Blancs jouent d4, Nc3 et Be3, puis avancent les pions de l'aile roi ; les Noirs utilisent la paire de fous et ...f6 ou ...Be6 pour s'activer. La finale est tout l'enjeu.",
+      "match": [
+        "ruy lopez échangée",
+        "variante d'échange de la ruy lopez"
+      ]
+    },
+    "open-ruy-lopez": {
+      "term": "Ruy Lopez ouverte",
+      "what": "La ligne tranchante de la Ruy Lopez où les Noirs capturent en e4 avec le cavalier, à partir de 5...Nxe4 6.d4 b5.",
+      "why": "Les Noirs prennent e4 et le maintiennent avec ...b5, donc les deux camps doivent connaître des lignes concrètes ; c'est l'opposé de la Ruy fermée lente.",
+      "features": "Après 7.Bb3 d5 8.dxe5 Be6, le cavalier noir en e4 est monstrueux. Les Blancs jouent c3 et Qe2 ou Re1 pour le défier, tandis que les Noirs défendent avec ...Bc5 et ...Qd7. Les tactiques autour de d4 et f2 sont constantes.",
+      "match": [
+        "ruy lopez ouverte",
+        "espagnole ouverte"
+      ]
+    },
+    "closed-ruy-lopez": {
+      "term": "Ruy Lopez fermée",
+      "what": "La configuration principale de la Ruy Lopez avec 5...Be7 6.Re1 b5 7.Bb3 d6 8.c3 O-O, où les deux camps manœuvrent avant le contact.",
+      "why": "C'est la bataille stratégique classique : les Blancs construisent lentement un grand centre tandis que les Noirs préparent ...c5 ou ...Na5, ce qui enseigne la planification à long terme.",
+      "features": "Les deux camps roquent du côté roi ; les pions blancs en c3 et d4 font face à ...c5 des Noirs. Le fou de cases claires noir va en b7 ou g4, et les manœuvres peuvent durer vingt coups. Surveillez ...c5xd4 et la poussée d'espace d4-d5.",
+      "match": [
+        "ruy lopez fermée",
+        "espagnole fermée"
+      ]
+    },
+    "breyer-defence": {
+      "term": "Défense Breyer",
+      "what": "Le regroupement de la Ruy Lopez 9...Nb8, suivi de ...Nbd7, ...Bb7 et ...c5.",
+      "why": "Les Noirs reculent le cavalier pour le redéployer, en gardant une coquille solide tout en préparant ...c5 ; cela évite la simplification précoce et est difficile à fissurer.",
+      "features": "Reconnaissez ...Nb8 et ...Nbd7 avec ...Bb7. Les Noirs concèdent de l'espace mais gardent une position flexible et solide. Les Blancs essaient d4-d5 ou a4 pour ouvrir des lignes ; les Noirs répondent par ...c5 et ...Re8.",
+      "match": [
+        "défense breyer",
+        "breyer",
+        "variante breyer"
+      ]
+    },
+    "zaitsev-variation": {
+      "term": "Variante Zaïtsev",
+      "what": "La ligne de l'Espagnole 9...Fb7, fianchetto du fou clair pour faire pression sur e4.",
+      "why": "Elle est plus active que la Breyer : le fou en b7 vise e4 et soutient ...c5, donc les Noirs se battent pour l'initiative plutôt que de simplement survivre.",
+      "features": "Les Noirs jouent ...Fb7, ...Te8 et ...Ff8, puis ...c5, avec le fou en b7 qui vise e4. La poussée d4-d5 des Blancs est le principal gain d'espace ; attention aux tactiques sur e4 et sur la colonne a après ...c5.",
+      "match": [
+        "variante zaitsev",
+        "défense zaitsev",
+        "zaïtsev"
+      ]
+    },
+    "schliemann-defence": {
+      "term": "Défense Schliemann",
+      "what": "Le contre-gambit de la Ruy Lopez 3...f5, qui attaque e4 immédiatement.",
+      "why": "Les Noirs acceptent un roi affaibli pour des pièces actives et une colonne f ouverte, c'est donc une bonne arme de surprise quand il faut jouer pour gagner.",
+      "features": "Après 4.Nc3 fxe4 5.Nxe4 d5, les Noirs obtiennent un centre fort mais une colonne e ouverte. Les Blancs ont des idées Nxf6+ et Qh5+ ; les Noirs doivent roquer prudemment ou pas du tout. Une défense précise est requise.",
+      "match": [
+        "défense schliemann",
+        "schliemann",
+        "gambit schliemann"
+      ]
+    },
+    "steinitz-defence": {
+      "term": "Défense Steinitz",
+      "what": "La ligne de la Ruy Lopez 3...d6, défendant e5 avec le pion.",
+      "why": "Elle est solide mais passive : les Noirs acceptent une position à l'étroit, ce qui convient aux joueurs qui aiment défendre et contre-attaquer plus tard.",
+      "features": "Le fou f8 des Noirs est enfermé, et les Blancs jouent d4 et Bxc6 pour construire un bon centre. Les Noirs fianchettent souvent ou jouent ...f5 plus tard ; évitez de vous faire étouffer sans contre-jeu.",
+      "match": [
+        "défense steinitz",
+        "steinitz",
+        "variante steinitz"
+      ]
+    },
+    "cozio-defence": {
+      "term": "Défense Cozio",
+      "what": "La ligne de l'Espagnole 3...Cge7, défendant e5 avec le cavalier depuis e7.",
+      "why": "Elle garde les pions noirs intacts et évite les pions doublés après Fxc6, mais le cavalier en e7 est passif.",
+      "features": "Les Noirs préparent ...Cg6 ou ...d6 et gardent ...c6 disponible. Les Blancs jouent d4 et Fg5 ; le cavalier e7 est passif et peut devenir une cible après que les Blancs ouvrent le centre.",
+      "match": [
+        "défense cozio",
+        "cozio",
+        "variante cozio"
+      ]
+    },
+    "bird-defence": {
+      "term": "Défense Bird",
+      "what": "La ligne de l'Espagnole 3...Cd4, attaquant le fou b5 avec le cavalier.",
+      "why": "Les Noirs tentent de gagner du temps en frappant le fou, mais le cavalier peut être chassé par c3 et les Blancs obtiennent un centre fort.",
+      "features": "Après 4.Cxd4 exd4 5.O-O, les Blancs ont un meilleur développement et le pion d4 noir est une cible. Les Blancs jouent c3 pour le miner ; les Noirs doivent se développer rapidement avec ...c6 et ...d5.",
+      "match": [
+        "défense bird",
+        "bird",
+        "variante bird"
+      ]
+    },
+    "ruy-chigorin-defence": {
+      "term": "Défense Tchigorine",
+      "what": "La ligne de la Ruy Lopez 9...Na5, redéployant le cavalier en c4 ou b7 pour attaquer le fou b3.",
+      "why": "Les Noirs échangent le fort fou de cases claires blanc et soutiennent ...c5, c'est donc un moyen pratique d'émousser la pression à long terme des Blancs.",
+      "features": "Le cavalier va ...Na5-...c4 ou ...Na5-...b7 ; les Noirs jouent ...c5 et ...Bd7. Les Blancs répondent souvent par d4-d5 et Bc2, en gardant le fou ; le cavalier en c4 peut être piégé par b3 et a4.",
+      "match": [
+        "défense tchigorine",
+        "tchigorine",
+        "variante tchigorine"
+      ]
+    },
+    "archangel-variation": {
+      "term": "Variante Archange",
+      "what": "La ligne de la Ruy Lopez 5...b5 6.Bb3 Bb7, fianchetto précoce du fou de cases claires.",
+      "why": "Les Noirs font pression sur e4 avec le fou et acceptent un flanc dame plus lâche, c'est donc une réponse combative à la Ruy fermée.",
+      "features": "Le fou b7 est la pièce clé ; les Noirs jouent ...d6, ...Be7 et ...c5. Les Blancs construisent avec c3, d4 et Re1. Surveillez le pion e4 et la colonne a après ...b5-b4.",
+      "match": [
+        "variante archange",
+        "défense archange",
+        "archangel"
+      ]
+    },
+    "giuoco-piano": {
+      "term": "Giuoco Piano",
+      "what": "La ligne de la partie italienne 3...Bc5 4.c3, où les Blancs préparent d4 pour construire un grand centre.",
+      "why": "C'est la bataille italienne classique : les Blancs obtiennent de l'espace et un centre fort, les Noirs des pièces actives et une pression sur d4.",
+      "features": "Après 4...Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3, les Blancs ont un pion d4 isolé mais des pièces actives. Les Noirs attaquent d4 avec ...Bb4+ et ...Ne4 ; les Blancs jouent d5 ou Be3. Surveillez le clouage sur c3.",
+      "match": [
+        "giuoco piano",
+        "partie italienne"
+      ]
+    },
+    "giuoco-pianissimo": {
+      "term": "Giuoco Pianissimo",
+      "what": "La ligne de la partie italienne 4.d3, une construction lente avec c3, Nbd2, Re1 et d4 plus tard.",
+      "why": "Elle évite les tactiques précoces et permet de surclasser positionnellement un adversaire plus faible, ce qui convient aux joueurs qui n'aiment pas la théorie.",
+      "features": "Les deux fous restent en c4 et c5. Les Blancs manœuvrent Nbd2-f1-g3 ; les Noirs jouent ...d6, ...a6 et ...O-O. Le premier contact vient souvent avec d4 ou ...d5, et le camp qui le prépare mieux gagne le centre.",
+      "match": [
+        "giuoco pianissimo",
+        "pianissimo"
+      ]
+    },
+    "evans-gambit": {
+      "term": "Gambit Evans",
+      "what": "Le gambit de la partie italienne 4.b4, offrant le pion b pour dévier le fou noir en c5.",
+      "why": "Les Blancs obtiennent un grand centre et un développement rapide pour un pion, c'est donc un vrai gambit qui punit le jeu passif, pas un piège.",
+      "features": "Après 4...Bxb4 5.c3 Ba5 6.d4 exd4 7.O-O, les Blancs ont des lignes ouvertes et un avantage de développement. Les Noirs doivent rendre le pion avec ...d6 ou ...dxc3 au bon moment ; évitez les gaffes gourmandes ...Nxe4.",
+      "match": [
+        "gambit evans"
+      ]
+    },
+    "evans-gambit-declined": {
+      "term": "Gambit Evans refusé",
+      "what": "La ligne du gambit Evans 4...Bb6, où les Noirs gardent le fou et refusent le pion.",
+      "why": "Les Noirs évitent les lignes ouvertes des Blancs mais donnent de l'espace aux Blancs avec b5 et a4, donc la position est plus calme mais pas égale.",
+      "features": "Les Blancs jouent a4 et b5 pour gagner de l'espace à l'aile dame, puis se développent avec d4 et O-O. Les Noirs développent ...Nf6, ...d6 et ...O-O ; l'espace à l'aile dame est le principal atout des Blancs.",
+      "match": [
+        "gambit evans refusé",
+        "evans refusé"
+      ]
+    },
+    "two-knights-defence": {
+      "term": "Défense des Deux Cavaliers",
+      "what": "La ligne de la Partie Italienne 3...Cf6, développant le cavalier et attaquant e4.",
+      "why": "Les Noirs invitent 4.Cg5 et des tactiques tranchantes, c'est donc une réponse combative à l'Italienne ; les Blancs peuvent aussi jouer 4.d3 pour une partie calme.",
+      "features": "Le Cg5 des Blancs frappe f7 ; les Noirs choisissent ...d5 (principal), ...Fc5 (Traxler) ou ...Cd4 (coup de Blackburne). Les deux camps doivent connaître la théorie ; sinon jouez 4.d3 et gardez la position calme.",
+      "match": [
+        "défense des deux cavaliers",
+        "deux cavaliers",
+        "variante des deux cavaliers"
+      ]
+    },
+    "fried-liver-attack": {
+      "term": "Attaque du foie frit",
+      "what": "Le sacrifice de cavalier 6.Cxf7 dans la défense des deux cavaliers après 4.Cg5 d5 5.exd5 Cxd5.",
+      "why": "Elle entraîne le roi noir au centre et gagne du matériel ou mate si les Noirs sont négligents, c'est donc une arme classique de niveau club.",
+      "features": "Après 6...Rxf7 7.Df3+ Re6 8.Cc3, les Blancs attaquent le cavalier cloué en d5. Les Noirs doivent trouver ...Ccb4 ou ...Cb4 avec une défense précise. Au niveau club elle gagne constamment, mais à plus haut niveau les Noirs tiennent.",
+      "match": [
+        "attaque du foie frit",
+        "foie frit"
+      ]
+    },
+    "traxler-counterattack": {
+      "term": "Contre-attaque Traxler",
+      "what": "La ligne des deux cavaliers 4...Fc5, où les Noirs ignorent l'attaque sur f7 et contre-sacrifient avec ...Fxf2+.",
+      "why": "C'est l'antidote au foie frit : les Noirs entraînent le roi blanc au centre et obtiennent une attaque dangereuse, les Blancs ne peuvent donc pas prendre f7 aveuglément.",
+      "features": "Après 5.Cxf7 Fxf2+ 6.Rxf2 Cxe4+ 7.Re3 Dh4, la dame et le cavalier noirs créent des menaces contre le roi exposé. Les Blancs doivent rendre le matériel et défendre précisément ; les deux camps ont besoin de coups exacts.",
+      "match": [
+        "contre-attaque Traxler",
+        "Traxler",
+        "variante Traxler"
+      ]
+    },
+    "ulvestad-variation": {
+      "term": "Variante Ulvestad",
+      "what": "La ligne des deux cavaliers 4...d5 5.exd5 b5, soutenant le pion d5 avec le pion b.",
+      "why": "Les Noirs évitent le foie frit et obtiennent un grand centre, c'est donc une réponse pratique et solide à 4.Cg5.",
+      "features": "...b5 garde le pion d5 défendu pour que ...Dxd5 vienne avec tempo. Les Blancs doivent se développer soigneusement et éviter la gourmandise ; le pion b5 peut devenir une cible après a4.",
+      "match": [
+        "variante Ulvestad",
+        "Ulvestad"
+      ]
+    },
+    "polerio-defence": {
+      "term": "Défense Polerio",
+      "what": "La ligne des Deux Cavaliers 4...d5 5.exd5 Na5, abandonnant le pion d5 pour éliminer le fou c4.",
+      "why": "C'est une réponse solide et moins théorique à 4.Cg5, adaptée aux joueurs qui veulent une structure claire plutôt que des tactiques sauvages.",
+      "features": "Après 6.Fb5+ c6 7.dxc6 bxc6, les Noirs obtiennent des pièces actives et un centre fort. La position est équilibrée et la paire de fous noire est un atout à long terme ; les Blancs doivent exploiter les lignes ouvertes avant que les Noirs ne se consolident.",
+      "match": [
+        "défense Polerio",
+        "Polerio",
+        "variante Polerio"
+      ]
+    },
+    "blackburne-shilling-gambit": {
+      "term": "Gambit Blackburne-Shilling",
+      "what": "Le piège 3...Cd4 dans l'italienne, offrant e5 et le cavalier pour attirer les Blancs vers 4.Cxe5.",
+      "why": "Il punit la gourmandise : si les Blancs prennent, la dame noire frappe g2 et e5, le connaître vous évite une partie perdue.",
+      "features": "Après 4.Cxe5 Dg5, les Noirs attaquent g2 et e5. Les Blancs doivent jouer 5.Fxf7+ ou 5.Cxf7, pas continuer à prendre. Si les Blancs jouent 4.Cxd4 exd4 5.O-O, ils sont simplement mieux.",
+      "match": [
+        "gambit Blackburne-Shilling",
+        "Blackburne-Shilling"
+      ]
+    },
+    "scotch-game": {
+      "term": "Partie Écossaise",
+      "what": "L'ouverture 1.e4 e5 3.d4 exd4 4.Cxd4, où les Blancs ouvrent le centre tôt.",
+      "why": "Les Blancs obtiennent un jeu de pièces actif et évitent les lentes manœuvres italiennes, ce qui convient aux joueurs qui aiment les positions ouvertes.",
+      "features": "Après 4...Cf6 5.Cc3, les Noirs peuvent jouer ...Fb4 (Mieses) ou ...Fc5 (Classique) ; les Blancs jouent souvent Cxc6 et e5. Le cavalier d4 est fort mais peut être échangé.",
+      "match": [
+        "partie écossaise",
+        "écossaise"
+      ]
+    },
+    "scotch-gambit": {
+      "term": "Gambit Écossais",
+      "what": "La ligne écossaise 4.Fc4, offrant le pion d4 pour un développement rapide et une attaque.",
+      "why": "Elle peut transposer vers l'Italienne ou la Max Lange, c'est donc un moyen flexible de jouer pour l'initiative.",
+      "features": "Les Noirs peuvent tenir avec ...Cf6 et ...Fc5, ou prendre avec ...Cxe4. Les Blancs visent e5 et Cg5 ; attention aux coups libérateurs ...d5 et au clouage sur le pion d4.",
+      "match": [
+        "gambit écossais"
+      ]
+    },
+    "max-lange-attack": {
+      "term": "Attaque Max Lange",
+      "what": "La ligne du gambit écossais 4...Cf6 5.O-O Fc5 6.e5, un sacrifice de pion tranchant.",
+      "why": "Les Blancs poussent e5 pour gagner de l'espace et ouvrir les lignes, menant à une attaque sauvage qui punit le développement lent.",
+      "features": "Après 6...d5 7.exf6 dxc4 8.Te1+ Fe6 9.Cg5, les Blancs attaquent ; le meilleur pour les Noirs est 6...Cg4 ou ...d5. Les deux camps ont besoin de lignes concrètes, pas de principes généraux.",
+      "match": [
+        "attaque Max Lange",
+        "Max Lange"
+      ]
+    },
+    "goering-gambit": {
+      "term": "Gambit Göring",
+      "what": "La ligne écossaise 4.c3, un gambit à la danoise offrant un ou deux pions pour un développement rapide.",
+      "why": "Les Blancs obtiennent des lignes ouvertes et un avantage de développement, c'est donc une arme pratique si les Noirs prennent les pions.",
+      "features": "Après 4...dxc3 5.Cxc3, les Blancs ont des lignes ouvertes et un jeu rapide. Les Noirs peuvent décliner avec ...d5 ou ...Cf6 ; la position ressemble au gambit danois.",
+      "match": [
+        "gambit Göring",
+        "Göring",
+        "gambit Goring"
+      ]
+    },
+    "scotch-mieses": {
+      "term": "Écossaise, variante Mieses",
+      "what": "La ligne écossaise 4...Cf6 5.Cxc6 bxc6 6.e5, où les Blancs gagnent de l'espace et abîment les pions noirs.",
+      "why": "Le pion e5 étouffe les Noirs et les pions c doublés sont une cible à long terme, les Blancs jouent donc pour un avantage structurel.",
+      "features": "Après 6...De7 7.De2 Cd5 8.c4, les Blancs attaquent le cavalier d5. Les pions c doublés noirs sont faibles mais la paire de fous aide ; les Blancs doivent éviter les échanges de dames qui tuent la pression.",
+      "match": [
+        "écossaise Mieses",
+        "variante Mieses"
+      ]
+    },
+    "four-knights-game": {
+      "term": "Partie des quatre cavaliers",
+      "what": "L'ouverture symétrique 1.e4 e5 3.Cc3 Cf6 4.Fb5, où les deux camps développent leurs quatre cavaliers.",
+      "why": "Elle est calme mais pas nulle : les Blancs gardent un léger avantage grâce au clouage, et les Noirs peuvent choisir des lignes tranchantes ...Cd4 ou ...Fb4.",
+      "features": "Les Noirs peuvent jouer ...Fb4 (Rubinstein), ...Cd4 (Blackburne) ou ...Fc5. Les Blancs prennent souvent en c6 et jouent d4. La position reste calme jusqu'à ce qu'un cavalier arrive en d4 ou qu'un clouage apparaisse en c3.",
+      "match": [
+        "partie des quatre cavaliers",
+        "quatre cavaliers"
+      ]
+    },
+    "three-knights-game": {
+      "term": "Partie des trois cavaliers",
+      "what": "L'ouverture 1.e4 e5 3.Cc3, où les Blancs développent le troisième cavalier avant d'engager les fous.",
+      "why": "Elle garde les options blanches ouvertes et peut transposer vers les quatre cavaliers ou la viennoise, c'est donc un outil d'ordre de coups flexible.",
+      "features": "Les Noirs jouent souvent ...g6 et ...Fg7 pour une configuration à l'indienne du roi, ou ...Fb4 pour clouer. Les Blancs jouent d4 et Fe3 ; la position peut devenir tranchante si les Noirs prennent e4.",
+      "match": [
+        "partie des trois cavaliers",
+        "trois cavaliers"
+      ]
+    },
+    "petrov-defence": {
+      "term": "Défense Petrov",
+      "what": "L'ouverture 1.e4 e5 2...Cf6, où les Noirs contre-attaquent e4 au lieu de défendre e5.",
+      "why": "Elle est solide et tend vers la nulle au plus haut niveau, adaptée aux joueurs qui veulent neutraliser l'initiative blanche sans défense passive.",
+      "features": "Après 3.Cxe5 d6 4.Cf3 Cxe4 5.d4 d5, les Noirs obtiennent une structure symétrique. Le léger avantage d'espace blanc est difficile à convertir ; évitez 3...Cxe4 qui perd sur 4.De2.",
+      "match": [
+        "défense Petrov",
+        "Petrov",
+        "défense Petroff"
+      ]
+    },
+    "petrov-classical": {
+      "term": "Petrov classique",
+      "what": "La ligne principale du Petrov 3...d6 4.Cf3 Cxe4 5.d4 d5, avec un centre symétrique.",
+      "why": "Les Noirs acceptent une position équilibrée avec des pièces actives, c'est la façon standard de jouer le Petrov pour la nulle ou une victoire tranquille.",
+      "features": "Les Blancs jouent Fd3 et O-O, les Noirs ...Fe7 et ...O-O. Les plans tournent autour de c4 et ...Ff5 ; le premier camp à créer un déséquilibre gagne généralement.",
+      "match": [
+        "Petrov classique",
+        "classique Petrov"
+      ]
+    },
+    "stafford-gambit": {
+      "term": "Gambit Stafford",
+      "what": "Le piège du Petrov 3.Cxe5 Cc6, où les Noirs ignorent le cavalier et se développent vite.",
+      "why": "Il est incorrect mais très piégeux : les Noirs obtiennent des idées ...Fc5+ et ...Dh4, les Blancs doivent donc connaître la réfutation.",
+      "features": "Les Blancs doivent jouer 4.Cxc6 dxc6 5.d3, gardant le pion et évitant les tactiques. ...Fc5 et ...Dh4 noirs peuvent mater un Blanc négligent ; n'essayez pas de garder le cavalier de plus avec 4.Cf3? en permettant ...Cxe5.",
+      "match": [
+        "gambit Stafford",
+        "Stafford"
+      ]
+    },
+    "cochrane-gambit": {
+      "term": "Gambit Cochrane",
+      "what": "La ligne du Petrov 3.Cxe5 d6 4.Cxf7, un sacrifice sauvage de cavalier en f7.",
+      "why": "Les Blancs obtiennent deux pions et un fort centre pour le cavalier, c'est donc une arme pratique en parties rapides, bien qu'incorrect avec le meilleur jeu.",
+      "features": "Après 4...Rxf7 5.d4, les Blancs ont un grand centre et des lignes ouvertes. Les Noirs doivent consolider avec ...c5 ou ...Fe7 ; le roi exposé est le principal danger.",
+      "match": [
+        "gambit Cochrane",
+        "Cochrane"
+      ]
+    },
+    "philidor-defence": {
+      "term": "Défense Philidor",
+      "what": "L'ouverture 1.e4 e5 2...d6, défendant e5 avec le pion d.",
+      "why": "Elle est solide si les Noirs connaissent les plans, mais le fou f8 est enfermé, un jeu passif se fait donc étouffer.",
+      "features": "Les Blancs jouent d4 et Cxd4 ; les Noirs jouent ...Cf6, ...Fe7, ...O-O et ...c6 dans la configuration Hanham. Évitez ...exd4 qui échange vers une position étriquée sans contre-jeu.",
+      "match": [
+        "défense Philidor",
+        "Philidor"
+      ]
+    },
+    "hanham-variation": {
+      "term": "Variante Hanham",
+      "what": "La configuration standard du Philidor avec ...Cbd7, ...Fe7, ...O-O, ...c6 et ...Db7 (ou ...Dc7).",
+      "why": "Elle donne aux Noirs une partie solide mais passive avec un plan clair, ce qui en fait la principale raison de jouer le Philidor.",
+      "features": "Les pièces noires sont à l'étroit mais bien coordonnées. Les Blancs jouent Te1 et d4-d5 pour ouvrir la position ; les Noirs répondent par ...c5 ou ...exd4 au bon moment.",
+      "match": [
+        "variante Hanham",
+        "défense Hanham",
+        "Hanham"
+      ]
+    },
+    "philidor-exchange": {
+      "term": "Échange du Philidor",
+      "what": "La ligne du Philidor 4.Dxd4, où les Blancs reprennent à la dame plutôt qu'au cavalier.",
+      "why": "Les Blancs obtiennent un avantage d'espace mais la dame sortie tôt peut être attaquée par ...Cc6 ; c'est donc un compromis entre structure et tempo.",
+      "features": "Après 4...Cc6 5.Fb5 Fd7 6.Fxc6 Fxc6 7.Cc3, les Blancs ont un petit avantage. Les Noirs obtiennent des pièces actives et une cible claire en d4 ; évitez les aventures précoces de la dame.",
+      "match": [
+        "échange du Philidor",
+        "variante d'échange du Philidor"
+      ]
+    },
+    "kings-gambit": {
+      "term": "Gambit du roi",
+      "what": "Le romantique 1.e4 e5 2.f4, où les Blancs offrent le pion f pour détourner le pion e noir.",
+      "why": "Les Blancs obtiennent un grand centre et une colonne f ouverte pour un pion ; c'est donc tranchant et agressif, mais le roi peut devenir faible.",
+      "features": "Si 2...exf4, les Blancs jouent Cf3 et Fc4 ; les Noirs peuvent tenir avec ...g5 et ...d5. Le pion f4 est un crochet, et les deux camps doivent connaître les lignes, sinon le roi blanc souffre.",
+      "match": [
+        "gambit du roi",
+        "gambit roi"
+      ]
+    },
+    "kings-gambit-accepted": {
+      "term": "Gambit du roi accepté",
+      "what": "La ligne du gambit du roi 2...exf4 3.Cf3, où les Noirs prennent le pion.",
+      "why": "Les Noirs gagnent un pion mais les Blancs obtiennent le centre et la colonne f ouverte ; les Noirs doivent donc défendre avec précision plutôt que s'accrocher au pion.",
+      "features": "Les Blancs visent d4 et Fxf4 ; les Noirs jouent ...g5 et ...Fg7 ou ...d5. La poussée h4 et ...g4 sont essentielles, et la sécurité du roi décide de la plupart des parties.",
+      "match": [
+        "gambit du roi accepté",
+        "gambit roi accepté"
+      ]
+    },
+    "kings-gambit-declined": {
+      "term": "Gambit du roi refusé",
+      "what": "La ligne du gambit du roi 2...Fc5, où les Noirs développent et gardent le centre fermé.",
+      "why": "Les Noirs évitent les lignes tranchantes du gambit accepté et obtiennent une partie solide ; cela convient aux joueurs qui veulent neutraliser le gambit.",
+      "features": "Les Blancs jouent Cf3, Fc4 et d3 ; les Noirs jouent ...d6 et ...Cf6. Le pion f4 donne de l'espace aux Blancs, mais les Noirs peuvent jouer ...exf4 au bon moment et utiliser la colonne e.",
+      "match": [
+        "gambit du roi refusé",
+        "gambit roi refusé"
+      ]
+    },
+    "falkbeer-countergambit": {
+      "term": "Contre-gambit Falkbeer",
+      "what": "La réponse au Gambit du Roi 2...d5 3.exd5 e4, où les Noirs contre-attaquent au centre.",
+      "why": "Les Noirs donnent un pion pour un développement rapide et un jeu actif, c'est donc le principal moyen d'éviter l'attaque blanche à l'aile roi.",
+      "features": "Après 4.d3 Cf6 5.dxe4 Cxe4, les Noirs ont des pièces actives et les Blancs doivent faire attention avec le pion de plus. Les Noirs doivent se développer avec ...Cc6 et ...Fe7 plutôt que de chasser plus de matériel.",
+      "match": [
+        "contre-gambit Falkbeer",
+        "contre gambit Falkbeer",
+        "Falkbeer"
+      ]
+    },
+    "muzio-gambit": {
+      "term": "Gambit Muzio",
+      "what": "La ligne du gambit du roi 4...g4 5.O-O, où les Blancs sacrifient le cavalier en f3 pour ouvrir la colonne f.",
+      "why": "C'est la ligne la plus tranchante du gambit du roi : les Blancs obtiennent une attaque dangereuse, mais les Noirs peuvent défendre avec un jeu précis.",
+      "features": "Après 5...gxf3 6.Dxf3 Df6 7.e5 Dxe5 8.Fxf7+, les Blancs ont une forte attaque. Les Noirs doivent défendre avec précision ; pas pour les âmes sensibles.",
+      "match": [
+        "gambit Muzio",
+        "Muzio"
+      ]
+    },
+    "kieseritzky-gambit": {
+      "term": "Gambit Kieseritzky",
+      "what": "La ligne du gambit du roi 4.h4 g4 5.Ce5, où les Blancs avancent le cavalier en e5 et attaquent f7.",
+      "why": "Les Blancs visent Fc4 et d4 avec un centre fort ; c'est donc une alternative plus positionnelle au Muzio.",
+      "features": "Après 5...Cf6 6.Fc4 d5 7.exd5 Fd6, les Blancs attaquent f7. Les Noirs devraient jouer ...d6 et ...De7 ; le pion h4 comprime l'aile roi.",
+      "match": [
+        "gambit Kieseritzky",
+        "Kieseritzky"
+      ]
+    },
+    "bishops-gambit": {
+      "term": "Gambit du fou",
+      "what": "La ligne du gambit du roi 3.Fc4, développant le fou avant Cf3 et permettant ...Dh4+.",
+      "why": "Le fou vise f7 et soutient d4 ; les Blancs obtiennent donc un développement rapide, mais il faut gérer l'échec en h4.",
+      "features": "Après 3...Dh4+ 4.Rf1, le roi blanc est suffisamment en sécurité et le fou est actif. Les Noirs jouent ...d6 et ...Cf6 ; les Blancs visent d4 et Cf3.",
+      "match": [
+        "gambit du fou",
+        "gambit fou"
+      ]
+    },
+    "allgaier-gambit": {
+      "term": "Gambit Allgaier",
+      "what": "La ligne du gambit du roi 4.h4 g4 5.Cg5, un sauvage sacrifice de cavalier en g5.",
+      "why": "Il est considéré comme douteux mais très piégeux ; c'est donc une arme de surprise en parties rapides plutôt qu'une ligne principale.",
+      "features": "Après 5...h6 6.Cxf7 Rxf7, les Blancs obtiennent une forte attaque pour le cavalier. Les Noirs doivent défendre avec ...De7 et ...d6 ; un coup imprudent perd.",
+      "match": [
+        "gambit Allgaier",
+        "Allgaier"
+      ]
+    },
+    "vienna-gambit": {
+      "term": "Gambit de Vienne",
+      "what": "La ligne de Vienne 2.Cc3 Cf6 3.f4, combinant le développement de Vienne avec une attaque de style gambit du roi.",
+      "why": "Les Blancs obtiennent un grand centre et des chances d'attaque sans entrer dans le gambit du roi principal ; c'est donc agressif et pratique.",
+      "features": "Après 3...exf4 4.e5, les Blancs gagnent de l'espace et récupèrent plus tard f4 par De2 ou Cf3 ; les Noirs jouent ...d5 et ...Ce4. Le pion f4 et Cc3 soutiennent e4.",
+      "match": [
+        "gambit de Vienne",
+        "gambit Vienne"
+      ]
+    },
+    "frankenstein-dracula": {
+      "term": "Variante Frankenstein-Dracula",
+      "what": "La sauvage ligne de Vienne 3.Fc4 Cxe4 4.Dh5, où les Noirs prennent e4 et les Blancs attaquent à la dame.",
+      "why": "Les deux camps ont des chances tactiques : les Blancs peuvent gagner du matériel en a8, mais les Noirs obtiennent une forte attaque ; c'est donc une arme pratique à double tranchant.",
+      "features": "Après 4...Cd6 5.Fb3 Cc6 6.Cb5 g6 7.Df3 f5 8.Dd5 De7 9.Cxc7+ Rd8 10.Cxa8, les Blancs gagnent du matériel mais l'attaque noire est dangereuse. La voie sûre est ...Cd6 et ...Cc6.",
+      "match": [
+        "Frankenstein-Dracula",
+        "Frankenstein Dracula"
+      ]
+    },
+    "center-game": {
+      "term": "Partie du centre",
+      "what": "L'ouverture 1.e4 e5 2.d4 exd4 3.Dxd4, où les Blancs ouvrent le centre et se développent rapidement.",
+      "why": "Les Blancs obtiennent un développement rapide mais la dame sortie tôt peut être attaquée ; c'est donc un compromis de tempo plutôt qu'une ligne principale.",
+      "features": "Après 3...Cc6 4.De3 Cf6, les Noirs gagnent du temps ; les Blancs jouent Cc3 et Fe2. Évitez les errances de la dame et utilisez la colonne d ouverte.",
+      "match": [
+        "partie du centre",
+        "partie centre"
+      ]
+    },
+    "danish-gambit": {
+      "term": "Gambit Danois",
+      "what": "L'ouverture 1.e4 e5 2.d4 exd4 3.c3, où les Blancs offrent un ou deux pions pour un grand centre.",
+      "why": "Les Blancs obtiennent des lignes ouvertes et la paire de fous ; c'est un gambit classique qui punit un développement lent.",
+      "features": "Les Noirs peuvent refuser par ...d5 ou ...d6 au troisième coup ; s'ils acceptent par ...dxc3, les Blancs jouent Fc4 et menacent Fxf7+. Les deux fous et les lignes ouvertes sont la compensation des Blancs.",
+      "match": [
+        "gambit danois",
+        "danois"
+      ]
+    },
+    "danish-gambit-accepted": {
+      "term": "Gambit danois accepté",
+      "what": "La ligne danoise 3...dxc3 4.Fc4, où les Noirs prennent les deux pions.",
+      "why": "Les Noirs gagnent du matériel mais les Blancs obtiennent une forte attaque ; les Noirs doivent donc en rendre une partie au bon moment.",
+      "features": "Après 4...cxb2 5.Fxb2, les Blancs ont deux fous et des lignes ouvertes ; les Noirs doivent jouer ...d5 pour libérer la position. Surveillez Fxf7+ et la colonne e ouverte.",
+      "match": [
+        "gambit danois accepté",
+        "danois accepté"
+      ]
+    },
+    "ponziani-opening": {
+      "term": "Ouverture Ponziani",
+      "what": "L'ouverture 1.e4 e5 2.Cf3 Cc6 3.c3, où les Blancs préparent d4 pour bâtir un grand centre.",
+      "why": "C'est une Italienne plus lente avec un avantage d'espace ; elle convient donc aux joueurs qui aiment une pression solide et stratégique.",
+      "features": "Après 3...Cf6 4.d4 Cxe4 5.d5, les Blancs gagnent de l'espace ; les Noirs peuvent jouer ...Ce7. Le pion c3 soutient d4 mais coûte un tempo ; évitez de prendre du retard au développement.",
+      "match": [
+        "ouverture Ponziani",
+        "Ponziani"
+      ]
+    },
+    "latvian-gambit": {
+      "term": "Gambit letton",
+      "what": "L'ouverture 1.e4 e5 2...f5, où les Noirs contre-attaquent e4 avec le pion f.",
+      "why": "Il est risqué mais peut surprendre : les Noirs obtiennent des pièces actives, bien que le roi affaibli soit un problème à long terme.",
+      "features": "Après 3.Cxe5 Df6 ou 3.exf5, les Noirs obtiennent du jeu sur la colonne f. Les Blancs devraient jouer 3.Fc4 ou 3.Cxe5 et éviter d'ouvrir le roi ; les tactiques sur les colonnes e et f comptent.",
+      "match": [
+        "gambit letton",
+        "letton"
+      ]
+    },
+    "elephant-gambit": {
+      "term": "Gambit de l'éléphant",
+      "what": "L'ouverture 1.e4 e5 2...d5, où les Noirs offrent le pion e5 pour un développement rapide.",
+      "why": "C'est un gambit à la réputation douteuse, mais il peut surprendre les adversaires mal préparés et donne aux Noirs des pièces actives.",
+      "features": "Après 3.exd5 e4 4.De2 Cf6, les Noirs obtiennent un grand centre ; les Blancs devraient rendre le pion par 5.d3. Évitez de prendre davantage avec 5.dxe4? qui permet ...Cxe4.",
+      "match": [
+        "gambit de l'éléphant",
+        "gambit éléphant"
+      ]
+    },
+    "bishops-opening": {
+      "term": "Ouverture du fou",
+      "what": "L'ouverture 1.e4 e5 2.Fc4, où les Blancs développent tôt leur fou et visent f7.",
+      "why": "Elle peut transposer vers l'italienne ou la viennoise et laisse aux Blancs toutes leurs options ; c'est donc une arme souple d'ordre des coups.",
+      "features": "Les Noirs peuvent jouer ...Cf6, ...Fc5 ou ...Cc6 ; les Blancs jouent d3 et Cf3. Le fou en c4 est une cible pour ...d5, donc les Blancs doivent être prêts à reprendre ou à reculer.",
+      "match": [
+        "ouverture du fou",
+        "partie du fou"
+      ]
+    },
+    "urusov-gambit": {
+      "term": "Gambit Urusov",
+      "what": "La ligne de l'ouverture du fou 2...Cf6 3.d4 exd4 4.Cf3, où les Blancs offrent un pion pour un développement rapide.",
+      "why": "Les Blancs obtiennent un centre ouvert et une attaque sur f7 ; c'est donc une façon tranchante de jouer l'ouverture du fou.",
+      "features": "Après 4...Cxe4 5.Dxd4, les Blancs récupèrent le pion et se développent vite. Les Noirs doivent se méfier du cavalier en e4 ; le fou en c4 et la dame en d4 des Blancs créent des possibilités tactiques.",
+      "match": [
+        "gambit Urusov"
+      ]
+    },
+    "damiano-defence": {
+      "term": "Défense Damiano",
+      "what": "L'ouverture 1.e4 e5 2...f6, où les Noirs défendent e5 avec le pion f.",
+      "why": "Elle affaiblit le roi et perd contre un jeu correct ; c'est donc une erreur plutôt qu'une défense sérieuse.",
+      "features": "Après 3.Cxe5 fxe5 4.Dh5+ g6 5.Dxe5+ De7 6.Dxh8, les Blancs gagnent du matériel. Ne jouez jamais ...f6 avant le roque ; la diagonale e8-h5 est fatale.",
+      "match": [
+        "défense Damiano",
+        "Damiano"
+      ]
+    },
+    "salvio-gambit": {
+      "term": "Gambit Salvio",
+      "what": "La ligne du gambit du roi 4.Fc4 g4 5.Ce5 Dh4+ 6.Rf1, où les Blancs acceptent l'échec pour garder l'attaque.",
+      "why": "Le roi blanc en f1 est suffisamment en sécurité et l'attaque continue ; c'est donc une alternative pratique au Muzio.",
+      "features": "Après 6...Cc6 ou 6...d6, les Blancs jouent Cxc6 ou d4. La dame en h4 peut manquer de cases ; les Noirs doivent éviter de la perdre sur une attaque bien minutée.",
+      "match": [
+        "gambit Salvio"
+      ]
+    },
+    "sicilian-najdorf": {
+      "term": "Variante Najdorf",
+      "what": "La ligne sicilienne 2...d6 3.d4 cxd4 4.Cxd4 Cf6 5.Cc3 a6, la sicilienne la plus populaire des Noirs.",
+      "why": "Le coup ...a6 empêche Cb5 et prépare ...e5 ou ...b5 ; les Noirs obtiennent donc une partie souple et combative avec des chances pour les deux camps.",
+      "features": "Les Blancs choisissent 6.Fe3 (attaque anglaise), 6.Fg5, 6.Fe2, 6.Fc4 (Sozin) ou 6.f4. Les Noirs répondent par ...e5, ...Fe6 et ...Fe7 ; la case d5 est le principal champ de bataille. Attention à la ligne du pion empoisonné après 6.Fg5 e6 7.f4 Db6.",
+      "match": [
+        "Najdorf",
+        "variante Najdorf"
+      ]
+    },
+    "sicilian-dragon": {
+      "term": "Variante Dragon",
+      "what": "La ligne sicilienne 5...g6, où les Noirs fianchettent le fou en g7.",
+      "why": "Le fou en g7 balaie la grande diagonale et crée un contre-jeu tranchant ; elle convient donc aux joueurs qui aiment les attaques sur des ailes opposées.",
+      "features": "Les Noirs jouent ...Fg7, ...d6 et ...O-O ; les Blancs roquent souvent du côté dame et attaquent avec f3, h4 et h5. Les ...Tc8 et ...Ce5 des Noirs frappent le côté dame ; toute la partie est une course.",
+      "match": [
+        "variante Dragon",
+        "Dragon sicilien"
+      ]
+    },
+    "accelerated-dragon": {
+      "term": "Dragon accéléré",
+      "what": "La ligne sicilienne 2...Cc6 3.d4 cxd4 4.Cxd4 g6, où les Noirs fianchettent avant de jouer ...d6.",
+      "why": "Elle évite la tranchante attaque yougoslave et peut transposer vers un Dragon favorable ; c'est donc une arme pratique pour les Noirs.",
+      "features": "Les Noirs jouent ...Fg7, ...Cf6 et seulement ensuite ...d6 ; les Blancs peuvent utiliser le blocage Maroczy avec c4. La question clé est de savoir si les Noirs jouent ...d5 en un seul coup avant que les Blancs ne compriment la position.",
+      "match": [
+        "Dragon accéléré"
+      ]
+    },
+    "hyper-accelerated-dragon": {
+      "term": "Dragon hyper-accéléré",
+      "what": "La ligne sicilienne 2...g6, où les Noirs fianchettent immédiatement avant de développer le cavalier.",
+      "why": "C'est une arme souple d'ordre des coups qui peut transposer vers de nombreux dispositifs siciliens, mais elle concède de l'espace et permet c3-d4.",
+      "features": "Les Noirs jouent ...Fg7 et ...d6 ; les Blancs peuvent jouer c3 et d4 pour un grand centre. La position est moins théorique que le Dragon, mais les Noirs doivent accepter un désavantage d'espace.",
+      "match": [
+        "Dragon hyper-accéléré",
+        "dragon hyper accéléré"
+      ]
+    },
+    "scheveningen": {
+      "term": "Variante Scheveningen",
+      "what": "Le dispositif sicilien 2...d6 3.d4 cxd4 4.Cxd4 Cf6 5.Cc3 e6, avec des pions en d6 et e6.",
+      "why": "Elle est souple et solide : les Noirs gardent l'option ...e5 ou ...b5, elle convient donc aux joueurs qui aiment une structure saine mais combative.",
+      "features": "Les Noirs construisent avec ...Fe7, ...O-O et ...b5 ; les Blancs choisissent Fe2, f4 ou l'attaque Keres 6.g4. La chaîne de pions d6/e6 est à la fois solide et un peu passive, donc les Noirs ont besoin d'un jeu de pièces actif.",
+      "match": [
+        "Scheveningen",
+        "variante Scheveningen"
+      ]
+    },
+    "sveshnikov": {
+      "term": "Variante Sveshnikov",
+      "what": "La ligne sicilienne 2...Cc6 3.d4 cxd4 4.Cxd4 Cf6 5.Cc3 e5, où les Noirs gagnent de l'espace avec ...e5.",
+      "why": "C'est un système combatif avec une faiblesse fixe en d5 mais des pièces actives ; il donne donc aux Noirs de vraies chances de gain.",
+      "features": "Après 6.Cdb5 d6 7.Fg5 a6 8.Ca3 b5, les Noirs obtiennent de l'espace à l'aile dame ; les Blancs jouent Cd5 et c4. Le trou en d5 est le prix à payer, et les deux camps doivent connaître les lignes concrètes.",
+      "match": [
+        "Sveshnikov",
+        "variante Sveshnikov"
+      ]
+    },
+    "taimanov": {
+      "term": "Variante Taïmanov",
+      "what": "La ligne sicilienne 2...e6 3.d4 cxd4 4.Cxd4 Cc6, où les Noirs développent le cavalier avant d'engager les pions.",
+      "why": "Elle est souple et évite les lignes les plus tranchantes de la sicilienne ouverte ; elle convient donc aux joueurs qui veulent une partie solide mais active.",
+      "features": "Les Noirs jouent ...Dc7, ...a6 et ...Fb4 ou ...b5 ; les Blancs construisent avec Fe2, O-O et f4. La position peut transposer vers la Scheveningen ou la Kan, donc l'ordre des coups compte.",
+      "match": [
+        "Taïmanov",
+        "variante Taïmanov"
+      ]
+    },
+    "kan-variation": {
+      "term": "Variante Kan",
+      "what": "La ligne sicilienne 2...e6 3.d4 cxd4 4.Cxd4 a6, où les Noirs préparent ...b5 et ...Fb7.",
+      "why": "Elle donne aux Noirs un jeu souple à l'aile dame et évite les engagements précoces ; c'est donc un bon système pratique.",
+      "features": "Les Noirs jouent ...b5, ...Fb7 et ...Dc7 ; les Blancs jouent Fe2, O-O et f4. Le pion b5 peut devenir une cible après a4, et la case d5 reste un trou.",
+      "match": [
+        "variante Kan",
+        "sicilienne Kan"
+      ]
+    },
+    "classical-sicilian": {
+      "term": "Sicilienne classique",
+      "what": "La ligne sicilienne 2...d6 3.d4 cxd4 4.Cxd4 Cf6 5.Cc3 Cc6, avec les deux cavaliers développés.",
+      "why": "C'est l'ancienne ligne principale : les Noirs se développent naturellement et gardent les options ...e5 ou ...Cxd4 ; c'est donc un choix solide et complet.",
+      "features": "Les Blancs choisissent 6.Fg5 (Richter-Rauzer), 6.Fe2 ou 6.Fc4 ; les Noirs jouent ...e6, ...Fe7 et ...O-O. La position est riche mais moins forcée que dans la Najdorf.",
+      "match": [
+        "sicilienne classique",
+        "classique sicilienne"
+      ]
+    },
+    "richter-rauzer": {
+      "term": "Attaque Richter-Rauzer",
+      "what": "La ligne de la sicilienne classique 6.Fg5, qui cloue le cavalier f6 et prépare une attaque tranchante.",
+      "why": "Les Blancs se développent avec tempo et roquent du côté dame ; cela mène donc à une partie d'attaque directe.",
+      "features": "Après 6...e6 7.Dd2 Fe7 8.O-O-O O-O 9.f4, les Blancs attaquent à l'aile roi ; les Noirs jouent ...Cxd4 et ...b5. Le clouage en f6 est le motif tactique clé.",
+      "match": [
+        "Richter-Rauzer",
+        "attaque Richter-Rauzer"
+      ]
+    },
+    "sicilian-alapin": {
+      "term": "Sicilienne Alapin",
+      "what": "La ligne sicilienne 2.c3, où les Blancs préparent d4 avec le pion c.",
+      "why": "C'est une réponse solide et positionnelle à la Sicilienne qui évite la longue théorie de la Sicilienne Ouverte, adaptée aux joueurs de club.",
+      "features": "Les Noirs peuvent jouer ...Cf6, ...d5 ou ...e6 ; les Blancs répondent à ...Cf6 par e5 et se développent. Attention au piège 2...Cf6 3.e5 Cd5 4.d4 cxd4 5.Cf3, où les Blancs obtiennent un centre fort.",
+      "match": [
+        "sicilienne Alapin",
+        "variante Alapin",
+        "sicilienne c3"
+      ]
+    },
+    "smith-morra-gambit": {
+      "term": "Gambit Smith-Morra",
+      "what": "Le gambit sicilien 2.d4 cxd4 3.c3, où les Blancs offrent un pion pour ouvrir les lignes.",
+      "why": "Les Blancs obtiennent un développement rapide et une attaque directe pour un pion ; c'est donc une arme pratique contre la sicilienne.",
+      "features": "Après 3...dxc3 4.Cxc3, les Blancs jouent Fc4, De2 et O-O-O ; les Noirs peuvent accepter ou refuser avec ...Cf6. Les colonnes c et d ouvertes sont la compensation des Blancs.",
+      "match": [
+        "gambit Smith-Morra",
+        "gambit Morra",
+        "Smith-Morra"
+      ]
+    },
+    "grand-prix-attack": {
+      "term": "Attaque Grand Prix",
+      "what": "Le système sicilien 2.Cc3 Cc6 3.f4, où les Blancs attaquent à l'aile roi.",
+      "why": "Elle évite la théorie de la sicilienne ouverte et donne aux Blancs un plan clair ; elle est donc populaire au niveau des clubs.",
+      "features": "Les Blancs jouent Cf3, Fc4, O-O et f5 ou d3 ; les Noirs jouent ...g6, ...Fg7 et ...d6. Le pion f4 soutient e5 et l'attaque sur f7 ; les Noirs doivent contre-attaquer au centre.",
+      "match": [
+        "attaque Grand Prix",
+        "Grand Prix"
+      ]
+    },
+    "closed-sicilian": {
+      "term": "Sicilienne fermée",
+      "what": "Le système sicilien 2.Cc3 et 3.g3, où les Blancs fianchettent et évitent la sicilienne ouverte.",
+      "why": "C'est un système lent et stratégique avec un plan clair ; il convient donc aux joueurs qui n'aiment pas la théorie lourde.",
+      "features": "Les Blancs jouent Fg2, Cf3, O-O et f4 ; les Noirs jouent ...g6, ...Fg7, ...e6 et ...Cge7. La partie se décide souvent par un assaut de pions à l'aile roi ou une percée centrale.",
+      "match": [
+        "sicilienne fermée",
+        "fermée sicilienne"
+      ]
+    },
+    "rossolimo-variation": {
+      "term": "Variante Rossolimo",
+      "what": "La ligne sicilienne 2.Cf3 Cc6 3.Fb5, où les Blancs évitent la Sicilienne ouverte par un échec précoce du fou.",
+      "why": "C'est un système positionnel qui contourne la longue théorie, donc un choix pratique contre la Sicilienne.",
+      "features": "Les Noirs jouent ...g6 et ...Fg7 ou ...e6 ; les Blancs prennent en c6 et jouent d4. Les pions c doublés et la case d5 sont les thèmes structurels principaux.",
+      "match": [
+        "rossolimo",
+        "variante rossolimo"
+      ]
+    },
+    "moscow-variation": {
+      "term": "Variante de Moscou",
+      "what": "La ligne sicilienne 2.Cf3 d6 3.Fb5+, où les Blancs donnent échec avant de développer.",
+      "why": "C'est un système anti-sicilien solide qui évite les lignes ouvertes principales et mène souvent à un échange précoce des dames.",
+      "features": "Après 3...Fd7 4.Fxd7+ Dxd7, les Noirs obtiennent une partie confortable ; les Blancs jouent d4 et O-O. L'échange précoce des dames peut rendre la position nulle, donc les Blancs doivent jouer activement.",
+      "match": [
+        "variante de moscou",
+        "sicilienne de moscou"
+      ]
+    },
+    "kalashnikov-variation": {
+      "term": "Variante Kalachnikov",
+      "what": "La ligne sicilienne 2...Cc6 3.d4 cxd4 4.Cxd4 e5, cousine de la Sveshnikov.",
+      "why": "Les Noirs gagnent de l'espace avec ...e5 mais acceptent une case d5 faible ; c'est donc un système de combat avec des compromis clairs.",
+      "features": "Les Blancs jouent Cb5 et Cd5, visant le trou en d6 ; les Noirs jouent ...d6, ...Fe6 et ...Tc8. La position est semblable à la Sveshnikov mais avec le cavalier déjà en c6.",
+      "match": [
+        "kalachnikov",
+        "variante kalachnikov"
+      ]
+    },
+    "sicilian-four-knights": {
+      "term": "Sicilienne des Quatre Cavaliers",
+      "what": "La ligne sicilienne 5...e6 6.Cdb5 Fb4, où les deux camps développent leurs quatre cavaliers avant de pousser les pions.",
+      "why": "C'est un système tranchant et moins courant, riche en jeu de pièces, qui peut surprendre les adversaires ne connaissant que les lignes principales.",
+      "features": "Après 7.a3 Fxc3+ 8.Cxc3 d5, les Noirs obtiennent un centre fort ; les Blancs jouent exd5 et Fe2. Les pions c doublés et le pion d5 sont les traits structurels clés.",
+      "match": [
+        "sicilienne des quatre cavaliers",
+        "quatre cavaliers sicilienne"
+      ]
+    },
+    "english-attack": {
+      "term": "Attaque anglaise",
+      "what": "Le système Najdorf 6.Fe3 e5 7.Cb3 Fe6 8.f3, où les Blancs préparent une attaque sur l'aile roi.",
+      "why": "C'est un plan direct et bien structuré : les Blancs roquent du côté dame et lancent l'assaut sur l'aile roi, d'où sa popularité à tous les niveaux.",
+      "features": "Les Blancs jouent O-O-O, g4 et h4 ; les Noirs jouent ...Fe7, ...O-O et ...b5. Le pion f3 soutient e4 et g4 ; le contre-jeu noir vient de l'aile dame.",
+      "match": [
+        "attaque anglaise"
+      ]
+    },
+    "yugoslav-attack": {
+      "term": "Attaque yougoslave",
+      "what": "Le système Dragon 6.Fe3 Fg7 7.f3 O-O 8.Dd2 Cc6 9.O-O-O, avec roques opposés.",
+      "why": "C'est la ligne la plus tranchante du Dragon : les deux camps attaquent le roi adverse, donc elle récompense la préparation concrète et le courage.",
+      "features": "Les Blancs jouent h4-h5 et Fh6 ; les Noirs jouent ...Tc8, ...Ce5 et ...a6. Le camp qui frappe le premier gagne généralement, donc chaque tempo compte.",
+      "match": [
+        "attaque yougoslave"
+      ]
+    },
+    "boleslavsky-variation": {
+      "term": "Variante Boleslavsky",
+      "what": "La ligne Najdorf 6.Fe2 e5, où les Noirs gagnent de l'espace avant que les Blancs ne s'installent.",
+      "why": "C'est une Najdorf solide et stratégique qui évite les lignes les plus tranchantes de l'Attaque anglaise, convenant aux joueurs positionnels.",
+      "features": "Les Blancs jouent Cb3 et Fe3, visant la case d5 ; les Noirs jouent ...Fe6, ...Fe7 et ...O-O. Le trou en d5 est le principal problème noir, tandis que le pion e5 gêne les Blancs.",
+      "match": [
+        "boleslavsky",
+        "variante boleslavsky"
+      ]
+    },
+    "sozin-variation": {
+      "term": "Variante Sozin",
+      "what": "La ligne Najdorf 6.Fc4, où les Blancs développent le fou sur la diagonale a2-g8.",
+      "why": "Le fou vise e6 et f7, donnant aux Blancs des chances d'attaque directes sans s'engager sur Fe3.",
+      "features": "Les Noirs jouent ...e6 et ...Fe7 ; les Blancs jouent f4 et O-O. Le fou en c4 est fort mais peut être bloqué par ...e6 ; ...b5 et ...Fb7 sont le contre-plan noir.",
+      "match": [
+        "sozin",
+        "variante sozin"
+      ]
+    },
+    "sicilian-wing-gambit": {
+      "term": "Gambit de l'aile sicilien",
+      "what": "Le gambit sicilien 2.b4, où les Blancs offrent le pion b pour dévier le pion c5.",
+      "why": "Les Blancs obtiennent un grand centre et des lignes ouvertes pour un pion ; c'est donc une arme de surprise plutôt qu'une ligne principale.",
+      "features": "Après 2...cxb4 3.a3, les Blancs ouvrent la colonne a ; les Noirs doivent jouer ...d5 et se développer. Le pion b4 est une cible, et les Blancs doivent éviter de prendre du retard au développement.",
+      "match": [
+        "gambit de l'aile sicilien",
+        "gambit de l'aile contre la sicilienne"
+      ]
+    },
+    "delayed-alapin": {
+      "term": "Alapin différé",
+      "what": "La ligne sicilienne 2.Cf3 Cc6 3.c3, où les Blancs préparent d4 un coup plus tard.",
+      "why": "Il conserve la structure Alapin tout en évitant certaines réponses immédiates des Noirs ; c'est donc un choix d'ordre de coups flexible.",
+      "features": "Les Blancs jouent d4 et e5 ou exd5 ; les Noirs jouent ...Cf6 et ...e6. La position ressemble à l'Alapin, mais les Noirs ont déjà développé le cavalier en c6.",
+      "match": [
+        "alapin différé"
+      ]
+    },
+    "sicilian-pin-variation": {
+      "term": "Variante du clouage sicilienne",
+      "what": "La ligne sicilienne 2...e6 3.d4 cxd4 4.Cxd4 Cf6 5.Cc3 Fb4, clouant le cavalier c3.",
+      "why": "Les Noirs jouent pour des pièges ...Cxe4 et un jeu de pièces actif ; c'est donc une arme de surprise tranchante.",
+      "features": "Après 6.e5 De7 7.De2 Cd5, les Noirs attaquent le pion e5 ; les Blancs doivent se méfier du clouage. Le cavalier c3 est la cible clé, et ...Fxc3+ est une ressource courante.",
+      "match": [
+        "variante du clouage sicilienne",
+        "variante du clouage"
+      ]
+    },
+    "keres-attack": {
+      "term": "Attaque Keres",
+      "what": "La ligne Scheveningen 6.g4, où les Blancs lancent immédiatement l'assaut sur l'aile roi.",
+      "why": "C'est la réfutation la plus directe du dispositif passif ...e6 des Noirs ; c'est donc une arme pratique puissante.",
+      "features": "Les Blancs jouent g5 et h4 ; les Noirs jouent ...h6 ou ...Cxg4. Le pion g4 gagne de l'espace mais affaiblit le roi blanc, donc un jeu précis est nécessaire.",
+      "match": [
+        "attaque keres"
+      ]
+    },
+    "french-winawer": {
+      "term": "Variante Winawer",
+      "what": "La ligne française 3.Cc3 Fb4, où les Noirs clouent le cavalier c3 et gagnent de l'espace à l'aile dame.",
+      "why": "C'est le système français le plus tranchant : les Noirs obtiennent des pièces actives et des chances d'attaque, tandis que les Blancs ont la paire de fous et un grand centre.",
+      "features": "Après 4.e5 c5 5.a3 Fxc3+ 6.bxc3 Ce7, les Noirs jouent ...Dc7, ...Cbc6 et ...c4 ; les Blancs jouent Dg4 et h4. La ligne du pion empoisonné 7.Dg4 Dc7 8.Dxg7 Tg8 est un fameux champ de bataille tactique.",
+      "match": [
+        "winawer",
+        "variante winawer"
+      ]
+    },
+    "french-classical": {
+      "term": "Française classique",
+      "what": "La ligne française 3.Cc3 Cf6 4.e5 Cfd7 5.f4 c5, où les Blancs gagnent de l'espace et les Noirs attaquent le centre.",
+      "why": "C'est la Française stratégique principale : les Blancs ont de l'espace et des chances sur l'aile roi, les Noirs frappent d4 et l'aile dame.",
+      "features": "Les Blancs jouent Cf3, Fe3 et Dd2 ; les Noirs jouent ...Cc6, ...Db6 et ...cxd4. Le pion d4 est la cible clé, et le pion e5 gêne les pièces noires.",
+      "match": [
+        "française classique",
+        "classique française"
+      ]
+    },
+    "french-tarrasch": {
+      "term": "Française Tarrasch",
+      "what": "La ligne française 3.Cd2 c5, où les Noirs attaquent d4 immédiatement.",
+      "why": "C'est un système solide et stratégique qui évite la Winawer tranchante ; il convient donc aux joueurs qui aiment les structures de pions claires.",
+      "features": "Les Blancs jouent c3 et Cgf3 ; les Noirs jouent ...Cc6, ...cxd4 et ...Dc7. Le pion d4 isolé ou la structure du pion dame isolé décide des plans ; les Noirs doivent se développer activement.",
+      "match": [
+        "française tarrasch",
+        "variante tarrasch de la française"
+      ]
+    },
+    "french-rubinstein": {
+      "term": "Française Rubinstein",
+      "what": "La ligne française 3.Cc3 dxe4 4.Cxe4 Cd7, où les Noirs libèrent la position tôt.",
+      "why": "C'est un système solide et moins théorique : les Noirs évitent les chaînes de pions étouffantes et jouent pour l'activité des pièces.",
+      "features": "Les Noirs jouent ...Cgf6, ...Fe7 et ...c5 ; les Blancs jouent Cf3, Fd3 et O-O. La position est équilibrée, et le premier camp à ouvrir les lignes obtient généralement l'initiative.",
+      "match": [
+        "française rubinstein",
+        "variante rubinstein de la française"
+      ]
+    },
+    "french-advance": {
+      "term": "Avance française",
+      "what": "La ligne française 3.e5, où les Blancs prennent de l'espace et ferment le centre.",
+      "why": "Les Blancs obtiennent un grand avantage d'espace et des chances à l'aile roi, mais le pion d4 peut devenir une cible, donc le jeu est à double tranchant.",
+      "features": "Les Blancs jouent Fd3, c3 et Cf3 ; les Noirs jouent ...c5, ...Cc6 et ...Db6. Le pion d4 est la clé ; les Noirs doivent l'attaquer avant que les Blancs n'attaquent l'aile roi.",
+      "match": [
+        "Avance française",
+        "variante de l'avance de la française"
+      ]
+    },
+    "french-exchange": {
+      "term": "Échange française",
+      "what": "La ligne française 3.exd5 exd5, où les Blancs échangent au centre et la position devient symétrique.",
+      "why": "C'est une ligne calme et nulle qui évite la théorie, donc elle convient aux joueurs qui veulent une partie sûre ou ont besoin d'une nulle.",
+      "features": "Les Blancs jouent Fd3, Cf3 et O-O ; les Noirs jouent ...Cc6, ...Fd6 et ...Fg4. La symétrie rend difficile la création de chances ; le premier déséquilibre décide généralement.",
+      "match": [
+        "Échange française",
+        "variante de l'échange de la française"
+      ]
+    },
+    "maccutcheon": {
+      "term": "Variante MacCutcheon",
+      "what": "La ligne française 3.Cc3 Cf6 4.Fg5 Fb4, où les Noirs clouent le fou et jouent de façon tranchante.",
+      "why": "C'est un système de combat aux tactiques riches, donc il convient aux joueurs qui veulent éviter les lignes françaises calmes.",
+      "features": "Après 5.e5 h6 6.Fd2 Fxc3 7.bxc3 Ce4, les Noirs obtiennent des pièces actives ; les Blancs jouent Dg4 ou Fd3. Le clouage en g5 et le saut ...Ce4 sont les motifs clés.",
+      "match": [
+        "MacCutcheon",
+        "variante MacCutcheon"
+      ]
+    },
+    "burn-variation": {
+      "term": "Variante Burn",
+      "what": "La ligne française 3.Cc3 Cf6 4.Fg5 dxe4, où les Noirs abandonnent le centre pour le jeu de pièces.",
+      "why": "C'est une alternative solide et moins théorique à la MacCutcheon, donc elle convient aux joueurs qui veulent une structure claire.",
+      "features": "Après 5.Cxe4 Fe7 6.Fxf6 Fxf6, les Noirs obtiennent la paire de fous ; les Blancs jouent Cf3 et Fd3. La position est équilibrée, et la percée ...c5 des Noirs est le plan principal.",
+      "match": [
+        "Burn",
+        "variante Burn"
+      ]
+    },
+    "french-steinitz": {
+      "term": "Steinitz française",
+      "what": "La ligne classique française 4.e5 Cfd7 5.f4 c5 6.Cf3 Cc6 7.Fe3, où les Blancs construisent un grand centre.",
+      "why": "C'est un système classique de gain d'espace, donc il convient aux joueurs qui aiment attaquer avec une chaîne de pions.",
+      "features": "Les Blancs jouent Dd2 et O-O-O ; les Noirs jouent ...Db6 et ...cxd4. Le pion d4 est la cible clé, et le pion e5 étouffe les pièces noires.",
+      "match": [
+        "Steinitz française",
+        "variante Steinitz de la française"
+      ]
+    },
+    "fort-knox": {
+      "term": "Fort Knox",
+      "what": "La ligne de l'avance française 3.e5 c5 4.c3 Cc6 5.Cf3 Db6 6.Fd3, une configuration solide pour les Noirs.",
+      "why": "La dame noire vise b2 et d4, donc les Blancs doivent défendre avec précision ; le nom reflète la difficulté à fissurer la position.",
+      "features": "Les Noirs jouent ...Fd7, ...Tc8 et ...cxd4 ; les Blancs jouent O-O et Te1. Le pion d4 est la cible clé, et le roi noir reste sûr au centre un moment.",
+      "match": [
+        "Fort Knox",
+        "variante Fort Knox"
+      ]
+    },
+    "alekhine-chatard": {
+      "term": "Attaque Alekhine-Chatard",
+      "what": "La ligne classique française 6.h4, où les Blancs sacrifient un pion pour ouvrir la colonne h.",
+      "why": "Les Blancs obtiennent une attaque directe sur le roi, donc c'est une arme tranchante contre la française classique.",
+      "features": "Après 6...h6 ou 6...c5, les Blancs jouent h5 et attaquent ; les Noirs doivent défendre avec précision. La colonne h et le pion e5 sont les atouts attaquants clés.",
+      "match": [
+        "Alekhine-Chatard",
+        "attaque Alekhine-Chatard"
+      ]
+    },
+    "caro-kann-advance": {
+      "term": "Avance Caro-Kann",
+      "what": "La ligne Caro-Kann 3.e5, où les Blancs prennent de l'espace et ferment le centre.",
+      "why": "Les Blancs obtiennent un grand avantage d'espace, mais le fou clair des Noirs peut devenir actif, donc la ligne est équilibrée.",
+      "features": "Les Blancs jouent Fd3, c3 et Cf3 ; les Noirs jouent ...Ff5, ...e6 et ...c5. Le pion d4 est la cible clé, et le fou noir en f5 est la pièce principale.",
+      "match": [
+        "Avance Caro-Kann",
+        "variante de l'avance de la Caro-Kann"
+      ]
+    },
+    "caro-kann-classical": {
+      "term": "Caro-Kann classique",
+      "what": "La ligne Caro-Kann 3.Cc3 dxe4 4.Cxe4 Ff5, où les Noirs développent le fou hors de la chaîne de pions.",
+      "why": "C'est le système principal de la Caro-Kann : les Noirs obtiennent une structure solide et des pièces actives, donc il convient aux joueurs positionnels.",
+      "features": "Les Noirs jouent ...e6, ...Cd7 et ...Cgf6 ; les Blancs jouent Cf3, Fd3 et O-O. Le fou en f5 est la pièce clé, et les Blancs doivent le défier par Fd3 ou Ch4.",
+      "match": [
+        "Caro-Kann classique",
+        "classique Caro-Kann"
+      ]
+    },
+    "panov-attack": {
+      "term": "Attaque Panov",
+      "what": "La ligne Caro-Kann 3.exd5 cxd5 4.c4, où les Blancs jouent pour une position avec pion dame isolé.",
+      "why": "Les Blancs obtiennent des pièces actives et des chances d'attaque, donc c'est la ligne principale la plus tranchante contre la Caro-Kann.",
+      "features": "Après 4...Cf6 5.Cc3 e6, les Blancs jouent Cf3, Fg5 et Fd3 ; les Noirs jouent ...Fe7 et ...O-O. Le pion dame isolé donne de l'espace aux Blancs mais devient une cible en finale.",
+      "match": [
+        "Panov",
+        "attaque Panov"
+      ]
+    },
+    "caro-kann-exchange": {
+      "term": "Échange Caro-Kann",
+      "what": "La ligne Caro-Kann 3.exd5 cxd5 4.Fd3, où les Blancs développent le fou et gardent un petit avantage d'espace.",
+      "why": "C'est une ligne calme et solide qui évite le Panov tranchant, donc elle convient aux joueurs qui veulent une partie sûre.",
+      "features": "Les Blancs jouent c3, Cf3 et O-O ; les Noirs jouent ...Cc6, ...Fg4 et ...e6. La symétrie rend difficile la création de chances ; le premier déséquilibre décide généralement.",
+      "match": [
+        "Échange Caro-Kann",
+        "variante de l'échange de la Caro-Kann"
+      ]
+    },
+    "caro-kann-two-knights": {
+      "term": "Deux Cavaliers Caro-Kann",
+      "what": "La ligne Caro-Kann 2.Cc3 d5 3.Cf3, où les Blancs développent les deux cavaliers avant d'engager les pions.",
+      "why": "C'est une arme flexible d'ordre des coups qui évite les lignes principales, donc elle peut surprendre les joueurs de Caro-Kann.",
+      "features": "Les Noirs jouent souvent ...Fg4 et ...e6 ; les Blancs jouent d4 et Fd3. La position peut transposer vers la Caro-Kann classique, donc les Noirs doivent être prêts aux deux.",
+      "match": [
+        "Deux Cavaliers Caro-Kann",
+        "variante des deux cavaliers de la Caro-Kann"
+      ]
+    },
+    "fantasy-variation": {
+      "term": "Variante Fantasy",
+      "what": "La ligne Caro-Kann 3.f3, où les Blancs soutiennent e4 et préparent un grand centre.",
+      "why": "C'est un système agressif et moins théorique qui peut prendre au dépourvu les joueurs de Caro-Kann.",
+      "features": "Les Blancs jouent Cc3, Fe3 et Dd2 ; les Noirs jouent ...e6 et ...c5. Le pion f3 soutient e4 mais affaiblit le roi, donc les Blancs doivent attaquer rapidement.",
+      "match": [
+        "Fantasy",
+        "variante Fantasy"
+      ]
+    },
+    "bronstein-larsen": {
+      "term": "Variante Bronstein-Larsen",
+      "what": "La ligne Caro-Kann 4...Cf6 5.Cxf6+ gxf6, où les Noirs acceptent des pions f doublés pour la paire de fous.",
+      "why": "Les Noirs obtiennent des lignes ouvertes et deux fous, donc c'est un système de combat pour les joueurs qui aiment les positions déséquilibrées.",
+      "features": "Les Noirs jouent ...e6, ...Fd6 et ...Dc7 ; les Blancs jouent Cf3, Fd3 et O-O. Les pions f doublés sont une faiblesse à long terme, mais la paire de fous et la colonne g ouverte sont une vraie compensation.",
+      "match": [
+        "Bronstein-Larsen",
+        "variante Bronstein-Larsen"
+      ]
+    },
+    "hillbilly-attack": {
+      "term": "Attaque Hillbilly",
+      "what": "La ligne Caro-Kann 2.Fc4, où les Blancs développent le fou tôt et évitent les lignes principales.",
+      "why": "C'est une arme de surprise : les Blancs évitent la théorie, mais le fou peut devenir une cible après ...d5.",
+      "features": "Après 2...d5 3.Fb3, les Blancs jouent d3 et Cf3 ; les Noirs jouent ...e6 et ...Cf6. Le fou en b3 vise f7, mais le centre noir est fort.",
+      "match": [
+        "Hillbilly",
+        "attaque Hillbilly"
+      ]
+    },
+    "pirc-austrian-attack": {
+      "term": "Attaque autrichienne",
+      "what": "La ligne Pirc 3...g6 4.f4, où les Blancs construisent un grand centre et attaquent.",
+      "why": "C'est la façon la plus directe de punir la Pirc, donc c'est un choix pratique fort pour les Blancs.",
+      "features": "Les Blancs jouent Cf3, Fd3 et O-O ; les Noirs jouent ...c5 et ...Cc6, frappant d4. Le duo de pions e4/f4 est puissant mais peut devenir une cible si les Blancs se surétendent.",
+      "match": [
+        "Attaque autrichienne",
+        "attaque autrichienne contre la Pirc"
+      ]
+    },
+    "pirc-150-attack": {
+      "term": "Attaque 150",
+      "what": "Le système Pirc 4.Fe3 c6 5.Dd2, où les Blancs développent et roquent du côté dame.",
+      "why": "C'est une configuration flexible et agressive qui évite les lignes autrichiennes tranchantes, donc elle convient aux joueurs qui aiment un plan clair.",
+      "features": "Les Blancs jouent Fh6, O-O-O et h4 ; les Noirs jouent ...b5 et ...Da5. Le fou en h6 échange le fou g7 des Noirs, et l'attaque blanche à l'aile roi est l'idée principale.",
+      "match": [
+        "Attaque 150",
+        "cent cinquante"
+      ]
+    },
+    "pirc-classical": {
+      "term": "Pirc classique",
+      "what": "La ligne Pirc 4.Cf3, où les Blancs se développent normalement et gardent le centre flexible.",
+      "why": "C'est l'approche positionnelle principale : les Blancs construisent un grand centre sans engager le pion f, donc c'est solide et flexible.",
+      "features": "Les Blancs jouent Fe2 et O-O ; les Noirs jouent ...Fg7, ...O-O et ...c6. La position peut devenir tranchante si les Blancs jouent e5 ou d5 ; ...c5 et ...e5 sont les percées principales des Noirs.",
+      "match": [
+        "Pirc classique",
+        "classique Pirc"
+      ]
+    },
+    "pirc-byrne": {
+      "term": "Variante Byrne du Pirc",
+      "what": "La ligne du Pirc 4.Fg5, où les Blancs clouent le cavalier f6 et préparent e5.",
+      "why": "C'est un système agressif qui peut transposer vers la Classique ou l'Autrichienne, ce qui en fait une arme flexible.",
+      "features": "Les Noirs jouent ...Fg7, ...c6 et ...h6 ; les Blancs jouent e5 et Fe3. Le clouage sur f6 est le motif clé, et les Noirs doivent être prêts à jouer ...h6 au bon moment.",
+      "match": [
+        "byrne du pirc",
+        "variante byrne du pirc"
+      ]
+    },
+    "modern-defence": {
+      "term": "Défense Moderne",
+      "what": "L'ouverture 1...g6, où les Noirs fianchettent le fou et gardent une structure de pions flexible.",
+      "why": "C'est un système universel qui peut transposer vers le Pirc, l'Indienne du Roi ou un Hippopotame, ce qui le rend difficile à préparer.",
+      "features": "Les Noirs jouent ...Fg7 et ...d6, puis choisissent entre ...c5, ...e5 et ...Cf6. Les Blancs peuvent gagner de l'espace avec d4 et f4 ; les Noirs doivent frapper au centre avant d'être étouffés.",
+      "match": [
+        "défense moderne",
+        "moderne"
+      ]
+    },
+    "modern-austrian": {
+      "term": "Attaque Autrichienne contre la Moderne",
+      "what": "La ligne moderne 4.f4, où les Blancs construisent un grand centre contre ...g6.",
+      "why": "C'est la façon la plus directe d'attaquer la Moderne, donc un choix pratique solide pour les Blancs.",
+      "features": "Les Blancs jouent Cf3, Fd3 et O-O ; les Noirs jouent ...c5 et ...Cc6, visant d4. La position est semblable à l'Attaque Autrichienne du Pirc, mais l'ordre des coups noirs diffère.",
+      "match": [
+        "attaque autrichienne contre la moderne",
+        "autrichienne contre la moderne"
+      ]
+    },
+    "alekhine-defence": {
+      "term": "Défense Alekhine",
+      "what": "L'ouverture 1...Cf6, où les Noirs invitent les Blancs à pousser e5 puis attaquent la chaîne de pions.",
+      "why": "C'est une défense provocatrice et déséquilibrée : les Noirs concèdent de l'espace mais obtiennent des pièces actives, donc elle convient aux joueurs qui aiment contre-attaquer.",
+      "features": "Après 2.e5 Cd5, les Noirs jouent ...d6 et ...Cb6 ; les Blancs jouent d4 et c4. Le pion e5 est une cible, et le cavalier noir en d5 est la pièce clé.",
+      "match": [
+        "alekhine",
+        "défense alekhine"
+      ]
+    },
+    "alekhine-four-pawns": {
+      "term": "Attaque des Quatre Pions de l'Alekhine",
+      "what": "La ligne de l'Alekhine 3.d4 d6 4.c4 Cb6 5.f4, où les Blancs construisent un énorme centre de pions.",
+      "why": "Les Blancs obtiennent un grand avantage d'espace, mais le centre peut devenir une cible, donc la ligne est à double tranchant.",
+      "features": "Après 5...dxe5 6.fxe5 Cc6, les Noirs attaquent le pion e5 ; les Blancs jouent Fe3 et Cc3. Les quatre pions sont puissants mais ont besoin de soutien, et la percée ...f6 est le plan principal des Noirs.",
+      "match": [
+        "attaque des quatre pions",
+        "quatre pions contre l'alekhine"
+      ]
+    },
+    "alekhine-exchange": {
+      "term": "Variante d'Échange de l'Alekhine",
+      "what": "La ligne de l'Alekhine 4.c4 Cb6 5.exd6, où les Blancs échangent le pion e5 contre le pion d6 noir.",
+      "why": "C'est une ligne tranquille et positionnelle qui évite la vive Attaque des Quatre Pions, donc elle convient aux joueurs qui veulent un avantage sûr.",
+      "features": "Après 5...exd6 6.Cc3 Fe7, les Blancs jouent Cf3 et Fe2 ; les Noirs jouent ...O-O et ...Fg4. La position est équilibrée, et le pion d6 est la cible principale.",
+      "match": [
+        "échange de l'alekhine",
+        "variante d'échange de l'alekhine"
+      ]
+    },
+    "alekhine-modern": {
+      "term": "Variante Moderne de l'Alekhine",
+      "what": "La ligne de l'Alekhine 4.Cf3, où les Blancs se développent normalement au lieu de gagner de l'espace.",
+      "why": "C'est une approche flexible et moins théorique qui garde la position équilibrée, donc elle convient aux joueurs qui veulent battre leurs adversaires lentement.",
+      "features": "Les Noirs jouent ...Fg4 et ...e6 ; les Blancs jouent Fe2 et O-O. La position peut devenir vive si les Blancs jouent c4, donc les Noirs doivent se préparer aux deux.",
+      "match": [
+        "moderne de l'alekhine",
+        "variante moderne de l'alekhine"
+      ]
+    },
+    "scandinavian-defence": {
+      "term": "Défense Scandinave",
+      "what": "L'ouverture 1...d5, où les Noirs contestent immédiatement e4.",
+      "why": "C'est une défense solide et facile à apprendre : les Noirs obtiennent un développement rapide et un plan clair, même si la sortie prématurée de la dame coûte du temps.",
+      "features": "Après 2.exd5 Dxd5, les Noirs jouent ...Cf6, ...c6 et ...Ff5 ou ...Fg4 ; les Blancs jouent Cc3 et d4. La dame est la pièce clé, et les Noirs doivent éviter de perdre du temps avec elle.",
+      "match": [
+        "scandinave",
+        "défense scandinave",
+        "contre-centre"
+      ]
+    },
+    "scandinavian-qxd5": {
+      "term": "Scandinave Dxd5",
+      "what": "La ligne principale de la Scandinave 2.exd5 Dxd5 3.Cc3 Da5, où les Noirs reprennent de la dame.",
+      "why": "C'est la Scandinave classique : les Noirs obtiennent un développement rapide mais doivent consacrer du temps à la dame, donc la précision dans l'ordre des coups compte.",
+      "features": "Les Noirs jouent ...Cf6, ...c6 et ...Ff5 ; les Blancs jouent d4 et Cf3. La dame en a5 est active mais peut être attaquée par Fd2 ou Cd5, donc les Noirs doivent la garder mobile.",
+      "match": [
+        "scandinave dxd5",
+        "dxd5 scandinave"
+      ]
+    },
+    "scandinavian-qa5": {
+      "term": "Scandinave Da5",
+      "what": "La ligne scandinave avec la dame en a5, où les Noirs gardent la dame active et préparent ...Cf6 et ...c6.",
+      "why": "C'est la continuation principale de 2...Dxd5 : la dame reste active, donc les Noirs obtiennent une partie confortable.",
+      "features": "Après 4.d4 Cf6 5.Cf3 c6, les Noirs jouent ...Ff5 et ...e6 ; les Blancs jouent Fd3 et O-O. La dame en a5 est active mais peut être frappée par Fd2, donc les Noirs doivent la garder mobile.",
+      "match": [
+        "scandinave da5",
+        "da5 scandinave"
+      ]
+    },
+    "scandinavian-qd6": {
+      "term": "Scandinave Dd6",
+      "what": "La ligne scandinave 3...Dd6, où les Noirs gardent la dame au centre et évitent ...Da5.",
+      "why": "C'est un système solide et moderne : la dame soutient ...Cf6 et ...c6, donc les Noirs obtiennent une partie confortable sans théorie.",
+      "features": "Les Noirs jouent ...Cf6, ...c6 et ...Ff5 ; les Blancs jouent d4 et Cf3. La dame en d6 est plus sûre qu'en a5, mais elle peut devenir une cible, donc les Noirs doivent se développer rapidement.",
+      "match": [
+        "scandinave dd6",
+        "dd6 scandinave"
+      ]
+    },
+    "portuguese-variation": {
+      "term": "Variante Portugaise",
+      "what": "La ligne de la Scandinave 2...Cf6, où les Noirs retardent la reprise et se développent d'abord.",
+      "why": "C'est un système moderne et flexible qui évite les sorties prématurées de la dame, donc il convient aux joueurs qui veulent une partie saine.",
+      "features": "Après 3.d4 Cxd5, les Noirs jouent ...g6 et ...Fg7 ou ...Ff5 ; les Blancs jouent Cf3 et Fe2. La position peut transposer vers les lignes Dxd5, donc les Noirs doivent se préparer aux deux.",
+      "match": [
+        "portugaise",
+        "scandinave portugaise"
+      ]
+    },
+    "icelandic-gambit": {
+      "term": "Gambit Islandais",
+      "what": "Le gambit Scandinave 3.c4 e6, où les Noirs offrent un pion pour un développement rapide.",
+      "why": "C'est une arme de surprise tranchante : les Noirs obtiennent des pièces actives et des lignes ouvertes, les Blancs doivent donc être prudents.",
+      "features": "Après 4.dxe6 Fxe6, les Noirs se développent par ...Cc6 et ...Dd7 ; les Blancs jouent Cc3 et Cf3. L'avance de développement noire compense le pion, et les Blancs doivent éviter d'ouvrir les lignes imprudemment.",
+      "match": [
+        "gambit islandais"
+      ]
+    },
+    "owens-defence": {
+      "term": "Défense Owen",
+      "what": "L'ouverture 1...b6, où les Noirs fianchettent le fou en b7.",
+      "why": "C'est une défense flexible et peu courante : les Noirs obtiennent un fou puissant mais concèdent le centre, donc elle convient aux joueurs qui aiment contre-attaquer.",
+      "features": "Les Noirs jouent ...Fb7, ...e6 et ...c5 ; les Blancs jouent d4 et Cc3. Le fou b7 est la pièce clé, et les Blancs doivent éviter d'ouvrir la grande diagonale imprudemment.",
+      "match": [
+        "owen",
+        "défense owen"
+      ]
+    },
+    "nimzowitsch-defence": {
+      "term": "Défense Nimzowitsch",
+      "what": "L'ouverture 1...Cc6, où les Noirs développent le cavalier et gardent une structure de pions flexible.",
+      "why": "C'est une défense flexible et peu courante qui peut transposer vers la Scandinave ou la Sicilienne, donc elle peut surprendre les adversaires.",
+      "features": "Les Noirs jouent ...d5 ou ...e5 ; les Blancs jouent d4 et Cf3. Le cavalier en c6 est actif mais peut devenir une cible ; les Noirs doivent choisir un plan clair.",
+      "match": [
+        "nimzowitsch",
+        "défense nimzowitsch"
+      ]
+    },
+    "st-george-defence": {
+      "term": "Défense Saint-Georges",
+      "what": "L'ouverture 1...a6, où les Noirs préparent ...b5 et ...Fb7.",
+      "why": "C'est une défense provocatrice et peu courante : les Noirs gagnent de l'espace à l'aile dame mais prennent du retard au développement, donc c'est une arme-surprise.",
+      "features": "Les Noirs jouent ...b5, ...Fb7 et ...e6 ; les Blancs jouent d4 et Cc3. Le pion b5 est une cible, et les Blancs doivent éviter d'ouvrir l'aile dame imprudemment.",
+      "match": [
+        "saint-georges",
+        "défense saint-georges"
+      ]
+    },
+    "borg-defence": {
+      "term": "Défense Borg",
+      "what": "L'ouverture 1...g5, où les Noirs attaquent le centre de flanc et affaiblissent l'aile roi.",
+      "why": "C'est une arme-surprise douteuse : les Noirs gagnent de l'espace mais le roi est exposé, donc elle n'est pas recommandée contre un jeu précis.",
+      "features": "Les Noirs font suivre ...g5 de ...Fg7 et ...h6 ; les Blancs jouent d4 et h4, attaquant l'aile roi affaiblie. Le pion g5 est une cible.",
+      "match": [
+        "borg",
+        "défense borg"
+      ]
+    },
+    "najdorf-poisoned-pawn": {
+      "term": "Variante du Pion Empoisonné",
+      "what": "La ligne Najdorf 6.Fg5 e6 7.f4 Db6, où les Noirs prennent le pion b2.",
+      "why": "Les Noirs gagnent un pion mais prennent du retard au développement, c'est donc une ligne à haut risque et haut gain que les deux camps doivent connaître.",
+      "features": "Après 8.Dd2 Dxb2 9.Tb1 Da3, la dame noire manque de cases et l'avance de développement blanche est la compensation. Les Blancs jouent Fe2 et O-O ; les Noirs doivent survivre à l'attaque et consolider.",
+      "match": [
+        "pion empoisonné",
+        "variante du pion empoisonné"
+      ]
+    }
+  }
+}

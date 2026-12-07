@@ -1,0 +1,996 @@
+{
+  "glossary": {
+    "pin": {
+      "term": "Clouage",
+      "what": "Une pièce est clouée quand la bouger exposerait une pièce plus précieuse derrière elle sur la même ligne, donc elle ne peut pas partir — ou ne devrait pas.",
+      "why": "Une pièce clouée n'est qu'un demi-défenseur : attaquez-la encore et elle tombe, car elle ne peut pas s'écarter. Avant de bouger une pièce clouée, vérifiez ce qu'elle protégeait.",
+      "match": [
+        "clouage",
+        "clouages",
+        "clouée",
+        "cloué",
+        "clouer"
+      ]
+    },
+    "absolute-pin": {
+      "term": "Clouage absolu",
+      "what": "Un clouage contre le roi : la pièce clouée n'a pas le droit de bouger du tout, car bouger laisserait son propre roi en échec.",
+      "why": "Une pièce absolument clouée ne peut pas fuir, c'est donc une cible gratuite : attaquez-la avec un pion ou une deuxième pièce. Elle peut encore défendre, mais pas se sauver.",
+      "match": [
+        "clouage absolu",
+        "clouages absolus",
+        "clouée absolument"
+      ]
+    },
+    "relative-pin": {
+      "term": "Clouage relatif",
+      "what": "Un clouage contre une pièce précieuse autre que le roi, comme la dame ou une tour : la pièce clouée peut bouger, mais seulement en perdant la pièce derrière elle.",
+      "why": "Un clouage relatif ne fige la pièce que tant que celle de derrière vaut plus. Attaquez la pièce clouée, mais attendez-vous à ce qu'elle se sacrifie si cela gagne du matériel.",
+      "match": [
+        "clouage relatif",
+        "clouages relatifs",
+        "clouée relativement"
+      ]
+    },
+    "skewer": {
+      "term": "Enfilade",
+      "what": "Une pièce de ligne attaque une pièce précieuse qui doit bouger ; quand elle s'écarte, la pièce derrière elle sur la même ligne est capturée.",
+      "why": "Cherchez roi et dame (ou tour et fou) sur une même ligne : l'échec est l'enfilade la plus rapide, car le roi doit bouger et laisse derrière le plus gros lot.",
+      "match": [
+        "enfilade",
+        "enfilades",
+        "enfilée",
+        "enfiler"
+      ]
+    },
+    "fork": {
+      "term": "Fourchette",
+      "what": "Une seule pièce attaque deux ou plusieurs cibles ennemies à la fois, donc l'adversaire ne peut en sauver qu'une.",
+      "why": "Toute fourchette commence par compter les cibles : avant de jouer, vérifiez si une case touche deux pièces ennemies. Les cavaliers sont les meilleurs car leurs attaques sont difficiles à voir.",
+      "match": [
+        "fourchette",
+        "fourchettes",
+        "fourchetter"
+      ]
+    },
+    "knight-fork": {
+      "term": "Fourchette de cavalier",
+      "what": "Un cavalier attaque deux pièces ennemies à la fois ; comme le saut du cavalier est irrégulier, les deux attaques sont faciles à rater.",
+      "why": "Cherchez les fourchettes de cavalier quand deux pièces ennemies sont à un saut de distance, surtout le roi et la dame. L'échec force le roi à bouger et l'autre pièce tombe.",
+      "match": [
+        "fourchette de cavalier",
+        "fourchettes de cavalier"
+      ]
+    },
+    "pawn-fork": {
+      "term": "Fourchette de pion",
+      "what": "Un pion attaque deux pièces ennemies sur les deux cases en diagonale devant lui.",
+      "why": "Les pions sont les fourchettes les moins chères : une poussée peut gagner une tour et un cavalier. Cherchez la fourchette de pion avant de pousser un pion qui semble n'attaquer rien.",
+      "match": [
+        "fourchette de pion",
+        "fourchettes de pion"
+      ]
+    },
+    "royal-fork": {
+      "term": "Fourchette royale",
+      "what": "Un cavalier fourchette le roi et la dame : l'échec force le roi à bouger, et la dame est capturée ensuite.",
+      "why": "C'est la fourchette gagnante la plus fréquente. Surveillez les cases d'où un cavalier touche à la fois le roi et la dame ; l'échec rend la fourchette sans réponse.",
+      "match": [
+        "fourchette royale",
+        "fourchettes royales"
+      ]
+    },
+    "family-fork": {
+      "term": "Fourchette familiale",
+      "what": "Un cavalier fourchette le roi, la dame et une tour (ou plus) en même temps — toute la famille royale en un seul saut.",
+      "why": "Une fourchette familiale gagne au moins une tour. Quand le roi, la dame et la tour sont groupés, cherchez le saut de cavalier qui touche les trois ; l'échec achète le temps.",
+      "match": [
+        "fourchette familiale",
+        "fourchettes familiales"
+      ]
+    },
+    "double-attack": {
+      "term": "Double attaque",
+      "what": "Un coup crée deux menaces à la fois, donc l'adversaire ne peut pas répondre aux deux.",
+      "why": "Les doubles attaques sont plus larges que les fourchettes : une dame peut menacer mat et une tour en prise en un coup. Avant de jouer, demandez-vous quelle seconde menace votre coup crée.",
+      "match": [
+        "double attaque",
+        "doubles attaques",
+        "attaque double"
+      ]
+    },
+    "discovered-attack": {
+      "term": "Attaque découverte",
+      "what": "Une pièce quitte une ligne et découvre l'attaque d'une pièce de ligne amie qui se cachait derrière elle.",
+      "why": "La pièce qui bouge peut faire des dégâts pendant que la pièce cachée attaque. Cherchez un fou ou une tour qui vise à travers l'une de vos pièces — puis bougez cette pièce avec tempo.",
+      "match": [
+        "attaque découverte",
+        "attaques découvertes",
+        "découverte"
+      ]
+    },
+    "discovered-check": {
+      "term": "Échec découvert",
+      "what": "Une pièce bouge et découvre un échec d'une pièce de ligne amie ; la pièce qui bouge peut faire n'importe quoi, car il faut d'abord répondre à l'échec.",
+      "why": "Un échec découvert est un coup gratuit : utilisez-le pour prendre une pièce ou créer une seconde menace pendant que l'adversaire gère l'échec. Ne le gaspillez pas sur une case au hasard.",
+      "match": [
+        "échec découvert",
+        "échecs découverts"
+      ]
+    },
+    "double-check": {
+      "term": "Double échec",
+      "what": "Deux pièces font échec en même temps, généralement celle qui vient de bouger et la pièce de ligne qu'elle a découverte.",
+      "why": "Au double échec, le roi doit bouger : bloquer ou capturer un attaquant n'arrête pas l'autre. C'est l'outil d'échec le plus puissant dans une combinaison.",
+      "match": [
+        "double échec",
+        "doubles échecs"
+      ]
+    },
+    "deflection": {
+      "term": "Déviation",
+      "what": "Un sacrifice ou une menace attire une pièce défensive loin de la case ou de la pièce qu'elle gardait.",
+      "why": "Quand un seul défenseur tient toute la position, attaquez ce défenseur ou offrez-lui quelque chose de plus gros. Une fois parti, la cible d'origine tombe.",
+      "match": [
+        "déviation",
+        "déviations",
+        "dévier",
+        "déviée",
+        "dévié"
+      ]
+    },
+    "decoy": {
+      "term": "Appât",
+      "what": "Un appât attire une pièce ennemie sur une mauvaise case, où elle peut être fourchée, piégée ou matée.",
+      "why": "Offrez à une pièce la case qu'elle veut ; si elle accepte, cette case devient la cible. Cherchez des appâts quand le roi ou la dame ennemis ont une capture tentante.",
+      "match": [
+        "appât",
+        "appâts",
+        "leurre",
+        "leurres"
+      ]
+    },
+    "attraction": {
+      "term": "Attraction",
+      "what": "L'attraction force une pièce ennemie — souvent le roi — à aller sur une case précise grâce à un sacrifice, pour qu'une tactique de suivi fonctionne.",
+      "why": "Quand un schéma de mat exige le roi sur une certaine case, donnez une pièce pour l'y traîner. Le sacrifice vaut le coup si le mat suit ; calculez la suite avant de l'offrir.",
+      "match": [
+        "attraction",
+        "attractions",
+        "attirer le roi"
+      ]
+    },
+    "overloading": {
+      "term": "Surcharge",
+      "what": "Un défenseur a trop de tâches : il garde deux pièces ou deux cases de mat, et une attaque de plus l'oblige à choisir.",
+      "why": "Comptez ce que chaque défenseur protège. Si une pièce garde deux choses, attaquez-en une avec tempo ; le défenseur ne peut pas sauver les deux et l'autre cible tombe.",
+      "match": [
+        "surcharge",
+        "surcharges",
+        "surchargé",
+        "surcharger"
+      ]
+    },
+    "interference": {
+      "term": "Interférence",
+      "what": "Une pièce est placée sur la ligne entre un défenseur et la pièce qu'il protège, coupant la défense.",
+      "why": "Si une tour ou un fou défend le long d'une ligne, cherchez une case sur cette ligne où vous interposer. Même une pièce sacrifiée peut bloquer le défenseur assez longtemps pour gagner.",
+      "match": [
+        "interférence",
+        "interférences",
+        "interposition",
+        "interposer"
+      ]
+    },
+    "x-ray": {
+      "term": "Rayons X",
+      "what": "Une attaque en rayons X fonctionne à travers une pièce ennemie : quand cette pièce bouge ou est capturée, la pièce de ligne derrière attaque ce qui était caché.",
+      "why": "Regardez à travers les pièces ennemies, pas seulement vers elles. Une tour ou un fou visant à travers un défenseur peut gagner la pièce derrière après un échange, et peut aussi défendre à travers vos propres pièces.",
+      "match": [
+        "rayons x",
+        "rayon x",
+        "attaque en rayons x"
+      ]
+    },
+    "zwischenzug": {
+      "term": "Zwischenzug",
+      "what": "Un coup intermédiaire joué avant la reprise ou la réponse attendue, généralement un échec ou une menace.",
+      "why": "Avant de reprendre, demandez-vous si vous avez un échec ou une menace plus grande. L'insérer d'abord peut gagner un tempo, une pièce ou la partie entière ; l'oublier peut jeter la victoire.",
+      "match": [
+        "zwischenzug",
+        "coup intermédiaire",
+        "coups intermédiaires",
+        "intermezzo"
+      ]
+    },
+    "desperado": {
+      "term": "Pièce desperado",
+      "what": "Une pièce qui sera perdue de toute façon fait d'abord une ou plusieurs captures, tirant le maximum de valeur avant de disparaître.",
+      "why": "Quand une pièce est piégée, n'attendez pas : prenez quelque chose avec elle, surtout avec échec. Une pièce condamnée qui capture quelque chose n'est pas vraiment perdue.",
+      "match": [
+        "desperado",
+        "pièce desperado",
+        "pièce désespérée"
+      ]
+    },
+    "clearance": {
+      "term": "Dégagement",
+      "what": "Un coup libère une case ou une ligne pour qu'une autre pièce puisse l'utiliser.",
+      "why": "Avant de bouger une pièce, demandez-vous quelle case elle bloque. Un sacrifice de dégagement peut ouvrir la colonne ou la diagonale qui permet à votre dame ou tour de donner mat.",
+      "match": [
+        "dégagement",
+        "dégagements",
+        "sacrifice de dégagement"
+      ]
+    },
+    "line-opening": {
+      "term": "Ouverture de lignes",
+      "what": "Un sacrifice ou un coup de pion ouvre une colonne, une rangée ou une diagonale dont vos pièces lourdes ont besoin pour l'attaque.",
+      "why": "Les attaques ont besoin de lignes ouvertes. Si votre tour ou votre fou vise une ligne bloquée, cherchez la poussée de rupture ou le sacrifice qui enlève le blocage — c'est souvent tout le plan.",
+      "match": [
+        "ouverture de lignes",
+        "ouverture de colonnes",
+        "ouvrir les lignes"
+      ]
+    },
+    "removing-the-defender": {
+      "term": "Élimination du défenseur",
+      "what": "Capturer ou chasser la pièce qui garde la cible, puis prendre la cible.",
+      "why": "Toute pièce défendue a un défenseur. Comptez d'abord les défenseurs ; si vous pouvez éliminer le dernier avec un sacrifice, la cible tombe et le sacrifice se rembourse.",
+      "match": [
+        "éliminer le défenseur",
+        "élimination du défenseur",
+        "capturer le défenseur",
+        "chasser le défenseur"
+      ]
+    },
+    "trapped-piece": {
+      "term": "Pièce piégée",
+      "what": "Une pièce sans case sûre : toutes les sorties sont couvertes ou occupées.",
+      "why": "Avant d'attaquer une pièce, vérifiez ses cases de fuite. Une dame ou une tour piégée vaut plus qu'un pion : prenez votre temps et couvrez les sorties au lieu de vous précipiter sur la capture.",
+      "match": [
+        "pièce piégée",
+        "pièces piégées",
+        "dame piégée",
+        "tour piégée",
+        "cavalier piégé"
+      ]
+    },
+    "hanging-piece": {
+      "term": "Pièce en prise",
+      "what": "Une pièce sans défense qui peut être capturée gratuitement.",
+      "why": "Cherchez les pièces en prise après chaque coup — les vôtres d'abord. La plupart des défaites de débutant tiennent en un coup : une pièce laissée sans défense, ou un défenseur distrait.",
+      "match": [
+        "pièce en prise",
+        "pièces en prise",
+        "dame en prise",
+        "tour en prise"
+      ]
+    },
+    "loose-pieces": {
+      "term": "Pièces non défendues",
+      "what": "Les pièces non défendues sont des pièces sans protection ; le moyen mnémotechnique LPDO signifie « loose pieces drop off » — les pièces non défendues tombent.",
+      "why": "Les pièces non défendues sont la matière première des tactiques : fourchettes, clouages et doubles attaques s'en nourrissent. Gardez vos pièces défendues et chassez celles de l'adversaire.",
+      "match": [
+        "pièces non défendues",
+        "pièce non défendue",
+        "lpdo"
+      ]
+    },
+    "windmill": {
+      "term": "Moulin",
+      "what": "Un mécanisme répétitif d'échecs directs et découverts : une tour fait échec, capture sur la case suivante, redécouvre le même échec, et recommence.",
+      "why": "Quand une tour et un fou peuvent alterner les échecs, ne vous arrêtez pas à une capture : répétez le moulin et ramassez tout. L'adversaire ne peut que bouger son roi pendant que vous démontez l'échiquier.",
+      "match": [
+        "moulin",
+        "moulins",
+        "basculer"
+      ]
+    },
+    "perpetual-check": {
+      "term": "Échec perpétuel",
+      "what": "Une série répétée d'échecs à laquelle l'adversaire ne peut pas échapper, forçant la nulle par répétition.",
+      "why": "Quand vous êtes en train de perdre, cherchez l'échec perpétuel : deux échecs qui se répètent valent un demi-point. Quand vous gagnez, gardez votre roi hors des lignes où les échecs peuvent se répéter.",
+      "match": [
+        "échec perpétuel",
+        "échecs perpétuels",
+        "perpétuel"
+      ]
+    },
+    "greek-gift": {
+      "term": "Sacrifice grec",
+      "what": "Le classique sacrifice de fou en h7 (Bxh7+), suivi de Ng5+ et Qh5, pour chasser le roi roqué.",
+      "why": "Ne jouez pas Bxh7+ en pilote automatique : vérifiez que le cavalier peut suivre en g5, que la dame atteint h5 et que les pièces défensives sont loin. Quand ça marche, c'est une attaque forcée.",
+      "match": [
+        "sacrifice grec",
+        "sacrifices grecs",
+        "don grec"
+      ]
+    },
+    "double-bishop-sacrifice": {
+      "term": "Double sacrifice de fous",
+      "what": "Un sacrifice de mat où les deux fous sont donnés : Bxh7+ puis plus tard Bxg7, traînant le roi à découvert.",
+      "why": "C'est la version lourde du sacrifice grec. Ne le jouez que si chaque échec est forcé et que votre dame peut se joindre ; sinon vous êtes juste deux fous en moins.",
+      "match": [
+        "double sacrifice de fous",
+        "sacrifice des deux fous",
+        "double sacrifice de fou"
+      ]
+    },
+    "sacrifice": {
+      "term": "Sacrifice",
+      "what": "Donner du matériel volontairement pour obtenir quelque chose de plus précieux : mat, une attaque gagnante, une promotion ou un gain structurel décisif.",
+      "why": "Un sacrifice est un calcul, pas un geste. Avant de donner la pièce, voyez la continuation forcée ; si vous ne pouvez pas nommer la suite, c'est probablement juste une gaffe.",
+      "match": [
+        "sacrifice",
+        "sacrifices",
+        "sacrifié",
+        "sacrifier"
+      ]
+    },
+    "combination": {
+      "term": "Combinaison",
+      "what": "Une séquence forcée de coups, généralement avec un sacrifice, dont le but est un gain que l'adversaire ne peut pas éviter.",
+      "why": "Les combinaisons se calculent, ne se devinent pas : commencez par les échecs et les captures, voyez les réponses forcées, et décidez seulement ensuite. Si la séquence n'est pas forcée, ce n'est pas une combinaison.",
+      "match": [
+        "combinaison",
+        "combinaisons",
+        "séquence tactique"
+      ]
+    },
+    "candidate-moves": {
+      "term": "Coups candidats",
+      "what": "La courte liste de coups sensés que vous comparez avant d'en choisir un ; le calcul commence par trouver des candidats, pas par tomber amoureux de la première idée.",
+      "why": "Forcez-vous à nommer deux ou trois candidats, dont un coup calme et un échec. Le coup vu en premier n'est souvent pas le meilleur ; la liste est ce qui arrête les gaffes à idée unique.",
+      "match": [
+        "coup candidat",
+        "coups candidats",
+        "candidats"
+      ]
+    },
+    "forcing-move": {
+      "term": "Coup forcé",
+      "what": "Un coup qui limite les réponses de l'adversaire : un échec, une capture ou une menace directe à laquelle il faut répondre.",
+      "why": "Calculez les coups forcés en premier, car ils réduisent l'arbre. Si une variante n'a pas de coup forcé, vous devinez ; cherchez un échec ou une capture qui rend la réponse unique.",
+      "match": [
+        "coup forcé",
+        "coups forcés",
+        "variante forcée",
+        "coups forçants",
+        "coup forçant"
+      ]
+    },
+    "checks-captures-threats": {
+      "term": "Échecs, captures, menaces",
+      "what": "L'ordre de calcul : regardez chaque échec, puis chaque capture, puis chaque menace directe avant d'envisager les coups calmes.",
+      "why": "Cet ordre trouve les tactiques vite car les réponses de l'adversaire sont les plus étroites. Appliquez-le sur chaque position, surtout quand vous pensez qu'il n'y a rien à faire.",
+      "match": [
+        "échecs captures menaces",
+        "échecs, captures et menaces",
+        "cct"
+      ]
+    },
+    "blunder-check": {
+      "term": "Vérification anti-gaffe",
+      "what": "Le dernier regard avant de jouer : après avoir choisi un coup, vérifiez-le contre les échecs, captures et menaces ennemis.",
+      "why": "La plupart des gaffes ne sont pas des échecs de calcul mais des vérifications oubliées. Avant de lâcher la pièce, demandez-vous quelle est la meilleure réponse de l'adversaire ; cinq secondes ici sauvent des parties entières.",
+      "match": [
+        "vérification anti-gaffe",
+        "contrôle anti-gaffe",
+        "vérification finale"
+      ]
+    },
+    "quiet-move": {
+      "term": "Coup calme",
+      "what": "Un coup fort qui ne donne pas échec et ne capture rien, souvent le coup le plus difficile d'une combinaison.",
+      "why": "Quand tous les coups forcés échouent, cherchez un coup calme qui crée une menace inévitable. Les débutants les rejettent parce que rien ne se passe tout de suite — c'est exactement pourquoi ils marchent.",
+      "match": [
+        "coup calme",
+        "coups calmes",
+        "coup silencieux"
+      ]
+    },
+    "counter-attack": {
+      "term": "Contre-attaque",
+      "what": "Répondre à une attaque par une attaque plus grande de votre cru au lieu de défendre passivement.",
+      "why": "Sous pression, comptez les menaces : parfois la défense la plus rapide est un échec ou une menace de mat dans le camp adverse. La défense passive perd lentement ; une contre-attaque peut gagner tout de suite.",
+      "match": [
+        "contre-attaque",
+        "contre-attaques",
+        "contre-attaque",
+        "contre-attaquer"
+      ]
+    },
+    "tempo-gain": {
+      "term": "Gain de tempo",
+      "what": "Un coup qui force l'adversaire à dépenser un coup pour réagir, de sorte que vous obtenez en pratique deux coups de suite.",
+      "why": "Les échecs, les menaces et les attaques de pièces gagnent des tempos. Utilisez-les pour développer ou améliorer une pièce pendant que l'adversaire répond ; un tempo gratuit fait souvent la différence entre une attaque qui marche et une qui s'essouffle.",
+      "match": [
+        "gain de tempo",
+        "gagner un tempo",
+        "avec tempo",
+        "gagner du temps"
+      ]
+    },
+    "back-rank-mate": {
+      "term": "Mat de la dernière rangée",
+      "what": "Une tour ou une dame mate le roi sur sa dernière rangée, où ses propres pions bloquent toutes les sorties.",
+      "why": "C'est le mat le plus fréquent en club. Donnez de l'air à votre roi avant d'en avoir besoin, et surveillez la tour ou la dame qui atterrit sur la dernière rangée quand les pions adverses n'ont pas bougé.",
+      "match": [
+        "mat de la dernière rangée",
+        "mat sur la dernière rangée",
+        "mat du fond"
+      ]
+    },
+    "smothered-mate": {
+      "term": "Mat étouffé",
+      "what": "Un cavalier mate un roi entouré de ses propres pièces, qui n'a aucune case où aller et ne peut pas capturer le cavalier.",
+      "why": "Les cavaliers sont les seules pièces qui peuvent mater un roi complètement étouffé. Surveillez les sauts Nf7 ou Nh6 quand le roi ennemi est encadré par ses propres pièces.",
+      "match": [
+        "mat étouffé",
+        "mats étouffés",
+        "étouffé"
+      ]
+    },
+    "anastasia-mate": {
+      "term": "Mat d'Anastasia",
+      "what": "Une tour mate le long de la colonne h pendant qu'un cavalier couvre les cases de fuite du roi en g7 et g5 ; le roi est piégé contre le bord.",
+      "why": "Si le roi ennemi est en h6 ou h7 et que votre tour peut atteindre la colonne h, vérifiez si votre cavalier couvre g7. C'est souvent tout le schéma de mat.",
+      "match": [
+        "mat d'anastasia",
+        "mat de anastasia"
+      ]
+    },
+    "arabian-mate": {
+      "term": "Mat arabe",
+      "what": "Une tour mate dans le coin pendant qu'un cavalier protège la tour et couvre la case de fuite du roi.",
+      "why": "Tour et cavalier forment une paire mortelle dans le coin. Quand le roi est en h8, cherchez Rh7 ou Rg8 soutenus par un cavalier en f6 ou g6.",
+      "match": [
+        "mat arabe",
+        "mats arabes"
+      ]
+    },
+    "boden-mate": {
+      "term": "Mat de Boden",
+      "what": "Deux fous sur des diagonales croisées matent un roi bloqué par ses propres pièces, généralement une tour et un pion.",
+      "why": "Le mat de Boden apparaît quand le roi ennemi est à l'étroit et que vos deux fous le visent. Cherchez Bxe6 ou Ba6 quand les cases de fuite sont occupées par les propres pièces du défenseur.",
+      "match": [
+        "mat de boden",
+        "mat boden"
+      ]
+    },
+    "legals-mate": {
+      "term": "Mat de Légal",
+      "what": "Un piège à sacrifice de dame : la dame est donnée, puis deux cavaliers et un fou matent le roi exposé.",
+      "why": "Le mat de Légal punit la cupidité. Si l'adversaire prend votre dame alors que votre fou et vos cavaliers peuvent atteindre le roi, calculez le mat forcé avant d'abandonner la dame.",
+      "match": [
+        "mat de légal",
+        "mat legal",
+        "piège de légal",
+        "piège de blackburne"
+      ]
+    },
+    "damianos-mate": {
+      "term": "Mat de Damiano",
+      "what": "Une dame mate en h7 pendant qu'un pion ou un fou la protège et que la propre tour du défenseur bloque la dernière case de fuite.",
+      "why": "Quand la colonne h est ouverte et qu'un pion peut soutenir h7, le sacrifice de dame en h7 est souvent mat. Vérifiez que les propres pièces du défenseur bloquent les cases de fuite.",
+      "match": [
+        "mat de damiano",
+        "mat damiano"
+      ]
+    },
+    "grecos-mate": {
+      "term": "Mat de Greco",
+      "what": "Une tour mate le long de la colonne h pendant qu'un fou couvre g8 et qu'un pion du défenseur occupe g7.",
+      "why": "Le mat de Greco est la version avec fou du mat d'Anastasia. Si le roi est acculé en h8 et que votre fou contrôle g8, une tour sur la colonne h finit le travail.",
+      "match": [
+        "mat de greco",
+        "mat greco"
+      ]
+    },
+    "lollis-mate": {
+      "term": "Mat de Lolli",
+      "what": "Une dame mate en g7, protégée par un pion, après s'être infiltrée dans une position de fianchetto détruite.",
+      "why": "Quand le roi ennemi se cache derrière g7 et qu'un pion peut y soutenir votre dame, le mat de Lolli est souvent à un coup. Le pion est le héros : sans lui la dame est perdue.",
+      "match": [
+        "mat de lolli",
+        "mat lolli"
+      ]
+    },
+    "epaulette-mate": {
+      "term": "Mat de l'épaulette",
+      "what": "Le roi est maté entre deux de ses propres pièces (souvent des tours) qui bloquent les deux cases de fuite, comme des épaulettes sur un uniforme.",
+      "why": "Les propres pièces peuvent être les geôlières. Avant de ranger votre roi entre des tours, rappelez-vous qu'un échec le long de la colonne peut transformer ces tours en décor du mat.",
+      "match": [
+        "mat de l'épaulette",
+        "mat en épaulette",
+        "épaulette"
+      ]
+    },
+    "gueridon-mate": {
+      "term": "Mat de la queue d'hirondelle",
+      "what": "Une dame mate à côté du roi pendant que les propres pièces du roi bloquent les cases de fuite ; aussi appelé mat du guéridon.",
+      "why": "La queue d'hirondelle est un mat d'épaulette avec une dame. Quand le roi ennemi est enfermé par ses propres pièces, un échec de dame à côté de lui peut être mat même avec peu d'attaquants.",
+      "match": [
+        "mat de la queue d'hirondelle",
+        "queue d'hirondelle",
+        "mat du guéridon"
+      ]
+    },
+    "opera-mate": {
+      "term": "Mat de l'opéra",
+      "what": "Une tour mate un roi non roqué sur la dernière rangée pendant qu'un fou protège la tour et que les propres pièces du roi bloquent les sorties.",
+      "why": "Le mat de l'opéra est le schéma de la fameuse partie de Morphy à Paris. Il montre pourquoi un roi non roqué et un fou sur la grande diagonale sont une combinaison dangereuse.",
+      "match": [
+        "mat de l'opéra",
+        "mat de l'opera"
+      ]
+    },
+    "morphys-mate": {
+      "term": "Mat de Morphy",
+      "what": "Une tour mate le long de la colonne g pendant qu'un fou coupe la fuite du roi, un pion du défenseur bloquant le coin.",
+      "why": "Le mat de Morphy est la finale classique tour-et-fou. Quand le roi est en h7/h8 et que votre fou contrôle g7/g8, cherchez un échec de tour sur la colonne g.",
+      "match": [
+        "mat de morphy"
+      ]
+    },
+    "pillsburys-mate": {
+      "term": "Mat de Pillsbury",
+      "what": "Une tour mate le long de la colonne g pendant qu'un fou en h6 ou b2 coupe le roi ; le schéma est un cousin proche du mat de Morphy.",
+      "why": "Le mat de Pillsbury apparaît souvent après un sacrifice qui ouvre la colonne g. Vérifiez les schémas de Morphy et de Pillsbury quand votre tour arrive en g7 et qu'un fou vise le coin.",
+      "match": [
+        "mat de pillsbury"
+      ]
+    },
+    "retis-mate": {
+      "term": "Mat de Réti",
+      "what": "Un fou mate depuis d8 (ou une case similaire) pendant que les pions du défenseur bloquent les cases de fuite et que les rayons X du fou couvrent une autre case de fuite.",
+      "why": "Le mat de Réti rappelle qu'un fou peut mater un roi encombré. Cherchez Bd8 quand le roi ennemi est en c7 et que ses propres pions lui enlèvent les sorties.",
+      "match": [
+        "mat de réti",
+        "mat de reti"
+      ]
+    },
+    "hook-mate": {
+      "term": "Mat du crochet",
+      "what": "Une tour mate à côté du roi pendant qu'un cavalier protège la tour et qu'un pion protège le cavalier et couvre une case de fuite.",
+      "why": "Le mat du crochet montre comment trois pièces coopèrent avec presque rien. Quand tour, cavalier et pion forment un crochet près du roi ennemi, le mat peut surgir de nulle part.",
+      "match": [
+        "mat du crochet",
+        "mats du crochet"
+      ]
+    },
+    "blackburnes-mate": {
+      "term": "Mat de Blackburne",
+      "what": "Deux fous et un cavalier matent un roi roqué : un fou fait échec en h7 pendant que l'autre couvre les cases de fuite et que le cavalier protège le fou qui fait échec.",
+      "why": "Le mat de Blackburne est rare mais mémorable. Quand les deux fous et un cavalier visent le roi roqué, calculez Bh7+ même si ça ressemble à un sacrifice.",
+      "match": [
+        "mat de blackburne"
+      ]
+    },
+    "dovetail-mate": {
+      "term": "Mat en queue d'aronde",
+      "what": "Une dame mate un roi enfermé sur trois côtés, la dame étant protégée et les propres pièces du roi fermant les dernières sorties ; aussi appelé mat de Cozio.",
+      "why": "La queue d'aronde est un mat de dame qui n'a presque besoin d'aucun soutien. Quand le roi ennemi est au bord et que ses propres pièces bloquent les diagonales, cherchez un échec de dame à côté de lui.",
+      "match": [
+        "mat en queue d'aronde",
+        "queue d'aronde",
+        "mat de cozio"
+      ]
+    },
+    "corridor-mate": {
+      "term": "Mat du couloir",
+      "what": "Un roi est maté le long d'une rangée, colonne ou diagonale qu'il ne peut pas quitter car le couloir est fermé aux deux bouts.",
+      "why": "Le mat de la dernière rangée est un mat du couloir, mais les couloirs vont dans toutes les directions. Avant de vous détendre, vérifiez si votre roi est aussi piégé sur une colonne ou une diagonale.",
+      "match": [
+        "mat du couloir",
+        "mats du couloir"
+      ]
+    },
+    "max-langes-mate": {
+      "term": "Mat de Max Lange",
+      "what": "Une dame mate en g8 pendant qu'un fou la protège et couvre g6 ; le pion du défenseur bloque h6.",
+      "why": "Le mat de Max Lange est une finale dame-et-fou. Quand le roi est en h7 et que votre fou contrôle g6/g8, cherchez Qg8+ — le fou fait le travail silencieux.",
+      "match": [
+        "mat de max lange"
+      ]
+    },
+    "mayets-mate": {
+      "term": "Mat de Mayet",
+      "what": "Une tour mate à côté du roi, protégée par un fou lointain, pendant que les pions du roi bloquent les cases de fuite.",
+      "why": "Le mat de Mayet est la version en colonne h du mat de l'opéra. Quand une tour atterrit à côté du roi et qu'un fou la défend de loin, les pions du défenseur complètent souvent le piège.",
+      "match": [
+        "mat de mayet"
+      ]
+    },
+    "david-and-goliath-mate": {
+      "term": "Mat de David et Goliath",
+      "what": "Un humble pion donne échec et mat, les pions du roi ennemi et les pièces attaquantes enlevant chaque sortie.",
+      "why": "Ne supposez jamais que seules les grosses pièces matent. Quand le roi ennemi est en g5 ou h5 et que votre pion peut avancer avec échec, comptez les sorties — la plus petite pièce peut finir la partie.",
+      "match": [
+        "mat de david et goliath",
+        "david et goliath",
+        "mat du pion"
+      ]
+    },
+    "kill-box-mate": {
+      "term": "Mat de la boîte",
+      "what": "Une tour mate à côté du roi pendant que la dame la soutient et forme une boîte de trois par trois sans cases de fuite.",
+      "why": "La boîte est un schéma dame-et-tour. Quand le roi ennemi est au bord et que votre dame et votre tour peuvent l'encercler, cherchez un échec de tour protégé par la dame.",
+      "match": [
+        "mat de la boîte",
+        "boîte de mort",
+        "mat de la boîte de mort"
+      ]
+    },
+    "scholars-mate": {
+      "term": "Mat de l'écolier",
+      "what": "Le mat en quatre coups avec Qh5 et Bc4 contre f7, la case la plus faible du camp noir.",
+      "why": "Le mat de l'écolier n'est pas une ouverture forte, mais la menace est réelle. Défendez f7, ne bloquez pas la sortie de votre dame et punissez-le en développant avec tempo.",
+      "match": [
+        "mat de l'écolier",
+        "mat du berger",
+        "mat en quatre coups"
+      ]
+    },
+    "fools-mate": {
+      "term": "Mat de l'idiot",
+      "what": "Le mat le plus rapide possible : les blancs affaiblissent leur roi avec f3 et g4, et les noirs matent avec Qh4.",
+      "why": "Le mat de l'idiot est un avertissement en deux coups : ne poussez pas les pions devant votre roi sans raison. Si vous voyez f3/g4, cherchez Qh4 immédiatement.",
+      "match": [
+        "mat de l'idiot",
+        "mat du fou",
+        "mat en deux coups"
+      ]
+    },
+    "mate-in-n": {
+      "term": "Mat en N",
+      "what": "Un mat forcé en un nombre de coups déterminé, quoi que tente le défenseur.",
+      "why": "Les problèmes de mat en N entraînent le calcul exact : chaque coup doit être un échec forcé ou une menace, et chaque réponse du défenseur doit être couverte. Comptez les coups, pas les pièces.",
+      "match": [
+        "mat en n",
+        "mat en 2",
+        "mat en 3",
+        "mat en 4",
+        "mat en deux",
+        "mat en trois"
+      ]
+    },
+    "self-stalemate": {
+      "term": "Auto-pat",
+      "what": "Un joueur sans coup légal et sans être en échec est pat ; l'auto-pat consiste à se diriger délibérément vers cette position pour sauver une partie perdue.",
+      "why": "Quand vous perdez, le pat vaut un demi-point. Cherchez un moyen de donner votre dernière pièce mobile ou de bloquer votre propre roi pour que le matériel en trop de l'adversaire devienne inutile.",
+      "match": [
+        "auto-pat",
+        "automat",
+        "se mettre pat"
+      ]
+    },
+    "king-attraction": {
+      "term": "Attraction du roi",
+      "what": "Un sacrifice qui traîne le roi sur une case où une fourchette, une attaque découverte ou un schéma de mat devient possible.",
+      "why": "Le roi est une cible qui ne peut pas refuser une capture. Quand vous en avez besoin en h7, g7 ou ailleurs, offrez quelque chose sur cette case et calculez la suite.",
+      "match": [
+        "attraction du roi",
+        "attirer le roi",
+        "traîner le roi"
+      ]
+    },
+    "battery": {
+      "term": "Batterie",
+      "what": "Deux ou plusieurs de vos pièces sur la même ligne, visant la même cible, de sorte que la pièce de devant soutient celle de derrière.",
+      "why": "Une batterie double la force sur une ligne. Avant d'attaquer, placez votre dame derrière votre fou ou votre tour sur la même colonne ou diagonale ; la pièce de devant devient bien plus difficile à défendre.",
+      "match": [
+        "batterie",
+        "batteries",
+        "batterie de dame"
+      ]
+    },
+    "alignment": {
+      "term": "Alignement",
+      "what": "Deux pièces ennemies sur la même ligne, prêtes à être frappées par un clouage, une enfilade ou des rayons X.",
+      "why": "Avant de chercher des tactiques, regardez les lignes : roi et dame sur une colonne, tour et fou sur une diagonale. L'alignement est la matière première des tactiques de ligne.",
+      "match": [
+        "alignement",
+        "alignements",
+        "pièces alignées"
+      ]
+    },
+    "poisoned-pawn": {
+      "term": "Pion empoisonné",
+      "what": "Un pion qui semble gratuit à prendre mais mène le gourmand dans une tactique perdante ou une position perdue.",
+      "why": "Un pion gratuit est une question, pas un cadeau. Avant de le prendre, vérifiez ce qui s'ouvre : une colonne, une diagonale, une fourchette. Si le pion est défendu par des tactiques plutôt que par des pièces, laissez-le.",
+      "match": [
+        "pions empoisonnés",
+        "pion b2 empoisonné",
+        "pion g2 empoisonné",
+        "pion empoisonné de b2",
+        "pion empoisonné de g2"
+      ]
+    },
+    "trap": {
+      "term": "Piège",
+      "what": "Une position où un coup d'apparence naturelle perd par la force face à une tactique cachée.",
+      "why": "Les pièges ne sont pas de la chance : ce sont des positions où le coup le plus tentant de l'adversaire est mauvais. Préparez-les en contrôlant la case tentante, et vérifiez-les avant de mordre à l'hameçon.",
+      "match": [
+        "piège",
+        "pièges",
+        "tendre un piège",
+        "piéger"
+      ]
+    },
+    "cross-check": {
+      "term": "Contre-échec",
+      "what": "Répondre à un échec par un échec de votre cru, souvent le seul moyen de garder l'initiative.",
+      "why": "Quand vous êtes en échec, ne fuyez pas seulement : voyez si vous pouvez rendre l'échec. Un contre-échec peut gagner le tempo nécessaire pour s'échapper et même transformer la défense en attaque.",
+      "match": [
+        "contre-échec",
+        "contre-échecs",
+        "échec en retour"
+      ]
+    },
+    "mating-net": {
+      "term": "Filet de mat",
+      "what": "Un ensemble de cases contrôlées et de pièces qui ne laisse aucune fuite au roi ennemi, avant même que l'échec final arrive.",
+      "why": "Construisez le filet avant de donner l'échec. Si chaque case de fuite est couverte d'abord, le mat devient une formalité ; sinon le roi s'échappe.",
+      "match": [
+        "filet de mat",
+        "filets de mat",
+        "toile de mat"
+      ]
+    },
+    "king-hunt": {
+      "term": "Chasse au roi",
+      "what": "Une attaque forcée qui poursuit le roi ennemi à travers l'échiquier avec des échecs et des sacrifices jusqu'au mat ou au gain de matériel.",
+      "why": "Une chasse au roi est du calcul, pas de la bravoure. Chaque échec doit être sûr pour votre propre roi ; si la chasse tombe à court d'échecs, le matériel sacrifié est simplement perdu.",
+      "match": [
+        "chasse au roi",
+        "chasses au roi",
+        "chasser le roi"
+      ]
+    },
+    "mate-threat": {
+      "term": "Menace de mat",
+      "what": "Une position où le mat est menacé au coup suivant, forçant l'adversaire à dépenser un coup pour défendre.",
+      "why": "Une menace de mat est une machine à tempos : pendant que l'adversaire défend, vous améliorez une autre pièce ou gagnez du matériel ailleurs. Comptez toujours si la menace est vraiment imparable.",
+      "match": [
+        "menace de mat",
+        "menaces de mat",
+        "menaçant mat"
+      ]
+    },
+    "sham-sacrifice": {
+      "term": "Sacrifice en trompe-l'œil",
+      "what": "Un sacrifice qui n'en est pas vraiment un : le matériel revient immédiatement, généralement avec intérêts.",
+      "why": "Ne rejetez pas un coup simplement parce qu'il perd une pièce un instant. Si la reprise est forcée et que vous finissez en avant, c'est un faux sacrifice — comptez le matériel à la fin, pas au milieu.",
+      "match": [
+        "sacrifice en trompe-l'œil",
+        "faux sacrifice",
+        "pseudo-sacrifice",
+        "sacrifice temporaire"
+      ]
+    },
+    "counting": {
+      "term": "Comptage",
+      "what": "Compter les attaquants et les défenseurs d'une case ou d'une pièce pour voir qui gagne la séquence de captures.",
+      "why": "Avant de vous ruer sur une case, comptez : combien d'attaquants, combien de défenseurs, et dans quel ordre ils arrivent. Le camp qui capture en dernier gagne généralement l'échange.",
+      "match": [
+        "comptage",
+        "compter les attaquants",
+        "compter les défenseurs"
+      ]
+    },
+    "en-prise": {
+      "term": "En prise",
+      "what": "Une pièce est en prise quand elle est attaquée et peut être capturée, qu'elle soit défendue ou non.",
+      "why": "Chercher les pièces en prise est l'habitude tactique la plus rapide. Avant chaque coup, listez ce qui est attaqué — les vôtres d'abord, puis celles de l'adversaire.",
+      "match": [
+        "en prise",
+        "pièce en prise",
+        "pièces en prise"
+      ]
+    },
+    "self-block": {
+      "term": "Auto-blocage",
+      "what": "Une pièce du roi bloque la case dont il a besoin pour s'échapper, transformant une position sûre en mat.",
+      "why": "Vos propres pièces font partie de la prison du roi. Avant de caser une tour ou un cavalier à côté du roi, demandez-vous si elle bloque la seule case de fuite.",
+      "match": [
+        "auto-blocage",
+        "autoblocage",
+        "blocage par sa propre pièce"
+      ]
+    },
+    "escape-square": {
+      "term": "Case de fuite",
+      "what": "Une case où le roi peut aller quand il est en échec ; les couvrir toutes est ce qui transforme un échec en mat.",
+      "why": "Quand vous attaquez le roi, listez ses cases de fuite avant de faire échec. Si vous ne pouvez pas les couvrir, l'échec n'est qu'un échec ; si vous le pouvez, c'est mat.",
+      "match": [
+        "case de fuite",
+        "cases de fuite",
+        "case d'évasion"
+      ]
+    },
+    "luft": {
+      "term": "Luft",
+      "what": "Donner au roi une case de fuite en poussant un pion devant lui, généralement h6 ou h3.",
+      "why": "Le luft est une assurance bon marché contre les mats de la dernière rangée. Faites le coup avant que les pièces lourdes n'arrivent ; une fois la tour posée sur la dernière rangée, il est trop tard.",
+      "match": [
+        "luft",
+        "coup de luft",
+        "faire luft",
+        "fenêtre du roi"
+      ]
+    },
+    "back-rank-weakness": {
+      "term": "Faiblesse de la dernière rangée",
+      "what": "La vulnérabilité créée quand les propres pions du roi bloquent sa fuite le long de la dernière rangée.",
+      "why": "Tout roi roqué commence avec une faiblesse de dernière rangée. Corrigez-la avec un luft ou un défenseur avant que la tour ou la dame adverse n'arrive ; n'attendez pas la menace de mat.",
+      "match": [
+        "faiblesse de la dernière rangée",
+        "dernière rangée faible",
+        "faiblesse du fond"
+      ]
+    },
+    "tactical-motif": {
+      "term": "Motif tactique",
+      "what": "Un schéma récurrent de pièces et de cases — fourchette, clouage, enfilade, attaque découverte — que vous apprenez à reconnaître instantanément.",
+      "why": "Les joueurs forts ne calculent pas plus vite ; ils reconnaissent les motifs plus vite. Apprenez les schémas par leur nom, et la même position vous criera la tactique.",
+      "match": [
+        "motif tactique",
+        "motifs tactiques",
+        "schéma tactique"
+      ]
+    },
+    "mating-pattern": {
+      "term": "Schéma de mat",
+      "what": "Un arrangement nommé de pièces qui donne échec et mat, comme le mat arabe, de Boden ou étouffé.",
+      "why": "Connaître les schémas de mat transforme l'attaque vague en cibles concrètes. Quand vous voyez la disposition des pièces, vous savez quel sacrifice ou quel échec produit le mat.",
+      "match": [
+        "schéma de mat",
+        "schémas de mat",
+        "motif de mat"
+      ]
+    },
+    "philidors-legacy": {
+      "term": "Legs de Philidor",
+      "what": "La séquence classique du mat étouffé : Qg8+! Rxg8, puis Nf7#, le roi étouffé par ses propres pièces.",
+      "why": "Le legs de Philidor est le schéma à connaître par cœur. Quand le roi ennemi est en h8 et sa tour en f8, Qg8+ est souvent le sacrifice gagnant.",
+      "match": [
+        "legs de philidor",
+        "héritage de philidor",
+        "mat de philidor"
+      ]
+    },
+    "forking-check": {
+      "term": "Échec-fourchette",
+      "what": "Un échec qui attaque aussi une autre pièce, de sorte que l'adversaire doit répondre à l'échec puis perd la seconde cible.",
+      "why": "L'échec-fourchette est la fourchette la plus sûre car l'adversaire n'a pas le temps de sauver l'autre pièce. Cherchez d'abord les échecs de cavalier : ils fourchent le plus naturellement.",
+      "match": [
+        "échec-fourchette",
+        "échec fourchette",
+        "fourchette avec échec"
+      ]
+    },
+    "fork-trick": {
+      "term": "Truc de la fourchette",
+      "what": "Une idée d'ouverture où une avance de pion fourchette deux pièces développées, regagnant le pion avec une meilleure position.",
+      "why": "Le truc de la fourchette est la raison de ne pas développer deux pièces sur des cases qu'un pion peut frapper. Quand vous voyez Bc4 et Ne4, cherchez ...d5.",
+      "match": [
+        "truc de la fourchette",
+        "astuce de la fourchette",
+        "fourchette de pion en ouverture"
+      ]
+    },
+    "discovered-defence": {
+      "term": "Défense découverte",
+      "what": "Bouger une pièce hors d'une ligne découvre un défenseur derrière elle, de sorte qu'une pièce attaquée est soudain protégée.",
+      "why": "La défense peut aussi être découverte. Quand votre pièce est attaquée, vérifiez si bouger une autre pièce de la ligne derrière elle crée un défenseur — ce coup peut aussi faire une menace.",
+      "match": [
+        "défense découverte",
+        "défenses découvertes"
+      ]
+    },
+    "queen-sacrifice": {
+      "term": "Sacrifice de dame",
+      "what": "Donner la dame pour un mat forcé ou une attaque gagnante ; le sacrifice le plus spectaculaire des échecs.",
+      "why": "Un sacrifice de dame doit être calculé jusqu'au bout. Si la suite n'est pas forcée, vous avez simplement perdu votre pièce la plus forte ; si elle l'est, la partie est finie.",
+      "match": [
+        "sacrifice de dame",
+        "sacrifices de dame",
+        "sacrifier la dame"
+      ]
+    },
+    "drawing-combination": {
+      "term": "Combinaison de nulle",
+      "what": "Une séquence forcée dont le but est la nulle : échec perpétuel, pat ou forteresse incassable.",
+      "why": "Quand vous êtes moins bien, changez d'objectif : arrêtez de jouer pour le gain et calculez pour la nulle. Un perpétuel ou un pat est un résultat complet depuis une position perdue.",
+      "match": [
+        "combinaison de nulle",
+        "combinaisons de nulle",
+        "variante de nulle"
+      ]
+    },
+    "mating-combination": {
+      "term": "Combinaison de mat",
+      "what": "Une séquence forcée d'échecs et de sacrifices qui se termine par échec et mat.",
+      "why": "Les combinaisons de mat se calculent à rebours : partez du schéma de mat final, puis trouvez les coups forcés qui y mènent. Chaque coup doit être échec ou menace de mat.",
+      "match": [
+        "combinaison de mat",
+        "combinaisons de mat",
+        "combinaison matante"
+      ]
+    },
+    "anderssens-mate": {
+      "term": "Mat d'Anderssen",
+      "what": "Une tour mate le long de la huitième rangée, soutenue par un pion (souvent lui-même défendu), le roi piégé dans le coin.",
+      "why": "Le mat d'Anderssen est le mat de la colonne h avec soutien de pion. Quand votre tour atteint h8 et qu'un pion la garde, le roi défenseur n'a nulle part où aller.",
+      "match": [
+        "mat d'anderssen",
+        "mat de anderssen"
+      ]
+    },
+    "suffocation-mate": {
+      "term": "Mat de suffocation",
+      "what": "Un cavalier fait échec au roi pendant qu'un fou ou une dame enlève les cases de fuite, laissant le roi suffoqué.",
+      "why": "La suffocation est la version cavalière d'un filet de mat. Quand le roi est acculé et que votre cavalier peut faire échec, vérifiez si un fou ou une tour couvre la dernière case de fuite.",
+      "match": [
+        "mat de suffocation",
+        "mat suffocant"
+      ]
+    },
+    "damianos-bishop-mate": {
+      "term": "Mat du fou de Damiano",
+      "what": "Une dame mate en h7 pendant qu'un fou la protège de loin ; les propres pièces du roi bloquent les dernières cases.",
+      "why": "Le mat du fou de Damiano est la version avec fou du mat de Damiano. Quand la colonne h est ouverte et qu'un fou peut protéger h7, l'échec de dame peut être mat.",
+      "match": [
+        "mat du fou de damiano"
+      ]
+    },
+    "corner-mate": {
+      "term": "Mat du coin",
+      "what": "Un cavalier mate un roi piégé dans le coin, avec une tour ou une dame et un pion enlevant les cases de fuite.",
+      "why": "Le mat du coin est une finale de cavalier fréquente. Quand le roi ennemi est en h8/h7 et que votre cavalier peut atteindre f7 ou g6, comptez les sorties avant de sacrifier quoi que ce soit.",
+      "match": [
+        "mat du coin",
+        "mats du coin"
+      ]
+    },
+    "triangle-mate": {
+      "term": "Mat du triangle",
+      "what": "Une dame mate à côté du roi, soutenue par une tour à deux cases sur la même colonne ; dame, tour et roi forment un triangle.",
+      "why": "Le mat du triangle est un schéma dame-et-tour. Quand votre tour et votre dame s'alignent sur une colonne près du roi ennemi, la dame peut mater devant la tour.",
+      "match": [
+        "mat du triangle",
+        "mats du triangle"
+      ]
+    },
+    "vukovic-mate": {
+      "term": "Mat de Vuković",
+      "what": "Une tour protégée mate le roi au bord pendant qu'un cavalier couvre les cases de fuite restantes.",
+      "why": "Le mat de Vuković est le schéma de la Partie du siècle de Fischer. Quand une tour peut faire échec au roi au bord et que votre cavalier couvre les cases de fuite, le mat est souvent à un coup.",
+      "match": [
+        "mat de vuković",
+        "mat de vukovic"
+      ]
+    },
+    "blind-swine-mate": {
+      "term": "Mat des cochons aveugles",
+      "what": "Deux tours connectées sur la septième rangée matent un roi roqué, les pièces du défenseur bloquant les sorties.",
+      "why": "Deux tours sur la septième rangée sont appelées cochons aveugles parce qu'elles mangent tout. Quand les deux tours atteignent la septième, cherchez un mat sur la huitième ou la capture des pièces défensives.",
+      "match": [
+        "mat des cochons aveugles",
+        "cochons aveugles",
+        "cochon aveugle"
+      ]
+    },
+    "balestra-mate": {
+      "term": "Mat de l'arbalète",
+      "what": "Un fou donne échec et mat pendant que la dame coupe les sorties diagonales et verticales du roi.",
+      "why": "L'arbalète est un mat dame-et-fou : le fou fait échec, la dame contient. Quand votre fou peut faire échec à un roi acculé et que votre dame couvre les sorties, cherchez Bxf7 ou Bc6.",
+      "match": [
+        "mat de l'arbalète",
+        "mat balestra"
+      ]
+    }
+  }
+}

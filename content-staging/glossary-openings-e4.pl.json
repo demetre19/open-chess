@@ -1,0 +1,1266 @@
+{
+  "glossary": {
+    "ruy-lopez": {
+      "term": "Hiszpańska (Ruy Lopez)",
+      "what": "Otwarcie 1.e4 e5, w którym białe rozwijają gońca na b5 i wywierają presję na skoczka broniącego e5.",
+      "why": "Zadaje czarnym pytanie w trzecim posunięciu i utrzymuje elastyczny środek białych, co pozwala na długotrwałe wywieranie presji bez osłabiania króla.",
+      "features": "Rozpoznasz je po Bb5 atakującym skoczka c6. Białe budują grę przez c3, d4 i O-O; czarne wybierają ...a6, a następnie ...Nf6 lub ...d6. Goniec często wycofuje się na a4 lub b3, a na linii a kryje się pułapka arki Noego, gdzie ...c5 i ...c4 mogą uwięzić gońca.",
+      "match": [
+        "partia hiszpańska",
+        "ruy lopez",
+        "otwarcie hiszpańskie"
+      ]
+    },
+    "berlin-defence": {
+      "term": "Obrona berlińska",
+      "what": "Wariant partii hiszpańskiej 3...Nf6, zapraszający do wczesnej wymiany na e5 i często do wymiany hetmanów.",
+      "why": "Daje czarnym solidną strukturę i pozwala uniknąć powolnych manewrów zamkniętej partii hiszpańskiej, więc odpowiada graczom preferującym jasne plany i końcówki.",
+      "features": "Po 4.O-O Nxe4 5.d4 Nd6 6.Bxc6 dxc6 7.dxe5 Nf5 8.Qxd8+ Kxd8 król czarnych jest bezpieczny, a para gońców równoważy zdwojone piony c. Białe próbują Rd1, h3 i przewagi pionowej na skrzydle królewskim; czarne dążą do ...Ke7, ...Be7 i ...Ne7.",
+      "match": [
+        "obrona berlińska",
+        "berlin defence",
+        "wariant berliński"
+      ]
+    },
+    "marshall-attack": {
+      "term": "Atak Marshalla",
+      "what": "Ofiara piona 8...d5 czarnych przeciwko zamkniętej partii hiszpańskiej, nazwana od Franka Marshalla.",
+      "why": "Zamienia spokojną partię hiszpańską w wyścig: czarne oddają piona za parę gońców i trwały atak, więc białe nie mogą grać zamkniętej partii hiszpańskiej na autopilocie.",
+      "features": "Po 8.c3 d5 9.exd5 Nxd5 10.Nxe5 Nxe5 11.Rxe5 c6 czarne otrzymują dwa gońce i presję na e1. Białe muszą zwrócić materiał przez d4 lub bronić się precyzyjnie; posunięcie 8.a4 unika gambitu.",
+      "match": [
+        "atak Marshalla",
+        "gambit Marshalla"
+      ]
+    },
+    "ruy-lopez-exchange": {
+      "term": "Hiszpańska wariant wymienny",
+      "what": "Wariant partii hiszpańskiej 4.Bxc6 dxc6, w którym białe wymieniają gońca na skoczka, a czarne przyjmują zdwojone piony c.",
+      "why": "Od razu usuwa napięcie i daje czarnym parę gońców, więc białe muszą wykorzystać zdrową przewagę pionową 4 na 3 na skrzydle królewskim w końcówce.",
+      "features": "Zdwojone piony c czarnych są raczej powolne niż słabe. Białe grają d4, Nc3 i Be3, a następnie przesuwają piony skrzydła królewskiego; czarne wykorzystują parę gońców oraz ...f6 lub ...Be6 do aktywizacji. Cała istota tkwi w końcówce.",
+      "match": [
+        "hiszpańska wariant wymienny",
+        "wariant wymienny partii hiszpańskiej"
+      ]
+    },
+    "open-ruy-lopez": {
+      "term": "Hiszpańska otwarta",
+      "what": "Ostry wariant partii hiszpańskiej, w którym czarne biją na e4 skoczkiem, począwszy od 5...Nxe4 6.d4 b5.",
+      "why": "Czarne zajmują pole e4 i utrzymują je przez ...b5, więc obie strony muszą znać konkretne linie; to przeciwieństwo powolnej zamkniętej partii hiszpańskiej.",
+      "features": "Po 7.Bb3 d5 8.dxe5 Be6 skoczek czarnych na e4 jest potworem. Białe grają c3 i Qe2 lub Re1, by go zakwestionować, podczas gdy czarne bronią się przez ...Bc5 i ...Qd7. Taktyka wokół d4 i f2 jest nieustanna.",
+      "match": [
+        "hiszpańska otwarta",
+        "open ruy lopez",
+        "otwarta hiszpańska"
+      ]
+    },
+    "closed-ruy-lopez": {
+      "term": "Hiszpańska zamknięta",
+      "what": "Główna struktura partii hiszpańskiej z 5...Be7 6.Re1 b5 7.Bb3 d6 8.c3 O-O, gdzie obie strony manewrują przed kontaktem.",
+      "why": "To klasyczna walka strategiczna: białe powoli budują duży środek, a czarne przygotowują ...c5 lub ...Na5, więc uczy planowania długoterminowego.",
+      "features": "Obie strony rosują na skrzydle królewskim; piony białych na c3 i d4 stoją naprzeciw ...c5 czarnych. Lekki goniec czarnych idzie na b7 lub g4, a manewrowanie może trwać dwadzieścia posunięć. Uważaj na ...c5xd4 i zajęcie przestrzeni d4-d5.",
+      "match": [
+        "hiszpańska zamknięta",
+        "closed ruy lopez",
+        "zamknięta hiszpańska"
+      ]
+    },
+    "breyer-defence": {
+      "term": "Obrona Breyera",
+      "what": "Przegrupowanie w partii hiszpańskiej 9...Nb8, po którym następuje ...Nbd7, ...Bb7 i ...c5.",
+      "why": "Czarne cofają skoczka, by poprowadzić go inną drogą, zachowując solidną powłokę i przygotowując ...c5; unika to wczesnych uproszczeń i jest trudne do rozbicia.",
+      "features": "Rozpoznasz po ...Nb8 i ...Nbd7 z ...Bb7. Czarne ustępują przestrzeni, ale zachowują elastyczną, solidną pozycję. Białe próbują d4-d5 lub a4, by otworzyć linie; czarne odpowiadają ...c5 i ...Re8.",
+      "match": [
+        "obrona Breyera",
+        "breyer defence",
+        "wariant Breyera"
+      ]
+    },
+    "zaitsev-variation": {
+      "term": "Wariant Zajcewa",
+      "what": "Wariant hiszpańskiej 9...Bb7, z fianchettem jasnego gońca wywierającego presję na e4.",
+      "why": "Jest bardziej aktywny niż wariant Breyera: goniec na b7 patrzy na e4 i wspiera ...c5, więc czarne walczą o inicjatywę, a nie tylko o przetrwanie.",
+      "features": "Czarne grają ...Bb7, ...Re8 i ...Bf8, potem ...c5, z gońcem na b7 patrzącym na e4. Główne zajęcie przestrzeni przez białe to posunięcie d4-d5; uważaj na taktykę na e4 i na linii a po ...c5.",
+      "match": [
+        "wariant Zajcewa",
+        "zaitsev variation",
+        "obrona Zajcewa"
+      ]
+    },
+    "schliemann-defence": {
+      "term": "Obrona Schliemanna",
+      "what": "Kontrgambit w partii hiszpańskiej 3...f5, natychmiast atakujący e4.",
+      "why": "Czarne godzą się na osłabionego króla w zamian za aktywne figury i otwartą linię f, więc to dobra broń z zaskoczenia, gdy trzeba grać o wygraną.",
+      "features": "Po 4.Nc3 fxe4 5.Nxe4 d5 czarne mają silny środek, ale luźną linię e. Białe mają pomysły Nxf6+ i Qh5+; czarne muszą rosować ostrożnie lub wcale. Wymagana jest precyzyjna obrona.",
+      "match": [
+        "obrona Schliemanna",
+        "schliemann defence",
+        "gambit Schliemanna"
+      ]
+    },
+    "steinitz-defence": {
+      "term": "Obrona Steinitza",
+      "what": "Wariant partii hiszpańskiej 3...d6, broniący e5 pionem.",
+      "why": "Jest solidny, ale pasywny: czarne akceptują ciasną grę, więc odpowiada graczom lubiącym bronić się i kontratakować później.",
+      "features": "Goniec f8 czarnych jest zamknięty, a białe grają d4 i Bxc6, budując dobry środek. Czarne często fianchettują lub później grają ...f5; nie pozwól się zdusić bez kontrgy.",
+      "match": [
+        "obrona Steinitza",
+        "steinitz defence",
+        "wariant Steinitza"
+      ]
+    },
+    "cozio-defence": {
+      "term": "Obrona Cozio",
+      "what": "Wariant hiszpańskiej 3...Nge7, broniący e5 skoczkiem z e7.",
+      "why": "Utrzymuje pionki czarnych w całości i unika podwojonych pionków po Bxc6, ale skoczek na e7 jest pasywny.",
+      "features": "Czarne przygotowują ...Ng6 lub ...d6 i utrzymują dostępne ...c6. Białe grają d4 i Bg5; skoczek na e7 jest pasywny i może stać się celem, gdy białe otworzą centrum.",
+      "match": [
+        "obrona Cozia",
+        "cozio defence",
+        "wariant Cozia"
+      ]
+    },
+    "bird-defence": {
+      "term": "Obrona Birda",
+      "what": "Wariant hiszpańskiej 3...Nd4, atakujący gońca b5 skoczkiem.",
+      "why": "Czarne próbują zyskać tempo przez atak na gońca, ale skoczka można przegonić przez c3, a białe uzyskują silne centrum.",
+      "features": "Po 4.Nxd4 exd4 5.O-O białe mają lepszy rozwój, a pionek d4 czarnych jest celem. Białe grają c3, by go podkopać; czarne muszą szybko się rozwijać przez ...c6 i ...d5.",
+      "match": [
+        "obrona Birda",
+        "bird defence",
+        "wariant Birda"
+      ]
+    },
+    "ruy-chigorin-defence": {
+      "term": "Obrona Czigorina",
+      "what": "Wariant partii hiszpańskiej 9...Na5, przegrupowujący skoczka na c4 lub b7, by atakować gońca b3.",
+      "why": "Czarne wymieniają silnego lekkiego gońca białych i wspierają ...c5, więc to praktyczny sposób na stępienie długoterminowej presji białych.",
+      "features": "Skoczek idzie ...Na5-...c4 lub ...Na5-...b7; czarne grają ...c5 i ...Bd7. Białe często odpowiadają d4-d5 i Bc2, zachowując gońca; skoczka na c4 można uwięzić przez b3 i a4.",
+      "match": [
+        "obrona Czigorina",
+        "chigorin defence",
+        "wariant Czigorina"
+      ]
+    },
+    "archangel-variation": {
+      "term": "Wariant archanielski",
+      "what": "Wariant partii hiszpańskiej 5...b5 6.Bb3 Bb7, z wczesnym fianchettem lekkiego gońca.",
+      "why": "Czarne wywierają presję na e4 gońcem i akceptują luźniejsze skrzydło hetmańskie, więc to bojowa odpowiedź na zamkniętą partię hiszpańską.",
+      "features": "Goniec na b7 jest kluczową figurą; czarne grają ...d6, ...Be7 i ...c5. Białe budują przez c3, d4 i Re1. Uważaj na piona e4 i linię a po ...b5-b4.",
+      "match": [
+        "wariant archanielski",
+        "archangel variation",
+        "obrona archanielska"
+      ]
+    },
+    "giuoco-piano": {
+      "term": "Partia włoska",
+      "what": "Linia gry włoskiej 3...Bc5 4.c3, w której białe przygotowują d4, by zbudować duży środek.",
+      "why": "To klasyczna walka włoska: białe zdobywają przestrzeń i silny środek, czarne aktywne figury i presję na d4.",
+      "features": "Po 4...Nf6 5.d4 exd4 6.cxd4 Bb4+ 7.Nc3 białe mają izolowanego piona d4, ale aktywne figury. Czarne atakują d4 przez ...Bb4+ i ...Ne4; białe grają d5 lub Be3. Uważaj na związanie na c3.",
+      "match": [
+        "partia włoska",
+        "giuoco piano"
+      ]
+    },
+    "giuoco-pianissimo": {
+      "term": "Partia włoska cicha",
+      "what": "Linia gry włoskiej 4.d3, powolna budowa przez c3, Nbd2, Re1 i późniejsze d4.",
+      "why": "Unika wczesnej taktyki i pozwala przegrać pozycyjnie słabszego przeciwnika, więc odpowiada graczom niechętnym teorii.",
+      "features": "Obaj gońce pozostają na c4 i c5. Białe manewrują Nbd2-f1-g3; czarne grają ...d6, ...a6 i ...O-O. Pierwszy kontakt często następuje przez d4 lub ...d5, a środek wygrywa strona, która lepiej go przygotuje.",
+      "match": [
+        "partia włoska cicha",
+        "giuoco pianissimo",
+        "pianissimo"
+      ]
+    },
+    "evans-gambit": {
+      "term": "Gambit Evansa",
+      "what": "Gambit gry włoskiej 4.b4, ofiarowujący piona b, by odciągnąć gońca czarnych z c5.",
+      "why": "Białe otrzymują duży środek i szybki rozwój za piona, więc to prawdziwy gambit karzący pasywną grę, a nie sztuczka.",
+      "features": "Po 4...Bxb4 5.c3 Ba5 6.d4 exd4 7.O-O białe mają otwarte linie i przewagę w rozwoju. Czarne muszą zwrócić piona przez ...d6 lub ...dxc3 w odpowiednim momencie; unikaj chciwych błędów typu ...Nxe4.",
+      "match": [
+        "gambit Evansa",
+        "evans gambit"
+      ]
+    },
+    "evans-gambit-declined": {
+      "term": "Gambit Evansa odrzucony",
+      "what": "Linia gambitu Evansa 4...Bb6, w której czarne zachowują gońca i odrzucają piona.",
+      "why": "Czarne unikają otwartych linii białych, ale dają białym przestrzeń przez b5 i a4, więc pozycja jest spokojniejsza, lecz nie równa.",
+      "features": "Białe grają a4 i b5, zdobywając przestrzeń na skrzydle hetmańskim, a następnie rozwijają się przez d4 i O-O. Czarne rozwijają ...Nf6, ...d6 i ...O-O; przestrzeń na skrzydle hetmańskim to główny atut białych.",
+      "match": [
+        "gambit Evansa odrzucony",
+        "declined evans gambit",
+        "odrzucony gambit Evansa"
+      ]
+    },
+    "two-knights-defence": {
+      "term": "Obrona dwóch skoczków",
+      "what": "Wariant gry włoskiej 3...Nf6, rozwijający skoczka i atakujący e4.",
+      "why": "Czarne zapraszają do 4.Ng5 i ostrych taktyk, więc to waleczna odpowiedź na grę włoską; białe mogą też zagrać 4.d3 dla spokojnej gry.",
+      "features": "Ng5 białych atakuje f7; czarne wybierają ...d5 (główny), ...Bc5 (Traxler) lub ...Nd4 (posunięcie Blackburne'a). Obie strony muszą znać teorię; w przeciwnym razie grajcie 4.d3 i utrzymujcie spokojną pozycję.",
+      "match": [
+        "obrona dwóch skoczków",
+        "wariant dwóch skoczków"
+      ]
+    },
+    "fried-liver-attack": {
+      "term": "Atak smażonej wątróbki",
+      "what": "Poświęcenie skoczka 6.Sxf7 w obronie dwóch skoczków po 4.Sg5 d5 5.exd5 Sxd5.",
+      "why": "Wciąga króla czarnych do centrum i wygrywa materiał lub daje mata przy nieuważnej grze czarnych, więc jest to klasyczna broń na poziomie klubowym.",
+      "features": "Po 6...Kxf7 7.Hf3+ Ke6 8.Sc3 białe atakują związanego skoczka na d5. Czarne muszą znaleźć ...Scb4 lub ...Sb4 z precyzyjną obroną. Na poziomie klubowym wygrywa nieustannie, ale na wyższym poziomie czarne się bronią.",
+      "match": [
+        "atak smażonej wątróbki",
+        "smażona wątróbka"
+      ]
+    },
+    "traxler-counterattack": {
+      "term": "Kontratak Traxlera",
+      "what": "Wariant obrony dwóch skoczków 4...Gc5, w którym czarne ignorują atak na f7 i kontrpoświęcają ...Gxf2+.",
+      "why": "Jest to antidotum na atak smażonej wątróbki: czarne wciągają króla białych do centrum i uzyskują groźny atak, więc białe nie mogą bezmyślnie chwytać f7.",
+      "features": "Po 5.Sxf7 Gxf2+ 6.Kxf2 Sxe4+ 7.Ke3 Hh4 hetman i skoczek czarnych tworzą zagrożenia wobec odsłoniętego króla. Białe muszą oddać materiał i bronić się precyzyjnie; obie strony potrzebują dokładnych posunięć.",
+      "match": [
+        "kontratak Traxlera",
+        "wariant Traxlera"
+      ]
+    },
+    "ulvestad-variation": {
+      "term": "Wariant Ulvestada",
+      "what": "Wariant obrony dwóch skoczków 4...d5 5.exd5 b5, utrzymujący piona d5 za pomocą piona b.",
+      "why": "Czarne unikają ataku smażonej wątróbki i uzyskują duże centrum, więc jest to solidna praktyczna odpowiedź na 4.Sg5.",
+      "features": "...b5 czarnych utrzymuje obronę piona d5, dzięki czemu ...Hxd5 jest zagraniem z tempem. Białe muszą rozwijać się ostrożnie i unikać chciwego zgarniania pionów; pion b5 może stać się celem po a4.",
+      "match": [
+        "wariant Ulvestada",
+        "Ulvestad"
+      ]
+    },
+    "polerio-defence": {
+      "term": "Obrona Polerio",
+      "what": "Wariant dwóch skoczków 4...d5 5.exd5 Na5, w którym czarne oddają piona d5, aby wymienić gońca c4.",
+      "why": "To solidna, mniej teoretyczna odpowiedź na 4.Ng5, dlatego pasuje graczom, którzy chcą klarownej struktury zamiast dzikiej taktyki.",
+      "features": "Po 6.Bb5+ c6 7.dxc6 bxc6 czarne uzyskują aktywne figury i silne centrum. Pozycja jest wyrównana, a para gońców czarnych to atut długoterminowy; białe muszą wykorzystać otwarte linie, zanim czarne się skonsolidują.",
+      "match": [
+        "obrona Poleria",
+        "wariant Poleria"
+      ]
+    },
+    "blackburne-shilling-gambit": {
+      "term": "Gambit szylinga Blackburne'a",
+      "what": "Pułapka 3...Sd4 w grze włoskiej, oferująca pole e5 i skoczka, by zwabić białe do 4.Sxe5.",
+      "why": "Karze chciwość: jeśli białe chwycą, hetman czarnych uderza na g2 i e5, więc jej znajomość ratuje przed przegraną partią.",
+      "features": "Po 4.Sxe5 Hg5 czarne atakują g2 i e5. Białe muszą zagrać 5.Gxf7+ lub 5.Sxf7, a nie chwytać więcej. Jeśli białe zagrają 4.Sxd4 exd4 5.O-O, białe są po prostu lepsze.",
+      "match": [
+        "gambit szylinga Blackburne'a",
+        "gambit Blackburne'a"
+      ]
+    },
+    "scotch-game": {
+      "term": "Partia szkocka",
+      "what": "Otwarcie 1.e4 e5 3.d4 exd4 4.Nxd4, w którym białe wcześnie otwierają centrum.",
+      "why": "Białe uzyskują aktywną grę figurami i unikają powolnych manewrów gry włoskiej, więc odpowiada graczom lubiącym otwarte pozycje.",
+      "features": "Po 4...Nf6 5.Nc3 czarne mogą grać ...Bb4 (Miesesa) lub ...Bc5 (klasyczny); białe często grają Nxc6 i e5. Skoczek na d4 jest silny, ale można go wymienić.",
+      "match": [
+        "partia szkocka",
+        "otwarcie szkockie"
+      ]
+    },
+    "scotch-gambit": {
+      "term": "Gambit szkocki",
+      "what": "Wariant szkockiej 4.Bc4, oferujący pionka d4 za szybki rozwój i atak.",
+      "why": "Może przejść do gry włoskiej lub Maxa Langego, więc to elastyczny sposób gry o inicjatywę.",
+      "features": "Czarne mogą utrzymać pozycję przez ...Nf6 i ...Bc5 lub zabrać pionka przez ...Nxe4. Białe dążą do e5 i Ng5; uważaj na posunięcia uwalniające ...d5 i związanie pionka d4.",
+      "match": [
+        "gambit szkocki"
+      ]
+    },
+    "max-lange-attack": {
+      "term": "Atak Maxa Langego",
+      "what": "Wariant gambitu szkockiego 4...Sf6 5.O-O Gc5 6.e5, ostry gambit pionowy.",
+      "why": "Białe pchają e5, by zdobyć przestrzeń i otworzyć linie, co prowadzi do dzikiego ataku karzącego powolny rozwój.",
+      "features": "Po 6...d5 7.exf6 dxc4 8.We1+ Ge6 9.Sg5 białe atakują; najlepsze dla czarnych to 6...Sg4 lub ...d5. Obie strony potrzebują konkretnych wariantów, a nie ogólnych zasad.",
+      "match": [
+        "atak Maxa Langego",
+        "Max Lange"
+      ]
+    },
+    "goering-gambit": {
+      "term": "Gambit Göringa",
+      "what": "Wariant szkocki 4.c3, gambit w stylu duńskim oferujący jednego lub dwa piony za szybki rozwój.",
+      "why": "Białe uzyskują otwarte linie i przewagę w rozwoju, więc jest to praktyczna broń, jeśli czarne chwycą piony.",
+      "features": "Po 4...dxc3 5.Sxc3 białe mają otwarte linie i szybką grę figurami. Czarne mogą odmówić przez ...d5 lub ...Sf6; pozycja jest podobna do gambitu duńskiego.",
+      "match": [
+        "gambit Göringa",
+        "gambit Goeringa",
+        "gambit Goringa"
+      ]
+    },
+    "scotch-mieses": {
+      "term": "Wariant Miesesa w partii szkockiej",
+      "what": "Wariant szkocki 4...Sf6 5.Sxc6 bxc6 6.e5, w którym białe zdobywają przestrzeń i psują piony czarnych.",
+      "why": "Pion e5 krępuje czarne, a zdwojone piony c są długoterminowym celem, więc białe grają o przewagę strukturalną.",
+      "features": "Po 6...He7 7.He2 Sd5 8.c4 białe uderzają na skoczka d5. Zdwojone piony c czarnych są słabe, ale para gońców pomaga; białe muszą unikać wymian hetmanów, które zabijają presję.",
+      "match": [
+        "wariant Miesesa",
+        "Mieses w partii szkockiej"
+      ]
+    },
+    "four-knights-game": {
+      "term": "Partia czterech skoczków",
+      "what": "Symetryczne otwarcie 1.e4 e5 3.Sc3 Sf6 4.Gb5, w którym obie strony rozwijają wszystkie cztery skoczki.",
+      "why": "Jest spokojna, ale nie remisowa: białe utrzymują niewielką przewagę dzięki związaniu, a czarne mogą wybrać ostre warianty ...Sd4 lub ...Gb4.",
+      "features": "Czarne mogą zagrać ...Gb4 (Rubinstein), ...Sd4 (Blackburne) lub ...Gc5. Białe często biją na c6 i grają d4. Pozycja jest spokojna, dopóki skoczek nie wyląduje na d4 lub nie pojawi się związanie na c3.",
+      "match": [
+        "partia czterech skoczków",
+        "otwarcie czterech skoczków"
+      ]
+    },
+    "three-knights-game": {
+      "term": "Partia trzech skoczków",
+      "what": "Otwarcie 1.e4 e5 3.Sc3, w którym białe rozwijają trzeciego skoczka przed zadeklarowaniem gońców.",
+      "why": "Zachowuje opcje białych i może przejść do partii czterech skoczków lub partii wiedeńskiej, więc jest elastycznym narzędziem kolejności posunięć.",
+      "features": "Czarne często grają ...g6 i ...Gg7 w ustawieniu typu królewsko-indyjskiego lub ...Gb4 dla związania. Białe grają d4 i Ge3; pozycja może się zaostrzyć, jeśli czarne chwycą e4.",
+      "match": [
+        "partia trzech skoczków",
+        "otwarcie trzech skoczków"
+      ]
+    },
+    "petrov-defence": {
+      "term": "Obrona Pietrowa",
+      "what": "Otwarcie 1.e4 e5 2...Sf6, w którym czarne kontratakują e4 zamiast bronić e5.",
+      "why": "Jest solidna i remisowa na najwyższym poziomie, więc pasuje graczom, którzy chcą zneutralizować inicjatywę białych bez pasywnej obrony.",
+      "features": "Po 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 d5 czarne uzyskują symetryczną strukturę. Niewielka przewaga przestrzenna białych jest trudna do wykorzystania; unikajcie 3...Sxe4, które przegrywa po 4.He2.",
+      "match": [
+        "obrona Pietrowa",
+        "obrona Petrova",
+        "obrona Petroffa"
+      ]
+    },
+    "petrov-classical": {
+      "term": "Klasyczna obrona Pietrowa",
+      "what": "Główny wariant obrony Pietrowa 3...d6 4.Sf3 Sxe4 5.d4 d5, z symetrycznym centrum.",
+      "why": "Czarne akceptują zrównoważoną pozycję z aktywnymi figurami, więc jest to standardowy sposób gry obroną Pietrowa na remis lub spokojne zwycięstwo.",
+      "features": "Białe grają Gd3 i O-O, czarne ...Ge7 i ...O-O. Plany krążą wokół c4 i ...Gf5; strona, która pierwsza stworzy nierównowagę, zwykle wygrywa.",
+      "match": [
+        "klasyczna obrona Pietrowa",
+        "klasyczny Pietrow"
+      ]
+    },
+    "stafford-gambit": {
+      "term": "Gambit Stafforda",
+      "what": "Pułapka w obronie Pietrowa 3.Sxe5 Sc6, w której czarne ignorują skoczka i szybko się rozwijają.",
+      "why": "Jest niepoprawny, ale bardzo podstępny: czarne mają pomysły ...Gc5+ i ...Hh4, więc białe muszą znać obalenie.",
+      "features": "Białe powinny grać 4.Sxc6 dxc6 5.d3, utrzymując piona i unikając taktyk. ...Gc5 i ...Hh4 czarnych mogą dać mata nieuważnym białym; nie próbujcie utrzymać dodatkowego skoczka przez 4.Sf3? i pozwolić na ...Sxe5.",
+      "match": [
+        "gambit Stafforda"
+      ]
+    },
+    "cochrane-gambit": {
+      "term": "Gambit Cochrane'a",
+      "what": "Wariant obrony Pietrowa 3.Sxe5 d6 4.Sxf7, dzikie poświęcenie skoczka na f7.",
+      "why": "Białe otrzymują dwa piony i silne centrum za skoczka, więc jest to praktyczna broń w szybkich partiach, choć niepoprawna przy najlepszej grze.",
+      "features": "Po 4...Kxf7 5.d4 białe mają duże centrum i otwarte linie. Czarne muszą się skonsolidować przez ...c5 lub ...Ge7; odsłonięty król jest głównym niebezpieczeństwem.",
+      "match": [
+        "gambit Cochrane'a",
+        "gambit Cochrane"
+      ]
+    },
+    "philidor-defence": {
+      "term": "Obrona Philidora",
+      "what": "Otwarcie 1.e4 e5 2...d6, broniące e5 pionem d.",
+      "why": "Jest solidna, jeśli czarne znają plany, ale goniec f8 jest zamknięty, więc pasywna gra prowadzi do dusznej pozycji.",
+      "features": "Białe grają d4 i Sxd4; czarne grają ...Sf6, ...Ge7, ...O-O i ...c6 w ustawieniu Hanhama. Unikajcie ...exd4 prowadzącego do ciasnej pozycji bez kontrgry.",
+      "match": [
+        "obrona Philidora",
+        "obrona Philidor"
+      ]
+    },
+    "hanham-variation": {
+      "term": "Wariant Hanhama",
+      "what": "Standardowe ustawienie Philidora z ...Nbd7, ...Be7, ...O-O, ...c6 i ...Qc7.",
+      "why": "Daje czarnym solidną, choć pasywną grę z jasnym planem, dlatego jest głównym powodem gry obroną Philidora.",
+      "features": "Figury czarnych są ściśnięte, ale dobrze skoordynowane. Białe grają Re1 i d4-d5, próbując otworzyć pozycję; czarne odpowiadają ...c5 lub ...exd4 w odpowiednim momencie.",
+      "match": [
+        "wariant Hanhama",
+        "Hanham"
+      ]
+    },
+    "philidor-exchange": {
+      "term": "Wymiana w obronie Philidora",
+      "what": "Linia Philidora 4.Qxd4, gdzie białe biją hetmanem zamiast skoczkiem.",
+      "why": "Białe zyskują przewagę przestrzenną, ale wczesny hetman może zostać zaatakowany przez ...Nc6, więc to kompromis między strukturą a tempem.",
+      "features": "Po 4...Nc6 5.Bb5 Bd7 6.Bxc6 Bxc6 7.Nc3 białe mają niewielką przewagę. Czarne mają aktywne figury i jasny cel na d4; unikać wczesnych wędrówek hetmanem.",
+      "match": [
+        "wymiana w obronie Philidora",
+        "wariant wymienny Philidora"
+      ]
+    },
+    "kings-gambit": {
+      "term": "Gambit królewski",
+      "what": "Romantyczne 1.e4 e5 2.f4, gdzie białe poświęcają piona f, by odwrócić piona e czarnych.",
+      "why": "Białe dostają duże centrum i otwartą kolumnę f za piona, więc gra jest ostra i agresywna, ale król może stać się słaby.",
+      "features": "Po 2...exf4 białe grają Nf3 i Bc4; czarne mogą się utrzymać przez ...g5 i ...d5. Pion f4 jest zaczepem, a obie strony muszą znać linie, inaczej cierpi król białych.",
+      "match": [
+        "gambit królewski",
+        "gambit króla"
+      ]
+    },
+    "kings-gambit-accepted": {
+      "term": "Przyjęty gambit królewski",
+      "what": "Linia gambitu królewskiego 2...exf4 3.Nf3, gdzie czarne biorą piona.",
+      "why": "Czarne wygrywają piona, ale białe dostają centrum i otwartą kolumnę f, więc czarne muszą bronić się dokładnie, a nie kurczowo trzymać piona.",
+      "features": "Białe dążą do d4 i Bxf4; czarne grają ...g5 i ...Bg7 lub ...d5. Posunięcia h4 i ...g4 są kluczowe, a bezpieczeństwo króla rozstrzyga większość partii.",
+      "match": [
+        "przyjęty gambit królewski",
+        "gambit królewski przyjęty"
+      ]
+    },
+    "kings-gambit-declined": {
+      "term": "Odrzucony gambit królewski",
+      "what": "Linia gambitu królewskiego 2...Bc5, gdzie czarne rozwijają się i utrzymują zamknięte centrum.",
+      "why": "Czarne unikają ostrych linii przyjętych i dostają solidną grę, więc pasuje to graczom chcącym zneutralizować gambit.",
+      "features": "Białe grają Nf3, Bc4 i d3; czarne grają ...d6 i ...Nf6. Pion f4 daje białym przestrzeń, ale czarne mogą zagrać ...exf4 w odpowiednim momencie i wykorzystać kolumnę e.",
+      "match": [
+        "odrzucony gambit królewski",
+        "gambit królewski odrzucony"
+      ]
+    },
+    "falkbeer-countergambit": {
+      "term": "Kontrgambit Falkbeera",
+      "what": "Odpowiedź na gambit królewski 2...d5 3.exd5 e4, w której czarne kontrują w centrum.",
+      "why": "Czarne oddają pionka za szybki rozwój i aktywną grę, więc to główny sposób uniknięcia ataku białych na skrzydle królewskim.",
+      "features": "Po 4.d3 Nf6 5.dxe4 Nxe4 czarne mają aktywne figury, a białe muszą uważać z dodatkowym pionkiem. Czarne powinny rozwijać się przez ...Nc6 i ...Be7, zamiast gonić za kolejnym materiałem.",
+      "match": [
+        "kontrgambit Falkbeera",
+        "kontrgambit Falkbeer",
+        "Falkbeer"
+      ]
+    },
+    "muzio-gambit": {
+      "term": "Gambit Muzio",
+      "what": "Linia gambitu królewskiego 4...g4 5.O-O, gdzie białe poświęcają skoczka na f3, by otworzyć kolumnę f.",
+      "why": "To najostrzejsza linia gambitu królewskiego: białe dostają groźny atak, ale czarne mogą się obronić precyzyjną grą.",
+      "features": "Po 5...gxf3 6.Qxf3 Qf6 7.e5 Qxe5 8.Bxf7+ białe mają silny atak. Czarne muszą bronić się dokładnie; nie dla bojaźliwych.",
+      "match": [
+        "gambit Muzio",
+        "Muzio"
+      ]
+    },
+    "kieseritzky-gambit": {
+      "term": "Gambit Kieseritzky'ego",
+      "what": "Linia gambitu królewskiego 4.h4 g4 5.Ne5, gdzie białe wysuwają skoczka na e5 i atakują f7.",
+      "why": "Białe dążą do Bc4 i d4 z silnym centrum, więc to bardziej pozycyjna alternatywa dla gambitu Muzio.",
+      "features": "Po 5...Nf6 6.Bc4 d5 7.exd5 Bd6 białe atakują f7. Czarne powinny grać ...d6 i ...Qe7; pion h4 ogranicza skrzydło królewskie.",
+      "match": [
+        "gambit Kieseritzky'ego",
+        "Kieseritzky"
+      ]
+    },
+    "bishops-gambit": {
+      "term": "Gambit gońca",
+      "what": "Linia gambitu królewskiego 3.Bc4, rozwijająca gońca przed Nf3 i pozwalająca na ...Qh4+.",
+      "why": "Goniec celuje w f7 i wspiera d4, więc białe szybko się rozwijają, ale trzeba poradzić sobie z szachem na h4.",
+      "features": "Po 3...Qh4+ 4.Kf1 król białych jest wystarczająco bezpieczny, a goniec aktywny. Czarne grają ...d6 i ...Nf6; białe dążą do d4 i Nf3.",
+      "match": [
+        "gambit gońca",
+        "gambit biskupa"
+      ]
+    },
+    "allgaier-gambit": {
+      "term": "Gambit Allgaiera",
+      "what": "Linia gambitu królewskiego 4.h4 g4 5.Ng5, dzikie poświęcenie skoczka na g5.",
+      "why": "Uważa się go za niepoprawny, ale bardzo zdradliwy, więc jest bronią niespodzianką w szybkich partiach, a nie główną linią.",
+      "features": "Po 5...h6 6.Nxf7 Kxf7 białe dostają silny atak za skoczka. Czarne muszą bronić się przez ...Qe7 i ...d6; jeden nieostrożny ruch przegrywa.",
+      "match": [
+        "gambit Allgaiera",
+        "Allgaier"
+      ]
+    },
+    "vienna-gambit": {
+      "term": "Gambit wiedeński",
+      "what": "Linia wiedeńska 2.Nc3 Nf6 3.f4, łącząca rozwój wiedeński z atakiem w stylu gambitu królewskiego.",
+      "why": "Białe dostają duże centrum i szanse atakowe bez wchodzenia w główny gambit królewski, więc to gra agresywna i praktyczna.",
+      "features": "Po 3...exf4 4.e5 białe zyskują przestrzeń i później odzyskują f4 przez Qe2 lub Nf3; czarne grają ...d5 i ...Ne4. Pion f4 i Nc3 wspierają e4.",
+      "match": [
+        "gambit wiedeński",
+        "gambit wiedeński przyjęty"
+      ]
+    },
+    "frankenstein-dracula": {
+      "term": "Wariant Frankensteina-Draculi",
+      "what": "Dzika linia wiedeńska 3.Bc4 Nxe4 4.Qh5, gdzie czarne biorą e4, a białe atakują hetmanem.",
+      "why": "Obie strony mają szanse taktyczne: białe mogą wygrać materiał na a8, ale czarne dostają silny atak, więc to obosieczna broń praktyczna.",
+      "features": "Po 4...Nd6 5.Bb3 Nc6 6.Nb5 g6 7.Qf3 f5 8.Qd5 Qe7 9.Nxc7+ Kd8 10.Nxa8 białe wygrywają materiał, ale atak czarnych jest groźny. Bezpieczna droga to ...Nd6 i ...Nc6.",
+      "match": [
+        "Frankenstein-Dracula",
+        "wariant Frankensteina-Draculi"
+      ]
+    },
+    "center-game": {
+      "term": "Gra centralna",
+      "what": "Otwarcie 1.e4 e5 2.d4 exd4 3.Qxd4, gdzie białe otwierają centrum i szybko się rozwijają.",
+      "why": "Białe szybko się rozwijają, ale wczesny hetman może zostać zaatakowany, więc to kompromis tempowy, a nie główna linia.",
+      "features": "Po 3...Nc6 4.Qe3 Nf6 czarne zyskują tempo; białe grają Nc3 i Be2. Unikać wędrówek hetmanem i wykorzystać otwartą kolumnę d.",
+      "match": [
+        "gra centralna",
+        "partia centralna"
+      ]
+    },
+    "danish-gambit": {
+      "term": "Gambit duński",
+      "what": "Debiut 1.e4 e5 2.d4 exd4 3.c3, w którym białe poświęcają jednego lub dwa piony za duże centrum.",
+      "why": "Białe uzyskują otwarte linie i parę gońców, więc to klasyczny gambit karzący powolny rozwój.",
+      "features": "Czarne mogą odrzucić gambit przez ...d5 lub ...d6 w trzecim posunięciu; jeśli przyjmą przez ...dxc3, białe grają Bc4 i grożą Bxf7+. Dwa gońce i otwarte linie to rekompensata białych.",
+      "match": [
+        "gambit duński",
+        "gambit duński przyjęty"
+      ]
+    },
+    "danish-gambit-accepted": {
+      "term": "Przyjęty gambit duński",
+      "what": "Linia duńska 3...dxc3 4.Bc4, gdzie czarne biorą oba piony.",
+      "why": "Czarne wygrywają materiał, ale białe dostają silny atak, więc czarne muszą w odpowiednim momencie oddać część materiału.",
+      "features": "Po 4...cxb2 5.Bxb2 białe mają dwa gońce i otwarte linie; czarne muszą grać ...d5, by uwolnić pozycję. Uważać na Bxf7+ i otwartą kolumnę e.",
+      "match": [
+        "przyjęty gambit duński"
+      ]
+    },
+    "ponziani-opening": {
+      "term": "Otwarcie Ponzianiego",
+      "what": "Otwarcie 1.e4 e5 2.Nf3 Nc6 3.c3, gdzie białe przygotowują d4, by zbudować duże centrum.",
+      "why": "To wolniejsze włoskie otwarcie z przewagą przestrzenną, więc pasuje graczom lubiącym solidną, strategiczną presję.",
+      "features": "Po 3...Nf6 4.d4 Nxe4 5.d5 białe zyskują przestrzeń; czarne mogą grać ...Ne7. Pion c3 wspiera d4, ale kosztuje tempo, więc unikać opóźnienia w rozwoju.",
+      "match": [
+        "otwarcie Ponzianiego",
+        "Ponziani"
+      ]
+    },
+    "latvian-gambit": {
+      "term": "Gambit łotewski",
+      "what": "Otwarcie 1.e4 e5 2...f5, gdzie czarne kontratakują e4 pionem f.",
+      "why": "Jest ryzykowny, ale może zaskoczyć: czarne dostają aktywne figury, choć osłabiony król to długoterminowy problem.",
+      "features": "Po 3.Nxe5 Qf6 lub 3.exf5 czarne mają grę na kolumnie f. Białe powinny grać 3.Bc4 lub 3.Nxe5 i unikać otwierania króla; taktyka na kolumnach e i f ma znaczenie.",
+      "match": [
+        "gambit łotewski",
+        "gambit łotewski przyjęty"
+      ]
+    },
+    "elephant-gambit": {
+      "term": "Gambit słonia",
+      "what": "Otwarcie 1.e4 e5 2...d5, gdzie czarne ofiarują piona e5 za szybki rozwój.",
+      "why": "To gambit o wątpliwej reputacji, ale może zaskoczyć nieprzygotowanych przeciwników i daje czarnym aktywne figury.",
+      "features": "Po 3.exd5 e4 4.Qe2 Nf6 czarne dostają duże centrum; białe powinny oddać piona przez 5.d3. Unikać chciwego 5.dxe4? pozwalającego na ...Nxe4.",
+      "match": [
+        "gambit słonia",
+        "gambit słonia przyjęty"
+      ]
+    },
+    "bishops-opening": {
+      "term": "Otwarcie gońca",
+      "what": "Otwarcie 1.e4 e5 2.Gc4, w którym białe wcześnie rozwijają gońca i patrzą na f7.",
+      "why": "Może przejść do partii włoskiej lub wiedeńskiej i zachowuje białym otwarte opcje, więc jest elastycznym narzędziem kolejności posunięć.",
+      "features": "Czarne mogą grać ...Sf6, ...Gc5 lub ...Sc6; białe grają d3 i Sf3. Goniec na c4 jest celem ...d5, więc białe muszą być gotowe na bicie lub odwrót.",
+      "match": [
+        "otwarcie gońca",
+        "partia gońca"
+      ]
+    },
+    "urusov-gambit": {
+      "term": "Gambit Urusowa",
+      "what": "Wariant otwarcia gońca 2...Sf6 3.d4 exd4 4.Sf3, w którym białe ofiarowują piona za szybki rozwój.",
+      "why": "Białe dostają otwarty środek i atak na f7, więc to ostry sposób gry otwarciem gońca.",
+      "features": "Po 4...Sxe4 5.Hxd4 białe odzyskują piona i szybko się rozwijają. Czarne muszą uważać ze skoczkiem na e4; goniec na c4 i hetman na d4 dają białym szanse taktyczne.",
+      "match": [
+        "gambit Urusowa",
+        "gambit Urusow"
+      ]
+    },
+    "damiano-defence": {
+      "term": "Obrona Damianа",
+      "what": "Otwarcie 1.e4 e5 2...f6, w którym czarne bronią e5 pionem f.",
+      "why": "Osłabia króla i przegrywa przy poprawnej grze, więc jest błędem, a nie poważną obroną.",
+      "features": "Po 3.Sxe5 fxe5 4.Hh5+ g6 5.Hxe5+ He7 6.Hxh8 białe wygrywają materiał. Nigdy nie graj ...f6 przed roszadą; przekątna e8-h5 jest zgubna.",
+      "match": [
+        "obrona Damiana",
+        "obrona Damiano"
+      ]
+    },
+    "salvio-gambit": {
+      "term": "Gambit Salvio",
+      "what": "Wariant gambitu królewskiego 4.Gc4 g4 5.Se5 Hh4+ 6.Kf1, w którym białe pozwalają na szach, by utrzymać atak.",
+      "why": "Król na f1 jest wystarczająco bezpieczny, a atak trwa, więc to praktyczna alternatywa dla gambitu Muzio.",
+      "features": "Po 6...Sc6 lub 6...d6 białe grają Sxc6 lub d4. Hetman na h4 może mieć mało pól; czarne muszą uniknąć utraty go wskutek dobrze wyczesanego ataku.",
+      "match": [
+        "gambit Salvio",
+        "gambit Salwio"
+      ]
+    },
+    "sicilian-najdorf": {
+      "term": "Wariant Najdorfa",
+      "what": "Linia sycylijska 2...d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 a6, najpopularniejsza sycylijska czarnych.",
+      "why": "Posunięcie ...a6 zatrzymuje Sb5 i przygotowuje ...e5 lub ...b5, więc czarne dostają elastyczną, waleczną grę z szansami dla obu stron.",
+      "features": "Białe wybierają 6.Ge3 (atak angielski), 6.Gg5, 6.Ge2, 6.Gc4 (Sozin) lub 6.f4. Czarne odpowiadają ...e5, ...Ge6 i ...Ge7; pole d5 jest głównym polem walki. Uważaj na wariant zatrutego piona po 6.Gg5 e6 7.f4 Hb6.",
+      "match": [
+        "Najdorf",
+        "wariant Najdorfa"
+      ]
+    },
+    "sicilian-dragon": {
+      "term": "Wariant smoka",
+      "what": "Linia sycylijska 5...g6, w której czarne fianchettują gońca na g7.",
+      "why": "Goniec na g7 panuje na długiej przekątnej i tworzy ostre kontrataki, więc pasuje graczom lubiącym ataki na przeciwnych skrzydłach.",
+      "features": "Czarne grają ...Gg7, ...d6 i ...O-O; białe często roszują na hetmańską i atakują przez f3, h4 i h5. ...Wc8 i ...Se5 czarnych uderzają na hetmańską; wyścig jest całą grą.",
+      "match": [
+        "wariant smoka",
+        "smok sycylijski"
+      ]
+    },
+    "accelerated-dragon": {
+      "term": "Przyspieszony smok",
+      "what": "Linia sycylijska 2...Sc6 3.d4 cxd4 4.Sxd4 g6, w której czarne fianchettują przed zagraniem ...d6.",
+      "why": "Unika ostrego ataku jugosłowiańskiego i może przejść do korzystnego smoka, więc jest praktyczną bronią czarnych.",
+      "features": "Czarne grają ...Gg7, ...Sf6 i dopiero później ...d6; białe mogą zastosować wiązanie Maroczy'ego przez c4. Kluczowe jest, czy czarne zdążą z ...d5 jednym posunięciem, zanim białe ograniczą pozycję.",
+      "match": [
+        "przyspieszony smok",
+        "przyspieszonego smoka"
+      ]
+    },
+    "hyper-accelerated-dragon": {
+      "term": "Hiperprzyspieszony smok",
+      "what": "Linia sycylijska 2...g6, w której czarne fianchettują natychmiast, przed rozwojem skoczka.",
+      "why": "To elastyczna broń kolejności posunięć, która może przejść do wielu ustawień sycylijskich, ale oddaje przestrzeń i pozwala na c3-d4.",
+      "features": "Czarne grają ...Gg7 i ...d6; białe mogą grać c3 i d4 dla dużego centrum. Pozycja jest mniej teoretyczna niż smok, ale czarne muszą być gotowe na deficyt przestrzeni.",
+      "match": [
+        "hiperprzyspieszony smok",
+        "hiperprzyspieszonego smoka"
+      ]
+    },
+    "scheveningen": {
+      "term": "Wariant scheveningeński",
+      "what": "Ustawienie sycylijskie 2...d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e6, z pionami na d6 i e6.",
+      "why": "Jest elastyczne i solidne: czarne zachowują opcję ...e5 lub ...b5, więc pasuje graczom lubiącym zdrową, ale waleczną strukturę.",
+      "features": "Czarne budują przez ...Ge7, ...O-O i ...b5; białe wybierają Ge2, f4 lub atak Keresa 6.g4. Łańcuch pionów d6/e6 jest zarówno solidny, jak i nieco pasywny, więc czarne potrzebują aktywnej gry figur.",
+      "match": [
+        "scheveningen",
+        "wariant scheveningeński"
+      ]
+    },
+    "sveshnikov": {
+      "term": "Wariant Swiesznikowa",
+      "what": "Linia sycylijska 2...Sc6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 e5, w której czarne zdobywają przestrzeń przez ...e5.",
+      "why": "To waleczny system ze stałą słabością na d5, ale aktywnymi figurami, więc daje czarnym realne szanse na wygraną.",
+      "features": "Po 6.Sdb5 d6 7.Gg5 a6 8.Sa3 b5 czarne zdobywają przestrzeń na hetmańskiej; białe grają Sd5 i c4. Dziura na d5 jest ceną, a obie strony muszą znać konkretne linie.",
+      "match": [
+        "Swiesznikow",
+        "wariant Swiesznikowa"
+      ]
+    },
+    "taimanov": {
+      "term": "Wariant Tajmanowa",
+      "what": "Linia sycylijska 2...e6 3.d4 cxd4 4.Sxd4 Sc6, w której czarne rozwijają skoczka przed zadeklarowaniem pionów.",
+      "why": "Jest elastyczny i unika najostrzejszych linii otwartej sycylijskiej, więc pasuje graczom chcącym solidnej, ale aktywnej gry.",
+      "features": "Czarne grają ...Hc7, ...a6 i ...Gb4 lub ...b5; białe budują przez Ge2, O-O i f4. Pozycja może przejść do scheveningen lub Kana, więc kolejność posunięć ma znaczenie.",
+      "match": [
+        "Tajmanow",
+        "wariant Tajmanowa"
+      ]
+    },
+    "kan-variation": {
+      "term": "Wariant Kana",
+      "what": "Linia sycylijska 2...e6 3.d4 cxd4 4.Sxd4 a6, w której czarne przygotowują ...b5 i ...Gb7.",
+      "why": "Daje czarnym elastyczną grę na hetmańskiej i unika wczesnych zobowiązań, więc to dobry praktyczny system.",
+      "features": "Czarne grają ...b5, ...Gb7 i ...Hc7; białe grają Ge2, O-O i f4. Pion b5 może stać się celem po a4, a pole d5 pozostaje dziurą.",
+      "match": [
+        "wariant Kana",
+        "sycylijska Kana"
+      ]
+    },
+    "classical-sicilian": {
+      "term": "Sycylijska klasyczna",
+      "what": "Linia sycylijska 2...d6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 Sc6, z oboma skoczkami rozwiniętymi.",
+      "why": "To stara linia główna: czarne rozwijają się naturalnie i zachowują opcje ...e5 lub ...Sxd4, więc to zdrowy wszechstronny wybór.",
+      "features": "Białe wybierają 6.Gg5 (Richter-Rauzer), 6.Ge2 lub 6.Gc4; czarne grają ...e6, ...Ge7 i ...O-O. Pozycja jest bogata, ale mniej wymuszająca niż w Najdorfie.",
+      "match": [
+        "sycylijska klasyczna",
+        "klasyczna sycylijska"
+      ]
+    },
+    "richter-rauzer": {
+      "term": "Atak Richtera-Rauzera",
+      "what": "Linia sycylijskiej klasycznej 6.Gg5, wiążąca skoczka f6 i przygotowująca ostry atak.",
+      "why": "Białe rozwijają się z tempem i roszują na hetmańską, więc prowadzi to do bezpośredniej gry atakującej.",
+      "features": "Po 6...e6 7.Hd2 Ge7 8.O-O-O O-O 9.f4 białe atakują na królewskiej; czarne grają ...Sxd4 i ...b5. Wiązanie na f6 jest kluczowym motywem taktycznym.",
+      "match": [
+        "Richter-Rauzer",
+        "atak Richtera-Rauzera"
+      ]
+    },
+    "sicilian-alapin": {
+      "term": "Wariant Alapina w obronie sycylijskiej",
+      "what": "Linia obrony sycylijskiej 2.c3, w której białe przygotowują d4 pionem c.",
+      "why": "To solidna, pozycyjna odpowiedź na obronę sycylijską, unikająca długiej teorii otwartej sycylijskiej, dlatego pasuje graczom klubowym.",
+      "features": "Czarne mogą grać ...Nf6, ...d5 lub ...e6; białe odpowiadają na ...Nf6 przez e5 i rozwijają się. Uważaj na pułapkę 2...Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3, po której białe uzyskują silne centrum.",
+      "match": [
+        "sycylijska Alapina",
+        "wariant Alapina",
+        "sycylijska c3"
+      ]
+    },
+    "smith-morra-gambit": {
+      "term": "Gambit Smitha-Morry",
+      "what": "Gambit sycylijski 2.d4 cxd4 3.c3, w którym białe ofiarowują piona za otwarte linie.",
+      "why": "Białe dostają szybki rozwój i bezpośredni atak za jednego piona, więc to praktyczna broń przeciw sycylijskiej.",
+      "features": "Po 3...dxc3 4.Sxc3 białe grają Gc4, He2 i O-O-O; czarne mogą przyjąć lub odrzucić przez ...Sf6. Otwarte linie c i d są rekompensatą białych.",
+      "match": [
+        "gambit Smitha-Morry",
+        "gambit Morry",
+        "Smith-Morra"
+      ]
+    },
+    "grand-prix-attack": {
+      "term": "Atak Grand Prix",
+      "what": "System sycylijski 2.Sc3 Sc6 3.f4, w którym białe atakują na królewskiej.",
+      "why": "Unika teorii otwartej sycylijskiej i daje białym jasny plan, więc jest popularny na poziomie klubowym.",
+      "features": "Białe grają Sf3, Gc4, O-O i f5 lub d3; czarne grają ...g6, ...Gg7 i ...d6. Pion f4 wspiera e5 i atak na f7; czarne muszą kontrować w centrum.",
+      "match": [
+        "atak Grand Prix",
+        "Grand Prix"
+      ]
+    },
+    "closed-sicilian": {
+      "term": "Sycylijska zamknięta",
+      "what": "System sycylijski 2.Sc3 i 3.g3, w którym białe fianchettują i unikają otwartej sycylijskiej.",
+      "why": "To wolny, strategiczny system z jasnym planem, więc pasuje graczom nielubiącym ciężkiej teorii.",
+      "features": "Białe grają Gg2, Sf3, O-O i f4; czarne grają ...g6, ...Gg7, ...e6 i ...Sge7. Gra często rozstrzyga się przez szturm pionów na królewskiej lub przełamanie w centrum.",
+      "match": [
+        "sycylijska zamknięta",
+        "zamknięta sycylijska"
+      ]
+    },
+    "rossolimo-variation": {
+      "term": "Wariant Rossolimo",
+      "what": "Wariant sycylijski 2.Sf3 Sc6 3.Gb5, w którym białe unikają otwartej sycylijskiej wczesnym szachem gońca.",
+      "why": "To układ pozycyjny omijający długą teorię, więc jest praktycznym wyborem przeciwko sycylijskiej.",
+      "features": "Czarne grają ...g6 i ...Gg7 lub ...e6; białe biją na c6 i grają d4. Zdwojone piony c i pole d5 to główne motywy strukturalne.",
+      "match": [
+        "rossolimo",
+        "wariant rossolimo",
+        "sycylijska rossolimo"
+      ]
+    },
+    "moscow-variation": {
+      "term": "Wariant moskiewski",
+      "what": "Wariant sycylijski 2.Sf3 d6 3.Gb5+, w którym białe szachują przed rozwojem.",
+      "why": "To solidny system antysycylijski, który unika głównych otwartych linii i często prowadzi do wczesnej wymiany hetmanów.",
+      "features": "Po 3...Gd7 4.Gxd7+ Hxd7 czarne uzyskują wygodną grę; białe grają d4 i O-O. Wczesna wymiana hetmanów może uczynić pozycję remisową, więc białe muszą grać aktywnie.",
+      "match": [
+        "moskiewski",
+        "wariant moskiewski",
+        "sycylijska moskiewska"
+      ]
+    },
+    "kalashnikov-variation": {
+      "term": "Wariant Kałasznikowa",
+      "what": "Wariant sycylijski 2...Sc6 3.d4 cxd4 4.Sxd4 e5, kuzyn wariantu Swiesznikowa.",
+      "why": "Czarne zyskują przestrzeń przez ...e5, ale akceptują słabe pole d5, więc to waleczny system z wyraźnymi kompromisami.",
+      "features": "Białe grają Sb5 i Sd5, atakując dziurę d6; czarne grają ...d6, ...Ge6 i ...Wc8. Pozycja jest podobna do Swiesznikowa, ale skoczek stoi już na c6.",
+      "match": [
+        "kałasznikow",
+        "wariant kałasznikowa",
+        "sycylijska kałasznikowa"
+      ]
+    },
+    "sicilian-four-knights": {
+      "term": "Sycylijska czterech skoczków",
+      "what": "Wariant sycylijski 5...e6 6.Sdb5 Gb4, w którym obie strony rozwijają wszystkie cztery skoczki, zanim ruszą pionki.",
+      "why": "To ostry, rzadszy system z bogatą grą figurową, więc może zaskoczyć przeciwników znających tylko główne linie.",
+      "features": "Po 7.a3 Gxc3+ 8.Sxc3 d5 czarne uzyskują silne centrum; białe grają exd5 i Ge2. Zdwojone piony c i pion d5 to kluczowe cechy strukturalne.",
+      "match": [
+        "sycylijska czterech skoczków",
+        "czterech skoczków sycylijska",
+        "wariant czterech skoczków"
+      ]
+    },
+    "english-attack": {
+      "term": "Atak angielski",
+      "what": "System najdorfowski 6.Ge3 e5 7.Sb3 Ge6 8.f3, w którym białe budują atak na skrzydle królewskim.",
+      "why": "To bezpośredni, dobrze ustrukturyzowany plan: białe robią roszadę na skrzydle hetmańskim i szturmują skrzydło królewskie, więc jest popularny na wszystkich poziomach.",
+      "features": "Białe grają O-O-O, g4 i h4; czarne grają ...Ge7, ...O-O i ...b5. Pion f3 wspiera e4 i g4; kontrgra czarnych przebiega na skrzydle hetmańskim.",
+      "match": [
+        "atak angielski"
+      ]
+    },
+    "yugoslav-attack": {
+      "term": "Atak jugosłowiański",
+      "what": "System smoczy 6.Ge3 Gg7 7.f3 O-O 8.Hd2 Sc6 9.O-O-O, z roszadami na przeciwnych skrzydłach.",
+      "why": "To najostrzejsza linia smocza: obie strony atakują króla przeciwnika, więc nagradza konkretne przygotowanie i odwagę.",
+      "features": "Białe grają h4-h5 i Gh6; czarne grają ...Wc8, ...Se5 i ...a6. Zwykle wygrywa strona, która pierwsza wykona ruch, więc liczy się każdy tempo.",
+      "match": [
+        "atak jugosłowiański"
+      ]
+    },
+    "boleslavsky-variation": {
+      "term": "Wariant Bolesławskiego",
+      "what": "Linia najdorfowska 6.Ge2 e5, w której czarne zyskują przestrzeń, zanim białe się ustawią.",
+      "why": "To solidny, strategiczny Najdorf, który unika najostrzejszych linii ataku angielskiego, więc odpowiada graczom pozycyjnym.",
+      "features": "Białe grają Sb3 i Ge3, celując w pole d5; czarne grają ...Ge6, ...Ge7 i ...O-O. Dziura na d5 to główny problem czarnych, a pion e5 krępuje białe.",
+      "match": [
+        "bolesławski",
+        "wariant bolesławskiego",
+        "najdorf bolesławskiego"
+      ]
+    },
+    "sozin-variation": {
+      "term": "Wariant Sozina",
+      "what": "Linia najdorfowska 6.Gc4, w której białe rozwijają gońca na przekątną a2-g8.",
+      "why": "Goniec patrzy na e6 i f7, więc białe mają bezpośrednie szanse atakujące bez zobowiązania się do Ge3.",
+      "features": "Czarne grają ...e6 i ...Ge7; białe grają f4 i O-O. Goniec na c4 jest silny, ale może zostać zablokowany przez ...e6; kontrplanem czarnych są ...b5 i ...Gb7.",
+      "match": [
+        "sozin",
+        "wariant sozina",
+        "najdorf sozina"
+      ]
+    },
+    "sicilian-wing-gambit": {
+      "term": "Gambit skrzydłowy sycylijski",
+      "what": "Gambit sycylijski 2.b4, w którym białe poświęcają pionka b, by odciągnąć pionka c5.",
+      "why": "Białe uzyskują duże centrum i otwarte linie za pionka, więc to broń zaskoczenia, a nie główna linia.",
+      "features": "Po 2...cxb4 3.a3 białe otwierają linię a; czarne powinny grać ...d5 i się rozwijać. Pion b4 jest celem, a białe muszą unikać opóźnienia w rozwoju.",
+      "match": [
+        "gambit skrzydłowy sycylijski",
+        "gambit skrzydłowy w sycylijskiej"
+      ]
+    },
+    "delayed-alapin": {
+      "term": "Opóźniony Alapin",
+      "what": "Linia sycylijska 2.Sf3 Sc6 3.c3, w której białe przygotowują d4 o ruch później.",
+      "why": "Zachowuje strukturę Alapina, unikając niektórych natychmiastowych odpowiedzi czarnych, więc to elastyczny wybór kolejności ruchów.",
+      "features": "Białe grają d4 i e5 lub exd5; czarne grają ...Sf6 i ...e6. Pozycja jest podobna do Alapina, ale czarne rozwinęły już skoczka na c6.",
+      "match": [
+        "opóźniony alapin",
+        "odroczony alapin"
+      ]
+    },
+    "sicilian-pin-variation": {
+      "term": "Wariant związania w sycylijskiej",
+      "what": "Linia sycylijska 2...e6 3.d4 cxd4 4.Sxd4 Sf6 5.Sc3 Gb4, związująca skoczka c3.",
+      "why": "Czarne grają na motywy ...Sxe4 i aktywną grę figurową, więc to ostra broń zaskoczenia.",
+      "features": "Po 6.e5 He7 7.He2 Sd5 czarne atakują pionka e5; białe muszą uważać na związanie. Skoczek c3 jest kluczowym celem, a ...Gxc3+ to częsty środek.",
+      "match": [
+        "wariant związania w sycylijskiej",
+        "sycylijska wariant związania"
+      ]
+    },
+    "keres-attack": {
+      "term": "Atak Keresa",
+      "what": "Linia scheveningeńska 6.g4, w której białe natychmiast szturmują skrzydło królewskie.",
+      "why": "To najbardziej bezpośrednie obalenie pasywnego ustawienia czarnych z ...e6, więc jest silną bronią praktyczną.",
+      "features": "Białe grają g5 i h4; czarne grają ...h6 lub ...Sxg4. Pion g4 zyskuje przestrzeń, ale osłabia króla białych, więc wymagana jest precyzyjna gra.",
+      "match": [
+        "atak keresza"
+      ]
+    },
+    "french-winawer": {
+      "term": "Wariant Winawera",
+      "what": "Linia francuska 3.Sc3 Gb4, w której czarne związują skoczka c3 i zdobywają przestrzeń na skrzydle hetmańskim.",
+      "why": "To najostrzejszy system francuski: czarne mają aktywne figury i szanse atakujące, a białe parę gońców i duże centrum.",
+      "features": "Po 4.e5 c5 5.a3 Gxc3+ 6.bxc3 Se7 czarne grają ...Hc7, ...Sbc6 i ...c4; białe grają Hg4 i h4. Linia zatrutego pionka 7.Hg4 Hc7 8.Hxg7 Wg8 to słynne pole walki taktycznej.",
+      "match": [
+        "winawer",
+        "wariant winawera",
+        "francuska winawera"
+      ]
+    },
+    "french-classical": {
+      "term": "Francuska klasyczna",
+      "what": "Linia francuska 3.Sc3 Sf6 4.e5 Sfd7 5.f4 c5, w której białe zyskują przestrzeń, a czarne atakują centrum.",
+      "why": "To główna strategiczna francuska: białe mają przestrzeń i szanse na skrzydle królewskim, czarne uderzają na d4 i skrzydło hetmańskie.",
+      "features": "Białe grają Sf3, Ge3 i Hd2; czarne grają ...Sc6, ...Hb6 i ...cxd4. Pion d4 jest kluczowym celem, a pion e5 krępuje figury czarnych.",
+      "match": [
+        "francuska klasyczna",
+        "klasyczna francuska",
+        "wariant klasyczny francuskiej"
+      ]
+    },
+    "french-tarrasch": {
+      "term": "Francuska Tarrascha",
+      "what": "Linia francuska 3.Sd2 c5, w której czarne natychmiast atakują d4.",
+      "why": "To solidny, strategiczny system unikający ostrego Winawera, więc odpowiada graczom lubiącym jasne struktury pionowe.",
+      "features": "Białe grają c3 i Sgf3; czarne grają ...Sc6, ...cxd4 i ...Hc7. O izolowanym pionku d4 lub strukturze IQP decydują plany; czarne muszą rozwijać się aktywnie.",
+      "match": [
+        "francuska tarrascha",
+        "wariant tarrascha francuskiej"
+      ]
+    },
+    "french-rubinstein": {
+      "term": "Francuska Rubinsteina",
+      "what": "Linia francuska 3.Sc3 dxe4 4.Sxe4 Sd7, w której czarne wcześnie uwalniają pozycję.",
+      "why": "To solidny, mniej teoretyczny system: czarne unikają ciasnych łańcuchów pionów i grają na aktywność figur.",
+      "features": "Czarne grają ...Sgf6, ...Ge7 i ...c5; białe grają Sf3, Gd3 i O-O. Pozycja jest wyrównana, a strona, która pierwsza otworzy linie, zwykle zdobywa inicjatywę.",
+      "match": [
+        "francuska rubinsteina",
+        "wariant rubinsteina francuskiej"
+      ]
+    },
+    "french-advance": {
+      "term": "Wariant wysunięty obrony francuskiej",
+      "what": "Wariant obrony francuskiej 3.e5, w którym białe zdobywają przestrzeń i zamykają centrum.",
+      "why": "Białe uzyskują dużą przewagę przestrzenną i szanse na skrzydle królewskim, ale pion d4 może stać się celem, więc gra jest dwustronna.",
+      "features": "Białe grają Bd3, c3 i Nf3; czarne grają ...c5, ...Nc6 i ...Qb6. Pion d4 jest kluczowy; czarne muszą go atakować, zanim białe zaatakują skrzydło królewskie.",
+      "match": [
+        "wariant wysunięty obrony francuskiej",
+        "wariant advance obrony francuskiej"
+      ]
+    },
+    "french-exchange": {
+      "term": "Wariant wymienny obrony francuskiej",
+      "what": "Wariant obrony francuskiej 3.exd5 exd5, w którym białe wymieniają w centrum i pozycja staje się symetryczna.",
+      "why": "To spokojna, remisowa linia unikająca teorii, odpowiednia dla graczy chcących bezpiecznej gry lub remisu.",
+      "features": "Białe grają Bd3, Nf3 i O-O; czarne grają ...Nc6, ...Bd6 i ...Bg4. Symetria utrudnia tworzenie szans; zwykle decyduje pierwsza nierównowaga.",
+      "match": [
+        "wariant wymienny obrony francuskiej",
+        "exchange variation obrony francuskiej"
+      ]
+    },
+    "maccutcheon": {
+      "term": "Wariant MacCutcheona",
+      "what": "Wariant obrony francuskiej 3.Nc3 Nf6 4.Bg5 Bb4, w którym czarne wiążą gońca i grają ostro.",
+      "why": "To waleczny system z bogatą taktyką, odpowiedni dla graczy chcących uniknąć spokojnych linii francuskich.",
+      "features": "Po 5.e5 h6 6.Bd2 Bxc3 7.bxc3 Ne4 czarne uzyskują aktywne figury; białe grają Qg4 lub Bd3. Kluczowymi motywami są związanie na g5 i skok ...Ne4.",
+      "match": [
+        "wariant MacCutcheona",
+        "MacCutcheon variation"
+      ]
+    },
+    "burn-variation": {
+      "term": "Wariant Burna",
+      "what": "Wariant obrony francuskiej 3.Nc3 Nf6 4.Bg5 dxe4, w którym czarne oddają centrum za grę figurową.",
+      "why": "To solidna, mniej teoretyczna alternatywa dla wariantu MacCutcheona, odpowiednia dla graczy chcących jasnej struktury.",
+      "features": "Po 5.Nxe4 Be7 6.Bxf6 Bxf6 czarne uzyskują parę gońców; białe grają Nf3 i Bd3. Pozycja jest zrównoważona, a głównym planem czarnych jest przełamanie ...c5.",
+      "match": [
+        "wariant Burna",
+        "Burn variation"
+      ]
+    },
+    "french-steinitz": {
+      "term": "Wariant Steinitza obrony francuskiej",
+      "what": "Klasyczna linia obrony francuskiej 4.e5 Nfd7 5.f4 c5 6.Nf3 Nc6 7.Be3, w której białe budują duże centrum.",
+      "why": "To klasyczny system zdobywania przestrzeni, odpowiedni dla graczy lubiących atakować łańcuchem pionów.",
+      "features": "Białe grają Qd2 i O-O-O; czarne grają ...Qb6 i ...cxd4. Kluczowym celem jest pion d4, a pion e5 krępuje figury czarnych.",
+      "match": [
+        "wariant Steinitza obrony francuskiej",
+        "Steinitz variation"
+      ]
+    },
+    "fort-knox": {
+      "term": "Fort Knox",
+      "what": "Linia wariantu wysuniętego obrony francuskiej 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6 6.Bd3, solidna konstrukcja czarnych.",
+      "why": "Hetman czarnych uderza na b2 i d4, więc białe muszą bronić się precyzyjnie; nazwa odzwierciedla trudność przełamania tej pozycji.",
+      "features": "Czarne grają ...Bd7, ...Rc8 i ...cxd4; białe grają O-O i Re1. Kluczowym celem jest pion d4, a król czarnych przez jakiś czas pozostaje bezpieczny w centrum.",
+      "match": [
+        "Fort Knox",
+        "wariant Fort Knox"
+      ]
+    },
+    "alekhine-chatard": {
+      "term": "Atak Alechina-Chatarda",
+      "what": "Klasyczna linia obrony francuskiej 6.h4, w której białe poświęcają piona, aby otworzyć linię h.",
+      "why": "Białe uzyskują bezpośredni atak na króla, więc jest to ostra broń przeciwko klasycznej obronie francuskiej.",
+      "features": "Po 6...h6 lub 6...c5 białe grają h5 i atakują; czarne muszą bronić się precyzyjnie. Kluczowymi atutami ataku są linia h i pion e5.",
+      "match": [
+        "atak Alechina-Chatarda",
+        "Alekhine-Chatard attack"
+      ]
+    },
+    "caro-kann-advance": {
+      "term": "Wariant wysunięty obrony Caro-Kann",
+      "what": "Wariant obrony Caro-Kann 3.e5, w którym białe zdobywają przestrzeń i zamykają centrum.",
+      "why": "Białe uzyskują dużą przewagę przestrzenną, ale jasny goniec czarnych może stać się aktywny, więc linia jest zrównoważona.",
+      "features": "Białe grają Bd3, c3 i Nf3; czarne grają ...Bf5, ...e6 i ...c5. Kluczowym celem jest pion d4, a główną figurą czarnych jest goniec na f5.",
+      "match": [
+        "wariant wysunięty obrony Caro-Kann",
+        "advance variation obrony Caro-Kann"
+      ]
+    },
+    "caro-kann-classical": {
+      "term": "Klasyczny wariant obrony Caro-Kann",
+      "what": "Wariant obrony Caro-Kann 3.Nc3 dxe4 4.Nxe4 Bf5, w którym czarne rozwijają gońca poza łańcuchem pionów.",
+      "why": "To główny system obrony Caro-Kann: czarne uzyskują solidną strukturę i aktywne figury, odpowiedni dla graczy pozycyjnych.",
+      "features": "Czarne grają ...e6, ...Nd7 i ...Ngf6; białe grają Nf3, Bd3 i O-O. Kluczową figurą jest goniec na f5, a białe muszą go wyzwać przez Bd3 lub Nh4.",
+      "match": [
+        "klasyczny wariant obrony Caro-Kann",
+        "classical Caro-Kann"
+      ]
+    },
+    "panov-attack": {
+      "term": "Atak Panowa",
+      "what": "Wariant obrony Caro-Kann 3.exd5 cxd5 4.c4, w którym białe dążą do pozycji z izolowanym pionem hetmańskim.",
+      "why": "Białe uzyskują aktywne figury i szanse atakowe, więc to najostrzejsza główna linia przeciwko obronie Caro-Kann.",
+      "features": "Po 4...Nf6 5.Nc3 e6 białe grają Nf3, Bg5 i Bd3; czarne grają ...Be7 i ...O-O. Izolowany pion daje białym przestrzeń, ale w końcówce staje się celem.",
+      "match": [
+        "atak Panowa",
+        "wariant Panowa"
+      ]
+    },
+    "caro-kann-exchange": {
+      "term": "Wariant wymienny obrony Caro-Kann",
+      "what": "Wariant obrony Caro-Kann 3.exd5 cxd5 4.Bd3, w którym białe rozwijają gońca i zachowują niewielką przewagę przestrzenną.",
+      "why": "To spokojna, solidna linia unikająca ostrego ataku Panowa, odpowiednia dla graczy chcących bezpiecznej gry.",
+      "features": "Białe grają c3, Nf3 i O-O; czarne grają ...Nc6, ...Bg4 i ...e6. Symetria utrudnia tworzenie szans; zwykle decyduje pierwsza nierównowaga.",
+      "match": [
+        "wariant wymienny obrony Caro-Kann",
+        "exchange variation obrony Caro-Kann"
+      ]
+    },
+    "caro-kann-two-knights": {
+      "term": "Wariant dwóch skoczków obrony Caro-Kann",
+      "what": "Wariant obrony Caro-Kann 2.Nc3 d5 3.Nf3, w którym białe rozwijają oba skoczki, zanim zdecydują o pionach.",
+      "why": "To elastyczna broń w kolejności posunięć, unikająca głównych linii, więc może zaskoczyć graczy grających obronę Caro-Kann.",
+      "features": "Czarne często grają ...Bg4 i ...e6; białe grają d4 i Bd3. Pozycja może przejść do klasycznej obrony Caro-Kann, więc czarne muszą być gotowe na oba warianty.",
+      "match": [
+        "wariant dwóch skoczków obrony Caro-Kann",
+        "two knights variation"
+      ]
+    },
+    "fantasy-variation": {
+      "term": "Wariant Fantasy",
+      "what": "Wariant obrony Caro-Kann 3.f3, w którym białe wspierają e4 i przygotowują duże centrum.",
+      "why": "To agresywny, mniej teoretyczny system, który może zaskoczyć graczy obrony Caro-Kann.",
+      "features": "Białe grają Nc3, Be3 i Qd2; czarne grają ...e6 i ...c5. Pion f3 wspiera e4, ale osłabia króla, więc białe muszą atakować szybko.",
+      "match": [
+        "wariant Fantasy",
+        "caro-kann fantasy"
+      ]
+    },
+    "bronstein-larsen": {
+      "term": "Wariant Bronsteina-Larsena",
+      "what": "Wariant obrony Caro-Kann 4...Nf6 5.Nxf6+ gxf6, w którym czarne przyjmują zdwojone piony f za parę gońców.",
+      "why": "Czarne uzyskują otwarte linie i dwa gońce, więc to waleczny system dla graczy lubiących nierówne pozycje.",
+      "features": "Czarne grają ...e6, ...Bd6 i ...Qc7; białe grają Nf3, Bd3 i O-O. Zdwojone piony f to długoterminowa słabość, ale para gońców i otwarta linia g dają realną rekompensatę.",
+      "match": [
+        "wariant Bronsteina-Larsena",
+        "Bronstein-Larsen variation"
+      ]
+    },
+    "hillbilly-attack": {
+      "term": "Atak Hillbilly",
+      "what": "Wariant obrony Caro-Kann 2.Bc4, w którym białe wcześnie rozwijają gońca i unikają głównych linii.",
+      "why": "To broń z zaskoczenia: białe unikają teorii, ale goniec może stać się celem po ...d5.",
+      "features": "Po 2...d5 3.Bb3 białe grają d3 i Nf3; czarne grają ...e6 i ...Nf6. Goniec na b3 celuje w f7, ale centrum czarnych jest silne.",
+      "match": [
+        "atak Hillbilly",
+        "wariant Hillbilly"
+      ]
+    },
+    "pirc-austrian-attack": {
+      "term": "Atak austriacki w obronie Pirca",
+      "what": "Linia obrony Pirca 3...g6 4.f4, w której białe budują duże centrum i atakują.",
+      "why": "To najbardziej bezpośredni sposób ukarania obrony Pirca, więc jest silnym praktycznym wyborem dla białych.",
+      "features": "Białe grają Nf3, Bd3 i O-O; czarne grają ...c5 i ...Nc6, uderzając na d4. Duet pionów e4/f4 jest potężny, ale może stać się celem, jeśli białe przesadzą z ekspansją.",
+      "match": [
+        "atak austriacki w obronie Pirca",
+        "austrian attack"
+      ]
+    },
+    "pirc-150-attack": {
+      "term": "Atak 150",
+      "what": "System obrony Pirca 4.Be3 c6 5.Qd2, w którym białe rozwijają figury i roszują na skrzydle hetmańskim.",
+      "why": "To elastyczne, agresywne ustawienie unikające ostrych linii austriackich, odpowiednie dla graczy lubiących jasny plan.",
+      "features": "Białe grają Bh6, O-O-O i h4; czarne grają ...b5 i ...Qa5. Goniec na h6 wymienia czarnego gońca g7, a główną ideą jest atak białych na skrzydle królewskim.",
+      "match": [
+        "atak 150",
+        "150 attack"
+      ]
+    },
+    "pirc-classical": {
+      "term": "Klasyczny wariant obrony Pirca",
+      "what": "Linia obrony Pirca 4.Nf3, w którym białe rozwijają się normalnie i zachowują elastyczne centrum.",
+      "why": "To główne podejście pozycyjne: białe budują duże centrum bez wiązania się z pionem f, więc jest to solidne i elastyczne.",
+      "features": "Białe grają Be2 i O-O; czarne grają ...Bg7, ...O-O i ...c6. Pozycja może stać się ostra, jeśli białe zagrają e5 lub d5; głównymi przełamaniami czarnych są ...c5 i ...e5.",
+      "match": [
+        "klasyczny wariant obrony Pirca",
+        "classical Pirc"
+      ]
+    },
+    "pirc-byrne": {
+      "term": "Wariant Byrne'a w obronie Pirca",
+      "what": "Linia obrony Pirca 4.Gg5, w której białe wiążą skoczka f6 i przygotowują e5.",
+      "why": "To agresywny system, który może przejść do wariantu klasycznego lub austriackiego, więc jest elastyczną bronią.",
+      "features": "Czarne grają ...Gg7, ...c6 i ...h6; białe grają e5 i Ge3. Kluczowym motywem jest związanie skoczka f6, a czarne muszą być gotowe na zagranie ...h6 w odpowiednim momencie.",
+      "match": [
+        "wariant Byrne'a w obronie Pirca",
+        "Byrne w Pircu"
+      ]
+    },
+    "modern-defence": {
+      "term": "Obrona nowoczesna",
+      "what": "Otwarcie 1...g6, w którym czarne fianchettują gońca i zachowują elastyczną strukturę pionów.",
+      "why": "To uniwersalny system, który może przejść do obrony Pirca, obrony królewsko-indyjskiej lub do hipopotama, więc trudno się przeciw niemu przygotować.",
+      "features": "Czarne grają ...Gg7 i ...d6, a następnie wybierają między ...c5, ...e5 i ...Sf6. Białe mogą zdobyć przestrzeń przez d4 i f4; czarne muszą uderzyć w centrum, zanim zostaną stłoczone.",
+      "match": [
+        "obrona nowoczesna",
+        "nowoczesna"
+      ]
+    },
+    "modern-austrian": {
+      "term": "Nowoczesny atak austriacki",
+      "what": "Nowoczesna linia 4.f4, w której białe budują duże centrum przeciw ...g6.",
+      "why": "To najbezpośredniejszy sposób atakowania obrony nowoczesnej, więc jest silnym praktycznym wyborem dla białych.",
+      "features": "Białe grają Sf3, Gd3 i O-O; czarne grają ...c5 i ...Sc6, atakując d4. Pozycja jest podobna do ataku austriackiego w obronie Pirca, ale kolejność posunięć czarnych jest inna.",
+      "match": [
+        "atak austriacki w obronie nowoczesnej",
+        "nowoczesny atak austriacki"
+      ]
+    },
+    "alekhine-defence": {
+      "term": "Obrona Alechina",
+      "what": "Otwarcie 1...Sf6, w którym czarne zapraszają białe do zagrania e5, a następnie atakują łańcuch pionów.",
+      "why": "To prowokacyjna, nierównowagowa obrona: czarne ustępują z przestrzeni, ale dostają aktywne figury, więc odpowiada graczom lubiącym kontratakować.",
+      "features": "Po 2.e5 Sd5 czarne grają ...d6 i ...Sb6; białe grają d4 i c4. Pion e5 jest celem, a skoczek czarnych na d5 jest kluczową figurą.",
+      "match": [
+        "obrona Alechina",
+        "Alechin"
+      ]
+    },
+    "alekhine-four-pawns": {
+      "term": "Atak czterech pionów w obronie Alechina",
+      "what": "Linia obrony Alechina 3.d4 d6 4.c4 Sb6 5.f4, w której białe budują ogromne centrum pionowe.",
+      "why": "Białe zdobywają dużą przewagę przestrzenną, ale centrum może stać się celem, więc linia jest dwustronnie ostra.",
+      "features": "Po 5...de5 6.fe5 Sc6 czarne atakują pion e5; białe grają Ge3 i Sc3. Cztery piony są potężne, ale potrzebują wsparcia, a przełamanie ...f6 jest głównym planem czarnych.",
+      "match": [
+        "atak czterech pionów w obronie Alechina",
+        "cztery piony przeciw Alechinowi"
+      ]
+    },
+    "alekhine-exchange": {
+      "term": "Wariant wymienny obrony Alechina",
+      "what": "Linia obrony Alechina 4.c4 Sb6 5.ed6, w której białe wymieniają pion e5 na pion d6 czarnych.",
+      "why": "To spokojna, pozycyjna linia unikająca ostrych czterech pionów, więc odpowiada graczom chcącym bezpiecznej przewagi.",
+      "features": "Po 5...ed6 6.Sc3 Ge7 białe grają Sf3 i Ge2; czarne grają ...O-O i ...Gg4. Pozycja jest zrównoważona, a pion d6 jest głównym celem.",
+      "match": [
+        "wariant wymienny obrony Alechina",
+        "wymiana w obronie Alechina"
+      ]
+    },
+    "alekhine-modern": {
+      "term": "Wariant nowoczesny obrony Alechina",
+      "what": "Linia obrony Alechina 4.Sf3, w której białe rozwijają się normalnie zamiast zdobywać przestrzeń.",
+      "why": "To elastyczne, mniej teoretyczne podejście utrzymujące równowagę pozycji, więc odpowiada graczom chcącym powoli przegrać przeciwnika.",
+      "features": "Czarne grają ...Gg4 i ...e6; białe grają Ge2 i O-O. Pozycja może stać się ostra, jeśli białe zagrają c4, więc czarne muszą być gotowe na oba scenariusze.",
+      "match": [
+        "wariant nowoczesny obrony Alechina",
+        "nowoczesny wariant Alechina"
+      ]
+    },
+    "scandinavian-defence": {
+      "term": "Obrona skandynawska",
+      "what": "Otwarcie 1...d5, w którym czarne od razu kwestionują e4.",
+      "why": "To solidna, łatwa do nauczenia obrona: czarne szybko się rozwijają i mają jasny plan, choć wczesne wyjście hetmanem kosztuje tempo.",
+      "features": "Po 2.ed5 Hd5 czarne grają ...Sf6, ...c6 i ...Gf5 lub ...Gg4; białe grają Sc3 i d4. Hetman jest kluczową figurą, a czarne muszą unikać tracenia nim tempa.",
+      "match": [
+        "obrona skandynawska",
+        "skandynawska",
+        "obrona centrum"
+      ]
+    },
+    "scandinavian-qxd5": {
+      "term": "Obrona skandynawska Hxd5",
+      "what": "Główna linia obrony skandynawskiej 2.ed5 Hd5 3.Sc3 Ha5, w której czarne biją hetmanem.",
+      "why": "To klasyczna obrona skandynawska: czarne szybko się rozwijają, ale muszą poświęcić czas na hetmana, więc dokładność kolejności posunięć ma znaczenie.",
+      "features": "Czarne grają ...Sf6, ...c6 i ...Gf5; białe grają d4 i Sf3. Hetman na a5 jest aktywny, ale może być atakowany przez Gd2 lub Sd5, więc czarne muszą utrzymywać go w ruchu.",
+      "match": [
+        "skandynawska Hxd5",
+        "Hxd5 w obronie skandynawskiej"
+      ]
+    },
+    "scandinavian-qa5": {
+      "term": "Skandynawska Qa5",
+      "what": "Wariant skandynawskiej z hetmanem na a5, w którym czarne utrzymują hetmana aktywnego i przygotowują ...Nf6 i ...c6.",
+      "why": "To główne kontynuowanie 2...Qxd5: hetman pozostaje aktywny, więc czarne uzyskują komfortową grę.",
+      "features": "Po 4.d4 Nf6 5.Nf3 c6 czarne grają ...Bf5 i ...e6; białe grają Bd3 i O-O. Hetman na a5 jest aktywny, ale może być atakowany przez Bd2, więc czarne muszą utrzymywać go w ruchu.",
+      "match": [
+        "skandynawska Ha5",
+        "Ha5 w obronie skandynawskiej"
+      ]
+    },
+    "scandinavian-qd6": {
+      "term": "Skandynawska Qd6",
+      "what": "Wariant skandynawskiej 3...Qd6, w którym czarne utrzymują hetmana w centrum i unikają ...Qa5.",
+      "why": "To solidny, nowoczesny system: hetman wspiera ...Nf6 i ...c6, więc czarne uzyskują komfortową grę bez teorii.",
+      "features": "Czarne grają ...Nf6, ...c6 i ...Bf5; białe grają d4 i Nf3. Hetman na d6 jest bezpieczniejszy niż na a5, ale może stać się celem, więc czarne muszą szybko się rozwijać.",
+      "match": [
+        "skandynawska Hd6",
+        "Hd6 w obronie skandynawskiej"
+      ]
+    },
+    "portuguese-variation": {
+      "term": "Wariant portugalski",
+      "what": "Linia obrony skandynawskiej 2...Sf6, w której czarne opóźniają bicie i najpierw się rozwijają.",
+      "why": "To nowoczesny, elastyczny system unikający wczesnych ruchów hetmanem, więc odpowiada graczom chcącym solidnej gry.",
+      "features": "Po 3.d4 Sd5 czarne grają ...g6 i ...Gg7 lub ...Gf5; białe grają Sf3 i Ge2. Pozycja może przejść do linii Hxd5, więc czarne muszą być gotowe na oba scenariusze.",
+      "match": [
+        "wariant portugalski",
+        "portugalski w obronie skandynawskiej"
+      ]
+    },
+    "icelandic-gambit": {
+      "term": "Gambit islandzki",
+      "what": "Gambit w obronie skandynawskiej 3.c4 e6, w którym czarne poświęcają piona za szybki rozwój.",
+      "why": "To ostra broń z zaskoczenia: czarne uzyskują aktywne figury i otwarte linie, więc białe muszą być ostrożne.",
+      "features": "Po 4.dxe6 Bxe6 czarne rozwijają się przez ...Nc6 i ...Qd7; białe grają Nc3 i Nf3. Przewaga rozwojowa czarnych jest rekompensatą za piona, a białe muszą unikać lekkomyślnego otwierania linii.",
+      "match": [
+        "gambit islandzki",
+        "islandzki"
+      ]
+    },
+    "owens-defence": {
+      "term": "Obrona Owena",
+      "what": "Otwarcie 1...b6, w którym czarne fianchettują gońca na b7.",
+      "why": "To elastyczna, nietypowa obrona: czarne dostają silnego gońca, ale ustępują centrum, więc odpowiada graczom lubiącym kontratakować.",
+      "features": "Czarne grają ...Gb7, ...e6 i ...c5; białe grają d4 i Sc3. Goniec na b7 jest kluczową figurą, a białe muszą unikać lekkomyślnego otwierania długiej przekątnej.",
+      "match": [
+        "obrona Owena",
+        "Owen"
+      ]
+    },
+    "nimzowitsch-defence": {
+      "term": "Obrona Nimzowitscha",
+      "what": "Otwarcie 1...Sc6, w którym czarne rozwijają skoczka i zachowują elastyczną strukturę pionów.",
+      "why": "To elastyczna, nietypowa obrona, która może przejść do obrony skandynawskiej lub sycylijskiej, więc może zaskoczyć przeciwnika.",
+      "features": "Czarne grają ...d5 lub ...e5; białe grają d4 i Sf3. Skoczek na c6 jest aktywny, ale może stać się celem; czarne muszą wybrać jasny plan.",
+      "match": [
+        "obrona Nimzowitscha",
+        "Nimzowitsch"
+      ]
+    },
+    "st-george-defence": {
+      "term": "Obrona św. Jerzego",
+      "what": "Otwarcie 1...a6, w którym czarne przygotowują ...b5 i ...Gb7.",
+      "why": "To prowokacyjna, nietypowa obrona: czarne zdobywają przestrzeń na skrzydle hetmańskim, ale pozostają w tyle w rozwoju, więc jest to broń niespodziankowa.",
+      "features": "Czarne grają ...b5, ...Gb7 i ...e6; białe grają d4 i Sc3. Pion b5 jest celem, a białe muszą unikać lekkomyślnego otwierania skrzydła hetmańskiego.",
+      "match": [
+        "obrona św. Jerzego",
+        "św. Jerzy"
+      ]
+    },
+    "borg-defence": {
+      "term": "Obrona Borga",
+      "what": "Otwarcie 1...g5, w którym czarne atakują centrum z boku i osłabiają skrzydło królewskie.",
+      "why": "To wątpliwa broń niespodziankowa: czarne zdobywają przestrzeń, ale król jest odsłonięty, więc nie jest zalecana przeciw dokładnej grze.",
+      "features": "Po ...g5 czarne grają ...Gg7 i ...h6; białe grają d4 i h4, atakując osłabione skrzydło królewskie. Pion g5 jest celem.",
+      "match": [
+        "obrona Borga",
+        "Borg"
+      ]
+    },
+    "najdorf-poisoned-pawn": {
+      "term": "Wariant zatrutego pionka",
+      "what": "Wariant najdorfskiej 6.Bg5 e6 7.f4 Qb6, w którym czarne zabierają pionka b2.",
+      "why": "Czarne wygrywają pionka, ale pozostają w tyle z rozwojem, więc to wariant wysokiego ryzyka i wysokiej nagrody, który obie strony muszą znać.",
+      "features": "Po 8.Qd2 Qxb2 9.Rb1 Qa3 hetman czarnych ma mało pól, a rekompensatą białych jest przewaga w rozwoju. Białe grają Be2 i O-O; czarne muszą przetrwać atak i skonsolidować pozycję.",
+      "match": [
+        "zatruty pionek",
+        "wariant zatrutego pionka"
+      ]
+    }
+  }
+}

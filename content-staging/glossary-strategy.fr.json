@@ -1,0 +1,1367 @@
+{
+  "glossary": {
+    "development": {
+      "term": "Développement",
+      "what": "Le fait de sortir ses pièces de leurs cases de départ pour les placer sur des cases utiles, surtout les cavaliers et les fous, avant le début des hostilités.",
+      "why": "Chaque pièce laissée à la maison est une pièce que l'adversaire peut ignorer ; développez avec une menace ou une cible claire pour ne pas perdre de tempo.",
+      "match": [
+        "développement",
+        "développer",
+        "développe",
+        "développement insuffisant",
+        "sous-développé"
+      ]
+    },
+    "tempo": {
+      "term": "Tempo",
+      "what": "Une unité de temps — en pratique un coup — gagnée lorsque vous obligez l'adversaire à répondre à votre jeu au lieu de poursuivre son propre plan.",
+      "why": "Gagnez des temps avec des coups forcés et le développement ; perdez-en en déplaçant deux fois la même pièce ou en chassant des pions avec la dame.",
+      "match": [
+        "tempo",
+        "tempos",
+        "temps",
+        "gagner un tempo",
+        "perdre un tempo"
+      ]
+    },
+    "initiative": {
+      "term": "Initiative",
+      "what": "Le camp qui crée les menaces et force l'adversaire à réagir détient l'initiative.",
+      "why": "Utilisez l'initiative pour améliorer votre position pendant que l'adversaire se défend ; si vous ne pouvez plus créer de menaces, l'initiative peut passer à l'adversaire en un coup.",
+      "match": [
+        "initiative",
+        "l'initiative",
+        "prendre l'initiative",
+        "garder l'initiative",
+        "perdre l'initiative"
+      ]
+    },
+    "centre-control": {
+      "term": "Contrôle du centre",
+      "what": "Attaquer ou occuper les quatre cases centrales (d4, e4, d5, e5) pour que vos pièces puissent circuler librement, contrairement à celles de l'adversaire.",
+      "why": "Les pièces placées au centre atteignent les deux ailes ; contrôlez le centre avant de lancer une attaque de flanc, sinon votre propre attaque manquera d'espace.",
+      "match": [
+        "contrôle du centre",
+        "contrôler le centre",
+        "maîtrise du centre",
+        "centre contrôlé",
+        "contrôle central"
+      ]
+    },
+    "classical-centre": {
+      "term": "Centre classique",
+      "what": "Un centre formé par des pions en d4 et e4 (ou d5 et e5), constituant un large mur qui revendique de l'espace et ouvre des lignes pour les pièces placées derrière.",
+      "why": "Un centre classique vous donne de l'espace et un développement facile, mais c'est aussi une cible ; préparez-vous aux poussées de pions qui contestent sa base.",
+      "match": [
+        "centre classique",
+        "centre de pions complet",
+        "centre de pions",
+        "pions au centre",
+        "duo de pions centraux"
+      ]
+    },
+    "hypermodern-centre": {
+      "term": "Centre hypermoderne",
+      "what": "Une approche moderne qui laisse l'adversaire construire un grand centre de pions, puis l'attaque avec des pièces et des poussées de pions depuis les flancs.",
+      "why": "N'occupez pas le centre automatiquement ; si vous pouvez frapper le centre adverse avec ...c5 ou ...e5, son espace peut devenir un handicap.",
+      "match": [
+        "hypermoderne",
+        "hypermodernisme",
+        "centre hypermoderne",
+        "approche hypermoderne",
+        "école hypermoderne"
+      ]
+    },
+    "space-advantage": {
+      "term": "Avantage d'espace",
+      "what": "Disposer de plus de place pour ses pièces parce que ses pions sont plus avancés ou que les pions adverses sont repoussés.",
+      "why": "L'espace permet de transférer des pièces d'une aile à l'autre ; si vous avez moins d'espace, échangez des pièces et libérez des cases par des poussées de pions au lieu d'entasser votre propre armée.",
+      "match": [
+        "avantage d'espace",
+        "plus d'espace",
+        "avantage spatial",
+        "gain d'espace",
+        "manque d'espace"
+      ]
+    },
+    "castle-early": {
+      "term": "Roquer tôt",
+      "what": "Roquer dans les dix premiers coups environ, généralement pour mettre le roi à l'abri du centre et relier les tours.",
+      "why": "Un roi non roqué est une cible ; roquez avant d'ouvrir les lignes, sauf si la position vous donne une raison concrète de garder le roi au centre.",
+      "match": [
+        "roquer tôt",
+        "roque rapide",
+        "roquer rapidement",
+        "mettre le roi à l'abri",
+        "roque précoce"
+      ]
+    },
+    "knights-before-bishops": {
+      "term": "Les cavaliers avant les fous",
+      "what": "Un principe d'ouverture : développer les cavaliers avant les fous, car la meilleure case d'un cavalier est plus claire que celle d'un fou.",
+      "why": "Les fous disposent de plusieurs bonnes diagonales et peuvent attendre ; engager un fou trop tôt permet à l'adversaire de gagner un tempo en l'attaquant.",
+      "match": [
+        "cavaliers avant les fous",
+        "cavalier avant fou",
+        "développer les cavaliers d'abord",
+        "sortir les cavaliers en premier",
+        "les cavaliers d'abord"
+      ]
+    },
+    "dont-move-piece-twice": {
+      "term": "Ne pas déplacer deux fois la même pièce",
+      "what": "Un principe qui déconseille de consacrer deux coups à la même pièce en ouverture alors que d'autres pièces ne sont pas encore développées.",
+      "why": "Chaque coup supplémentaire avec une seule pièce offre un coup libre à l'adversaire ailleurs ; ne répétez un coup de pièce que s'il gagne du matériel ou pare une menace réelle.",
+      "match": [
+        "déplacer deux fois la même pièce",
+        "même pièce deux fois",
+        "déplacer la même pièce",
+        "coup de pièce répété",
+        "ne pas déplacer la même pièce"
+      ]
+    },
+    "early-queen": {
+      "term": "Dame sortie trop tôt",
+      "what": "Sortir la dame avant les pièces mineures, où les cavaliers et fous ennemis peuvent l'attaquer et gagner du temps.",
+      "why": "Une dame pourchassée à travers l'échiquier perd des temps et peut devenir une cible ; ne la développez que lorsqu'elle a une case sûre et un but concret.",
+      "match": [
+        "dame sortie trop tôt",
+        "sortir la dame trop tôt",
+        "dame prématurée",
+        "dame exposée",
+        "sortie prématurée de la dame"
+      ]
+    },
+    "connect-rooks": {
+      "term": "Relier les tours",
+      "what": "Dégager la rangée arrière entre les tours, généralement en roquant et en développant la dame et les fous, pour que les tours se défendent mutuellement.",
+      "why": "Des tours reliées sont prêtes à disputer les colonnes ouvertes ; tant qu'elles ne sont pas reliées, une tactique sur la rangée arrière peut en gagner une.",
+      "match": [
+        "relier les tours",
+        "tours reliées",
+        "relier les deux tours",
+        "tours non reliées",
+        "connexion des tours"
+      ]
+    },
+    "repertoire": {
+      "term": "Répertoire",
+      "what": "Un ensemble préparé d'ouvertures que vous connaissez assez bien pour atteindre un milieu de partie jouable sans inventer de coups à l'échiquier.",
+      "why": "Un petit répertoire bien compris vaut mieux qu'un vaste répertoire superficiel ; connaissez les plans typiques, pas seulement les dix premiers coups.",
+      "match": [
+        "répertoire",
+        "répertoire d'ouvertures",
+        "répertoires",
+        "répertoire blanc",
+        "répertoire noir"
+      ]
+    },
+    "transposition": {
+      "term": "Transposition",
+      "what": "Atteindre la même position par un ordre de coups différent, souvent en passant d'une ouverture à une autre.",
+      "why": "Les transpositions permettent de rejoindre votre répertoire et d'éviter les lignes que vous n'aimez pas ; vérifiez que l'ordre de coups ne donne pas une option supplémentaire à l'adversaire.",
+      "match": [
+        "transposition",
+        "transpositions",
+        "transposer",
+        "transpose",
+        "se transposer"
+      ]
+    },
+    "theory": {
+      "term": "Théorie",
+      "what": "L'analyse publiée des coups d'ouverture, des plans et des pièges connus.",
+      "why": "La théorie fait gagner du temps et enseigne les plans typiques, mais mémoriser des coups sans les comprendre s'effondre quand l'adversaire sort du livre.",
+      "match": [
+        "théorie",
+        "théorique",
+        "théorie des ouvertures",
+        "ligne théorique",
+        "lignes théoriques"
+      ]
+    },
+    "novelty": {
+      "term": "Nouveauté",
+      "what": "Un coup nouveau dans une position d'ouverture connue, absent de la théorie publiée.",
+      "why": "Une nouveauté ne compte que si elle mène à une position que vous comprenez ; ne jouez pas un coup étrange juste pour sortir du livre.",
+      "match": [
+        "nouveauté",
+        "nouveautés",
+        "nouveauté théorique",
+        "coup nouveau",
+        "idée nouvelle"
+      ]
+    },
+    "move-order": {
+      "term": "Ordre de coups",
+      "what": "La séquence dans laquelle vous jouez vos coups d'ouverture, qui peut modifier les structures et les options disponibles.",
+      "why": "Les mêmes coups dans un ordre différent peuvent permettre ou empêcher une transposition ; sachez de quels ordres de coups dépend votre répertoire.",
+      "match": [
+        "ordre de coups",
+        "ordres de coups",
+        "ordre des coups",
+        "séquence de coups",
+        "choix de l'ordre des coups"
+      ]
+    },
+    "gambit": {
+      "term": "Gambit",
+      "what": "Une ouverture où un camp sacrifie un pion ou plus pour un développement plus rapide et des lignes ouvertes.",
+      "why": "Un gambit est une compensation, pas de la magie ; acceptez-le seulement si vous pouvez terminer votre développement et parer la menace, et offrez-le seulement si vous savez utiliser le temps gagné.",
+      "match": [
+        "gambit",
+        "gambits",
+        "ligne gambit",
+        "gambit accepté",
+        "gambit refusé"
+      ]
+    },
+    "opening-principles": {
+      "term": "Principes d'ouverture",
+      "what": "Les règles pratiques des premiers coups : contrôler le centre, développer les pièces, roquer, relier les tours et éviter les coups de pions inutiles.",
+      "why": "Suivre les principes garde votre roi en sécurité et vos pièces actives ; ne les enfreignez que pour une tactique concrète ou une raison théorique connue.",
+      "match": [
+        "principes d'ouverture",
+        "principes de l'ouverture",
+        "règles de l'ouverture",
+        "principes du jeu d'ouverture",
+        "règles d'ouverture"
+      ]
+    },
+    "fianchetto": {
+      "term": "Fianchetto",
+      "what": "Développer un fou sur la grande diagonale en avançant d'une case le pion du cavalier (g3/Fg2, b3/Fb2, ...g6/...Fg7).",
+      "why": "Le fou balaie toute la grande diagonale et protège son roi ; mais le coup de pion laisse des trous (f3/h3 ou f6/h6) — échangez ce fou et ces cases deviennent faibles.",
+      "match": [
+        "fianchetto",
+        "fianchettos",
+        "fianchetter",
+        "fianchetto royal",
+        "fianchetto de dame"
+      ]
+    },
+    "lead-in-development": {
+      "term": "Avance de développement",
+      "what": "Avoir développé plus de pièces que l'adversaire, de sorte que votre armée est prête à attaquer pendant que la sienne est encore au bercail.",
+      "why": "Une avance de développement est temporaire ; utilisez-la pour ouvrir des lignes et attaquer, car une fois que l'adversaire a rattrapé son retard, l'activité supplémentaire disparaît.",
+      "match": [
+        "avance de développement",
+        "en avance de développement",
+        "plus développé",
+        "développement plus rapide"
+      ]
+    },
+    "centralisation": {
+      "term": "Centralisation",
+      "what": "Déplacer les pièces vers le centre, où elles contrôlent davantage de cases et peuvent basculer vers l'une ou l'autre aile.",
+      "why": "Une pièce centralisée vaut généralement plus qu'une pièce sur le bord ; centralisez avant de vous engager dans une attaque de flanc.",
+      "match": [
+        "centralisation",
+        "centraliser",
+        "pièce centralisée",
+        "contrôle du centre"
+      ]
+    },
+    "main-line": {
+      "term": "Ligne principale",
+      "what": "La continuation d'ouverture la mieux connue et la plus analysée.",
+      "why": "Les lignes principales sont une base de référence, pas un objectif ; connaissez les idées qui les sous-tendent pour gérer les variantes secondaires que vos adversaires jouent réellement.",
+      "match": [
+        "ligne principale",
+        "lignes principales",
+        "variante principale",
+        "théorie principale"
+      ]
+    },
+    "sideline": {
+      "term": "Variante secondaire",
+      "what": "Une continuation d'ouverture moins analysée, souvent jouée pour éviter la théorie des lignes principales.",
+      "why": "Les variantes secondaires peuvent être fortes si vous connaissez les plans ; ne supposez pas qu'une variante secondaire est mauvaise simplement parce qu'elle n'est pas la ligne principale.",
+      "match": [
+        "variante secondaire",
+        "ligne secondaire",
+        "variante marginale",
+        "ligne marginale"
+      ]
+    },
+    "countergambit": {
+      "term": "Contre-gambit",
+      "what": "Un gambit joué par le camp qui fait face à un gambit, offrant du matériel en retour pour saisir l'initiative.",
+      "why": "Un contre-gambit peut retourner la préparation de l'adversaire contre lui, mais seulement si vous savez où vont vos pièces après le retour du matériel.",
+      "match": [
+        "contre-gambit",
+        "contre-gambits",
+        "contre gambit",
+        "contre gambits"
+      ]
+    },
+    "king-in-the-centre": {
+      "term": "Roi au centre",
+      "what": "Un roi qui n'a pas roqué et se trouve encore sur sa case de départ ou au milieu de l'échiquier.",
+      "why": "Le centre est l'endroit le plus dangereux pour un roi une fois les lignes ouvertes ; roquez tôt ou gardez le centre fermé jusqu'à ce que vous le fassiez.",
+      "match": [
+        "roi au centre",
+        "roi non roqué",
+        "roi resté au centre",
+        "roi coincé au centre"
+      ]
+    },
+    "pawn-centre": {
+      "term": "Centre de pions",
+      "what": "Un centre formé par des pions, typiquement en d4/e4 ou d5/e5, plutôt que par des pièces seules.",
+      "why": "Un centre de pions revendique de l'espace mais peut être attaqué ; décidez si vous le maintenez avec des pièces ou le contestez par une poussée de pion.",
+      "match": [
+        "centre de pions",
+        "pions centraux",
+        "centre de pions classique",
+        "centre mobile"
+      ]
+    },
+    "big-centre": {
+      "term": "Grand centre",
+      "what": "Un large centre de pions, souvent trois ou quatre pions de front, qui occupe beaucoup d'espace.",
+      "why": "Un grand centre est fort tant qu'il tient, mais chaque avance de pion laisse des cases derrière ; ayez un plan pour les poussées de pion qui le frapperont.",
+      "match": [
+        "grand centre",
+        "vaste centre",
+        "large centre de pions",
+        "centre étendu"
+      ]
+    },
+    "strong-centre": {
+      "term": "Centre fort",
+      "what": "Un centre bien défendu et difficile à contester, généralement soutenu par des pièces et non surextendu.",
+      "why": "Un centre fort vous donne la liberté d'attaquer sur l'une ou l'autre aile ; ne l'affaiblissez pas par des coups de pion inutiles.",
+      "match": [
+        "centre fort",
+        "centre solide",
+        "centre bien défendu",
+        "centre inébranlable"
+      ]
+    },
+    "flank-opening": {
+      "term": "Ouverture de flanc",
+      "what": "Une ouverture où les premiers coups se jouent sur les ailes plutôt qu'au centre, comme 1.b3, 1.g3 ou 1.b4.",
+      "why": "Les ouvertures de flanc visent souvent à contrôler le centre à distance ; si vous occupez le centre imprudemment, le fou de flanc peut devenir un monstre.",
+      "match": [
+        "ouverture de flanc",
+        "ouvertures de flanc",
+        "ouverture d'aile",
+        "ouverture sur l'aile"
+      ]
+    },
+    "closed-opening": {
+      "term": "Ouverture fermée",
+      "what": "Une ouverture où les pions sont bloqués ou le centre reste fermé, de sorte que le jeu est plus lent et que les plans comptent plus que les tactiques.",
+      "why": "Dans les positions fermées, la manœuvre et les poussées de pion décident de la partie ; ne vous précipitez pas pour ouvrir des lignes si vos pièces ne sont pas prêtes.",
+      "match": [
+        "ouverture fermée",
+        "ouvertures fermées",
+        "partie fermée",
+        "positions fermées"
+      ]
+    },
+    "open-opening": {
+      "term": "Ouverture ouverte",
+      "what": "Une ouverture avec des lignes ouvertes et peu de pions au centre, où l'activité des pièces et les tactiques dominent.",
+      "why": "Les positions ouvertes punissent le développement lent ; développez avec tempo et roquez avant que les lignes ne s'ouvrent.",
+      "match": [
+        "ouverture ouverte",
+        "ouvertures ouvertes",
+        "partie ouverte",
+        "positions ouvertes"
+      ]
+    },
+    "semi-open-opening": {
+      "term": "Ouverture semi-ouverte",
+      "what": "Une ouverture où un camp avance un pion et l'autre répond de manière asymétrique, laissant un centre semi-ouvert ou déséquilibré.",
+      "why": "Les ouvertures semi-ouvertes mènent souvent à des structures comme la Sicilienne ou la Française ; apprenez les poussées de pion typiques des deux camps.",
+      "match": [
+        "ouverture semi-ouverte",
+        "ouvertures semi-ouvertes",
+        "partie semi-ouverte",
+        "positions semi-ouvertes"
+      ]
+    },
+    "pawn-structure": {
+      "term": "Structure de pions",
+      "what": "L'arrangement des pions, qui fixe les cases qu'ils contrôlent et les lignes qu'ils ouvrent ou bloquent.",
+      "why": "La structure de pions est le squelette de la position ; les plans doivent suivre la structure, car les pions ne peuvent pas reculer.",
+      "match": [
+        "structure de pions",
+        "structure des pions",
+        "squelette de pions",
+        "squelette de la position"
+      ]
+    },
+    "pawn-chain": {
+      "term": "Chaîne de pions",
+      "what": "Une ligne diagonale de pions qui se défendent mutuellement, comme d4-e5 pour les Blancs ou d5-e6 pour les Noirs.",
+      "why": "Une chaîne pointe vers le côté qu'elle attaque ; attaquez sa base, pas sa tête, et utilisez l'espace qu'elle vous donne sur l'autre aile.",
+      "match": [
+        "chaîne de pions",
+        "chaînes de pions",
+        "chaîne pedonale",
+        "base de chaîne de pions"
+      ]
+    },
+    "base-of-the-chain": {
+      "term": "Base de la chaîne",
+      "what": "Le pion le plus reculé d'une chaîne de pions, celui qui soutient les autres et ne peut être défendu par un autre pion.",
+      "why": "La base est le point faible de la chaîne ; attaquez-la avec des pions ou des pièces pour faire effondrer toute la chaîne.",
+      "match": [
+        "base de la chaîne",
+        "base de la chaîne de pions",
+        "pied de la chaîne",
+        "base de chaîne"
+      ]
+    },
+    "head-of-the-chain": {
+      "term": "Tête de la chaîne",
+      "what": "Le pion de tête d'une chaîne de pions, celui qui mène l'avance et contrôle le plus d'espace.",
+      "why": "La tête est forte mais peut être bloquée ; si vous ne pouvez pas attaquer la base, bloquez la tête et empêchez la chaîne d'avancer.",
+      "match": [
+        "tête de la chaîne",
+        "tête de la chaîne de pions",
+        "pointe de la chaîne",
+        "tête de chaîne"
+      ]
+    },
+    "pawn-break": {
+      "term": "Poussée de pion",
+      "what": "Un coup de pion qui conteste la structure de pions adverse et ouvre des lignes, comme ...c5 ou ...f6.",
+      "why": "Les poussées de pion sont le moyen de changer la structure ; préparez-les avec des pièces et choisissez le moment où les lignes ouvertes vous favorisent.",
+      "match": [
+        "poussée de pion",
+        "poussées de pion",
+        "coup de rupture",
+        "poussée libératrice"
+      ]
+    },
+    "pawn-lever": {
+      "term": "Levier de pions",
+      "what": "Un coup de pion qui attaque un pion ennemi et force un échange ou un changement structurel, souvent en bordure du centre.",
+      "why": "Un levier est un outil pour ouvrir la position ; calculez quelle reprise de pion vous laisse avec la meilleure structure.",
+      "match": [
+        "levier de pions",
+        "leviers de pions",
+        "levier",
+        "coup de levier"
+      ]
+    },
+    "isolated-queens-pawn": {
+      "term": "Pion dame isolé",
+      "what": "Un pion dame sans pions amis sur les colonnes adjacentes, de sorte qu'il ne peut être défendu par un autre pion.",
+      "why": "Le PDI donne un jeu de pièces actif et des lignes ouvertes, mais en finale il devient une cible ; attaquez-le ou utilisez l'activité avant la finale.",
+      "match": [
+        "pion dame isolé",
+        "PDI",
+        "isolani",
+        "pion d isolé"
+      ]
+    },
+    "hanging-pawns": {
+      "term": "Pions suspendus",
+      "what": "Deux pions adjacents, généralement en c5 et d5, qui ne sont pas défendus par d'autres pions et peuvent devenir faibles ou avancer ensemble.",
+      "why": "Les pions suspendus contrôlent de nombreuses cases et peuvent rouler vers l'avant, mais ils sont aussi des cibles ; bloquez-les et forcez l'un d'eux à avancer ou à se faire capturer.",
+      "match": [
+        "pions suspendus",
+        "paire de pions suspendus",
+        "pions suspendus centraux",
+        "centre de pions suspendus"
+      ]
+    },
+    "backward-pawn": {
+      "term": "Pion arriéré",
+      "what": "Un pion qui reste derrière ses pions voisins sur une colonne semi-ouverte et qui ne peut pas être défendu par un autre pion.",
+      "why": "Un pion arriéré est une cible permanente ; occupez la case devant lui avec une pièce et attaquez-le avec les tours.",
+      "match": [
+        "pion arriéré",
+        "pions arriérés",
+        "pion arriéré sur colonne ouverte",
+        "pion arriéré sur la colonne ouverte"
+      ]
+    },
+    "doubled-pawns": {
+      "term": "Pions doublés",
+      "what": "Deux pions de la même couleur sur la même colonne, généralement après une capture.",
+      "why": "Les pions doublés ne peuvent pas se défendre mutuellement et peuvent bloquer la colonne ; exploitez la colonne ouverte qu'ils créent, ou attaquez les pions avant qu'ils n'avancent.",
+      "match": [
+        "pions doublés",
+        "pion doublé",
+        "pions doublés isolés",
+        "complexe de pions doublés"
+      ]
+    },
+    "passed-pawn": {
+      "term": "Pion passé",
+      "what": "Un pion sans pions ennemis sur sa colonne ni sur les colonnes adjacentes devant lui.",
+      "why": "Un pion passé veut courir ; soutenez-le avec le roi et la tour, et bloquez le pion passé adverse avant qu'il ne devienne dangereux.",
+      "match": [
+        "pion passé",
+        "pions passés",
+        "pion passé protégé",
+        "pion passé éloigné"
+      ]
+    },
+    "protected-passed-pawn": {
+      "term": "Pion passé protégé",
+      "what": "Un pion passé défendu par un autre pion, de sorte qu'il ne peut pas être gagné par une seule pièce.",
+      "why": "Un pion passé protégé immobilise des pièces ennemies ; utilisez-le pour gagner de l'espace et forcer l'adversaire à une défense passive.",
+      "match": [
+        "pion passé protégé",
+        "pions passés protégés",
+        "pion passé soutenu",
+        "pion passé appuyé"
+      ]
+    },
+    "outside-passed-pawn": {
+      "term": "Pion passé éloigné",
+      "what": "Un pion passé loin de l'action principale, généralement sur une aile où l'adversaire n'a pas de pions pour l'arrêter.",
+      "why": "Un pion passé éloigné gagne les finales en attirant le roi ennemi ; au milieu de partie, il peut détourner des pièces de la véritable attaque.",
+      "match": [
+        "pion passé éloigné",
+        "pions passés éloignés",
+        "pion passé extérieur",
+        "pion passé sur l'aile"
+      ]
+    },
+    "connected-passed-pawns": {
+      "term": "Pions passés liés",
+      "what": "Deux pions passés ou plus sur des colonnes adjacentes qui se soutiennent mutuellement à mesure qu'ils avancent.",
+      "why": "Les pions passés liés sont très forts car ils ne peuvent pas être bloqués par une seule pièce ; poussez-les ensemble et utilisez les pièces pour dégager le chemin.",
+      "match": [
+        "pions passés liés",
+        "pions passés connectés",
+        "pions passés jumelés",
+        "pions passés unis"
+      ]
+    },
+    "pawn-majority": {
+      "term": "Majorité de pions",
+      "what": "Avoir plus de pions que l'adversaire sur une aile ou dans une partie de l'échiquier.",
+      "why": "Une majorité de pions peut créer un pion passé ; poussez d'abord le pion non opposé et utilisez la majorité comme atout à long terme.",
+      "match": [
+        "majorité de pions",
+        "majorités de pions",
+        "majorité à l'aile roi",
+        "majorité de pions à l'aile roi"
+      ]
+    },
+    "pawn-minority": {
+      "term": "Minorité de pions",
+      "what": "Avoir moins de pions que l'adversaire sur une aile, souvent utilisé comme outil d'attaque plutôt que comme faiblesse.",
+      "why": "Une minorité peut attaquer une majorité par une attaque de minorité ; le but est de créer un pion faible dans le camp adverse, pas de gagner la course aux pions.",
+      "match": [
+        "minorité de pions",
+        "minorités de pions",
+        "minorité à l'aile dame",
+        "minorité de pions à l'aile dame"
+      ]
+    },
+    "minority-attack": {
+      "term": "Attaque de minorité",
+      "what": "Une attaque par une minorité de pions contre la majorité de pions adverse, typique de la structure Carlsbad avec b4-b5.",
+      "why": "L'attaque de minorité fixe les pions adverses et crée un pion arriéré ; déclenchez-la avant que l'adversaire ne commence à jouer au centre.",
+      "match": [
+        "attaque de minorité",
+        "attaques de minorité",
+        "attaque de minorité sur l'aile dame",
+        "attaque de minorité classique"
+      ]
+    },
+    "pawn-storm": {
+      "term": "Tempête de pions",
+      "what": "Une avance rapide de plusieurs pions vers le roi ennemi, souvent avec roques opposés.",
+      "why": "Une tempête de pions gagne de l'espace et ouvre des lignes, mais chaque coup de pion affaiblit des cases ; lancez la tempête seulement quand votre roi est en sécurité et que vos pièces soutiennent l'avance.",
+      "match": [
+        "tempête de pions",
+        "tempêtes de pions",
+        "orage de pions",
+        "avalanche de pions"
+      ]
+    },
+    "pawn-islands": {
+      "term": "Îlots de pions",
+      "what": "Des groupes séparés de pions, comptés par le nombre de chaînes de pions sur l'échiquier.",
+      "why": "Moins d'îlots de pions signifie moins de faiblesses ; essayez de garder vos pions connectés et forcez l'adversaire à créer des îlots.",
+      "match": [
+        "îlots de pions",
+        "îlot de pions",
+        "îles de pions",
+        "groupes de pions isolés"
+      ]
+    },
+    "weak-pawn": {
+      "term": "Pion faible",
+      "what": "Un pion difficile à défendre et susceptible d'être attaqué, souvent isolé, arriéré ou doublé.",
+      "why": "Les pions faibles lient des pièces à la défense ; attaquez-les avec plus de pièces que l'adversaire ne peut en défendre, et évitez d'en créer dans votre propre camp.",
+      "match": [
+        "pion faible",
+        "pions faibles",
+        "faiblesse de pions",
+        "faiblesses de pions",
+        "structure de pions affaiblie"
+      ]
+    },
+    "pawn-hook": {
+      "term": "Pion crochet",
+      "what": "Un pion à la troisième rangée qui peut être attaqué par un pion ennemi avançant de deux cases, créant un crochet pour une tempête de pions.",
+      "why": "Les pions crochets indiquent où pousser vos pions ; un crochet en h3 ou g3 invite ...h5 ou ...g5 et ouvre la position du roi.",
+      "match": [
+        "pion crochet",
+        "pions crochets",
+        "crochet de pions",
+        "pion en crochet"
+      ]
+    },
+    "carlsbad-structure": {
+      "term": "Structure Carlsbad",
+      "what": "Une structure du Gambit Dame avec des pions blancs en d4/e3 et des pions noirs en d5/e6/c6, souvent après un cxd5 précoce.",
+      "why": "Les plans Carlsbad sont concrets : les Blancs jouent b4-b5 pour une attaque de minorité, les Noirs jouent ...e5 ou ...c5 pour un contre-jeu central.",
+      "match": [
+        "structure Carlsbad",
+        "structures Carlsbad",
+        "formation Carlsbad",
+        "formation de pions Carlsbad"
+      ]
+    },
+    "maroczy-bind": {
+      "term": "Blocage Maróczy",
+      "what": "Une structure où les pions blancs en c4 et e4 verrouillent d5, restreignant les pièces noires, typique de la Sicilienne avec un c4 précoce.",
+      "why": "Le blocage donne de l'espace aux Blancs et empêche ...d5 ; les Noirs doivent l'éroder avec ...b5 ou ...f5 avant que les pièces ne soient étouffées.",
+      "match": [
+        "blocage Maróczy",
+        "Blocage Maróczy",
+        "structure Maróczy",
+        "formation Maróczy"
+      ]
+    },
+    "stonewall-structure": {
+      "term": "Structure Stonewall",
+      "what": "Une formation de pions avec des pions en d4, e3 et f4 (ou ...d5, ...e6, ...f5), créant un mur solide et un trou en e5/e4.",
+      "why": "Le Stonewall donne un centre fort et de l'espace à l'aile roi, mais le trou en e5/e4 et le mauvais fou sont permanents ; exploitez l'espace avant que les faiblesses ne soient exposées.",
+      "match": [
+        "structure Stonewall",
+        "structures Stonewall",
+        "formation Stonewall",
+        "mur de pions Stonewall"
+      ]
+    },
+    "hedgehog-structure": {
+      "term": "Structure Hérisson",
+      "what": "Une configuration d'apparence passive avec des pions noirs en a6, b6, d6 et e6, des pièces sur les trois premières rangées, attendant de percer avec ...b5 ou ...d5.",
+      "why": "Le Hérisson est élastique : il invite l'adversaire à avancer, puis frappe les pions avancés avec ...b5 ou ...d5 ; ne le confondez pas avec une pure défense.",
+      "match": [
+        "structure Hérisson",
+        "structures Hérisson",
+        "formation Hérisson",
+        "dispositif Hérisson"
+      ]
+    },
+    "boleslavsky-hole": {
+      "term": "Trou Boleslavsky",
+      "what": "La case d5 affaiblie dans la variante Boleslavsky de la Sicilienne lorsque les Noirs jouent ...e5 puis ...d6.",
+      "why": "Le trou donne aux Blancs un avant-poste permanent pour un cavalier ; les Noirs doivent garder leurs pièces actives et éviter les échanges qui laissent les Blancs occuper d5.",
+      "match": [
+        "trou Boleslavsky",
+        "trous Boleslavsky",
+        "case Boleslavsky",
+        "faiblesse Boleslavsky"
+      ]
+    },
+    "sicilian-structures": {
+      "term": "Structures siciliennes",
+      "what": "La famille de structures de pions issues de la Défense sicilienne, généralement avec des pions noirs en d6/e6 et une majorité à l'aile dame après ...cxd4.",
+      "why": "Les structures siciliennes sont déséquilibrées : les Noirs attaquent à l'aile dame, les Blancs à l'aile roi ; sachez quel côté favorise vos pions et vos pièces.",
+      "match": [
+        "structures siciliennes",
+        "structure sicilienne",
+        "structures de pions siciliennes",
+        "structure de pions sicilienne"
+      ]
+    },
+    "french-structure": {
+      "term": "structure française",
+      "what": "Une chaîne de pions issue de la Défense française, typiquement d4/e5 pour les Blancs contre d5/e6 pour les Noirs, avec la base en d4 et e6.",
+      "why": "La chaîne française oriente le jeu des Blancs vers le roque-roi et celui des Noirs vers le roque-dame ; attaquez la base et exploitez l'espace sur votre aile forte.",
+      "match": [
+        "structure française",
+        "structures françaises",
+        "chaîne de pions française",
+        "structure de pions française"
+      ]
+    },
+    "queenside-majority": {
+      "term": "majorité à l'aile dame",
+      "what": "Davantage de pions à l'aile dame, généralement créés par un ...cxd4 sicilien ou un échange dans le Gambit dame.",
+      "why": "Une majorité à l'aile dame peut créer un pion passé en finale ; au milieu de jeu, elle soutient l'expansion à l'aile dame et le jeu des pièces.",
+      "match": [
+        "majorité à l'aile dame",
+        "majorité de pions à l'aile dame",
+        "majorité au flanc dame"
+      ]
+    },
+    "central-tension": {
+      "term": "tension au centre",
+      "what": "Une position où les pions ou les pièces des deux camps s'attaquent mutuellement au centre, de sorte que chaque coup peut modifier la structure.",
+      "why": "La tension maintient l'adversaire dans l'incertitude ; entretenez-la tant que vos pièces sont mieux placées et ne la relâchez que si la structure obtenue vous favorise.",
+      "match": [
+        "tension au centre",
+        "tension centrale",
+        "tension de pions"
+      ]
+    },
+    "overextension": {
+      "term": "surextension",
+      "what": "Avancer les pions trop loin sans soutien suffisant, de sorte qu'ils deviennent faibles et difficiles à défendre.",
+      "why": "Chaque poussée de pion laisse des cases derrière elle ; si vous ne pouvez pas soutenir les pions avancés, l'adversaire les attaquera et votre position s'effondrera.",
+      "match": [
+        "surextension",
+        "surextensionné",
+        "surextendre",
+        "position surextendue"
+      ]
+    },
+    "cramp": {
+      "term": "manque d'espace",
+      "what": "Un manque d'espace qui rend difficile le déplacement de vos pièces sans qu'elles se gênent mutuellement.",
+      "why": "En position serrée, échangez des pièces et cherchez une percée de pions ; ne vous contentez pas de manœuvrer passivement en attendant que l'adversaire vous étouffe.",
+      "match": [
+        "manque d'espace",
+        "position serrée",
+        "position étouffée",
+        "espace insuffisant"
+      ]
+    },
+    "clamp": {
+      "term": "verrou",
+      "what": "Un pion ou une pièce qui fixe un pion ennemi et l'empêche d'avancer, généralement en contrôlant la case située devant lui.",
+      "why": "Un verrou restreint les pièces adverses ; soutenez-le et profitez de la liberté qu'il vous donne sur l'autre aile.",
+      "match": [
+        "verrou",
+        "verrouiller",
+        "verrouillage",
+        "pion verrouillé"
+      ]
+    },
+    "bind": {
+      "term": "étau positionnel",
+      "what": "Une restriction durable des pièces et des pions adverses, de sorte qu'ils n'ont plus de bons coups ni de percées.",
+      "why": "Un étau positionnel gagne sans tactique ; maintenez-le en évitant les échanges qui relâchent la pression et attaquez sur l'aile où vous êtes libre.",
+      "match": [
+        "étau positionnel",
+        "étau",
+        "position étouffée",
+        "prise positionnelle"
+      ]
+    },
+    "squeeze": {
+      "term": "étouffement",
+      "what": "Augmenter lentement la pression et réduire l'espace adverse jusqu'à ce qu'il n'ait plus de bons coups.",
+      "why": "L'étouffement n'exige pas d'attaque directe ; améliorez chaque pièce, empêchez tout contre-jeu et laissez la position adverse s'effondrer.",
+      "match": [
+        "étouffement",
+        "étouffer",
+        "pression progressive",
+        "étouffement lent"
+      ]
+    },
+    "pawn-wedge": {
+      "term": "coin de pions",
+      "what": "Une paire de pions avancés dans la position adverse, qui fend son camp et contrôle des cases clés.",
+      "why": "Un coin de pions est difficile à attaquer et offre une base à vos pièces ; soutenez-le avec des pièces et exploitez l'espace derrière lui.",
+      "match": [
+        "coin de pions",
+        "coins de pions",
+        "pion en coin"
+      ]
+    },
+    "outpost": {
+      "term": "poste avancé",
+      "what": "Une case dans le camp ennemi ou à sa proximité qu'aucun pion ennemi ne peut plus attaquer, généralement soutenue par un de vos pions.",
+      "why": "Un cavalier sur un poste avancé ne peut pas être chassé : il attaque en profondeur dans la position ennemie pour le reste de la partie.",
+      "match": [
+        "poste avancé",
+        "postes avancés",
+        "case forte",
+        "cavalier sur poste avancé"
+      ]
+    },
+    "weak-square": {
+      "term": "case faible",
+      "what": "Une case qu'aucun pion ne peut défendre et que les pièces ennemies peuvent utiliser comme base.",
+      "why": "Les cases faibles sont permanentes ; installez-y un cavalier ou un fou et construisez votre plan autour de la pression qu'elles créent.",
+      "match": [
+        "case faible",
+        "cases faibles",
+        "complexe de cases faibles",
+        "faiblesse de case"
+      ]
+    },
+    "hole": {
+      "term": "trou",
+      "what": "Une case faible devant un pion qui a avancé, surtout une case qu'aucun autre pion ne peut défendre.",
+      "why": "Un trou est une invitation pour une pièce ennemie ; évitez de créer des trous et, si vous en avez un, gardez-le couvert par vos pièces.",
+      "match": [
+        "trou",
+        "trous",
+        "trou de pions",
+        "trou dans la position"
+      ]
+    },
+    "colour-complex": {
+      "term": "complexe de cases",
+      "what": "L'ensemble des cases d'une même couleur, surtout quand un camp contrôle la plupart des cases claires ou foncées.",
+      "why": "Si votre adversaire contrôle un complexe de cases, vos pièces sur cette couleur deviennent passives ; échangez-les ou modifiez la structure de pions.",
+      "match": [
+        "complexe de cases",
+        "complexe de cases foncées",
+        "complexe de cases claires",
+        "couleur faible"
+      ]
+    },
+    "good-bishop": {
+      "term": "bon fou",
+      "what": "Un fou dont les propres pions sont sur la couleur opposée, de sorte qu'il peut se déplacer librement et attaquer des cases clés.",
+      "why": "Un bon fou est une pièce active ; gardez-le, échangez le bon fou adverse et recherchez les positions où votre fou dispose de diagonales ouvertes.",
+      "match": [
+        "bon fou",
+        "bons fous",
+        "fou actif",
+        "fou sur couleur opposée"
+      ]
+    },
+    "bad-bishop": {
+      "term": "mauvais fou",
+      "what": "Un fou bloqué par ses propres pions, généralement parce que ces pions se trouvent sur la même couleur que le fou.",
+      "why": "Un mauvais fou vaut presque un pion ; libérez-le par des poussées de pions ou échangez-le, et évitez de placer vos pions sur sa couleur.",
+      "match": [
+        "mauvais fou",
+        "mauvais fous",
+        "fou enfermé",
+        "fou derrière ses pions"
+      ]
+    },
+    "bishop-pair": {
+      "term": "paire de fous",
+      "what": "Posséder les deux fous alors que l'adversaire a au moins un cavalier, surtout en position ouverte.",
+      "why": "La paire de fous contrôle davantage de cases à mesure que les lignes s'ouvrent ; gardez les deux fous, évitez de fermer la position et échangez un cavalier contre un fou quand vous le pouvez.",
+      "match": [
+        "paire de fous",
+        "les deux fous",
+        "avantage de la paire de fous"
+      ]
+    },
+    "opposite-coloured-bishops": {
+      "term": "fous de couleurs opposées",
+      "what": "Une position où chaque camp a un fou et où les fous se déplacent sur des couleurs différentes.",
+      "why": "Les fous de couleurs opposées rendent les nulles probables en finale et favorisent l'attaquant au milieu de jeu ; jouez pour la couleur que votre fou contrôle.",
+      "match": [
+        "fous de couleurs opposées",
+        "fous de couleur opposée",
+        "fous sur couleurs opposées"
+      ]
+    },
+    "knight-vs-bishop": {
+      "term": "cavalier contre fou",
+      "what": "Le choix stratégique entre un cavalier et un fou lorsqu'une position offre un échange.",
+      "why": "Les cavaliers aiment les positions fermées et les pions fixes ; les fous aiment les lignes ouvertes et le jeu sur les deux ailes. Échangez vers la pièce que votre structure favorise.",
+      "match": [
+        "cavalier contre fou",
+        "cavalier versus fou",
+        "fou contre cavalier"
+      ]
+    },
+    "open-file": {
+      "term": "colonne ouverte",
+      "what": "Une colonne sans aucun pion des deux camps, offrant aux tours une route directe dans la position adverse.",
+      "why": "Les tours appartiennent aux colonnes ouvertes ; doublez-les-y et envahissez, mais assurez-vous que la colonne mène à une cible réelle.",
+      "match": [
+        "colonne ouverte",
+        "colonnes ouvertes",
+        "ouvrir une colonne",
+        "colonne dégagée"
+      ]
+    },
+    "half-open-file": {
+      "term": "colonne semi-ouverte",
+      "what": "Une colonne sans pions de votre camp mais avec au moins un pion ennemi, offrant à votre tour une cible.",
+      "why": "Une colonne semi-ouverte est une route vers le pion faible adverse ; occupez-la avec une tour et attaquez le pion de front.",
+      "match": [
+        "colonne semi-ouverte",
+        "colonnes semi-ouvertes",
+        "colonne à demi ouverte"
+      ]
+    },
+    "seventh-rank": {
+      "term": "septième rangée",
+      "what": "La rangée adjacente à la dernière rangée de l'adversaire, où une tour attaque les pions et piège le roi.",
+      "why": "Une tour sur la septième rangée vaut un pion ; elle coupe le roi et attaque les pions par derrière.",
+      "match": [
+        "septième rangée",
+        "tour sur la septième",
+        "tour sur la 7e rangée",
+        "tour en septième"
+      ]
+    },
+    "rook-lift": {
+      "term": "montée de tour",
+      "what": "Déplacer une tour vers la troisième rangée ou une autre case active avant de la faire pivoter vers une colonne ou l'aile roi.",
+      "why": "La montée de tour amène la tour dans l'attaque sans attendre l'ouverture d'une colonne ; cherchez-la quand le centre est stable.",
+      "match": [
+        "montée de tour",
+        "montée de la tour",
+        "tour montée",
+        "manœuvre de montée de tour"
+      ]
+    },
+    "doubling-rooks": {
+      "term": "doubler les tours",
+      "what": "Placer les deux tours sur la même colonne ou rangée pour qu'elles se soutiennent et multiplient leur pression.",
+      "why": "Les tours doublées peuvent percer un défenseur unique ; choisissez la colonne qui mène au point le plus faible de l'adversaire.",
+      "match": [
+        "doubler les tours",
+        "tours doublées",
+        "tours sur la même colonne",
+        "doublement des tours"
+      ]
+    },
+    "battery": {
+      "term": "batterie",
+      "what": "Deux pièces ou plus alignées sur la même colonne ou diagonale, additionnant leur force contre un point.",
+      "why": "Une batterie est un plan, pas seulement une formation ; pointez-la vers un pion faible ou le roi, et soyez prêt à ouvrir la ligne.",
+      "match": [
+        "batterie",
+        "batterie de dames",
+        "batterie de tours",
+        "batterie de fous"
+      ]
+    },
+    "piece-activity": {
+      "term": "activité des pièces",
+      "what": "La quantité de travail utile que chaque pièce peut fournir — le nombre de cases qu'elle contrôle et les menaces qu'elle crée.",
+      "why": "L'activité vaut souvent plus qu'un pion ; calculez avec des pièces actives et évitez les positions où vos pièces n'ont pas d'espace.",
+      "match": [
+        "activité des pièces",
+        "pièces actives",
+        "jeu actif des pièces",
+        "pièces passives"
+      ]
+    },
+    "coordination": {
+      "term": "coordination",
+      "what": "Des pièces qui travaillent ensemble, se défendent mutuellement et couvrent les mêmes cibles.",
+      "why": "Des pièces non coordonnées perdent contre une armée coordonnée même à matériel égal ; avant d'attaquer, faites de chaque pièce une partie du plan.",
+      "match": [
+        "coordination",
+        "pièces coordonnées",
+        "jeu coordonné",
+        "coordination des pièces"
+      ]
+    },
+    "harmony": {
+      "term": "harmonie",
+      "what": "Une position où les pièces et les pions se soutiennent mutuellement sans se gêner.",
+      "why": "L'harmonie est l'opposé de l'activité aléatoire ; une configuration harmonieuse peut survivre à un déficit matériel temporaire.",
+      "match": [
+        "harmonie",
+        "harmonie des pièces",
+        "position harmonieuse",
+        "jeu harmonieux"
+      ]
+    },
+    "mobility": {
+      "term": "mobilité",
+      "what": "La liberté d'une pièce de se déplacer vers de nombreuses cases utiles.",
+      "why": "La mobilité est une mesure pratique de l'activité ; restreignez les pièces adverses et augmentez la vôtre avant d'attaquer.",
+      "match": [
+        "mobilité",
+        "mobilité des pièces",
+        "liberté de mouvement",
+        "manque de mobilité"
+      ]
+    },
+    "regrouping": {
+      "term": "regroupement",
+      "what": "Déplacer des pièces vers de meilleures cases à mesure que la structure de pions change, sans chercher à gagner du matériel immédiatement.",
+      "why": "Les plans exigent souvent un regroupement ; n'ayez pas peur de reculer une pièce si cela améliore son avenir.",
+      "match": [
+        "regroupement",
+        "regrouper",
+        "se regrouper",
+        "redéploiement"
+      ]
+    },
+    "passive-position": {
+      "term": "position passive",
+      "what": "Une position où vos pièces défendent et ont peu de liberté, souvent à cause de pions faibles ou d'un manque d'espace.",
+      "why": "Les positions passives perdent lentement ; échangez des pièces, libérez des cases avec une poussée de pion et évitez les coups d'attente qui laissent l'adversaire s'améliorer.",
+      "match": [
+        "position passive",
+        "jeu passif",
+        "positions passives",
+        "configuration passive"
+      ]
+    },
+    "active-position": {
+      "term": "position active",
+      "what": "Une position où vos pièces ont de l'espace et peuvent créer des menaces, même si le matériel est égal.",
+      "why": "L'activité est une ressource ; dans une position active, cherchez des coups forcés et des lignes ouvertes avant que l'adversaire ne rattrape son retard.",
+      "match": [
+        "position active",
+        "jeu actif",
+        "positions actives",
+        "configuration active"
+      ]
+    },
+    "plan": {
+      "term": "plan",
+      "what": "Une séquence concrète d'améliorations ou d'attaques fondée sur la structure de pions et les faiblesses de l'adversaire.",
+      "why": "Un plan transforme les pièces en équipe ; sans plan, vous dérivez et l'adversaire choisit le champ de bataille.",
+      "match": [
+        "plan stratégique",
+        "plans stratégiques",
+        "plan de jeu",
+        "plan à long terme"
+      ]
+    },
+    "prophylaxis": {
+      "term": "prophylaxie",
+      "what": "Prévenir le plan de l'adversaire avant qu'il ne commence, souvent par un coup tranquille qui lui retire sa meilleure continuation.",
+      "why": "La prophylaxie gagne des parties sans tactique ; demandez-vous ce que l'adversaire veut faire ensuite, puis rendez ce coup plus difficile.",
+      "match": [
+        "prophylaxie",
+        "coup prophylactique",
+        "coups prophylactiques",
+        "jeu prophylactique"
+      ]
+    },
+    "overprotection": {
+      "term": "surprotection",
+      "what": "Défendre une case ou une pièce clé avec plus de force que nécessaire, pour qu'elle reste forte après les échanges.",
+      "why": "La surprotection garde un point central sous contrôle et libère vos pièces ; l'idée est de faire échouer l'attaque adverse avant qu'elle ne commence.",
+      "match": [
+        "surprotection",
+        "surprotéger",
+        "case surprotégée",
+        "pièce surprotégée"
+      ]
+    },
+    "restriction": {
+      "term": "restriction",
+      "what": "Limiter les pièces adverses à de mauvaises cases et leur retirer leurs poussées de pion libératrices.",
+      "why": "La restriction coûte moins cher que l'attaque ; si l'adversaire n'a pas de bons coups, sa position s'effondrera sans sacrifice direct.",
+      "match": [
+        "restriction",
+        "restreindre",
+        "pièce restreinte",
+        "restriction des pièces"
+      ]
+    },
+    "blockade": {
+      "term": "blocus",
+      "what": "Arrêter un pion, surtout un pion passé, en plaçant une pièce directement devant lui.",
+      "why": "Un pion passé bloqué est inoffensif ; le cavalier est le meilleur bloqueur car il attaque aussi les cases voisines.",
+      "match": [
+        "blocus",
+        "bloqueur",
+        "pion bloqué",
+        "case de blocage"
+      ]
+    },
+    "king-safety": {
+      "term": "sécurité du roi",
+      "what": "La mesure dans laquelle le roi est protégé par les pions et les pièces, et le nombre de lignes ouvertes vers lui.",
+      "why": "La sécurité du roi décide des parties ; gardez un bouclier de pions, évitez les poussées de pions inutiles près de votre roi et n'ouvrez des lignes que lorsque votre roi est plus en sécurité.",
+      "match": [
+        "sécurité du roi",
+        "roi en sécurité",
+        "roi exposé",
+        "roi vulnérable"
+      ]
+    },
+    "pawn-shield": {
+      "term": "bouclier de pions",
+      "what": "Les pions devant un roi roqué, généralement en f2/g2/h2 ou f7/g7/h7.",
+      "why": "Un bouclier de pions absorbe les attaques ; n'avancez pas ces pions sans raison concrète, et attaquez le bouclier adverse avec des pions.",
+      "match": [
+        "bouclier de pions",
+        "couverture de pions",
+        "pions protecteurs",
+        "bouclier de pions affaibli"
+      ]
+    },
+    "luft": {
+      "term": "Luft",
+      "what": "Un petit coup de pion qui donne au roi une case de fuite, comme h3 ou g3.",
+      "why": "Le soupirail évite les mats de dernière rangée ; créez-le à un moment calme, pas quand l'adversaire attaque.",
+      "match": [
+        "luft",
+        "case de fuite",
+        "coup de luft",
+        "donner de l'air au roi"
+      ]
+    },
+    "opposite-side-castling": {
+      "term": "roques opposés",
+      "what": "Rocker sur des ailes opposées, de sorte que chaque camp attaque le roi adverse avec pions et pièces.",
+      "why": "Les roques opposés transforment la partie en course ; comptez les temps, gardez votre roi plus en sécurité et attaquez avec le pion devant le roi ennemi.",
+      "match": [
+        "roques opposés",
+        "roquer de part et d'autre",
+        "course aux roques opposés",
+        "attaque sur aile opposée"
+      ]
+    },
+    "kingside-attack": {
+      "term": "Attaque à l'aile roi",
+      "what": "Une attaque contre le roi adverse, souvent après le petit roque, utilisant pièces et pions.",
+      "why": "Une attaque à l'aile roi exige des lignes ouvertes et une supériorité numérique ; si le centre n'est pas stable, la contre-attaque adverse peut être plus rapide.",
+      "match": [
+        "attaque à l'aile roi",
+        "attaque sur l'aile roi",
+        "attaquer l'aile roi",
+        "attaque du roi"
+      ]
+    },
+    "queenside-expansion": {
+      "term": "Expansion à l'aile dame",
+      "what": "Gagner de l'espace et créer des menaces à l'aile dame, souvent par des avancées de pions et des tours sur la colonne c ou b.",
+      "why": "L'expansion à l'aile dame est un plan à long terme ; utilisez-la quand votre majorité de pions et vos pièces pointent dans cette direction.",
+      "match": [
+        "expansion à l'aile dame",
+        "jeu à l'aile dame",
+        "espace à l'aile dame",
+        "avancée à l'aile dame"
+      ]
+    },
+    "open-lines": {
+      "term": "Lignes ouvertes",
+      "what": "Colonnes, rangées et diagonales sans pions qui les bloquent, permettant aux pièces d'attaquer à travers.",
+      "why": "Les lignes ouvertes sont des autoroutes pour vos pièces ; créez-les quand vos pièces sont prêtes, et évitez d'ouvrir des lignes vers votre propre roi.",
+      "match": [
+        "lignes ouvertes",
+        "ouvrir des lignes",
+        "colonne et diagonale ouvertes",
+        "colonnes et diagonales ouvertes",
+        "lignes d'attaque"
+      ]
+    },
+    "tension": {
+      "term": "Tension",
+      "what": "Un état où des pions ou pièces opposés s'attaquent mutuellement et où aucun camp n'a résolu le contact.",
+      "why": "La tension est une source d'options ; maintenez-la quand vous êtes mieux préparé, et libérez-la quand la structure résultante vous avantage.",
+      "match": [
+        "tension",
+        "maintenir la tension",
+        "relâcher la tension",
+        "résoudre la tension"
+      ]
+    },
+    "simplification": {
+      "term": "Simplification",
+      "what": "Échanger des pièces pour atteindre une position plus simple, généralement quand on a un avantage matériel ou qu'on veut réduire l'activité adverse.",
+      "why": "La simplification est un outil, pas un but ; simplifiez quand cela préserve votre avantage et évitez-le quand vous avez besoin d'activité.",
+      "match": [
+        "simplification",
+        "simplifier",
+        "simplifie",
+        "simplifié",
+        "simplifier la position"
+      ]
+    },
+    "liquidation": {
+      "term": "Liquidation",
+      "what": "Une série forcée d'échanges qui transforme la position en une structure connue ou favorable.",
+      "why": "La liquidation peut éliminer le contre-jeu en une seule séquence ; calculez la structure de pions résultante avant de la lancer.",
+      "match": [
+        "liquidation",
+        "liquider",
+        "liquide",
+        "liquidé",
+        "liquidation forcée"
+      ]
+    },
+    "trading-when-ahead": {
+      "term": "Échanger quand on est en avance",
+      "what": "Échanger des pièces quand on a un matériel supplémentaire, car moins de pièces rendent l'avantage plus facile à convertir.",
+      "why": "En avance, échangez les pièces mais pas les pions ; gardez assez de matériel pour gagner et évitez de donner du contre-jeu à l'adversaire.",
+      "match": [
+        "échanger quand on est en avance",
+        "échanger en étant en avance",
+        "simplifier quand on est en avance",
+        "troquer quand on est en avance"
+      ]
+    },
+    "transition-to-endgame": {
+      "term": "Transition vers la finale",
+      "what": "Le moment où le milieu de partie se transforme en finale, généralement après l'échange des dames ou de plusieurs pièces.",
+      "why": "La transition est le moment où les avantages se gagnent ou se perdent ; vérifiez l'activité du roi, la structure de pions et les pions passés avant d'échanger.",
+      "match": [
+        "transition vers la finale",
+        "passage en finale",
+        "entrer en finale",
+        "transition finale"
+      ]
+    },
+    "dynamic-static": {
+      "term": "Dynamique contre statique",
+      "what": "L'équilibre entre les éléments permanents (statiques : structure de pions, cases faibles) et temporaires (dynamiques : activité, initiative, attaque du roi).",
+      "why": "Les avantages statiques gagnent les finales ; les avantages dynamiques gagnent les milieux de partie. Sachez lequel vous avez et agissez avant que l'équilibre ne change.",
+      "match": [
+        "dynamique contre statique",
+        "dynamique vs statique",
+        "statique contre dynamique",
+        "facteurs dynamiques",
+        "facteurs statiques"
+      ]
+    },
+    "time-material-space": {
+      "term": "Temps, matériel et espace",
+      "what": "Les trois ressources du jeu d'échecs : les coups (temps), les pièces et pions (matériel), et la place pour manœuvrer (espace).",
+      "why": "Chaque coup coûte du temps ; décidez si vous avez besoin de vitesse, de matériel ou d'espace, et n'essayez pas de gagner les trois à la fois.",
+      "match": [
+        "temps matériel et espace",
+        "temps matériel espace",
+        "temps contre matériel",
+        "matériel contre temps",
+        "espace et temps"
+      ]
+    },
+    "counterplay": {
+      "term": "Contre-jeu",
+      "what": "Les chances actives de l'adversaire, généralement sur l'autre aile ou au centre, pendant que vous attaquez.",
+      "why": "N'ignorez jamais le contre-jeu ; évaluez sa vitesse et gardez assez de défense chez vous avant de lancer votre propre attaque.",
+      "match": [
+        "contre-jeu",
+        "chances de contre-jeu",
+        "contre-jeu actif",
+        "contre-attaque"
+      ]
+    },
+    "compensation": {
+      "term": "Compensation",
+      "what": "L'activité, l'espace ou les avantages structurels obtenus en échange d'un matériel sacrifié.",
+      "why": "La compensation doit être concrète ; si vous ne pouvez pas nommer la suite, le sacrifice n'est qu'une perte de matériel.",
+      "match": [
+        "compensation",
+        "pleine compensation",
+        "compensation suffisante",
+        "compensation matérielle"
+      ]
+    },
+    "imbalance": {
+      "term": "Déséquilibre",
+      "what": "Une différence entre les deux camps — matériel, structure de pions, fou contre cavalier, espace — qui donne à chacun des plans différents.",
+      "why": "Les déséquilibres rendent les parties intéressantes ; jouez vers votre avantage et évitez les échanges qui le transforment en celui de l'adversaire.",
+      "match": [
+        "déséquilibre",
+        "position déséquilibrée",
+        "déséquilibre matériel",
+        "déséquilibre positionnel"
+      ]
+    },
+    "positional-sacrifice": {
+      "term": "Sacrifice positionnel",
+      "what": "Donner du matériel pour un avantage positionnel durable comme une case forte, une meilleure structure ou un roi plus sûr.",
+      "why": "Un sacrifice positionnel est un investissement à long terme ; assurez-vous que la compensation est permanente, pas une tactique d'un seul coup.",
+      "match": [
+        "sacrifice positionnel",
+        "sac positionnel",
+        "sacrifice d'échange positionnel",
+        "sacrifice stratégique"
+      ]
+    },
+    "exchange-sacrifice": {
+      "term": "Sacrifice d'échange",
+      "what": "Donner une tour pour un fou ou un cavalier afin d'obtenir une case forte, un pion ou des chances d'attaque.",
+      "why": "Le sacrifice d'échange en vaut la peine quand la pièce mineure est passive ou que la tour n'a pas de colonne ouverte ; calculez la structure résultante, pas seulement le matériel.",
+      "match": [
+        "sacrifice d'échange",
+        "sac d'échange",
+        "sacrifier l'échange",
+        "sacrifice de la qualité"
+      ]
+    },
+    "exchange-value": {
+      "term": "Échange (matériel)",
+      "what": "Le rapport matériel entre une tour et une pièce mineure : une tour vaut environ un pion et demi de plus.",
+      "why": "Gagner l'échange n'est pas toujours bon ; une tour sans colonne ouverte peut être inférieure à un fou ou un cavalier actif.",
+      "match": [
+        "valeur d'échange",
+        "tour contre fou",
+        "tour contre cavalier",
+        "pièce mineure contre une tour",
+        "gagner la qualité"
+      ]
+    },
+    "two-weaknesses": {
+      "term": "Principe des deux faiblesses",
+      "what": "Le principe selon lequel une seule faiblesse est difficile à exploiter, mais deux faiblesses sur des ailes opposées étirent la défense.",
+      "why": "Créez une seconde faiblesse avant que l'adversaire ne puisse consolider ; puis alternez votre attaque entre les deux cibles.",
+      "match": [
+        "deux faiblesses",
+        "principe des deux faiblesses",
+        "seconde faiblesse",
+        "créer une seconde faiblesse"
+      ]
+    },
+    "zugzwang-middlegame": {
+      "term": "Zugzwang",
+      "what": "Une position où chaque coup légal aggrave votre position, de sorte que devoir jouer est un désavantage.",
+      "why": "Le zugzwang apparaît généralement après la simplification ; gardez un tempo de réserve et évitez les positions où toutes vos pièces sont figées.",
+      "match": [
+        "zugzwang",
+        "en zugzwang",
+        "mettre en zugzwang",
+        "être en zugzwang"
+      ]
+    },
+    "strategic-retreat": {
+      "term": "Repli stratégique",
+      "what": "Ramener une pièce sur une meilleure case ou pour défendre une faiblesse, même si cela semble passif.",
+      "why": "Un repli peut sauver une pièce ou préparer un meilleur plan ; ne confondez pas activité et course en avant.",
+      "match": [
+        "repli stratégique",
+        "repli volontaire",
+        "repli temporaire",
+        "retraite stratégique"
+      ]
+    },
+    "undermine": {
+      "term": "Saper",
+      "what": "Attaquer la base ou le soutien de la chaîne de pions adverse afin que toute la structure perde son fondement.",
+      "why": "Saper est souvent meilleur que d'attaquer la tête ; retirez le défenseur et les pions avancés tombent.",
+      "match": [
+        "saper",
+        "saper le centre",
+        "sape",
+        "sapé",
+        "saper la chaîne de pions"
+      ]
+    },
+    "central-break": {
+      "term": "percée centrale",
+      "what": "Une percée de pion au centre qui ouvre des colonnes et des diagonales et modifie la structure de pions.",
+      "why": "La percée centrale est le moyen le plus énergique de changer le cours de la partie ; préparez-la avec vos pièces et choisissez le moment où elles sont le mieux placées.",
+      "match": [
+        "percée centrale",
+        "percées centrales",
+        "percée de pion centrale",
+        "coup de bélier central"
+      ]
+    },
+    "strategic-exchange": {
+      "term": "échange stratégique",
+      "what": "Échanger une pièce pour améliorer sa structure ou éliminer la meilleure pièce de l'adversaire, plutôt que pour gagner du matériel.",
+      "why": "Un échange stratégique doit vous laisser la meilleure structure ou la meilleure pièce ; évaluez la position après l'échange, et non le compte matériel.",
+      "match": [
+        "échange stratégique",
+        "échanges stratégiques",
+        "échange utile",
+        "échange favorable"
+      ]
+    }
+  }
+}
