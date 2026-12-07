@@ -34,6 +34,13 @@ const SETUP_MAIN_NOTES = {
   8: l('Qf3 attacks the advanced knight immediately.', 'Df3 ataca de inmediato al caballo avanzado.'),
   10: l('bxc3 accepts doubled pawns to support d4.', 'bxc3 acepta peones doblados para apoyar d4.'),
 }
+const SETUP_MAIN_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 also becomes your f4 target while Nc3 keeps options free.', 'Las negras toman espacio central y abren los alfiles; e5 también se vuelve objetivo de tu f4 mientras Cc3 conserva opciones.'),
+  3: l('Black develops and attacks e4, but invites the Vienna Gambit; f4 immediately questions e5.', 'Las negras desarrollan y atacan e4, pero invitan al Gambito Vienés; f4 interroga de inmediato a e5.'),
+  5: l('Black counterstrikes before losing the centre, returning the pawn for activity; fxe5 accepts the central fight.', 'Las negras contragolpean antes de perder el centro, devolviendo el peón por actividad; fxe5 acepta la lucha central.'),
+  7: l('Black centralises the knight and regains material, but steps into your camp early; Qf3 attacks it immediately.', 'Las negras centralizan el caballo y recuperan material, pero entran pronto en tu campo; Df3 lo ataca de inmediato.'),
+  9: l('Black trades the advanced knight before it gets trapped, yet improves your centre; bxc3 prepares d4.', 'Las negras cambian el caballo avanzado antes de que caiga, pero mejoran tu centro; bxc3 prepara d4.'),
+}
 const SETUP_COPY = 'e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6 Nd5 Qxf2+ Kd1 Kf8 Nh3 Qd4 d3'
 const SETUP_COPY_NOTES = {
   0: l('e4 claims the centre first.', 'e4 ocupa primero el centro.'),
@@ -45,6 +52,15 @@ const SETUP_COPY_NOTES = {
   12: l('Nh3 attacks the queen and covers f2.', 'Ch3 ataca la dama y cubre f2.'),
   14: l('d3 closes the net around the wandering queen.', 'd3 cierra la red alrededor de la dama errante.'),
 }
+const SETUP_COPY_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 also becomes your f4 target while Nc3 keeps options free.', 'Las negras toman espacio central y abren los alfiles; e5 también se vuelve objetivo de tu f4 mientras Cc3 conserva opciones.'),
+  3: l('Black copies your development and guards e5, but ignores the move-order trap; Bc4 starts the mirror test.', 'Las negras copian tu desarrollo y defienden e5, pero ignoran la trampa del orden; Ac4 empieza la prueba del espejo.'),
+  5: l('Black mirrors the bishop and eyes f2, yet completes the copy blindly; Qg4 is the move the copy forgot.', 'Las negras copian al alfil y miran f2, pero completan ciegas la imitación; Dg4 es la jugada que olvidó la copia.'),
+  7: l('Black defends g7 while attacking f2, but parks the queen early; Nd5 hits queen and c7 together.', 'Las negras defienden g7 atacando f2, pero sacan pronto la dama; Cd5 golpea dama y c7 a la vez.'),
+  9: l('Black grabs a pawn with check and expects panic, but strands the queen; Kd1 calmly closes the exits.', 'Las negras toman un peón con jaque y esperan pánico, pero abandonan la dama; Rd1 cierra las salidas con calma.'),
+  11: l('Black unpins and protects g7 at the cost of castling rights; Nh3 begins the final queen hunt.', 'Las negras se desclavan y protegen g7 a costa del enroque; Ch3 empieza la caza final de dama.'),
+  13: l('Black centralises the trapped queen and threatens pieces, but has no escape squares; d3 finishes the net.', 'Las negras centralizan la dama atrapada y amenazan piezas, pero no tienen escapes; d3 completa la red.'),
+}
 const SETUP_BC5 = 'e4 e5 Nc3 Bc5 Bc4 d6 d3 Nf6 Nf3 Nc6 O-O'
 const SETUP_BC5_NOTES = {
   0: l('e4 claims the centre first.', 'e4 ocupa primero el centro.'),
@@ -53,6 +69,13 @@ const SETUP_BC5_NOTES = {
   6: l('d3 keeps the centre compact and flexible.', 'd3 mantiene el centro compacto y flexible.'),
   8: l('Nf3 develops and guards e5 before castling.', 'Cf3 desarrolla y vigila e5 antes de enrocar.'),
   10: l('Castle first; the Vienna pressure can wait.', 'Enroca primero; la presión vienesa puede esperar.'),
+}
+const SETUP_BC5_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 also becomes your f4 target while Nc3 keeps options free.', 'Las negras toman espacio central y abren los alfiles; e5 también se vuelve objetivo de tu f4 mientras Cc3 conserva opciones.'),
+  3: l('Black develops actively and eyes f2 before committing the knight; Bc4 matches development without conceding f7.', 'Las negras desarrollan activamente y miran f2 antes de comprometer el caballo; Ac4 iguala desarrollo sin ceder f7.'),
+  5: l('Black solidifies e5 and avoids gambit lines, but accepts a passive centre; d3 keeps your structure flexible.', 'Las negras consolidan e5 y evitan gambitos, pero aceptan un centro pasivo; d3 mantiene flexible tu estructura.'),
+  7: l('Black develops and attacks e4, but reveals the main setup; Nf3 defends calmly.', 'Las negras desarrollan y atacan e4, pero revelan su estructura principal; Cf3 defiende con calma.'),
+  9: l('Black completes natural development and protects e5, yet grabs no centre; castling gives you the safer king.', 'Las negras completan el desarrollo natural y protegen e5, pero no toman el centro; enrocar te da el rey más seguro.'),
 }
 const SETUP_D6 = 'e4 e5 Nc3 d6 Nf3 Nf6 Bc4 Be7 d3 O-O O-O'
 const SETUP_D6_NOTES = {
@@ -63,6 +86,13 @@ const SETUP_D6_NOTES = {
   8: l('d3 keeps your centre solid.', 'd3 mantiene sólido tu centro.'),
   10: l('Castle before choosing a later f4 plan.', 'Enroca antes de elegir un plan posterior de f4.'),
 }
+const SETUP_D6_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 also becomes your f4 target while Nc3 keeps options free.', 'Las negras toman espacio central y abren los alfiles; e5 también se vuelve objetivo de tu f4 mientras Cc3 conserva opciones.'),
+  3: l('Black reinforces e5 and avoids sharp theory, but concedes space; Nf3 develops without paying for it.', 'Las negras refuerzan e5 y evitan teoría aguda, pero ceden espacio; Cf3 desarrolla sin pagar por ello.'),
+  5: l('Black attacks e4 and develops, yet remains cramped; Bc4 points at f7 before committing your centre.', 'Las negras atacan e4 y desarrollan, pero siguen apretadas; Ac4 apunta a f7 antes de comprometer tu centro.'),
+  7: l('Black chooses safety over counterplay, but asks no questions; d3 keeps your setup solid.', 'Las negras eligen seguridad sobre contrajuego, pero no preguntan nada; d3 mantiene sólida tu estructura.'),
+  9: l('Black secures the king first, but leaves you free to choose; castle before deciding on f4.', 'Las negras aseguran primero al rey, pero te dejan elegir; enroca antes de decidir f4.'),
+}
 const SETUP_C6 = 'e4 e5 Nc3 c6 d4 exd4 Qxd4 d6 Bf4 Nf6 O-O-O'
 const SETUP_C6_NOTES = {
   0: l('e4 claims the centre first.', 'e4 ocupa primero el centro.'),
@@ -72,6 +102,13 @@ const SETUP_C6_NOTES = {
   8: l('Bf4 develops with pressure on the backward d6 pawn.', 'Af4 desarrolla con presión sobre el peón atrasado d6.'),
   10: l('Castle long and connect the rooks with a development lead.', 'Enroca largo y conecta las torres con ventaja de desarrollo.'),
 }
+const SETUP_C6_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 also becomes your f4 target while Nc3 keeps options free.', 'Las negras toman espacio central y abren los alfiles; e5 también se vuelve objetivo de tu f4 mientras Cc3 conserva opciones.'),
+  3: l('Black prepares …d5 and avoids theory, but spends a move not developing; d4 seizes the centre immediately.', 'Las negras preparan …d5 y evitan teoría, pero gastan una jugada sin desarrollar; d4 toma el centro de inmediato.'),
+  5: l('Black exchanges to stop a broad pawn centre, but opens lines for your pieces; Qxd4 centralises with tempo.', 'Las negras cambian para frenar un centro amplio, pero abren líneas para tus piezas; Dxd4 centraliza con tiempo.'),
+  7: l('Black keeps a compact centre and develops slowly, but remains passive; Bf4 targets the backward pawn.', 'Las negras mantienen un centro compacto y desarrollan lento, pero siguen pasivas; Af4 apunta al peón atrasado.'),
+  9: l('Black finally develops the kingside, while the queen’s wing sleeps; castling long exploits your lead.', 'Las negras por fin desarrollan el flanco de rey, mientras el de dama duerme; el enroque largo explota tu ventaja.'),
+}
 const ACCEPTED_WALK = 'e4 e5 Nc3 Nf6 f4 exf4 e5 Ng8 Nf3 d6 d4'
 const ACCEPTED_WALK_NOTES = {
   0: l('e4 claims the centre first.', 'e4 ocupa primero el centro.'),
@@ -80,6 +117,17 @@ const ACCEPTED_WALK_NOTES = {
   6: l('e5 kicks the knight before defending the pawn.', 'e5 expulsa al caballo antes de defender el peón.'),
   8: l('Nf3 develops and stops …Qh4+.', 'Cf3 desarrolla y evita …Dh4+.'),
   10: l('d4 builds the broad centre the gambit bought.', 'd4 construye el centro amplio que compró el gambito.'),
+}
+const ACCEPTED_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 also becomes your f4 target while Nc3 keeps options free.', 'Las negras toman espacio central y abren los alfiles; e5 también se vuelve objetivo de tu f4 mientras Cc3 conserva opciones.'),
+  3: l('Black develops and attacks e4, but invites the Vienna Gambit; f4 immediately questions e5.', 'Las negras desarrollan y atacan e4, pero invitan al Gambito Vienés; f4 interroga de inmediato a e5.'),
+  5: l('Black accepts a pawn and hopes to hold it, but loses time and central control; e5 kicks the knight.', 'Las negras aceptan un peón y esperan conservarlo, pero pierden tiempo y control central; e5 expulsa al caballo.'),
+  7: l('Black saves the knight by retreating home, but undevelops completely; Nf3 stops checks and builds.', 'Las negras salvan el caballo volviendo a casa, pero deshacen el desarrollo; Cf3 evita jaques y construye.'),
+  9: l('Black challenges e5 before getting crushed, yet opens development problems; d4 completes the centre you bought.', 'Las negras desafían e5 antes de ser aplastadas, pero abren problemas de desarrollo; d4 completa el centro comprado.'),
+}
+const C5_THEIR_NOTES = {
+  ...SETUP_MAIN_THEIR_NOTES,
+  11: l('Black strikes your pawn chain before d4 appears, but leaves g7 loose; Qg3 changes the target.', 'Las negras golpean tu cadena antes de que aparezca d4, pero dejan suelto g7; Dg3 cambia el objetivo.'),
 }
 const C5_WALK = 'e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 Nxc3 bxc3 c5'
 const COPY_WALK = 'e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6 Nd5 Qxf2+ Kd1 Kf8 Nh3 Qd4 d3'
@@ -106,8 +154,8 @@ const VIENNA_SETUP: Lesson = {
       marks: marks('key', 'c3 d4 e5'),
       arrows: arrows('plan', 'd2d4'),
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, text: l('Play the main Vienna Gambit against …Nf6, guided one move at a time.', 'Juega el Gambito Vienés principal contra …Cf6, guiado jugada a jugada.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, text: l('Now repeat the …Nf6 main line from memory.', 'Ahora repite de memoria la línea principal de …Cf6.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Play the main Vienna Gambit against …Nf6, guided one move at a time.', 'Juega el Gambito Vienés principal contra …Cf6, guiado jugada a jugada.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Now repeat the …Nf6 main line from memory.', 'Ahora repite de memoria la línea principal de …Cf6.') },
     {
       kind: 'quiz',
       fen: after('e4 e5'),
@@ -124,11 +172,11 @@ const VIENNA_SETUP: Lesson = {
       ),
       arrows: [...arrows('key', 'b1c3'), ...arrows('plan', 'f2f4')],
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_COPY, notes: SETUP_COPY_NOTES, text: l('Black copies with …Nc6 and …Bc5. Follow the arrows into the queen-net setup.', 'Las negras copian con …Cc6 y …Ac5. Sigue las flechas hasta la red de dama.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_COPY, notes: SETUP_COPY_NOTES, text: l('Repeat the copycat punishment from memory.', 'Repite de memoria el castigo a los imitadores.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_BC5, notes: SETUP_BC5_NOTES, text: l('Black develops …Bc5 without copying the knight. Build the calm Vienna from memory.', 'Las negras desarrollan …Ac5 sin copiar el caballo. Construye la Vienesa tranquila de memoria.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_D6, notes: SETUP_D6_NOTES, text: l('Black plays the solid …d6 sideline. From memory, develop first and keep flexibility.', 'Las negras juegan la sólida línea …d6. De memoria, desarrolla primero y conserva flexibilidad.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_C6, notes: SETUP_C6_NOTES, text: l('Black tries the slow …c6 sideline. From memory, take the centre before the plan works.', 'Las negras prueban la lenta línea …c6. De memoria, toma el centro antes de que el plan funcione.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_COPY, notes: SETUP_COPY_NOTES, theirNotes: SETUP_COPY_THEIR_NOTES, text: l('Black copies with …Nc6 and …Bc5. Follow the arrows into the queen-net setup.', 'Las negras copian con …Cc6 y …Ac5. Sigue las flechas hasta la red de dama.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_COPY, notes: SETUP_COPY_NOTES, theirNotes: SETUP_COPY_THEIR_NOTES, text: l('Repeat the copycat punishment from memory.', 'Repite de memoria el castigo a los imitadores.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_BC5, notes: SETUP_BC5_NOTES, theirNotes: SETUP_BC5_THEIR_NOTES, text: l('Black develops …Bc5 without copying the knight. Build the calm Vienna from memory.', 'Las negras desarrollan …Ac5 sin copiar el caballo. Construye la Vienesa tranquila de memoria.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_D6, notes: SETUP_D6_NOTES, theirNotes: SETUP_D6_THEIR_NOTES, text: l('Black plays the solid …d6 sideline. From memory, develop first and keep flexibility.', 'Las negras juegan la sólida línea …d6. De memoria, desarrolla primero y conserva flexibilidad.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_C6, notes: SETUP_C6_NOTES, theirNotes: SETUP_C6_THEIR_NOTES, text: l('Black tries the slow …c6 sideline. From memory, take the centre before the plan works.', 'Las negras prueban la lenta línea …c6. De memoria, toma el centro antes de que el plan funcione.') },
     {
       kind: 'concept',
       fen: MAIN_CENTER,
@@ -267,6 +315,7 @@ export const VIENNA: Lesson[] = [
         line: ACCEPTED_WALK,
         notes: ACCEPTED_WALK_NOTES,
         text: l('Rebuild the accepted gambit from move one until the broad centre appears.', 'Reconstruye el gambito aceptado desde la primera jugada hasta que aparece el centro amplio.'),
+        theirNotes: ACCEPTED_THEIR_NOTES,
       },
       {
         kind: 'puzzle',
@@ -382,6 +431,7 @@ export const VIENNA: Lesson[] = [
         line: C5_WALK,
         notes: SETUP_MAIN_NOTES,
         text: l('Play the main line from move one until Black attacks your rebuilt centre with …c5.', 'Juega la línea principal desde la primera jugada hasta que las negras atacan tu centro reconstruido con …c5.'),
+        theirNotes: C5_THEIR_NOTES,
       },
       {
         kind: 'puzzle',
@@ -490,6 +540,7 @@ export const VIENNA: Lesson[] = [
         line: COPY_WALK,
         notes: SETUP_COPY_NOTES,
         text: l('Rebuild the copycat line from move one until the black queen is caught in your net.', 'Reconstruye la línea imitadora desde la primera jugada hasta que la dama negra cae en tu red.'),
+        theirNotes: SETUP_COPY_THEIR_NOTES,
       },
       {
         kind: 'puzzle',

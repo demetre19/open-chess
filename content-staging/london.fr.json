@@ -50,6 +50,17 @@
           "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
           "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3."
         }
+      },
+      "theirNotes": {
+        "8": {
+          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+          "3": "Les Noirs se développent vers e4 et préparent le roque; ils ne contestent pas ton fou, donc e3 construit discrètement la pyramide.",
+          "5": "Les Noirs consolident d5 et libèrent le fou f8; le prix est un fou c8 enfermé, tandis que Nf3 renforce ta prise sur e5.",
+          "7": "Les Noirs proposent un échange de fous pour retirer ton meilleur attaquant; ils abandonnent la colonne h si tu prends, donc Bg3 garde la pression.",
+          "9": "Les Noirs roquent en sécurité avant de contre-attaquer; le roi devient aussi une cible, et Bd3 pointe immédiatement h7.",
+          "11": "Les Noirs frappent ta base d4 avant que tu ne t'installes; ils desserrent leur propre centre, et c3 rend la pyramide indestructible.",
+          "13": "Les Noirs augmentent la pression sur d4 et visent e5; cela coûte du temps pour le...e5 libérateur, tandis que Nbd2 finit ta configuration."
+        }
       }
     },
     "london-2": {
@@ -102,6 +113,19 @@
           "16": "Le cavalier prend e5 avant que la libération …e5 noire puisse apparaître.",
           "18": "f4 nourrit le cavalier et maintient l’étau même si les Noirs échangent des pièces."
         }
+      },
+      "theirNotes": {
+        "9": {
+          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+          "3": "Les Noirs se développent vers e4 et préparent le roque; ils ne contestent pas ton fou, donc e3 construit discrètement la pyramide.",
+          "5": "Les Noirs consolident d5 et libèrent le fou f8; le prix est un fou c8 enfermé, tandis que Nf3 renforce ta prise sur e5.",
+          "7": "Les Noirs proposent un échange de fous pour retirer ton meilleur attaquant; ils abandonnent la colonne h si tu prends, donc Bg3 garde la pression.",
+          "9": "Les Noirs roquent en sécurité avant de contre-attaquer; le roi devient aussi une cible, et Bd3 pointe immédiatement h7.",
+          "11": "Les Noirs frappent ta base d4 avant que tu ne t'installes; ils desserrent leur propre centre, et c3 rend la pyramide indestructible.",
+          "13": "Les Noirs augmentent la pression sur d4 et visent e5; cela coûte du temps pour le...e5 libérateur, tandis que Nbd2 finit ta configuration.",
+          "15": "Les Noirs préparent ...e5 et alignent la dame derrière ; ce plan lent te laisse occuper la case clé avec Ne5 en premier.",
+          "17": "Les Noirs défendent c6 et achèvent leur développement; le fou reste passif, et f4 soutient ton cavalier."
+        }
       }
     },
     "london-3": {
@@ -144,6 +168,19 @@
           "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
           "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3.",
           "16": "Le cavalier occupe encore e5. Si …Cd7 bloque la dame, d6 devient tactiquement vulnérable."
+        }
+      },
+      "theirNotes": {
+        "7": {
+          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+          "3": "Les Noirs se développent vers e4 et préparent le roque; ils ne contestent pas ton fou, donc e3 construit discrètement la pyramide.",
+          "5": "Les Noirs consolident d5 et libèrent le fou f8; le prix est un fou c8 enfermé, tandis que Nf3 renforce ta prise sur e5.",
+          "7": "Les Noirs proposent un échange de fous pour retirer ton meilleur attaquant; ils abandonnent la colonne h si tu prends, donc Bg3 garde la pression.",
+          "9": "Les Noirs roquent en sécurité avant de contre-attaquer; le roi devient aussi une cible, et Bd3 pointe immédiatement h7.",
+          "11": "Les Noirs frappent ta base d4 avant que tu ne t'installes; ils desserrent leur propre centre, et c3 rend la pyramide indestructible.",
+          "13": "Les Noirs augmentent la pression sur d4 et visent e5; cela coûte du temps pour le...e5 libérateur, tandis que Nbd2 finit ta configuration.",
+          "15": "Les Noirs centralisent la tour et préparent...e5; cela coûte la garde de f7, donc Ne5 resserre ton étau avant la rupture.",
+          "17": "Les Noirs défient le cavalier et bloquent la protection de la dame sur d6; cette contorsion défensive est exactement ce que ta prochaine tactique punit."
         }
       }
     },
@@ -195,30 +232,74 @@
         "4": {
           "0": "Même premier coup : d4.",
           "2": "Contre …Cf6, le fou sort quand même en premier.",
-          "4": "Les Noirs font un fianchetto — change de plan : Cc3 prépare e4 pour un grand centre.",
-          "6": "e4 : les deux pions centraux côte à côte, le fou déjà sorti.",
-          "8": "Dd2 relie dame et fou — Fh6 échangera ensuite le meilleur défenseur noir.",
-          "10": "Roque long, puis h4–h5 contre le roi en fianchetto."
+          "4": "Pas de c3 automatique: aucun pion …d5 n'a besoin de soutien, donc Nc3 se bat pour e4 et prépare le grand centre.",
+          "6": "Pas e3 cette fois : …g6 signifie qu’il n’y aura pas de lutte par …d5 pour e4, donc le centre est libre — prends-le. e4+d4 gêne le fou en fianchetto, et e5 ensuite peut chasser le cavalier en f6. La pyramide sert aux schémas avec …d5.",
+          "8": "Pas de Bd3 automatique: les roques opposés arrivent, donc Qd2 relie dame et fou pour l'échange en Bh6.",
+          "10": "Pas le petit roque habituel: le fianchetto des Noirs invite à une course de pions, donc ton roi part à l'aile dame et le pion h peut sprinter."
         },
         "5": {
           "0": "Même premier coup : d4.",
           "2": "Contre …Cf6, le fou sort quand même en premier.",
-          "4": "Les Noirs font un fianchetto — change de plan : Cc3 prépare e4 pour un grand centre.",
-          "6": "e4 : les deux pions centraux côte à côte, le fou déjà sorti.",
-          "8": "Dd2 relie dame et fou — Fh6 échangera ensuite le meilleur défenseur noir.",
-          "10": "Roque long, puis h4–h5 contre le roi en fianchetto."
+          "4": "Pas de c3 automatique: aucun pion …d5 n'a besoin de soutien, donc Nc3 se bat pour e4 et prépare le grand centre.",
+          "6": "Pas e3 cette fois : …g6 signifie qu’il n’y aura pas de lutte par …d5 pour e4, donc le centre est libre — prends-le. e4+d4 gêne le fou en fianchetto, et e5 ensuite peut chasser le cavalier en f6. La pyramide sert aux schémas avec …d5.",
+          "8": "Pas de Bd3 automatique: les roques opposés arrivent, donc Qd2 relie dame et fou pour l'échange en Bh6.",
+          "10": "Pas le petit roque habituel: le fianchetto des Noirs invite à une course de pions, donc ton roi part à l'aile dame et le pion h peut sprinter."
         },
         "6": {
           "0": "d4 — le début ne change jamais.",
           "2": "Ff4, même contre un …c5 précoce.",
           "4": "Ne prends pas en c5 — e3 garde d4 solide et développe.",
           "6": "c3 : encore la pyramide, ainsi …cxd4 ne gagne rien.",
-          "8": "…Db6 attaque b2 : Db3 le couvre et propose l’échange des dames."
+          "8": "Pas de Nf3 tranquille: …Qb6 frappe b2 maintenant, donc Qb3 couvre la case et défie la dame avant de poursuivre le développement."
         },
         "7": {
           "0": "d4.",
           "2": "Ff4 — les Noirs te copient avec …Ff5.",
-          "4": "Le fou noir a laissé b7 derrière lui : passe à c4 — Db3 attaquera le pion b7 non défendu."
+          "4": "Pas de e3 automatique: le fou a laissé b7 faible, donc c4 prépare Qb3 et affronte Les Noirs immédiatement."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+          "3": "Les Noirs se développent vers e4 et préparent le roque; ils ne contestent pas ton fou, donc e3 construit discrètement la pyramide.",
+          "5": "Les Noirs consolident d5 et libèrent le fou f8; le prix est un fou c8 enfermé, tandis que Nf3 renforce ta prise sur e5.",
+          "7": "Les Noirs proposent un échange de fous pour retirer ton meilleur attaquant; ils abandonnent la colonne h si tu prends, donc Bg3 garde la pression.",
+          "9": "Les Noirs roquent en sécurité avant de contre-attaquer; le roi devient aussi une cible, et Bd3 pointe immédiatement h7.",
+          "11": "Les Noirs frappent ta base d4 avant que tu ne t'installes; ils desserrent leur propre centre, et c3 rend la pyramide indestructible.",
+          "13": "Les Noirs augmentent la pression sur d4 et visent e5; cela coûte du temps pour le...e5 libérateur, tandis que Nbd2 finit ta configuration."
+        },
+        "2": {
+          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+          "3": "Les Noirs se développent vers e4 et préparent le roque; ils ne contestent pas ton fou, donc e3 construit discrètement la pyramide.",
+          "5": "Les Noirs consolident d5 et libèrent le fou f8; le prix est un fou c8 enfermé, tandis que Nf3 renforce ta prise sur e5.",
+          "7": "Les Noirs proposent un échange de fous pour retirer ton meilleur attaquant; ils abandonnent la colonne h si tu prends, donc Bg3 garde la pression.",
+          "9": "Les Noirs roquent en sécurité avant de contre-attaquer; le roi devient aussi une cible, et Bd3 pointe immédiatement h7.",
+          "11": "Les Noirs frappent ta base d4 avant que tu ne t'installes; ils desserrent leur propre centre, et c3 rend la pyramide indestructible.",
+          "13": "Les Noirs augmentent la pression sur d4 et visent e5; cela coûte du temps pour le...e5 libérateur, tandis que Nbd2 finit ta configuration."
+        },
+        "4": {
+          "1": "Les Noirs se développent et empêchent e4; ils retardent un engagement central, donc Bf4 revendique quand même d'abord le fou actif.",
+          "3": "Les Noirs préparent un fianchetto et un centre flexible; ils te donnent du temps, donc Nc3 bascule vers le grand centre e4.",
+          "5": "Les Noirs placent le fou sur la grande diagonale et visent d4; cela coûte un autre tempo, et e4 prend d'abord le centre.",
+          "7": "Les Noirs soutiennent...e5 et gardent le centre compact; ils restent à l'étroit, et Qd2 lance ta batterie d'attaque.",
+          "9": "Les Noirs roquent derrière le fianchetto avant la contre-attaque; le roi devient la cible, et le grand roque lance ta course de pions."
+        },
+        "5": {
+          "1": "Les Noirs se développent et empêchent e4; ils retardent un engagement central, donc Bf4 revendique quand même d'abord le fou actif.",
+          "3": "Les Noirs préparent un fianchetto et un centre flexible; ils te donnent du temps, donc Nc3 bascule vers le grand centre e4.",
+          "5": "Les Noirs placent le fou sur la grande diagonale et visent d4; cela coûte un autre tempo, et e4 prend d'abord le centre.",
+          "7": "Les Noirs soutiennent...e5 et gardent le centre compact; ils restent à l'étroit, et Qd2 lance ta batterie d'attaque.",
+          "9": "Les Noirs roquent derrière le fianchetto avant la contre-attaque; le roi devient la cible, et le grand roque lance ta course de pions."
+        },
+        "6": {
+          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+          "3": "Les Noirs attaquent d4 avant que ta pyramide existe; ils desserrent le centre, donc e3 renforce simplement au lieu de capturer.",
+          "5": "Les Noirs ajoutent un second attaquant sur d4; ils perdent du temps avant d'avoir achevé leur développement, et c3 rend ton centre intouchable.",
+          "7": "Les Noirs frappent b2 et font pression sur d4; la dame quitte tôt la maison, donc Qb3 couvre tout et la défie."
+        },
+        "7": {
+          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+          "3": "Les Noirs copient ton fou actif et visent c2; ils abandonnent b7, donc c4 reporte l'attaque sur ce pion faible."
         }
       }
     }

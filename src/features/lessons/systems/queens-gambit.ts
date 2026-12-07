@@ -60,7 +60,7 @@ const QG_MAIN_NOTES = {
 const QG_QGA_NOTES = {
   0: QG_MAIN_NOTES[0],
   2: QG_MAIN_NOTES[2],
-  4: l('Black took the loan. e3 opens the bishop so it can recover c4 immediately.', 'Las negras tomaron el préstamo. e3 abre al alfil para recuperar c4 de inmediato.'),
+  4: l('Not automatic Nc3: recovering the loan comes first, so e3 opens the bishop for immediate Bxc4.', 'No el automático Cc3: recuperar el préstamo va primero, así que e3 abre el alfil para Axc4 inmediato.'),
   6: l('Take back at once. Never chase the pawn while ignoring development.', 'Recupera enseguida. Nunca persigas el peón olvidando el desarrollo.'),
   8: l('Nf3 controls e5 and develops before the central expansion.', 'Cf3 controla e5 y desarrolla antes de la expansión central.'),
   10: l('The knight supports e4, the pawn break that turns space into pressure.', 'El caballo apoya e4, la ruptura que convierte espacio en presión.'),
@@ -70,7 +70,7 @@ const QG_SLAV_NOTES = {
   0: QG_MAIN_NOTES[0],
   2: QG_MAIN_NOTES[2],
   4: QG_MAIN_NOTES[4],
-  6: l('Against …c6 the exchange is a clean choice: Black must declare the central structure.', 'Contra …c6 el cambio es una opción limpia: las negras deben declarar la estructura central.'),
+  6: l('Not automatic Bg5: against …c6 the exchange is cleaner, so cxd5 makes Black declare a static centre.', 'No el automático Ag5: contra …c6 el cambio es más limpio, así que cxd5 obliga a las negras a declarar un centro estático.'),
   8: l('Develop outside the coming e3 chain and eye the kingside.', 'Desarrolla fuera de la futura cadena e3 y mira al flanco de rey.'),
   10: l('e3 builds the solid base behind d4.', 'e3 construye la base sólida detrás de d4.'),
   12: l('The bishop belongs on d3, watching h7 and the centre.', 'El alfil pertenece a d3, vigilando h7 y el centro.'),
@@ -81,7 +81,7 @@ const QG_TARRASCH_NOTES = {
   0: QG_MAIN_NOTES[0],
   2: QG_MAIN_NOTES[2],
   4: QG_MAIN_NOTES[4],
-  6: l('The Tarrasch challenges the centre at once. Exchange first and keep development smooth.', 'La Tarrasch desafía el centro enseguida. Cambia primero y mantén fluido el desarrollo.'),
+  6: l('Not quiet development: …c5 attacks d4 now, so cxd5 fixes an isolated-pawn target before pieces move.', 'No desarrollo tranquilo: …c5 ataca d4 ahora, así que cxd5 fija un peón aislado como objetivo antes de mover piezas.'),
   8: l('Nf3 guards d4 and prevents the centre from becoming a free lunch.', 'Cf3 protege d4 y evita que el centro sea un regalo.'),
   10: l('Fianchetto only after the centre is fixed: the bishop will watch d5.', 'Fianchetta solo cuando el centro está fijo: el alfil vigilará d5.'),
   12: l('The bishop completes the pressure system against the isolated pawn.', 'El alfil completa el sistema de presión contra el peón aislado.'),
@@ -90,7 +90,7 @@ const QG_TARRASCH_NOTES = {
 const QG_NF6_NOTES = {
   0: QG_MAIN_NOTES[0],
   2: QG_MAIN_NOTES[2],
-  4: l('Black starts with …Nf6, but once …d5 appears the same Queen’s Gambit rules return.', 'Las negras empiezan con …Cf6, pero cuando aparece …d5 vuelven las mismas reglas del Gambito.'),
+  4: l('Not automatic Nc3: without …d5 there is nothing to attack, so Nf3 develops and waits for the transposition.', 'No el automático Cc3: sin …d5 no hay nada que atacar, así que Cf3 desarrolla y espera la transposición.'),
   6: QG_MAIN_NOTES[4],
   8: QG_MAIN_NOTES[6],
   10: QG_MAIN_NOTES[8],
@@ -111,7 +111,7 @@ const QG_CARLSBAD_NOTES = {
   2: QG_MAIN_NOTES[2],
   4: QG_MAIN_NOTES[4],
   6: QG_MAIN_NOTES[6],
-  8: l('Black has committed to …c6. Exchange now to create the Carlsbad pawn map.', 'Las negras se comprometieron con …c6. Cambia ahora para crear el mapa Carlsbad.'),
+  8: l('Not routine development: …c6 has fixed d5, so cxd5 now creates the Carlsbad pawn map.', 'No desarrollo rutinario: …c6 ha fijado d5, así que cxd5 crea ahora el mapa de peones Carlsbad.'),
   10: l('e3 supports d4 and opens the bishop before the slow minority plan.', 'e3 sostiene d4 y abre al alfil antes del lento plan de minoría.'),
   12: l('Bd3 points at the kingside while the queenside pawns prepare their march.', 'Ad3 apunta al flanco de rey mientras los peones de dama preparan su marcha.'),
   14: l('Nf3 controls e5 and keeps Black’s freeing break difficult.', 'Cf3 controla e5 y dificulta la ruptura liberadora negra.'),
@@ -122,7 +122,74 @@ const QG_ELEPHANT_NOTES = {
   2: QG_MAIN_NOTES[2],
   4: QG_MAIN_NOTES[4],
   6: QG_MAIN_NOTES[6],
-  8: l('The exchange looks safe, but remember: the pin on f6 can be a mirage.', 'El cambio parece seguro, pero recuerda: la clavada en f6 puede ser un espejismo.'),
+  8: l('Not automatic e3: the exchange tests the pin first — but remember, the f6 pin can be a mirage.', 'No el automático e3: el cambio prueba primero la clavada, pero recuerda que la clavada en f6 puede ser un espejismo.'),
+}
+const QG_MAIN_THEIRS = {
+  1: l('Black claims the centre and accepts a target on d5; c4 immediately uses that pawn as your leverage point.', 'Las negras toman el centro y aceptan un objetivo en d5; c4 usa enseguida ese peón como tu punto de apoyo.'),
+  3: l('Black reinforces d5 and opens the f8-bishop; the c8-bishop is locked inside, while Nc3 adds more pressure.', 'Las negras refuerzan d5 y abren el alfil f8; el alfil c8 queda encerrado, mientras Cc3 añade más presión.'),
+  5: l('Black develops, controls e4 and prepares castling; it does not solve c8, so Bg5 pins the defender before e3.', 'Las negras desarrollan, controlan e4 y preparan el enroque; no solucionan c8, así que Ag5 clava al defensor antes de e3.'),
+  7: l('Black unpins the knight and prepares castling; the bishop stays passive, while e3 opens your own bishop.', 'Las negras desclavan al caballo y preparan el enroque; el alfil queda pasivo, mientras e3 abre tu propio alfil.'),
+  9: l('Black secures the king before striking back; it gives you a tempo, and Nf3 develops while watching central breaks.', 'Las negras ponen seguro al rey antes de golpear; te regalan un tiempo, y Cf3 desarrolla vigilando las rupturas centrales.'),
+  11: l('Black completes development and supports central breaks; it keeps c8 shut, while Bd3 finishes your active setup.', 'Las negras completan el desarrollo y apoyan rupturas centrales; mantienen cerrado c8, mientras Ad3 termina tu estructura activa.'),
+  13: l('Black reinforces the centre and waits; it is passive, so castling keeps your lead in development.', 'Las negras refuerzan el centro y esperan; es pasivo, así que el enroque conserva tu ventaja de desarrollo.'),
+}
+const QG_QGA_THEIRS = {
+  1: QG_MAIN_THEIRS[1],
+  3: l('Black grabs the pawn and hopes you will chase it; the centre disappears, so e3 opens the bishop and reclaims it.', 'Las negras toman el peón y esperan que lo persigas; el centro desaparece, así que e3 abre el alfil y lo recupera.'),
+  5: l('Black develops and controls e4 before you expand; it abandons c4’s defence, so Bxc4 restores material with development.', 'Las negras desarrollan y controlan e4 antes de tu expansión; abandonan la defensa de c4, así que Axc4 recupera material desarrollando.'),
+  7: l('Black solidifies and frees the f8-bishop; it locks in c8, while Nf3 keeps your development lead.', 'Las negras consolidan y liberan el alfil f8; encierran c8, mientras Cf3 conserva tu ventaja de desarrollo.'),
+  9: l('Black prepares castling and stays compact; it concedes the centre, so Nc3 builds toward e4.', 'Las negras preparan el enroque y se mantienen compactas; ceden el centro, así que Cc3 construye hacia e4.'),
+  11: l('Black gets safe before counterplay; it allows your central majority, and castling connects your rooks for e4.', 'Las negras se ponen seguras antes del contrajuego; permiten tu mayoría central, y el enroque conecta tus torres para e4.'),
+}
+const QG_SLAV_THEIRS = {
+  1: QG_MAIN_THEIRS[1],
+  3: l('Black supports d5 without blocking c8; it costs a tempo and cedes the initiative, so Nc3 keeps development simple.', 'Las negras apoyan d5 sin bloquear c8; cuesta un tiempo y ceden la iniciativa, así que Cc3 mantiene simple el desarrollo.'),
+  5: l('Black develops and controls e4; it allows the exchange structure, so cxd5 makes Black declare the centre.', 'Las negras desarrollan y controlan e4; permiten la estructura de cambio, así que cxd5 obliga a declarar el centro.'),
+  7: l('Black recaptures symmetrically and avoids structural damage; the position becomes static, and Bg5 develops outside your chain.', 'Las negras recapturan simétricamente y evitan daño estructural; la posición se vuelve estática, y Ag5 desarrolla fuera de tu cadena.'),
+  9: l('Black develops actively and pressures d4; it delays kingside completion, while e3 keeps your centre safe.', 'Las negras desarrollan activamente y presionan d4; retrasan completar el flanco de rey, mientras e3 mantiene seguro tu centro.'),
+  11: l('Black solidifies d5 and frees the f8-bishop; c8 still has little scope, so Bd3 takes the active diagonal.', 'Las negras afirman d5 y liberan el alfil f8; c8 sigue con poco alcance, así que Ad3 toma la diagonal activa.'),
+  13: l('Black prepares castling without counterplay; the setup is passive, and Nf3 completes your harmonious development.', 'Las negras preparan el enroque sin contrajuego; la estructura es pasiva, y Cf3 completa tu desarrollo armonioso.'),
+  15: l('Black reaches safety but accepts a quiet position; castling too connects your rooks for the Carlsbad minority plan.', 'Las negras alcanzan seguridad pero aceptan una posición tranquila; enrocar también conecta tus torres para el plan de minoría Carlsbad.'),
+}
+const QG_TARRASCH_THEIRS = {
+  1: QG_MAIN_THEIRS[1],
+  3: QG_MAIN_THEIRS[3],
+  5: l('Black challenges your centre immediately for active piece play; it accepts an isolated pawn, so cxd5 fixes that target.', 'Las negras desafían tu centro enseguida por juego activo; aceptan un peón aislado, así que cxd5 fija ese objetivo.'),
+  7: l('Black recaptures toward the centre and keeps pieces active; the isolated d5-pawn remains, while Nf3 attacks and defends.', 'Las negras recapturan hacia el centro y mantienen piezas activas; el peón aislado d5 permanece, mientras Cf3 ataca y defiende.'),
+  9: l('Black develops and defends d5; it ties pieces to the pawn, so g3 prepares long-diagonal pressure.', 'Las negras desarrollan y defienden d5; atan piezas al peón, así que g3 prepara presión de gran diagonal.'),
+  11: l('Black develops and protects d5 again; it uses time on defence, while Bg2 adds another attacker.', 'Las negras desarrollan y protegen otra vez d5; usan tiempo en defensa, mientras Ag2 añade otro atacante.'),
+  13: l('Black finishes kingside development without solving d5; castling first keeps your pressure safe and permanent.', 'Las negras terminan el desarrollo de rey sin resolver d5; enrocar primero mantiene tu presión segura y permanente.'),
+  15: l('Black reaches safety, yet the isolated pawn remains a lifelong target; your pieces already surround it.', 'Las negras alcanzan seguridad, pero el peón aislado sigue siendo un objetivo permanente; tus piezas ya lo rodean.'),
+}
+const QG_NF6_THEIRS = {
+  1: l('Black develops flexibly and delays ...d5; it concedes a central tempo, so c4 claims space immediately.', 'Las negras desarrollan con flexibilidad y retrasan ...d5; ceden un tiempo central, así que c4 reclama espacio enseguida.'),
+  3: l('Black keeps a compact centre and opens the bishop; it locks c8 inside, while Nf3 develops without commitment.', 'Las negras mantienen un centro compacto y abren el alfil; encierran c8, mientras Cf3 desarrolla sin compromiso.'),
+  5: l('Black finally occupies the centre and transposes to the Queen’s Gambit; the delay costs flexibility, and Nc3 increases the pressure.', 'Las negras por fin ocupan el centro y transponen al Gambito; la demora cuesta flexibilidad, y Cc3 aumenta la presión.'),
+  7: l('Black prepares castling with a solid bishop; it stays passive, and Bg5 pins the key defender outside your chain.', 'Las negras preparan el enroque con un alfil sólido; siguen pasivas, y Ag5 clava al defensor clave fuera de tu cadena.'),
+  9: l('Black reaches safety before central counterplay; the position stays passive, and e3 opens your bishop while supporting d4.', 'Las negras alcanzan seguridad antes del contrajuego central; la posición sigue pasiva, y e3 abre tu alfil mientras apoya d4.'),
+  11: l('Black finishes development but buries c8 behind e6 and d7; Bd3 takes the active square unopposed.', 'Las negras terminan el desarrollo pero entierran c8 tras e6 y d7; Ad3 toma sin oposición la casilla activa.'),
+  13: QG_MAIN_THEIRS[13],
+}
+const QG_CARLSBAD_THEIRS = {
+  1: QG_MAIN_THEIRS[1],
+  3: QG_MAIN_THEIRS[3],
+  5: QG_MAIN_THEIRS[5],
+  7: l('Black reinforces d5 before developing; it spends a tempo and telegraphs passivity, so cxd5 creates your Carlsbad map.', 'Las negras refuerzan d5 antes de desarrollar; gastan un tiempo y anuncian pasividad, así que cxd5 crea tu mapa Carlsbad.'),
+  9: l('Black recaptures toward the centre and opens c8; the queenside majority becomes fixed, while e3 secures your base.', 'Las negras recapturan hacia el centro y abren c8; la mayoría de dama queda fijada, mientras e3 asegura tu base.'),
+  11: l('Black develops solidly and prepares castling; it accepts passivity, so Bd3 points at the kingside.', 'Las negras desarrollan sólidamente y preparan el enroque; aceptan pasividad, así que Ad3 apunta al flanco de rey.'),
+  13: l('Black develops the last knight and supports central breaks; it remains passive, while Nf3 controls e5 and finishes development.', 'Las negras desarrollan el último caballo y apoyan rupturas centrales; siguen pasivas, mientras Cf3 controla e5 y termina el desarrollo.'),
+  15: l('Black castles into a stable but passive structure; castling yourself connects rooks for the minority attack.', 'Las negras enrocan en una estructura estable pero pasiva; enrocar tú conecta las torres para el ataque de minoría.'),
+}
+const QG_WAIT_THEIRS = {
+  ...QG_MAIN_THEIRS,
+  13: l('Black waits for Bd3, then wins a tempo by capturing; it surrenders the centre, so your bishop recaptures actively next.', 'Las negras esperan Ad3 y luego ganan un tiempo capturando; entregan el centro, así que tu alfil recuperará activamente.'),
+}
+const QG_ELEPHANT_THEIRS = {
+  1: QG_MAIN_THEIRS[1],
+  3: QG_MAIN_THEIRS[3],
+  5: QG_MAIN_THEIRS[5],
+  7: l('Black reinforces f6 while hiding a queen trap; it relies on your greed, but cxd5 tests the pin safely.', 'Las negras refuerzan f6 mientras esconden una trampa de dama; depende de tu codicia, pero cxd5 prueba la clavada con seguridad.'),
+  9: l('Black recaptures and leaves the knight as bait; the centre opens, yet calm development answers instead of greedy Nxd5.', 'Las negras recapturan y dejan el caballo como cebo; el centro se abre, pero el desarrollo tranquilo responde mejor que el codicioso Cxd5.'),
 }
 
 const QUEENS_GAMBIT_SETUP: Lesson = {
@@ -147,8 +214,8 @@ const QUEENS_GAMBIT_SETUP: Lesson = {
       arrows: arrows('key', 'c4d5 g5f6'),
       marks: marks('key', 'd5 e4'),
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, text: l('Play the classical Queen’s Gambit setup — every move has a reason.', 'Juega la estructura clásica del Gambito: cada jugada tiene una razón.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, text: l('Now from memory. Same question, same development, no arrows.', 'Ahora de memoria. La misma pregunta y el mismo desarrollo, sin flechas.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, theirNotes: QG_MAIN_THEIRS, text: l('Play the classical Queen’s Gambit setup — every move has a reason.', 'Juega la estructura clásica del Gambito: cada jugada tiene una razón.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_MAIN_LINE, notes: QG_MAIN_NOTES, theirNotes: QG_MAIN_THEIRS, text: l('Now from memory. Same question, same development, no arrows.', 'Ahora de memoria. La misma pregunta y el mismo desarrollo, sin flechas.') },
     {
       kind: 'quiz',
       fen: after('d4 d5 c4 e6 Nc3 Nf6'),
@@ -166,11 +233,11 @@ const QUEENS_GAMBIT_SETUP: Lesson = {
       arrows: arrows('route', 'c1g5'),
       marks: marks('key', 'f6'),
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: QG_QGA_LINE, notes: QG_QGA_NOTES, text: l('Black accepts with …dxc4. Follow the arrows: recover the loan without losing time.', 'Las negras aceptan con …dxc4. Sigue las flechas: recupera el préstamo sin perder tiempo.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_QGA_LINE, notes: QG_QGA_NOTES, text: l('The Queen’s Gambit Accepted line from memory.', 'La línea del Gambito Aceptado de memoria.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_SLAV_LINE, notes: QG_SLAV_NOTES, text: l('Black chooses the Slav …c6. From memory — use the clean exchange setup.', 'Las negras eligen el eslavo …c6. De memoria: usa la estructura limpia del cambio.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_TARRASCH_LINE, notes: QG_TARRASCH_NOTES, text: l('Black strikes with the Tarrasch …c5. From memory — exchange, then pressure d5.', 'Las negras golpean con el Tarrasch …c5. De memoria: cambia y luego presiona d5.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_NF6_LINE, notes: QG_NF6_NOTES, text: l('Black starts with …Nf6 and transposes later. From memory — recognise the same setup.', 'Las negras empiezan con …Cf6 y transponen después. De memoria: reconoce la misma estructura.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: QG_QGA_LINE, notes: QG_QGA_NOTES, theirNotes: QG_QGA_THEIRS, text: l('Black accepts with …dxc4. Follow the arrows: recover the loan without losing time.', 'Las negras aceptan con …dxc4. Sigue las flechas: recupera el préstamo sin perder tiempo.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_QGA_LINE, notes: QG_QGA_NOTES, theirNotes: QG_QGA_THEIRS, text: l('The Queen’s Gambit Accepted line from memory.', 'La línea del Gambito Aceptado de memoria.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_SLAV_LINE, notes: QG_SLAV_NOTES, theirNotes: QG_SLAV_THEIRS, text: l('Black chooses the Slav …c6. From memory — use the clean exchange setup.', 'Las negras eligen el eslavo …c6. De memoria: usa la estructura limpia del cambio.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_TARRASCH_LINE, notes: QG_TARRASCH_NOTES, theirNotes: QG_TARRASCH_THEIRS, text: l('Black strikes with the Tarrasch …c5. From memory — exchange, then pressure d5.', 'Las negras golpean con el Tarrasch …c5. De memoria: cambia y luego presiona d5.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: QG_NF6_LINE, notes: QG_NF6_NOTES, theirNotes: QG_NF6_THEIRS, text: l('Black starts with …Nf6 and transposes later. From memory — recognise the same setup.', 'Las negras empiezan con …Cf6 y transponen después. De memoria: reconoce la misma estructura.') },
     {
       kind: 'concept',
       fen: QG_TARGET,
@@ -312,6 +379,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
         mode: 'recall',
         line: QG_WAIT_WALK,
         notes: QG_WAIT_NOTES,
+        theirNotes: QG_WAIT_THEIRS,
         text: l('Get there yourself: reach the moment when Black waits for Bd3 and wins a tempo with …dxc4.', 'Llega tú mismo: alcanza el momento en que las negras esperan Ad3 y ganan tiempo con …dxc4.'),
       },
       {
@@ -442,6 +510,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
         mode: 'recall',
         line: QG_CARLSBAD_LINE,
         notes: QG_CARLSBAD_NOTES,
+        theirNotes: QG_CARLSBAD_THEIRS,
         text: l('Get there yourself: reach the Carlsbad structure from move one and feel when the exchange belongs.', 'Llega tú mismo: alcanza la estructura Carlsbad desde la primera jugada y siente cuándo corresponde el cambio.'),
       },
       {
@@ -565,6 +634,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
         mode: 'recall',
         line: QG_ELEPHANT_WALK,
         notes: QG_ELEPHANT_NOTES,
+        theirNotes: QG_ELEPHANT_THEIRS,
         text: l('Get there yourself: reach the Elephant Trap position and remember what the pin really means.', 'Llega tú mismo: alcanza la posición de la trampa del Elefante y recuerda qué significa realmente la clavada.'),
       },
       {

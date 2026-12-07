@@ -42,6 +42,14 @@
           "6": "cxd5 wymienia pion skrzydłowy za centralny pion.",
           "8": "Bg2 utrzymuje presję na konia i długą przekątną."
         }
+      },
+      "theirNotes": {
+        "9": {
+          "1": "Czarne chwytają centrum jak w obronie sycylijskiej, lecz oddają ci dodatkowe tempo; Nc3 atakuje d5.",
+          "3": "Czarne rozwijają się, zachowując elastyczność, ale opóźniają zajęcie centrum; g3 przygotowuje gońca do wywierania presji.",
+          "5": "Czarne zajmują centrum bezpośrednio, lecz pozwalają twojemu pionowi flankowemu bić do przodu; cxd5 przyjmuje wymianę.",
+          "7": "Czarne odbijają figurą i nie wystawiają hetmana, lecz skoczek staje się celem; Bg2 naciska go."
+        }
       }
     },
     "english-2": {
@@ -88,6 +96,16 @@
           "8": "e3 przygotowuje centralne przebicie d4.",
           "10": "Nge2 rozwija się bez blokowania gońca."
         }
+      },
+      "theirNotes": {
+        "8": {
+          "1": "Czarne chwytają centrum jak w obronie sycylijskiej, lecz oddają ci dodatkowe tempo; Nc3 atakuje d5.",
+          "3": "Czarne rozwijają się, zachowując elastyczność, ale opóźniają zajęcie centrum; g3 przygotowuje gońca do wywierania presji.",
+          "5": "Czarne rozwijają się naturalnie i wspierają e5, lecz zostawiają luźne d5; Bg2 zwiększa presję.",
+          "7": "Czarne rozwijają się aktywnie w stronę f2, ale angażują gońca przed roszadą; e3 spokojnie wspiera d4.",
+          "9": "Czarne bronią e5 i otwierają drogę gońcowi z c8, lecz pozostają ściśnięte; Nge2 utrzymuje elastyczność twojej pozycji.",
+          "11": "Czarne rozwijają się aktywnie i celują w c2, ale król wciąż stoi w centrum; d4 otwiera linie przeciwko niemu."
+        }
       }
     },
     "english-3": {
@@ -125,6 +143,14 @@
           "2": "Nc3 rozwija się i atakuje d5.",
           "4": "g3 przygotowuje angielskiego gońca.",
           "6": "cxd5 sprawdza, jak czarne odbiją."
+        }
+      },
+      "theirNotes": {
+        "7": {
+          "1": "Czarne chwytają centrum jak w obronie sycylijskiej, lecz oddają ci dodatkowe tempo; Nc3 atakuje d5.",
+          "3": "Czarne rozwijają się, zachowując elastyczność, ale opóźniają zajęcie centrum; g3 przygotowuje gońca do wywierania presji.",
+          "5": "Czarne zajmują centrum bezpośrednio, lecz pozwalają twojemu pionowi flankowemu bić do przodu; cxd5 przyjmuje wymianę.",
+          "7": "Czarne odbijają hetmanem dla szybkości, lecz zapominają, że twój skoczek już atakuje d5; Nxd5 wygrywa go."
         }
       }
     },
@@ -214,9 +240,70 @@
           "2": "cxd5 sprawia, że pion skrzydłowy wymienia się za centralny pion.",
           "4": "Nc3 atakuje odsłoniętego hetmana, rozwijając się.",
           "6": "Nf3 rozwija się, gdy czarne tracą czas na hetmanie.",
-          "8": "g3 przygotowuje gońca na długiej przekątnej.",
-          "10": "Bg2 zwiększa presję na centrum.",
-          "12": "Zrób roszadę z przewagą w rozwoju."
+          "8": "d4 zabezpiecza centrum, podczas gdy hetman czarnych jest odsłonięty.",
+          "10": "Bd2 rozwija gonca i przygotowuje atak na hetmana lub rozszerzenie wpływów w centrum.",
+          "12": "e4 przejmuje szerokie centrum, zanim czarne zakończą rozwój figur."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Czarne chwytają centrum jak w obronie sycylijskiej, lecz oddają ci dodatkowe tempo; Nc3 atakuje d5.",
+          "3": "Czarne rozwijają się, zachowując elastyczność, ale opóźniają zajęcie centrum; g3 przygotowuje gońca do wywierania presji.",
+          "5": "Czarne rozwijają się naturalnie i wspierają e5, lecz zostawiają luźne d5; Bg2 zwiększa presję.",
+          "7": "Czarne rozwijają się aktywnie w stronę f2, ale angażują gońca przed roszadą; e3 spokojnie wspiera d4.",
+          "9": "Czarne bronią e5 i otwierają drogę gońcowi z c8, lecz pozostają ściśnięte; Nge2 utrzymuje elastyczność twojej pozycji.",
+          "11": "Czarne zabezpieczają króla, zanim pęknie napięcie w centrum, ale to ty wybierasz pierwszy; ty też zrób roszadę."
+        },
+        "2": {
+          "1": "Czarne chwytają centrum jak w obronie sycylijskiej, lecz oddają ci dodatkowe tempo; Nc3 atakuje d5.",
+          "3": "Czarne rozwijają się, zachowując elastyczność, ale opóźniają zajęcie centrum; g3 przygotowuje gońca do wywierania presji.",
+          "5": "Czarne rozwijają się naturalnie i wspierają e5, lecz zostawiają luźne d5; Bg2 zwiększa presję.",
+          "7": "Czarne rozwijają się aktywnie w stronę f2, ale angażują gońca przed roszadą; e3 spokojnie wspiera d4.",
+          "9": "Czarne bronią e5 i otwierają drogę gońcowi z c8, lecz pozostają ściśnięte; Nge2 utrzymuje elastyczność twojej pozycji.",
+          "11": "Czarne zabezpieczają króla, zanim pęknie napięcie w centrum, ale to ty wybierasz pierwszy; ty też zrób roszadę."
+        },
+        "4": {
+          "1": "Czarne kopiują twoją presję na skrzydle i walczą o d4, lecz odbijają lustrzanie bez przewagi ruchu; Nc3 rozwija się pierwszy.",
+          "3": "Czarne rozwijają się w stronę d4 i trzymają symetrię, lecz kopiują biernie; g3 przygotowuje twoją presję na długiej przekątnej.",
+          "5": "Czarne budują to samo fianchetto i odkładają konflikt w centrum; Bg2 spotyka się z nim na przekątnej.",
+          "7": "Czarne dopełniają lustro i kontrolują d4, lecz wciąż tylko reagują; e4 zapewnia ci kleszcze Botwinnika.",
+          "9": "Czarne wspierają ideę …e5 i otwierają gońca, lecz pozostają w tyle pod względem przestrzeni; Nge2 zachowuje elastyczność.",
+          "11": "Czarne chwytają przestrzeń w centrum i odbijają twoje kleszcze, lecz tworzą stały cel; d3 dopełnia twój mur.",
+          "13": "Czarne rozwijają się, naśladując trasę twojego skoczka, lecz pozostają reaktywne; roszada kończy rozwój pierwsza.",
+          "15": "Czarne roszują w symetrycznej strukturze, lecz nie mają własnego planu; twoje dodatkowe tempo wybiera moment przełamania."
+        },
+        "5": {
+          "1": "Czarne kopiują twoją presję na skrzydle i walczą o d4, lecz odbijają lustrzanie bez przewagi ruchu; Nc3 rozwija się pierwszy.",
+          "3": "Czarne rozwijają się w stronę d4 i trzymają symetrię, lecz kopiują biernie; g3 przygotowuje twoją presję na długiej przekątnej.",
+          "5": "Czarne budują to samo fianchetto i odkładają konflikt w centrum; Bg2 spotyka się z nim na przekątnej.",
+          "7": "Czarne dopełniają lustro i kontrolują d4, lecz wciąż tylko reagują; e4 zapewnia ci kleszcze Botwinnika.",
+          "9": "Czarne wspierają ideę …e5 i otwierają gońca, lecz pozostają w tyle pod względem przestrzeni; Nge2 zachowuje elastyczność.",
+          "11": "Czarne chwytają przestrzeń w centrum i odbijają twoje kleszcze, lecz tworzą stały cel; d3 dopełnia twój mur.",
+          "13": "Czarne rozwijają się, naśladując trasę twojego skoczka, lecz pozostają reaktywne; roszada kończy rozwój pierwsza.",
+          "15": "Czarne roszują w symetrycznej strukturze, lecz nie mają własnego planu; twoje dodatkowe tempo wybiera moment przełamania."
+        },
+        "6": {
+          "1": "Czarne rozwijają się elastycznie, ale nie roszczą sobie praw do centrum; Nc3 rozwija się bez ujawniania twoich planów.",
+          "3": "Czarne przygotowują fianchetto na skrzydle królewskim, lecz rezygnują z natychmiastowej obecności w centrum; g3 kontestuje tę samą przekątną.",
+          "5": "Czarne kontrolują d4 z daleka, ale nie mają centrum pionowego; Bg2 otwiera długą przekątną.",
+          "7": "Czarne roszują zanim się zdeklarują, lecz wciąż winni są centrum odpowiedź; e4 buduje kleszcze Botwinnika.",
+          "9": "Czarne wspierają …e5 pozostając zwartymi, ale godzą się z małą przestrzenią; Nge2 zostawia f4 wolnym.",
+          "11": "Czarne wreszcie zdobywają przestrzeń w centrum, lecz blokują gońca g7; d3 domyka twoją ścianę przed ekspansją."
+        },
+        "7": {
+          "1": "Czarne przygotowują …d5 i trzymają solidne centrum, ale blokują gońca na c8; Nc3 obserwuje d5.",
+          "3": "Czarne zajmują centrum bezpośrednio, lecz pozwalają twojemu pionowi flankowemu bić do przodu; cxd5 przyjmuje wymianę.",
+          "5": "Czarne odrabiają materiał i zachowują centralnego piona, ale otwierają linie; d4 zajmuje teraz środek.",
+          "7": "Czarne rozwijają się i zachowują solidność, lecz pokazują strukturę; Bg5 wiąże, zanim pozycja się ustabilizuje.",
+          "9": "Czarne zrywają wiązanie i szykują roszadę, ale bronią się zamiast kontratakować; e3 umacnia twoje centrum."
+        },
+        "8": {
+          "1": "Czarne odpowiadają na piona flankowego centrum, lecz pozwalają na korzystną wymianę; cxd5 usuwa go.",
+          "3": "Czarne odrabiają materiał hetmanem, ale wystawiają go zbyt wcześnie; Nc3 atakuje rozwijając się.",
+          "5": "Czarne utrzymują hetmana aktywnym i celują w c3, lecz tracą na niego kolejne tempo; Nf3 rozwija się swobodnie.",
+          "7": "Czarne wreszcie się rozwijają, gdy hetman błądzi, ale pozostają w tyle; d4 natychmiast chwyta centrum.",
+          "9": "Czarne wspierają centrum i otwierają drogę odwrotu hetmanowi, lecz pozostają pasywne; Bd2 rozwija się z konkretnym celem.",
+          "11": "Czarne rozwijają gońca przed …e6, ale osłabiają b7 i spóźniają się z roszadą; e4 zajmuje centrum."
         }
       }
     }

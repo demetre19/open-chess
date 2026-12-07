@@ -107,6 +107,66 @@ const CAT_ROOK_NOTES = {
   8: CAT_OPEN_NOTES[8],
   10: CAT_OPEN_NOTES[10],
 }
+const CAT_MAIN_THEIRS = {
+  1: l('Black claims the centre and accepts a target on d5; c4 immediately turns that pawn into your leverage.', 'Las negras toman el centro y aceptan un objetivo en d5; c4 convierte enseguida ese peón en tu palanca.'),
+  3: l('Black reinforces d5 and opens the f8-bishop; the c8-bishop is locked inside, while Nf3 develops naturally.', 'Las negras refuerzan d5 y abren el alfil f8; el alfil c8 queda encerrado, mientras Cf3 desarrolla naturalmente.'),
+  5: l('Black develops and controls e4 without deciding the centre; g3 begins your long-diagonal pressure.', 'Las negras desarrollan y controlan e4 sin decidir el centro; g3 inicia tu presión de gran diagonal.'),
+  7: l('Black develops solidly and prepares castling; the bishop is passive, while Bg2 takes the more dangerous diagonal.', 'Las negras desarrollan sólidamente y preparan el enroque; el alfil es pasivo, mientras Ag2 toma la diagonal más peligrosa.'),
+  9: l('Black secures the king before counterplay; it grants a quiet tempo, and castling keeps your pressure safe.', 'Las negras ponen seguro al rey antes del contrajuego; te conceden un tiempo tranquilo, y enrocar mantiene segura tu presión.'),
+  11: l('Black reinforces d5 and prepares a compact setup; it cedes central tension, so Qc2 prepares e4.', 'Las negras refuerzan d5 y preparan una estructura compacta; ceden tensión central, así que Dc2 prepara e4.'),
+  13: l('Black solves the c8-bishop with a fianchetto; it loosens c6, while Nbd2 adds another helper to e4.', 'Las negras solucionan el alfil c8 con un fianchetto; aflojan c6, mientras Cbd2 añade otro apoyo a e4.'),
+  15: l('Black finally activates c8 and contests e4; the piece stays behind d5, while your prepared e4 break is fully loaded.', 'Las negras por fin activan c8 y disputan e4; la pieza sigue detrás de d5, mientras tu ruptura preparada e4 está cargada.'),
+}
+const CAT_OPEN_THEIRS = {
+  1: CAT_MAIN_THEIRS[1],
+  3: CAT_MAIN_THEIRS[3],
+  5: CAT_MAIN_THEIRS[5],
+  7: l('Black grabs the pawn and hopes you will chase it; the centre vanishes, so Bg2 completes development before recovering.', 'Las negras toman el peón y esperan que lo persigas; el centro desaparece, así que Ag2 completa el desarrollo antes de recuperarlo.'),
+  9: l('Black develops without defending the loot; it admits the pawn cannot be kept, while castling keeps your initiative clean.', 'Las negras desarrollan sin defender el botín; admiten que el peón no puede conservarse, mientras enrocar mantiene limpia tu iniciativa.'),
+  11: l('Black reaches safety but leaves c4 exposed; Qc2 attacks it without losing a tempo.', 'Las negras alcanzan seguridad pero dejan expuesto c4; Dc2 lo ataca sin perder tiempo.'),
+  13: l('Black prepares ...b5 to protect the pawn; it weakens b6 and costs time, so a4 prevents the chain.', 'Las negras preparan ...b5 para proteger el peón; debilitan b6 y pierden tiempo, así que a4 impide la cadena.'),
+  15: l('Black develops the bishop and guards c6; it cannot save c4, so Qxc4 restores material with lasting pressure.', 'Las negras desarrollan el alfil y protegen c6; no pueden salvar c4, así que Dxc4 recupera material con presión duradera.'),
+}
+const CAT_HOLD_THEIRS = {
+  1: CAT_MAIN_THEIRS[1],
+  3: CAT_MAIN_THEIRS[3],
+  5: CAT_MAIN_THEIRS[5],
+  7: CAT_OPEN_THEIRS[7],
+  9: l('Black clings to the extra pawn and expands; the chain is brittle, so a4 saws at its base immediately.', 'Las negras se aferran al peón extra y expanden; la cadena es frágil, así que a4 sierra su base enseguida.'),
+  11: l('Black develops the bishop and keeps material; it ignores your lever, so axb5 tears the chain open.', 'Las negras desarrollan el alfil y conservan material; ignoran tu palanca, así que axb5 rompe la cadena.'),
+  13: l('Black attacks your b5 pawn to keep the extra pawn; it opens the a-file, and bxa6 drags a defender into the open.', 'Las negras atacan tu peón b5 para conservar el extra; abren la columna a, y bxa6 arrastra a un defensor a la intemperie.'),
+}
+const CAT_SLAV_THEIRS = {
+  1: CAT_MAIN_THEIRS[1],
+  3: l('Black supports d5 without blocking c8; it costs a tempo and cedes the initiative, so Nf3 develops first.', 'Las negras apoyan d5 sin bloquear c8; cuesta un tiempo y ceden la iniciativa, así que Cf3 desarrolla primero.'),
+  5: CAT_MAIN_THEIRS[5],
+  7: l('Black adds another central brick and opens the bishop; c8 stays locked, while Bg2 begins the real pressure.', 'Las negras añaden otro ladrillo central y abren el alfil; c8 sigue encerrado, mientras Ag2 inicia la verdadera presión.'),
+  9: l('Black prepares castling without challenging your plan; it is passive, and castling keeps your build safe.', 'Las negras preparan el enroque sin desafiar tu plan; es pasivo, y enrocar mantiene segura tu construcción.'),
+  11: l('Black finishes a solid shell but has no active break yet; your long diagonal and e4 plan answer the passivity.', 'Las negras completan una coraza sólida pero aún sin ruptura activa; tu gran diagonal y plan e4 responden a la pasividad.'),
+}
+const CAT_QI_THEIRS = {
+  1: l('Black develops flexibly and delays ...d5; it concedes central space, so c4 claims it immediately.', 'Las negras desarrollan con flexibilidad y retrasan ...d5; ceden espacio central, así que c4 lo reclama enseguida.'),
+  3: l('Black keeps the centre compact and opens the f8-bishop; it locks c8 inside, while Nf3 develops without commitment.', 'Las negras mantienen compacto el centro y abren el alfil f8; encierran c8, mientras Cf3 desarrolla sin compromiso.'),
+  5: l('Black chooses the Queen’s Indian and solves c8; it delays central occupation, so g3 builds the stronger diagonal first.', 'Las negras eligen la India de Dama y solucionan c8; retrasan la ocupación central, así que g3 construye primero la diagonal más fuerte.'),
+  7: l('Black activates the bishop and fights e4; it does not attack your centre yet, while Bg2 completes your cathedral.', 'Las negras activan el alfil y luchan contra e4; aún no atacan tu centro, mientras Ag2 completa tu catedral.'),
+  9: CAT_SLAV_THEIRS[9],
+  11: l('Black castles into a flexible setup; without ...d5, the centre remains yours to shape with e4 or d5.', 'Las negras enrocan en una estructura flexible; sin ...d5, el centro queda tuyo para moldearlo con e4 o d5.'),
+}
+const CAT_HOLD_SHORT_THEIRS = {
+  1: CAT_OPEN_THEIRS[1],
+  3: CAT_OPEN_THEIRS[3],
+  5: CAT_OPEN_THEIRS[5],
+  7: CAT_OPEN_THEIRS[7],
+  9: CAT_HOLD_THEIRS[9],
+}
+const CAT_ROOK_THEIRS = {
+  1: CAT_OPEN_THEIRS[1],
+  3: CAT_OPEN_THEIRS[3],
+  5: CAT_OPEN_THEIRS[5],
+  7: CAT_OPEN_THEIRS[7],
+  9: l('Black develops, pressures d4 and screens the diagonal; it blocks the c-pawn, while castling ignores the bluff.', 'Las negras desarrollan, presionan d4 y tapan la diagonal; bloquean el peón c, mientras enrocar ignora el farol.'),
+  11: l('Black expands to keep c4 and attack your structure; the queenside becomes loose, setting up Ne5 and the long diagonal.', 'Las negras expanden para conservar c4 y atacar tu estructura; el flanco de dama queda flojo, preparando Ce5 y la gran diagonal.'),
+}
 
 const CATALAN_SETUP: Lesson = {
   id: 'catalan-setup',
@@ -130,8 +190,8 @@ const CATALAN_SETUP: Lesson = {
       arrows: arrows('key', 'g2a8'),
       marks: marks('key', 'd5 c4 e4'),
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: CAT_MAIN_LINE, notes: CAT_MAIN_NOTES, text: l('Play the closed Catalan setup — follow the arrows and learn the move order.', 'Juega la estructura cerrada catalana: sigue las flechas y aprende el orden.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_MAIN_LINE, notes: CAT_MAIN_NOTES, text: l('Now from memory. Same cathedral, no arrows.', 'Ahora de memoria. La misma catedral, sin flechas.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: CAT_MAIN_LINE, notes: CAT_MAIN_NOTES, theirNotes: CAT_MAIN_THEIRS, text: l('Play the closed Catalan setup — follow the arrows and learn the move order.', 'Juega la estructura cerrada catalana: sigue las flechas y aprende el orden.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_MAIN_LINE, notes: CAT_MAIN_NOTES, theirNotes: CAT_MAIN_THEIRS, text: l('Now from memory. Same cathedral, no arrows.', 'Ahora de memoria. La misma catedral, sin flechas.') },
     {
       kind: 'quiz',
       fen: after('d4 d5 c4 e6 Nf3 Nf6 g3 dxc4'),
@@ -149,11 +209,11 @@ const CATALAN_SETUP: Lesson = {
       arrows: [...arrows('route', 'f1g2'), ...arrows('key', 'g2a8')],
       marks: marks('weak', 'c4'),
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: CAT_OPEN_LINE, notes: CAT_OPEN_NOTES, text: l('Black accepts with …dxc4. Follow the arrows: develop, press, then recover.', 'Las negras aceptan con …dxc4. Sigue las flechas: desarrolla, presiona y recupera.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_OPEN_LINE, notes: CAT_OPEN_NOTES, text: l('The Open Catalan from memory.', 'La catalana abierta de memoria.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_HOLD_LINE, notes: CAT_HOLD_NOTES, text: l('Black tries to keep the pawn with …b5. From memory — attack the chain immediately.', 'Las negras intentan conservar el peón con …b5. De memoria: ataca la cadena enseguida.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_SLAV_LINE, notes: CAT_SLAV_NOTES, text: l('Black chooses a Slav shell with …c6. From memory — the fianchetto still comes.', 'Las negras eligen una coraza eslava con …c6. De memoria: el fianchetto sigue llegando.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_QI_LINE, notes: CAT_QI_NOTES, text: l('Black delays …d5 in Queen’s Indian style. From memory — build the same bishop first.', 'Las negras retrasan …d5 al estilo India de Dama. De memoria: construye primero el mismo alfil.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: CAT_OPEN_LINE, notes: CAT_OPEN_NOTES, theirNotes: CAT_OPEN_THEIRS, text: l('Black accepts with …dxc4. Follow the arrows: develop, press, then recover.', 'Las negras aceptan con …dxc4. Sigue las flechas: desarrolla, presiona y recupera.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_OPEN_LINE, notes: CAT_OPEN_NOTES, theirNotes: CAT_OPEN_THEIRS, text: l('The Open Catalan from memory.', 'La catalana abierta de memoria.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_HOLD_LINE, notes: CAT_HOLD_NOTES, theirNotes: CAT_HOLD_THEIRS, text: l('Black tries to keep the pawn with …b5. From memory — attack the chain immediately.', 'Las negras intentan conservar el peón con …b5. De memoria: ataca la cadena enseguida.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_SLAV_LINE, notes: CAT_SLAV_NOTES, theirNotes: CAT_SLAV_THEIRS, text: l('Black chooses a Slav shell with …c6. From memory — the fianchetto still comes.', 'Las negras eligen una coraza eslava con …c6. De memoria: el fianchetto sigue llegando.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: CAT_QI_LINE, notes: CAT_QI_NOTES, theirNotes: CAT_QI_THEIRS, text: l('Black delays …d5 in Queen’s Indian style. From memory — build the same bishop first.', 'Las negras retrasan …d5 al estilo India de Dama. De memoria: construye primero el mismo alfil.') },
     {
       kind: 'concept',
       fen: CAT_TARGET,
@@ -293,6 +353,7 @@ export const CATALAN: Lesson[] = [
         mode: 'recall',
         line: CAT_HOLD_SHORT,
         notes: CAT_HOLD_SHORT_NOTES,
+        theirNotes: CAT_HOLD_SHORT_THEIRS,
         text: l('Get there yourself: reach the moment when Black tries to keep the Catalan pawn with …b5.', 'Llega tú mismo: alcanza el momento en que las negras intentan conservar el peón catalán con …b5.'),
       },
       {
@@ -424,6 +485,7 @@ export const CATALAN: Lesson[] = [
         mode: 'recall',
         line: CAT_MAIN_LINE,
         notes: CAT_MAIN_NOTES,
+        theirNotes: CAT_MAIN_THEIRS,
         text: l('Get there yourself: build the closed Catalan position that is ready for the e4 expansion.', 'Llega tú mismo: construye la posición catalana cerrada lista para la expansión e4.'),
       },
       {
@@ -543,6 +605,7 @@ export const CATALAN: Lesson[] = [
         mode: 'recall',
         line: CAT_ROOKTRAP_WALK,
         notes: CAT_ROOK_NOTES,
+        theirNotes: CAT_ROOK_THEIRS,
         text: l('Get there yourself: reach the loose-queenside position where the long diagonal becomes a weapon.', 'Llega tú mismo: alcanza la posición de flanco de dama flojo donde la gran diagonal se vuelve arma.'),
       },
       {

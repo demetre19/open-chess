@@ -50,6 +50,17 @@
           "12": "c3 completa la piramide c3–d4–e3: d4 non potrà mai essere minato.",
           "14": "Il cavallo va in d2, non in c3 — c3 è del pedone, e da d2 sostiene e4 e f3."
         }
+      },
+      "theirNotes": {
+        "8": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; Bf4 sviluppa il tuo alfiere fuori dalla catena che verrà.",
+          "3": "Il Nero sviluppa verso e4 e prepara l'arrocco; non contesta il tuo alfiere, così e3 costruisce in silenzio la piramide.",
+          "5": "Il Nero consolida d5 e libera l'alfiere di f8; il costo è un alfiere c8 chiuso, mentre Nf3 rafforza la tua presa su e5.",
+          "7": "Il Nero offre uno scambio di alfieri per eliminare il tuo miglior attaccante; se accettato cede la colonna h, così Bg3 mantiene la pressione.",
+          "9": "Il Nero arrocca al sicuro prima di contrattaccare; anche il re diventa un bersaglio, e Bd3 punta subito su h7.",
+          "11": "Il Nero colpisce la tua base d4 prima che ti sistemi; allenta il proprio centro, e c3 rende la piramide indistruttibile.",
+          "13": "Il Nero aumenta la pressione su d4 e mira a e5; costa tempo per la liberatoria...e5, mentre Nbd2 completa il tuo assetto."
+        }
       }
     },
     "london-2": {
@@ -102,6 +113,19 @@
           "16": "Il cavallo occupa e5 prima che la liberatoria …e5 del Nero possa apparire.",
           "18": "f4 nutre il cavallo e mantiene la morsa anche se il Nero cambia pezzi."
         }
+      },
+      "theirNotes": {
+        "9": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; Bf4 sviluppa il tuo alfiere fuori dalla catena che verrà.",
+          "3": "Il Nero sviluppa verso e4 e prepara l'arrocco; non contesta il tuo alfiere, così e3 costruisce in silenzio la piramide.",
+          "5": "Il Nero consolida d5 e libera l'alfiere di f8; il costo è un alfiere c8 chiuso, mentre Nf3 rafforza la tua presa su e5.",
+          "7": "Il Nero offre uno scambio di alfieri per eliminare il tuo miglior attaccante; se accettato cede la colonna h, così Bg3 mantiene la pressione.",
+          "9": "Il Nero arrocca al sicuro prima di contrattaccare; anche il re diventa un bersaglio, e Bd3 punta subito su h7.",
+          "11": "Il Nero colpisce la tua base d4 prima che ti sistemi; allenta il proprio centro, e c3 rende la piramide indistruttibile.",
+          "13": "Il Nero aumenta la pressione su d4 e mira a e5; costa tempo per la liberatoria...e5, mentre Nbd2 completa il tuo assetto.",
+          "15": "Il Nero prepara ...e5 e schiera la donna dietro; questo piano lento ti permette di occupare per primo la casa chiave con Ne5.",
+          "17": "Il Nero difende c6 e completa lo sviluppo; l'alfiere resta passivo, e f4 rifornisce il tuo cavallo."
+        }
       }
     },
     "london-3": {
@@ -144,6 +168,19 @@
           "12": "c3 completa la piramide c3–d4–e3: d4 non potrà mai essere minato.",
           "14": "Il cavallo va in d2, non in c3 — c3 è del pedone, e da d2 sostiene e4 e f3.",
           "16": "Il cavallo occupa di nuovo e5. Se …Cd7 blocca la donna, d6 diventa tatticamente vulnerabile."
+        }
+      },
+      "theirNotes": {
+        "7": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; Bf4 sviluppa il tuo alfiere fuori dalla catena che verrà.",
+          "3": "Il Nero sviluppa verso e4 e prepara l'arrocco; non contesta il tuo alfiere, così e3 costruisce in silenzio la piramide.",
+          "5": "Il Nero consolida d5 e libera l'alfiere di f8; il costo è un alfiere c8 chiuso, mentre Nf3 rafforza la tua presa su e5.",
+          "7": "Il Nero offre uno scambio di alfieri per eliminare il tuo miglior attaccante; se accettato cede la colonna h, così Bg3 mantiene la pressione.",
+          "9": "Il Nero arrocca al sicuro prima di contrattaccare; anche il re diventa un bersaglio, e Bd3 punta subito su h7.",
+          "11": "Il Nero colpisce la tua base d4 prima che ti sistemi; allenta il proprio centro, e c3 rende la piramide indistruttibile.",
+          "13": "Il Nero aumenta la pressione su d4 e mira a e5; costa tempo per la liberatoria...e5, mentre Nbd2 completa il tuo assetto.",
+          "15": "Il Nero centralizza la torre e prepara...e5; costa la guardia di f7, così Ne5 stringe la tua morsa prima della rottura.",
+          "17": "Il Nero sfida il cavallo e blocca la protezione della donna su d6; quella contorsione difensiva è proprio ciò che punisce la tua prossima tattica."
         }
       }
     },
@@ -195,30 +232,74 @@
         "4": {
           "0": "Stessa prima mossa: d4.",
           "2": "Contro …Cf6 l’alfiere esce comunque per primo.",
-          "4": "Il Nero fa il fianchetto — cambia piano: Cc3 prepara e4 per un grande centro.",
-          "6": "e4: i due pedoni centrali affiancati, l’alfiere già fuori.",
-          "8": "Dd2 unisce donna e alfiere — poi Ah6 cambia il miglior difensore nero.",
-          "10": "Arrocca lungo, poi h4–h5 contro il re in fianchetto."
+          "4": "Non c3 automatico: nessun pedone …d5 da sostenere, quindi Nc3 lotta per e4 e prepara il grande centro.",
+          "6": "Non e3 questa volta: …g6 significa che non ci sarà una lotta con …d5 per e4, quindi il centro è libero: prendilo. e4+d4 ostacola l’alfiere in fianchetto, e poi e5 può cacciare il cavallo in f6. La piramide serve per gli schieramenti con …d5.",
+          "8": "Non Bd3 automatico: sta arrivando l'arrocco eterogeneo, quindi Qd2 collega donna e alfiere per lo scambio su Bh6.",
+          "10": "Non il solito arrocco corto: il fianchetto del Nero invita a una corsa dei pedoni, quindi il tuo re va lungo e il pedone h può scattare."
         },
         "5": {
           "0": "Stessa prima mossa: d4.",
           "2": "Contro …Cf6 l’alfiere esce comunque per primo.",
-          "4": "Il Nero fa il fianchetto — cambia piano: Cc3 prepara e4 per un grande centro.",
-          "6": "e4: i due pedoni centrali affiancati, l’alfiere già fuori.",
-          "8": "Dd2 unisce donna e alfiere — poi Ah6 cambia il miglior difensore nero.",
-          "10": "Arrocca lungo, poi h4–h5 contro il re in fianchetto."
+          "4": "Non c3 automatico: nessun pedone …d5 da sostenere, quindi Nc3 lotta per e4 e prepara il grande centro.",
+          "6": "Non e3 questa volta: …g6 significa che non ci sarà una lotta con …d5 per e4, quindi il centro è libero: prendilo. e4+d4 ostacola l’alfiere in fianchetto, e poi e5 può cacciare il cavallo in f6. La piramide serve per gli schieramenti con …d5.",
+          "8": "Non Bd3 automatico: sta arrivando l'arrocco eterogeneo, quindi Qd2 collega donna e alfiere per lo scambio su Bh6.",
+          "10": "Non il solito arrocco corto: il fianchetto del Nero invita a una corsa dei pedoni, quindi il tuo re va lungo e il pedone h può scattare."
         },
         "6": {
           "0": "d4 — l’inizio non cambia mai.",
           "2": "Af4, anche contro un …c5 precoce.",
           "4": "Non prendere in c5 — e3 tiene solido d4 e sviluppa.",
           "6": "c3: di nuovo la piramide, così …cxd4 non guadagna nulla.",
-          "8": "…Db6 attacca b2: Db3 lo copre e offre il cambio di donne."
+          "8": "Non Nf3 tranquillo: …Qb6 colpisce b2 ora, quindi Qb3 lo copre e sfida la donna prima che lo sviluppo continui."
         },
         "7": {
           "0": "d4.",
           "2": "Af4 — il Nero ti copia con …Af5.",
-          "4": "L’alfiere nero ha lasciato indietro b7: passa a c4 — Db3 attaccherà il pedone b7 indifeso."
+          "4": "Non e3 automatico: l'alfiere ha lasciato b7 indifeso, quindi c4 prepara Qb3 e affronta subito il Nero."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; Bf4 sviluppa il tuo alfiere fuori dalla catena che verrà.",
+          "3": "Il Nero sviluppa verso e4 e prepara l'arrocco; non contesta il tuo alfiere, così e3 costruisce in silenzio la piramide.",
+          "5": "Il Nero consolida d5 e libera l'alfiere di f8; il costo è un alfiere c8 chiuso, mentre Nf3 rafforza la tua presa su e5.",
+          "7": "Il Nero offre uno scambio di alfieri per eliminare il tuo miglior attaccante; se accettato cede la colonna h, così Bg3 mantiene la pressione.",
+          "9": "Il Nero arrocca al sicuro prima di contrattaccare; anche il re diventa un bersaglio, e Bd3 punta subito su h7.",
+          "11": "Il Nero colpisce la tua base d4 prima che ti sistemi; allenta il proprio centro, e c3 rende la piramide indistruttibile.",
+          "13": "Il Nero aumenta la pressione su d4 e mira a e5; costa tempo per la liberatoria...e5, mentre Nbd2 completa il tuo assetto."
+        },
+        "2": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; Bf4 sviluppa il tuo alfiere fuori dalla catena che verrà.",
+          "3": "Il Nero sviluppa verso e4 e prepara l'arrocco; non contesta il tuo alfiere, così e3 costruisce in silenzio la piramide.",
+          "5": "Il Nero consolida d5 e libera l'alfiere di f8; il costo è un alfiere c8 chiuso, mentre Nf3 rafforza la tua presa su e5.",
+          "7": "Il Nero offre uno scambio di alfieri per eliminare il tuo miglior attaccante; se accettato cede la colonna h, così Bg3 mantiene la pressione.",
+          "9": "Il Nero arrocca al sicuro prima di contrattaccare; anche il re diventa un bersaglio, e Bd3 punta subito su h7.",
+          "11": "Il Nero colpisce la tua base d4 prima che ti sistemi; allenta il proprio centro, e c3 rende la piramide indistruttibile.",
+          "13": "Il Nero aumenta la pressione su d4 e mira a e5; costa tempo per la liberatoria...e5, mentre Nbd2 completa il tuo assetto."
+        },
+        "4": {
+          "1": "Il Nero sviluppa e impedisce e4; ritarda un impegno centrale, così Bf4 rivendica comunque per primo l'alfiere attivo.",
+          "3": "Il Nero prepara un fianchetto e un centro flessibile; ti dà tempo, così Nc3 passa al grande centro con e4.",
+          "5": "Il Nero mette l'alfiere sulla diagonale lunga e mira a d4; costa un altro tempo, e e4 conquista prima il centro.",
+          "7": "Il Nero sostiene...e5 e mantiene compatto il centro; resta compresso, e Qd2 avvia la tua batteria d'attacco.",
+          "9": "Il Nero arrocca dietro il fianchetto prima del contrattacco; il re diventa il bersaglio, e l'arrocco lungo avvia la tua corsa dei pedoni."
+        },
+        "5": {
+          "1": "Il Nero sviluppa e impedisce e4; ritarda un impegno centrale, così Bf4 rivendica comunque per primo l'alfiere attivo.",
+          "3": "Il Nero prepara un fianchetto e un centro flessibile; ti dà tempo, così Nc3 passa al grande centro con e4.",
+          "5": "Il Nero mette l'alfiere sulla diagonale lunga e mira a d4; costa un altro tempo, e e4 conquista prima il centro.",
+          "7": "Il Nero sostiene...e5 e mantiene compatto il centro; resta compresso, e Qd2 avvia la tua batteria d'attacco.",
+          "9": "Il Nero arrocca dietro il fianchetto prima del contrattacco; il re diventa il bersaglio, e l'arrocco lungo avvia la tua corsa dei pedoni."
+        },
+        "6": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; Bf4 sviluppa il tuo alfiere fuori dalla catena che verrà.",
+          "3": "Il Nero attacca d4 prima che la tua piramide esista; allenta il centro, così e3 si limita a rinforzare invece di prendere.",
+          "5": "Il Nero aggiunge un secondo attaccante a d4; perde tempo prima di completare lo sviluppo, e c3 rende il tuo centro intoccabile.",
+          "7": "Il Nero colpisce b2 e preme su d4; la donna esce presto di casa, così Qb3 copre tutto e la sfida."
+        },
+        "7": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; Bf4 sviluppa il tuo alfiere fuori dalla catena che verrà.",
+          "3": "Il Nero imita il tuo alfiere attivo e punta c2; abbandona b7, così c4 sposta l'attacco su quel pedone indifeso."
         }
       }
     }

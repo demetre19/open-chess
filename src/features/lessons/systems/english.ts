@@ -36,6 +36,14 @@ const SETUP_E5_NOTES = {
   10: l('Nge2 develops without blocking the bishop or f-pawn.', 'Cge2 desarrolla sin bloquear el alfil ni el peón f.'),
   12: l('Castle before opening the centre.', 'Enroca antes de abrir el centro.'),
 }
+const SETUP_E5_THEIR_NOTES = {
+  1: l('Black grabs the centre as in a Sicilian, but gives you the extra tempo; Nc3 attacks d5.', 'Las negras toman el centro como en una siciliana, pero te regalan el tiempo extra; Cc3 ataca d5.'),
+  3: l('Black develops while keeping flexibility, but delays occupying the centre; g3 prepares the questioning bishop.', 'Las negras desarrollan manteniendo flexibilidad, pero retrasan ocupar el centro; g3 prepara el alfil que hará preguntas.'),
+  5: l('Black develops naturally and supports e5, but leaves d5 loose; Bg2 increases the pressure.', 'Las negras desarrollan naturalmente y apoyan e5, pero dejan suelto d5; Ag2 aumenta la presión.'),
+  7: l('Black develops actively toward f2, but commits the bishop before castling; e3 calmly supports d4.', 'Las negras desarrollan activamente hacia f2, pero comprometen el alfil antes del enroque; e3 apoya d4 con calma.'),
+  9: l('Black protects e5 and opens the c8 bishop, yet stays cramped; Nge2 keeps your position elastic.', 'Las negras protegen e5 y abren el alfil de c8, pero siguen apretadas; Cge2 mantiene elástica tu posición.'),
+  11: l('Black secures the king before central tension breaks, but gives you first choice; castle too.', 'Las negras aseguran al rey antes de la tensión central, pero te dejan elegir primero; enroca también.'),
+}
 const SETUP_C5 = 'c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 e4 d6 Nge2 e5 d3 Nge7 O-O O-O'
 const SETUP_C5_NOTES = {
   0: l('c4 controls d5 from the flank.', 'c4 controla d5 desde el flanco.'),
@@ -47,6 +55,16 @@ const SETUP_C5_NOTES = {
   12: l('d3 completes the solid c4–d3–e4 wall.', 'd3 completa el sólido muro c4–d3–e4.'),
   14: l('Castle, then expand on either flank.', 'Enroca y luego expande en cualquier flanco.'),
 }
+const SETUP_C5_THEIR_NOTES = {
+  1: l('Black copies your flank pressure and contests d4, but mirrors without the move advantage; Nc3 develops first.', 'Las negras copian tu presión lateral y disputan d4, pero imitan sin la iniciativa; Cc3 desarrolla primero.'),
+  3: l('Black develops toward d4 and keeps symmetry, yet copies passively; g3 prepares your long-diagonal pressure.', 'Las negras desarrollan hacia d4 y mantienen simetría, pero copian pasivamente; g3 prepara tu presión diagonal.'),
+  5: l('Black builds the same fianchetto and delays central conflict; Bg2 meets it on the diagonal.', 'Las negras construyen el mismo fianchetto y retrasan el choque central; Ag2 lo enfrenta en la diagonal.'),
+  7: l('Black completes the mirror and controls d4, but still reacts; e4 claims the Botvinnik clamp.', 'Las negras completan el espejo y controlan d4, pero aún reaccionan; e4 instala el cerrojo Botvinnik.'),
+  9: l('Black supports …e5 ideas and opens the bishop, but remains behind in space; Nge2 preserves flexibility.', 'Las negras apoyan ideas de …e5 y abren el alfil, pero van atrás en espacio; Cge2 conserva flexibilidad.'),
+  11: l('Black grabs central space and mirrors your clamp, yet creates a fixed target; d3 completes your wall.', 'Las negras toman espacio central e imitan tu cerrojo, pero crean un objetivo fijo; d3 completa tu muro.'),
+  13: l('Black develops while copying your knight route, but stays reactive; castling finishes first.', 'Las negras desarrollan copiando la ruta de tu caballo, pero siguen reactivas; enrocar termina primero.'),
+  15: l('Black castles into the symmetrical structure, but has no independent plan; your extra tempo chooses the break.', 'Las negras enrocan dentro de la simetría, pero no tienen plan propio; tu tiempo extra elige la ruptura.'),
+}
 const SETUP_NF6 = 'c4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O e4 d6 Nge2 e5 d3'
 const SETUP_NF6_NOTES = {
   0: l('c4 controls d5 from the flank.', 'c4 controla d5 desde el flanco.'),
@@ -57,6 +75,14 @@ const SETUP_NF6_NOTES = {
   10: l('Nge2 keeps f4 ideas alive.', 'Cge2 mantiene vivas las ideas de f4.'),
   12: l('d3 completes the wall before expansion.', 'd3 completa el muro antes de expandirte.'),
 }
+const SETUP_NF6_THEIR_NOTES = {
+  1: l('Black develops flexibly but makes no central claim; Nc3 develops without revealing yours.', 'Las negras desarrollan flexiblemente, pero no reivindican el centro; Cc3 desarrolla sin revelar el tuyo.'),
+  3: l('Black prepares the kingside fianchetto, but gives up immediate central presence; g3 contests the same diagonal.', 'Las negras preparan el fianchetto de rey, pero renuncian a presencia central inmediata; g3 disputa la misma diagonal.'),
+  5: l('Black controls d4 from afar yet has no pawn centre; Bg2 challenges the long diagonal.', 'Las negras controlan d4 desde lejos pero no tienen centro de peones; Ag2 desafía la gran diagonal.'),
+  7: l('Black castles before committing, but still owes the centre an answer; e4 builds the Botvinnik clamp.', 'Las negras enrocan antes de comprometerse, pero aún deben responder al centro; e4 construye el cerrojo Botvinnik.'),
+  9: l('Black supports …e5 while staying compact, but accepts limited space; Nge2 keeps f4 available.', 'Las negras apoyan …e5 manteniéndose compactas, pero aceptan poco espacio; Cge2 deja disponible f4.'),
+  11: l('Black finally claims central space, but blocks the g7 bishop; d3 completes your wall before expansion.', 'Las negras por fin toman espacio central, pero bloquean al alfil g7; d3 completa tu muro antes de expandirte.'),
+}
 const SETUP_E6 = 'c4 e6 Nc3 d5 cxd5 exd5 d4 Nf6 Bg5 Be7 e3'
 const SETUP_E6_NOTES = {
   0: l('c4 controls d5 from the flank.', 'c4 controla d5 desde el flanco.'),
@@ -66,15 +92,30 @@ const SETUP_E6_NOTES = {
   8: l('Bg5 develops with pressure on the knight.', 'Ag5 desarrolla con presión sobre el caballo.'),
   10: l('e3 supports d4 and finishes the solid structure.', 'e3 apoya d4 y completa la estructura sólida.'),
 }
-const SETUP_D5 = 'c4 d5 cxd5 Qxd5 Nc3 Qa5 Nf3 Nf6 g3 c6 Bg2 Bf5 O-O'
+const SETUP_E6_THEIR_NOTES = {
+  1: l('Black prepares …d5 and keeps a solid centre, but blocks the c8 bishop; Nc3 watches d5.', 'Las negras preparan …d5 y mantienen un centro sólido, pero bloquean al alfil de c8; Cc3 vigila d5.'),
+  3: l('Black claims the centre directly, yet lets your flank pawn trade upward; cxd5 accepts the exchange.', 'Las negras toman directamente el centro, pero permiten que tu peón lateral se cambie bien; cxd5 acepta.'),
+  5: l('Black restores material and keeps a central pawn, but opens lines; d4 now occupies the middle.', 'Las negras recuperan material y conservan un peón central, pero abren líneas; d4 ocupa ahora el centro.'),
+  7: l('Black develops and preserves solidity, but shows the structure; Bg5 pins before the position settles.', 'Las negras desarrollan y conservan solidez, pero muestran su estructura; Ag5 clava antes de que se asiente.'),
+  9: l('Black breaks the pin and prepares castling, but defends rather than counterattacks; e3 consolidates your centre.', 'Las negras rompen la clavada y preparan el enroque, pero defienden sin contraatacar; e3 consolida tu centro.'),
+}
+const SETUP_D5 = 'c4 d5 cxd5 Qxd5 Nc3 Qa5 Nf3 Nf6 d4 c6 Bd2 Bf5 e4'
 const SETUP_D5_NOTES = {
   0: l('c4 controls d5 from the flank.', 'c4 controla d5 desde el flanco.'),
   2: l('cxd5 makes the flank pawn exchange itself for a centre pawn.', 'cxd5 hace que el peón de flanco se cambie por uno central.'),
   4: l('Nc3 attacks the exposed queen with development.', 'Cc3 ataca la dama expuesta desarrollando.'),
   6: l('Nf3 develops while Black spends time on the queen.', 'Cf3 desarrolla mientras las negras gastan tiempo con la dama.'),
-  8: l('g3 prepares the long-diagonal bishop.', 'g3 prepara el alfil de la gran diagonal.'),
-  10: l('Bg2 increases pressure on the centre.', 'Ag2 aumenta la presión sobre el centro.'),
-  12: l('Castle with a development lead.', 'Enroca con ventaja de desarrollo.'),
+  8: l('d4 claims the centre while Black’s queen is exposed.', 'd4 ocupa el centro mientras la dama negra está expuesta.'),
+  10: l('Bd2 develops and prepares to bother the queen or expand centrally.', 'Ad2 desarrolla y prepara molestar a la dama o expandirse en el centro.'),
+  12: l('e4 seizes the broad centre before Black finishes development.', 'e4 toma el centro amplio antes de que las negras completen el desarrollo.'),
+}
+const SETUP_D5_THEIR_NOTES = {
+  1: l('Black answers the flank pawn with the centre, but allows a favourable trade; cxd5 removes it.', 'Las negras responden al peón lateral con el centro, pero permiten un cambio favorable; cxd5 lo elimina.'),
+  3: l('Black recovers material with the queen, yet exposes it too early; Nc3 attacks while developing.', 'Las negras recuperan material con la dama, pero la exponen demasiado pronto; Cc3 ataca desarrollando.'),
+  5: l('Black keeps the queen active and eyes c3, but spends another move on it; Nf3 develops freely.', 'Las negras mantienen activa la dama y miran c3, pero gastan otra jugada en ella; Cf3 desarrolla gratis.'),
+  7: l('Black finally develops while the queen floats, but lags behind; d4 grabs the centre immediately.', 'Las negras por fin desarrollan con la dama flotando, pero van retrasadas; d4 toma el centro de inmediato.'),
+  9: l('Black supports the centre and opens the queen retreat, yet remains passive; Bd2 develops with purpose.', 'Las negras apoyan el centro y abren retirada a la dama, pero siguen pasivas; Ad2 desarrolla con propósito.'),
+  11: l('Black develops the bishop before …e6, but weakens b7 and lags in castling; e4 takes the centre.', 'Las negras desarrollan el alfil antes de …e6, pero debilitan b7 y retrasan el enroque; e4 toma el centro.'),
 }
 const D5_WALK = 'c4 e5 Nc3 Nf6 g3 d5 cxd5 Nxd5 Bg2'
 const D5_WALK_NOTES = {
@@ -83,6 +124,12 @@ const D5_WALK_NOTES = {
   4: l('g3 prepares the English bishop.', 'g3 prepara el alfil inglés.'),
   6: l('cxd5 exchanges the wing pawn for a central pawn.', 'cxd5 cambia el peón de flanco por uno central.'),
   8: l('Bg2 keeps pressure on the knight and long diagonal.', 'Ag2 mantiene presión sobre el caballo y la gran diagonal.'),
+}
+const D5_THEIR_NOTES = {
+  1: l('Black grabs the centre as in a Sicilian, but gives you the extra tempo; Nc3 attacks d5.', 'Las negras toman el centro como en una siciliana, pero te regalan el tiempo extra; Cc3 ataca d5.'),
+  3: l('Black develops while keeping flexibility, but delays occupying the centre; g3 prepares the questioning bishop.', 'Las negras desarrollan manteniendo flexibilidad, pero retrasan ocupar el centro; g3 prepara el alfil que hará preguntas.'),
+  5: l('Black claims the centre directly, yet lets your flank pawn trade upward; cxd5 accepts the exchange.', 'Las negras toman directamente el centro, pero permiten que tu peón lateral se cambie bien; cxd5 acepta.'),
+  7: l('Black recaptures with a piece and avoids exposing the queen, but the knight becomes a target; Bg2 presses it.', 'Las negras recapturan con pieza y evitan exponer la dama, pero el caballo se vuelve objetivo; Ag2 lo presiona.'),
 }
 const CENTRAL_ENGLISH_WALK = 'c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 Bf5'
 const CENTRAL_ENGLISH_NOTES = {
@@ -93,12 +140,20 @@ const CENTRAL_ENGLISH_NOTES = {
   8: l('e3 prepares the central break d4.', 'e3 prepara la ruptura central d4.'),
   10: l('Nge2 develops without blocking the bishop.', 'Cge2 desarrolla sin bloquear el alfil.'),
 }
+const CENTRAL_ENGLISH_THEIR_NOTES = {
+  ...SETUP_E5_THEIR_NOTES,
+  11: l('Black develops actively and eyes c2, but the king is still central; d4 opens lines against it.', 'Las negras desarrollan activamente y miran c2, pero el rey sigue central; d4 abre líneas contra él.'),
+}
 const QUEEN_TRAP_WALK = 'c4 e5 Nc3 Nf6 g3 d5 cxd5 Qxd5'
 const QUEEN_TRAP_WALK_NOTES = {
   0: l('c4 controls d5 from the flank.', 'c4 controla d5 desde el flanco.'),
   2: l('Nc3 develops and attacks d5.', 'Cc3 desarrolla y ataca d5.'),
   4: l('g3 prepares the English bishop.', 'g3 prepara el alfil inglés.'),
   6: l('cxd5 tests how Black recaptures.', 'cxd5 prueba cómo recapturan las negras.'),
+}
+const QUEEN_TRAP_THEIR_NOTES = {
+  ...D5_THEIR_NOTES,
+  7: l('Black recaptures with the queen for speed, but forgets your knight already attacks d5; Nxd5 wins it.', 'Las negras recapturan con la dama por velocidad, pero olvidan que tu caballo ya ataca d5; Cxd5 la gana.'),
 }
 
 const ENGLISH_SETUP: Lesson = {
@@ -123,8 +178,8 @@ const ENGLISH_SETUP: Lesson = {
       marks: marks('key', 'c4 d5 e4'),
       arrows: arrows('key', 'g2d5 c3d5'),
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_E5, notes: SETUP_E5_NOTES, text: l('Play the main reversed-Sicilian setup against …e5, guided move by move.', 'Juega la estructura principal de siciliana invertida contra …e5, guiado jugada a jugada.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_E5, notes: SETUP_E5_NOTES, text: l('Now rebuild the …e5 setup from memory.', 'Ahora reconstruye de memoria la estructura contra …e5.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_E5, notes: SETUP_E5_NOTES, theirNotes: SETUP_E5_THEIR_NOTES, text: l('Play the main reversed-Sicilian setup against …e5, guided move by move.', 'Juega la estructura principal de siciliana invertida contra …e5, guiado jugada a jugada.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_E5, notes: SETUP_E5_NOTES, theirNotes: SETUP_E5_THEIR_NOTES, text: l('Now rebuild the …e5 setup from memory.', 'Ahora reconstruye de memoria la estructura contra …e5.') },
     {
       kind: 'quiz',
       fen: START,
@@ -142,11 +197,11 @@ const ENGLISH_SETUP: Lesson = {
       arrows: arrows('key', 'c4d5'),
       marks: marks('key', 'd5'),
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_C5, notes: SETUP_C5_NOTES, text: l('Black copies with …c5. Follow the guided Botvinnik setup.', 'Las negras copian con …c5. Sigue la estructura Botvinnik guiada.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_C5, notes: SETUP_C5_NOTES, text: l('Repeat the symmetrical English setup from memory.', 'Repite de memoria la estructura de la Inglesa simétrica.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_NF6, notes: SETUP_NF6_NOTES, text: l('Black starts with flexible …Nf6. From memory, answer the fianchetto plan.', 'Las negras empiezan con el flexible …Cf6. De memoria, responde al plan de fianchetto.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_E6, notes: SETUP_E6_NOTES, text: l('Black chooses …e6 and …d5. From memory, exchange and occupy the centre.', 'Las negras eligen …e6 y …d5. De memoria, cambia y ocupa el centro.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_D5, notes: SETUP_D5_NOTES, text: l('Black plays …d5 immediately. From memory, punish the early queen recapture.', 'Las negras juegan …d5 inmediatamente. De memoria, castiga la recaptura temprana de dama.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_C5, notes: SETUP_C5_NOTES, theirNotes: SETUP_C5_THEIR_NOTES, text: l('Black copies with …c5. Follow the guided Botvinnik setup.', 'Las negras copian con …c5. Sigue la estructura Botvinnik guiada.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_C5, notes: SETUP_C5_NOTES, theirNotes: SETUP_C5_THEIR_NOTES, text: l('Repeat the symmetrical English setup from memory.', 'Repite de memoria la estructura de la Inglesa simétrica.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_NF6, notes: SETUP_NF6_NOTES, theirNotes: SETUP_NF6_THEIR_NOTES, text: l('Black starts with flexible …Nf6. From memory, answer the fianchetto plan.', 'Las negras empiezan con el flexible …Cf6. De memoria, responde al plan de fianchetto.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_E6, notes: SETUP_E6_NOTES, theirNotes: SETUP_E6_THEIR_NOTES, text: l('Black chooses …e6 and …d5. From memory, exchange and occupy the centre.', 'Las negras eligen …e6 y …d5. De memoria, cambia y ocupa el centro.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_D5, notes: SETUP_D5_NOTES, theirNotes: SETUP_D5_THEIR_NOTES, text: l('Black plays …d5 immediately. From memory, punish the early queen recapture.', 'Las negras juegan …d5 inmediatamente. De memoria, castiga la recaptura temprana de dama.') },
     {
       kind: 'concept',
       fen: BOTVINNIK,
@@ -298,6 +353,7 @@ export const ENGLISH: Lesson[] = [
         line: D5_WALK,
         notes: D5_WALK_NOTES,
         text: l('Rebuild the English fight for d5 from move one until the central exchange is complete.', 'Reconstruye la lucha inglesa por d5 desde la primera jugada hasta completar el cambio central.'),
+        theirNotes: D5_THEIR_NOTES,
       },
       {
         kind: 'puzzle',
@@ -430,6 +486,7 @@ export const ENGLISH: Lesson[] = [
         line: CENTRAL_ENGLISH_WALK,
         notes: CENTRAL_ENGLISH_NOTES,
         text: l('Play from move one into the reversed-Sicilian position where d4 is the key break.', 'Juega desde la primera jugada hasta la posición de siciliana invertida donde d4 es la ruptura clave.'),
+        theirNotes: CENTRAL_ENGLISH_THEIR_NOTES,
       },
       {
         kind: 'puzzle',
@@ -548,6 +605,7 @@ export const ENGLISH: Lesson[] = [
         line: QUEEN_TRAP_WALK,
         notes: QUEEN_TRAP_WALK_NOTES,
         text: l('Rebuild the central exchange from move one until Black carelessly recaptures with the queen.', 'Reconstruye el cambio central desde la primera jugada hasta que las negras recapturan descuidadamente con la dama.'),
+        theirNotes: QUEEN_TRAP_THEIR_NOTES,
       },
       {
         kind: 'puzzle',

@@ -36,6 +36,14 @@ const SETUP_MAIN_NOTES = {
   10: l('Recapture toward the centre and open the e-file.', 'Recaptura hacia el centro y abre la columna e.'),
   12: l('Nc3 invests a pawn in rapid development.', 'Cc3 invierte un peón en desarrollo rápido.'),
 }
+const SETUP_MAIN_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 becomes a target, and your Nf3 attacks it immediately.', 'Las negras toman espacio central y abren los alfiles; e5 queda como objetivo, y tu Cf3 lo ataca de inmediato.'),
+  3: l('Black defends e5 and develops, but blocks the c-pawn; Bc4 keeps pointing your bishop at f7.', 'Las negras defienden e5 y desarrollan, pero bloquean el peón c; Ac4 sigue apuntando tu alfil a f7.'),
+  5: l('Black mirrors your active bishop and eyes f2, but gives d4 a target; c3 prepares that central strike.', 'Las negras copian tu alfil activo y miran f2, pero dan un objetivo a d4; c3 prepara ese golpe central.'),
+  7: l('Black develops and attacks e4, but leaves the centre tense; your d4 strike matters more than defending passively.', 'Las negras desarrollan y atacan e4, pero dejan el centro tenso; tu golpe d4 importa más que defender pasivamente.'),
+  9: l('Black releases tension to avoid being squeezed, but opens the c3 pawn’s road; recapture toward the centre.', 'Las negras sueltan la tensión para no ser estranguladas, pero abren el camino del peón c3; recaptura hacia el centro.'),
+  11: l('Black checks to disrupt development and pin the knight; Nc3 accepts the pin because castling breaks it.', 'Las negras dan jaque para alterar el desarrollo y clavar el caballo; Cc3 acepta la clavada porque enrocar la rompe.'),
+}
 const SETUP_TK = 'e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Na5 Bb5+ c6 dxc6 bxc6 Be2'
 const SETUP_TK_NOTES = {
   0: l('e4 claims the centre immediately.', 'e4 ocupa el centro de inmediato.'),
@@ -47,6 +55,15 @@ const SETUP_TK_NOTES = {
   12: l('dxc6 tears open Black’s queenside.', 'dxc6 rompe el flanco de dama negro.'),
   14: l('Be2 keeps the bishop safe and completes development.', 'Ae2 mantiene seguro el alfil y completa el desarrollo.'),
 }
+const SETUP_TK_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 becomes a target, and your Nf3 attacks it immediately.', 'Las negras toman espacio central y abren los alfiles; e5 queda como objetivo, y tu Cf3 lo ataca de inmediato.'),
+  3: l('Black defends e5 and develops, but blocks the c-pawn; Bc4 keeps pointing your bishop at f7.', 'Las negras defienden e5 y desarrollan, pero bloquean el peón c; Ac4 sigue apuntando tu alfil a f7.'),
+  5: l('Black counterattacks e4 instead of copying, but leaves f7 tender; Ng5 exploits that before castling.', 'Las negras contraatacan e4 en vez de copiar, pero dejan tierno f7; Cg5 lo explota antes del enroque.'),
+  7: l('Black blocks the bishop and frees pieces, sacrificing a pawn for speed; exd5 keeps lines opening.', 'Las negras bloquean al alfil y liberan piezas, sacrificando un peón por velocidad; exd5 sigue abriendo líneas.'),
+  9: l('Black preserves the knight and attacks your bishop, but lands offside; Bb5+ uses the queenside confusion.', 'Las negras conservan el caballo y atacan tu alfil, pero quedan al margen; Ab5+ usa la confusión del flanco de dama.'),
+  11: l('Black tries to trap your advanced pawn and keep material, but weakens d6; dxc6 tears the structure open.', 'Las negras intentan atrapar tu peón avanzado y conservar material, pero debilitan d6; dxc6 rompe la estructura.'),
+  13: l('Black keeps pieces active at the cost of broken pawns; Be2 completes development before they untangle.', 'Las negras conservan piezas activas a costa de peones rotos; Ae2 completa el desarrollo antes de que se desenreden.'),
+}
 const SETUP_BE7 = 'e4 e5 Nf3 Nc6 Bc4 Be7 d4 exd4 Nxd4 Nf6 Nc3 O-O O-O'
 const SETUP_BE7_NOTES = {
   0: l('e4 claims the centre immediately.', 'e4 ocupa el centro de inmediato.'),
@@ -56,6 +73,14 @@ const SETUP_BE7_NOTES = {
   8: l('Nxd4 centralizes the knight and keeps pressure.', 'Cxd4 centraliza el caballo y mantiene la presión.'),
   10: l('Nc3 develops and protects the advanced knight.', 'Cc3 desarrolla y protege el caballo avanzado.'),
   12: l('Castle: your king leaves the open centre.', 'Enroca: tu rey abandona el centro abierto.'),
+}
+const SETUP_BE7_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 becomes a target, and your Nf3 attacks it immediately.', 'Las negras toman espacio central y abren los alfiles; e5 queda como objetivo, y tu Cf3 lo ataca de inmediato.'),
+  3: l('Black defends e5 and develops, but blocks the c-pawn; Bc4 keeps pointing your bishop at f7.', 'Las negras defienden e5 y desarrollan, pero bloquean el peón c; Ac4 sigue apuntando tu alfil a f7.'),
+  5: l('Black chooses a solid bishop and avoids theory, but passes on counterplay; d4 claims the free centre.', 'Las negras eligen un alfil sólido y evitan teoría, pero renuncian al contrajuego; d4 toma el centro libre.'),
+  7: l('Black exchanges before being overrun, yet cedes central influence; Nxd4 develops your knight with tempo.', 'Las negras cambian antes de ser arrolladas, pero ceden influencia central; Cxd4 desarrolla tu caballo con tiempo.'),
+  9: l('Black finally attacks e4 and develops, but remains cramped; Nc3 protects everything without slowing down.', 'Las negras por fin atacan e4 y desarrollan, pero siguen apretadas; Cc3 lo protege todo sin frenarse.'),
+  11: l('Black secures the king before counterattacking, but concedes you the first move; castle too and keep pressure.', 'Las negras aseguran al rey antes de contraatacar, pero te conceden la iniciativa; enroca también y mantén presión.'),
 }
 const SETUP_D6 = 'e4 e5 Nf3 Nc6 Bc4 d6 d4 exd4 Nxd4 Nf6 Nc3 Be7 O-O'
 const SETUP_D6_NOTES = {
@@ -67,6 +92,14 @@ const SETUP_D6_NOTES = {
   10: l('Nc3 develops and reinforces the centre.', 'Cc3 desarrolla y refuerza el centro.'),
   12: l('Castle before opening more lines.', 'Enroca antes de abrir más líneas.'),
 }
+const SETUP_D6_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 becomes a target, and your Nf3 attacks it immediately.', 'Las negras toman espacio central y abren los alfiles; e5 queda como objetivo, y tu Cf3 lo ataca de inmediato.'),
+  3: l('Black defends e5 and develops, but blocks the c-pawn; Bc4 keeps pointing your bishop at f7.', 'Las negras defienden e5 y desarrollan, pero bloquean el peón c; Ac4 sigue apuntando tu alfil a f7.'),
+  5: l('Black reinforces e5 and stays solid, but locks the dark bishop behind pawns; d4 exploits the passivity.', 'Las negras refuerzan e5 y se mantienen sólidas, pero encierran al alfil de casillas oscuras; d4 explota la pasividad.'),
+  7: l('Black exchanges before being overrun, yet cedes central influence; Nxd4 develops your knight with tempo.', 'Las negras cambian antes de ser arrolladas, pero ceden influencia central; Cxd4 desarrolla tu caballo con tiempo.'),
+  9: l('Black finally attacks e4 and develops, but remains cramped; Nc3 protects everything without slowing down.', 'Las negras por fin atacan e4 y desarrollan, pero siguen apretadas; Cc3 lo protege todo sin frenarse.'),
+  11: l('Black finishes development modestly, but accepts less space; castle before opening even more lines.', 'Las negras terminan modestamente el desarrollo, pero aceptan menos espacio; enroca antes de abrir más líneas.'),
+}
 const SETUP_G6 = 'e4 e5 Nf3 Nc6 Bc4 g6 c3 Bg7 d4 exd4 cxd4 d6 Nc3'
 const SETUP_G6_NOTES = {
   0: l('e4 claims the centre immediately.', 'e4 ocupa el centro de inmediato.'),
@@ -76,6 +109,14 @@ const SETUP_G6_NOTES = {
   8: l('d4 occupies the middle before Black is organised.', 'd4 ocupa el centro antes de que las negras se organicen.'),
   10: l('Recapture toward the centre.', 'Recaptura hacia el centro.'),
   12: l('Nc3 develops and defends your broad centre.', 'Cc3 desarrolla y defiende tu centro amplio.'),
+}
+const SETUP_G6_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 becomes a target, and your Nf3 attacks it immediately.', 'Las negras toman espacio central y abren los alfiles; e5 queda como objetivo, y tu Cf3 lo ataca de inmediato.'),
+  3: l('Black defends e5 and develops, but blocks the c-pawn; Bc4 keeps pointing your bishop at f7.', 'Las negras defienden e5 y desarrollan, pero bloquean el peón c; Ac4 sigue apuntando tu alfil a f7.'),
+  5: l('Black prepares a fianchetto and long diagonal, but spends time away from the centre; c3 readies d4.', 'Las negras preparan un fianchetto y la gran diagonal, pero gastan tiempo fuera del centro; c3 prepara d4.'),
+  7: l('Black develops the bishop toward the long diagonal, yet stays passive; d4 takes the middle.', 'Las negras desarrollan el alfil hacia la gran diagonal, pero siguen pasivas; d4 toma el centro.'),
+  9: l('Black releases tension to avoid being squeezed, but opens the c3 pawn’s road; recapture toward the centre.', 'Las negras sueltan la tensión para no ser estranguladas, pero abren el camino del peón c3; recaptura hacia el centro.'),
+  11: l('Black consolidates e5 and finishes development, but remains cramped; Nc3 protects your broad centre.', 'Las negras consolidan e5 y terminan el desarrollo, pero siguen apretadas; Cc3 protege tu centro amplio.'),
 }
 const CENTRAL_WALK = 'e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O'
 const CENTRAL_WALK_NOTES = {
@@ -87,6 +128,21 @@ const CENTRAL_WALK_NOTES = {
   10: l('Recapture toward the centre.', 'Recaptura hacia el centro.'),
   12: l('Nc3 develops with the threat of central pressure.', 'Cc3 desarrolla con amenaza de presión central.'),
   14: l('Castle and let the open e-file work.', 'Enroca y deja trabajar a la columna e abierta.'),
+}
+const CENTRAL_THEIR_NOTES = {
+  ...SETUP_MAIN_THEIR_NOTES,
+  13: l('Black grabs a pawn and centralises the knight, but falls behind in development; castle and open the e-file.', 'Las negras toman un peón y centralizan el caballo, pero se atrasan en desarrollo; enroca y abre la columna e.'),
+}
+const D5_THEIR_NOTES = {
+  ...CENTRAL_THEIR_NOTES,
+  15: l('Black removes the attacking knight and wins material, but tangles pieces; d5 hits before they coordinate.', 'Las negras eliminan el caballo atacante y ganan material, pero enredan piezas; d5 golpea antes de que se coordinen.'),
+}
+const FRIED_THEIR_NOTES = {
+  1: l('Black claims centre space and opens the bishops; e5 becomes a target, and your Nf3 attacks it immediately.', 'Las negras toman espacio central y abren los alfiles; e5 queda como objetivo, y tu Cf3 lo ataca de inmediato.'),
+  3: l('Black defends e5 and develops, but blocks the c-pawn; Bc4 keeps pointing your bishop at f7.', 'Las negras defienden e5 y desarrollan, pero bloquean el peón c; Ac4 sigue apuntando tu alfil a f7.'),
+  5: l('Black counterattacks e4 instead of copying, but leaves f7 tender; Ng5 exploits that before castling.', 'Las negras contraatacan e4 en vez de copiar, pero dejan tierno f7; Cg5 lo explota antes del enroque.'),
+  7: l('Black blocks the bishop and frees pieces, sacrificing a pawn for speed; exd5 keeps lines opening.', 'Las negras bloquean al alfil y liberan piezas, sacrificando un peón por velocidad; exd5 sigue abriendo líneas.'),
+  9: l('Black recovers material with the knight, but walks onto the f7 firing line; Nxf7 drags the king outward.', 'Las negras recuperan material con el caballo, pero entran en la línea de fuego de f7; Cxf7 arrastra al rey fuera.'),
 }
 const D5_WALK = 'e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O Bxc3'
 const FRIED_WALK = 'e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Nxd5'
@@ -120,8 +176,8 @@ const ITALIAN_SETUP: Lesson = {
       arrows: [...arrows('key', 'c4f7'), ...arrows('plan', 'c2c3 d2d4')],
       marks: marks('key', 'd4 f7'),
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, text: l('Play the main Italian setup against …Bc5. Follow every arrow and read the reason.', 'Juega la estructura principal contra …Ac5. Sigue cada flecha y lee la razón.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, text: l('Now rebuild the same …Bc5 line from memory.', 'Ahora reconstruye de memoria la misma línea de …Ac5.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Play the main Italian setup against …Bc5. Follow every arrow and read the reason.', 'Juega la estructura principal contra …Ac5. Sigue cada flecha y lee la razón.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Now rebuild the same …Bc5 line from memory.', 'Ahora reconstruye de memoria la misma línea de …Ac5.') },
     {
       kind: 'quiz',
       fen: after('e4 e5'),
@@ -138,11 +194,11 @@ const ITALIAN_SETUP: Lesson = {
       ),
       arrows: [...arrows('key', 'g1f3'), ...arrows('threat', 'f3e5')],
     },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_TK, notes: SETUP_TK_NOTES, text: l('Black chooses the Two Knights with …Nf6. Follow the guided moves through the sharp main line.', 'Las negras eligen el Dos Caballos con …Cf6. Sigue las jugadas guiadas por la línea principal aguda.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_TK, notes: SETUP_TK_NOTES, text: l('Repeat the Two Knights line from memory.', 'Repite de memoria la línea del Dos Caballos.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_BE7, notes: SETUP_BE7_NOTES, text: l('Black defends quietly with …Be7. From memory, strike the centre cleanly.', 'Las negras defienden tranquilamente con …Ae7. De memoria, golpea el centro con limpieza.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_D6, notes: SETUP_D6_NOTES, text: l('Black chooses passive …d6. From memory, use the extra freedom in the centre.', 'Las negras eligen el pasivo …d6. De memoria, usa la libertad extra en el centro.') },
-    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_G6, notes: SETUP_G6_NOTES, text: l('Black fianchettoes with …g6. From memory, build the broad centre.', 'Las negras fianchettan con …g6. De memoria, construye el centro amplio.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'guided', line: SETUP_TK, notes: SETUP_TK_NOTES, theirNotes: SETUP_TK_THEIR_NOTES, text: l('Black chooses the Two Knights with …Nf6. Follow the guided moves through the sharp main line.', 'Las negras eligen el Dos Caballos con …Cf6. Sigue las jugadas guiadas por la línea principal aguda.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_TK, notes: SETUP_TK_NOTES, theirNotes: SETUP_TK_THEIR_NOTES, text: l('Repeat the Two Knights line from memory.', 'Repite de memoria la línea del Dos Caballos.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_BE7, notes: SETUP_BE7_NOTES, theirNotes: SETUP_BE7_THEIR_NOTES, text: l('Black defends quietly with …Be7. From memory, strike the centre cleanly.', 'Las negras defienden tranquilamente con …Ae7. De memoria, golpea el centro con limpieza.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_D6, notes: SETUP_D6_NOTES, theirNotes: SETUP_D6_THEIR_NOTES, text: l('Black chooses passive …d6. From memory, use the extra freedom in the centre.', 'Las negras eligen el pasivo …d6. De memoria, usa la libertad extra en el centro.') },
+    { kind: 'walk', fen: INITIAL, side: 'w', mode: 'recall', line: SETUP_G6, notes: SETUP_G6_NOTES, theirNotes: SETUP_G6_THEIR_NOTES, text: l('Black fianchettoes with …g6. From memory, build the broad centre.', 'Las negras fianchettan con …g6. De memoria, construye el centro amplio.') },
     {
       kind: 'concept',
       fen: SETUP_TARGET,
@@ -279,6 +335,7 @@ export const ITALIAN: Lesson[] = [
         mode: 'recall',
         line: CENTRAL_WALK,
         notes: CENTRAL_WALK_NOTES,
+        theirNotes: CENTRAL_THEIR_NOTES,
         text: l('Rebuild the central Italian from move one, right into the open-e-file position.', 'Reconstruye la Italiana central desde la primera jugada hasta la posición de la columna e abierta.'),
       },
       {
@@ -401,6 +458,7 @@ export const ITALIAN: Lesson[] = [
         line: D5_WALK,
         notes: CENTRAL_WALK_NOTES,
         text: l('Play from move one into the tangled central position where d5 becomes the key break.', 'Juega desde la primera jugada hasta la enredada posición central donde d5 es la ruptura clave.'),
+        theirNotes: D5_THEIR_NOTES,
       },
       {
         kind: 'puzzle',
@@ -510,6 +568,7 @@ export const ITALIAN: Lesson[] = [
         line: FRIED_WALK,
         notes: FRIED_WALK_NOTES,
         text: l('Rebuild the Two Knights path from move one until Black walks into the Fried Liver position.', 'Reconstruye el camino del Dos Caballos desde la primera jugada hasta que las negras caen en el Hígado Frito.'),
+        theirNotes: FRIED_THEIR_NOTES,
       },
       {
         kind: 'puzzle',

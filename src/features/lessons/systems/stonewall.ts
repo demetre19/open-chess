@@ -45,8 +45,8 @@ const SW_DELAYED_NOTES = {
   2: SW_MAIN_NOTES[2],
   4: SW_MAIN_NOTES[4],
   6: SW_MAIN_NOTES[6],
-  8: SW_MAIN_NOTES[10],
-  10: SW_MAIN_NOTES[12],
+  8: l('Not automatic c3: d4 is not attacked yet, so Nf3 develops first; c3 appears exactly when …c5 arrives.', 'No el automático c3: d4 aún no está atacado, así que Cf3 desarrolla primero; c3 aparece justo cuando llega …c5.'),
+  10: l('With d4 still unchallenged, castle now; c3 is saved for the moment …c5 actually attacks your base.', 'Con d4 todavía sin desafiar, enroca ahora; c3 se guarda para el momento en que …c5 ataque tu base.'),
   12: SW_MAIN_NOTES[8],
   14: SW_MAIN_NOTES[14],
 }
@@ -54,7 +54,7 @@ const SW_KID_NOTES = {
   0: SW_MAIN_NOTES[0],
   2: SW_MAIN_NOTES[2],
   4: SW_MAIN_NOTES[4],
-  6: l('Black fianchettoes, so c3 first supports a different central plan.', 'Las negras fianchettan, así que c3 primero apoya otro plan central.'),
+  6: l('Not f4 here: without …d5 the wall has no target, so c3 supports d4 and prepares the e4 space grab.', 'Aquí no f4: sin …d5 el muro no tiene objetivo, así que c3 apoya d4 y prepara la conquista de espacio e4.'),
   8: l('The knight still comes to d2, keeping e4 and c4 covered.', 'El caballo sigue yendo a d2, cubriendo e4 y c4.'),
   10: l('Without a black pawn on d5, forget f4: e4 is the correct space grab.', 'Sin peón negro en d5, olvida f4: e4 es la conquista correcta de espacio.'),
 }
@@ -68,6 +68,58 @@ const SW_NG6_NOTES = {
   16: SW_R3_NOTES[16],
   18: l('The queen joins the attack before the rook. Black must already worry about h7.', 'La dama se une al ataque antes que la torre. Las negras ya deben preocuparse por h7.'),
   20: l('Step into h6: the queen pins down g6 and waits for the tactical trigger.', 'Entra en h6: la dama inmoviliza g6 y espera el detonante táctico.'),
+}
+const SW_MAIN_THEIRS = {
+  1: l('Black claims the centre first; it commits the d-pawn early, and e3 quietly reinforces your own central brick.', 'Las negras toman primero el centro; comprometen pronto el peón d, y e3 refuerza en silencio tu propio ladrillo central.'),
+  3: l('Black develops and fights for e4; it does not yet challenge d4, so Bd3 takes aim at the kingside.', 'Las negras desarrollan y luchan por e4; aún no desafían d4, así que Ad3 apunta al flanco de rey.'),
+  5: l('Black supports d5 and frees the f8-bishop; the c8-bishop becomes locked in, while f4 grabs control of e5.', 'Las negras apoyan d5 y liberan el alfil f8; el alfil c8 queda encerrado, mientras f4 conquista el control de e5.'),
+  7: l('Black attacks your d4 base before you finish the wall; it creates central tension, and c3 keeps the bricks locked together.', 'Las negras atacan tu base d4 antes de que completes el muro; crean tensión central, y c3 mantiene unidos los ladrillos.'),
+  9: l('Black increases pressure on d4 and eyes e5; it spends another tempo, while Nf3 defends and completes development.', 'Las negras aumentan la presión sobre d4 y miran e5; gastan otro tiempo, mientras Cf3 defiende y completa el desarrollo.'),
+  11: l('Black develops defensively and prepares castling; it chooses passivity over immediate counterplay, so you castle with the wall intact.', 'Las negras desarrollan defensivamente y preparan el enroque; eligen pasividad en vez de contrajuego inmediato, así que enrocas con el muro intacto.'),
+  13: l('Black secures the king before counterattacking; it also gives your bishop a clear target, and Nbd2 covers e4.', 'Las negras ponen seguro al rey antes de contraatacar; también dan un objetivo claro a tu alfil, y Cbd2 cubre e4.'),
+  15: l('Black reinforces c5 and watches f4 from c7; the queen commits early, while Ne5 next claims the wall’s reward.', 'Las negras refuerzan c5 y vigilan f4 desde c7; la dama se compromete pronto, mientras Ce5 reclamará la recompensa del muro.'),
+}
+const SW_KID_THEIRS = {
+  1: l('Black develops flexibly and delays ...d5; it concedes central space, so e3 prepares your own central build.', 'Las negras desarrollan con flexibilidad y retrasan ...d5; ceden espacio central, así que e3 prepara tu propia construcción.'),
+  3: l('Black chooses a fianchetto instead of ...d5; it concedes central space, so Bd3 still develops with attacking intent.', 'Las negras eligen fianchetto en vez de ...d5; ceden espacio central, así que Ad3 sigue desarrollándose con intención atacante.'),
+  5: l('Black pressures the centre from the long diagonal; it delays direct confrontation, and c3 prepares a flexible expansion.', 'Las negras presionan el centro desde la gran diagonal; retrasan el choque directo, y c3 prepara una expansión flexible.'),
+  7: l('Black castles before committing the centre; it reveals little, so Nd2 keeps every central option protected.', 'Las negras enrocan antes de comprometer el centro; revelan poco, así que Cd2 protege todas las opciones centrales.'),
+  9: l('Black supports ...e5 without blocking the bishop; it stays cramped, and e4 takes the free central space.', 'Las negras apoyan ...e5 sin bloquear al alfil; siguen estrechas, y e4 toma el espacio central libre.'),
+  11: l('Black finishes development and supports ...e5; it remains passive, while your broad centre already dictates the game.', 'Las negras completan el desarrollo y apoyan ...e5; siguen pasivas, mientras tu amplio centro ya dicta la partida.'),
+}
+const SW_CLASSICAL_THEIRS = {
+  1: SW_MAIN_THEIRS[1],
+  3: SW_MAIN_THEIRS[3],
+  5: SW_MAIN_THEIRS[5],
+  7: l('Black develops first and keeps ...c5 in reserve; it gives you a tempo, so Nf3 continues the normal wall.', 'Las negras desarrollan primero y guardan ...c5 en reserva; te regalan un tiempo, así que Cf3 continúa el muro normal.'),
+  9: l('Black castles before opening central tension; the king is safe but fixed as a target, and castling yourself keeps the build smooth.', 'Las negras enrocan antes de abrir la tensión central; el rey está seguro pero fijo como objetivo, y enrocar tú mantiene fluida la construcción.'),
+  11: l('Black finally attacks d4 after castling; the delayed tension costs time, and c3 keeps your centre intact.', 'Las negras por fin atacan d4 tras enrocar; la tensión retrasada cuesta tiempo, y c3 mantiene intacto tu centro.'),
+  13: l('Black reinforces the central attack; it leaves the kingside passive, while Nbd2 protects e4 and finishes the setup.', 'Las negras refuerzan el ataque central; dejan pasivo el flanco de rey, mientras Cbd2 protege e4 y termina la estructura.'),
+  15: SW_MAIN_THEIRS[15],
+}
+const SW_BD6_THEIRS = {
+  ...SW_CLASSICAL_THEIRS,
+  7: l('Black chooses the active bishop and eyes your wall; it exposes the bishop to central tension, so Nf3 simply continues development.', 'Las negras eligen el alfil activo y miran tu muro; exponen el alfil a la tensión central, así que Cf3 simplemente sigue desarrollando.'),
+}
+const SW_B6_THEIRS = {
+  1: SW_MAIN_THEIRS[1],
+  3: SW_MAIN_THEIRS[3],
+  5: SW_MAIN_THEIRS[5],
+  7: SW_MAIN_THEIRS[7],
+  9: l('Black prepares ...Bb7 to pressure e4 and the long diagonal; it slows the attack on d4, so Nf3 develops calmly.', 'Las negras preparan ...Ab7 para presionar e4 y la gran diagonal; ralentizan el ataque a d4, así que Cf3 desarrolla con calma.'),
+  11: l('Black points the bishop at e4 and the centre; it is slow, and castling keeps your build untouched.', 'Las negras apuntan el alfil a e4 y al centro; es lento, y el enroque mantiene intacta tu construcción.'),
+  13: l('Black finishes the defensive bishop while the centre stays tense; it is passive, and Nbd2 completes your piece coordination.', 'Las negras completan el alfil defensivo con el centro en tensión; es pasivo, y Cbd2 termina la coordinación de tus piezas.'),
+  15: l('Black finally secures the king; the counterplay arrived late, while your completed wall is ready for Ne5.', 'Las negras por fin ponen seguro al rey; el contrajuego llegó tarde, mientras tu muro completo está listo para Ce5.'),
+}
+const SW_R3_THEIRS = {
+  ...SW_MAIN_THEIRS,
+  17: l('Black defends c6 and finishes development; the bishop stays passive, and Rf3 begins the rook lift your wall prepared.', 'Las negras defienden c6 y terminan el desarrollo; el alfil queda pasivo, y Tf3 inicia la subida de torre preparada por tu muro.'),
+}
+const SW_NG6_THEIRS = {
+  ...SW_MAIN_THEIRS,
+  17: l('Black retreats the knight to defend g7 and challenge e5; it abandons f6, so Qh5 exploits the missing defender.', 'Las negras retiran el caballo para defender g7 y desafiar e5; abandonan f6, así que Dh5 explota al defensor ausente.'),
+  19: l('Black pushes the queen back and shields h7; it weakens the dark squares, so Qh6 fixes that weakness.', 'Las negras expulsan a la dama y protegen h7; debilitan las casillas negras, así que Dh6 fija esa debilidad.'),
+  21: l('Black attacks your knight and opens an escape square; it exposes e6 and g6, exactly what your next tactic punishes.', 'Las negras atacan tu caballo y abren una casilla de escape; exponen e6 y g6, justo lo que castiga tu próxima táctica.'),
 }
 
 const STONEWALL_SETUP: Lesson = {
@@ -91,8 +143,8 @@ const STONEWALL_SETUP: Lesson = {
       ),
       marks: marks('key', 'c3 d4 e3 f4 e5'),
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, text: l('Play the whole wall — follow the arrows and read why every move matters.', 'Juega todo el muro: sigue las flechas y lee por qué importa cada jugada.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, text: l('Now from memory. Same wall, no arrows.', 'Ahora de memoria. El mismo muro, sin flechas.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, theirNotes: SW_MAIN_THEIRS, text: l('Play the whole wall — follow the arrows and read why every move matters.', 'Juega todo el muro: sigue las flechas y lee por qué importa cada jugada.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_SETUP_LINE, notes: SW_MAIN_NOTES, theirNotes: SW_MAIN_THEIRS, text: l('Now from memory. Same wall, no arrows.', 'Ahora de memoria. El mismo muro, sin flechas.') },
     {
       kind: 'quiz',
       fen: after('d4 d5 e3 Nf6 Bd3 e6'),
@@ -109,11 +161,11 @@ const STONEWALL_SETUP: Lesson = {
       ),
       arrows: [...arrows('key', 'f2f4'), ...arrows('route', 'g1f3')],
     },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: SW_KID_LINE, notes: SW_KID_NOTES, text: l('Black chooses …g6 and no …d5. Follow the arrows: the Stonewall becomes a central space grab.', 'Las negras eligen …g6 y no …d5. Sigue las flechas: el Stonewall se convierte en conquista central.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_KID_LINE, notes: SW_KID_NOTES, text: l('The …g6 move order from memory.', 'El orden con …g6 de memoria.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_CLASSICAL_LINE, notes: SW_DELAYED_NOTES, text: l('Black develops …Be7 before …c5. From memory — same wall, different timing.', 'Las negras desarrollan …Ae7 antes de …c5. De memoria: mismo muro, otro ritmo.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_BD6_LINE, notes: SW_DELAYED_NOTES, text: l('Black uses the more active …Bd6. From memory — keep the same priorities.', 'Las negras usan la más activa …Ad6. De memoria: mantén las mismas prioridades.') },
-    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_B6_LINE, notes: SW_MAIN_NOTES, text: l('Black fianchettoes with …b6 after …c5. From memory — the wall does not change.', 'Las negras fianchettan con …b6 tras …c5. De memoria: el muro no cambia.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'guided', line: SW_KID_LINE, notes: SW_KID_NOTES, theirNotes: SW_KID_THEIRS, text: l('Black chooses …g6 and no …d5. Follow the arrows: the Stonewall becomes a central space grab.', 'Las negras eligen …g6 y no …d5. Sigue las flechas: el Stonewall se convierte en conquista central.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_KID_LINE, notes: SW_KID_NOTES, theirNotes: SW_KID_THEIRS, text: l('The …g6 move order from memory.', 'El orden con …g6 de memoria.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_CLASSICAL_LINE, notes: SW_DELAYED_NOTES, theirNotes: SW_CLASSICAL_THEIRS, text: l('Black develops …Be7 before …c5. From memory — same wall, different timing.', 'Las negras desarrollan …Ae7 antes de …c5. De memoria: mismo muro, otro ritmo.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_BD6_LINE, notes: SW_DELAYED_NOTES, theirNotes: SW_BD6_THEIRS, text: l('Black uses the more active …Bd6. From memory — keep the same priorities.', 'Las negras usan la más activa …Ad6. De memoria: mantén las mismas prioridades.') },
+    { kind: 'walk', fen: HOME, side: 'w', mode: 'recall', line: SW_B6_LINE, notes: SW_MAIN_NOTES, theirNotes: SW_B6_THEIRS, text: l('Black fianchettoes with …b6 after …c5. From memory — the wall does not change.', 'Las negras fianchettan con …b6 tras …c5. De memoria: el muro no cambia.') },
     {
       kind: 'concept',
       fen: SW_TARGET,
@@ -240,6 +292,7 @@ export const STONEWALL: Lesson[] = [
         mode: 'recall',
         line: SW_SETUP_LINE,
         notes: SW_MAIN_NOTES,
+        theirNotes: SW_MAIN_THEIRS,
         text: l('Get there yourself: build the dream Stonewall position from move one, without help.', 'Llega tú mismo: construye la posición soñada del Stonewall desde la primera jugada, sin ayuda.'),
       },
       {
@@ -378,6 +431,7 @@ export const STONEWALL: Lesson[] = [
         mode: 'recall',
         line: SW_R3_WALK,
         notes: SW_R3_NOTES,
+        theirNotes: SW_R3_THEIRS,
         text: l('Get there yourself: build the wall, plant the knight and lift the rook from the starting position.', 'Llega tú mismo: construye el muro, planta el caballo y sube la torre desde la posición inicial.'),
       },
       {
@@ -497,6 +551,7 @@ export const STONEWALL: Lesson[] = [
         mode: 'recall',
         line: SW_NG6_WALK,
         notes: SW_NG6_NOTES,
+        theirNotes: SW_NG6_THEIRS,
         text: l('Get there yourself: reach the queen-and-knight attacking position that makes Nxg6 possible.', 'Llega tú mismo: alcanza la posición de ataque con dama y caballo que hace posible Cxg6.'),
       },
       {

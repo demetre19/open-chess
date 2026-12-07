@@ -42,6 +42,14 @@
           "6": "cxd5 cambia il pedone laterale con un pedone centrale.",
           "8": "Bg2 mantiene la pressione sul cavallo e sulla grande diagonale."
         }
+      },
+      "theirNotes": {
+        "9": {
+          "1": "Il Nero occupa il centro come in una Siciliana, ma ti regala il tempo in più; Nc3 attacca d5.",
+          "3": "Il Nero sviluppa mantenendo flessibilità, ma ritarda l'occupazione del centro; g3 prepara l'alfiere che metterà pressione.",
+          "5": "Il Nero occupa direttamente il centro, ma lascia che il tuo pedone laterale cambi in salita; cxd5 accetta il cambio.",
+          "7": "Il Nero riprende con un pezzo ed evita di esporre la donna, ma il cavallo diventa un bersaglio; Bg2 lo pressa."
+        }
       }
     },
     "english-2": {
@@ -88,6 +96,16 @@
           "8": "e3 prepara la rottura centrale d4.",
           "10": "Nge2 sviluppa senza bloccare l'alfiere."
         }
+      },
+      "theirNotes": {
+        "8": {
+          "1": "Il Nero occupa il centro come in una Siciliana, ma ti regala il tempo in più; Nc3 attacca d5.",
+          "3": "Il Nero sviluppa mantenendo flessibilità, ma ritarda l'occupazione del centro; g3 prepara l'alfiere che metterà pressione.",
+          "5": "Il Nero sviluppa naturalmente e sostiene e5, ma lascia d5 debole; Bg2 aumenta la pressione.",
+          "7": "Il Nero sviluppa attivamente verso f2, ma impegna l'alfiere prima dell'arrocco; e3 sostiene con calma d4.",
+          "9": "Il Nero protegge e5 e apre l'alfiere in c8, ma resta compresso; Nge2 mantiene la tua posizione elastica.",
+          "11": "Il Nero sviluppa attivamente e punta c2, ma il re è ancora al centro; d4 apre linee contro di esso."
+        }
       }
     },
     "english-3": {
@@ -125,6 +143,14 @@
           "2": "Nc3 sviluppa e attacca d5.",
           "4": "g3 prepara l'alfiere dell'Inglese.",
           "6": "cxd5 mette alla prova il modo in cui il Nero riprende."
+        }
+      },
+      "theirNotes": {
+        "7": {
+          "1": "Il Nero occupa il centro come in una Siciliana, ma ti regala il tempo in più; Nc3 attacca d5.",
+          "3": "Il Nero sviluppa mantenendo flessibilità, ma ritarda l'occupazione del centro; g3 prepara l'alfiere che metterà pressione.",
+          "5": "Il Nero occupa direttamente il centro, ma lascia che il tuo pedone laterale cambi in salita; cxd5 accetta il cambio.",
+          "7": "Il Nero riprende di donna per velocità, ma dimentica che il tuo cavallo attacca già d5; Nxd5 vince tutto."
         }
       }
     },
@@ -214,9 +240,70 @@
           "2": "cxd5 fa sì che il pedone laterale si cambi con un pedone centrale.",
           "4": "Nc3 attacca la donna esposta sviluppando.",
           "6": "Nf3 sviluppa mentre il Nero perde tempo con la donna.",
-          "8": "g3 prepara l'alfiere della grande diagonale.",
-          "10": "Bg2 aumenta la pressione sul centro.",
-          "12": "Arrocca con un vantaggio di sviluppo."
+          "8": "d4 conquista il centro mentre la donna del Nero è esposta.",
+          "10": "Bd2 sviluppa un pezzo e prepara a dare fastidio alla donna o a espandersi al centro.",
+          "12": "e4 occupa il centro ampio prima che il Nero completi lo sviluppo."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Il Nero occupa il centro come in una Siciliana, ma ti regala il tempo in più; Nc3 attacca d5.",
+          "3": "Il Nero sviluppa mantenendo flessibilità, ma ritarda l'occupazione del centro; g3 prepara l'alfiere che metterà pressione.",
+          "5": "Il Nero sviluppa naturalmente e sostiene e5, ma lascia d5 debole; Bg2 aumenta la pressione.",
+          "7": "Il Nero sviluppa attivamente verso f2, ma impegna l'alfiere prima dell'arrocco; e3 sostiene con calma d4.",
+          "9": "Il Nero protegge e5 e apre l'alfiere in c8, ma resta compresso; Nge2 mantiene la tua posizione elastica.",
+          "11": "Il Nero mette in sicurezza il re prima che la tensione centrale esploda, ma ti lascia la prima scelta; arrocca anche tu."
+        },
+        "2": {
+          "1": "Il Nero occupa il centro come in una Siciliana, ma ti regala il tempo in più; Nc3 attacca d5.",
+          "3": "Il Nero sviluppa mantenendo flessibilità, ma ritarda l'occupazione del centro; g3 prepara l'alfiere che metterà pressione.",
+          "5": "Il Nero sviluppa naturalmente e sostiene e5, ma lascia d5 debole; Bg2 aumenta la pressione.",
+          "7": "Il Nero sviluppa attivamente verso f2, ma impegna l'alfiere prima dell'arrocco; e3 sostiene con calma d4.",
+          "9": "Il Nero protegge e5 e apre l'alfiere in c8, ma resta compresso; Nge2 mantiene la tua posizione elastica.",
+          "11": "Il Nero mette in sicurezza il re prima che la tensione centrale esploda, ma ti lascia la prima scelta; arrocca anche tu."
+        },
+        "4": {
+          "1": "Il Nero copia la tua pressione sul fianco e contesta d4, ma imita senza il vantaggio del tratto; Nc3 sviluppa per primo.",
+          "3": "Il Nero sviluppa verso d4 e mantiene la simmetria, ma copia passivamente; g3 prepara la tua pressione sulla grande diagonale.",
+          "5": "Il Nero costruisce lo stesso fianchetto e ritarda lo scontro centrale; Bg2 lo affronta sulla diagonale.",
+          "7": "Il Nero completa lo specchio e controlla d4, ma continua a reagire; e4 rivendica la morsa di Botvinnik.",
+          "9": "Il Nero sostiene le idee di …e5 e apre l'alfiere, ma resta indietro in spazio; Nge2 preserva la flessibilità.",
+          "11": "Il Nero occupa spazio centrale e copia la tua morsa, ma crea un bersaglio fisso; d3 completa il tuo muro.",
+          "13": "Il Nero sviluppa copiando la rotta del tuo cavallo, ma resta reattivo; l'arrocco finisce per primo.",
+          "15": "Il Nero arrocca nella struttura simmetrica, ma non ha un piano indipendente; il tuo tempo in più sceglie la rottura."
+        },
+        "5": {
+          "1": "Il Nero copia la tua pressione sul fianco e contesta d4, ma imita senza il vantaggio del tratto; Nc3 sviluppa per primo.",
+          "3": "Il Nero sviluppa verso d4 e mantiene la simmetria, ma copia passivamente; g3 prepara la tua pressione sulla grande diagonale.",
+          "5": "Il Nero costruisce lo stesso fianchetto e ritarda lo scontro centrale; Bg2 lo affronta sulla diagonale.",
+          "7": "Il Nero completa lo specchio e controlla d4, ma continua a reagire; e4 rivendica la morsa di Botvinnik.",
+          "9": "Il Nero sostiene le idee di …e5 e apre l'alfiere, ma resta indietro in spazio; Nge2 preserva la flessibilità.",
+          "11": "Il Nero occupa spazio centrale e copia la tua morsa, ma crea un bersaglio fisso; d3 completa il tuo muro.",
+          "13": "Il Nero sviluppa copiando la rotta del tuo cavallo, ma resta reattivo; l'arrocco finisce per primo.",
+          "15": "Il Nero arrocca nella struttura simmetrica, ma non ha un piano indipendente; il tuo tempo in più sceglie la rottura."
+        },
+        "6": {
+          "1": "Il Nero sviluppa in modo flessibile ma non rivendica il centro; Nc3 sviluppa senza rivelare il tuo piano.",
+          "3": "Il Nero prepara il fianchetto sul lato di re, ma rinuncia alla presenza centrale immediata; g3 contesta la stessa diagonale.",
+          "5": "Il Nero controlla d4 da lontano ma non ha un centro di pedoni; Bg2 contesta la grande diagonale.",
+          "7": "Il Nero arrocca prima di impegnarsi, ma deve ancora una risposta al centro; e4 costruisce la morsa di Botvinnik.",
+          "9": "Il Nero sostiene …e5 restando compatto, ma accetta poco spazio; Nge2 lascia f4 libera.",
+          "11": "Il Nero conquista finalmente spazio centrale, ma blocca l'alfiere g7; d3 completa il tuo muro prima dell'espansione."
+        },
+        "7": {
+          "1": "Il Nero prepara …d5 e mantiene un centro solido, ma blocca l'alfiere di c8; Nc3 controlla d5.",
+          "3": "Il Nero occupa direttamente il centro, ma lascia che il tuo pedone laterale cambi in salita; cxd5 accetta il cambio.",
+          "5": "Il Nero ristabilisce il materiale e mantiene un pedone centrale, ma apre linee; d4 ora occupa il centro.",
+          "7": "Il Nero sviluppa e mantiene solidità, ma rivela la struttura; Bg5 inchioda prima che la posizione si stabilizzi.",
+          "9": "Il Nero rompe l'inchiodatura e prepara l'arrocco, ma difende invece di contrattaccare; e3 consolida il tuo centro."
+        },
+        "8": {
+          "1": "Il Nero risponde al pedone laterale con il centro, ma concede un cambio favorevole; cxd5 lo elimina.",
+          "3": "Il Nero recupera materiale con la donna, ma la espone troppo presto; Nc3 attacca sviluppando.",
+          "5": "Il Nero mantiene la donna attiva e punta c3, ma spende un'altra mossa su di essa; Nf3 sviluppa liberamente.",
+          "7": "Il Nero finalmente sviluppa mentre la donna resta in sospeso, ma è in ritardo; d4 prende subito il centro.",
+          "9": "Il Nero sostiene il centro e apre la ritirata della donna, ma resta passivo; Bd2 sviluppa con uno scopo.",
+          "11": "Il Nero sviluppa l'alfiere prima di …e6, ma indebolisce b7 e ritarda l'arrocco; e4 prende il centro."
         }
       }
     }

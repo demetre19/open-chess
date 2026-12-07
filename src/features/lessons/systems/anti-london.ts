@@ -36,6 +36,15 @@ const AL_MAIN_NOTES = {
   11: l('Hit d4 now. The London bishop has left the queenside, so the centre pawn is no longer untouchable.', 'Golpea d4 ahora. El alfil londinense dejó el flanco de dama, así que el peón central ya no es intocable.'),
   13: l('White committed the knight to d2. Hunt the London bishop before it retreats or becomes protected.', 'Las blancas comprometieron el caballo en d2. Caza el alfil londinense antes de que retroceda o quede protegido.'),
 }
+const AL_MAIN_THEIR_NOTES = {
+  0: l('White claims central space and prepares the London bishop, but gives you a fixed target; your …Nf6 stays flexible.', 'Las blancas toman espacio central y preparan el alfil londinense, pero te dan un objetivo fijo; tu …Cf6 sigue flexible.'),
+  2: l('White develops and controls e5, but spends a tempo before the pyramid; your …d5 fixes a central target.', 'Las blancas desarrollan y controlan e5, pero gastan un tiempo antes de la pirámide; tu …d5 fija un objetivo central.'),
+  4: l('White develops the bishop before e3, but abandons b2; your …g6 refuses a passive structure.', 'Las blancas sacan el alfil antes de e3, pero abandonan b2; tu …g6 rechaza una estructura pasiva.'),
+  6: l('White supports d4 but narrows the bishop’s retreat; your …Bg7 finishes the kingside shell.', 'Las blancas apoyan d4 pero estrechan la retirada del alfil; tu …Ag7 completa la coraza de rey.'),
+  8: l('White develops actively and aims toward h7, but does nothing for d4; your castling comes first.', 'Las blancas desarrollan activamente y apuntan a h7, pero no hacen nada por d4; tu enroque va primero.'),
+  10: l('White completes the pyramid and protects d4, yet chooses a slow setup; your …c5 attacks the base.', 'Las blancas completan la pirámide y protegen d4, pero eligen una estructura lenta; tu …c5 ataca la base.'),
+  12: l('White develops while backing e4 and f3, but commits before h3; your …Nh5 hunts the bishop.', 'Las blancas desarrollan apoyando e4 y f3, pero se comprometen antes de h3; tu …Ch5 caza al alfil.'),
+}
 const AL_ACCEL = 'd4 Nf6 Bf4 g6 e3 Bg7 Nf3 d5 c3 O-O Bd3 c5 Nbd2 Nh5'
 const AL_ACCEL_NOTES = {
   1: l('Same first move. …Nf6 waits to see which London move order White chooses.', 'La misma primera jugada. …Cf6 espera ver qué orden del Londres eligen las blancas.'),
@@ -45,6 +54,15 @@ const AL_ACCEL_NOTES = {
   9: l('Castle before touching the centre. Safety first, pressure second.', 'Enroca antes de tocar el centro. Primero seguridad, después presión.'),
   11: l('The same …c5 hit works here too. d4 is the London pawn you keep questioning.', 'El mismo golpe …c5 también funciona aquí. d4 es el peón londinense que sigues interrogando.'),
   13: l('Nbd2 is the signal. Your knight jumps to h5 and asks what White is doing with the bishop.', 'Cbd2 es la señal. Tu caballo salta a h5 y pregunta qué harán las blancas con el alfil.'),
+}
+const AL_ACCEL_THEIR_NOTES = {
+  0: l('White claims central space and prepares the London bishop, but gives you a fixed target; your …Nf6 stays flexible.', 'Las blancas toman espacio central y preparan el alfil londinense, pero te dan un objetivo fijo; tu …Cf6 sigue flexible.'),
+  2: l('White accelerates the bishop to stop …e5, but neglects b2 even earlier; your …g6 still builds the compact shell.', 'Las blancas aceleran el alfil para frenar …e5, pero descuidan b2 aún antes; tu …g6 igualmente construye la coraza compacta.'),
+  4: l('White supports d4 but narrows the bishop’s retreat; your …Bg7 finishes the kingside shell.', 'Las blancas apoyan d4 pero estrechan la retirada del alfil; tu …Ag7 completa la coraza de rey.'),
+  6: l('White develops and guards e5, but reveals the standard setup; your …d5 anchors the centre.', 'Las blancas desarrollan y vigilan e5, pero revelan la estructura estándar; tu …d5 ancla el centro.'),
+  8: l('White completes the pyramid and protects d4, yet chooses a slow setup; you castle before touching it.', 'Las blancas completan la pirámide y protegen d4, pero eligen una estructura lenta; tú enrocas antes de tocarla.'),
+  10: l('White aims at h7 and finishes development, but ignores queenside pressure; your …c5 questions d4.', 'Las blancas apuntan a h7 y completan el desarrollo, pero ignoran la presión lateral; tu …c5 interroga d4.'),
+  12: l('White develops while backing e4 and f3, but commits before h3; your …Nh5 hunts the bishop.', 'Las blancas desarrollan apoyando e4 y f3, pero se comprometen antes de h3; tu …Ch5 caza al alfil.'),
 }
 const AL_H3 = 'd4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 h3 O-O Be2 c5 c3 b6 Nbd2 Bb7 O-O Nc6'
 const AL_H3_NOTES = {
@@ -58,6 +76,17 @@ const AL_H3_NOTES = {
   15: l('The second bishop joins from b7, pointing at the centre instead of sitting behind e6.', 'El segundo alfil entra desde b7, apuntando al centro en vez de quedarse detrás de e6.'),
   17: l('Finish development with …Nc6. Now d4 is under real, lasting pressure.', 'Completa el desarrollo con …Cc6. Ahora d4 sufre una presión real y duradera.'),
 }
+const AL_H3_THEIR_NOTES = {
+  0: l('White claims central space and prepares the London bishop, but gives you a fixed target; your …Nf6 stays flexible.', 'Las blancas toman espacio central y preparan el alfil londinense, pero te dan un objetivo fijo; tu …Cf6 sigue flexible.'),
+  2: l('White develops and controls e5, but spends a tempo before the pyramid; your …d5 fixes a central target.', 'Las blancas desarrollan y controlan e5, pero gastan un tiempo antes de la pirámide; tu …d5 fija un objetivo central.'),
+  4: l('White develops the bishop before e3, but abandons b2; your …g6 refuses a passive structure.', 'Las blancas sacan el alfil antes de e3, pero abandonan b2; tu …g6 rechaza una estructura pasiva.'),
+  6: l('White supports d4 but narrows the bishop’s retreat; your …Bg7 finishes the kingside shell.', 'Las blancas apoyan d4 pero estrechan la retirada del alfil; tu …Ag7 completa la coraza de rey.'),
+  8: l('White spends a tempo preventing …Nh5 and preserving Bf4, but delays development; you castle calmly.', 'Las blancas gastan un tiempo evitando …Ch5 y conservando Af4, pero retrasan el desarrollo; tú enrocas tranquilo.'),
+  10: l('White develops the bishop and prepares castling, but poses no immediate threat; your …c5 hits d4.', 'Las blancas desarrollan el alfil y preparan el enroque, pero no amenazan de inmediato; tu …c5 golpea d4.'),
+  12: l('White reinforces the pyramid yet blocks the queen knight; your …b6 supports c5 without releasing tension.', 'Las blancas refuerzan la pirámide pero bloquean al caballo de dama; tu …b6 apoya c5 sin soltar tensión.'),
+  14: l('White finally develops toward e4 and c4, but is a tempo slow; your …Bb7 joins the central pressure.', 'Las blancas por fin desarrollan hacia e4 y c4, pero van un tiempo lentas; tu …Ab7 se une a la presión central.'),
+  16: l('White secures the king and connects rooks, but has not resolved the centre; your …Nc6 finishes development with pressure.', 'Las blancas aseguran al rey y conectan torres, pero no resuelven el centro; tu …Cc6 completa el desarrollo presionando.'),
+}
 const AL_QB6 = 'd4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O O-O c5 c3 Nc6 Ne5 Qb6 Qb3 c4'
 const AL_QB6_NOTES = {
   1: l('Start with the knight. You still aim for the same compact Grünfeld shell.', 'Empieza con el caballo. Sigues apuntando a la misma coraza compacta Grünfeld.'),
@@ -70,6 +99,17 @@ const AL_QB6_NOTES = {
   15: l('White still has no knight on d2. Hit b2 with …Qb6 before the defence is organised.', 'Las blancas aún no tienen caballo en d2. Golpea b2 con …Db6 antes de que organicen la defensa.'),
   17: l('When Qb3 appears, …c4 kicks the queen and wins space with tempo.', 'Cuando aparece Db3, …c4 expulsa a la dama y gana espacio con tempo.'),
 }
+const AL_QB6_THEIR_NOTES = {
+  0: l('White claims central space and prepares the London bishop, but gives you a fixed target; your …Nf6 stays flexible.', 'Las blancas toman espacio central y preparan el alfil londinense, pero te dan un objetivo fijo; tu …Cf6 sigue flexible.'),
+  2: l('White develops and controls e5, but spends a tempo before the pyramid; your …d5 fixes a central target.', 'Las blancas desarrollan y controlan e5, pero gastan un tiempo antes de la pirámide; tu …d5 fija un objetivo central.'),
+  4: l('White develops the bishop before e3, but abandons b2; your …g6 refuses a passive structure.', 'Las blancas sacan el alfil antes de e3, pero abandonan b2; tu …g6 rechaza una estructura pasiva.'),
+  6: l('White supports d4 but narrows the bishop’s retreat; your …Bg7 finishes the kingside shell.', 'Las blancas apoyan d4 pero estrechan la retirada del alfil; tu …Ag7 completa la coraza de rey.'),
+  8: l('White develops the bishop and prepares castling, but poses no immediate threat; your castling comes first.', 'Las blancas desarrollan el alfil y preparan el enroque, pero no amenazan de inmediato; tu enroque va primero.'),
+  10: l('White castles and completes the setup before defending b2; your …c5 starts the queenside questions.', 'Las blancas enrocan y completan la estructura antes de defender b2; tu …c5 inicia las preguntas laterales.'),
+  12: l('White props up d4 but leaves the queen knight at home; your …Nc6 attacks the centre again.', 'Las blancas apuntalan d4 pero dejan en casa al caballo de dama; tu …Cc6 ataca otra vez el centro.'),
+  14: l('White seizes the outpost before you can free yourself, but neglects b2; your …Qb6 strikes there.', 'Las blancas toman el puesto antes de que te liberes, pero descuidan b2; tu …Db6 golpea ahí.'),
+  16: l('White covers b2 and offers a queen trade, but exposes the queen to your pawn; your …c4 kicks it with tempo.', 'Las blancas cubren b2 y ofrecen el cambio de damas, pero exponen la dama a tu peón; tu …c4 la expulsa con tiempo.'),
+}
 const AL_JOBAVA = 'd4 Nf6 Nc3 d5 Bf4 g6 e3 Bg7 Qd2 O-O O-O-O c5'
 const AL_JOBAVA_NOTES = {
   1: l('The knight move is flexible. Against Nc3 you can still use the same central idea.', 'La jugada de caballo es flexible. Contra Cc3 aún puedes usar la misma idea central.'),
@@ -78,6 +118,14 @@ const AL_JOBAVA_NOTES = {
   7: l('The bishop is a defender first here: White’s queen and bishop will aim at h6.', 'Aquí el alfil es primero un defensor: la dama y el alfil blancos apuntarán a h6.'),
   9: l('Castle at once. You cannot waste time when White is clearly going long.', 'Enroca de inmediato. No puedes perder tiempo cuando las blancas irán largo.'),
   11: l('Strike back with …c5 before the h-pawn starts running. Counterplay must come first.', 'Contraataca con …c5 antes de que el peón h empiece a correr. El contrajuego debe llegar primero.'),
+}
+const AL_JOBAVA_THEIR_NOTES = {
+  0: l('White claims central space and prepares the London bishop, but gives you a fixed target; your …Nf6 stays flexible.', 'Las blancas toman espacio central y preparan el alfil londinense, pero te dan un objetivo fijo; tu …Cf6 sigue flexible.'),
+  2: l('White chooses the Jobava knight and prepares e4, but blocks the c-pawn; your …d5 stops the centre rolling.', 'Las blancas eligen el caballo Jobava y preparan e4, pero bloquean el peón c; tu …d5 impide que el centro ruede.'),
+  4: l('White develops the bishop before e3, but abandons b2; your …g6 refuses a passive structure.', 'Las blancas sacan el alfil antes de e3, pero abandonan b2; tu …g6 rechaza una estructura pasiva.'),
+  6: l('White supports the centre before committing the queen, but spends another move inside; your …Bg7 races to safety.', 'Las blancas apoyan el centro antes de comprometer la dama, pero gastan otra jugada dentro; tu …Ag7 corre a seguridad.'),
+  8: l('White connects queen and bishop for Bh6, but commits the queen early; your castling cannot wait.', 'Las blancas conectan dama y alfil para Ah6, pero comprometen pronto la dama; tu enroque no puede esperar.'),
+  10: l('White declares a kingside pawn storm and invites a race; your …c5 counterpunches before h4 starts.', 'Las blancas anuncian una avalancha contra el rey e invitan a la carrera; tu …c5 contragolpea antes de h4.'),
 }
 const AL_NH5_QUIZ = after('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Bd3 O-O c3 c5 Nbd2')
 const AL_QB6_QUIZ = after('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O O-O c5 c3 Nc6 Ne5')
@@ -104,8 +152,8 @@ const ANTI_LONDON_SETUP: Lesson = {
       arrows: [...arrows('plan', 'c7c5 f6h5'), ...arrows('route', 'f8g7')],
       marks: [marks('key', 'd4')[0], marks('key', 'f4')[0]],
     },
-    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: AL_MAIN, notes: AL_MAIN_NOTES, text: l('Play the whole anti-London against the standard setup — follow the arrows and the reasons.', 'Juega todo el anti-Londres contra la estructura estándar: sigue las flechas y las razones.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_MAIN, notes: AL_MAIN_NOTES, text: l('Now from memory. Same shell, same timing, no arrows.', 'Ahora de memoria. Misma coraza, misma sincronización, sin flechas.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: AL_MAIN, notes: AL_MAIN_NOTES, theirNotes: AL_MAIN_THEIR_NOTES, text: l('Play the whole anti-London against the standard setup — follow the arrows and the reasons.', 'Juega todo el anti-Londres contra la estructura estándar: sigue las flechas y las razones.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_MAIN, notes: AL_MAIN_NOTES, theirNotes: AL_MAIN_THEIR_NOTES, text: l('Now from memory. Same shell, same timing, no arrows.', 'Ahora de memoria. Misma coraza, misma sincronización, sin flechas.') },
     {
       kind: 'quiz',
       fen: AL_QB6_QUIZ,
@@ -140,11 +188,11 @@ const ANTI_LONDON_SETUP: Lesson = {
       arrows: [...arrows('route', 'f6h5'), ...arrows('threat', 'h5f4')],
       marks: marks('key', 'f4'),
     },
-    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: AL_ACCEL, notes: AL_ACCEL_NOTES, text: l('White uses the accelerated 2.Bf4 order. Follow the arrows — the recipe survives.', 'Las blancas usan el orden acelerado 2.Af4. Sigue las flechas: la receta sobrevive.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_ACCEL, notes: AL_ACCEL_NOTES, text: l('The accelerated London from memory. Same shell, different order.', 'El Londres acelerado de memoria. Misma coraza, orden distinto.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_H3, notes: AL_H3_NOTES, text: l('White spends h3. From memory: keep c5 alive with …b6 and finish development.', 'Las blancas gastan h3. De memoria: mantén vivo c5 con …b6 y completa el desarrollo.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_QB6, notes: AL_QB6_NOTES, text: l('White delays Nbd2. From memory: use the …Qb6 timing, then …c4.', 'Las blancas retrasan Cbd2. De memoria: usa el momento de …Db6 y luego …c4.') },
-    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_JOBAVA, notes: AL_JOBAVA_NOTES, text: l('The Jobava knight appears. From memory: develop fast, castle, and hit back with …c5.', 'Aparece el caballo Jobava. De memoria: desarrolla rápido, enroca y contraataca con …c5.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'guided', line: AL_ACCEL, notes: AL_ACCEL_NOTES, theirNotes: AL_ACCEL_THEIR_NOTES, text: l('White uses the accelerated 2.Bf4 order. Follow the arrows — the recipe survives.', 'Las blancas usan el orden acelerado 2.Af4. Sigue las flechas: la receta sobrevive.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_ACCEL, notes: AL_ACCEL_NOTES, theirNotes: AL_ACCEL_THEIR_NOTES, text: l('The accelerated London from memory. Same shell, different order.', 'El Londres acelerado de memoria. Misma coraza, orden distinto.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_H3, notes: AL_H3_NOTES, theirNotes: AL_H3_THEIR_NOTES, text: l('White spends h3. From memory: keep c5 alive with …b6 and finish development.', 'Las blancas gastan h3. De memoria: mantén vivo c5 con …b6 y completa el desarrollo.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_QB6, notes: AL_QB6_NOTES, theirNotes: AL_QB6_THEIR_NOTES, text: l('White delays Nbd2. From memory: use the …Qb6 timing, then …c4.', 'Las blancas retrasan Cbd2. De memoria: usa el momento de …Db6 y luego …c4.') },
+    { kind: 'walk', fen: START, side: 'b', mode: 'recall', line: AL_JOBAVA, notes: AL_JOBAVA_NOTES, theirNotes: AL_JOBAVA_THEIR_NOTES, text: l('The Jobava knight appears. From memory: develop fast, castle, and hit back with …c5.', 'Aparece el caballo Jobava. De memoria: desarrolla rápido, enroca y contraataca con …c5.') },
     {
       kind: 'concept',
       fen: after(AL_MAIN),

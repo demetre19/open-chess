@@ -50,6 +50,17 @@
           "10": "Cf3 sviluppa naturalmente e controlla entrambe le rotture centrali.",
           "12": "L’alfiere sceglie d3: attivo, centralizzato e pronto a riprendere in c4."
         }
+      },
+      "theirNotes": {
+        "9": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 usa subito quel pedone come tua leva.",
+          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nc3 aggiunge pressione.",
+          "5": "Il Nero sviluppa, controlla e4 e prepara l'arrocco; non risolve c8, così Bg5 inchioda il difensore prima di e3.",
+          "7": "Il Nero libera il cavallo dall'inchiodatura e prepara l'arrocco; l'alfiere resta passivo, mentre e3 apre il tuo alfiere.",
+          "9": "Il Nero mette al sicuro il re prima di rispondere; ti dà un tempo, e Nf3 sviluppa sorvegliando le rotture centrali.",
+          "11": "Il Nero completa lo sviluppo e sostiene le rotture centrali; tiene chiuso c8, mentre Bd3 completa il tuo assetto attivo.",
+          "13": "Il Nero aspetta Bd3, poi guadagna un tempo catturando; cede il centro, così il tuo alfiere ricattura attivamente."
+        }
       }
     },
     "queens-gambit-2": {
@@ -92,11 +103,23 @@
           "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
           "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
           "6": "L’alfiere esce prima che e3 chiuda la diagonale e inchioda il cavallo f6.",
-          "8": "Il Nero si è impegnato con …c6. Cambia ora per creare la mappa Carlsbad.",
+          "8": "Non sviluppo di routine: …c6 ha fissato d5, quindi cxd5 ora crea la struttura pedonale Carlsbad.",
           "10": "e3 sostiene d4 e apre l’alfiere prima del lento piano di minoranza.",
           "12": "Ad3 guarda il lato di re mentre i pedoni di donna preparano la marcia.",
           "14": "Cf3 controlla e5 e rende difficile la liberazione nera.",
           "16": "Arrocca prima: l’attacco di minoranza richiede re sicuro e torri collegate."
+        }
+      },
+      "theirNotes": {
+        "8": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 usa subito quel pedone come tua leva.",
+          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nc3 aggiunge pressione.",
+          "5": "Il Nero sviluppa, controlla e4 e prepara l'arrocco; non risolve c8, così Bg5 inchioda il difensore prima di e3.",
+          "7": "Il Nero rinforza d5 prima di sviluppare; spende un tempo e annuncia passività, così cxd5 crea la tua mappa Carlsbad.",
+          "9": "Il Nero ricattura verso il centro e apre c8; la maggioranza di donna si fissa, mentre e3 protegge la tua base.",
+          "11": "Il Nero sviluppa solidamente e prepara l'arrocco; accetta la passività, così Bd3 punta al lato di re.",
+          "13": "Il Nero sviluppa l'ultimo cavallo e sostiene le rotture centrali; resta passivo, mentre Nf3 controlla e5 e completa lo sviluppo.",
+          "15": "Il Nero arrocca in una struttura stabile ma passiva; il tuo arrocco collega le torri per l'attacco di minoranza."
         }
       }
     },
@@ -140,7 +163,16 @@
           "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
           "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
           "6": "L’alfiere esce prima che e3 chiuda la diagonale e inchioda il cavallo f6.",
-          "8": "Il cambio sembra sicuro, ma ricorda: l’inchiodatura su f6 può essere un miraggio."
+          "8": "Non e3 automatica: lo scambio mette prima alla prova l'inchiodatura — ma ricorda, l'inchiodatura su f6 può essere un miraggio."
+        }
+      },
+      "theirNotes": {
+        "7": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 usa subito quel pedone come tua leva.",
+          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nc3 aggiunge pressione.",
+          "5": "Il Nero sviluppa, controlla e4 e prepara l'arrocco; non risolve c8, così Bg5 inchioda il difensore prima di e3.",
+          "7": "Il Nero rinforza f6 mentre nasconde una trappola di donna; punta sulla tua avidità, ma cxd5 mette alla prova l'inchiodatura senza rischi.",
+          "9": "Il Nero ricattura e lascia il cavallo come esca; il centro si apre, ma uno sviluppo calmo risponde invece di un avido Nxd5."
         }
       }
     },
@@ -193,7 +225,7 @@
         "4": {
           "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
           "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
-          "4": "Il Nero ha preso il prestito. e3 apre l’alfiere per recuperare subito c4.",
+          "4": "Non Nc3 automatico: prima viene il recupero del prestito, quindi e3 apre l'alfiere per l'immediato Bxc4.",
           "6": "Riprendi subito. Non inseguire mai il pedone ignorando lo sviluppo.",
           "8": "Cf3 controlla e5 e sviluppa prima dell’espansione centrale.",
           "10": "Il cavallo sostiene e4, la rottura che trasforma lo spazio in pressione.",
@@ -202,7 +234,7 @@
         "5": {
           "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
           "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
-          "4": "Il Nero ha preso il prestito. e3 apre l’alfiere per recuperare subito c4.",
+          "4": "Non Nc3 automatico: prima viene il recupero del prestito, quindi e3 apre l'alfiere per l'immediato Bxc4.",
           "6": "Riprendi subito. Non inseguire mai il pedone ignorando lo sviluppo.",
           "8": "Cf3 controlla e5 e sviluppa prima dell’espansione centrale.",
           "10": "Il cavallo sostiene e4, la rottura che trasforma lo spazio in pressione.",
@@ -212,7 +244,7 @@
           "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
           "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
           "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
-          "6": "Contro …c6 il cambio è una scelta pulita: il Nero deve dichiarare la struttura.",
+          "6": "Non Bg5 automatico: contro …c6 lo scambio è più pulito, quindi cxd5 obbliga il Nero a dichiarare un centro statico.",
           "8": "Sviluppa fuori dalla futura catena e3 e guarda il lato di re.",
           "10": "e3 costruisce la base solida dietro d4.",
           "12": "L’alfiere appartiene a d3, osservando h7 e il centro.",
@@ -223,7 +255,7 @@
           "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
           "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
           "4": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
-          "6": "La Tarrasch sfida subito il centro. Cambia prima e mantieni fluido lo sviluppo.",
+          "6": "Non sviluppo tranquillo: …c5 attacca d4 ora, quindi cxd5 fissa un bersaglio pedone isolato prima che i pezzi si muovano.",
           "8": "Cf3 protegge d4 ed evita che il centro diventi un regalo.",
           "10": "Fianchetta solo quando il centro è fisso: l’alfiere guarderà d5.",
           "12": "L’alfiere completa il sistema di pressione contro il pedone isolato.",
@@ -232,12 +264,77 @@
         "8": {
           "0": "d4 prende una casa centrale prima di porre la domanda del gambetto.",
           "2": "c4 attacca d5 dal lato. È pressione, non un pedone che prevedi di perdere.",
-          "4": "Il Nero inizia con …Cf6, ma quando arriva …d5 tornano le stesse regole.",
+          "4": "Non Nc3 automatico: senza …d5 non c'è nulla da attaccare, quindi Nf3 sviluppa e aspetta la trasposizione.",
           "6": "Il cavallo di donna aggiunge un secondo attaccante su d5 e protegge e4.",
           "8": "L’alfiere esce prima che e3 chiuda la diagonale e inchioda il cavallo f6.",
           "10": "e3 sostiene il centro e apre l’alfiere di case chiare.",
           "12": "L’alfiere sceglie d3: attivo, centralizzato e pronto a riprendere in c4.",
           "14": "Arrocca prima di aprire. Il centro è forte solo se il tuo re è sicuro."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 usa subito quel pedone come tua leva.",
+          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nc3 aggiunge pressione.",
+          "5": "Il Nero sviluppa, controlla e4 e prepara l'arrocco; non risolve c8, così Bg5 inchioda il difensore prima di e3.",
+          "7": "Il Nero libera il cavallo dall'inchiodatura e prepara l'arrocco; l'alfiere resta passivo, mentre e3 apre il tuo alfiere.",
+          "9": "Il Nero mette al sicuro il re prima di rispondere; ti dà un tempo, e Nf3 sviluppa sorvegliando le rotture centrali.",
+          "11": "Il Nero completa lo sviluppo e sostiene le rotture centrali; tiene chiuso c8, mentre Bd3 completa il tuo assetto attivo.",
+          "13": "Il Nero rinforza il centro e aspetta; è passivo, così l'arrocco mantiene il tuo vantaggio di sviluppo."
+        },
+        "2": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 usa subito quel pedone come tua leva.",
+          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nc3 aggiunge pressione.",
+          "5": "Il Nero sviluppa, controlla e4 e prepara l'arrocco; non risolve c8, così Bg5 inchioda il difensore prima di e3.",
+          "7": "Il Nero libera il cavallo dall'inchiodatura e prepara l'arrocco; l'alfiere resta passivo, mentre e3 apre il tuo alfiere.",
+          "9": "Il Nero mette al sicuro il re prima di rispondere; ti dà un tempo, e Nf3 sviluppa sorvegliando le rotture centrali.",
+          "11": "Il Nero completa lo sviluppo e sostiene le rotture centrali; tiene chiuso c8, mentre Bd3 completa il tuo assetto attivo.",
+          "13": "Il Nero rinforza il centro e aspetta; è passivo, così l'arrocco mantiene il tuo vantaggio di sviluppo."
+        },
+        "4": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 usa subito quel pedone come tua leva.",
+          "3": "Il Nero afferra il pedone e spera che tu lo insegua; il centro svanisce, così e3 apre l'alfiere e lo recupera.",
+          "5": "Il Nero sviluppa e controlla e4 prima che tu ti espanda; abbandona la difesa di c4, così Bxc4 recupera materiale con sviluppo.",
+          "7": "Il Nero consolida e libera l'alfiere di f8; rinchiude c8, mentre Nf3 mantiene il tuo vantaggio di sviluppo.",
+          "9": "Il Nero prepara l'arrocco e resta compatto; concede il centro, così Nc3 costruisce verso e4.",
+          "11": "Il Nero si mette al sicuro prima del contrattacco; concede la tua maggioranza centrale, e l'arrocco collega le torri per e4."
+        },
+        "5": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 usa subito quel pedone come tua leva.",
+          "3": "Il Nero afferra il pedone e spera che tu lo insegua; il centro svanisce, così e3 apre l'alfiere e lo recupera.",
+          "5": "Il Nero sviluppa e controlla e4 prima che tu ti espanda; abbandona la difesa di c4, così Bxc4 recupera materiale con sviluppo.",
+          "7": "Il Nero consolida e libera l'alfiere di f8; rinchiude c8, mentre Nf3 mantiene il tuo vantaggio di sviluppo.",
+          "9": "Il Nero prepara l'arrocco e resta compatto; concede il centro, così Nc3 costruisce verso e4.",
+          "11": "Il Nero si mette al sicuro prima del contrattacco; concede la tua maggioranza centrale, e l'arrocco collega le torri per e4."
+        },
+        "6": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 usa subito quel pedone come tua leva.",
+          "3": "Il Nero sostiene d5 senza bloccare c8; costa un tempo e cede l'iniziativa, così Nc3 mantiene semplice lo sviluppo.",
+          "5": "Il Nero sviluppa e controlla e4; consente la struttura di cambi, così cxd5 obbliga il Nero a dichiarare il centro.",
+          "7": "Il Nero ricattura simmetricamente ed evita danni strutturali; la posizione diventa statica, e Bg5 sviluppa fuori dalla tua catena.",
+          "9": "Il Nero sviluppa attivamente e preme su d4; ritarda il completamento del lato di re, mentre e3 tiene sicuro il tuo centro.",
+          "11": "Il Nero consolida d5 e libera l'alfiere di f8; c8 ha ancora poco spazio, così Bd3 prende la diagonale attiva.",
+          "13": "Il Nero prepara l'arrocco senza contrattacco; l'assetto è passivo, e Nf3 completa il tuo sviluppo armonioso.",
+          "15": "Il Nero raggiunge la sicurezza ma accetta una posizione tranquilla; anche l'arrocco collega le torri per il piano di minoranza Carlsbad."
+        },
+        "7": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 usa subito quel pedone come tua leva.",
+          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nc3 aggiunge pressione.",
+          "5": "Il Nero sfida subito il tuo centro per un gioco attivo dei pezzi; accetta un pedone isolato, così cxd5 fissa quel bersaglio.",
+          "7": "Il Nero ricattura verso il centro e mantiene i pezzi attivi; il pedone isolato d5 resta, mentre Nf3 attacca e difende.",
+          "9": "Il Nero sviluppa e difende d5; lega i pezzi al pedone, così g3 prepara la pressione sulla diagonale lunga.",
+          "11": "Il Nero sviluppa e protegge di nuovo d5; usa tempo in difesa, mentre Bg2 aggiunge un altro attaccante.",
+          "13": "Il Nero completa lo sviluppo del lato di re senza risolvere d5; il tuo arrocco anticipato tiene la pressione sicura e permanente.",
+          "15": "Il Nero raggiunge la sicurezza, ma il pedone isolato resta un bersaglio per tutta la partita; i tuoi pezzi lo circondano già."
+        },
+        "8": {
+          "1": "Il Nero sviluppa con flessibilità e ritarda...d5; concede un tempo centrale, così c4 rivendica subito spazio.",
+          "3": "Il Nero mantiene un centro compatto e apre l'alfiere; rinchiude c8, mentre Nf3 sviluppa senza impegno.",
+          "5": "Il Nero occupa finalmente il centro e traspone nel Gambetto di Donna; il ritardo costa flessibilità, e Nc3 aumenta la pressione.",
+          "7": "Il Nero prepara l'arrocco con un alfiere solido; resta passivo, e Bg5 inchioda il difensore chiave fuori dalla tua catena.",
+          "9": "Il Nero raggiunge la sicurezza prima del contrattacco centrale; la posizione resta passiva, e e3 apre il tuo alfiere sostenendo d4.",
+          "11": "Il Nero completa lo sviluppo ma seppellisce c8 dietro e6 e d7; Bd3 prende senza opposizione la casa attiva.",
+          "13": "Il Nero rinforza il centro e aspetta; è passivo, così l'arrocco mantiene il tuo vantaggio di sviluppo."
         }
       }
     }

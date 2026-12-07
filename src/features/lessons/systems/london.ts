@@ -41,10 +41,10 @@ const G6 = 'd4 Nf6 Bf4 g6 Nc3 Bg7 e4 d6 Qd2 O-O O-O-O'
 const G6_NOTES = {
   0: l('Same first move: d4.', 'La misma primera jugada: d4.'),
   2: l('Against …Nf6 the bishop still comes out first.', 'Contra …Cf6 el alfil sigue saliendo primero.'),
-  4: l('Black fianchettoes — switch plans: Nc3 prepares e4 for a big centre.', 'Las negras fianchettan: cambia de plan. Cc3 prepara e4 para un gran centro.'),
-  6: l('e4: both centre pawns side by side, the bishop already out.', 'e4: los dos peones centrales juntos, con el alfil ya fuera.'),
-  8: l('Qd2 joins queen and bishop — Bh6 next trades Black’s best defender.', 'Dd2 une dama y alfil: Ah6 cambiará al mejor defensor negro.'),
-  10: l('Castle long, then h4–h5 against the fianchettoed king.', 'Enroca largo y luego h4–h5 contra el rey fianchettado.'),
+  4: l('Not automatic c3: no …d5 pawn needs support, so Nc3 fights for e4 and prepares the big centre.', 'No el automático c3: ningún peón …d5 necesita apoyo, así que Cc3 lucha por e4 y prepara el gran centro.'),
+  6: l('Not e3 this time: …g6 means no …d5 fight for e4, so the centre is free — take it. e4+d4 cramps the fianchetto bishop, and e5 next can kick the f6 knight. The pyramid is for …d5 setups.', 'No e3 esta vez: …g6 significa que no habrá lucha de …d5 por e4, así que el centro está libre; tómalo. e4+d4 asfixia al alfil del fianchetto y e5 puede expulsar al caballo de f6. La pirámide es para estructuras con …d5.'),
+  8: l('Not automatic Bd3: opposite-side castling is coming, so Qd2 connects queen and bishop for the Bh6 exchange.', 'No el automático Ad3: viene el enroque en flancos opuestos, así que Dd2 une dama y alfil para el cambio Ah6.'),
+  10: l('Not the usual short castling: Black’s fianchetto invites a pawn race, so your king goes long and the h-pawn can sprint.', 'No el enroque corto habitual: el fianchetto negro invita a una carrera de peones, así que tu rey va largo y el peón h puede correr.'),
 }
 const C5 = 'd4 d5 Bf4 c5 e3 Nc6 c3 Qb6 Qb3'
 const C5_NOTES = {
@@ -52,13 +52,13 @@ const C5_NOTES = {
   2: l('Bf4, even against an early …c5.', 'Af4, incluso contra un …c5 temprano.'),
   4: l('Do not take on c5 — e3 keeps d4 solid and develops.', 'No captures en c5: e3 mantiene d4 sólido y desarrolla.'),
   6: l('c3: the pyramid again, so …cxd4 never wins anything.', 'c3: otra vez la pirámide, así …cxd4 no gana nada.'),
-  8: l('…Qb6 hits b2: Qb3 covers it and offers the queen trade.', '…Db6 ataca b2: Db3 lo cubre y ofrece el cambio de damas.'),
+  8: l('Not quiet Nf3: …Qb6 hits b2 now, so Qb3 covers it and challenges the queen before development continues.', 'No el tranquilo Cf3: …Db6 ataca b2 ahora, así que Db3 lo cubre y desafía a la dama antes de seguir desarrollando.'),
 }
 const BF5 = 'd4 d5 Bf4 Bf5 c4'
 const BF5_NOTES = {
   0: l('d4.', 'd4.'),
   2: l('Bf4 — Black copies you with …Bf5.', 'Af4: las negras te copian con …Af5.'),
-  4: l('Black’s bishop left b7 behind: switch to c4 — Qb3 will hit the loose b7 pawn.', 'El alfil negro dejó b7 atrás: cambia a c4; Db3 atacará el peón suelto de b7.'),
+  4: l('Not automatic e3: the bishop left b7 loose, so c4 prepares Qb3 and confronts Black immediately.', 'No el automático e3: el alfil dejó suelto b7, así que c4 prepara Db3 y enfrenta a las negras enseguida.'),
 }
 const START = after('')
 const L1_E5_BREAK = after(`${MAIN} e5`)
@@ -74,6 +74,42 @@ const L3_OVERLOAD_WALK = `${MAIN} Re8 Ne5 Nd7`
 const L3_OVERLOAD_NOTES = {
   ...MAIN_NOTES,
   16: l('The knight occupies e5 again. If …Nd7 blocks the queen, d6 becomes tactically vulnerable.', 'El caballo ocupa e5 otra vez. Si …Cd7 bloquea a la dama, d6 se vuelve tácticamente vulnerable.'),
+}
+const MAIN_THEIRS = {
+  1: l('Black claims the centre and accepts a target on d5; Bf4 develops your bishop outside the coming chain.', 'Las negras toman el centro y aceptan un objetivo en d5; Af4 desarrolla tu alfil fuera de la futura cadena.'),
+  3: l('Black develops toward e4 and prepares castling; it does not contest your bishop, so e3 quietly builds the pyramid.', 'Las negras desarrollan hacia e4 y preparan el enroque; no molestan a tu alfil, así que e3 construye la pirámide.'),
+  5: l('Black shores up d5 and frees the f8-bishop; the cost is a locked c8-bishop, while Nf3 strengthens your grip on e5.', 'Las negras afirman d5 y liberan el alfil f8; el coste es un alfil c8 encerrado, mientras Cf3 refuerza tu control de e5.'),
+  7: l('Black offers a bishop trade to remove your best attacker; it surrenders the h-file if taken, so Bg3 keeps the pressure.', 'Las negras ofrecen cambiar alfiles para eliminar tu mejor atacante; ceden la columna h si toman, así que Ag3 mantiene la presión.'),
+  9: l('Black castles into safety before counterattacking; the king becomes a target too, and Bd3 immediately points at h7.', 'Las negras enrocan antes de contraatacar; el rey también se vuelve objetivo, y Ad3 apunta enseguida a h7.'),
+  11: l('Black strikes your d4 base before you settle; it loosens their own centre, and c3 makes the pyramid indestructible.', 'Las negras golpean tu base d4 antes de que te instales; afloja su propio centro, y c3 hace indestructible la pirámide.'),
+  13: l('Black increases pressure on d4 and eyes e5; it costs time for the freeing ...e5, while Nbd2 finishes your setup.', 'Las negras aumentan la presión sobre d4 y miran e5; pierden tiempo para la liberadora ...e5, mientras Cbd2 completa tu estructura.'),
+}
+const G6_THEIRS = {
+  1: l('Black develops and prevents e4; it delays a central commitment, so Bf4 still claims the active bishop first.', 'Las negras desarrollan e impiden e4; retrasan el compromiso central, así que Af4 reclama primero el alfil activo.'),
+  3: l('Black prepares a fianchetto and a flexible centre; it gives you time, so Nc3 switches to the big e4 centre.', 'Las negras preparan un fianchetto y un centro flexible; te regalan tiempo, así que Cc3 cambia al gran centro con e4.'),
+  5: l('Black puts the bishop on the long diagonal and eyes d4; it costs another tempo, and e4 grabs the centre first.', 'Las negras colocan el alfil en la gran diagonal y miran d4; cuesta otro tiempo, y e4 toma primero el centro.'),
+  7: l('Black supports ...e5 and keeps the centre compact; it leaves Black cramped, and Qd2 starts your attacking battery.', 'Las negras apoyan ...e5 y mantienen compacto el centro; quedan estrechas, y Dd2 inicia tu batería de ataque.'),
+  9: l('Black castles behind the fianchetto before counterplay; the king becomes the target, and long castling starts your pawn race.', 'Las negras enrocan tras el fianchetto antes del contrajuego; el rey se vuelve objetivo, y el enroque largo inicia tu carrera de peones.'),
+}
+const C5_THEIRS = {
+  1: MAIN_THEIRS[1],
+  3: l('Black attacks d4 before your pyramid exists; it loosens the centre, so e3 simply reinforces instead of grabbing.', 'Las negras atacan d4 antes de que exista tu pirámide; aflojan el centro, así que e3 simplemente refuerza sin capturar.'),
+  5: l('Black adds a second attacker to d4; it spends time before development is complete, and c3 makes your centre untouchable.', 'Las negras añaden un segundo atacante contra d4; gastan tiempo sin completar desarrollo, y c3 hace intocable tu centro.'),
+  7: l('Black hits b2 and pressures d4; the queen leaves home early, so Qb3 covers everything and challenges her.', 'Las negras golpean b2 y presionan d4; la dama sale pronto, así que Db3 cubre todo y la desafía.'),
+}
+const BF5_THEIRS = {
+  1: MAIN_THEIRS[1],
+  3: l('Black copies your active bishop and eyes c2; it abandons b7, so c4 switches the attack to that loose pawn.', 'Las negras copian tu alfil activo y miran c2; abandonan b7, así que c4 cambia el ataque hacia ese peón suelto.'),
+}
+const L2_BIND_THEIRS = {
+  ...MAIN_THEIRS,
+  15: l('Black prepares ...e5 and lines the queen behind it; the slow plan lets Ne5 occupy the key square first.', 'Las negras preparan ...e5 y colocan la dama detrás; el plan lento permite que Ce5 ocupe primero la casilla clave.'),
+  17: l('Black defends c6 and finishes development; the bishop stays passive, and f4 keeps your knight supplied.', 'Las negras defienden c6 y terminan el desarrollo; el alfil queda pasivo, y f4 mantiene alimentado tu caballo.'),
+}
+const L3_OVERLOAD_THEIRS = {
+  ...MAIN_THEIRS,
+  15: l('Black centralises the rook and prepares ...e5; it costs the f7 guard, so Ne5 tightens your bind before the break.', 'Las negras centralizan la torre y preparan ...e5; cuesta la defensa de f7, así que Ce5 aprieta tu presión antes de la ruptura.'),
+  17: l('Black challenges the knight and blocks the queen’s protection of d6; that defensive contortion is exactly what your next tactic punishes.', 'Las negras desafían al caballo y bloquean la protección de d6 por la dama; esa contorsión defensiva es justo lo que castiga tu próxima táctica.'),
 }
 const L3_NH5_TRAP = after(`${MAIN} Re8 Ne5 Nh5`)
 
@@ -98,8 +134,8 @@ const LONDON_SETUP: Lesson = {
       ),
       marks: marks('key', 'c3 d4 e3'),
     },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN, notes: MAIN_NOTES, text: l('Play the whole setup — follow the arrows and read why each move is played.', 'Juega toda la estructura: sigue las flechas y lee por qué se juega cada jugada.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: MAIN, notes: MAIN_NOTES, text: l('Now from memory. Same setup, no arrows.', 'Ahora de memoria. La misma estructura, sin flechas.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIRS, text: l('Play the whole setup — follow the arrows and read why each move is played.', 'Juega toda la estructura: sigue las flechas y lee por qué se juega cada jugada.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIRS, text: l('Now from memory. Same setup, no arrows.', 'Ahora de memoria. La misma estructura, sin flechas.') },
     {
       kind: 'quiz',
       fen: after('d4 d5'),
@@ -116,10 +152,10 @@ const LONDON_SETUP: Lesson = {
       ),
       arrows: arrows('route', 'c1f4'),
     },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: G6, notes: G6_NOTES, text: l('Black plays …g6 instead. Follow the arrows: the London turns aggressive.', 'Las negras juegan …g6. Sigue las flechas: el London se vuelve agresivo.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: G6, notes: G6_NOTES, text: l('The …g6 line from memory.', 'La línea con …g6 de memoria.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: C5, notes: C5_NOTES, text: l('Black hits early with …c5 and …Qb6. From memory — keep the pyramid.', 'Las negras golpean pronto con …c5 y …Db6. De memoria: mantén la pirámide.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: BF5, notes: BF5_NOTES, text: l('Black copies with …Bf5. From memory — punish the loose b7.', 'Las negras copian con …Af5. De memoria: castiga el b7 suelto.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: G6, notes: G6_NOTES, theirNotes: G6_THEIRS, text: l('Black plays …g6 instead. Follow the arrows: the London turns aggressive.', 'Las negras juegan …g6. Sigue las flechas: el London se vuelve agresivo.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: G6, notes: G6_NOTES, theirNotes: G6_THEIRS, text: l('The …g6 line from memory.', 'La línea con …g6 de memoria.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: C5, notes: C5_NOTES, theirNotes: C5_THEIRS, text: l('Black hits early with …c5 and …Qb6. From memory — keep the pyramid.', 'Las negras golpean pronto con …c5 y …Db6. De memoria: mantén la pirámide.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: BF5, notes: BF5_NOTES, theirNotes: BF5_THEIRS, text: l('Black copies with …Bf5. From memory — punish the loose b7.', 'Las negras copian con …Af5. De memoria: castiga el b7 suelto.') },
     {
       kind: 'concept',
       fen: after('d4 d5 Bf4 Nf6 e3 e6 Nf3 Bd6 Bg3 O-O Bd3 c5 c3 Nc6 Nbd2'),
@@ -254,6 +290,7 @@ export const LONDON: Lesson[] = [
         mode: 'recall',
         line: MAIN,
         notes: MAIN_NOTES,
+        theirNotes: MAIN_THEIRS,
         text: l('Build the pyramid again from move one. This time the target is the finished London setup.', 'Construye otra vez la pirámide desde la primera jugada. Esta vez el objetivo es la estructura London terminada.'),
       },
       {
@@ -396,6 +433,7 @@ export const LONDON: Lesson[] = [
         mode: 'recall',
         line: L2_BIND_WALK,
         notes: L2_BIND_NOTES,
+        theirNotes: L2_BIND_THEIRS,
         text: l('From memory, build the pyramid and then freeze Black with Ne5 and f4.', 'De memoria, construye la pirámide y luego congela a las negras con Ce5 y f4.'),
       },
       {
@@ -527,6 +565,7 @@ export const LONDON: Lesson[] = [
         mode: 'recall',
         line: L3_OVERLOAD_WALK,
         notes: L3_OVERLOAD_NOTES,
+        theirNotes: L3_OVERLOAD_THEIRS,
         text: l('Build the setup from memory and steer into the overload position with Ne5.', 'Construye la estructura de memoria y dirige la partida hacia la sobrecarga con Ce5.'),
       },
       {
