@@ -837,7 +837,8 @@
       "tactics": "Tactique",
       "endgames": "Finales",
       "strategy": "Stratégie",
-      "systems": "Systèmes d’ouverture"
+      "systems": "Systèmes d’ouverture",
+      "traps": "Pièges d’ouverture"
     },
     "undo": "Annuler",
     "redo": "Rétablir",
@@ -858,7 +859,8 @@
         "white-e4": "Blancs · systèmes avec 1.e4",
         "white-flank": "Blancs · ouvertures de flanc",
         "vs-e4": "Noirs · contre 1.e4",
-        "vs-d4": "Noirs · contre 1.d4"
+        "vs-d4": "Noirs · contre 1.d4",
+        "beat": "Battre le système · jouer contre lui"
       }
     },
     "question": "Question",
@@ -888,18 +890,17 @@
     "walk": {
       "guided": "Suis les flèches",
       "recall": "De mémoire",
-      "progress": "{{done}}/{{total}} coups"
+      "progress": "{{done}}/{{total}} coups",
+      "again": "Une erreur — on recommence au premier coup, sans faute cette fois (tour {{run}})",
+      "theirIdeaBlack": "L’idée des Noirs",
+      "theirIdeaWhite": "L’idée des Blancs"
     },
     "fix": {
-      "title_one": "Corrige tes erreurs · encore {{count}}",
-      "title_other": "Corrige tes erreurs · encore {{count}}",
-      "sub": "Seulement ce que tu as raté, jusqu’à ce que tout soit juste.",
       "waiting_one": "{{count}} erreur à corriger",
       "waiting_other": "{{count}} erreurs à corriger",
-      "start": "Les corriger maintenant",
-      "later": "Finir plus tard",
-      "movePrompt": "Tu as raté ce coup. Joue-le maintenant."
-    }
+      "start": "Les corriger maintenant"
+    },
+    "quizTryAgain": "Faux — choisis encore"
   },
   "analysis": {
     "title": "Échiquier d’analyse",
@@ -1599,5 +1600,32 @@
         }
       }
     }
+  },
+  "practice": {
+    "round": "Pratique",
+    "exam": "Examen final",
+    "review": "Révision du jour",
+    "left_one": "Encore {{count}}",
+    "left_other": "Encore {{count}}",
+    "findMove": "Quel est le coup ici ?",
+    "playLine": "Joue toute la ligne depuis le premier coup.",
+    "again": "Faux — essaie encore",
+    "comesAgain": "Juste maintenant — il reviendra plus tard dans cette série",
+    "done": "Série terminée !",
+    "examDone": "Examen terminé",
+    "firstTry": "{{right}} sur {{asked}} justes du premier coup",
+    "passed": "Réussi !",
+    "notYet": "Pas encore — {{pass}} % pour réussir. Entraîne-toi et recommence.",
+    "streak_one": "Série de {{count}} jour",
+    "streak_other": "Série de {{count}} jours",
+    "comesBack": "Tout revient en révision espacée — demain, puis plus tard.",
+    "takeExam": "Passer l’examen final",
+    "retake": "Repasser l’examen",
+    "again2": "S’entraîner encore",
+    "nothingDue": "Rien à réviser — reviens demain.",
+    "due_one": "{{count}} révision à faire",
+    "due_other": "{{count}} révisions à faire",
+    "start": "Commencer",
+    "best": "Meilleur {{score}} %"
   }
 }

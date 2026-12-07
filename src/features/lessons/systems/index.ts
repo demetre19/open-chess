@@ -26,7 +26,9 @@ export interface SystemInfo {
   /** who plays it */
   side: 'w' | 'b'
   /** what it is played against: 1.e4 or 1.d4 defences, or White's own first move */
-  family: 'white-d4' | 'white-e4' | 'white-flank' | 'vs-e4' | 'vs-d4'
+  family: 'white-d4' | 'white-e4' | 'white-flank' | 'vs-e4' | 'vs-d4' | 'beat'
+  /** 'beat' systems: the system this one is played against — its logic seen from across the board */
+  counters?: string
   name: L10n
   /** one line: the system's point, shown on its card */
   tagline: L10n

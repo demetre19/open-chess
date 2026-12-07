@@ -1,0 +1,356 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Link, useNavigate, useParams } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+import type { DrawShape } from '@lichess-org/chessground/draw'
+import { ArrowRight, Brain, CaretLeft, CheckCircle, Fire, Question, Repeat, Trophy } from '@phosphor-icons/react'
+import { Board } from '../../board/Board'
+import { BoardLayout } from '../../board/BoardLayout'
+import { Panel } from '../../ui/kit'
+import { NotFound } from '../../ui/NotFound'
+import { fenTurn } from '../../chess/util'
+import { play } from '../../chess/sounds'
+import { localize, localizeList } from '../../i18n/content'
+import { useSettings } from '../../settings'
+import { kvGet, kvSet } from '../../db/db'
+import { usePuzzle } from '../puzzles/usePuzzle'
+import { TrainerStatus } from '../puzzles/TrainerStatus'
+import { useWalk } from './useWalk'
+import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
+import { LESSONS } from './lessonData'
+import { SYSTEMS } from './systems'
+import { hasDrill } from './systems/drill'
+import {
+  LESSON_BY_ID,
+  buildExam,
+  buildRound,
+  dueItems,
+  gradeRound,
+  itemKey,
+  itemStep,
+  loadMemory,
+  requeueAt,
+  touchStreak,
+  EXAM_PASS,
+  type PracticeItem,
+} from './practice'
+
+export type PracticeKind = 'lesson' | 'exam' | 'review'
+const examKey = (system: string) => `examBest:${system}`
+
+interface Outcome {
+  item: PracticeItem
+  rightFirstTime: boolean
+}
+
+/**
+ * Practice rounds, final exams and the daily review — one runner. Items come shuffled; a wrong
+ * answer is repeated until it is right (practice and review put it back later in the queue, so it
+ * is recalled rather than reflexed); the first answer to each item feeds its spaced-repetition
+ * schedule. An exam asks everything once and scores it.
+ */
+export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
+  const { id = '' } = useParams()
+  const { t } = useTranslation()
+  const nav = useNavigate()
+  const lang = useSettings((s) => s.lang)
+  const lesson = kind === 'lesson' ? LESSON_BY_ID.get(id) : undefined
+  const system = kind === 'exam' ? SYSTEMS.find((s) => s.id === id) : undefined
+
+  const [queue, setQueue] = useState<PracticeItem[] | null>(null)
+  const [total, setTotal] = useState(0)
+  const outcomes = useRef(new Map<string, Outcome>())
+  const [summary, setSummary] = useState<{ right: number; asked: number; streak: number; best?: number } | null>(null)
+  /** bumped to build a fresh, reshuffled session in place */
+  const [session, setSession] = useState(0)
+  const again = () => {
+    outcomes.current = new Map()
+    setSummary(null)
+    setQueue(null)
+    setSession((n) => n + 1)
+    resetItem()
+  }
+
+  // build the session once
+  useEffect(() => {
+    let live = true
+    void (async () => {
+      const memory = await loadMemory()
+      let items: PracticeItem[] = []
+      if (kind === 'lesson' && lesson) {
+        const stored = await kvGet<Omit<PracticeItem, 'lessonId'>[]>(`lessonMistakes:${lesson.id}`, [])
+        const wrongNow = new Set(stored.map((m) => itemKey({ ...m, lessonId: lesson.id })))
+        items = buildRound(lesson, memory, wrongNow)
+      } else if (kind === 'exam' && system) items = buildExam(system.id)
+      else if (kind === 'review') items = dueItems(memory)
+      if (!live) return
+      setQueue(items)
+      setTotal(items.length)
+    })()
+    return () => {
+      live = false
+    }
+  }, [kind, lesson, system, session])
+
+  const item = queue?.[0] ?? null
+  const step = useMemo(() => (item ? itemStep(item) : undefined), [item])
+  const itemLesson = item ? LESSON_BY_ID.get(item.lessonId) : undefined
+  const [attempt, setAttempt] = useState(0)
+  const [wrong, setWrong] = useState(false)
+  const [done, setDone] = useState(false)
+  const [picks, setPicks] = useState<number[]>([])
+
+  const resetItem = () => {
+    setWrong(false)
+    setDone(false)
+    setPicks([])
+    setAttempt((a) => a + 1)
+  }
+
+  // puzzles (and single walk moves): any miss marks the item; it is still solved before going on
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- a fresh line per item and per attempt
+  const line = useMemo(() => (step?.kind === 'puzzle' ? { ...step } : null), [step, attempt])
+  const pz = usePuzzle(line, { setupMove: false, onMiss: () => setWrong(true), onDone: () => setDone(true) })
+  // whole walks (exams): one run, scored — a miss draws the right move, the line goes on
+  const walkStep = step?.kind === 'walk' ? step : null
+  const wk = useWalk(walkStep, attempt, { onMiss: () => setWrong(true), onDone: () => setDone(true) }, false)
+
+  const answerQuiz = (i: number) => {
+    if (!step || step.kind !== 'quiz' || done || picks.includes(i)) return
+    setPicks((p) => [...p, i])
+    if (i === step.answer) {
+      play('correct')
+      setDone(true)
+    } else {
+      // wrong stays wrong: the option is struck out and the right one must still be found
+      play('wrong')
+      setWrong(true)
+    }
+  }
+
+  const finish = async (results: Map<string, Outcome>) => {
+    await gradeRound(results)
+    const streak = await touchStreak()
+    const right = [...results.values()].filter((r) => r.rightFirstTime).length
+    let best: number | undefined
+    if (kind === 'exam' && system) {
+      const score = results.size ? right / results.size : 0
+      best = Math.max(score, await kvGet<number>(examKey(system.id), 0))
+      await kvSet(examKey(system.id), best)
+    }
+    // a finished round has made every one of the lesson's mistakes right
+    if (kind === 'lesson' && lesson) await kvSet(`lessonMistakes:${lesson.id}`, [])
+    play('correct')
+    setSummary({ right, asked: results.size, streak: streak.count, best })
+  }
+
+  const next = () => {
+    if (!queue || !item) return
+    const key = itemKey(item)
+    if (!outcomes.current.has(key)) outcomes.current.set(key, { item, rightFirstTime: !wrong })
+    const rest = queue.slice(1)
+    // practice and review: wrong goes back in, later — until right. An exam asks once.
+    if (wrong && kind !== 'exam') rest.splice(requeueAt(rest.length), 0, item)
+    if (!rest.length) {
+      setQueue([])
+      void finish(outcomes.current)
+      return
+    }
+    setQueue(rest)
+    resetItem()
+  }
+
+  // every answered item moves on by itself — no Next to press; a reason gets time to be read
+  const autoWhyText =
+    step && item && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why
+      ? localize(step.why, lang, item.fen ? `lessons.${item.lessonId}.notes.${item.src}.${item.ply}` : `lessons.${item.lessonId}.why.${item.src}`)
+      : null
+  const autoMs = readDelay(autoWhyText) + (wrong ? 600 : 0)
+  useAutoAdvance(done && !summary, autoMs, () => nextRef.current(), `${item ? itemKey(item) : ''}-${attempt}`)
+  const nextRef = useRef(next)
+  nextRef.current = next
+
+  if ((kind === 'lesson' && !lesson) || (kind === 'exam' && !system))
+    return (
+      <NotFound
+        title={t('lessons.notFound')}
+        action={
+          <Link to="/lessons" className="btn btn-primary">
+            {t('nav.learn')}
+          </Link>
+        }
+      />
+    )
+
+  const title =
+    kind === 'lesson' && lesson
+      ? `${t('practice.round')} · ${localize(lesson.title, lang, `lessons.${lesson.id}.title`)}`
+      : kind === 'exam' && system
+        ? `${t('practice.exam')} · ${localize(system.name, lang, `systems.${system.id}.name`)}`
+        : t('practice.review')
+
+  const board = step?.kind === 'walk' ? { fen: wk.fen, lastMove: wk.lastMove, highlights: wk.highlights } : step?.kind === 'puzzle' ? pz : { fen: step?.fen ?? '', lastMove: null, highlights: undefined }
+  const orientation = step?.kind === 'walk' ? step.side : step?.kind === 'quiz' ? (itemLesson?.side ?? fenTurn(step.fen)) : step ? fenTurn(step.fen) : 'w'
+  const movable = done ? 'none' : step?.kind === 'walk' ? (wk.phase === 'user' ? step.side : 'none') : step?.kind === 'puzzle' && pz.status === 'playing' ? fenTurn(step.fen) : 'none'
+  const shapes: DrawShape[] | undefined = step?.kind === 'walk' ? wk.shapes : undefined
+  const onMove = (from: string, to: string, promotion?: string) => (step?.kind === 'walk' ? wk.onMove(from, to, promotion) : pz.onMove(from, to, promotion))
+  const left = queue?.length ?? 0
+  const progress = total ? Math.min(1, (outcomes.current.size + (done ? 1 : 0)) / total) : 0
+
+  const textKey = item ? `lessons.${item.lessonId}` : ''
+  const prompt = !step || !item
+    ? ''
+    : item.fen
+      ? t('practice.findMove')
+      : item.whole
+        ? t('practice.playLine')
+        : localize(step.text, lang, `${textKey}.steps.${item.src}`)
+  const why =
+    step && item && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why
+      ? localize(step.why, lang, item.fen ? `${textKey}.notes.${item.src}.${item.ply}` : `${textKey}.why.${item.src}`)
+      : null
+
+  const nextLesson = lesson ? LESSONS[LESSONS.indexOf(lesson) + 1] : undefined
+  // a walk position: the opponent's move that led here, and their idea — the line from both chairs
+  const walkSrc = item?.fen ? LESSON_BY_ID.get(item.lessonId)?.steps[item.src] : undefined
+  const itemSide = walkSrc?.kind === 'walk' ? walkSrc.side : 'w'
+  const theirIdea =
+    item?.fen && walkSrc?.kind === 'walk' && item.ply !== undefined && walkSrc.theirNotes?.[item.ply - 1]
+      ? localize(walkSrc.theirNotes[item.ply - 1], lang, `lessons.${item.lessonId}.theirNotes.${item.src}.${item.ply - 1}`)
+      : null
+
+  return (
+    <BoardLayout
+      board={
+        <Board
+          key={`${item ? itemKey(item) : 'none'}-${attempt}`}
+          fen={board.fen || 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'}
+          orientation={orientation}
+          lastMove={board.lastMove}
+          highlights={board.highlights}
+          shapes={shapes}
+          movable={summary ? 'none' : movable}
+          onMove={onMove}
+        />
+      }
+      side={
+        <Panel className="overflow-hidden" data-testid="practice">
+          <div className="flex items-center gap-2 border-b border-line p-4">
+            <Link to="/lessons" className="btn btn-ghost -ml-2 min-h-11 shrink-0 px-2" aria-label={t('lessons.toList')} title={t('lessons.toList')}>
+              <CaretLeft size={22} weight="bold" />
+            </Link>
+            {kind === 'exam' ? <Trophy size={22} weight="fill" className="shrink-0 text-warn" /> : <Brain size={22} weight="fill" className="shrink-0 text-accent" />}
+            <h1 className="min-w-0 flex-1 text-lg font-extrabold leading-tight">{title}</h1>
+          </div>
+          <div className="px-4 pt-3">
+            <div className="h-2 overflow-hidden rounded-full bg-raise">
+              <div className="h-full rounded-full bg-accent transition-all duration-300" style={{ width: `${(summary ? 1 : progress) * 100}%` }} />
+            </div>
+            {!summary && queue && (
+              <p className="tabular mt-1 text-xs font-bold text-fg-3" data-testid="practice-left" data-item={item ? `${itemKey(item)}#${attempt}` : ''}>
+                {t('practice.left', { count: left })}
+              </p>
+            )}
+          </div>
+
+          <div className="p-4">
+            {queue === null && <p className="text-fg-3">{t('common.loading')}</p>}
+            {queue && !queue.length && !summary && total === 0 && <p className="text-fg-2" data-testid="practice-empty">{t('practice.nothingDue')}</p>}
+
+            {summary && (
+              <div className="pop text-center" data-testid="practice-summary">
+                <CheckCircle size={44} weight="fill" className="mx-auto text-accent" />
+                <p className="mt-2 text-xl font-extrabold">{kind === 'exam' ? t('practice.examDone') : t('practice.done')}</p>
+                <p className="tabular mt-1 text-fg-2">{t('practice.firstTry', { right: summary.right, asked: summary.asked })}</p>
+                {kind === 'exam' && (
+                  <p className={`mt-2 text-lg font-extrabold ${summary.asked && summary.right / summary.asked >= EXAM_PASS ? 'text-success-strong' : 'text-danger'}`} data-testid="exam-verdict">
+                    {summary.asked && summary.right / summary.asked >= EXAM_PASS ? t('practice.passed') : t('practice.notYet', { pass: Math.round(EXAM_PASS * 100) })}
+                  </p>
+                )}
+                <p className="mt-2 flex items-center justify-center gap-1 font-bold text-orange-500">
+                  <Fire size={20} weight="fill" /> {t('practice.streak', { count: summary.streak })}
+                </p>
+                <p className="mt-1 text-sm text-fg-3">{t('practice.comesBack')}</p>
+                <div className="mt-4 grid gap-2">
+                  {kind === 'lesson' && nextLesson && (
+                    <button className="btn btn-primary btn-lg" onClick={() => nav(`/lessons/${nextLesson.id}`)}>
+                      {t('lessons.nextLesson')} <ArrowRight size={20} weight="bold" />
+                    </button>
+                  )}
+                  {kind === 'lesson' && lesson?.system && hasDrill(lesson.system) && (
+                    <button className="btn btn-lg" onClick={() => nav(`/openings/trainer/${lesson.side}?system=${lesson.system}&part=full`)}>
+                      {t('lessons.drill.cta')}
+                    </button>
+                  )}
+                  {kind === 'lesson' && lesson?.system && (
+                    <button className="btn" onClick={() => nav(`/practice/exam/${lesson.system}`)}>
+                      <Trophy size={18} weight="bold" /> {t('practice.takeExam')}
+                    </button>
+                  )}
+                  <button className={`btn ${kind === 'exam' ? 'btn-primary btn-lg' : ''}`} onClick={again} data-testid="practice-again">
+                    <Repeat size={18} weight="bold" /> {kind === 'exam' ? t('practice.retake') : t('practice.again2')}
+                  </button>
+                  <button className="btn" onClick={() => nav('/lessons')}>
+                    {t('lessons.title')}
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {!summary && step && item && (
+              <>
+                {itemLesson && <p className="mb-1 text-xs font-bold uppercase tracking-wide text-fg-3">{localize(itemLesson.title, lang, `lessons.${itemLesson.id}.title`)}</p>}
+                {step.kind === 'quiz' && (
+                  <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-warn/20 px-2.5 py-1 text-xs font-extrabold uppercase tracking-wide text-fg">
+                    <Question size={16} weight="bold" /> {t('lessons.question')}
+                  </span>
+                )}
+                <p className="text-lg font-bold">{prompt}</p>
+                {theirIdea && (
+                  <div className="mt-2 rounded-xl border border-warn/60 bg-warn/10 px-3 py-2" data-testid="practice-their-idea">
+                    <p className="text-xs font-extrabold uppercase tracking-wide text-fg-3">{t(itemSide === 'w' ? 'lessons.walk.theirIdeaBlack' : 'lessons.walk.theirIdeaWhite')}</p>
+                    <p className="text-sm font-semibold leading-snug text-fg">{theirIdea}</p>
+                  </div>
+                )}
+                {step.kind === 'walk' && (
+                  <p className="tabular mt-1 text-xs font-bold text-fg-3">{t('lessons.walk.progress', { done: wk.progress.done, total: wk.progress.total })}</p>
+                )}
+                {step.kind === 'quiz' && (
+                  <div className="mt-3 grid gap-2" data-testid="quiz-options">
+                    {localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `${textKey}.options.${item.src}`).map((label, i) => {
+                      const struck = picks.includes(i) && i !== step.answer
+                      const right = done && i === step.answer
+                      const tone = right ? 'border-success-strong bg-success-strong/15' : struck ? 'border-danger bg-danger/10 opacity-70' : 'border-line bg-panel-2 hover:bg-raise'
+                      return (
+                        <button key={i} className={`flex items-center gap-3 rounded-ui-lg border-2 px-3 py-2.5 text-left text-ui font-semibold ${tone}`} onClick={() => answerQuiz(i)} disabled={done || struck}>
+                          <span className="tabular grid h-8 w-8 shrink-0 place-items-center rounded-full bg-raise-2 text-base font-extrabold">{i + 1}</span>
+                          <span className="min-w-0">{label}</span>
+                        </button>
+                      )
+                    })}
+                  </div>
+                )}
+                <div className="mt-3 min-h-10">
+                  {wrong && !done && <TrainerStatus size="sm" tone="wrong" title={t('practice.again')} />}
+                  {done && <TrainerStatus size="sm" tone={wrong ? 'wrong' : 'right'} title={wrong ? t('practice.comesAgain') : t('lessons.quizRight')} />}
+                  {done && why && (
+                    <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5">
+                      <p className="text-ui font-semibold leading-snug text-fg">{why}</p>
+                    </div>
+                  )}
+                </div>
+                {done && (
+                  <>
+                    <button className="btn btn-primary btn-lg mt-2 w-full" onClick={next} data-testid="practice-next">
+                      {t('common.next')} <ArrowRight size={20} weight="bold" />
+                    </button>
+                    <AutoAdvanceBar ms={autoMs} runKey={`${item ? itemKey(item) : ''}-${attempt}`} />
+                  </>
+                )}
+              </>
+            )}
+          </div>
+        </Panel>
+      }
+    />
+  )
+}

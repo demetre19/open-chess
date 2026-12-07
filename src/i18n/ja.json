@@ -837,7 +837,8 @@
       "tactics": "タクティクス",
       "endgames": "エンドゲーム",
       "strategy": "戦略",
-      "systems": "オープニング・システム"
+      "systems": "オープニング・システム",
+      "traps": "オープニングの罠"
     },
     "undo": "",
     "redo": "",
@@ -858,7 +859,8 @@
         "white-e4": "白番 · 1.e4 のシステム",
         "white-flank": "白番 · フランク・オープニング",
         "vs-e4": "黒番 · 1.e4 への対策",
-        "vs-d4": "黒番 · 1.d4 への対策"
+        "vs-d4": "黒番 · 1.d4 への対策",
+        "beat": "システム攻略 · その対策"
       }
     },
     "question": "問題",
@@ -888,18 +890,17 @@
     "walk": {
       "guided": "矢印に沿って",
       "recall": "記憶で",
-      "progress": "{{done}}/{{total}} 手"
+      "progress": "{{done}}/{{total}} 手",
+      "again": "ミスあり——1手目からやり直し、今度はノーミスで（{{run}} 回目）",
+      "theirIdeaBlack": "黒の狙い",
+      "theirIdeaWhite": "白の狙い"
     },
     "fix": {
-      "title_one": "ミスを直そう · 残り {{count}}",
-      "title_other": "ミスを直そう · 残り {{count}}",
-      "sub": "間違えたところだけを、全部正解するまで。",
       "waiting_one": "直すミスが {{count}} 個",
       "waiting_other": "直すミスが {{count}} 個",
-      "start": "今すぐ直す",
-      "later": "あとで",
-      "movePrompt": "この手を間違えました。今指してください。"
-    }
+      "start": "今すぐ直す"
+    },
+    "quizTryAgain": "不正解——もう一度選んで"
   },
   "analysis": {
     "title": "解析ボード",
@@ -1599,5 +1600,32 @@
         }
       }
     }
+  },
+  "practice": {
+    "round": "練習",
+    "exam": "最終試験",
+    "review": "今日の復習",
+    "left_one": "残り {{count}}",
+    "left_other": "残り {{count}}",
+    "findMove": "ここでの手は？",
+    "playLine": "1手目からライン全体を指してください。",
+    "again": "不正解——もう一度",
+    "comesAgain": "今は正解——このラウンドの後半でもう一度出ます",
+    "done": "ラウンド完了！",
+    "examDone": "試験終了",
+    "firstTry": "{{asked}} 問中 {{right}} 問を一発正解",
+    "passed": "合格！",
+    "notYet": "まだです——合格は {{pass}}%。練習して再挑戦。",
+    "streak_one": "{{count}} 日連続",
+    "streak_other": "{{count}} 日連続",
+    "comesBack": "すべて間隔をあけた復習でまた出ます——明日、そのあとも。",
+    "takeExam": "最終試験を受ける",
+    "retake": "もう一度受ける",
+    "again2": "もう一度練習",
+    "nothingDue": "今日の復習はありません——また明日。",
+    "due_one": "復習 {{count}} 件",
+    "due_other": "復習 {{count}} 件",
+    "start": "始める",
+    "best": "最高 {{score}}%"
   }
 }

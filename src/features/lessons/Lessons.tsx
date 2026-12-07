@@ -1,13 +1,14 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CheckCircle, CaretRight, Star } from '@phosphor-icons/react'
+import { CheckCircle, CaretRight, Fire, Star, Trophy } from '@phosphor-icons/react'
 import { PageHeader, Panel } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
 import { SYSTEMS, type SystemInfo } from './systems'
+import { EXAM_PASS, liveStreak, type Streak } from './practice'
 import { LESSON_MISTAKES_PREFIX, MISS_PREFIX, hasDrill, partAvailable } from './systems/drill'
 
-const FAMILIES: SystemInfo['family'][] = ['white-d4', 'white-e4', 'white-flank', 'vs-e4', 'vs-d4']
+const FAMILIES: SystemInfo['family'][] = ['white-d4', 'white-e4', 'white-flank', 'vs-e4', 'vs-d4', 'beat']
 import { db } from '../../db/db'
 import { useSettings } from '../../settings'
 import { Board } from '../../board/Board'
@@ -26,6 +27,17 @@ export default function Lessons() {
     return new Map(rows.map((r) => [r.id, Array.isArray(r.value) ? r.value.length : 0]))
   }, [])
   const drillMisses = (system: string) => waiting?.get(MISS_PREFIX + system) ?? 0
+  // the memory layer: reviews due today, the learning streak, each system's best exam score
+  const memo = useLiveQuery(async () => {
+    const [srs, streak, exams] = await Promise.all([
+      db.kv.get('srs'),
+      db.kv.get('learnStreak'),
+      db.kv.filter((r) => r.id.startsWith('examBest:')).toArray(),
+    ])
+    const now = Date.now()
+    const due = srs ? Object.values(srs.value as Record<string, { due: number }>).filter((m) => m.due <= now).length : 0
+    return { due, streak: liveStreak((streak?.value as Streak | undefined) ?? { last: '', count: 0, best: 0 }), exams: new Map(exams.map((r) => [r.id.slice('examBest:'.length), r.value as number])) }
+  }, [])
   const lessonMisses = (id: string) => waiting?.get(LESSON_MISTAKES_PREFIX + id) ?? 0
   const total = LESSONS.length
   const completed = LESSONS.filter((l) => done.has(l.id)).length
@@ -35,6 +47,21 @@ export default function Lessons() {
     <div className="mx-auto max-w-5xl pb-8">
       <PageHeader title={t('lessons.title')} right={<span className="tabular text-ui font-semibold text-fg-3">{completed}/{total}</span>} />
       <div className="px-4 lg:px-6">
+        {/* the daily habit: spaced reviews of everything practised, and the streak that keeps them going */}
+        <Panel className="mb-5 flex flex-wrap items-center gap-3 p-4" data-testid="daily-review">
+          <span className="flex items-center gap-1 text-lg font-extrabold text-orange-500">
+            <Fire size={24} weight="fill" /> {memo?.streak ?? 0}
+          </span>
+          <div className="min-w-0 flex-1">
+            <div className="font-extrabold">{t('practice.review')}</div>
+            <div className="text-sm text-fg-2">{memo?.due ? t('practice.due', { count: memo.due }) : t('practice.nothingDue')}</div>
+          </div>
+          {!!memo?.due && (
+            <Link to="/practice/review" className="btn btn-primary min-h-11">
+              {t('practice.start')}
+            </Link>
+          )}
+        </Panel>
         {next && (
           <Link to={`/lessons/${next.id}`} className="group mb-5 block">
             <Panel className="grid items-center gap-4 overflow-hidden p-4 transition-colors duration-150 group-hover:bg-raise sm:grid-cols-[180px_1fr]">
@@ -134,6 +161,14 @@ export default function Lessons() {
                             )}
                           </div>
                         )}
+                        <Link
+                          to={`/practice/exam/${sys.id}`}
+                          className={`mt-1.5 inline-flex min-h-9 items-center gap-1 rounded-ui border px-2.5 text-xs font-extrabold ${(memo?.exams.get(sys.id) ?? 0) >= EXAM_PASS ? 'border-success-strong bg-success-strong/15 text-fg' : 'border-warn/60 bg-warn/10 text-fg'}`}
+                          data-testid={`exam-${sys.id}`}
+                        >
+                          <Trophy size={14} weight="fill" className="text-warn" /> {t('practice.exam')}
+                          {memo?.exams.has(sys.id) && <span className="tabular font-bold text-fg-2">· {t('practice.best', { score: Math.round((memo.exams.get(sys.id) ?? 0) * 100) })}</span>}
+                        </Link>
                       </div>
                     </Panel>
                   )
@@ -142,7 +177,7 @@ export default function Lessons() {
             </div>
           ))}
         </section>
-        {CATEGORIES.map((cat) => (
+        {CATEGORIES.filter((cat) => LESSONS.some((l) => l.category === cat)).map((cat) => (
           <section key={cat} className="mb-5">
             <h2 className="mb-2 text-base font-extrabold">{t(`lessons.category.${cat}`)}</h2>
             <Panel className="divide-y divide-line overflow-hidden">

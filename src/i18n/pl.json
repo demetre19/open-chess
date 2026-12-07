@@ -837,7 +837,8 @@
       "tactics": "Taktyka",
       "endgames": "Końcówki",
       "strategy": "Strategia",
-      "systems": "Systemy debiutowe"
+      "systems": "Systemy debiutowe",
+      "traps": "Pułapki debiutowe"
     },
     "undo": "Cofnij",
     "redo": "Ponów",
@@ -858,7 +859,8 @@
         "white-e4": "Białe · systemy z 1.e4",
         "white-flank": "Białe · debiuty skrzydłowe",
         "vs-e4": "Czarne · przeciw 1.e4",
-        "vs-d4": "Czarne · przeciw 1.d4"
+        "vs-d4": "Czarne · przeciw 1.d4",
+        "beat": "Pokonaj system · graj przeciw niemu"
       }
     },
     "question": "Pytanie",
@@ -888,18 +890,17 @@
     "walk": {
       "guided": "Podążaj za strzałkami",
       "recall": "Z pamięci",
-      "progress": "{{done}}/{{total}} ruchów"
+      "progress": "{{done}}/{{total}} ruchów",
+      "again": "Błąd — znowu od pierwszego ruchu, tym razem bez błędu (podejście {{run}})",
+      "theirIdeaBlack": "Zamysł czarnych",
+      "theirIdeaWhite": "Zamysł białych"
     },
     "fix": {
-      "title_one": "Popraw błędy · został {{count}}",
-      "title_other": "Popraw błędy · zostało {{count}}",
-      "sub": "Tylko to, co pomyliłeś — aż wszystko będzie dobrze.",
       "waiting_one": "{{count}} błąd do poprawy",
       "waiting_other": "Błędy do poprawy: {{count}}",
-      "start": "Popraw je teraz",
-      "later": "Dokończ później",
-      "movePrompt": "Ten ruch pomyliłeś. Zagraj go teraz."
-    }
+      "start": "Popraw je teraz"
+    },
+    "quizTryAgain": "Źle — wybierz jeszcze raz"
   },
   "analysis": {
     "title": "Szachownica analityczna",
@@ -1599,5 +1600,32 @@
         }
       }
     }
+  },
+  "practice": {
+    "round": "Trening",
+    "exam": "Egzamin końcowy",
+    "review": "Dzienna powtórka",
+    "left_one": "Został {{count}}",
+    "left_other": "Zostało: {{count}}",
+    "findMove": "Jaki jest tu ruch?",
+    "playLine": "Zagraj cały wariant od pierwszego ruchu.",
+    "again": "Źle — spróbuj jeszcze raz",
+    "comesAgain": "Teraz dobrze — wróci później w tej rundzie",
+    "done": "Runda ukończona!",
+    "examDone": "Egzamin ukończony",
+    "firstTry": "{{right}} z {{asked}} dobrze za pierwszym razem",
+    "passed": "Zdane!",
+    "notYet": "Jeszcze nie — potrzeba {{pass}}%. Poćwicz i podejdź ponownie.",
+    "streak_one": "Seria: {{count}} dzień",
+    "streak_other": "Seria: {{count}} dni",
+    "comesBack": "Wszystko wraca w powtórce rozłożonej w czasie — jutro i później.",
+    "takeExam": "Zdaj egzamin końcowy",
+    "retake": "Powtórz egzamin",
+    "again2": "Ćwicz jeszcze raz",
+    "nothingDue": "Nic do powtórki — wróć jutro.",
+    "due_one": "{{count}} powtórka do zrobienia",
+    "due_other": "Powtórki do zrobienia: {{count}}",
+    "start": "Start",
+    "best": "Najlepiej {{score}}%"
   }
 }

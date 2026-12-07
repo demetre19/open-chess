@@ -837,7 +837,8 @@
       "tactics": "Táctica",
       "endgames": "Finales",
       "strategy": "Estrategia",
-      "systems": "Sistemas de apertura"
+      "systems": "Sistemas de apertura",
+      "traps": "Trampas de apertura"
     },
     "undo": "Deshacer",
     "redo": "Rehacer",
@@ -858,7 +859,8 @@
         "white-e4": "Blancas · sistemas con 1.e4",
         "white-flank": "Blancas · aperturas de flanco",
         "vs-e4": "Negras · contra 1.e4",
-        "vs-d4": "Negras · contra 1.d4"
+        "vs-d4": "Negras · contra 1.d4",
+        "beat": "Vence al sistema · juega contra él"
       }
     },
     "question": "Pregunta",
@@ -888,18 +890,17 @@
     "walk": {
       "guided": "Sigue las flechas",
       "recall": "De memoria",
-      "progress": "{{done}}/{{total}} jugadas"
+      "progress": "{{done}}/{{total}} jugadas",
+      "again": "Un error — otra vez desde la primera jugada, limpio esta vez (vuelta {{run}})",
+      "theirIdeaBlack": "La idea de las negras",
+      "theirIdeaWhite": "La idea de las blancas"
     },
     "fix": {
-      "title_one": "Corrige tus errores · queda {{count}}",
-      "title_other": "Corrige tus errores · quedan {{count}}",
-      "sub": "Solo lo que fallaste, hasta que todo esté bien.",
       "waiting_one": "{{count}} error por corregir",
       "waiting_other": "{{count}} errores por corregir",
-      "start": "Corregirlos ya",
-      "later": "Terminar luego",
-      "movePrompt": "Fallaste esta jugada. Juégala ahora."
-    }
+      "start": "Corregirlos ya"
+    },
+    "quizTryAgain": "Incorrecto — elige otra vez"
   },
   "analysis": {
     "title": "Tablero de análisis",
@@ -1599,5 +1600,32 @@
         }
       }
     }
+  },
+  "practice": {
+    "round": "Práctica",
+    "exam": "Examen final",
+    "review": "Repaso diario",
+    "left_one": "Queda {{count}}",
+    "left_other": "Quedan {{count}}",
+    "findMove": "¿Cuál es la jugada aquí?",
+    "playLine": "Juega toda la línea desde la primera jugada.",
+    "again": "Incorrecto — inténtalo de nuevo",
+    "comesAgain": "Bien ahora — volverá más adelante en esta ronda",
+    "done": "¡Ronda completada!",
+    "examDone": "Examen completado",
+    "firstTry": "{{right}} de {{asked}} bien a la primera",
+    "passed": "¡Aprobado!",
+    "notYet": "Todavía no — {{pass}}% para aprobar. Practica y repite.",
+    "streak_one": "Racha de {{count}} día",
+    "streak_other": "Racha de {{count}} días",
+    "comesBack": "Todo vuelve en un repaso espaciado: mañana y después.",
+    "takeExam": "Hacer el examen final",
+    "retake": "Repetir el examen",
+    "again2": "Practicar otra vez",
+    "nothingDue": "Nada pendiente — vuelve mañana.",
+    "due_one": "{{count}} repaso pendiente",
+    "due_other": "{{count}} repasos pendientes",
+    "start": "Empezar",
+    "best": "Mejor {{score}}%"
   }
 }

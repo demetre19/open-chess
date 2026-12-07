@@ -837,7 +837,8 @@
       "tactics": "Tattica",
       "endgames": "Finali",
       "strategy": "Strategia",
-      "systems": "Sistemi d’apertura"
+      "systems": "Sistemi d’apertura",
+      "traps": "Trappole d’apertura"
     },
     "undo": "Annulla",
     "redo": "Ripeti",
@@ -858,7 +859,8 @@
         "white-e4": "Bianco · sistemi con 1.e4",
         "white-flank": "Bianco · aperture di fianco",
         "vs-e4": "Nero · contro 1.e4",
-        "vs-d4": "Nero · contro 1.d4"
+        "vs-d4": "Nero · contro 1.d4",
+        "beat": "Batti il sistema · giocaci contro"
       }
     },
     "question": "Domanda",
@@ -888,18 +890,17 @@
     "walk": {
       "guided": "Segui le frecce",
       "recall": "A memoria",
-      "progress": "{{done}}/{{total}} mosse"
+      "progress": "{{done}}/{{total}} mosse",
+      "again": "Un errore — di nuovo dalla prima mossa, senza errori stavolta (giro {{run}})",
+      "theirIdeaBlack": "L’idea del Nero",
+      "theirIdeaWhite": "L’idea del Bianco"
     },
     "fix": {
-      "title_one": "Correggi i tuoi errori · ne resta {{count}}",
-      "title_other": "Correggi i tuoi errori · ne restano {{count}}",
-      "sub": "Solo ciò che hai sbagliato, finché tutto è giusto.",
       "waiting_one": "{{count}} errore da correggere",
       "waiting_other": "{{count}} errori da correggere",
-      "start": "Correggili ora",
-      "later": "Finisci dopo",
-      "movePrompt": "Hai sbagliato questa mossa. Giocala ora."
-    }
+      "start": "Correggili ora"
+    },
+    "quizTryAgain": "Sbagliato — scegli di nuovo"
   },
   "analysis": {
     "title": "Scacchiera di analisi",
@@ -1599,5 +1600,32 @@
         }
       }
     }
+  },
+  "practice": {
+    "round": "Pratica",
+    "exam": "Esame finale",
+    "review": "Ripasso del giorno",
+    "left_one": "Ne manca {{count}}",
+    "left_other": "Ne mancano {{count}}",
+    "findMove": "Qual è la mossa qui?",
+    "playLine": "Gioca tutta la linea dalla prima mossa.",
+    "again": "Sbagliato — riprova",
+    "comesAgain": "Giusto ora — tornerà più avanti in questo giro",
+    "done": "Giro completato!",
+    "examDone": "Esame completato",
+    "firstTry": "{{right}} su {{asked}} giuste al primo colpo",
+    "passed": "Superato!",
+    "notYet": "Non ancora — serve il {{pass}}%. Esercitati e riprova.",
+    "streak_one": "Serie di {{count}} giorno",
+    "streak_other": "Serie di {{count}} giorni",
+    "comesBack": "Tutto torna in un ripasso distanziato — domani, poi più avanti.",
+    "takeExam": "Fai l’esame finale",
+    "retake": "Ripeti l’esame",
+    "again2": "Esercitati ancora",
+    "nothingDue": "Niente da ripassare — torna domani.",
+    "due_one": "{{count}} ripasso da fare",
+    "due_other": "{{count}} ripassi da fare",
+    "start": "Inizia",
+    "best": "Migliore {{score}}%"
   }
 }

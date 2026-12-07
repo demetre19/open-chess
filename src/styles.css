@@ -878,6 +878,11 @@ cg-board square.mark-weak {
   .achievement-pop { animation-duration: 150ms; }
 }
 
+/* the auto-advance countdown: a right answer moves on when the bar runs out */
+@keyframes auto-advance {
+  from { width: 100%; }
+  to { width: 0%; }
+}
 @keyframes shake {
   0%, 100% { transform: translateX(0); }
   25% { transform: translateX(-4px); }

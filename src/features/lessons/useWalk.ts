@@ -27,8 +27,12 @@ export interface WalkBoard {
   phase: 'user' | 'reply' | 'done'
   /** the ply whose note to show: guided shows the coming move's reason, recall the one just played */
   notePly: number | null
+  /** the ply of the opponent's last move — its idea is shown while the learner thinks */
+  theirPly: number | null
   /** learner moves played / to play — the walk's own progress bar */
   progress: { done: number; total: number }
+  /** which run this is: a run with any miss starts over from move one, until one is clean */
+  run: number
   onMove: (from: string, to: string, promotion?: string) => void
 }
 
@@ -38,7 +42,13 @@ export interface WalkBoard {
  * played; recall asks for it from memory and only shows it after a miss. A miss never ends the
  * walk — the right move is drawn and the learner plays it, so the line is always completed by hand.
  */
-export function useWalk(step: WalkStep | null, attempt: number, cb: { onMiss: (m: WalkMiss) => void; onDone: () => void }): WalkBoard {
+export function useWalk(
+  step: WalkStep | null,
+  attempt: number,
+  cb: { onMiss: (m: WalkMiss) => void; onDone: () => void },
+  /** Lotus rule: a line played with any mistake is played again from move one, until it is clean */
+  untilClean = true,
+): WalkBoard {
   const cbRef = useRef(cb)
   cbRef.current = cb
   const sans = useMemo(() => step?.line.split(/\s+/).filter(Boolean) ?? [], [step])
@@ -50,6 +60,10 @@ export function useWalk(step: WalkStep | null, attempt: number, cb: { onMiss: (m
   const [phase, setPhase] = useState<WalkBoard['phase']>('reply')
   const [missedHere, setMissedHere] = useState(false)
   const [lastPlayed, setLastPlayed] = useState<number | null>(null)
+  const [run, setRun] = useState(1)
+  const [theirPly, setTheirPly] = useState<number | null>(null)
+  const missedRun = useRef(false)
+  const restart = useRef<() => void>(() => {})
   const timers = useRef<number[]>([])
 
   const mine = useCallback((i: number) => {
@@ -66,6 +80,12 @@ export function useWalk(step: WalkStep | null, attempt: number, cb: { onMiss: (m
       let i = from
       const next = () => {
         if (i >= sans.length) {
+          // a run with a mistake does not count: the line starts again from move one
+          if (untilClean && missedRun.current) {
+            setPhase('reply')
+            timers.current.push(window.setTimeout(() => restart.current(), 900))
+            return
+          }
           setPhase('done')
           cbRef.current.onDone()
           return
@@ -79,6 +99,7 @@ export function useWalk(step: WalkStep | null, attempt: number, cb: { onMiss: (m
         timers.current.push(
           window.setTimeout(() => {
             const m = chess.current.move(sans[i])
+            setTheirPly(i)
             playMoveSound(m)
             setLastMove([m.from, m.to])
             setFen(chess.current.fen())
@@ -89,23 +110,34 @@ export function useWalk(step: WalkStep | null, attempt: number, cb: { onMiss: (m
       }
       next()
     },
-    [sans, mine],
+    [sans, mine, untilClean],
   )
 
-  useEffect(() => {
-    timers.current.forEach(clearTimeout)
-    timers.current = []
+  const begin = useCallback(() => {
     if (!step) return
+    missedRun.current = false
     chess.current = new Chess(step.fen)
     setFen(step.fen)
     setLastMove(null)
     setHighlights(undefined)
     setMissedHere(false)
     setLastPlayed(null)
+    setTheirPly(null)
     setPly(0)
     advance(0)
+  }, [step, advance])
+  restart.current = () => {
+    setRun((r) => r + 1)
+    begin()
+  }
+
+  useEffect(() => {
+    timers.current.forEach(clearTimeout)
+    timers.current = []
+    setRun(1)
+    begin()
     return () => timers.current.forEach(clearTimeout)
-  }, [step, attempt, advance])
+  }, [step, attempt, begin])
 
   const expected = useMemo(() => {
     if (!step || phase !== 'user' || ply >= sans.length) return null
@@ -143,6 +175,7 @@ export function useWalk(step: WalkStep | null, attempt: number, cb: { onMiss: (m
       setHighlights(new Map([[to, 'wrong']]))
       timers.current.push(window.setTimeout(() => setHighlights(undefined), SNAP_BACK_DELAY))
       if (!missedHere) cbRef.current.onMiss({ fen: chess.current.fen(), uci: expected.uci, san: expected.san, ply })
+      missedRun.current = true
       setMissedHere(true)
     },
     [step, phase, expected, ply, advance, missedHere],
@@ -163,7 +196,9 @@ export function useWalk(step: WalkStep | null, attempt: number, cb: { onMiss: (m
     shapes,
     phase,
     notePly: step?.mode === 'guided' && phase === 'user' ? ply : lastPlayed,
+    theirPly,
     progress: { done, total },
+    run,
     onMove,
   }
 }

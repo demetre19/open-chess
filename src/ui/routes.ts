@@ -27,6 +27,7 @@ const EndgameTrainer = lazy(() => import('../features/endgames/EndgameTrainer'))
 const Lessons = lazy(() => import('../features/lessons/Lessons'))
 const NotationGym = lazy(() => import('../features/notation/NotationGym'))
 const LessonPlayer = lazy(() => import('../features/lessons/LessonPlayer'))
+const PracticeRunner = lazy(() => import('../features/lessons/PracticeRunner'))
 const Analysis = lazy(() => import('../features/analysis/Analysis'))
 const Games = lazy(() => import('../features/profile/Games'))
 const Import = lazy(() => import('../features/import/Import'))
@@ -37,6 +38,12 @@ const SettingsPage = lazy(() => import('../features/profile/SettingsPage'))
 function LessonRoute() {
   const { id } = useParams()
   return createElement(LessonPlayer, { key: id })
+}
+
+/** A fresh runner per session target, so moving between lessons or exams never carries state. */
+function PracticeRoute({ kind }: { kind: 'lesson' | 'exam' | 'review' }) {
+  const { id } = useParams()
+  return createElement(PracticeRunner, { key: `${kind}:${id ?? ''}`, kind })
 }
 
 /** Where a route appears in the navigation: the desktop rail (top list or bottom list) and the mobile bar or its More menu. */
@@ -113,6 +120,10 @@ export const APP_ROUTES: AppRoute[] = [
   // the lesson's name is in lessonData, which stays in the lesson chunk: the shell reads it from the h1
   { path: 'lessons/notation', element: page(NotationGym), title: 'notation.title', section: '/lessons', skeleton: 'hub' },
   { path: 'lessons/:id', element: page(LessonRoute), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },
+  // practice rounds after a lesson, a system's final exam, and the daily spaced review
+  { path: 'practice/lesson/:id', element: () => createElement(PracticeRoute, { kind: 'lesson' }), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },
+  { path: 'practice/exam/:id', element: () => createElement(PracticeRoute, { kind: 'exam' }), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },
+  { path: 'practice/review', element: () => createElement(PracticeRoute, { kind: 'review' }), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },
   { path: '*', element: page(NotFound), skeleton: 'hub' },
 ]
 

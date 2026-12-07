@@ -31,6 +31,12 @@ describe('lessons content', () => {
             expect(mineAt.has(Number(k)), `note ${k} is on one of the learner's moves`).toBe(true)
             expect(note.en && note.es).toBeTruthy()
           }
+          const plies = step.line.split(/\s+/).filter(Boolean).length
+          for (const [k, note] of Object.entries(step.theirNotes ?? {})) {
+            const ply = Number(k)
+            expect(ply >= 0 && ply < plies && !mineAt.has(ply), `their note ${k} is on one of the opponent's moves`).toBe(true)
+            expect(note.en && note.es).toBeTruthy()
+          }
           return
         }
         const sq = /^[a-h][1-8]$/

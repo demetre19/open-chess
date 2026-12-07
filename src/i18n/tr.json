@@ -837,7 +837,8 @@
       "tactics": "Taktikler",
       "endgames": "Oyun Sonları",
       "strategy": "Strateji",
-      "systems": "Açılış sistemleri"
+      "systems": "Açılış sistemleri",
+      "traps": "Açılış tuzakları"
     },
     "undo": "Geri al",
     "redo": "Yinele",
@@ -858,7 +859,8 @@
         "white-e4": "Beyaz · 1.e4 sistemleri",
         "white-flank": "Beyaz · kanat açılışları",
         "vs-e4": "Siyah · 1.e4’e karşı",
-        "vs-d4": "Siyah · 1.d4’e karşı"
+        "vs-d4": "Siyah · 1.d4’e karşı",
+        "beat": "Sistemi yen · ona karşı oyna"
       }
     },
     "question": "Soru",
@@ -888,18 +890,17 @@
     "walk": {
       "guided": "Okları takip et",
       "recall": "Ezberden",
-      "progress": "{{done}}/{{total}} hamle"
+      "progress": "{{done}}/{{total}} hamle",
+      "again": "Bir hata — ilk hamleden yeniden, bu kez hatasız ({{run}}. tur)",
+      "theirIdeaBlack": "Siyahın fikri",
+      "theirIdeaWhite": "Beyazın fikri"
     },
     "fix": {
-      "title_one": "Hatalarını düzelt · {{count}} kaldı",
-      "title_other": "Hatalarını düzelt · {{count}} kaldı",
-      "sub": "Yalnızca yanlış yaptıkların — hepsi doğru olana kadar.",
       "waiting_one": "Düzeltilecek {{count}} hata",
       "waiting_other": "Düzeltilecek {{count}} hata",
-      "start": "Şimdi düzelt",
-      "later": "Sonra bitir",
-      "movePrompt": "Bu hamleyi kaçırdın. Şimdi oyna."
-    }
+      "start": "Şimdi düzelt"
+    },
+    "quizTryAgain": "Yanlış — yeniden seç"
   },
   "analysis": {
     "title": "Analiz tahtası",
@@ -1599,5 +1600,32 @@
         }
       }
     }
+  },
+  "practice": {
+    "round": "Alıştırma",
+    "exam": "Final sınavı",
+    "review": "Günlük tekrar",
+    "left_one": "{{count}} kaldı",
+    "left_other": "{{count}} kaldı",
+    "findMove": "Burada hamle ne?",
+    "playLine": "Tüm varyantı ilk hamleden oyna.",
+    "again": "Yanlış — tekrar dene",
+    "comesAgain": "Şimdi doğru — bu turda daha sonra yine gelecek",
+    "done": "Tur tamamlandı!",
+    "examDone": "Sınav tamamlandı",
+    "firstTry": "{{asked}} sorudan {{right}} tanesi ilk seferde doğru",
+    "passed": "Geçtin!",
+    "notYet": "Henüz değil — geçmek için %{{pass}}. Çalış ve tekrar gir.",
+    "streak_one": "{{count}} günlük seri",
+    "streak_other": "{{count}} günlük seri",
+    "comesBack": "Her şey aralıklı tekrarda geri gelir — yarın, sonra daha ileride.",
+    "takeExam": "Final sınavına gir",
+    "retake": "Sınavı tekrarla",
+    "again2": "Yeniden çalış",
+    "nothingDue": "Tekrar yok — yarın gel.",
+    "due_one": "{{count}} tekrar bekliyor",
+    "due_other": "{{count}} tekrar bekliyor",
+    "start": "Başla",
+    "best": "En iyi %{{score}}"
   }
 }

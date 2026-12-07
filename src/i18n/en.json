@@ -837,7 +837,8 @@
       "tactics": "Tactics",
       "endgames": "Endgames",
       "strategy": "Strategy",
-      "systems": "Opening systems"
+      "systems": "Opening systems",
+      "traps": "Opening traps"
     },
     "undo": "Undo",
     "redo": "Redo",
@@ -858,7 +859,8 @@
         "white-e4": "White · 1.e4 systems",
         "white-flank": "White · flank openings",
         "vs-e4": "Black · against 1.e4",
-        "vs-d4": "Black · against 1.d4"
+        "vs-d4": "Black · against 1.d4",
+        "beat": "Beat the system · play against it"
       }
     },
     "question": "Question",
@@ -888,18 +890,17 @@
     "walk": {
       "guided": "Follow the arrows",
       "recall": "From memory",
-      "progress": "{{done}}/{{total}} moves"
+      "progress": "{{done}}/{{total}} moves",
+      "again": "A mistake — again from move one, clean this time (run {{run}})",
+      "theirIdeaBlack": "Black's idea",
+      "theirIdeaWhite": "White's idea"
     },
     "fix": {
-      "title_one": "Fix your mistakes · {{count}} left",
-      "title_other": "Fix your mistakes · {{count}} left",
-      "sub": "Only what you got wrong — until every one is right.",
       "waiting_one": "{{count}} mistake to fix",
       "waiting_other": "{{count}} mistakes to fix",
-      "start": "Fix them now",
-      "later": "Finish later",
-      "movePrompt": "You missed this move. Play it now."
-    }
+      "start": "Fix them now"
+    },
+    "quizTryAgain": "Wrong — pick again"
   },
   "analysis": {
     "title": "Analysis board",
@@ -1599,5 +1600,32 @@
         }
       }
     }
+  },
+  "practice": {
+    "round": "Practice",
+    "exam": "Final exam",
+    "review": "Daily review",
+    "left_one": "{{count}} to go",
+    "left_other": "{{count}} to go",
+    "findMove": "What is the move here?",
+    "playLine": "Play the whole line from move one.",
+    "again": "Wrong — try again",
+    "comesAgain": "Right now — it comes back later in this round",
+    "done": "Round complete!",
+    "examDone": "Exam complete",
+    "firstTry": "{{right}} of {{asked}} right first time",
+    "passed": "Passed!",
+    "notYet": "Not yet — {{pass}}% to pass. Practise and retake.",
+    "streak_one": "{{count}}-day streak",
+    "streak_other": "{{count}}-day streak",
+    "comesBack": "Everything comes back in a spaced review — tomorrow, then later.",
+    "takeExam": "Take the final exam",
+    "retake": "Retake the exam",
+    "again2": "Practise again",
+    "nothingDue": "Nothing due — come back tomorrow.",
+    "due_one": "{{count}} review due",
+    "due_other": "{{count}} reviews due",
+    "start": "Start",
+    "best": "Best {{score}}%"
   }
 }

@@ -101,8 +101,22 @@ export function PageHeader({ title, back, right }: { title: string; back?: boole
   )
 }
 
-export function Panel({ children, className = '', as: Tag = 'section' }: { children: ReactNode; className?: string; as?: 'section' | 'div' | 'li' }) {
-  return <Tag className={`rounded-ui-lg bg-panel ${className}`}>{children}</Tag>
+export function Panel({
+  children,
+  className = '',
+  as: Tag = 'section',
+  'data-testid': testId,
+}: {
+  children: ReactNode
+  className?: string
+  as?: 'section' | 'div' | 'li'
+  'data-testid'?: string
+}) {
+  return (
+    <Tag className={`rounded-ui-lg bg-panel ${className}`} data-testid={testId}>
+      {children}
+    </Tag>
+  )
 }
 
 /** A whole card that is a link: the panel lightens on hover. */

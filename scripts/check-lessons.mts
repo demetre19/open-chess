@@ -70,6 +70,12 @@ for (const l of lessons) {
         if (!mine.has(Number(k))) bad(`${tag}: note ${k} is not on a ${st.side} move`)
         if (!n.en || !n.es) bad(`${tag}: note ${k} needs en+es`)
       }
+      const plies = st.line.split(/\s+/).filter(Boolean).length
+      for (const [k, n] of Object.entries(st.theirNotes ?? {})) {
+        const ply = Number(k)
+        if (ply < 0 || ply >= plies || mine.has(ply)) bad(`${tag}: theirNote ${k} is not on an opponent move`)
+        if (!n.en || !n.es) bad(`${tag}: theirNote ${k} needs en+es`)
+      }
     }
     if (st.kind !== 'practice' && st.kind !== 'walk') {
       for (const a of st.arrows ?? []) if (!/^[a-h][1-8][a-h][1-8]$/.test(a.uci)) bad(`${tag}: arrow ${a.uci}`)
@@ -123,6 +129,7 @@ for (const lang of LANGS) {
       if (!needWhy && o.why?.[i] !== undefined) bad(`${tag}: why.${i} has no source`)
       if (st.kind === 'quiz' && o.options?.[i]?.length !== st.options.length) bad(`${tag}: options.${i}`)
       if (st.kind === 'walk') for (const k of Object.keys(st.notes ?? {})) if (typeof o.notes?.[i]?.[k] !== 'string') bad(`${tag}: notes.${i}.${k} missing`)
+      if (st.kind === 'walk') for (const k of Object.keys(st.theirNotes ?? {})) if (typeof o.theirNotes?.[i]?.[k] !== 'string') bad(`${tag}: theirNotes.${i}.${k} missing`)
     }
   }
   for (const s of systemIds) if (typeof merged.systems[s]?.name !== 'string' || typeof merged.systems[s]?.tagline !== 'string') bad(`${lang} systems.${s} name/tagline`)

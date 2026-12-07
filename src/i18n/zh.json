@@ -837,7 +837,8 @@
       "tactics": "战术",
       "endgames": "残局",
       "strategy": "战略",
-      "systems": "开局体系"
+      "systems": "开局体系",
+      "traps": "开局陷阱"
     },
     "undo": "",
     "redo": "",
@@ -858,7 +859,8 @@
         "white-e4": "白方 · 1.e4 体系",
         "white-flank": "白方 · 侧翼开局",
         "vs-e4": "黑方 · 应对 1.e4",
-        "vs-d4": "黑方 · 应对 1.d4"
+        "vs-d4": "黑方 · 应对 1.d4",
+        "beat": "击败体系 · 如何应对"
       }
     },
     "question": "问题",
@@ -888,18 +890,17 @@
     "walk": {
       "guided": "跟着箭头走",
       "recall": "凭记忆",
-      "progress": "{{done}}/{{total}} 步"
+      "progress": "{{done}}/{{total}} 步",
+      "again": "有错误——从第一步重来，这次不能出错（第 {{run}} 遍）",
+      "theirIdeaBlack": "黑方的意图",
+      "theirIdeaWhite": "白方的意图"
     },
     "fix": {
-      "title_one": "纠正错误 · 还剩 {{count}} 个",
-      "title_other": "纠正错误 · 还剩 {{count}} 个",
-      "sub": "只练你做错的，直到全部正确。",
       "waiting_one": "有 {{count}} 个错误待纠正",
       "waiting_other": "有 {{count}} 个错误待纠正",
-      "start": "现在纠正",
-      "later": "稍后完成",
-      "movePrompt": "这步你走错过。现在走一次。"
-    }
+      "start": "现在纠正"
+    },
+    "quizTryAgain": "错误——再选一次"
   },
   "analysis": {
     "title": "分析棋盘",
@@ -1599,5 +1600,32 @@
         }
       }
     }
+  },
+  "practice": {
+    "round": "练习",
+    "exam": "期末考试",
+    "review": "每日复习",
+    "left_one": "还剩 {{count}} 个",
+    "left_other": "还剩 {{count}} 个",
+    "findMove": "这里该走哪步？",
+    "playLine": "从第一步起下完整条线路。",
+    "again": "错误——再试一次",
+    "comesAgain": "现在对了——本轮稍后还会再出现",
+    "done": "本轮完成！",
+    "examDone": "考试完成",
+    "firstTry": "{{asked}} 题中 {{right}} 题一次答对",
+    "passed": "通过！",
+    "notYet": "还没通过——需要 {{pass}}%。练习后重考。",
+    "streak_one": "连续 {{count}} 天",
+    "streak_other": "连续 {{count}} 天",
+    "comesBack": "所有内容都会在间隔复习中再次出现——明天，然后更晚。",
+    "takeExam": "参加期末考试",
+    "retake": "重考",
+    "again2": "再练一次",
+    "nothingDue": "暂无复习——明天再来。",
+    "due_one": "{{count}} 个待复习",
+    "due_other": "{{count}} 个待复习",
+    "start": "开始",
+    "best": "最佳 {{score}}%"
   }
 }

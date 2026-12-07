@@ -8,7 +8,8 @@ import { after, arrows, l, marks, uci } from './build'
 export const ANTI_LONDON_INFO: SystemInfo = {
   id: 'anti-london',
   side: 'b',
-  family: 'vs-d4',
+  family: 'beat',
+  counters: 'london',
   name: { en: 'Fighting the London', es: 'Contra el sistema Londres' },
   tagline: { en: 'Hit b2 and d4, hunt the bishop, keep …e5 alive', es: 'Presiona b2 y d4, caza el alfil y guarda …e5' },
 }

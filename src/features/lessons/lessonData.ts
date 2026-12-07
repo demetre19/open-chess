@@ -81,11 +81,14 @@ export type LessonStep =
       mode: 'guided' | 'recall'
       /** why each of the learner's moves is played, keyed by its ply index in the line */
       notes?: Record<number, L10n>
+      /** what the opponent is after with each of their moves — the line seen from their chair —
+          keyed by the ply index of their move; shown the moment it lands */
+      theirNotes?: Record<number, L10n>
     }
 
 export interface Lesson {
   id: string
-  category: 'basics' | 'checkmates' | 'tactics' | 'strategy' | 'endgames' | 'systems'
+  category: 'basics' | 'checkmates' | 'tactics' | 'strategy' | 'endgames' | 'systems' | 'traps'
   title: L10n
   intro: L10n
   steps: LessonStep[]
@@ -101,4 +104,4 @@ export interface Lesson {
 export const LESSONS: Lesson[] = [...CORE_LESSONS, ...TRACK_LESSONS, ...SYSTEM_LESSONS]
 
 /** the flat categories listed lesson by lesson; systems get their own section, a path of levels per system */
-export const CATEGORIES: Lesson['category'][] = ['basics', 'checkmates', 'tactics', 'strategy', 'endgames']
+export const CATEGORIES: Lesson['category'][] = ['basics', 'checkmates', 'tactics', 'traps', 'strategy', 'endgames']
