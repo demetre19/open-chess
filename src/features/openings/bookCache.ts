@@ -1,6 +1,6 @@
 import { db, type BookRow } from '../../db/db'
 import { useSettings } from '../../settings'
-import { epd } from '../../chess/util'
+import { epd, normalizeExplorerUci } from '../../chess/util'
 
 /**
  * Masters-book frequencies (what master-level humans actually play in a position), cached forever
@@ -76,7 +76,7 @@ async function fetchOne(fenEpd: string, band: OpponentBand, token: string): Prom
   if (!res.ok) return null
   const data = (await res.json()) as MastersReply
   const moves: Record<string, number> = {}
-  for (const m of data.moves ?? []) moves[m.uci] = m.white + m.draws + m.black
+  for (const m of data.moves ?? []) moves[normalizeExplorerUci(m.uci)] = m.white + m.draws + m.black
   // a band query without a working token is answered by masters instead — the bare key keeps the floor
   const id = lichessDb && res.ok ? bookKey(epd(fenEpd), band) : epd(fenEpd)
   const row: BookRow = { id, moves, at: Date.now() }
