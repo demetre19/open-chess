@@ -14,7 +14,7 @@
     "kingside-castling": {
       "term": "Krótka roszada (O-O)",
       "what": "Roszada z wieżą h: król z e1 na g1, wieża z h1 na f1 (czarne: e8-g8, h8-f8). Zapisuje się O-O.",
-      "why": "Krótka roszada jest bezpieczniejsza i szybsza: wieża trafia na kolumnę f, a królowi wystarczą trzy ruchy pionków. Zrób ją, zanim otworzy się centrum.",
+      "why": "Krótka roszada jest łatwiejsza i szybsza: wieża trafia na kolumnę f, a osłonę tworzą trzy piony. Zrób ją, zanim otworzy się centrum.",
       "match": [
         "krótka roszada",
         "roszada krótka",
@@ -96,7 +96,7 @@
     "stalemate": {
       "term": "Pat",
       "what": "Strona na posunięciu nie jest w szachu, ale nie ma żadnego legalnego ruchu. Partia jest remisowa, nawet gdy jedna strona ma hetmana, a druga samego króla.",
-      "why": "Zamienia wygrane w remisy częściej niż każda inna reguła. Gdy wygrywasz, zawsze zostawiaj królowi wroga jedno pole albo szachuj w każdym ruchu do mata.",
+      "why": "Zamienia wygrane w remisy częściej niż każda inna zasada. Gdy wygrywasz, zawsze pilnuj jednego pola ucieczki przeciwnika albo szachuj w każdym ruchu aż do mata.",
       "match": [
         "pat",
         "paty",
@@ -115,7 +115,7 @@
     },
     "dead-position": {
       "term": "Martwa pozycja",
-      "what": "Pozycja, w której żaden ciąg legalnych ruchów nie może dać mata: król przeciw królowi, król i goniec przeciw królowi i podobne. Partia jest remisowa od razu, bez czyjegokolwiek żądania.",
+      "what": "Pozycja, w której żaden ciąg legalnych ruchów nie może prowadzić do mata: król kontra król, król i goniec kontra samotny król i podobne. Partia kończy się remisem natychmiast, bez żądania żadnej strony.",
       "why": "Martwej pozycji nie da się wygrać, więc przestań liczyć i zaproponuj remis. Znajomość martwych pozycji chroni też przed wymianami do nich, gdy pionek lub wieża jeszcze wygrywa.",
       "match": [
         "martwa pozycja",
@@ -874,7 +874,7 @@
     },
     "kingside": {
       "term": "Skrzydło króla",
-      "what": "Połowa szachownicy od kolumny e do h, gdzie startują królowie. Tam dzieje się krótka roszada i większość ataków matowych.",
+      "what": "Połowa szachownicy od kolumny e do h, gdzie stoją króle na początku gry. Tam wykonuje się krótką roszadę i większość ataków matowych.",
       "why": "Atakując, licz figury, które możesz sprowadzić na skrzydło króla, i obrońców, których może sprowadzić przeciwnik. Jeśli masz ich mniej, ataku jeszcze nie ma.",
       "match": [
         "skrzydło króla",

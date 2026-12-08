@@ -20,7 +20,7 @@
         "4": "g4! atakuje hetmana pionem. Nie ma on dobrej ucieczki; wzięcie gońca na g5 pozwala tylko twojemu hetmanowi go odbić. Spokojne ruchy są ogólnie użyteczne, ale tutaj nic nie wygrywają.",
         "5": "g4 atakuje hetmana i zamyka mu ucieczkę. Jeśli zabierze gońca, twój hetman go zbije. Szachy i bicia nie wygrywały od razu, więc zadanie wykonał atak wymuszający.",
         "6": "Rf1+ zmusza króla na g2, a Rg1 jest matem, bo pudło jest już zamknięte. Skan utrzymuje całą linię wymuszoną.",
-        "7": "Qd6+ zostawia królowi tylko jeden kierunek, a Qe7 jest matem, bo skoczek i goniec kontrolują wyjścia.",
+        "7": "Hd6+ zostawia tylko jeden kierunek ucieczki, a He7 daje mata, bo skoczek i goniec kontrolują pola ucieczki.",
         "8": "h5+ ściąga króla na h4, a potem Ng6 jest matem. Pierwszy ruch działa, bo każde pole ucieczki jest już zajęte."
       },
       "options": {
@@ -120,7 +120,7 @@
         "Ruch białych. Zwab czarnego króla na h7, a potem dokończ wzorzec mata.",
         "Ruch czarnych. Zaoferuj hetmana, by król wszedł na linię wieży.",
         "Ruch czarnych. Poświęć jedną wieżę, by król wszedł na autostradę drugiej wieży.",
-        "Ruch białych. Pozwól królowi zabrać skoczka, a potem użyj piona, by ściągnąć go do przodu."
+        "Ruch białych. Niech król zabierze skoczka, a potem użyj pionka, by ściągnąć go do przodu."
       ],
       "why": {
         "1": "Ofiara zmienia pole króla. Gdy staje na f1, geometria ostatniego rzędu jest fatalna i Rd1 jest matem.",
@@ -241,7 +241,7 @@
       },
       "options": {
         "1": [
-          "Daje królowi h2 jako pole ucieczki, zanim ostatni rząd stanie się krytyczny",
+          "h2 staje się polem ucieczki dla króla, zanim ostatnia linia stanie się krytyczna",
           "Odbiera czarnej wieży pole g4, zanim zdąży zaatakować",
           "Przygotowuje g4 i g5, szturm pionków wymierzony prosto w czarnego króla"
         ],

@@ -411,7 +411,7 @@
     "back-rank-mate": {
       "term": "Mat na pierwszym rzędzie",
       "what": "Wieża lub hetman matuje króla na jego pierwszym rzędzie, gdzie własne piony blokują każdą ucieczkę.",
-      "why": "To najczęstszy mat w szachach klubowych. Zrób królowi luft zanim będzie potrzebny i uważaj na wieżę lub hetmana lądującego na pierwszym rzędzie, gdy piony przeciwnika nie ruszyły się.",
+      "why": "To najczęstszy mat w szachach klubowych. Zrób luft dla króla, nim będzie potrzebny, i uważaj na wieżę lub hetmana lądującego na pierwszej linii, gdy piony przeciwnika nie ruszyły się.",
       "match": [
         "mat na pierwszym rzędzie",
         "mat pierwszego rzędu",
@@ -728,7 +728,7 @@
     },
     "mating-net": {
       "term": "Sieć matowa",
-      "what": "Zestaw kontrolowanych pól i figur, który nie zostawia wrogiemu królowi ucieczki, zanim jeszcze padnie ostatni szach.",
+      "what": "Zestaw kontrolowanych pól i figur, który pozbawia króla przeciwnika drogi ucieczki, zanim padnie ostatni szach.",
       "why": "Buduj sieć przed szachem. Jeśli najpierw pokryte jest każde pole ucieczki, mat staje się formalnością; jeśli nie, król wymyka się.",
       "match": [
         "sieć matowa",
@@ -810,7 +810,7 @@
     },
     "luft": {
       "term": "Luft",
-      "what": "Danie królowi pola ucieczki przez ruch piona przed nim, zwykle h6 lub h3.",
+      "what": "Stworzenie pola ucieczki dla króla ruchem piona przed nim, zwykle h6 lub h3.",
       "why": "Luft to tanie ubezpieczenie przed matami na pierwszym rzędzie. Zrób ten ruch, zanim przyjdą ciężkie figury; gdy wieża wyląduje na pierwszym rzędzie, jest za późno.",
       "match": [
         "luft",

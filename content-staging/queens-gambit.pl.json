@@ -1,13 +1,13 @@
 {
   "lessons": {
     "queens-gambit-1": {
-      "title": "Gambit królowej: prawdziwa idea",
-      "intro": "Zrozum, dlaczego 2.c4 jest presją, a nie prawdziwą ofiarą, jak karać chciwość i które centralne przełamania decydują o Gambicie Królowej.",
+      "title": "Gambit hetmanowy: prawdziwa idea",
+      "intro": "Zrozum, dlaczego 2.c4 jest presją, a nie prawdziwą ofiarą, jak karać chciwość i które centralne przełamania decydują o gambicie hetmanowym.",
       "steps": [
         "Białe atakują centralnego piona czarnych pionem skrzydłowym. Jeśli czarne zbiją, ich pion d opuszcza centrum; jeśli odmówią, presja na d5 nadal zadaje pytanie.",
         "Dlatego to nie jest prawdziwy gambit. e3 otwiera gońca, pion c4 jest zwykle od razu odzyskiwany, a czarny pion d już opuścił centrum.",
         "Wymarzona pozycja: piony d4 i e4 panują nad centrum. Czarne figury mają mniej pól, a białe mogą wybrać e5, d5 albo powolną presję.",
-        "Dlaczego Gambit Królowej nie jest naprawdę gambitem?",
+        "Dlaczego gambit hetmanowy nie jest naprawdę gambitem?",
         "Przeciw …e6 rozwijaj się naturalnie: Nc3, Nf3, Bg5 i e3. Zauważ kolejność: ciemnopolowy goniec wychodzi, zanim pion e zamknie przekątną.",
         "Dlaczego Bg5 zwykle poprzedza e3?",
         "Wyzwalającym planem czarnych jest …c5. Jeśli to przełamanie nigdy nie nadejdzie, goniec c8 pozostaje senny, a centrum białych dalej dusi.",
@@ -65,13 +65,13 @@
     },
     "queens-gambit-2": {
       "title": "Plany Carlsbadu i przełamania",
-      "intro": "Gambit Królowej staje się groźny, gdy znasz strukturę: atak mniejszościowy, centralne przełamania i kompromis izolowanego piona.",
+      "intro": "Gambit hetmanowy staje się groźny, gdy znasz strukturę: atak mniejszościowy, centralne przełamania i kompromis izolowanego pionka.",
       "steps": [
         "Po cxd5 exd5 powstaje struktura Carlsbadu. Białe mają półotwartą linię c; czarne kontrują na linii e. Mapa pionów mówi, gdzie grać.",
         "Atak mniejszościowy brzmi dziwnie: dwa piony atakują trzy. Wieże idą na b1/c1, a4 unieruchamia …a6, potem b4-b5 osłabia c6 i otwiera linie.",
         "Rozpocznij atak mniejszościowy, zanim czarne skoczki się ustawią.",
         "Dlaczego dwa piony mogą skutecznie atakować trzy?",
-        "Odpowiedź czarnych to aktywność: skoczek wchodzi na e4, a figury suną ku twojemu królowi. Nie panikuj: wyzwij posterunek i broń realnych zagrożeń.",
+        "Odpowiedź czarnych to aktywność: skoczek wchodzi na e4, a figury zbliżają się do twojego króla. Nie panikuj: wyzwól stanowisko i przeciwdziałaj realnym zagrożeniom.",
         "Gdy czarne wymieniają na d4, odbicie pionem e oznacza izolowanego piona hetmańskiego. W zamian: aktywne figury, otwarte linie c i e oraz możliwe przełamanie d5.",
         "Dlaczego białe miałyby świadomie zaakceptować izolowanego piona d?",
         "Król czarnych wciąż jest w centrum, a twoje centrum jest gotowe. Uderz pierwszy.",
@@ -125,7 +125,7 @@
     },
     "queens-gambit-3": {
       "title": "Pułapki, chciwość i kara",
-      "intro": "Gambit Królowej karze tych, którzy łapią piony albo ślepo wierzą w wiązania. Poznaj pułapkę Słonia, ostrzeżenie Cambridge Springs i najszybsze kontry białych.",
+      "intro": "Gambit hetmanowy karze tych, którzy łapią piony albo ślepo wierzą w związania. Poznaj pułapkę gońca, ostrzeżenie Cambridge Springs i najszybsze kontrataki białych.",
       "steps": [
         "Wiązanie na f6 wygląda na absolutne, więc pion d5 wydaje się darmowy. To złudzenie: czarny skoczek może się ruszyć, bo hetman jest gotów do „ofiary”.",
         "Dlaczego białe nie mogą zbić na d5 skoczkiem?",
@@ -177,15 +177,15 @@
       }
     },
     "queens-gambit-setup": {
-      "title": "Zbuduj Gambit Królowej od pierwszego ruchu",
-      "intro": "Gambit Królowej to pytanie zadawane ruch po ruchu. Zbuduj odpowiedź własnymi rękami: najpierw z prowadzeniem, potem z pamięci, a następnie przeciw głównym odpowiedziom czarnych.",
+      "title": "Zbuduj gambit hetmanowy od pierwszego ruchu",
+      "intro": "Gambit hetmanowy to pytanie zadawane ruch po ruchu. Zbuduj odpowiedź własnymi rękami: najpierw z przewodnictwem, potem z pamięci, a następnie przeciw głównym odpowiedziom czarnych.",
       "steps": [
         "To jest docelowa struktura: presja c4, oba skoczki rozwinięte, goniec poza łańcuchem i król po roszadzie. Zbuduj ją teraz sam.",
         "Zagraj klasyczną strukturę Gambitu — każdy ruch ma powód.",
         "Teraz z pamięci. To samo pytanie i rozwój, bez strzałek.",
         "Dlaczego Bg5 zwykle jest przed e3?",
         "Czarne przyjmują przez …dxc4. Podążaj za strzałkami: odzyskaj pożyczkę bez utraty czasu.",
-        "Linia przyjętego Gambitu Królowej z pamięci.",
+        "Linia przyjętego gambitu hetmanowego z pamięci.",
         "Czarne wybierają słowiańskie …c6. Z pamięci — użyj czystej struktury wymiany.",
         "Czarne uderzają Tarraschowskim …c5. Z pamięci — wymień, potem naciskaj d5.",
         "Czarne zaczynają od …Nf6 i później transponują. Z pamięci — rozpoznaj tę samą strukturę.",
@@ -341,7 +341,7 @@
   },
   "systems": {
     "queens-gambit": {
-      "name": "Gambit Królowej",
+      "name": "Gambit hetmanowy",
       "tagline": "Zdobądź centrum, potem dusz planami Carlsbadu"
     }
   }

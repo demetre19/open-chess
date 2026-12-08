@@ -146,7 +146,7 @@
         "21": {
           "1": "Jouez dans l'ordre des mouvements de Najdorf : flexible, précis et prêt pour b2.",
           "3": "Soutenez e5 et gardez le cavalier des Blancs honnête.",
-          "5": "Échangez au centre avant d'engager votre aile reine.",
+          "5": "Échangez au centre avant de développer votre aile dame.",
           "7": "Attaquez e4 avant que les Blancs ne terminent leur développement.",
           "9": "Préparez ...e5 et limitez le saut cavalier vers b5.",
           "11": "Soutenez le centre et ouvrez le carré noir fou.",
@@ -228,7 +228,7 @@
         },
         "16": {
           "0": "Les blancs occupent le centre en premier.",
-          "2": "Le Wing Gambit dévie votre c-pion et tente d'ouvrir l'aile reine.",
+          "2": "Le Wing Gambit dévie votre pion c et tente d'ouvrir l'aile dame.",
           "4": "A3 propose un deuxième pion pour ouvrir le fichier a.",
           "6": "exd5 ouvre le centre et invite votre dame à avancer.",
           "8": "axb4 est la reconquête gourmande : elle laisse roi et tour sur la même diagonale."
@@ -244,7 +244,7 @@
         "21": {
           "0": "Les blancs commencent par la revendication centrale la plus naturelle.",
           "2": "Nf3 développe et attaque votre centre.",
-          "4": "D4 ouvre le jeu alors que votre côté reine n'est pas développé.",
+          "4": "D4 ouvre le jeu alors que votre aile dame n'est pas développée.",
           "6": "Nxd4 centralise activement.",
           "8": "Nc3 défend le cavalier et augmente la pression centrale.",
           "10": "Bg5 épingle le cavalier et aiguise le combat.",
@@ -386,7 +386,7 @@
           "8": "Épinglez activement, mais rappelez-vous que le fou peut se détacher.",
           "10": "Échangez le cavalier intrusif lorsque cela est nécessaire.",
           "12": "Retirez-vous et réorganisez-vous plutôt que de prétendre que l’épingle fonctionne toujours.",
-          "14": "Sécurisez d’abord l’espace côté reine ; n'ouvrez pas la diagonale a5 avec précaution."
+          "14": "Sécurisez d’abord l’espace à l’aile dame ; n'ouvrez pas imprudemment la diagonale a5."
         },
         "16": {
           "1": "Utilisez l’ordre de déplacement Accelerated Dragon et gardez ...d5 disponible.",
@@ -459,7 +459,7 @@
           "7": "E6 soutient le centre et ouvre le fou.",
           "9": "Nf6 développe et attaque les places centrales.",
           "11": "C4 roule à votre fou.",
-          "13": "B5 prend en charge le pion et gagne de l'espace côté reine."
+          "13": "B5 soutient le pion et gagne de l'espace à l'aile dame."
         },
         "11": {
           "0": "Les blancs occupent le centre.",
@@ -923,14 +923,14 @@
           "5": "Reculez tout en gardant la pression sur les Blancs.",
           "7": "Développer le roicavalier.",
           "9": "Développez le fou avant de le verrouiller.",
-          "11": "Soutenir le centre et préparer le développement du côté reine.",
+          "11": "Soutenez le centre et préparez le développement de l'aile dame.",
           "13": "Déplacez la dame hors de la diagonale dangereuse avant de toucher la case d7."
         },
         "16": {
           "1": "Proposer le pion scandinave et développer au lieu de reconquérir.",
           "3": "Défiez immédiatement le centre.",
           "5": "Sacrifiez un autre pion pour les lignes ouvertes et la vitesse.",
-          "7": "Recapturez avec le fou et pointez-le vers l'aile reine.",
+          "7": "Reprenez avec le fou et dirigez-le vers l'aile dame.",
           "9": "Effectuez un contrôle perturbateur avant que les Blancs ne consolident.",
           "11": "Centraliser les cavalier ; la véritable cible est le défenseur de d4."
         },
@@ -1089,7 +1089,7 @@
         "8": "Nxc3! supprime le défenseur. La dame des Blancs doit résoudre l'attaque, et Bxc4 récupère la pièce exposé avec un pion et une position supplémentaires propres.",
         "12": "Les blancs ne sont pas obligés de sauvegarder la dame immédiatement. gxh7+ vient en premier ; après Nxh5 le fou atterrit sur g6 avec le mat.",
         "13": "gxh7+! garde l'initiative. Nxh5 bloque la fuite du roi, et Bg6 est le mat au milieu du plateau.",
-        "17": "La capture ignore le contrôle. Bb5+ force c6, puis dxc6 déchire l'aile reine tandis que les Blancs émergent loin devant.",
+        "17": "La capture ignore le contrôle. Bb5+ force c6, puis dxc6 déchire l'aile dame tandis que les Blancs émergent loin devant.",
         "18": "Bb5+! modifie l'ordre de déplacement. Après c6, dxc6 écrase ; Les noirs n'ont jamais le temps de profiter de la dame capturé.",
         "22": "Le roi des Noirs est toujours au centre et la dame ne garde plus e6. Bxf7+ suivi de Ng5+ transforme le mouvement de développement tranquille en une chasse au roi.",
         "23": "Bxf7+! fait glisser le roi. Ng5+ le repousse, puis Ne6 remporte la dame car le d7 cavalier a bloqué sa défense."
@@ -1168,7 +1168,7 @@
           "0": "Prenez le centre et laissez Black montrer la configuration risquée d'Owen.",
           "2": "Complétez le duo central et invitez la fente f-pion.",
           "4": "Développez le fou là où il regarde le côté roi.",
-          "6": "Capturez et ouvrez les lignes vers les roi sans château.",
+          "6": "Capturez et ouvrez les lignes vers le roi non roqué.",
           "8": "Faites échec et forcez l'abri pion vers l'avant.",
           "10": "Maintenir l'avalanche pion en mouvement ; la dame appâte le cavalier."
         },

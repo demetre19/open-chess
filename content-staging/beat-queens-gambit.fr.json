@@ -1,295 +1,295 @@
 {
-  "lessons": {
-    "beat-queens-gambit-setup": {
-      "title": "Découvrez le Queen's Gambit dès le premier coup",
-      "intro": "Les blancs proposent le pion c4 pour acheter le centre. Ne défendez pas passivement : prenez le pion, rendez-le selon vos conditions et frappez d4 avec ...c5. Vous jouerez chaque antidote à la main.",
-      "steps": [
-        "Il s'agit de votre position modèle du Queen's Gambit : les pions sur d5 et c6, le fou libre sur la longue diagonale et le pion c4 des Blancs échangés. Le plan est toujours le même : développer, roquer, puis frapper d4 avec ...c5 ou ...dxc4.",
-        "Jouez à la configuration orthodoxe principale. Suivez les raisons : chaque mouvement des Noirs développe ou prépare la frappe ...c5/...dxc4.",
-        "Maintenant de mémoire. Même configuration, même timing, pas de flèches.",
-        "Les blancs viennent de jouer Bd3. Pourquoi est-ce le moment idéal pour ...dxc4 ?",
-        "Les blancs jouent h3 au lieu de Rc1. Utilisez l'idée de Lasker : échangez des pièces dans une position exiguë et libérez votre partie.",
-        "La ligne Lasker de mémoire.",
-        "La structure Exchange/Carlsbad de mémoire : le même antidote ...Ne4 arrive.",
-        "Les blancs jouent e3 tranquillement. De mémoire : développer, roquer, puis préparer...dxc4 et ...c5.",
-        "Vous avez une règle et plusieurs visages : l'Orthodoxe lorsque les Blancs évitent ... c5, le Lasker échange lorsque les Blancs engagent h3, le Carlsbad lorsque les Blancs échangent et la configuration silencieuse e3. Tous disputent d4 avant que les Blancs ne terminent leur développement."
-      ],
-      "why": {
-        "3": "Le fou a mis deux mouvements pour atteindre c4. Si vous prenez maintenant, les Blancs doivent passer un autre mouvement pour reconquérir, tandis que votre ...b5 suit avec le tempo. Prendre plus tôt permet aux Blancs de reprendre en une seule fois."
-      },
-      "options": {
-        "3": [
-          "Parce que le fou blanc doit bouger à nouveau, perdant un tempo",
-          "Parce que le pion c4 n'est pas défendu",
-          "Parce que ça empêche les Blancs de roquer"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Réclamez le centre immédiatement. Le pion sur d5 est l'ancre à chaque fois que ...c5 ou ...e5 break se dresse.",
-          "3": "Solidifiez d5 et ouvrez le fou f8. Le prix est un fou c8 verrouillé, le plan doit donc le libérer plus tard.",
-          "5": "Développez et appuyez sur c4. Les blancs doivent décider s'ils doivent défendre le pion ou vous laisser le garder.",
-          "7": "Le fou appartient ici aux orthodoxes : il garde l'aile roi et soutient ...dxc4 sans bloquer la reine.",
-          "9": "King coffre-fort avant l'ouverture du centre. Ne commencez jamais ...c5 ou ...dxc4 avec le roi au milieu.",
-          "11": "Le chevalier soutient ...c5 et ...e5 et libère f6 pour l'autre chevalier. C'est le regroupement standard.",
-          "13": "Préparez ...dxc4 et ...b5. c6 donne également à la reine un chemin vers a5 ou b6.",
-          "15": "Prenez maintenant : le fou des Blancs a déjà dépensé un coup pour atteindre c4, donc la reprise coûte un tempo aux Blancs.",
-          "17": "Gagnez de l'espace et donnez un coup de pied à l'évêque. La chaîne c6-b5 resserre l'aile dame des Blancs et prépare ... a6, ... Bb7."
-        },
-        "2": {
-          "1": "Réclamez le centre immédiatement. Le pion sur d5 est l'ancre à chaque fois que ...c5 ou ...e5 break se dresse.",
-          "3": "Solidifiez d5 et ouvrez le fou f8. Le prix est un fou c8 verrouillé, le plan doit donc le libérer plus tard.",
-          "5": "Développez et appuyez sur c4. Les blancs doivent décider s'ils doivent défendre le pion ou vous laisser le garder.",
-          "7": "Le fou appartient ici aux orthodoxes : il garde l'aile roi et soutient ...dxc4 sans bloquer la reine.",
-          "9": "King coffre-fort avant l'ouverture du centre. Ne commencez jamais ...c5 ou ...dxc4 avec le roi au milieu.",
-          "11": "Le chevalier soutient ...c5 et ...e5 et libère f6 pour l'autre chevalier. C'est le regroupement standard.",
-          "13": "Préparez ...dxc4 et ...b5. c6 donne également à la reine un chemin vers a5 ou b6.",
-          "15": "Prenez maintenant : le fou des Blancs a déjà dépensé un coup pour atteindre c4, donc la reprise coûte un tempo aux Blancs.",
-          "17": "Gagnez de l'espace et donnez un coup de pied à l'évêque. La chaîne c6-b5 resserre l'aile dame des Blancs et prépare ... a6, ... Bb7."
-        },
-        "4": {
-          "1": "Réclamez le centre.",
-          "3": "Ouvrez le fou f8 et préparez ...d5.",
-          "5": "Développez et appuyez sur c4.",
-          "7": "Le fou soutient ...dxc4 et assure la sécurité du roi.",
-          "9": "Posez une question à l'évêque. S'il recule, vous avez gagné un tempo pour ... Ce4.",
-          "11": "Château avant l'ouverture du centre.",
-          "13": "L'idée Lasker : échanger des pièces dans une position exiguë. ...Cxe7 supprime ensuite le meilleur fou des Blancs.",
-          "15": "Reprise vers le centre. La reine en e7 supporte ...c5 et ...e5 et est difficile à attaquer.",
-          "17": "Donnez une retraite à la reine et préparez...dxc4. La tour blanche en c3 n'est pas vraiment une menace.",
-          "19": "Échangez le chevalier contre le challenger de la paire de fous. La reprise des Blancs avec la tour laisse le pion a faible.",
-          "21": "Prenez le pion maintenant : le fou blanc doit bouger à nouveau, et votre ...b5 suit avec le tempo."
-        },
-        "5": {
-          "1": "Réclamez le centre.",
-          "3": "Ouvrez le fou f8 et préparez ...d5.",
-          "5": "Développez et appuyez sur c4.",
-          "7": "Le fou soutient ...dxc4 et assure la sécurité du roi.",
-          "9": "Posez une question à l'évêque. S'il recule, vous avez gagné un tempo pour ... Ce4.",
-          "11": "Château avant l'ouverture du centre.",
-          "13": "L'idée Lasker : échanger des pièces dans une position exiguë. ...Cxe7 supprime ensuite le meilleur fou des Blancs.",
-          "15": "Reprise vers le centre. La reine en e7 supporte ...c5 et ...e5 et est difficile à attaquer.",
-          "17": "Donnez une retraite à la reine et préparez...dxc4. La tour blanche en c3 n'est pas vraiment une menace.",
-          "19": "Échangez le chevalier contre le challenger de la paire de fous. La reprise des Blancs avec la tour laisse le pion a faible.",
-          "21": "Prenez le pion maintenant : le fou blanc doit bouger à nouveau, et votre ...b5 suit avec le tempo."
-        },
-        "6": {
-          "1": "Réclamez le centre.",
-          "3": "Ouvrez l'évêque f8.",
-          "5": "Reprise vers le centre. Le pion d5 est votre avantage spatial.",
-          "7": "Développer et contrôler e4.",
-          "9": "Préparez ...dxc4 et ...b5 ; le pion c6 couvre également d5.",
-          "11": "Le fou soutient ...c5 et ...dxc4.",
-          "13": "Le chevalier soutient ...e5 et libère f6.",
-          "15": "King coffre-fort avant l'ouverture du centre.",
-          "17": "La tour regarde le fichier électronique et soutient ...Ce4."
-        },
-        "7": {
-          "1": "Réclamez le centre.",
-          "3": "Ouvrez l'évêque f8.",
-          "5": "Développer et contrôler e4.",
-          "7": "Le fou soutient ...c5 et ...dxc4.",
-          "9": "King coffre-fort avant l'ouverture du centre.",
-          "11": "Le chevalier soutient ...e5 et ...c5.",
-          "13": "Préparez ...dxc4 et ...b5. La configuration silencieuse de White vous laisse le temps de vous organiser."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les blancs revendiquent le centre. Vous répondez avec le ...d5 symétrique, pas une haie passive.",
-          "2": "Le Gambit de la Dame : les Blancs proposent c4 pour éloigner votre pion d. Ne vous accrochez pas au pion.",
-          "4": "Dos blanc c4 et yeux d5. Votre ...e6 garde le centre solide.",
-          "6": "L'épingle sur votre chevalier. Cela a l'air agressif, mais votre ...Be7 le casse tout simplement.",
-          "8": "Les blancs libèrent le fou f1 et solidifient d4. Le prix : le fou c1 est enfermé pour l'instant.",
-          "10": "Développement normal. Les blancs n'ont pas engagé la reine, donc votre ...Cbd7 est en sécurité.",
-          "12": "Les blancs placent la tour sur la colonne c, en visant votre c6/c7. Votre ...c6 doit être chronométré avec soin.",
-          "14": "Le blanc se développe et les yeux h7. C'est le moment : ...dxc4 fait bouger à nouveau le fou.",
-          "16": "Les blancs reprennent et pointent en f7. Votre ...b5 gagne de l'espace et pose une question au fou."
-        },
-        "2": {
-          "0": "Les blancs revendiquent le centre. Vous répondez avec le ...d5 symétrique, pas une haie passive.",
-          "2": "Le Gambit de la Dame : les Blancs proposent c4 pour éloigner votre pion d. Ne vous accrochez pas au pion.",
-          "4": "Dos blanc c4 et yeux d5. Votre ...e6 garde le centre solide.",
-          "6": "L'épingle sur votre chevalier. Cela a l'air agressif, mais votre ...Be7 le casse tout simplement.",
-          "8": "Les blancs libèrent le fou f1 et solidifient d4. Le prix : le fou c1 est enfermé pour l'instant.",
-          "10": "Développement normal. Les blancs n'ont pas engagé la reine, donc votre ...Cbd7 est en sécurité.",
-          "12": "Les blancs placent la tour sur la colonne c, en visant votre c6/c7. Votre ...c6 doit être chronométré avec soin.",
-          "14": "Le blanc se développe et les yeux h7. C'est le moment : ...dxc4 fait bouger à nouveau le fou.",
-          "16": "Les blancs reprennent et pointent en f7. Votre ...b5 gagne de l'espace et pose une question au fou."
-        },
-        "4": {
-          "0": "Le blanc se développe avant Cc3 — flexible.",
-          "2": "L'offre de pions Queen's Gambit.",
-          "4": "Les blancs développent et préparent Cc3.",
-          "6": "Les blancs soutiennent c4 et se développent.",
-          "8": "Le blanc se développe et s'épingle.",
-          "10": "L'évêque recule pour garder l'épingle.",
-          "12": "Les blancs solidifient d4 et libèrent le fou f1.",
-          "14": "Les Blancs échangent pour émousser votre idée ...Ne4.",
-          "16": "Les blancs placent la tour sur la colonne C.",
-          "18": "Le blanc se développe et les yeux h7.",
-          "20": "Les blancs reprennent avec la tour, laissant b2 et a2 libres.",
-          "22": "Les blancs récupèrent le pion, mais votre ...b5 vient avec le tempo."
-        },
-        "5": {
-          "0": "Le blanc se développe avant Cc3 — flexible.",
-          "2": "L'offre de pions Queen's Gambit.",
-          "4": "Les blancs développent et préparent Cc3.",
-          "6": "Les blancs soutiennent c4 et se développent.",
-          "8": "Le blanc se développe et s'épingle.",
-          "10": "L'évêque recule pour garder l'épingle.",
-          "12": "Les blancs solidifient d4 et libèrent le fou f1.",
-          "14": "Les Blancs échangent pour émousser votre idée ...Ne4.",
-          "16": "Les blancs placent la tour sur la colonne C.",
-          "18": "Le blanc se développe et les yeux h7.",
-          "20": "Les blancs reprennent avec la tour, laissant b2 et a2 libres.",
-          "22": "Les blancs récupèrent le pion, mais votre ...b5 vient avec le tempo."
-        },
-        "6": {
-          "0": "Les blancs revendiquent le centre.",
-          "2": "Le Gambit de la Dame.",
-          "4": "Les blancs échangent en d5, se dirigeant vers la structure de Carlsbad.",
-          "6": "Le blanc se développe et s'épingle.",
-          "8": "Les blancs solidifient d4.",
-          "10": "Le blanc se développe et les yeux h7.",
-          "12": "White termine son développement.",
-          "14": "Châteaux blancs.",
-          "16": "Les blancs doivent décider comment rencontrer le chevalier en e4."
-        },
-        "7": {
-          "0": "Les blancs revendiquent le centre.",
-          "2": "Le Gambit de la Dame.",
-          "4": "Les blancs soutiennent c4 et se développent.",
-          "6": "White choisit la configuration silencieuse e3.",
-          "8": "Les blancs développent le fou.",
-          "10": "White termine son développement.",
-          "12": "Châteaux blancs."
-        }
-      }
+ "lessons": {
+  "beat-queens-gambit-setup": {
+   "title": "Rencontre le Gambit Dame dès le premier coup",
+   "intro": "Les Blancs offrent le pion c4 pour gagner le centre. Ne défends pas passivement : prends le pion, rends-le au moment choisi et frappe d4 avec ...c5. Tu joueras chaque antidote concrètement.",
+   "steps": [
+    "C’est ta position modèle du Gambit Dame : pions en d5 et c6, fou libre sur la longue diagonale, pion c4 blanc échangé. Le plan reste toujours le même : développe-toi, roque, puis frappe d4 avec ...c5 ou ...dxc4.",
+    "Joue le dispositif orthodoxe principal. Suis les raisons : chaque coup noir développe ou prépare la frappe ...c5/...dxc4.",
+    "Maintenant de mémoire. Même dispositif, même timing, sans flèches.",
+    "Les Blancs viennent de jouer Fd3. Pourquoi est-ce le moment parfait pour ...dxc4 ?",
+    "Les Blancs jouent h3 au lieu de Tc1. Utilise l’idée Lasker : échange les pièces dans la position à l’étroit et libère ton jeu.",
+    "La variante Lasker de mémoire.",
+    "La structure Échange/Carlsbad de mémoire : le même antidote ...Ce4 arrive.",
+    "Les Blancs jouent tranquillement e3. De mémoire : développe-toi, roque, puis prépare ...dxc4 et ...c5.",
+    "Tu as une seule règle sous plusieurs formes : l’Orthodoxe quand les Blancs évitent ...c5, l’échange de Lasker quand les Blancs jouent h3, le Carlsbad quand les Blancs échangent, et le dispositif tranquille e3. Toutes ces variantes disputent d4 avant que les Blancs aient terminé leur développement."
+   ],
+   "why": {
+    "3": "Le fou a mis deux coups pour atteindre c4. Si tu prends maintenant, les Blancs doivent encore jouer un coup pour reprendre, tandis que ton ...b5 suit avec gain de tempo. Prendre plus tôt permettrait aux Blancs de reprendre en un seul coup."
+   },
+   "options": {
+    "3": [
+     "Parce que le fou blanc doit bouger encore, perdant un tempo",
+     "Parce que le pion c4 n’est pas défendu, donc les Noirs gagnent simplement un pion",
+     "Parce que cela empêche les Blancs de roquer jusqu’à ce que le fou bouge encore"
+    ]
+   },
+   "notes": {
+    "1": {
+     "1": "Révendiquer le centre immédiatement. Le pion d5 est l’ancre sur laquelle reposent les percées ultérieures ...c5 ou ...e5.",
+     "3": "Solidifie d5 et ouvre le fou f8. Le prix est un fou c8 enfermé, donc le plan devra le libérer plus tard.",
+     "5": "Développe-toi et frappe c4. Les Blancs doivent décider s’ils défendent le pion ou te permettent de le garder.",
+     "7": "Le fou appartient ici dans l’Orthodoxe : il protège l’aile roi et soutient ...dxc4 sans bloquer la dame.",
+     "9": "Garde le roi en sécurité avant l’ouverture du centre. Ne lance jamais ...c5 ou ...dxc4 avec le roi au milieu.",
+     "11": "Le cavalier soutient ...c5 et ...e5 et libère f6 pour l’autre cavalier. C’est le regroupement standard.",
+     "13": "Prépare ...dxc4 et ...b5. c6 donne aussi à la dame une route vers a5 ou b6.",
+     "15": "Prends maintenant : le fou blanc a déjà dépensé un coup pour atteindre c4, donc la reprise coûte aux Blancs un tempo.",
+     "17": "Gagne de l’espace et chasse le fou. La chaîne c6-b5 serre l’aile dame blanche et prépare ...a6, ...Fb7."
     },
-    "beat-queens-gambit-1": {
-      "title": "Hit d4 : le break ...c5 et l'attaque minoritaire",
-      "intro": "Le joueur du Queen's Gambit veut avoir les mains libres du côté du roi. Vos plans suppriment cela : frappez d4 avec ... c5, échangez les bonnes pièces et affrontez l'attaque minoritaire avec ... Ce4.",
-      "steps": [
-        "Le pion c4 a disparu et le fou blanc a passé deux coups pour atteindre c4. Le pion d4 est maintenant la cible : ... c5 l'atteint, et chaque échange sur d4 laisse aux Blancs un pion fixe et exposé.",
-        "Pourquoi ...c5 est-il le bon plan maintenant ?",
-        "Les blancs lancent l'attaque minoritaire. Posez le chevalier sur le trou et forcez l'échange.",
-        "La structure de Carlsbad. Le plan des Blancs est l'attaque minoritaire : b4-b5, ouvrant la colonne c contre votre pion c6. Votre antidote est ...Ce4 : le chevalier atterrit sur le trou, échange des pièces et bloque l'attaque avant qu'elle ne commence.",
-        "Pourquoi ...Ce4 est-il la bonne réponse à l'attaque minoritaire des Blancs ?",
-        "Rappelez-vous l'antidote de Carlsbad : affrontez l'attaque minoritaire avec ...Ce4 avant qu'elle ne commence.",
-        "Vos plans forment une seule famille : échangez en d4 pour réparer le pion blanc, occupez e4 avec un chevalier et placez les tours sur les colonnes c et e. L'espace des Blancs est réel, mais ce sont vos pièces qui ont des cibles."
-      ],
-      "why": {
-        "1": "...c5 défie le centre. Si les Blancs prennent, votre chevalier ou votre fou reprend et d4 est corrigé ; si les Blancs avancent, le pion devient une cible. Quoi qu'il en soit, l'espace blanc cesse d'être libre.",
-        "2": "Ne4 ! occupe le trou e4 et force les échanges. Après Dc2, ...a5 gagne de l'espace et prépare ...b5. L'attaque b4-b5 des Blancs perd ses pièces avant de commencer.",
-        "4": "L'attaque b4-b5 des Blancs a besoin de pièces pour suivre les pions. ...Ne4 force les échanges, occupe la faible case e4 et vous donne votre mot à dire au milieu de partie au lieu de vous défendre passivement du côté dame."
-      },
-      "options": {
-        "1": [
-          "Il frappe d4 et ouvre la position alors que les pièces blanches ne sont toujours pas coordonnées.",
-          "Il gagne le fou c4",
-          "Cela oblige les Blancs à échanger des reines"
-        ],
-        "4": [
-          "Il échange des pièces et plante un chevalier sur le trou que les pions blancs ne peuvent pas contester.",
-          "Il gagne immédiatement le pion b2",
-          "Il prépare ...g5 contre le roi blanc"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Réclamez le centre.",
-          "3": "Ouvrez l'évêque f8.",
-          "5": "Reprise vers le centre. Le pion d5 est votre avantage spatial.",
-          "7": "Développer et contrôler e4.",
-          "9": "Préparez ...dxc4 et ...b5 ; le pion c6 couvre également d5.",
-          "11": "Le fou soutient ...c5 et ...dxc4.",
-          "13": "Le chevalier soutient ...e5 et libère f6.",
-          "15": "King coffre-fort avant l'ouverture du centre.",
-          "17": "La tour regarde le fichier électronique et soutient ...Ce4.",
-          "19": "L’antidote : occuper le trou, forcer les échanges et bloquer l’attaque minoritaire."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Les blancs revendiquent le centre.",
-          "2": "Le Gambit de la Dame.",
-          "4": "Les blancs échangent en d5, se dirigeant vers la structure de Carlsbad.",
-          "6": "Le blanc se développe et s'épingle.",
-          "8": "Les blancs solidifient d4.",
-          "10": "Le blanc se développe et les yeux h7.",
-          "12": "White termine son développement.",
-          "14": "Châteaux blancs.",
-          "16": "Les blancs préparent l'attaque minoritaire avec Rab1.",
-          "18": "Les blancs doivent maintenant décider comment rencontrer le chevalier en e4."
-        }
-      }
+    "2": {
+     "1": "Révendiquer le centre immédiatement. Le pion d5 est l’ancre sur laquelle reposent les percées ultérieures ...c5 ou ...e5.",
+     "3": "Solidifie d5 et ouvre le fou f8. Le prix est un fou c8 enfermé, donc le plan devra le libérer plus tard.",
+     "5": "Développe-toi et frappe c4. Les Blancs doivent décider s’ils défendent le pion ou te permettent de le garder.",
+     "7": "Le fou appartient ici dans l’Orthodoxe : il protège l’aile roi et soutient ...dxc4 sans bloquer la dame.",
+     "9": "Garde le roi en sécurité avant l’ouverture du centre. Ne lance jamais ...c5 ou ...dxc4 avec le roi au milieu.",
+     "11": "Le cavalier soutient ...c5 et ...e5 et libère f6 pour l’autre cavalier. C’est le regroupement standard.",
+     "13": "Prépare ...dxc4 et ...b5. c6 donne aussi à la dame une route vers a5 ou b6.",
+     "15": "Prends maintenant : le fou blanc a déjà dépensé un coup pour atteindre c4, donc la reprise coûte aux Blancs un tempo.",
+     "17": "Gagne de l’espace et chasse le fou. La chaîne c6-b5 serre l’aile dame blanche et prépare ...a6, ...Fb7."
     },
-    "beat-queens-gambit-2": {
-      "title": "Pièges du Queen's Gambit : le grab b5 et le tour e4",
-      "intro": "Les joueurs du système blanc posent également des appâts : saisissant le pion b5 et prenant le chevalier e4 trop tôt. Apprenez à les voir, à les éviter et à retourner les mêmes idées contre les Blancs.",
-      "steps": [
-        "Les blancs voient un pion libre en b5. C'est l'appât : b5 est défendu par c6, et le saisir avec le fou fait perdre une pièce au profit de ...cxb5. La chaîne de pions est un piège, pas une faiblesse.",
-        "Qu'est-ce qui devrait empêcher les Blancs de saisir b5 ?",
-        "Punissez de mémoire le grab b5 : la chaîne se défend, et ...cxb5 gagne une pièce.",
-        "Les blancs ont immédiatement pris votre chevalier e4. C'est ça le piège à l'envers : la capture n'est pas gratuite car votre fou en g5 est suspendu et l'intermezzo vient en premier.",
-        "Blanc attrapa le chevalier. Prenez d'abord le fou libre, puis reprenez-le avec la reine.",
-        "Les blancs lancent l'attaque minoritaire avec Rab1. N'attendez pas b4-b5 : ...Ce4 force désormais l'échange qui retire l'aiguillon aux pions.",
-        "Les blancs sont prêts pour b4-b5. Quel est votre meilleur antidote pratique ?"
-      ],
-      "why": {
-        "1": "b5 n'est pas libre : le pion c6 le garde. Fxb5 cxb5 gagne une pièce entière pour un pion. Le gain de place ...b5 est sûr précisément parce que la chaîne se soutient.",
-        "4": "Bxg5 ! d'abord. Après Cxg5, Qxg5 remporte le fou et laisse nues les cases sombres du côté roi des Blancs. Prendre e4 immédiatement permettrait aux Blancs de reprendre avec le chevalier et de garder le fou.",
-        "6": "...Ce4 ! échange une paire de pièces, bloque les plans du fichier b et donne une cible à votre tour en e8. ...b5 ne fait qu'affaiblir c5 et invite a4 ; ...g6 ne fait rien contre l'attaque minoritaire."
-      },
-      "options": {
-        "1": [
-          "Le pion b5 est défendu par c6, donc ...cxb5 remporte le fou",
-          "Le pion b5 est empoisonné par un partenaire de rang inférieur",
-          "Le fou des Blancs est épinglé à la reine"
-        ],
-        "6": [
-          "...Ne4 — occupe le trou et force les échanges",
-          "...b5 — prendre de l'espace du côté reine",
-          "...g6 — préparer une attaque du côté du roi"
-        ]
-      },
-      "notes": {
-        "2": {
-          "1": "Réclamez le centre.",
-          "3": "Ouvrez l'évêque f8.",
-          "5": "Développez et appuyez sur c4.",
-          "7": "L'évêque soutient ...dxc4.",
-          "9": "Roi en sécurité.",
-          "11": "Le chevalier soutient ...c5 et libère f6.",
-          "13": "Préparez ...dxc4 et ...b5.",
-          "15": "Prenez maintenant : la reconquête coûte un certain temps aux Blancs.",
-          "17": "Offrez le pion b5 comme appât. Le pion c6 le défend.",
-          "19": "Le fou prend la longue diagonale et attend.",
-          "21": "White attrapa l'hameçon. ...cxb5 gagne le fou."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "0": "Les blancs revendiquent le centre.",
-          "2": "Le Gambit de la Dame.",
-          "4": "Dos blanc c4.",
-          "6": "Épingles blanches.",
-          "8": "Les blancs solidifient d4.",
-          "10": "Le blanc se développe.",
-          "12": "Les blancs placent la tour sur la colonne C.",
-          "14": "Les blancs développent le fou.",
-          "16": "Les blancs reprennent sur c4.",
-          "18": "Les blancs font reculer le fou.",
-          "20": "Les blancs attrapent b5 – l'appât."
-        }
-      }
+    "4": {
+     "1": "Prends le centre.",
+     "3": "Ouvre le fou en f8 et prépare ...d5.",
+     "5": "Développe-toi et frappe c4.",
+     "7": "Le fou soutient ...dxc4 et garde le roi en sécurité.",
+     "9": "Pose une question au fou. S’il recule, tu as gagné un tempo pour ...Ce4.",
+     "11": "Roque avant que le centre ne s’ouvre.",
+     "13": "L’idée de Lasker : échanger les pièces dans une position à l’étroit. ...Cxe7 élimine ensuite le meilleur fou des Blancs.",
+     "15": "Reprends vers le centre. La dame en e7 soutient ...c5 et ...e5 et est difficile à attaquer.",
+     "17": "Donne à la dame une case de retraite et prépare ...dxc4. La tour blanche en c3 ne constitue pas vraiment une menace.",
+     "19": "Échange le cavalier contre celui qui menace la paire de fous. La reprise des Blancs avec la tour laisse le pion a faible.",
+     "21": "Prends le pion maintenant : le fou des Blancs doit bouger encore, et ton ...b5 suit avec gain de tempo."
+    },
+    "5": {
+     "1": "Prends le centre.",
+     "3": "Ouvre le fou en f8 et prépare ...d5.",
+     "5": "Développe-toi et frappe c4.",
+     "7": "Le fou soutient ...dxc4 et garde le roi en sécurité.",
+     "9": "Pose une question au fou. S’il recule, tu as gagné un tempo pour ...Ce4.",
+     "11": "Roque avant que le centre ne s’ouvre.",
+     "13": "L’idée de Lasker : échanger les pièces dans une position à l’étroit. ...Cxe7 élimine ensuite le meilleur fou des Blancs.",
+     "15": "Reprends vers le centre. La dame en e7 soutient ...c5 et ...e5 et est difficile à attaquer.",
+     "17": "Donne à la dame une case de retraite et prépare ...dxc4. La tour blanche en c3 ne constitue pas vraiment une menace.",
+     "19": "Échange le cavalier contre celui qui menace la paire de fous. La reprise des Blancs avec la tour laisse le pion a faible.",
+     "21": "Prends le pion maintenant : le fou des Blancs doit bouger encore, et ton ...b5 suit avec gain de tempo."
+    },
+    "6": {
+     "1": "Prends le centre.",
+     "3": "Ouvre le fou f8.",
+     "5": "Reprends vers le centre. Le pion d5 est ton avantage d’espace.",
+     "7": "Développe-toi et contrôle e4.",
+     "9": "Prépare ...dxc4 et ...b5 ; le pion c6 couvre aussi d5.",
+     "11": "Le fou soutient ...c5 et ...dxc4.",
+     "13": "Le cavalier soutient ...e5 et libère f6.",
+     "15": "Garde le roi en sécurité avant l’ouverture du centre.",
+     "17": "La tour vise la colonne e et soutient ...Ce4."
+    },
+    "7": {
+     "1": "Prends le centre.",
+     "3": "Ouvre le fou f8.",
+     "5": "Développe-toi et contrôle e4.",
+     "7": "Le fou soutient ...c5 et ...dxc4.",
+     "9": "Garde le roi en sécurité avant l’ouverture du centre.",
+     "11": "Le cavalier soutient ...e5 et ...c5.",
+     "13": "Prépare ...dxc4 et ...b5. Le dispositif tranquille des Blancs te laisse le temps de t’organiser."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Les Blancs revendiquent le centre. Tu réponds avec le symétrique ...d5, pas avec une défense passive.",
+     "2": "Le Gambit Dame : les Blancs offrent c4 pour éloigner ton pion d. Ne t’accroche pas au pion.",
+     "4": "Les Blancs soutiennent c4 et visent d5. Ton ...e6 garde le centre solide.",
+     "6": "Le clouage de ton cavalier. Il semble agressif, mais ton ...Fe7 brise simplement le clouage.",
+     "8": "Les Blancs libèrent le fou f1 et solidifient d4. Le prix : le fou c1 est enfermé pour l'instant.",
+     "10": "Développement normal. Les Blancs n’ont pas engagé la dame, donc ton ...Cbd7 est sûr.",
+     "12": "Les Blancs placent la tour sur la colonne c, visant ton c6/c7. Ton ...c6 doit être joué au bon moment.",
+     "14": "Les Blancs se développent et visent h7. C’est le moment : ...dxc4 fait bouger le fou une fois de plus.",
+     "16": "Les Blancs reprennent et visent f7. Ton ...b5 gagne de l’espace et pose une question au fou."
+    },
+    "2": {
+     "0": "Les Blancs revendiquent le centre. Tu réponds avec le symétrique ...d5, pas avec une défense passive.",
+     "2": "Le Gambit Dame : les Blancs offrent c4 pour éloigner ton pion d. Ne t’accroche pas au pion.",
+     "4": "Les Blancs soutiennent c4 et visent d5. Ton ...e6 garde le centre solide.",
+     "6": "Le clouage de ton cavalier. Il semble agressif, mais ton ...Fe7 brise simplement le clouage.",
+     "8": "Les Blancs libèrent le fou f1 et solidifient d4. Le prix : le fou c1 est enfermé pour l'instant.",
+     "10": "Développement normal. Les Blancs n’ont pas engagé la dame, donc ton ...Cbd7 est sûr.",
+     "12": "Les Blancs placent la tour sur la colonne c, visant ton c6/c7. Ton ...c6 doit être joué au bon moment.",
+     "14": "Les Blancs se développent et visent h7. C’est le moment : ...dxc4 fait bouger le fou une fois de plus.",
+     "16": "Les Blancs reprennent et visent f7. Ton ...b5 gagne de l’espace et pose une question au fou."
+    },
+    "4": {
+     "0": "Les Blancs développent une pièce avant Cc3 — avec souplesse.",
+     "2": "Le Gambit Dame : les Blancs offrent un pion.",
+     "4": "Les Blancs se développent et préparent Cc3.",
+     "6": "Les Blancs soutiennent c4 et se développent.",
+     "8": "Les Blancs se développent et clouent.",
+     "10": "Le fou recule pour conserver le clouage.",
+     "12": "Les Blancs consolident d4 et libèrent le fou f1.",
+     "14": "Les Blancs échangent pour neutraliser ton idée ...Ce4.",
+     "16": "Les Blancs placent la tour sur la colonne c.",
+     "18": "Les Blancs se développent et visent h7.",
+     "20": "Les Blancs reprennent avec la tour, laissant b2 et a2 faibles.",
+     "22": "Les Blancs reprennent le pion, mais ton ...b5 vient avec gain de tempo."
+    },
+    "5": {
+     "0": "Les Blancs développent une pièce avant Cc3 — avec souplesse.",
+     "2": "Le Gambit Dame : les Blancs offrent un pion.",
+     "4": "Les Blancs se développent et préparent Cc3.",
+     "6": "Les Blancs soutiennent c4 et se développent.",
+     "8": "Les Blancs se développent et clouent.",
+     "10": "Le fou recule pour conserver le clouage.",
+     "12": "Les Blancs consolident d4 et libèrent le fou f1.",
+     "14": "Les Blancs échangent pour neutraliser ton idée ...Ce4.",
+     "16": "Les Blancs placent la tour sur la colonne c.",
+     "18": "Les Blancs se développent et visent h7.",
+     "20": "Les Blancs reprennent avec la tour, laissant b2 et a2 faibles.",
+     "22": "Les Blancs reprennent le pion, mais ton ...b5 vient avec gain de tempo."
+    },
+    "6": {
+     "0": "Les Blancs revendiquent le centre.",
+     "2": "Le Gambit Dame.",
+     "4": "Les Blancs échangent en d5, vers la structure Carlsbad.",
+     "6": "Les Blancs se développent et clouent.",
+     "8": "Les Blancs solidifient d4.",
+     "10": "Les Blancs se développent et visent h7.",
+     "12": "Les Blancs terminent leur développement.",
+     "14": "Les Blancs roquent.",
+     "16": "Les Blancs doivent décider comment contrer le cavalier en e4."
+    },
+    "7": {
+     "0": "Les Blancs revendiquent le centre.",
+     "2": "Le Gambit Dame.",
+     "4": "Les Blancs soutiennent c4 et se développent.",
+     "6": "Les Blancs choisissent le dispositif tranquille e3.",
+     "8": "Les Blancs développent le fou.",
+     "10": "Les Blancs terminent leur développement.",
+     "12": "Les Blancs roquent."
+    }
+   }
   },
-  "systems": {
-    "beat-queens-gambit": {
-      "name": "Battre le Queen's Gambit",
-      "tagline": "Prenez c4, frappez d4 et affrontez l'attaque minoritaire avec ... Ce4"
+  "beat-queens-gambit-1": {
+   "title": "Frappe d4 : la rupture ...c5 et l’attaque minoritaire",
+   "intro": "Le joueur du Gambit Dame veut la main libre à l’aile roi. Tes plans le lui enlèvent : frappe d4 avec ...c5, échange les bonnes pièces et contrer l’attaque minoritaire avec ...Ce4.",
+   "steps": [
+    "Le pion c4 a disparu et le fou blanc a consacré deux coups pour atteindre c4. Le pion d4 est maintenant la cible : ...c5 frappe dessus, et chaque échange en d4 laisse aux Blancs un pion fixé et exposé.",
+    "Pourquoi ...c5 est-il le bon plan maintenant ?",
+    "Les Blancs lancent l’attaque minoritaire. Place le cavalier sur le trou et force l’échange.",
+    "La structure Carlsbad. Le plan des Blancs est l’attaque minoritaire : b4-b5, ouvrant la colonne c contre ton pion c6. Ton antidote est ...Ce4 : le cavalier occupe le trou, échange des pièces et bloque l’assaut avant qu’il commence.",
+    "Pourquoi ...Ce4 est-il la bonne réponse à l’attaque minoritaire des Blancs ?",
+    "Rappelle-toi l’antidote de Carlsbad : réponds à l’attaque minoritaire avec ...Ce4 avant qu’elle commence.",
+    "Tes plans sont une seule famille : échange en d4 pour fixer le pion blanc, occupe e4 avec un cavalier et place les tours sur les colonnes c et e. L’espace des Blancs est réel, mais tes pièces sont celles qui ont des cibles."
+   ],
+   "why": {
+    "1": "...c5 défie le centre. Si les Blancs prennent, ton cavalier ou ton fou reprend et d4 reste fixé ; si les Blancs avancent, le pion devient une cible. Dans tous les cas, l’espace des Blancs cesse d’être gratuit.",
+    "2": "Ce4 ! occupe le trou e4 et force les échanges. Après Dc2, ...a5 gagne de l’espace et prépare ...b5. L’assaut b4-b5 des Blancs perd son élan avant même de commencer.",
+    "4": "L’assaut b4-b5 des Blancs a besoin de pièces pour suivre les pions. ...Ce4 force les échanges, occupe la faible case e4 et te donne un jeu actif au milieu de partie au lieu de te faire défendre passivement sur l’aile dame."
+   },
+   "options": {
+    "1": [
+     "Il frappe d4 et ouvre la position pendant que les pièces des Blancs sont encore mal coordonnées",
+     "Il gagne le fou c4, qui n’a plus de retraite quand ...b5 suit au coup suivant",
+     "Il force les Blancs à échanger les dames en d8, supprimant toutes leurs chances d’attaque"
+    ],
+    "4": [
+     "Il échange des pièces et place un cavalier sur le trou que les pions blancs ne peuvent pas attaquer",
+     "Il gagne immédiatement le pion b2, car la dame ne peut plus le défendre",
+     "Il prépare ...g5 et ...f5, lançant un assaut de pions contre le roi blanc"
+    ]
+   },
+   "notes": {
+    "5": {
+     "1": "Prends le centre.",
+     "3": "Ouvre le fou f8.",
+     "5": "Reprends vers le centre. Le pion d5 est ton avantage d’espace.",
+     "7": "Développe-toi et contrôle e4.",
+     "9": "Prépare ...dxc4 et ...b5 ; le pion c6 couvre aussi d5.",
+     "11": "Le fou soutient ...c5 et ...dxc4.",
+     "13": "Le cavalier soutient ...e5 et libère f6.",
+     "15": "Garde le roi en sécurité avant l’ouverture du centre.",
+     "17": "La tour vise la colonne e et soutient ...Ce4.",
+     "19": "L’antidote : occupe le trou, force les échanges et bloque l’attaque minoritaire."
     }
+   },
+   "theirNotes": {
+    "5": {
+     "0": "Les Blancs revendiquent le centre.",
+     "2": "Le Gambit Dame.",
+     "4": "Les Blancs échangent en d5, vers la structure Carlsbad.",
+     "6": "Les Blancs se développent et clouent.",
+     "8": "Les Blancs solidifient d4.",
+     "10": "Les Blancs se développent et visent h7.",
+     "12": "Les Blancs terminent leur développement.",
+     "14": "Les Blancs roquent.",
+     "16": "Les Blancs préparent l’attaque minoritaire avec Tab1.",
+     "18": "Les Blancs doivent maintenant décider comment contrer le cavalier en e4."
+    }
+   }
+  },
+  "beat-queens-gambit-2": {
+   "title": "Pièges du Gambit Dame : la prise en b5 et le piège en e4",
+   "intro": "Les joueurs du système blanc tendent eux aussi des appâts : prendre le pion b5 et prendre trop tôt le cavalier e4. Apprends à les repérer, à les éviter et à retourner les mêmes idées contre les Blancs.",
+   "steps": [
+    "Les Blancs voient un pion libre en b5. C’est l’appât : b5 est défendu par c6, et sa prise par le fou fait perdre une pièce après ...cxb5. La chaîne de pions est un piège, pas une faiblesse.",
+    "Qu’est-ce qui devrait empêcher les Blancs de prendre b5 ?",
+    "Punis la prise en b5 de mémoire : la chaîne se défend elle-même, et ...cxb5 gagne une pièce.",
+    "Les Blancs ont pris ton cavalier e4 immédiatement. C’est le piège inversé : la prise n’est pas gratuite, car ton fou en g5 est en prise et le coup intermédiaire vient d’abord.",
+    "Les Blancs ont pris le cavalier. Prends d’abord le fou libre, puis reprends avec la dame.",
+    "Les Blancs lancent l’attaque minoritaire avec Tab1. N’attends pas b4-b5 : ...Ce4 force maintenant l’échange qui enlève tout son mordant aux pions.",
+    "Les Blancs sont prêts pour b4-b5. Quel est ton meilleur antidote pratique ?"
+   ],
+   "why": {
+    "1": "b5 n’est pas libre : le pion c6 le défend. Fxb5 cxb5 gagne une pièce entière contre un pion. Le gain d’espace ...b5 est sûr précisément parce que la chaîne se soutient elle-même.",
+    "4": "Fxg5 ! d’abord. Après Cxg5, Dxg5 gagne le fou et laisse les cases sombres de l’aile roi des Blancs sans défense. Prendre immédiatement en e4 permettrait aux Blancs de reprendre avec le cavalier et de conserver le fou.",
+    "6": "...Ce4 ! échange une paire de pièces, bloque les plans sur la colonne b et donne à ta tour e8 une cible. ...b5 affaiblit seulement c5 et invite a4 ; ...g6 ne fait rien contre l’attaque minoritaire."
+   },
+   "options": {
+    "1": [
+     "Le pion b5 est défendu par c6, donc ...cxb5 gagne le fou",
+     "Le pion b5 est empoisonné à cause d’un mat sur la dernière rangée en e1",
+     "Le fou blanc est cloué sur la dame, donc il ne peut pas légalement prendre"
+    ],
+    "6": [
+     "...Ce4 — occupe le trou et force les échanges",
+     "...b5 — prends d’abord de l’espace à l’aile dame",
+     "...g6 — prépare un assaut de pions contre le roi"
+    ]
+   },
+   "notes": {
+    "2": {
+     "1": "Prends le centre.",
+     "3": "Ouvre le fou f8.",
+     "5": "Développe-toi et frappe c4.",
+     "7": "Le fou soutient ...dxc4.",
+     "9": "Garde le roi en sécurité.",
+     "11": "Le cavalier soutient ...c5 et libère f6.",
+     "13": "Prépare ...dxc4 et ...b5.",
+     "15": "Prends maintenant : la reprise coûte aux Blancs un tempo.",
+     "17": "Offre le pion b5 comme appât. Le pion c6 le défend.",
+     "19": "Le fou prend la longue diagonale et attend.",
+     "21": "Les Blancs ont pris l’appât. ...cxb5 gagne le fou."
+    }
+   },
+   "theirNotes": {
+    "2": {
+     "0": "Les Blancs revendiquent le centre.",
+     "2": "Le Gambit Dame.",
+     "4": "Les Blancs soutiennent c4.",
+     "6": "Les Blancs clouent.",
+     "8": "Les Blancs solidifient d4.",
+     "10": "Les Blancs se développent.",
+     "12": "Les Blancs placent la tour sur la colonne c.",
+     "14": "Les Blancs développent le fou.",
+     "16": "Les Blancs reprennent en c4.",
+     "18": "Les Blancs reculent le fou.",
+     "20": "Les Blancs prennent b5 — l’appât."
+    }
+   }
   }
+ },
+ "systems": {
+  "beat-queens-gambit": {
+   "name": "Bats le Gambit Dame",
+   "tagline": "Prends c4, frappe d4 et réponds à l’attaque minoritaire avec ...Ce4"
+  }
+ }
 }

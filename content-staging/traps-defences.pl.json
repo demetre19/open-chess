@@ -146,7 +146,7 @@
         "21": {
           "1": "Zagraj w kolejność ruchów Najdorfa: elastyczna, ostra i gotowa na b2.",
           "3": "Wspieraj e5 i trzymaj się uczciwie skoczek białych.",
-          "5": "Wymień na środku przed zatwierdzeniem swojej królowej.",
+          "5": "Wymień figury w centrum, zanim przesuniesz hetmana.",
           "7": "Atakuj e4, zanim białe zakończą rozwój.",
           "9": "Przygotuj ...e5 i powstrzymaj skok z skoczek do b5.",
           "11": "Wesprzyj środek i otwórz ciemny kwadrat goniec.",
@@ -228,7 +228,7 @@
         },
         "16": {
           "0": "Białe zajmują środek jako pierwsze.",
-          "2": "Wing Gambit odbija twoje c-pionek i próbuje otworzyć stronę królową.",
+          "2": "Gambit skrzydłowy odbija c-pionka i próbuje otworzyć skrzydło hetmańskie.",
           "4": "A3 oferuje drugi pionek do otwarcia pliku a.",
           "6": "exd5 otwiera centrum i zaprasza Twój hetman do przodu.",
           "8": "axb4 to zachłanne odzyskanie: pozostawia król i wieża na tej samej przekątnej."
@@ -303,7 +303,7 @@
         "12": "Goniec na b5 jest luźny i otwarcie przekątnej pozwala czarnym hetman na wykonanie szacha wzdłuż a5-e1. Zablokowanie czeku nie chroni goniec.",
         "13": "Qa5+! to podwójny atak. Białe muszą odpowiedzieć na czek, a następnie Qxb5 usuwa luźny goniec.",
         "17": "F3 broni pionek, ale nie goniec. Qb6 tworzy podwójny atak i nawet wymiana na c6 pozostawia czarne zbierające e3 z szachem.",
-        "18": "Qb6! traci dwa punkty. Po Nxc6, Qxe3+ najpierw wygrywa goniec, a obrażenia królowej pojawiają się później.",
+        "18": "Hb6! traci dwa punkty. Po Sxc6, Hxe3+ najpierw zdobywa gońca, a problem utraty hetmana wychodzi później.",
         "22": "Qd2 wygląda jak wzmocnienie, ale c3 skoczek jest nadal przypięty. Czarnych gra...Nf6 i...d5 oraz e4 nie da się tak naprawdę obronić.",
         "23": "...d5! jest kluczową przerwą. C3 skoczek nie może się ruszyć z powodu kręgla, więc czarne wygrywają środkowy pionek."
       },
@@ -386,7 +386,7 @@
           "8": "Przypinaj aktywnie, ale pamiętaj, że goniec może się poluzować.",
           "10": "W razie potrzeby wymień natrętny skoczek.",
           "12": "Zamiast udawać, że szpilka nadal działa, wycofaj się i przeorganizuj.",
-          "14": "Najpierw zabezpiecz miejsce przy królowej; nie otwieraj niedbale przekątnej a5."
+          "14": "Najpierw zabezpiecz hetmana; nie otwieraj niedbale przekątnej a5."
         },
         "16": {
           "1": "Użyj rozkazu ruchu Przyspieszonego Smoka i miej dostępne ...d5.",
@@ -537,7 +537,7 @@
         "Czarne mogą roszada zapewnić sobie pozorne bezpieczeństwo. Dlaczego strona królewska wcale nie jest bezpieczna?",
         "Czarny roszada z przyzwyczajenia. Wiosna greckiego prezentu Tarrascha.",
         "Teraz broń się czarnymi: odpowiedz na ruch króla posunięciem f6 i zaatakuj łańcuch pionów, zanim w ogóle pomyślisz o roszadzie.",
-        "Skoczek białych może skoczyć z e4 na d6 z matem, bo twoje własne figury otaczają króla, a Qe2 wiąże pionka e7. Uważaj na Ngf6, które zamyka królowi ostatnie pole ucieczki. Zapobiegasz temu przez Ndf6 – skoczek z d7 atakuje e4.",
+        "Skoczek białych może przejść z e4 na d6 z matem, bo własne figury otaczają króla, a He2 wiąże pionka e7. Uważaj na Sgf6, które zamyka ostatnie pole ucieczki króla. Zapobiegasz temu ruchem Sdf6 — skoczek z d7 atakuje e4.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne chcą rozwinąć drugi skoczek na f6. Dlaczego ten kwadrat jest tutaj fatalny?",
         "Czarny rozwinął zły skoczek. Dostarcz Caro-Kann zduszony mat.",
@@ -930,7 +930,7 @@
           "1": "Zaoferuj skandynawski pionek i rozwijaj się, zamiast odbijać.",
           "3": "Natychmiast rzuć wyzwanie centrum.",
           "5": "Poświęć kolejny pionek dla otwartych linii i szybkości.",
-          "7": "Odzyskaj goniec i skieruj go na stronę królowej.",
+          "7": "Odzyskaj gońca i skieruj go na skrzydło hetmańskie.",
           "9": "Przeprowadź destrukcyjny czek, zanim białe się skonsolidują.",
           "11": "Scentralizuj skoczek; prawdziwym celem jest obrońca d4."
         },

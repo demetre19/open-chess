@@ -90,7 +90,7 @@
     },
     "shouldering": {
       "term": "Blokowanie barkiem",
-      "what": "Zastawianie drogi królowi przeciwnika własnym królem, ciało przy ciele, żeby nie mógł zbliżyć się do twojego wolnego pionka ani do kluczowych pól.",
+      "what": "Blokowanie króla przeciwnika własnym królem — ciało przy ciele — by nie mógł zbliżyć się do twojego wolnego pionka ani do kluczowych pól.",
       "why": "Jedno pole blokady barkiem może być warte całego pionka: gdy masz pionka więcej, postaw króla na drodze króla przeciwnika, zanim ruszysz wolnego pionka.",
       "match": [
         "blokowanie barkiem",
@@ -199,11 +199,11 @@
       ]
     },
     "king-and-pawn-vs-king": {
-      "term": "Król z pionkiem przeciw królowi",
-      "what": "Najprostsza wygrywająca końcówka: król i pionek przeciw samotnemu królowi.",
+      "term": "Król z pionkiem w końcówce",
+      "what": "Najprostsza wygrywająca końcówka: król z pionkiem.",
       "why": "Każda końcówka pionkowa sprowadza się do tego: naucz się kluczowych pól i opozycji, a od razu będziesz wiedzieć, czy dodatkowy pionek wygrywa, czy tylko remisuje.",
       "match": [
-        "król z pionkiem przeciw królowi"
+        "Król z pionkiem w końcówce"
       ]
     },
     "rook-pawn-draw": {
@@ -267,7 +267,7 @@
     "vancura-position": {
       "term": "Pozycja Vančury",
       "what": "Remisowe ustawienie przeciw pionkowi wieżowemu: wieża obrońcy atakuje z boku na szóstym szeregu, a król pilnuje drogi pionka.",
-      "why": "To alternatywa dla Philidora, gdy pionek jest na linii wieżowej: postaw wieżę na szóstym szeregu, szachuj z boku i nie pozwól królowi atakującemu uciec od szachów.",
+      "why": "To alternatywa dla Philidora, gdy pionek jest na linii wieżowej: postaw wieżę na szóstym rzędzie, szachuj z boku i nie pozwól, by król atakującej strony uciekł przed szachami.",
       "match": [
         "vancura",
         "pozycja vančury"
@@ -429,7 +429,7 @@
     },
     "two-bishops-mate": {
       "term": "Mat dwoma gońcami",
-      "what": "Wymuszony mat królem i dwoma gońcami przeciw samotnemu królowi, spychanie go do rogu po przekątnych.",
+      "what": "Wymuszony mat królem i dwoma gońcami: spychanie samotnego króla do rogu po przekątnych.",
       "why": "To podstawowy mat, który musisz znać: gońce przecinają szachownicę na pół, a król spycha obrońcę do brzegu; ćwicz go do automatu.",
       "match": [
         "mat dwoma gońcami"
@@ -437,7 +437,7 @@
     },
     "bishop-knight-mate": {
       "term": "Mat gońcem i skoczkiem",
-      "what": "Wymuszony mat królem, gońcem i skoczkiem przeciw samotnemu królowi — najtrudniejszy podstawowy mat, spychający króla do rogu w kolorze gońca.",
+      "what": "Wymuszony mat królem, gońcem i skoczkiem — najtrudniejszy podstawowy mat, spychający samotnego króla do rogu w kolorze gońca.",
       "why": "Wymaga do 33 posunięć i dokładnej trasy skoczka w kształcie W: naucz się metody raz i nigdy nie będziesz się bać przewagi jednej bierki w nagiej końcówce.",
       "match": [
         "mat gońcem i skoczkiem"
@@ -486,7 +486,7 @@
     "stalemate-trick": {
       "term": "Sztuczka z patem",
       "what": "Środek obronny, w którym przegrywająca strona celowo osiąga pozycję bez legalnego ruchu, zamieniając przegraną w remis.",
-      "why": "Szukaj jej, gdy jesteś pionka mniej: pionek wieżowy lub goniec na siódmym może dać pat królowi przeciwnika, a nawet hetmana można odciągnąć, by dał pata.",
+      "why": "Szukaj jej, gdy masz o pionka mniej: pionek wieżowy lub goniec na siódmej linii może doprowadzić do pata, a nawet hetmana można odciągnąć w tym celu.",
       "match": [
         "sztuczka z patem"
       ]
@@ -502,7 +502,7 @@
     },
     "basic-mate-queen": {
       "term": "Mat hetmanem",
-      "what": "Elementarny mat królem i hetmanem przeciw samotnemu królowi: hetman zmniejsza przestrzeń, a król go chroni.",
+      "what": "Elementarny mat królem i hetmanem: hetman ogranicza przestrzeń, a król go chroni.",
       "why": "To mat, do którego dojdziesz najczęściej: trzymaj hetmana w odległości skoczka od króla przeciwnika, podchodź królem i nigdy nie dawaj pata.",
       "match": [
         "mat hetmanem"
@@ -510,7 +510,7 @@
     },
     "basic-mate-rook": {
       "term": "Mat wieżą",
-      "what": "Elementarny mat królem i wieżą przeciw samotnemu królowi: wieża odcina szeregi, a król zdobywa opozycję.",
+      "what": "Elementarny mat królem i wieżą: wieża odcina linie, a król zdobywa opozycję.",
       "why": "To mat odwodowy: odetnij króla wieżą, podejdź królem i matuj na brzegu — ale uważaj na pata w rogu.",
       "match": [
         "mat wieżą"
@@ -519,7 +519,7 @@
     "ladder-mate": {
       "term": "Mat drabinkowy",
       "what": "Mat dwiema wieżami (lub hetmanem i wieżą) przez spychanie króla na brzeg naprzemiennymi szachami — drabinka.",
-      "why": "To najszybszy podstawowy mat: dwie wieże szachują szereg po szeregu, nie pozwalają królowi podejść, a mat przychodzi, zanim potrzebny będzie twój król.",
+      "why": "To najszybszy podstawowy mat: dwie wieże szachują linia po linii, trzymając króla przeciwnika z dala, a mat następuje, zanim własny król będzie potrzebny.",
       "match": [
         "mat drabinkowy"
       ]
@@ -551,7 +551,7 @@
     "insufficient-material": {
       "term": "Niewystarczający materiał",
       "what": "Gdy żadna strona nie ma dość materiału, by wymusić mata: nagie króle, król i goniec albo król i skoczek.",
-      "why": "Partia jest natychmiast remisowa: znaj listę i nie wymieniaj do króla z gońcem przeciw królowi licząc na wygraną, bo mat nie jest możliwy.",
+      "why": "Partia jest natychmiast remisowa: sprawdź pozycję i nie wymieniaj swojego gońca, licząc na wygraną z samotnym królem, bo mat nie jest możliwy.",
       "match": [
         "niewystarczający materiał"
       ]
