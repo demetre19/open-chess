@@ -98,7 +98,8 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
   await step(page, 4)
 
   // a wrong answer stays: it must be re-picked
-  await page.getByRole('button', { name: /Bf4 attacks/ }).click()
+  // any wrong option: the distractors' wording is content, the order is shuffled
+  await page.getByTestId('quiz-options').getByRole('button').filter({ hasNotText: /locked behind/ }).first().click()
   await expect(page.getByText('Wrong — pick again')).toBeVisible()
   await expect(page.getByText('Step 4 of 9')).toBeVisible()
   await page.getByRole('button', { name: /locked behind/ }).click()
