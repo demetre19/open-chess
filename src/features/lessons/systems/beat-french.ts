@@ -142,8 +142,8 @@ const BEAT_FRENCH_SETUP: Lesson = {
       text: l('Why 3.Nd2 instead of 3.Nc3 in the French?', '¿Por qué 3.Cd2 en vez de 3.Cc3 en la Francesa?'),
       options: [
         l('It supports e4, keeps c3 free for the pawn, and avoids the …Bb4 pin', 'Apoya e4, deja c3 libre para el peón y evita la clavada …Ab4'),
-        l('It attacks d5 immediately', 'Ataca d5 de inmediato'),
-        l('It prepares queenside castling', 'Prepara el enroque largo'),
+        l('It prepares Nb3 and c4, aiming the knight at the c5 square early on', 'Prepara Cb3 y c4, apuntando pronto el caballo a la casilla c5'),
+        l('It keeps the c1 bishop’s diagonal open so it can reach g5 at once', 'Mantiene abierta la diagonal del alfil de c1 para que llegue a g5 de inmediato'),
       ],
       answer: 0,
       why: l(
@@ -171,8 +171,8 @@ const BEAT_FRENCH_SETUP: Lesson = {
       text: l('In the chain position, why does White attack d4 and e6 rather than the king?', 'En la posición de cadena, ¿por qué las blancas atacan d4 y e6 en vez del rey?'),
       options: [
         l('The chain’s base is d4 and its head is e5; pressure the base, then the backward pawns', 'La base de la cadena es d4 y su cabeza e5; presiona la base y luego los peones retrasados'),
-        l('Because the black king is always safe', 'Porque el rey negro siempre está seguro'),
-        l('Because bishops cannot attack kings', 'Porque los alfiles no pueden atacar reyes'),
+        l('Because the black king is always safe behind the e6 pawn, so attacking it is pointless', 'Porque el rey negro siempre está a salvo detrás del peón de e6, así que atacarlo no sirve'),
+        l('Because only bishops could reach the king, and White’s own e5 pawn blocks them', 'Porque solo los alfiles podrían llegar al rey, y el propio peón blanco de e5 los bloquea'),
       ],
       answer: 0,
       why: l(
@@ -222,8 +222,8 @@ const BEAT_FRENCH_1: Lesson = {
       text: l('Why is trading pieces good for White here?', '¿Por qué cambiar piezas es bueno para las blancas aquí?'),
       options: [
         l('Every trade leaves Black’s d5 pawn with fewer defenders, and the endgame exposes it', 'Cada cambio deja al peón negro de d5 con menos defensores, y el final lo expone'),
-        l('Because White is behind in development', 'Porque las blancas están atrasadas en desarrollo'),
-        l('Because the bishops are bad in every French position', 'Porque los alfiles son malos en toda posición francesa'),
+        l('Because White is behind in development, and every trade cuts Black’s lead in activity', 'Porque las blancas van atrasadas en desarrollo, y cada cambio reduce la ventaja negra en actividad'),
+        l('Because the French bishop is bad in every structure, and trades leave Black stuck with it', 'Porque el alfil francés es malo en cualquier estructura, y los cambios dejan a las negras con él'),
       ],
       answer: 0,
       why: l(
@@ -260,8 +260,8 @@ const BEAT_FRENCH_1: Lesson = {
       text: l('What is the correct order against a pawn chain?', '¿Cuál es el orden correcto contra una cadena de peones?'),
       options: [
         l('Attack the base first, then the head — the base supports everything', 'Ataca primero la base y luego la cabeza: la base lo sostiene todo'),
-        l('Attack the head first, always', 'Ataca siempre primero la cabeza'),
-        l('Trade every pawn immediately', 'Cambia todos los peones de inmediato'),
+        l('Attack the head first — once the front pawn falls, the base cannot hold on', 'Ataca primero la cabeza: cuando cae el peón delantero, la base no aguanta'),
+        l('Trade every pawn at once, because open positions always favour the attacker', 'Cambia todos los peones ya, porque las posiciones abiertas siempre favorecen al atacante'),
       ],
       answer: 0,
       why: l(
@@ -311,8 +311,8 @@ const BEAT_FRENCH_2: Lesson = {
       text: l('White has just played Bg5. What is Black’s refutation?', 'Las blancas acaban de jugar Ag5. ¿Cuál es la refutación negra?'),
       options: [
         l('The check on a5 forces Bd2, then the queen lands on e5 and hits both central knights', 'El jaque en a5 obliga a Ad2 y luego la dama aterriza en e5 y ataca a los dos caballos centrales'),
-        l('The queen goes to d6 and attacks the d4 knight', 'La dama va a d6 y ataca al caballo de d4'),
-        l('The bishop develops quietly to d7', 'El alfil se desarrolla tranquilamente en d7'),
+        l('The queen goes to d6 and attacks the d4 knight, which White cannot defend in time', 'La dama va a d6 y ataca al caballo de d4, que las blancas no pueden defender a tiempo'),
+        l('The bishop develops quietly to d7, and Black castles before White’s pin can matter', 'El alfil se desarrolla tranquilo a d7 y las negras enrocan antes de que la clavada importe'),
       ],
       answer: 0,
       why: l(
@@ -349,8 +349,8 @@ const BEAT_FRENCH_2: Lesson = {
       text: l('Why does …b6 lose a rook here?', '¿Por qué …b6 pierde una torre aquí?'),
       options: [
         l('It opens the a8–h1 diagonal before the c8 bishop can occupy it, and Qe4 hits both h7 and a8', 'Abre la diagonal a8–h1 antes de que el alfil de c8 pueda ocuparla, y De4 golpea h7 y a8'),
-        l('It allows Qxb6 immediately', 'Permite Dxb6 de inmediato'),
-        l('It traps the queen on b6', 'Atrapa a la dama en b6'),
+        l('It allows Qxb6 at once, because the b6 pawn is defended only by a pawn that is pinned', 'Permite Dxb6 de inmediato, porque el peón de b6 solo lo defiende un peón clavado'),
+        l('It traps Black’s own queen after Nc4, and Black has to give up the rook to free her', 'Atrapa a la propia dama negra tras Cc4, y las negras deben entregar la torre para liberarla'),
       ],
       answer: 0,
       why: l(
@@ -374,8 +374,8 @@ const BEAT_FRENCH_2: Lesson = {
       text: l('What is the common thread in both French traps?', '¿Cuál es el hilo común de las dos trampas francesas?'),
       options: [
         l('A queen check or a queen fork on an open diagonal decides the game before development finishes', 'Un jaque o una horquilla de dama en una diagonal abierta decide la partida antes de terminar el desarrollo'),
-        l('Pawn grabs always win', 'Tomar peones siempre gana'),
-        l('The bad bishop is irrelevant', 'El alfil malo es irrelevante'),
+        l('Pawn grabs always win against the French, because Black is too slow to punish them', 'Comer peones siempre gana contra la Francesa, porque las negras son demasiado lentas para castigarlo'),
+        l('The bad bishop is irrelevant: both traps only work because Black castles too early', 'El alfil malo no importa: ambas trampas funcionan solo porque las negras enrocan demasiado pronto'),
       ],
       answer: 0,
       why: l(

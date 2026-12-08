@@ -25,9 +25,9 @@
       },
       "options": {
         "1": [
-          "Ce sont toujours les plus beaux coups",
+          "Les échecs gagnent souvent du matériel, car le roi ne peut pas riposter",
           "Ils forcent une réponse, donc l’arbre de calcul reste minuscule",
-          "Ils ne perdent jamais de matériel"
+          "Un échec ne peut jamais être une gaffe, c’est donc toujours l’essai le plus sûr"
         ],
         "4": [
           "g4 — attaquer la dame",
@@ -61,9 +61,9 @@
       },
       "options": {
         "1": [
-          "Elles bougent plus vite que les pièces défendues",
+          "Les pièces en l’air sont généralement les plus précieuses de l’échiquier",
           "L’adversaire ne peut pas sauver deux cibles non défendues en un coup",
-          "Elles valent toujours plus de points"
+          "Les pièces défendues ne peuvent jamais être gagnées, seules celles en l’air méritent un regard"
         ],
         "4": [
           "Elle attaque deux pièces en l’air à la fois",
@@ -98,8 +98,8 @@
       "options": {
         "1": [
           "Le roi est éloigné de la défense de la dame",
-          "La tour veut une case plus active",
-          "Les échecs sont obligatoires dans toute combinaison"
+          "La tour a besoin d’une case plus active sur la septième rangée",
+          "L’échec doit venir d’abord pour que le roi ne puisse pas fuir ensuite"
         ],
         "4": [
           "Le cavalier défend c2, donc l’éliminer rend la tour prenable",
@@ -134,13 +134,13 @@
       "options": {
         "1": [
           "Pour attirer le roi dans la ligne de l’autre tour",
-          "Pour échanger les tours et simplifier",
-          "Pour cacher la dame derrière le roi"
+          "Pour échanger la tour blanche la plus active et simplifier",
+          "Pour forcer l’échange des dames et atteindre une finale gagnée"
         ],
         "4": [
           "Le prendre met le roi sur la case dont Qh5 a besoin",
-          "Cela regagne toujours une tour immédiatement",
-          "Cela bloque la colonne h pour toujours"
+          "Elle gagne le pion h et ouvre la colonne h pour la tour",
+          "La tour était attaquée de toute façon, elle se vend donc pour un pion"
         ]
       }
     },
@@ -170,13 +170,13 @@
       "options": {
         "1": [
           "La tour blanche de la colonne b le protège, donc le prendre coûte trop cher",
-          "Les fous ne peuvent jamais être capturés sur cases noires",
-          "La dame est clouée au roi"
+          "Prendre en b6 ouvrirait la dernière rangée noire à un mat de tour blanche",
+          "Le cavalier blanc en f3 couvre aussi b6, donc le fou n’est jamais en l’air"
         ],
         "4": [
           "La pièce qui bouge échec pendant que le chemin de la dame s’ouvre",
-          "Cela gagne toujours la pièce qui s’écarte",
-          "Cela empêche le roi de roquer"
+          "Elle garde le cavalier en jeu au lieu de le renvoyer en arrière",
+          "Elle empêche les tours noires de se doubler sur la colonne d"
         ]
       }
     },
@@ -206,13 +206,13 @@
       "options": {
         "1": [
           "La tour derrière recharge l’attaque quand les Blancs capturent",
-          "Les dames ne peuvent pas être capturées sur la dernière rangée",
-          "Le roi blanc est déjà mat"
+          "La tour blanche en d2 est clouée, elle ne peut donc pas prendre la dame",
+          "L’échange des dames en d1 laisse aux Noirs une finale de pions gagnante"
         ],
         "4": [
           "Rxd8 gagne le fou en l’air avant que les Noirs puissent le sauver",
-          "La tour ne peut pas capturer en arrière",
-          "Cela laisse les Noirs sans coup de pion"
+          "Rxa4 est sûr parce que la tour protège encore le fou en d8",
+          "Le fou en a4 est défendu, donc les Noirs perdent la qualité"
         ]
       }
     },
@@ -242,13 +242,13 @@
       "options": {
         "1": [
           "Il donne au roi h2 comme case de fuite avant que la dernière rangée devienne critique",
-          "Il attaque la tour en a8",
-          "Il prépare une poussée de pions sur l’aile roi"
+          "Il enlève la case g4 à la tour noire avant qu’elle puisse attaquer",
+          "Il prépare g4 et g5, une avalanche de pions dirigée droit sur le roi noir"
         ],
         "4": [
           "Pour enlever le dernier défenseur et permettre le mat de la tour",
-          "Pour échanger les dames vers un final nul",
-          "Pour gagner le pion h ensuite"
+          "Pour forcer l’échange des dames et atteindre une finale de tours gagnante",
+          "Pour attirer le roi en h1 afin que la dame gagne la tour en e4"
         ]
       }
     },
@@ -278,13 +278,13 @@
       "options": {
         "1": [
           "Le sacrifice ne marche que si chaque fuite est couverte ou fermée par force",
-          "Cela rend la combinaison plus jolie",
-          "Les cases de fuite n’importent jamais après un échec"
+          "Un sacrifice qui vient avec échec est correct quelles que soient les fuites",
+          "Compter les fuites te dit combien de matériel tu peux te permettre de donner"
         ],
         "4": [
           "Le cavalier bloque la dame et le cavalier noir garde la case de mat",
-          "Les cavaliers doivent jouer avant les dames dans toute attaque",
-          "Cela gagne un pion avant le début de l’attaque"
+          "Nf6+ gagne d’abord le fou en e7, et l’attaque de mat peut attendre un coup",
+          "Les cavaliers doivent mener chaque attaque à l’aile roi pour ne jamais exposer la dame"
         ]
       }
     }

@@ -182,8 +182,8 @@ const BEAT_SLAV_SETUP: Lesson = {
       text: l('Why does White choose e3 here instead of Nc3?', '¿Por qué las blancas eligen e3 aquí en vez de Cc3?'),
       options: [
         l('It keeps the centre solid, avoids the Open Slav’s theory, and opens the bishop’s road to c4', 'Mantiene sólido el centro, evita la teoría de la Eslava Abierta y abre el camino del alfil a c4'),
-        l('It wins the d5 pawn immediately', 'Gana el peón d5 de inmediato'),
-        l('It prepares queenside castling', 'Prepara el enroque largo'),
+        l('It wins the d5 pawn at once, because cxd5 cxd5 Qb3 hits b7 and d5 at the same time', 'Gana el peón de d5 de inmediato, porque cxd5 cxd5 Db3 golpea b7 y d5 a la vez'),
+        l('It prepares queenside castling, since the king is safer on c1 when the centre stays closed', 'Prepara el enroque largo, porque el rey está más seguro en c1 si el centro sigue cerrado'),
       ],
       answer: 0,
       why: l(
@@ -238,8 +238,8 @@ export const BEAT_SLAV: Lesson[] = [
         text: l('Why is Qxb6 the right move, not Qxd5?', '¿Por qué Dxb6 es la jugada correcta y no Dxd5?'),
         options: [
           l('It removes Black’s active queen and leaves doubled b-pawns', 'Elimina la dama activa negra y deja peones b doblados'),
-          l('It wins a second pawn', 'Gana un segundo peón'),
-          l('It avoids the queen trade', 'Evita el cambio de damas'),
+          l('It wins a second pawn, because b7 drops right after the trade', 'Gana un segundo peón, porque b7 cae justo después del cambio'),
+          l('It avoids Qxd5, which only trades queens and lets Black equalise', 'Evita Dxd5, que solo cambia damas y deja igualar a las negras'),
         ],
         answer: 0,
         why: l(
@@ -276,8 +276,8 @@ export const BEAT_SLAV: Lesson[] = [
         text: l('Why does e4 work even though Black’s pawn on b5 can push to b4?', '¿Por qué funciona e4 aunque el peón negro de b5 pueda avanzar a b4?'),
         options: [
           l('Because the centre opens first and Black’s king is still uncastled', 'Porque el centro se abre primero y el rey negro sigue sin enrocar'),
-          l('Because b4 loses a pawn by force', 'Porque b4 pierde un peón por fuerza'),
-          l('Because White can ignore the queenside completely', 'Porque las blancas pueden ignorar por completo el flanco de dama'),
+          l('Because …b4 simply loses a pawn by force to Na4 and then Qxb4', 'Porque …b4 simplemente pierde un peón por fuerza tras Ca4 y luego Dxb4'),
+          l('Because White can ignore the queenside completely in the Slav', 'Porque en la Eslava las blancas pueden ignorar por completo el flanco de dama'),
         ],
         answer: 0,
         why: l(
@@ -330,8 +330,8 @@ export const BEAT_SLAV: Lesson[] = [
         text: l('What is the warning sign that …c4 is coming?', '¿Cuál es la señal de que …c4 se acerca?'),
         options: [
           l('Black’s b-pawn has advanced and the c5 pawn is ready to push', 'El peón b negro ha avanzado y el peón c5 está listo para empujar'),
-          l('Black has traded queens', 'Las negras han cambiado damas'),
-          l('White has castled kingside', 'Las blancas han enrocado corto'),
+          l('Black has traded queens, so pawn moves no longer cost time', 'Las negras han cambiado damas, así que las jugadas de peón ya no cuestan tiempo'),
+          l('White has castled kingside, so the queenside is left undefended', 'Las blancas han enrocado corto, así que el flanco de dama queda indefenso'),
         ],
         answer: 0,
         why: l(
@@ -358,8 +358,8 @@ export const BEAT_SLAV: Lesson[] = [
         text: l('Why can Black not simply play …f6 to kick the knight?', '¿Por qué no puede Black jugar simplemente …f6 para expulsar al caballo?'),
         options: [
           l('Because …f6 weakens e6 and the knight on e5 cannot be taken', 'Porque …f6 debilita e6 y el caballo de e5 no se puede tomar'),
-          l('Because …f6 is illegal while the bishop is on b5', 'Porque …f6 es ilegal mientras el alfil esté en b5'),
-          l('Because the knight can capture the king', 'Porque el caballo puede capturar al rey'),
+          l('Because …f6 is illegal while the bishop sits on b5 giving check', 'Porque …f6 es ilegal mientras el alfil está en b5 dando jaque'),
+          l('Because the f-pawn is needed to guard g6 against the queen', 'Porque el peón f hace falta para proteger g6 de la dama'),
         ],
         answer: 0,
         why: l(

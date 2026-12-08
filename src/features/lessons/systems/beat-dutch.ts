@@ -135,8 +135,8 @@ const BEAT_DUTCH_SETUP: Lesson = {
       text: l('Why does White fianchetto the bishop against the Dutch?', '¿Por qué fianchetta las blancas el alfil contra la Holandesa?'),
       options: [
         l('It controls the long diagonal and the weakened e4 and e5 squares', 'Controla la gran diagonal y las casillas e4 y e5 debilitadas'),
-        l('It attacks the f5 pawn immediately', 'Ataca de inmediato el peón f5'),
-        l('It prepares queenside castling', 'Prepara el enroque largo'),
+        l('It prepares Bh3, hitting the f5 pawn and the e6 square at the same time', 'Prepara Ah3, que golpea a la vez el peón de f5 y la casilla e6'),
+        l('It prepares h4–h5 by guarding the h3 square with the bishop first', 'Prepara h4–h5 cubriendo antes la casilla h3 con el alfil'),
       ],
       answer: 0,
       why: l(
@@ -192,8 +192,8 @@ export const BEAT_DUTCH: Lesson[] = [
         text: l('Why does White play d5 here?', '¿Por qué juegan las blancas d5 aquí?'),
         options: [
           l('It closes the centre and takes c5 and e5 away from Black’s knights', 'Cierra el centro y les quita c5 y e5 a los caballos negros'),
-          l('It wins the f5 pawn', 'Gana el peón f5'),
-          l('It prepares queenside castling', 'Prepara el enroque largo'),
+          l('It frees d4 for the knight, which then jumps to e6 before Black castles', 'Libera d4 para el caballo, que salta a e6 antes de que las negras enroquen'),
+          l('It prepares c4–c5, so the queenside pawns roll before Black can castle', 'Prepara c4–c5, para que los peones del flanco de dama avancen antes del enroque negro'),
         ],
         answer: 0,
         why: l(
@@ -220,8 +220,8 @@ export const BEAT_DUTCH: Lesson[] = [
         text: l('Against the Stonewall, why is a4 the right plan?', 'Contra la Stonewall, ¿por qué a4 es el plan correcto?'),
         options: [
           l('It gains queenside space and stops …b5, the pawn that would free Black', 'Gana espacio en el flanco de dama y detiene …b5, el peón que liberaría a las negras'),
-          l('It attacks the d5 pawn immediately', 'Ataca de inmediato el peón d5'),
-          l('It prepares Bf4', 'Prepara Af4'),
+          l('It prepares Ra3, lifting the rook to the kingside to attack the king', 'Prepara Ta3, levantando la torre hacia el flanco de rey para atacar al rey'),
+          l('It prepares Ba3, trading off the bishop on d6, which is Black’s best piece', 'Prepara Aa3 para cambiar el alfil de d6, que es la mejor pieza negra'),
         ],
         answer: 0,
         why: l(
@@ -273,8 +273,8 @@ export const BEAT_DUTCH: Lesson[] = [
         text: l('What is the warning sign that Black’s …Qh5 attack is premature?', '¿Cuál es la señal de que el ataque …Dh5 negro es prematuro?'),
         options: [
           l('The queen has left the queenside, where your b5 break is already faster', 'La dama ha dejado el flanco de dama, donde tu ruptura b5 ya es más rápida'),
-          l('Black has not developed the bishop', 'Las negras no han desarrollado el alfil'),
-          l('White has more pawns', 'Las blancas tienen más peones'),
+          l('The queen on h5 is about to be trapped by g4, so the attack must stop', 'La dama de h5 está a punto de quedar atrapada por g4, así que el ataque debe parar'),
+          l('White has an extra pawn, so any attack by Black is premature by definition', 'Las blancas tienen un peón de más, así que cualquier ataque negro es prematuro por definición'),
         ],
         answer: 0,
         why: l(
@@ -300,8 +300,8 @@ export const BEAT_DUTCH: Lesson[] = [
         text: l('Black plays …e5 early. What is the correct response?', 'Las negras juegan …e5 temprano. ¿Cuál es la respuesta correcta?'),
         options: [
           l('dxe5, winning a pawn and opening the d-file', 'dxe5, ganando un peón y abriendo la columna d'),
-          l('c4, ignoring the centre', 'c4, ignorando el centro'),
-          l('O-O, castling into the attack', 'O-O, enrocando dentro del ataque'),
+          l('c4, gaining space and leaving e5 for later', 'c4, ganando espacio y dejando e5 para después'),
+          l('O-O, castling before the centre opens up', 'O-O, enrocando antes de que se abra el centro'),
         ],
         answer: 0,
         why: l(

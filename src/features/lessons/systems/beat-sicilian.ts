@@ -139,8 +139,8 @@ const BEAT_SICILIAN_SETUP: Lesson = {
       text: l('Why does 2.c3 answer the Sicilian so well?', '¿Por qué 2.c3 responde tan bien a la Siciliana?'),
       options: [
         l('It supports d4, so …cxd4 is met by cxd4 and White keeps a full centre', 'Apoya d4, así que …cxd4 se responde con cxd4 y las blancas conservan un centro completo'),
-        l('It attacks c5 immediately', 'Ataca c5 de inmediato'),
-        l('It prepares queenside castling', 'Prepara el enroque largo'),
+        l('It prepares b4, hitting the c5 pawn and dragging it away from the centre', 'Prepara b4, que golpea el peón de c5 y lo aleja del centro'),
+        l('It prepares Qa4+, pinning the d7 pawn before Black can develop', 'Prepara Da4+, clavando el peón de d7 antes de que las negras desarrollen'),
       ],
       answer: 0,
       why: l(
@@ -215,8 +215,8 @@ const BEAT_SICILIAN_1: Lesson = {
       text: l('Why does Nc3 come with tempo in the …d5 line?', '¿Por qué Cc3 gana tiempo en la línea con …d5?'),
       options: [
         l('The knight attacks the queen on d5 and supports the d4–d5 break', 'El caballo ataca a la dama de d5 y apoya la ruptura d4–d5'),
-        l('It defends the b2 pawn', 'Defiende el peón de b2'),
-        l('It prepares queenside castling', 'Prepara el enroque largo'),
+        l('It guards the e4 square and stops ...Qe4+ from trading queens', 'Cubre la casilla e4 e impide que ...De4+ cambie las damas'),
+        l('It prepares queenside castling and a quick attack on the king', 'Prepara el enroque largo y un ataque rápido contra el rey'),
       ],
       answer: 0,
       why: l(
@@ -264,8 +264,8 @@ const BEAT_SICILIAN_1: Lesson = {
       text: l('What is Black’s permanent problem in the French wall?', '¿Cuál es el problema permanente de las negras en el muro francés?'),
       options: [
         l('The c8 bishop is blocked by its own …e6 and …d5 pawns', 'El alfil de c8 está bloqueado por sus propios peones …e6 y …d5'),
-        l('The king is already exposed', 'El rey ya está expuesto'),
-        l('Black has no queenside pawns', 'Las negras no tienen peones en el flanco de dama'),
+        l('The king is already exposed, because f7 has no defender left', 'El rey ya está expuesto, porque f7 no tiene ningún defensor'),
+        l('Black has no queenside pawn moves left to start counterplay', 'Las negras no tienen jugadas de peón en el flanco de dama para crear contrajuego'),
       ],
       answer: 0,
       why: l(
@@ -305,8 +305,8 @@ const BEAT_SICILIAN_2: Lesson = {
       text: l('Why is 7.Qa4+ a mistake here?', '¿Por qué 7.Da4+ es un error aquí?'),
       options: [
         l('…b5! blocks the check, attacks the queen, and the d3 bishop is lost', '¡…b5! bloquea el jaque, ataca a la dama y el alfil de d3 se pierde'),
-        l('It allows …Qxd4 immediately', 'Permite …Dxd4 de inmediato'),
-        l('It traps Black’s queen on a5', 'Atrapa a la dama negra en a5'),
+        l('It allows …Qxd4 at once, because the queen no longer guards d4', 'Permite …Dxd4 de inmediato, porque la dama ya no protege d4'),
+        l('It lets Black castle long with tempo, hitting the d4 pawn twice', 'Permite a las negras enrocar largo ganando tiempo y atacar dos veces el peón de d4'),
       ],
       answer: 0,
       why: l(
@@ -385,8 +385,8 @@ const BEAT_SICILIAN_2: Lesson = {
       text: l('Why does Bb5+ work even though Black is a queen up?', '¿Por qué funciona Ab5+ aunque las negras tengan una dama de más?'),
       options: [
         l('The checks come first: the king is dragged out and the knight forks the rook, so material follows', 'Primero vienen los jaques: el rey es arrastrado y el caballo da horquilla a la torre, así que el material llega después'),
-        l('Because the queen on d1 is trapped', 'Porque la dama de d1 está atrapada'),
-        l('Because Black cannot castle', 'Porque las negras no pueden enrocar'),
+        l('Because Black’s queen is stuck on d8 and can never reach the kingside defence in time', 'Porque la dama negra está atascada en d8 y nunca llega a tiempo a defender el flanco de rey'),
+        l('Because Black can no longer castle, and a king stuck on e8 always loses to two bishops', 'Porque las negras ya no pueden enrocar, y un rey atascado en e8 siempre pierde ante dos alfiles'),
       ],
       answer: 0,
       why: l(

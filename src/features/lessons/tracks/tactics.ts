@@ -96,9 +96,9 @@ export const TACTICS_LESSONS: Lesson[] = [
         fen: SCAN_CHECKS,
         text: l('Why scan checks before everything else?', '¿Por qué revisar los jaques antes que todo lo demás?'),
         options: [
-          l('They are always the prettiest moves', 'Siempre son las jugadas más bonitas'),
+          l('Checks usually win material, since the king cannot hit back', 'Los jaques suelen ganar material, porque el rey no puede devolver el golpe'),
           l('They force a reply, so the calculation tree stays tiny', 'Obligan a responder, así que el árbol de cálculo queda pequeño'),
-          l('They never lose material', 'Nunca pierden material'),
+          l('A check can never be a blunder, so it is always the safest try', 'Un jaque nunca puede ser un error grave, así que siempre es el intento más seguro'),
         ],
         answer: 1,
         why: l(
@@ -206,9 +206,9 @@ export const TACTICS_LESSONS: Lesson[] = [
         fen: DOUBLE_QUEEN,
         text: l('Why are loose pieces the first place to look for double attacks?', '¿Por qué las piezas sueltas son el primer lugar para buscar ataques dobles?'),
         options: [
-          l('They move faster than defended pieces', 'Se mueven más rápido que las piezas defendidas'),
+          l('Loose pieces are usually the most valuable pieces on the board', 'Las piezas sueltas suelen ser las más valiosas del tablero'),
           l('The opponent cannot save two undefended targets with one move', 'El rival no puede salvar dos objetivos indefensos con una sola jugada'),
-          l('They are always worth more points', 'Siempre valen más puntos'),
+          l('Defended pieces can never be won, so only loose ones are worth a look', 'Las piezas defendidas nunca se pueden ganar, así que solo vale la pena mirar las sueltas'),
         ],
         answer: 1,
         why: l(
@@ -316,8 +316,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why play Re7+ before taking the queen?', '¿Por qué jugar Te7+ antes de tomar la dama?'),
         options: [
           l('The king is pulled away from the queen’s defence', 'El rey es alejado de la defensa de la dama'),
-          l('The rook wants a more active square', 'La torre quiere una casilla más activa'),
-          l('Checks are mandatory in every combination', 'Los jaques son obligatorios en toda combinación'),
+          l('The rook needs a more active square on the seventh rank', 'La torre necesita una casilla más activa en la séptima fila'),
+          l('A check must come first so the king cannot run away later', 'El jaque debe ir primero para que el rey no pueda escapar después'),
         ],
         answer: 0,
         why: l(
@@ -426,8 +426,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why offer the rook on f1?', '¿Por qué ofrecer la torre en f1?'),
         options: [
           l('To pull the king into the other rook’s line', 'Para atraer al rey a la línea de la otra torre'),
-          l('To trade rooks and simplify', 'Para cambiar torres y simplificar'),
-          l('To hide the queen behind the king', 'Para esconder la dama detrás del rey'),
+          l('To trade off White’s most active rook and simplify', 'Para cambiar la torre blanca más activa y simplificar'),
+          l('To force a queen trade and reach a won ending', 'Para forzar el cambio de damas y llegar a un final ganado'),
         ],
         answer: 0,
         why: l(
@@ -463,8 +463,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('What makes Rxh7+ a decoy instead of a random sacrifice?', '¿Qué convierte a Txh7+ en un señuelo y no en un sacrificio al azar?'),
         options: [
           l('Taking it puts the king on the square Qh5 needs', 'Tomarla coloca al rey en la casilla que Dh5 necesita'),
-          l('It always wins a rook back immediately', 'Siempre recupera una torre de inmediato'),
-          l('It blocks the h-file forever', 'Bloquea la columna h para siempre'),
+          l('It wins the h-pawn and opens the h-file for the rook', 'Gana el peón h y abre la columna h para la torre'),
+          l('The rook was attacked anyway, so it sells itself for a pawn', 'La torre ya estaba atacada, así que se vende por un peón'),
         ],
         answer: 0,
         why: l(
@@ -535,8 +535,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why can Black not simply win the bishop after it lands on b6?', '¿Por qué las negras no pueden ganar simplemente el alfil cuando llega a b6?'),
         options: [
           l('White’s rook on the b-file protects it, so the capture costs too much', 'La torre blanca de la columna b lo protege, así que capturarlo cuesta demasiado'),
-          l('Bishops can never be captured on dark squares', 'Los alfiles nunca pueden capturarse en casillas oscuras'),
-          l('The queen is pinned to the king', 'La dama está clavada con el rey'),
+          l('Taking on b6 would open Black’s back rank to a white rook mate', 'Capturar en b6 abriría la última fila negra a un mate de torre blanca'),
+          l('White’s knight on f3 also covers b6, so the bishop is never loose', 'El caballo blanco de f3 también cubre b6, así que el alfil nunca queda suelto'),
         ],
         answer: 0,
         why: l(
@@ -572,8 +572,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why is clearance stronger than simply retreating the knight?', '¿Por qué el despeje es más fuerte que simplemente retirar el caballo?'),
         options: [
           l('The moving piece gives check while the queen’s path opens', 'La pieza que se mueve da jaque mientras se abre el camino de la dama'),
-          l('It always wins the piece that moves away', 'Siempre gana la pieza que se aparta'),
-          l('It prevents the king from castling', 'Impide que el rey se enroque'),
+          l('It keeps the knight in play instead of sending it backward', 'Mantiene el caballo en juego en vez de mandarlo hacia atrás'),
+          l('It stops the black rooks from doubling on the d-file', 'Impide que las torres negras se doblen en la columna d'),
         ],
         answer: 0,
         why: l(
@@ -644,8 +644,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why can Black afford to put the queen on d1?', '¿Por qué pueden permitirse las negras poner la dama en d1?'),
         options: [
           l('The rook behind reloads the attack when White captures', 'La torre detrás recarga el ataque cuando las blancas capturan'),
-          l('Queens cannot be captured on the back rank', 'Las damas no pueden capturarse en la última fila'),
-          l('White’s king is already checkmated', 'El rey blanco ya está en mate'),
+          l('White’s rook on d2 is pinned, so it cannot take the queen', 'La torre blanca de d2 está clavada, así que no puede tomar la dama'),
+          l('The queen trade on d1 leaves Black a winning pawn endgame', 'El cambio de damas en d1 deja a las negras un final de peones ganado'),
         ],
         answer: 0,
         why: l(
@@ -681,8 +681,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why is Rxa4 immediately a mistake?', '¿Por qué Txa4 inmediata es un error?'),
         options: [
           l('Rxd8 wins the loose bishop before Black can save it', 'Txd8 gana el alfil suelto antes de que las negras puedan salvarlo'),
-          l('The rook is not allowed to capture backward', 'La torre no puede capturar hacia atrás'),
-          l('It leaves Black without any pawn moves', 'Deja a las negras sin jugadas de peón'),
+          l('Rxa4 is safe because the rook still shields the bishop on d8', 'Txa4 es segura porque la torre sigue protegiendo al alfil de d8'),
+          l('The bishop on a4 is defended, so Black loses the exchange', 'El alfil de a4 está defendido, así que las negras pierden la calidad'),
         ],
         answer: 0,
         why: l(
@@ -753,8 +753,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why does the pawn move h3 matter so much here?', '¿Por qué importa tanto aquí la jugada de peón h3?'),
         options: [
           l('It gives the king h2 as a flight square before the back rank becomes critical', 'Da al rey h2 como casilla de huida antes de que la última fila sea crítica'),
-          l('It attacks the rook on a8', 'Ataca a la torre de a8'),
-          l('It prepares a kingside pawn storm', 'Prepara una avalancha de peones en el flanco de rey'),
+          l('It takes the g4 square away from Black’s rook before it can attack', 'Quita la casilla g4 a la torre negra antes de que pueda atacar'),
+          l('It prepares g4 and g5, a pawn storm aimed straight at the black king', 'Prepara g4 y g5, una avalancha de peones dirigida al rey negro'),
         ],
         answer: 0,
         why: l(
@@ -792,8 +792,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why does Black sacrifice the queen on f1 in this back-rank combination?', '¿Por qué las negras sacrifican la dama en f1 en esta combinación de última fila?'),
         options: [
           l('To strip away the last defender so the rook can mate', 'Para eliminar al último defensor y permitir el mate de la torre'),
-          l('To trade queens into a drawn endgame', 'Para cambiar damas y entrar en un final tablas'),
-          l('To win the h-pawn next', 'Para ganar el peón h después'),
+          l('To force a queen trade and reach a winning rook endgame', 'Para forzar el cambio de damas y llegar a un final de torres ganado'),
+          l('To pull the king to h1 so the queen can win the rook on e4', 'Para llevar al rey a h1 y que la dama gane la torre de e4'),
         ],
         answer: 0,
         why: l(
@@ -865,8 +865,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why examine flight squares before sacrificing?', '¿Por qué examinar las casillas de huida antes de sacrificar?'),
         options: [
           l('The sacrifice works only if every escape is covered or forced shut', 'El sacrificio solo funciona si cada escape está cubierto o se cierra por fuerza'),
-          l('It makes the combination look prettier', 'Hace que la combinación parezca más bonita'),
-          l('Flight squares never matter after a check', 'Las casillas de huida nunca importan tras un jaque'),
+          l('A sacrifice that comes with check is sound whatever the exits', 'Un sacrificio que llega con jaque es correcto sean cuales sean las salidas'),
+          l('Counting exits tells you how much material you can afford to give', 'Contar las salidas te dice cuánto material puedes permitirte entregar'),
         ],
         answer: 0,
         why: l(
@@ -902,8 +902,8 @@ export const TACTICS_LESSONS: Lesson[] = [
         text: l('Why start with Nf6+ instead of playing Qh7 at once?', '¿Por qué empezar con Cf6+ en vez de jugar Dh7 de inmediato?'),
         options: [
           l('The knight is blocking the queen and Black’s knight guards the mating square', 'El caballo bloquea a la dama y el caballo negro defiende la casilla de mate'),
-          l('Knights must move before queens in every attack', 'Los caballos deben mover antes que las damas en todo ataque'),
-          l('It wins a pawn before the attack begins', 'Gana un peón antes de iniciar el ataque'),
+          l('Nf6+ wins the bishop on e7 first, and the mating attack can wait a move', 'Cf6+ gana primero el alfil de e7, y el ataque de mate puede esperar una jugada'),
+          l('Knights should lead every kingside attack so the queen is never exposed', 'Los caballos deben encabezar todo ataque al flanco de rey para no exponer a la dama'),
         ],
         answer: 0,
         why: l(

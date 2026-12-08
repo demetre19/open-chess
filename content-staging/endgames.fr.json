@@ -30,8 +30,8 @@
         ],
         "5": [
           "Des cibles permanentes et une activité de tours supérieure",
-          "Un pion de plus immédiatement",
-          "Une attaque de mat forcée"
+          "Un pion de plus, car b7 tombe maintenant par force",
+          "Une attaque de mat, car les tours noires sont coupées"
         ]
       }
     },
@@ -60,8 +60,8 @@
       "options": {
         "1": [
           "Le tablier fermé lui donne des routes sombres que le fou ne peut pas contester",
-          "Les cavaliers sont toujours plus forts que les fous dans les finales",
-          "Le fou ne peut pas bouger du tout"
+          "Les cavaliers sont toujours plus forts que les fous une fois les dames échangées",
+          "Le pion de plus des Blancs à l’aile dame gagne la finale à lui seul"
         ],
         "3": [
           "c4 — défier la chaîne de pions fixée",
@@ -95,13 +95,13 @@
       "options": {
         "1": [
           "Il a des diagonales ouvertes, de vraies cibles et du contrôle défensif",
-          "Les fous de cases claires sont toujours bons",
-          "Les Blancs ont plus de pions que les Noirs"
+          "Les fous de cases blanches sont toujours le bon fou en finale",
+          "Ses propres pions sont sur des cases blanches, où ils le protègent"
         ],
         "5": [
           "Seulement si l’échange gagne une entrée, une cible ou un pion passé concret",
-          "Jamais : un bon fou doit toujours être conservé",
-          "Dès que l’adversaire propose l’échange"
+          "Jamais : un bon fou doit être gardé jusqu’au tout dernier pion",
+          "Dès que l’échange réduit le matériel, car simplifier aide toujours"
         ]
       }
     },
@@ -130,13 +130,13 @@
       "options": {
         "2": [
           "La tour frappe les pions latéralement pendant que le roi adverse est confiné",
-          "La tour ne peut jamais être attaquée là",
-          "Elle gagne une pièce automatiquement à chaque fois"
+          "La tour y est en sécurité, car rois et pions ne peuvent pas l’attaquer",
+          "Elle menace de mat sur la huitième rangée dans presque toutes les positions"
         ],
         "5": [
           "Elle n’a presque aucun coup et ne peut créer de contre-jeu ailleurs",
-          "Une tour est toujours passive sur sa dernière rangée",
-          "Elle attaque le pion de trop loin"
+          "Une tour est toujours passive dès qu’elle se trouve sur sa propre dernière rangée",
+          "Elle attaque le pion de trop loin et devrait se tenir juste à côté"
         ]
       }
     },
@@ -165,8 +165,8 @@
       "options": {
         "1": [
           "Rf4 — activer le roi sans précipiter le pion passé",
-          "a6 — pousser le pion passé immédiatement",
-          "g4 — attaquer l’aile roi tout de suite"
+          "a6 — pousser le pion passé maintenant, tant que le roi noir est loin",
+          "g4 — échanger en h5 tout de suite et ouvrir l’aile roi"
         ],
         "5": [
           "Pour rendre le trait et obliger le défenseur à entrer en zugzwang",
@@ -202,13 +202,13 @@
       "options": {
         "2": [
           "Le roi multiplie la force des pions et exploite les faiblesses qu’ils créent",
-          "Le roi doit se cacher encore plus profondément en finale",
-          "Les pions ne doivent jamais bouger avant le trentième coup"
+          "Les pions sont plus sûrs sur leurs cases de départ jusqu’à l’échange de toutes les tours",
+          "Une avance de pion précoce donne toujours à l’adversaire son propre pion passé"
         ],
         "5": [
           "Il attire le roi défenseur loin et ouvre l’autre aile",
-          "Il promeut toujours avant que le défenseur puisse jouer",
-          "Il ne peut jamais être bloqué"
+          "Il va toujours à dame tout seul, car aucun roi ne peut le rattraper à temps",
+          "Il ne peut jamais être bloqué, car aucune pièce ne peut se placer devant lui"
         ]
       }
     }

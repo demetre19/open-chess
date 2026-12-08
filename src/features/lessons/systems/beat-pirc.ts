@@ -140,8 +140,8 @@ const BEAT_PIRC_SETUP: Lesson = {
       text: l('Why does White develop the knight to e2 instead of f3?', '¿Por qué desarrollan las blancas el caballo a e2 en vez de f3?'),
       options: [
         l('It keeps f3 free for the pawn and avoids …Bg4 pins', 'Mantiene f3 libre para el peón y evita las clavadas …Ag4'),
-        l('It attacks the d6 pawn immediately', 'Ataca de inmediato el peón d6'),
-        l('It prepares queenside castling', 'Prepara el enroque largo'),
+        l('It heads for c3 and then b5, winning the d6 pawn within two moves', 'Se dirige a c3 y luego a b5, ganando el peón de d6 en dos jugadas'),
+        l('It prepares queenside castling by clearing the back rank faster', 'Prepara el enroque largo despejando más rápido la primera fila'),
       ],
       answer: 0,
       why: l(
@@ -196,8 +196,8 @@ export const BEAT_PIRC: Lesson[] = [
         text: l('Why is d5 the right plan here?', '¿Por qué d5 es el plan correcto aquí?'),
         options: [
           l('It closes the centre and takes c5 and e5 away from Black’s knights', 'Cierra el centro y les quita c5 y e5 a los caballos negros'),
-          l('It wins the e5 pawn', 'Gana el peón e5'),
-          l('It prepares queenside castling', 'Prepara el enroque largo'),
+          l('It wins the e5 pawn, since Black can no longer defend it with ...d6', 'Gana el peón de e5, porque las negras ya no pueden defenderlo con ...d6'),
+          l('It prepares queenside castling by gaining space in front of the king', 'Prepara el enroque largo ganando espacio delante del rey'),
         ],
         answer: 0,
         why: l(
@@ -224,8 +224,8 @@ export const BEAT_PIRC: Lesson[] = [
         text: l('Black has played …c6 and …b5. What is the danger?', 'Las negras han jugado …c6 y …b5. ¿Cuál es el peligro?'),
         options: [
           l('…b4 will kick the c3 knight and hit e4', '…b4 expulsará al caballo de c3 y golpeará e4'),
-          l('Black threatens immediate mate', 'Las negras amenazan mate inmediato'),
-          l('White is losing the bishop on g2', 'Las blancas pierden el alfil de g2'),
+          l('Black threatens mate along the long diagonal', 'Las negras amenazan mate por la gran diagonal'),
+          l('White is about to lose the g2 bishop to ...Bh3', 'Las blancas van a perder el alfil de g2 por ...Ah3'),
         ],
         answer: 0,
         why: l(
@@ -277,8 +277,8 @@ export const BEAT_PIRC: Lesson[] = [
         text: l('What is the warning sign that Black’s …b5 is premature?', '¿Cuál es la señal de que el …b5 negro es prematuro?'),
         options: [
           l('The centre is still open and the f6 knight is the only defender of e4', 'El centro sigue abierto y el caballo de f6 es el único defensor de e4'),
-          l('Black has not castled', 'Las negras no han enrocado'),
-          l('White has more pawns on the queenside', 'Las blancas tienen más peones en el flanco de dama'),
+          l('Black has not castled yet, so the king will be caught in the centre', 'Las negras aún no han enrocado, así que el rey quedará atrapado en el centro'),
+          l('White has more pawns on the queenside, so b5 will simply be won', 'Las blancas tienen más peones en el flanco de dama, así que b5 simplemente caerá'),
         ],
         answer: 0,
         why: l(
@@ -304,8 +304,8 @@ export const BEAT_PIRC: Lesson[] = [
         text: l('Black pins with …Bg4. Why is e5 the right reply?', 'Las negras clavan con …Ag4. ¿Por qué e5 es la respuesta correcta?'),
         options: [
           l('The bishop has left the queenside, so the centre opens in White’s favour', 'El alfil ha dejado el flanco de dama, así que el centro se abre a favor de las blancas'),
-          l('It wins the bishop on g4', 'Gana el alfil de g4'),
-          l('It forces Black to castle', 'Fuerza a las negras a enrocar'),
+          l('It wins the bishop on g4, which is cut off once the f6 knight is gone', 'Gana el alfil de g4, que queda aislado en cuanto desaparece el caballo de f6'),
+          l('It forces Black to castle at once, before the d-file opens against the king', 'Obliga a las negras a enrocar ya, antes de que la columna d se abra contra el rey'),
         ],
         answer: 0,
         why: l(

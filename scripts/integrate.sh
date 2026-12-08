@@ -18,7 +18,8 @@ done
 git checkout src/i18n/content/
 node scripts/merge-content-overlays.mjs --only "$(IFS=,; echo "${stems[*]}")" | head -1
 # the merge only adds: drop translations of steps that no longer exist
-npx vite-node scripts/prune-content-overlays.mts | grep -v ": 0 stale" || true
+lessonFiles=$(printf "%s\n" "${files[@]}" | grep "\.ts$" | paste -sd, -)
+npx vite-node scripts/prune-content-overlays.mts --files "$lessonFiles" | grep -v ": 0 stale" || true
 git add "${files[@]}" src/i18n/content/
 git commit -q -m "$subject"
 scripts/verify-head.sh | tee /tmp/verify-head.out

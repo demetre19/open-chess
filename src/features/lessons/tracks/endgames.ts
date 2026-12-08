@@ -164,8 +164,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         ),
         options: [
           l('Permanent targets and superior rook activity', 'Objetivos permanentes y actividad superior de torres'),
-          l('An immediate extra pawn', 'Un peón de más inmediato'),
-          l('A forced checkmating attack', 'Un ataque de mate forzado'),
+          l('An extra pawn, since b7 now falls by force', 'Un peón de más, porque b7 cae ahora por fuerza'),
+          l('A mating attack, since Black’s rooks are cut off', 'Un ataque de mate, porque las torres negras están cortadas'),
         ],
         answer: 0,
         why: l(
@@ -226,8 +226,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         ),
         options: [
           l('The closed board gives it dark-square routes the bishop cannot contest', 'El tablero cerrado le da rutas oscuras que el alfil no puede disputar'),
-          l('Knights are always stronger than bishops in endings', 'Los caballos siempre son más fuertes que los alfiles en los finales'),
-          l('The bishop is unable to move at all', 'El alfil no puede moverse en absoluto'),
+          l('Knights are always stronger than bishops once the queens are traded', 'Los caballos siempre son más fuertes que los alfiles una vez cambiadas las damas'),
+          l('White’s extra queenside pawn makes the ending winning on its own', 'El peón de más blanco en el flanco de dama gana el final por sí solo'),
         ],
         answer: 0,
         why: l(
@@ -339,8 +339,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         text: l('What makes White’s bishop the good bishop here?', '¿Qué convierte al alfil blanco en el alfil bueno aquí?'),
         options: [
           l('It has open diagonals, real targets and defensive control', 'Tiene diagonales abiertas, objetivos reales y control defensivo'),
-          l('Light-squared bishops are always good bishops', 'Los alfiles de casillas claras siempre son buenos'),
-          l('White has more pawns than Black', 'Las blancas tienen más peones que las negras'),
+          l('Light-squared bishops are always the good bishop in an ending', 'Los alfiles de casillas claras siempre son el alfil bueno en un final'),
+          l('Its own pawns stand on light squares, where they keep it protected', 'Sus propios peones están en casillas claras, donde lo mantienen protegido'),
         ],
         answer: 0,
         why: l(
@@ -396,8 +396,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         text: l('When should you consider exchanging your good bishop?', '¿Cuándo debes considerar cambiar tu alfil bueno?'),
         options: [
           l('Only when the trade wins a concrete entry, target or passed pawn', 'Solo cuando el cambio gana una entrada, un objetivo o un peón pasado concreto'),
-          l('Never: a good bishop must always be kept', 'Nunca: el alfil bueno siempre debe conservarse'),
-          l('As soon as the opponent offers the exchange', 'En cuanto el rival ofrezca el cambio'),
+          l('Never: a good bishop must be kept until the very last pawn', 'Nunca: el alfil bueno debe conservarse hasta el último peón'),
+          l('Whenever the trade reduces material, because simplifying always helps', 'Siempre que el cambio reduzca material, porque simplificar siempre ayuda'),
         ],
         answer: 0,
         why: l(
@@ -467,8 +467,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         text: l('What makes the seventh rank so powerful?', '¿Qué hace tan poderosa a la séptima fila?'),
         options: [
           l('The rook hits pawns sideways while the enemy king is confined', 'La torre golpea peones lateralmente mientras el rey rival queda confinado'),
-          l('The rook can never be attacked there', 'La torre nunca puede ser atacada allí'),
-          l('It wins a piece automatically every time', 'Siempre gana una pieza automáticamente'),
+          l('The rook is safe there, since kings and pawns cannot attack it', 'La torre está segura allí, porque reyes y peones no pueden atacarla'),
+          l('It threatens mate on the eighth rank in almost every position', 'Amenaza mate en la octava fila en casi todas las posiciones'),
         ],
         answer: 0,
         why: l(
@@ -506,8 +506,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         text: l('Why is Black’s rook passive even though it blockades the pawn?', '¿Por qué la torre negra es pasiva aunque bloquee el peón?'),
         options: [
           l('It has almost no moves and cannot create counterplay anywhere else', 'Casi no tiene jugadas y no puede crear contrajuego en otra parte'),
-          l('A rook is always passive when it stands on its back rank', 'Una torre siempre es pasiva en la última fila'),
-          l('It is attacking the pawn from too far away', 'Ataca el peón desde demasiado lejos'),
+          l('A rook is always passive whenever it stands on its own back rank', 'Una torre siempre es pasiva cuando está en su propia última fila'),
+          l('It attacks the pawn from too far away and should stand right beside it', 'Ataca el peón desde demasiado lejos y debería estar justo a su lado'),
         ],
         answer: 0,
         why: l(
@@ -565,8 +565,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         text: l('Black’s king is watching the passer. How should White increase the pressure?', 'El rey negro vigila el peón pasado. ¿Cómo deben aumentar las blancas la presión?'),
         options: [
           l('Kf4 — activate the king without rushing the passer', 'Kf4 — activar el rey sin apurar el peón pasado'),
-          l('a6 — push the passer immediately', 'a6 — avanzar el peón pasado de inmediato'),
-          l('g4 — attack the kingside at once', 'g4 — atacar el flanco de rey de inmediato'),
+          l('a6 — push the passer now while Black’s king is still far', 'a6 — avanzar el peón pasado ya, mientras el rey negro sigue lejos'),
+          l('g4 — exchange on h5 at once and open the kingside', 'g4 — cambiar en h5 de inmediato y abrir el flanco de rey'),
         ],
         answer: 0,
         why: l(
@@ -689,8 +689,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         text: l('Why does king activity usually come before pawn advances?', '¿Por qué la actividad del rey suele venir antes de avanzar peones?'),
         options: [
           l('The king multiplies the pawns’ power and can exploit the weaknesses they create', 'El rey multiplica la fuerza de los peones y explota las debilidades que crean'),
-          l('The king must hide even more deeply in the endgame', 'El rey debe esconderse aún más en el final'),
-          l('Pawns should never move before move thirty', 'Los peones nunca deben moverse antes de la jugada treinta'),
+          l('Pawns are safest on their starting squares until all the rooks are traded', 'Los peones están más seguros en sus casillas iniciales hasta cambiar todas las torres'),
+          l('An early pawn advance always hands the opponent a passed pawn of his own', 'Un avance de peón temprano siempre regala al rival un peón pasado propio'),
         ],
         answer: 0,
         why: l(
@@ -728,8 +728,8 @@ export const ENDGAME_LESSONS: Lesson[] = [
         text: l('Why is an outside passed pawn so valuable?', '¿Por qué es tan valioso un peón pasado exterior?'),
         options: [
           l('It pulls the defending king away and opens the other flank', 'Aleja al rey defensor y abre el otro flanco'),
-          l('It always promotes before the defender can move', 'Siempre corona antes de que el defensor pueda mover'),
-          l('It cannot ever be blockaded', 'Nunca puede ser bloqueado'),
+          l('It always promotes on its own, since no king can catch it in time', 'Siempre corona por sí solo, porque ningún rey puede alcanzarlo a tiempo'),
+          l('It can never be blockaded, because no piece can stand in front of it', 'Nunca puede ser bloqueado, porque ninguna pieza puede ponerse delante'),
         ],
         answer: 0,
         why: l(

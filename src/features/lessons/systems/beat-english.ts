@@ -127,8 +127,8 @@ export const BEAT_ENGLISH: Lesson[] = [
       fen: EN_C4,
       options: [
         l("It gives Black a reversed Sicilian and stops White hiding the centre forever", "Da a las negras una Siciliana invertida y evita que las blancas escondan el centro para siempre"),
-        l("It attacks the c4 pawn immediately", "Ataca el peón de c4 de inmediato"),
-        l("It prevents every fianchetto for the rest of the game", "Impide todo fianchetto durante el resto de la partida")
+        l("It attacks the c4 pawn at once and forces White to defend it with d3 or b3", "Ataca de inmediato el peón de c4 y obliga a las blancas a defenderlo con d3 o b3"),
+        l("It stops White’s fianchetto on g2, since the e5 pawn covers the long diagonal", "Impide el fianchetto blanco en g2, porque el peón de e5 cubre la gran diagonal")
       ],
       answer: 0,
       text: l("Why does ...e5 answer the English so directly?", "¿Por qué ...e5 responde a la Inglesa de forma tan directa?"),
@@ -216,8 +216,8 @@ export const BEAT_ENGLISH: Lesson[] = [
       fen: EN_D5_Q,
       options: [
         l("The knight centralizes without giving White free developing tempi", "El caballo se centraliza sin dar tempi de desarrollo gratis a las blancas"),
-        l("The queen is unable to capture on d5 legally", "La dama no puede capturar en d5 legalmente"),
-        l("The knight recapture immediately wins the c4 pawn", "La recaptura con el caballo gana de inmediato el peón de c4")
+        l("The queen cannot recapture on d5 because of a pin along the d-file", "La dama no puede recapturar en d5 por una clavada en la columna d"),
+        l("A knight on d5 can never be challenged by a White pawn for the rest of the game", "Un caballo en d5 nunca podrá ser desafiado por un peón blanco en toda la partida")
       ],
       answer: 0,
       text: l("Why should Black recapture on d5 with the knight instead of the queen?", "¿Por qué debería recapturar el negro en d5 con el caballo en lugar de la dama?"),
@@ -300,8 +300,8 @@ export const BEAT_ENGLISH: Lesson[] = [
       fen: EN_D5_Q,
       options: [
         l("White is inviting a queen recapture that loses time", "Las blancas invitan a una recaptura con la dama que pierde tiempo"),
-        l("White has checkmate in one", "Las blancas tienen jaque mate en una"),
-        l("The black knight must retreat immediately", "El caballo negro debe retirarse de inmediato")
+        l("White is opening the c-file to win c7 with Qa4 and Rc1", "Las blancas abren la columna c para ganar c7 con Da4 y Tc1"),
+        l("The knight on f6 must retreat at once before e4 traps it", "El caballo de f6 debe retirarse ya antes de que e4 lo atrape")
       ],
       answer: 0,
       text: l("What is the warning sign after White plays cxd5?", "¿Cuál es la señal de advertencia después de que las blancas jueguen cxd5?"),

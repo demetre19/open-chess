@@ -145,8 +145,8 @@ const BEAT_NIMZO_SETUP: Lesson = {
       text: l('Why does White recapture with Qxc3 instead of bxc3?', '¿Por qué las blancas recapturan con Dxc3 en vez de bxc3?'),
       options: [
         l('It keeps the pawns healthy and the queen active on c3', 'Mantiene sanos los peones y activa a la dama en c3'),
-        l('It wins a pawn', 'Gana un peón'),
-        l('It avoids the bishop pair', 'Evita la pareja de alfiles'),
+        l('It wins a pawn, since the c-file opens against the c7 pawn', 'Gana un peón, porque la columna c se abre contra el peón de c7'),
+        l('It avoids the bishop pair, which is weak in closed positions anyway', 'Evita la pareja de alfiles, que de todos modos es débil en posiciones cerradas'),
       ],
       answer: 0,
       why: l(
@@ -201,8 +201,8 @@ export const BEAT_NIMZO: Lesson[] = [
         text: l('Why does b4 win the c5 pawn back?', '¿Por qué b4 recupera el peón de c5?'),
         options: [
           l('It attacks the knight on a6 and protects the c5 pawn with the bishop', 'Ataca al caballo de a6 y protege el peón c5 con el alfil'),
-          l('It traps the black queen', 'Atrapa a la dama negra'),
-          l('It forces a queen trade', 'Fuerza un cambio de damas'),
+          l('It traps the black queen on a5, so Black has to give back the pawn', 'Atrapa a la dama negra en a5, así que las negras deben devolver el peón'),
+          l('It forces a queen trade, after which the c5 pawn cannot be defended', 'Fuerza un cambio de damas, tras el cual el peón de c5 no se puede defender'),
         ],
         answer: 0,
         why: l(
@@ -238,8 +238,8 @@ export const BEAT_NIMZO: Lesson[] = [
         text: l('Why is e3 better than f3 here?', '¿Por qué e3 es mejor que f3 aquí?'),
         options: [
           l('It covers g3 and keeps the king safe — f3 would weaken the king and still allow …Nxg3', 'Cubre g3 y mantiene seguro al rey: f3 debilitaría al rey y aun así permitiría …Cxg3'),
-          l('It wins the knight immediately', 'Gana el caballo de inmediato'),
-          l('The other pawn move is illegal', 'La otra jugada de peón es ilegal'),
+          l('It wins the knight on e4 at once, because after e3 the knight has no safe square left', 'Gana de inmediato el caballo de e4, porque tras e3 el caballo no tiene casilla segura'),
+          l('f3 only drives the knight to a better square, while e3 frees the queen to go to c2', 'f3 solo manda al caballo a una casilla mejor, mientras e3 libera a la dama para ir a c2'),
         ],
         answer: 0,
         why: l(
@@ -291,8 +291,8 @@ export const BEAT_NIMZO: Lesson[] = [
         text: l('What is the warning sign that Black’s …Na6 has gone too far?', '¿Cuál es la señal de que el …Ca6 negro se ha pasado de largo?'),
         options: [
           l('The knight is on the rim and the c5 pawn is defended by the bishop', 'El caballo está en el borde y el peón c5 está defendido por el alfil'),
-          l('Black has not castled', 'Las negras no han enrocado'),
-          l('White has more space', 'Las blancas tienen más espacio'),
+          l('Black has not castled, so the king is still exposed on the e-file', 'Las negras no han enrocado, así que el rey sigue expuesto en la columna e'),
+          l('White has more space, so every black knight move is a loss of time', 'Las blancas tienen más espacio, así que cada jugada de caballo negra pierde tiempo'),
         ],
         answer: 0,
         why: l(
@@ -318,8 +318,8 @@ export const BEAT_NIMZO: Lesson[] = [
         text: l('Black’s …Ne4–…f5 looks aggressive. What is the danger for White?', 'El …Ce4–…f5 negro parece agresivo. ¿Cuál es el peligro para las blancas?'),
         options: [
           l('The e4 knight can jump to g3 and trade off the bishop that defends the king', 'El caballo de e4 puede saltar a g3 y cambiar el alfil que defiende al rey'),
-          l('Black threatens immediate mate', 'Las negras amenazan mate inmediato'),
-          l('White is losing the queen', 'Las blancas pierden la dama'),
+          l('Black threatens mate on h2 with the queen and the e4 knight working together', 'Las negras amenazan mate en h2 con la dama y el caballo de e4 trabajando juntos'),
+          l('White is losing the queen to a discovered attack along the a5–e1 diagonal', 'Las blancas van a perder la dama por un ataque a la descubierta en la diagonal a5–e1'),
         ],
         answer: 0,
         why: l(

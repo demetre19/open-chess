@@ -139,8 +139,8 @@ const BEAT_CARO_KANN_SETUP: Lesson = {
       text: l('Why does White meet …Bg4 with Be2 instead of h3?', '¿Por qué las blancas responden a …Ag4 con Ae2 en vez de h3?'),
       options: [
         l('Developing the bishop keeps h3 in reserve and lets the knight recapture without weakening the kingside', 'Desarrollar el alfil guarda h3 y permite recapturar con el caballo sin debilitar el flanco de rey'),
-        l('The pawn move h3 is illegal here', 'La jugada de peón h3 es ilegal aquí'),
-        l('Developing the bishop wins a pawn immediately', 'Desarrollar el alfil gana un peón de inmediato'),
+        l('h3 costs a tempo White needs for d4 — if Black is given one more move, …e6 makes the centre impregnable', 'h3 cuesta un tiempo que las blancas necesitan para d4: si las negras ganan una jugada más, …e6 hace el centro impenetrable'),
+        l('The bishop belongs on e2 to cover d3, or a black knight lands there and forks the king and the queen', 'El alfil pertenece a e2 para cubrir d3, o un caballo negro aterriza ahí y horca al rey y a la dama'),
       ],
       answer: 0,
       why: l(
@@ -159,8 +159,8 @@ const BEAT_CARO_KANN_SETUP: Lesson = {
       text: l('What is the one rule behind all four of these lines?', '¿Cuál es la única regla detrás de estas cuatro líneas?'),
       options: [
         l('Develop the knights first and only then put a pawn on d4 — the knights must be ready to recapture or occupy e5', 'Desarrolla primero los caballos y solo después pon un peón en d4: deben estar listos para recapturar u ocupar e5'),
-        l('Trade every piece as fast as possible', 'Cambia todas las piezas lo más rápido posible'),
-        l('Always castle queenside', 'Enroca siempre largo'),
+        l('Push the e-pawn to e5 as fast as possible in every line — the space advantage matters more than the move order', 'Empuja el peón e a e5 lo antes posible en todas las líneas: la ventaja de espacio importa más que el orden de jugadas'),
+        l('Keep the queen near the e-file in every variation, so the pin and the trade are both met by the same regrouping', 'Mantén la dama cerca de la columna e en todas las variantes, para responder igual a la clavada y al cambio'),
       ],
       answer: 0,
       why: l(
@@ -231,8 +231,8 @@ const BEAT_CARO_KANN_1: Lesson = {
       text: l('Why is …d4 a strategic risk for Black?', '¿Por qué …d4 es un riesgo estratégico para las negras?'),
       options: [
         l('The pawn leaves the c6 knight behind and becomes a target for c3 and Ne2', 'El peón deja atrás al caballo de c6 y se vuelve un objetivo para c3 y Ce2'),
-        l('It wins a pawn by force', 'Gana un peón por fuerza'),
-        l('It opens the c8 bishop', 'Abre el alfil de c8'),
+        l('It is barely a risk — a pawn that far advanced cramps White for good, and …c5 will defend it whenever it is needed', 'Apenas es un riesgo: un peón tan avanzado ahoga a las blancas y …c5 lo defenderá cuando haga falta'),
+        l('The real cost is that it abandons control of e4, where a white knight will now sit for the rest of the game', 'El coste real es que abandona el control de e4, donde un caballo blanco se instalará el resto de la partida'),
       ],
       answer: 0,
       why: l(
@@ -269,8 +269,8 @@ const BEAT_CARO_KANN_1: Lesson = {
       text: l('Black’s queen now defends d4. What is White’s cleanest follow-up?', 'La dama negra ahora defiende d4. ¿Cuál es la continuación más limpia de las blancas?'),
       options: [
         l('Nexd4 — take the pawn the queen cannot really hold', 'Cexd4 — toma el peón que la dama no puede sostener de verdad'),
-        l('Trade queens immediately', 'Cambia las damas de inmediato'),
-        l('Retreat the knight to c1', 'Retira el caballo a c1'),
+        l('d3 — shore up e4 first; the d4 pawn is stuck on its square and can be collected later', 'd3: refuerza primero e4; el peón de d4 está atascado en su casilla y se puede cobrar después'),
+        l('Nf4 — head for d5 and e6, where the knight hurts Black far more than a pawn grab', 'Cf4: rumbo a d5 y e6, donde el caballo daña a las negras mucho más que comer un peón'),
       ],
       answer: 0,
       why: l(
@@ -330,8 +330,8 @@ const BEAT_CARO_KANN_2: Lesson = {
       text: l('What is Black’s real threat after …Bg4?', '¿Cuál es la amenaza real negra tras …Ag4?'),
       options: [
         l('Trade on f3 and on e4, leaving you with doubled pawns and a passive structure', 'Cambiar en f3 y en e4, dejándote peones doblados y una estructura pasiva'),
-        l('Mate on h2 next move', 'Mate en h2 a la siguiente'),
-        l('Win the queen with …Bxd1', 'Ganar la dama con …Axd1'),
+        l('The bishop will drop back to e6 and then to f7, where it blocks your queen and stifles the whole attack', 'El alfil retrocederá a e6 y luego a f7, donde bloquea a tu dama y ahoga todo el ataque'),
+        l('Black wants to drag your knight from f3 with …h6, so the e5 push loses its only real support', 'Las negras quieren expulsar a tu caballo de f3 con …h6, para que la ruptura e5 pierda su único apoyo real'),
       ],
       answer: 0,
       why: l(
@@ -346,8 +346,8 @@ const BEAT_CARO_KANN_2: Lesson = {
       text: l('Black has just played …Ngf6 after Qe2. Why is that a losing move?', 'Las negras acaban de jugar …Cgf6 tras De2. ¿Por qué es una jugada perdedora?'),
       options: [
         l('It blocks the e-file with a piece that cannot defend d6, and Nd6 is mate', 'Bloquea la columna e con una pieza que no defiende d6, y Cd6 es mate'),
-        l('It allows Qxe4 with check', 'Permite Dxe4 con jaque'),
-        l('It loses the queen to Nxf6+', 'Pierde la dama por Cxf6+'),
+        l('It is losing because the knight can no longer go to d7, and without …Nd7 Black’s whole set-up collapses', 'Es perdedora porque el caballo ya no puede ir a d7, y sin …Cd7 todo el esquema negro se derrumba'),
+        l('It loses because White now plays Nxf6+ and the recapture ruins the pawn shield in front of Black’s king', 'Pierde porque las blancas juegan Cxf6+ y la recaptura arruina el escudo de peones delante del rey negro'),
       ],
       answer: 0,
       why: l(
@@ -396,8 +396,8 @@ const BEAT_CARO_KANN_2: Lesson = {
       text: l('Why does …Bg7 lose by force?', '¿Por qué …Ag7 pierde por fuerza?'),
       options: [
         l('f7 is defended only by the king, and Ne5 plus Bc4 overload it', 'f7 solo lo defiende el rey, y Ce5 más Ac4 lo sobrecargan'),
-        l('It allows Qxa8 immediately', 'Permite Dxa8 de inmediato'),
-        l('It traps Black’s own bishop', 'Atrapa al propio alfil negro'),
+        l('Because the bishop abandons the queenside, and White simply switches to a4 and c5 to win on that wing', 'Porque el alfil abandona el flanco de dama, y las blancas simplemente cambian a a4 y c5 para ganar en ese ala'),
+        l('Because …Bg7 is illegal while the knight is pinned — Black must first defend f7 with the queen', 'Porque …Ag7 es ilegal mientras el caballo está clavado: las negras primero deben defender f7 con la dama'),
       ],
       answer: 0,
       why: l(

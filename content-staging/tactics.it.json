@@ -25,9 +25,9 @@
       },
       "options": {
         "1": [
-          "Sono sempre le mosse più belle",
+          "Gli scacchi di solito vincono materiale, perché il re non può reagire",
           "Forzano una risposta, quindi l’albero di calcolo resta minuscolo",
-          "Non perdono mai materiale"
+          "Uno scacco non può mai essere un errore grave, quindi è sempre il tentativo più sicuro"
         ],
         "4": [
           "g4 — attaccare la donna",
@@ -61,9 +61,9 @@
       },
       "options": {
         "1": [
-          "Si muovono più velocemente dei pezzi difesi",
+          "I pezzi indifesi sono di solito i pezzi più preziosi sulla scacchiera",
           "L’avversario non può salvare due bersagli indifesi con una mossa",
-          "Valgono sempre più punti"
+          "I pezzi difesi non si possono mai vincere, quindi conviene guardare solo quelli indifesi"
         ],
         "4": [
           "Attacca due pezzi indifesi alla volta",
@@ -98,8 +98,8 @@
       "options": {
         "1": [
           "Il re viene allontanato dalla difesa della donna",
-          "La torre vuole una casa più attiva",
-          "Gli scacchi sono obbligatori in ogni combinazione"
+          "La torre ha bisogno di una casa più attiva sulla settima traversa",
+          "Lo scacco deve venire prima, così il re non può scappare dopo"
         ],
         "4": [
           "Il cavallo difende c2, quindi eliminarlo rende la torre catturabile",
@@ -134,13 +134,13 @@
       "options": {
         "1": [
           "Per attirare il re nella linea dell’altra torre",
-          "Per cambiare le torri e semplificare",
-          "Per nascondere la donna dietro il re"
+          "Per cambiare la torre bianca più attiva e semplificare",
+          "Per forzare il cambio delle donne e arrivare a un finale vinto"
         ],
         "4": [
           "Prenderla mette il re sulla casa necessaria a Qh5",
-          "Riguadagna sempre subito una torre",
-          "Blocca la colonna h per sempre"
+          "Vince il pedone h e apre la colonna h alla torre",
+          "La torre era comunque attaccata, quindi si vende per un pedone"
         ]
       }
     },
@@ -170,13 +170,13 @@
       "options": {
         "1": [
           "La torre bianca sulla colonna b lo protegge, quindi catturarlo costa troppo",
-          "Gli alfieri non possono mai essere catturati sulle case scure",
-          "La donna è inchiodata al re"
+          "Prendere in b6 aprirebbe l’ultima traversa nera a un matto di torre bianca",
+          "Il cavallo bianco in f3 copre anche b6, quindi l’alfiere non è mai indifeso"
         ],
         "4": [
           "Il pezzo che si muove dà scacco mentre il percorso della donna si apre",
-          "Vince sempre il pezzo che si allontana",
-          "Impedisce al re di arroccare"
+          "Tiene il cavallo in gioco invece di rimandarlo indietro",
+          "Impedisce alle torri nere di raddoppiarsi sulla colonna d"
         ]
       }
     },
@@ -206,13 +206,13 @@
       "options": {
         "1": [
           "La torre dietro ricarica l’attacco quando il Bianco cattura",
-          "Le donne non possono essere catturate sull’ultima traversa",
-          "Il re bianco è già matto"
+          "La torre bianca in d2 è inchiodata, quindi non può prendere la donna",
+          "Il cambio delle donne in d1 lascia al Nero un finale di pedoni vinto"
         ],
         "4": [
           "Rxd8 vince l’alfiere indifeso prima che il Nero possa salvarlo",
-          "La torre non può catturare all’indietro",
-          "Lascia il Nero senza mosse di pedone"
+          "Rxa4 è sicura perché la torre continua a proteggere l’alfiere in d8",
+          "L’alfiere in a4 è difeso, quindi il Nero perde la qualità"
         ]
       }
     },
@@ -242,13 +242,13 @@
       "options": {
         "1": [
           "Dà al re h2 come casa di fuga prima che l’ultima traversa diventi critica",
-          "Attacca la torre in a8",
-          "Prepara una spinta di pedoni sul lato di re"
+          "Toglie la casa g4 alla torre nera prima che possa attaccare",
+          "Prepara g4 e g5, un attacco di pedoni diretto contro il re nero"
         ],
         "4": [
           "Per eliminare l’ultimo difensore e permettere il matto della torre",
-          "Per cambiare le donne verso un finale pari",
-          "Per vincere poi il pedone h"
+          "Per forzare il cambio delle donne e arrivare a un finale di torri vinto",
+          "Per attirare il re in h1 così che la donna vinca la torre in e4"
         ]
       }
     },
@@ -278,13 +278,13 @@
       "options": {
         "1": [
           "Il sacrificio funziona solo se ogni fuga è coperta o chiusa per forza",
-          "Rende la combinazione più bella",
-          "Le case di fuga non contano mai dopo uno scacco"
+          "Un sacrificio che arriva con scacco è corretto qualunque siano le fughe",
+          "Contare le fughe ti dice quanto materiale puoi permetterti di dare"
         ],
         "4": [
           "Il cavallo blocca la donna e il cavallo nero difende la casa del matto",
-          "I cavalli devono muovere prima delle donne in ogni attacco",
-          "Vince un pedone prima dell’inizio dell’attacco"
+          "Nf6+ vince prima l’alfiere in e7, e l’attacco di matto può aspettare una mossa",
+          "I cavalli devono guidare ogni attacco sull’ala di re per non esporre mai la donna"
         ]
       }
     }

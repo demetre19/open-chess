@@ -148,8 +148,8 @@ export const BEAT_ITALIAN: Lesson[] = [
       fen: IT_CHOICE,
       options: [
         l("It attacks e4 and avoids the exact Giuoco and Evans move order", "Ataca e4 y evita el orden exacto del Giuoco y del Evans"),
-        l("It prevents Ng5 for the rest of the game", "Impide Ng5 durante el resto de la partida"),
-        l("It wins the c4 bishop immediately", "Gana el alfil de c4 de inmediato")
+        l("It prevents Ng5 for the rest of the game, since the f6 knight guards g4", "Impide Cg5 para el resto de la partida, porque el caballo de f6 cubre g4"),
+        l("It wins the c4 bishop after ...Na5, because the bishop has no retreat", "Gana el alfil de c4 tras ...Ca5, porque el alfil no tiene retirada")
       ],
       answer: 0,
       text: l("Why is Nf6 the key anti-Italian move here?", "¿Por qué es Nf6 la jugada clave contra la Italiana aquí?"),
@@ -339,8 +339,8 @@ export const BEAT_ITALIAN: Lesson[] = [
       fen: IT_FRIED,
       options: [
         l("White has made f7 and the open e-file more important than the pawn", "Las blancas han hecho que f7 y la columna e abierta importen más que el peón"),
-        l("The knight on f6 is attacked by two pawns", "El caballo de f6 está atacado por dos peones"),
-        l("White is threatening an immediate queen trade", "Las blancas amenazan un cambio inmediato de damas")
+        l("The knight on f6 is attacked by two pawns and must retreat right away", "El caballo de f6 está atacado por dos peones y debe retirarse de inmediato"),
+        l("White threatens an immediate queen trade that kills all of Black’s play", "Las blancas amenazan un cambio de damas inmediato que mata todo el juego negro")
       ],
       answer: 0,
       text: l("What should alarm Black after exd5 in the Two Knights?", "¿Qué debería alarmar a las negras tras exd5 en los Dos Caballos?"),

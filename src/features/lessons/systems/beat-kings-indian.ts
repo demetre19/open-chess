@@ -148,8 +148,8 @@ const BEAT_KID_SETUP: Lesson = {
       text: l('Why does White play d5 here instead of dxe5?', '¿Por qué las blancas juegan d5 aquí en vez de dxe5?'),
       options: [
         l('It closes the centre and takes c5 and e5 away from Black’s knights', 'Cierra el centro y les quita c5 y e5 a los caballos negros'),
-        l('It wins the e5 pawn', 'Gana el peón e5'),
-        l('It prepares queenside castling', 'Prepara el enroque largo'),
+        l('It prepares c5 and wins the e5 pawn once Black runs out of defenders', 'Prepara c5 y gana el peón de e5 cuando las negras se queden sin defensores'),
+        l('It prepares queenside castling, since the king is safer on c1 than on g1', 'Prepara el enroque largo, porque el rey está más seguro en c1 que en g1'),
       ],
       answer: 0,
       why: l(
@@ -205,8 +205,8 @@ export const BEAT_KINGS_INDIAN: Lesson[] = [
         text: l('Why is Black’s …f5 not scary yet?', '¿Por qué …f5 negro todavía no da miedo?'),
         options: [
           l('The centre is closed, so the pawn storm is slow and your queenside play is faster', 'El centro está cerrado, así que la tormenta de peones es lenta y tu juego de dama es más rápido'),
-          l('Because …f5 loses a pawn immediately', 'Porque …f5 pierde un peón de inmediato'),
-          l('Because Black has no pieces on the kingside', 'Porque las negras no tienen piezas en el flanco de rey'),
+          l('Because …f5 loses a pawn by force to exf5, and Black cannot win it back for many moves', 'Porque …f5 pierde un peón por fuerza tras exf5, y las negras tardan mucho en recuperarlo'),
+          l('Because Black has no pieces on the kingside, so the storm has nothing behind it at all', 'Porque las negras no tienen piezas en el flanco de rey, así que la tormenta no tiene nada detrás'),
         ],
         answer: 0,
         why: l(
@@ -233,8 +233,8 @@ export const BEAT_KINGS_INDIAN: Lesson[] = [
         text: l('What is the point of f3 beyond stopping …f4?', '¿Cuál es el sentido de f3 además de detener …f4?'),
         options: [
           l('It prepares exf5, opening the centre when Black’s king is committed', 'Prepara exf5, abriendo el centro cuando el rey negro está comprometido'),
-          l('It attacks Black’s queen', 'Ataca a la dama negra'),
-          l('It prepares g4', 'Prepara g4'),
+          l('It prepares g4 and h4, starting White’s own attack on Black’s king', 'Prepara g4 y h4, iniciando el propio ataque blanco contra el rey negro'),
+          l('It frees f2 for the king, so White can walk it to the queenside early', 'Libera f2 para el rey, para que las blancas lo lleven pronto al flanco de dama'),
         ],
         answer: 0,
         why: l(
@@ -287,8 +287,8 @@ export const BEAT_KINGS_INDIAN: Lesson[] = [
         text: l('What is the warning sign that Black’s …f5 storm is premature?', '¿Cuál es la señal de que la tormenta …f5 negra es prematura?'),
         options: [
           l('The knight on g4 has no retreat and the e5 pawn is pinned', 'El caballo de g4 no tiene retirada y el peón e5 está clavado'),
-          l('Black has not castled', 'Las negras no han enrocado'),
-          l('White has more pawns on the queenside', 'Las blancas tienen más peones en el flanco de dama'),
+          l('Black has not castled yet, so the king is still stuck in the centre', 'Las negras aún no han enrocado, así que el rey sigue atascado en el centro'),
+          l('White has more pawns on the queenside, so the race is already won', 'Las blancas tienen más peones en el flanco de dama, así que la carrera ya está ganada'),
         ],
         answer: 0,
         why: l(
@@ -315,8 +315,8 @@ export const BEAT_KINGS_INDIAN: Lesson[] = [
         text: l('Why does exf5 work even though it opens lines near your own king?', '¿Por qué funciona exf5 aunque abra líneas cerca de tu propio rey?'),
         options: [
           l('Because Black’s king is the one with weakened dark squares and a stranded knight', 'Porque el rey negro es el que tiene casillas negras débiles y un caballo varado'),
-          l('Because White’s king is completely safe', 'Porque el rey blanco está completamente seguro'),
-          l('Because Black cannot recapture', 'Porque las negras no pueden recapturar'),
+          l('Because White’s king is completely safe once the f3 knight covers h2 and g5', 'Porque el rey blanco está totalmente seguro en cuanto el caballo de f3 cubre h2 y g5'),
+          l('Because opening lines always favours the side with more space, whatever the kings', 'Porque abrir líneas siempre favorece al bando con más espacio, sean como sean los reyes'),
         ],
         answer: 0,
         why: l(

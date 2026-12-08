@@ -25,9 +25,9 @@
       },
       "options": {
         "1": [
-          "To zawsze najładniejsze ruchy",
+          "Szachy zwykle wygrywają materiał, bo król nie może oddać ciosu",
           "Wymuszają odpowiedź, więc drzewo obliczeń pozostaje maleńkie",
-          "Nigdy nie tracą materiału"
+          "Szach nigdy nie jest podstawką, więc zawsze jest najbezpieczniejszą próbą"
         ],
         "4": [
           "g4 — zaatakować hetmana",
@@ -61,9 +61,9 @@
       },
       "options": {
         "1": [
-          "Poruszają się szybciej niż bronione figury",
+          "Wiszące figury są zwykle najcenniejszymi figurami na szachownicy",
           "Przeciwnik nie może jednym ruchem uratować dwóch niebronionych celów",
-          "Zawsze są warte więcej punktów"
+          "Bronionych figur nigdy nie da się wygrać, więc warto patrzeć tylko na wiszące"
         ],
         "4": [
           "Atakuje naraz dwie luźne figury",
@@ -98,8 +98,8 @@
       "options": {
         "1": [
           "Król zostaje odciągnięty od obrony hetmana",
-          "Wieża chce bardziej aktywnego pola",
-          "Szachy są obowiązkowe w każdej kombinacji"
+          "Wieża potrzebuje aktywniejszego pola na siódmej linii",
+          "Szach musi być pierwszy, żeby król nie mógł później uciec"
         ],
         "4": [
           "Skoczek broni c2, więc usunięcie go pozwala zdobyć wieżę",
@@ -134,13 +134,13 @@
       "options": {
         "1": [
           "Aby wciągnąć króla na linię drugiej wieży",
-          "Aby wymienić wieże i uprościć pozycję",
-          "Aby ukryć hetmana za królem"
+          "Aby wymienić najaktywniejszą białą wieżę i uprościć grę",
+          "Aby wymusić wymianę hetmanów i dojść do wygranej końcówki"
         ],
         "4": [
           "Jego wzięcie stawia króla na polu potrzebnym dla Qh5",
-          "Zawsze od razu odzyskuje wieżę",
-          "Blokuje kolumnę h na zawsze"
+          "Wygrywa pionka h i otwiera linię h dla wieży",
+          "Wieża i tak była atakowana, więc sprzedaje się za pionka"
         ]
       }
     },
@@ -170,13 +170,13 @@
       "options": {
         "1": [
           "Biała wieża na kolumnie b go broni, więc zabicie kosztuje zbyt dużo",
-          "Gońców nigdy nie można bić na ciemnych polach",
-          "Hetman jest związany z królem"
+          "Bicie na b6 otworzyłoby ostatnią linię czarnych na mata białą wieżą",
+          "Biały skoczek z f3 też kryje b6, więc goniec nigdy nie wisi"
         ],
         "4": [
           "Ruszająca się figura szachuje, a droga hetmana się otwiera",
-          "Zawsze wygrywa figurę, która odchodzi",
-          "Uniemożliwia królowi roszadę"
+          "Utrzymuje skoczka w grze zamiast cofać go do tyłu",
+          "Nie pozwala czarnym wieżom zdublować się na linii d"
         ]
       }
     },
@@ -206,13 +206,13 @@
       "options": {
         "1": [
           "Wieża z tyłu przeładowuje atak, gdy białe biją",
-          "Hetmanów nie można bić na ostatnim rzędzie",
-          "Biały król jest już zmatowany"
+          "Biała wieża na d2 jest związana, więc nie może zbić hetmana",
+          "Wymiana hetmanów na d1 daje czarnym wygraną końcówkę pionkową"
         ],
         "4": [
           "Rxd8 zdobywa luźnego gońca, zanim czarne zdążą go uratować",
-          "Wieża nie może bić do tyłu",
-          "Pozbawia czarne ruchów pionowych"
+          "Rxa4 jest bezpieczne, bo wieża nadal broni gońca na d8",
+          "Goniec na a4 jest broniony, więc czarne tracą jakość"
         ]
       }
     },
@@ -242,13 +242,13 @@
       "options": {
         "1": [
           "Daje królowi h2 jako pole ucieczki, zanim ostatni rząd stanie się krytyczny",
-          "Atakuje wieżę na a8",
-          "Przygotowuje atak pionowy na skrzydle królewskim"
+          "Odbiera czarnej wieży pole g4, zanim zdąży zaatakować",
+          "Przygotowuje g4 i g5, szturm pionków wymierzony prosto w czarnego króla"
         ],
         "4": [
           "Aby usunąć ostatniego obrońcę i pozwolić wieży zamatować",
-          "Aby wymienić hetmany i przejść do remisowej końcówki",
-          "Aby potem zdobyć piona h"
+          "Aby wymusić wymianę hetmanów i dojść do wygranej końcówki wieżowej",
+          "Aby ściągnąć króla na h1, żeby hetman wygrał wieżę na e4"
         ]
       }
     },
@@ -278,13 +278,13 @@
       "options": {
         "1": [
           "Ofiara działa tylko wtedy, gdy każda ucieczka jest kontrolowana albo siłą zamknięta",
-          "Sprawia, że kombinacja ładniej wygląda",
-          "Pola ucieczki nigdy nie mają znaczenia po szachu"
+          "Poświęcenie z szachem jest poprawne bez względu na pola ucieczki",
+          "Liczenie ucieczek mówi, ile materiału możesz sobie pozwolić oddać"
         ],
         "4": [
           "Skoczek zasłania hetmana, a czarny skoczek broni pola mata",
-          "Skoczki muszą ruszać przed hetmanami w każdym ataku",
-          "Zdobywa piona przed rozpoczęciem ataku"
+          "Nf6+ najpierw wygrywa gońca na e7, a atak matowy może poczekać jeden ruch",
+          "Skoczki powinny prowadzić każdy atak na skrzydle królewskim, by nie odsłaniać hetmana"
         ]
       }
     }

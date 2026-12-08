@@ -20,8 +20,8 @@
       "options": {
         "3": [
           "Il garde les pions sains et la dame active en c3",
-          "Il gagne un pion",
-          "Il évite la paire de fous"
+          "Il gagne un pion, puisque la colonne c s’ouvre contre le pion c7",
+          "Il évite la paire de fous, de toute façon faible dans les positions fermées"
         ]
       },
       "notes": {
@@ -176,13 +176,13 @@
       "options": {
         "1": [
           "Il attaque le cavalier en a6 et protège le pion c5 avec le fou",
-          "Il piège la dame noire",
-          "Il force l'échange des dames"
+          "Il piège la dame noire en a5, donc les Noirs doivent rendre le pion",
+          "Il force un échange de dames, après quoi le pion c5 ne peut plus être défendu"
         ],
         "4": [
           "Il couvre g3 et garde le roi à l’abri — f3 affaiblirait le roi et permettrait quand même …Cxg3",
-          "Il gagne le cavalier immédiatement",
-          "L’autre coup de pion est illégal"
+          "Il gagne tout de suite le cavalier e4, car après e3 le cavalier n’a plus de case sûre",
+          "f3 ne fait qu’envoyer le cavalier sur une meilleure case, alors que e3 libère la dame vers c2"
         ]
       },
       "notes": {
@@ -233,13 +233,13 @@
       "options": {
         "2": [
           "Le cavalier est au bord et le pion c5 est défendu par le fou",
-          "Les Noirs n'ont pas roqué",
-          "Les Blancs ont plus d'espace"
+          "Les Noirs n’ont pas roqué, donc le roi reste exposé sur la colonne e",
+          "Les Blancs ont plus d’espace, donc chaque coup de cavalier noir perd du temps"
         ],
         "4": [
           "Le cavalier e4 peut sauter en g3 et échanger le fou qui défend le roi",
-          "Les Noirs menacent un mat immédiat",
-          "Les Blancs perdent la dame"
+          "Les Noirs menacent mat en h2 avec la dame et le cavalier e4 ensemble",
+          "Les Blancs vont perdre la dame sur une attaque à la découverte le long de la diagonale a5–e1"
         ]
       },
       "notes": {

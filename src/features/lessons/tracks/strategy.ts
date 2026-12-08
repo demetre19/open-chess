@@ -111,8 +111,8 @@ export const STRATEGY_LESSONS: Lesson[] = [
         ),
         options: [
           l('The half-open c-file and queenside pressure', 'La columna c semiabierta y la presión en el flanco de dama'),
-          l('An extra central pawn', 'Un peón central de más'),
-          l('A forced mate on h2', 'Un mate forzado en h2'),
+          l('Black’s extra central pawn controlling e5', 'El peón central de más de las negras que controla e5'),
+          l('A kingside pawn storm with ...g5 and ...h5', 'Una avalancha de peones en el flanco de rey con ...g5 y ...h5'),
         ],
         answer: 0,
         why: l(
@@ -143,8 +143,8 @@ export const STRATEGY_LESSONS: Lesson[] = [
         ),
         options: [
           l('Their threat may force you to answer before starting your own plan', 'Su amenaza puede obligarte a responder antes de empezar tu propio plan'),
-          l('Defending is always the best strategy', 'Defenderse es siempre la mejor estrategia'),
-          l('Copying the opponent is the safest plan', 'Copiar al rival es el plan más seguro'),
+          l('Defending first is always stronger than starting your own plan', 'Defenderse primero siempre es más fuerte que empezar tu propio plan'),
+          l('Mirroring the opponent’s moves is the safest way to stay equal', 'Copiar las jugadas del rival es la forma más segura de seguir igualado'),
         ],
         answer: 0,
         why: l(
@@ -335,8 +335,8 @@ export const STRATEGY_LESSONS: Lesson[] = [
         text: l('What makes a square a true outpost?', '¿Qué convierte una casilla en un verdadero puesto avanzado?'),
         options: [
           l('A piece there is supported and no enemy pawn can chase it', 'Una pieza está apoyada allí y ningún peón rival puede expulsarla'),
-          l('It is always the exact centre of the board', 'Siempre es el centro exacto del tablero'),
-          l('Any square occupied by a knight', 'Cualquier casilla ocupada por un caballo'),
+          l('It is a central square that a knight can reach in one move', 'Es una casilla central que un caballo puede alcanzar en una jugada'),
+          l('Any square on the fifth rank that one of your pieces can occupy', 'Cualquier casilla de la quinta fila que pueda ocupar una de tus piezas'),
         ],
         answer: 0,
         why: l(
@@ -376,8 +376,8 @@ export const STRATEGY_LESSONS: Lesson[] = [
         ),
         options: [
           l('The opponent recaptures and inherits control of the file', 'El rival recaptura y hereda el control de la columna'),
-          l('Rooks are never allowed to capture rooks', 'Las torres nunca pueden capturar torres'),
-          l('It always costs a full tempo in the opening', 'Siempre cuesta un tiempo completo en la apertura'),
+          l('Capturing first always costs a tempo, so the opponent gets ahead', 'Capturar primero siempre cuesta un tiempo, así que el rival se adelanta'),
+          l('Trading rooks always helps the defender, so the attacker should avoid it', 'Cambiar torres siempre ayuda al defensor, así que el atacante debe evitarlo'),
         ],
         answer: 0,
         why: l(
@@ -497,8 +497,8 @@ export const STRATEGY_LESSONS: Lesson[] = [
         text: l('When are doubled pawns acceptable?', '¿Cuándo son aceptables los peones doblados?'),
         options: [
           l('When they control important squares or come with compensation', 'Cuando controlan casillas importantes o vienen con compensación'),
-          l('Only when they are invisible to the opponent', 'Solo cuando son invisibles para el rival'),
-          l('Never — they always lose by force', 'Nunca: siempre pierden por fuerza'),
+          l('Only when they can be undoubled within the next few moves', 'Solo cuando pueden deshacerse en las próximas jugadas'),
+          l('Never — doubled pawns always lose the endgame by force', 'Nunca: los peones doblados siempre pierden el final por fuerza'),
         ],
         answer: 0,
         why: l(
@@ -714,8 +714,8 @@ export const STRATEGY_LESSONS: Lesson[] = [
         text: l('What should the side behind in development prioritise?', '¿Qué debería priorizar el bando atrasado en desarrollo?'),
         options: [
           l('Keep lines closed, develop pieces and get the king safe', 'Mantener cerradas las líneas, desarrollar piezas y poner el rey a salvo'),
-          l('Grab more pawns with the queen', 'Capturar más peones con la dama'),
-          l('Open the centre for the rooks', 'Abrir el centro para las torres'),
+          l('Grab the extra pawn with the queen to make up for lost time', 'Capturar el peón de más con la dama para compensar el tiempo perdido'),
+          l('Open the centre at once so the rooks can join the fight', 'Abrir el centro de inmediato para que las torres entren en la lucha'),
         ],
         answer: 0,
         why: l(
@@ -797,8 +797,8 @@ export const STRATEGY_LESSONS: Lesson[] = [
         text: l('Which description best captures the initiative?', '¿Qué descripción captura mejor la iniciativa?'),
         options: [
           l('A series of problems that restricts the opponent’s choices', 'Una serie de problemas que restringe las opciones del rival'),
-          l('Any check, even if it loses the queen', 'Cualquier jaque, aunque pierda la dama'),
-          l('Simply being ahead on material', 'Simplemente tener ventaja material'),
+          l('Any check or capture, even if it loses material afterward', 'Cualquier jaque o captura, aunque después pierda material'),
+          l('Simply having more pawns and pieces than the opponent', 'Simplemente tener más peones y piezas que el rival'),
         ],
         answer: 0,
         why: l(
@@ -835,8 +835,8 @@ export const STRATEGY_LESSONS: Lesson[] = [
         text: l('What is the right mindset when defending against a dangerous attack?', '¿Cuál es la mentalidad correcta al defender un ataque peligroso?'),
         options: [
           l('Answer real threats, trade attackers when possible and keep finding resources', 'Responder a amenazas reales, cambiar atacantes cuando sea posible y seguir encontrando recursos'),
-          l('Resign mentally because one mistake decided everything', 'Rendirse mentalmente porque un error lo decidió todo'),
-          l('Counterattack at random and hope something works', 'Contraatacar al azar y esperar que algo funcione'),
+          l('Resign mentally, because one mistake has already decided the whole game', 'Rendirse mentalmente, porque un error ya decidió toda la partida'),
+          l('Counterattack anywhere at once and hope the attacker gets confused', 'Contraatacar en cualquier parte de inmediato y esperar que el atacante se confunda'),
         ],
         answer: 0,
         why: l(

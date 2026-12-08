@@ -126,8 +126,8 @@ export const BEAT_VIENNA: Lesson[] = [
       fen: VI_OFFER,
       options: [
         l("It challenges the centre before White can kick the knight with e5", "Desafía el centro antes de que las blancas puedan expulsar el caballo con e5"),
-        l("It wins the f4 pawn immediately", "Gana el peón de f4 de inmediato"),
-        l("It prevents White from ever developing the queen", "Impide que las blancas desarrollen la dama alguna vez")
+        l("It wins the f4 pawn immediately, since White can no longer defend it", "Gana el peón de f4 de inmediato, porque las blancas ya no pueden defenderlo"),
+        l("It prevents White from ever developing the queen to f3 or h5", "Impide que las blancas desarrollen nunca la dama a f3 o h5")
       ],
       answer: 0,
       text: l("Why is ...d5 the key answer to the Vienna Gambit?", "¿Por qué es ...d5 la respuesta clave al Gambito de Viena?"),
@@ -205,8 +205,8 @@ export const BEAT_VIENNA: Lesson[] = [
       fen: VI_OFFER,
       options: [
         l("White kicks the knight with e5 and gains the centre with tempo", "Las blancas expulsan el caballo con e5 y ganan el centro con tempo"),
-        l("The f-pawn is defended by the queen immediately", "La dama defiende el peón f de inmediato"),
-        l("Black loses the right to castle at once", "Las negras pierden el derecho a enrocar al instante")
+        l("The f-pawn is defended by the queen, so it cannot really be won", "El peón f está defendido por la dama, así que en realidad no se puede ganar"),
+        l("Black loses the right to castle at once and the king gets stuck", "Las negras pierden de inmediato el derecho a enrocar y el rey queda atascado")
       ],
       answer: 0,
       text: l("Why is grabbing the f4 pawn usually wrong for Black?", "¿Por qué capturar el peón de f4 suele ser un error para las negras?"),
@@ -289,8 +289,8 @@ export const BEAT_VIENNA: Lesson[] = [
       fen: VI_OFFER,
       options: [
         l("White is using a pawn kick as bait before developing the king knight", "Las blancas usan una patada de peón como cebo antes de desarrollar el caballo de rey"),
-        l("White has already trapped the black queen", "Las blancas ya han atrapado a la dama negra"),
-        l("The f4 pawn can never be defended again", "El peón de f4 ya no se puede defender nunca más")
+        l("White has already trapped the black queen, so Black must react now", "Las blancas ya han atrapado a la dama negra, así que las negras deben reaccionar ya"),
+        l("The f4 pawn can never be defended again, so it is free to take", "El peón de f4 ya nunca podrá defenderse, así que se puede tomar gratis")
       ],
       answer: 0,
       text: l("What is the warning sign when White plays f4 this early?", "¿Cuál es la señal de advertencia cuando las blancas juegan f4 tan pronto?"),
