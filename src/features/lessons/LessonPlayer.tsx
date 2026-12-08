@@ -24,6 +24,7 @@ import { describeWhy } from '../review/Coach'
 import { uciArrow } from '../../board/shapes'
 import { hasDrill, partAvailable } from './systems/drill'
 import { teachingSquares } from './visualAids'
+import { shuffled } from './quizOrder'
 import { MethodCard, ShowMe } from './ShowMe'
 import { useWalk } from './useWalk'
 import { kvGet, kvSet } from '../../db/db'
@@ -305,7 +306,8 @@ export default function LessonPlayer() {
   // the first hint marks the piece; the second draws the whole move, green, with the method beside it
   const [practiceArrow, setPracticeArrow] = useState<{ uci: string; fen: string } | null>(null)
   // the board's teaching layer: concept and quiz steps draw at once, a puzzle once its move is found
-  const drawn = step && (step.kind === 'concept' || step.kind === 'quiz' || (step.kind === 'puzzle' && state === 'stepDone')) ? step : null
+  // a quiz asks on a plain board — its arrows would give the answer away — and explains only after a wrong pick
+  const drawn = step && (step.kind === 'concept' || (step.kind === 'quiz' && quizMissed) || (step.kind === 'puzzle' && state === 'stepDone')) ? step : null
   const shapes = useMemo(
     () =>
       practiceArrow
@@ -808,7 +810,7 @@ export default function LessonPlayer() {
                       </p>
                     )}
                     <div className="mt-2 grid gap-2" data-testid="quiz-options">
-                      {localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `lessons.${lesson.id}.options.${keyIdx}`).map((label, i) => {
+                      {shuffled(localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `lessons.${lesson.id}.options.${keyIdx}`), `${lesson.id}|${stepIdx}|${attempt}`).map(([label, i], pos) => {
                         const struck = quizPicks.includes(i) && i !== step.answer
                         const right = quizSolved && i === step.answer
                         const tone = right ? 'border-success-strong bg-success-strong/15' : struck ? 'border-danger bg-danger/10 opacity-70' : quizSolved ? 'border-line bg-panel-2 opacity-60' : 'border-line bg-panel-2 hover:bg-raise'
@@ -817,7 +819,7 @@ export default function LessonPlayer() {
                           <button key={i} className={`flex items-center gap-3 rounded-ui-lg border-2 px-3 py-2.5 text-left text-ui font-semibold transition-colors duration-150 ${tone}`} onClick={() => answerQuiz(i)} disabled={quizSolved || struck}>
                             {/* the number is how the question is answered: "choose 1, 2 or 3" */}
                             <span className={`tabular grid h-8 w-8 shrink-0 place-items-center rounded-full text-base font-extrabold ${badge}`} aria-hidden>
-                              {i + 1}
+                              {pos + 1}
                             </span>
                             <span className="min-w-0">{label}</span>
                           </button>
@@ -904,7 +906,8 @@ export default function LessonPlayer() {
               {state === 'stepDone' ? (
                 <div className="col-span-full">
                   <NextButton onClick={next}>{t('common.next')}</NextButton>
-                  {autoOn && <AutoAdvanceBar ms={autoMs} runKey={`${stepIdx}-${attempt}`} />}
+                  {/* the countdown only when there is a reason to read; otherwise it simply moves on */}
+                  {autoOn && autoWhy && <AutoAdvanceBar ms={autoMs} runKey={`${stepIdx}-${attempt}`} />}
                 </div>
               ) : (
                 <>

@@ -90,6 +90,10 @@ for (const l of lessons) {
       if (st.options.length < 2 || st.answer < 0 || st.answer >= st.options.length) bad(`${tag}: quiz answer/options`)
       for (const o of st.options) if (!o.en || !o.es) bad(`${tag}: option needs en+es`)
       if (!st.why?.en || !st.why?.es) bad(`${tag}: quiz why needs en+es`)
+      // the right answer must not stand out by being the long, careful one: distractors are as full as it is
+      const lens = st.options.map((o) => o.en.length)
+      const others = Math.max(...lens.filter((_, k) => k !== st.answer))
+      if (lens[st.answer] > others * 1.15) bad(`${tag}: the answer (${lens[st.answer]} chars) is longer than every distractor (max ${others}) — it gives itself away`)
     }
     if (st.kind === 'puzzle') {
       if (st.why && (!st.why.en || !st.why.es)) bad(`${tag}: why needs en+es`)

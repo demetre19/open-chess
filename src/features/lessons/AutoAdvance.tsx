@@ -1,11 +1,11 @@
 import { useEffect, useRef } from 'react'
 
 /**
- * How long a right answer stays on screen before moving on: a beat when there is nothing to read,
- * otherwise long enough to read the reason (about 30 ms a character), within 2.5–7 s.
+ * How long a right answer stays on screen before moving on: with nothing to read, just long enough
+ * to see the move land; otherwise long enough to read the reason (about 30 ms a character), within 2.5–7 s.
  */
 export function readDelay(text?: string | null): number {
-  if (!text) return 900
+  if (!text) return 350
   return Math.min(7000, Math.max(2500, 1500 + text.length * 30))
 }
 

@@ -15,6 +15,7 @@ import { kvGet, kvSet } from '../../db/db'
 import { usePuzzle } from '../puzzles/usePuzzle'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
 import { teachingSquares } from './visualAids'
+import { shuffled } from './quizOrder'
 import { MethodCard, ShowMe } from './ShowMe'
 import { useWalk } from './useWalk'
 import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
@@ -342,13 +343,13 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                 )}
                 {step.kind === 'quiz' && (
                   <div className="mt-3 grid gap-2" data-testid="quiz-options">
-                    {localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `${textKey}.options.${item.src}`).map((label, i) => {
+                    {shuffled(localizeList({ en: step.options.map((o) => o.en), es: step.options.map((o) => o.es) }, lang, `${textKey}.options.${item.src}`), `${itemKey(item)}|${attempt}`).map(([label, i], pos) => {
                       const struck = picks.includes(i) && i !== step.answer
                       const right = done && i === step.answer
                       const tone = right ? 'border-success-strong bg-success-strong/15' : struck ? 'border-danger bg-danger/10 opacity-70' : 'border-line bg-panel-2 hover:bg-raise'
                       return (
                         <button key={i} className={`flex items-center gap-3 rounded-ui-lg border-2 px-3 py-2.5 text-left text-ui font-semibold ${tone}`} onClick={() => answerQuiz(i)} disabled={done || struck}>
-                          <span className="tabular grid h-8 w-8 shrink-0 place-items-center rounded-full bg-raise-2 text-base font-extrabold">{i + 1}</span>
+                          <span className="tabular grid h-8 w-8 shrink-0 place-items-center rounded-full bg-raise-2 text-base font-extrabold">{pos + 1}</span>
                           <span className="min-w-0">{label}</span>
                         </button>
                       )
@@ -397,7 +398,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                     <button className="btn btn-primary btn-lg mt-2 w-full" onClick={next} data-testid="practice-next">
                       {t('common.next')} <ArrowRight size={20} weight="bold" />
                     </button>
-                    <AutoAdvanceBar ms={autoMs} runKey={`${item ? itemKey(item) : ''}-${attempt}`} />
+                    {autoWhyText && <AutoAdvanceBar ms={autoMs} runKey={`${item ? itemKey(item) : ''}-${attempt}`} />}
                   </>
                 )}
               </>
