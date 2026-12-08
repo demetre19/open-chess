@@ -222,8 +222,8 @@ const CATALAN_SETUP: Lesson = {
       text: l('Black has taken c4. Why does Bg2 come before chasing the pawn?', 'Las negras tomaron c4. ¿Por qué Ag2 va antes de perseguir el peón?'),
       options: [
         l('The pawn cannot be kept safely, so the long diagonal comes first', 'El peón no puede conservarse seguro, así que la gran diagonal va primero'),
-        l('Bg2 captures the c4 pawn immediately', 'Ag2 captura el peón c4 inmediatamente'),
-        l('White is giving up the pawn forever', 'Las blancas abandonan el peón para siempre'),
+        l('Bg2 mainly guards the d4 pawn, which Black’s pieces threaten', 'Bg2 sirve sobre todo para proteger el peón de d4, amenazado por las piezas negras'),
+        l('White intends to sacrifice c4 permanently for a kingside attack', 'Las blancas pretenden sacrificar c4 para siempre a cambio de un ataque en el flanco de rey'),
       ],
       answer: 0,
       why: l(
@@ -300,8 +300,8 @@ export const CATALAN: Lesson[] = [
         text: l('Black has taken on c4. Why is this normally only a loan?', 'Las negras tomaron en c4. ¿Por qué suele ser solo un préstamo?'),
         options: [
           l('White can attack c4 repeatedly while gaining time and central space', 'Las blancas pueden atacar c4 repetidamente ganando tiempo y espacio central'),
-          l('The pawn on c4 is protected by the king automatically', 'El peón c4 está protegido automáticamente por el rey'),
-          l('Capturing toward the corner always loses immediately', 'Capturar hacia la esquina siempre pierde de inmediato'),
+          l('Black has no pieces able to defend c4, only pawn moves like ...b5', 'Las negras no tienen piezas que puedan defender c4, solo jugadas de peón como ...b5'),
+          l('Black’s extra pawn becomes weak only once the queens come off the board', 'El peón de más de las negras solo se debilita cuando se cambian las damas'),
         ],
         answer: 0,
         why: l(
@@ -351,8 +351,8 @@ export const CATALAN: Lesson[] = [
         text: l('Why keep the c4–d5 tension instead of exchanging at once?', '¿Por qué mantener la tensión c4-d5 en vez de cambiar enseguida?'),
         options: [
           l('Black must keep calculating the capture while White develops freely', 'Las negras deben seguir calculando la captura mientras las blancas desarrollan con libertad'),
-          l('Pawns become invisible when they are under tension', 'Los peones se vuelven invisibles cuando hay tensión'),
-          l('White can never win the d5 pawn anyway', 'Las blancas nunca pueden ganar el peón d5'),
+          l('Exchanging on d5 would immediately open the long diagonal for Bg2', 'Cambiar en d5 abriría de inmediato la gran diagonal para el Ag2'),
+          l('Keeping the tension mainly stops Black from ever playing ...c5 later', 'Mantener la tensión sirve sobre todo para impedir que las negras jueguen ...c5 más adelante'),
         ],
         answer: 0,
         why: l(
@@ -464,8 +464,8 @@ export const CATALAN: Lesson[] = [
         text: l('Why prepare e4 instead of pushing it at the first opportunity?', '¿Por qué preparar e4 en vez de empujarlo a la primera oportunidad?'),
         options: [
           l('A prepared break opens lines when your pieces are ready to use them', 'Una ruptura preparada abre líneas cuando tus piezas están listas para usarlas'),
-          l('Pawns move faster after being guarded twice', 'Los peones se mueven más rápido cuando están defendidos dos veces'),
-          l('e4 is illegal while Black has a bishop on b7', 'e4 es ilegal mientras las negras tengan alfil en b7'),
+          l('e4 is mainly played to free the c1 bishop, so timing hardly matters', 'e4 se juega sobre todo para liberar el alfil de c1, así que el momento apenas importa'),
+          l('Waiting for Black to play ...c5 first makes e4 automatically safe', 'Esperar a que las negras jueguen ...c5 primero hace que e4 sea automáticamente seguro'),
         ],
         answer: 0,
         why: l(
@@ -516,8 +516,8 @@ export const CATALAN: Lesson[] = [
         text: l('What is the long-term target when Black holds c4 with ...a6 and ...b5?', '¿Cuál es el objetivo a largo plazo cuando las negras defienden c4 con ...a6 y ...b5?'),
         options: [
           l('The weakened dark squares and pieces behind the advanced pawns', 'Las casillas oscuras debilitadas y las piezas detrás de los peones avanzados'),
-          l('White’s own bishop on g2', 'El propio alfil blanco de g2'),
-          l('Only the h7 pawn', 'Solo el peón h7'),
+          l('The c4 pawn itself, which White should simply win back quickly', 'El propio peón de c4, que las blancas deben simplemente recuperar cuanto antes'),
+          l('The f7 square, since Black’s pieces have drifted to the queenside', 'La casilla f7, ya que las piezas negras se han desplazado al flanco de dama'),
         ],
         answer: 0,
         why: l(
@@ -634,8 +634,8 @@ export const CATALAN: Lesson[] = [
         text: l('Why does pawn-hunting fail harder against the Catalan than in a normal Queen’s Gambit?', '¿Por qué conservar el peón castiga más contra la catalana que en un Gambito de Dama normal?'),
         options: [
           l('The defensive pawns leave holes exactly on the g2-bishop’s diagonal', 'Los peones defensores dejan huecos justo en la diagonal del alfil g2'),
-          l('Catalan bishops move one square faster than normal bishops', 'Los alfiles catalanes se mueven una casilla más rápido'),
-          l('Black is never allowed to castle after taking on c4', 'Las negras nunca pueden enrocarse tras tomar en c4'),
+          l('Black’s queen gets trapped on the queenside far more often in the Catalan', 'En la Catalana la dama negra queda atrapada en el flanco de dama con mucha más frecuencia'),
+          l('White’s kingside fianchetto makes a direct mating attack unstoppable', 'El fianchetto de rey blanco hace imparable un ataque directo de mate'),
         ],
         answer: 0,
         why: l(

@@ -207,8 +207,8 @@ const ITALIAN_SETUP: Lesson = {
       text: l('Why does the Italian start with Nf3 before the bishop comes to c4?', '¿Por qué la Italiana empieza con Cf3 antes de llevar el alfil a c4?'),
       options: [
         l('It develops, attacks e5, and asks Black to declare a defence', 'Desarrolla, ataca e5 y obliga a las negras a declarar una defensa'),
-        l('It is only played to copy Black’s knight', 'Solo se juega para copiar al caballo negro'),
-        l('It prepares an immediate queen attack on h5', 'Prepara un ataque inmediato de dama en h5'),
+        l('It prepares Ng5 at once, hitting f7 before Black can develop', 'Prepara Ng5 de inmediato, atacando f7 antes de que las negras se desarrollen'),
+        l('It mainly stops ...Qh4 and keeps White’s kingside safe early on', 'Sobre todo impide ...Dh4 y mantiene seguro el flanco de rey blanco al principio'),
       ],
       answer: 0,
       why: l(
@@ -293,8 +293,8 @@ export const ITALIAN: Lesson[] = [
         text: l('Why spend a move on c3 when it blocks your b1 knight?', '¿Por qué gastar una jugada en c3 si bloquea a tu caballo de b1?'),
         options: [
           l('The centre is worth more than one perfect square for a knight', 'El centro vale más que una casilla perfecta para un caballo'),
-          l('It mainly stops Black from castling', 'Sobre todo impide que las negras enroquen'),
-          l('It is only a trap with no positional purpose', 'Es solo una trampa sin propósito posicional'),
+          l('It mainly prepares Qb3 to hit f7 before Black can castle short', 'Sobre todo prepara Db3 para atacar f7 antes de que las negras enroquen corto'),
+          l('It gives the c4 bishop a safe retreat on c2 if it is attacked', 'Da al alfil de c4 una retirada segura a c2 si es atacado'),
         ],
         answer: 0,
         why: l(
@@ -333,8 +333,8 @@ export const ITALIAN: Lesson[] = [
         text: l('Why did White castle instead of defending the knight on c3?', '¿Por qué enrocaron las blancas en vez de defender el caballo de c3?'),
         options: [
           l('To win time: the open e-file and lead in development are the real threat', 'Para ganar tiempo: la columna e abierta y la ventaja de desarrollo son la verdadera amenaza'),
-          l('Because the knight was already impossible to save', 'Porque el caballo ya era imposible de salvar'),
-          l('To prepare a queen trade as soon as possible', 'Para preparar un cambio de damas lo antes posible'),
+          l('Because the c3 knight was never in danger, so no defence was needed', 'Porque el caballo de c3 nunca estuvo en peligro, así que no hacía falta defenderlo'),
+          l('Mainly for king safety, before Black can open the centre with ...d5', 'Sobre todo por la seguridad del rey, antes de que las negras abran el centro con ...d5'),
         ],
         answer: 0,
         why: l(
@@ -445,8 +445,8 @@ export const ITALIAN: Lesson[] = [
         text: l('Why is a pin useful even when you cannot win material immediately?', '¿Por qué es útil una clavada aunque no puedas ganar material de inmediato?'),
         options: [
           l('It removes a defender and lets you choose when the position opens', 'Elimina un defensor y te deja elegir cuándo se abre la posición'),
-          l('It forces the pinned piece to capture itself', 'Obliga a la pieza clavada a capturarse a sí misma'),
-          l('It is useful only because it looks threatening', 'Sirve solo porque parece amenazante'),
+          l('It forces Black to break the pin at once with ...h6 and ...g5', 'Obliga a las negras a romper la clavada de inmediato con ...h6 y ...g5'),
+          l('It guarantees the pinned knight will fall once enough attackers pile up', 'Garantiza que el caballo clavado caerá en cuanto se acumulen suficientes atacantes'),
         ],
         answer: 0,
         why: l(

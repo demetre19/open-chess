@@ -240,8 +240,8 @@ export const SLAV: Lesson[] = [
         text: l('Why does …Bf5 come before …e6 in the Slav?', '¿Por qué …Af5 viene antes que …e6 en la Eslava?'),
         options: [
           l('Because …e6 would trap the bishop behind its own pawns', 'Porque …e6 atraparía al alfil detrás de sus propios peones'),
-          l('Because …Bf5 captures the c4 pawn for free', 'Porque …Af5 captura gratis el peón de c4'),
-          l('Because Black is not allowed to play …e6 later', 'Porque las negras no pueden jugar …e6 después'),
+          l('Because …Bf5 first is needed to stop White’s Qb3 idea', 'Porque …Af5 primero es necesario para frenar la idea Db3 de las blancas'),
+          l('Because …Bf5 controls e4, and that alone settles the centre', 'Porque …Af5 controla e4, y eso por sí solo resuelve el centro'),
         ],
         answer: 0,
         why: l(
@@ -302,8 +302,8 @@ export const SLAV: Lesson[] = [
         text: l('Why is …c6 usually the Slav player’s choice rather than …e6?', '¿Por qué …c6 suele ser la elección de la Eslava en lugar de …e6?'),
         options: [
           l('It defends d5 while keeping the c8 bishop outside the pawn chain', 'Defiende d5 manteniendo al alfil de c8 fuera de la cadena'),
-          l('It attacks the c4 pawn immediately', 'Ataca el peón de c4 de inmediato'),
-          l('It prevents White from developing knights', 'Impide que las blancas desarrollen caballos'),
+          l('It prepares an immediate …dxc4 and holding the pawn with …b5', 'Prepara un …dxc4 inmediato y mantener el peón con …b5'),
+          l('It stops White’s Bb5 pins and keeps the e-file closed for safety', 'Impide las clavadas con Ab5 y mantiene cerrada la columna e por seguridad'),
         ],
         answer: 0,
         why: l(
@@ -488,8 +488,8 @@ export const SLAV: Lesson[] = [
         text: l('In the Open Slav, what is the real achievement of …dxc4?', 'En la Eslava Abierta, ¿cuál es el verdadero logro de …dxc4?'),
         options: [
           l('Making White spend time recovering the pawn while Black develops actively', 'Hacer que las blancas gasten tiempo recuperándolo mientras las negras se desarrollan activas'),
-          l('Keeping the extra pawn forever at any cost', 'Conservar el peón extra para siempre a cualquier coste'),
-          l('Preventing White from ever playing e4', 'Impedir que las blancas jueguen e4 alguna vez'),
+          l('Holding the extra c4 pawn with …b5 so White never regains material', 'Mantener el peón extra de c4 con …b5 para que las blancas nunca recuperen material'),
+          l('Opening the d-file so the black queen can start pressuring d4 at once', 'Abrir la columna d para que la dama negra presione d4 de inmediato'),
         ],
         answer: 0,
         why: l(
@@ -621,8 +621,8 @@ export const SLAV: Lesson[] = [
         text: l('What tactical lesson connects Qb3, a4 and White’s e4 pawn grabs?', '¿Qué lección táctica conecta Db3, a4 y las capturas blancas con e4?'),
         options: [
           l('Every gain of space or material costs time and leaves a square loose', 'Toda ganancia de espacio o material cuesta tiempo y deja una casilla floja'),
-          l('Early queen moves are always winning for White', 'Las salidas tempranas de dama siempre ganan para las blancas'),
-          l('Black should never counterattack in the Slav', 'Las negras nunca deben contraatacar en la Eslava'),
+          l('Qb3 and a4 mainly target b7, so Black should defend it passively', 'Db3 y a4 apuntan sobre todo a b7, así que las negras deben defenderlo pasivamente'),
+          l('White’s extra space always outweighs the tempi spent gaining it', 'El espacio extra de las blancas siempre compensa los tiempos gastados en ganarlo'),
         ],
         answer: 0,
         why: l(

@@ -246,8 +246,8 @@ const KID_SETUP: Lesson = {
       text: l('Why does Black usually castle before launching the central counterpunch?', '¿Por qué suelen enrocarse las negras antes de lanzar el contragolpe central?'),
       options: [
         l('The centre may open, so the king must be safe first', 'El centro puede abrirse, así que el rey debe estar seguro primero'),
-        l('Castling develops the queen', 'Enrocar desarrolla la dama'),
-        l('The rook must guard the b-pawn', 'La torre debe defender el peón b'),
+        l('It stops White’s e4-e5 push from hitting the f6-knight', 'Evita que el avance e4-e5 de las blancas ataque al caballo de f6'),
+        l('The rook must reach e8 before …e5 can be played', 'La torre debe llegar a e8 antes de poder jugar …e5'),
       ],
       answer: 0,
       why: l(
@@ -451,8 +451,8 @@ export const KINGS_INDIAN: Lesson[] = [
         text: l("Why push …f4 instead of exchanging on e4 and opening the centre?", "¿Por qué empujar …f4 en vez de cambiar en e4 y abrir el centro?"),
         options: [
           l("A closed centre makes the kingside race safe", "Un centro cerrado hace segura la carrera en el flanco de rey"),
-          l("The f-pawn wants to promote", "El peón f quiere coronar"),
-          l("Exchanges always help Black", "Los cambios siempre ayudan a las negras"),
+          l("…f4 frees the g7-bishop to use the long diagonal", "…f4 libera al alfil de g7 para usar la gran diagonal"),
+          l("Black wants to keep the f-file closed for defence", "Las negras quieren mantener cerrada la columna f para defender"),
         ],
         answer: 0,
         why: l(
@@ -533,8 +533,8 @@ export const KINGS_INDIAN: Lesson[] = [
         text: l("Why does opening the centre make White’s attacking plan less scary?", "¿Por qué abrir el centro hace menos temible el plan de ataque blanco?"),
         options: [
           l("White’s own king and loose pieces become targets", "El rey blanco y sus piezas sueltas se vuelven blancos"),
-          l("Because all attacks need four pawns", "Porque todo ataque necesita cuatro peones"),
-          l("Because Black can resign first", "Porque las negras pueden abandonar antes"),
+          l("Open lines give White’s rooks more files to attack", "Las líneas abiertas dan a las torres blancas más columnas para atacar"),
+          l("Black’s queenside majority becomes decisive at once", "La mayoría de peones negra en el flanco de dama decide de inmediato"),
         ],
         answer: 0,
         why: l(

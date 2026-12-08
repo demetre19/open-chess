@@ -185,8 +185,8 @@ const VIENNA_SETUP: Lesson = {
       text: l('Why does the Vienna play Nc3 before Nf3?', '¿Por qué la Vienesa juega Cc3 antes que Cf3?'),
       options: [
         l('It guards e4 while keeping f4 and early queen ideas available', 'Defiende e4 manteniendo disponibles f4 y las ideas tempranas de dama'),
-        l('It prevents Black from playing …d5 forever', 'Impide que las negras jueguen …d5 para siempre'),
-        l('It is only a passive waiting move', 'Es solo una jugada pasiva de espera'),
+        l('It permanently stops the ...d5 break, so Black can never free the centre', 'Impide para siempre la ruptura ...d5, así que las negras nunca liberan el centro'),
+        l('It prepares quick queenside castling, since Nf3 would commit White to O-O', 'Prepara un enroque largo rápido, ya que Nf3 comprometería a las blancas al O-O'),
       ],
       answer: 0,
       why: l(
@@ -271,8 +271,8 @@ export const VIENNA: Lesson[] = [
         text: l('Why is grabbing the f4 pawn so dangerous for Black?', '¿Por qué es tan peligroso para las negras tomar el peón de f4?'),
         options: [
           l('e5 kicks the knight back, then White builds a broad centre with a lead in development', 'e5 expulsa al caballo, y luego las blancas construyen un centro amplio con ventaja de desarrollo'),
-          l('The f4 pawn is poisoned because the queen can take it immediately', 'El peón f4 está envenenado porque la dama puede tomarlo de inmediato'),
-          l('It is not dangerous; Black simply keeps a free pawn', 'No es peligroso; las negras simplemente quedan con un peón gratis'),
+          l('White regains the pawn at once with Qf3, so Black has merely wasted a tempo on ...exf4', 'Las blancas recuperan el peón enseguida con Qf3, así que las negras solo pierden un tiempo con ...exf4'),
+          l('White castles short and the half-open f-file lets the rook hit f7 before Black can defend it', 'Las blancas enrocan corto y la columna f semiabierta permite a la torre atacar f7 antes de que las negras lo defiendan'),
         ],
         answer: 0,
         why: l(

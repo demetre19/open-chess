@@ -266,8 +266,8 @@ const SICILIAN_SETUP: Lesson = {
       text: l('Why does this repertoire choose 2…d6 before …a6 or …g6?', '¿Por qué este repertorio elige 2…d6 antes que …a6 o …g6?'),
       options: [
         l('It keeps the centre compact, guards e5, and leaves every flavour available for one more move', 'Mantiene el centro compacto, protege e5 y deja todos los sabores disponibles una jugada más'),
-        l('It wins the e4 pawn immediately', 'Gana el peón e4 de inmediato'),
-        l('It prevents White from ever playing d4', 'Impide que las blancas jueguen d4 alguna vez'),
+        l('It prepares an early …e5 to grab space at once, accepting a weak d5-square before White commits', 'Prepara un …e5 temprano para ganar espacio de inmediato, aceptando una casilla d5 débil antes de que las blancas se definan'),
+        l('It frees the c8-bishop for an early …Bg4 pin, which is the main reason to delay …a6 and …g6', 'Libera el alfil de c8 para una clavada temprana con …Ag4, que es la razón principal para retrasar …a6 y …g6'),
       ],
       answer: 0,
       why: l(
@@ -332,9 +332,9 @@ export const SICILIAN: Lesson[] = [
           before: START_LAST,
         text: l('Why is a flank pawn such a strong fighting weapon here?', '¿Por qué un peón de flanco es un arma tan fuerte aquí?'),
         options: [
-          l('It is already close to White’s king', 'Ya está cerca del rey blanco'),
+          l('It stops White from playing d4 at all, so White can never build the classical two-pawn centre', 'Impide por completo que las blancas jueguen d4, así que nunca podrán formar el centro clásico de dos peones'),
           l('If it trades for White’s d-pawn, a side pawn has removed a centre pawn and opened the c-file', 'Si se cambia por el peón d blanco, un peón lateral eliminó un peón central y abrió la columna c'),
-          l('It defends the black king before castling', 'Defiende al rey negro antes del enroque'),
+          l('It gains queenside space at once, so Black can follow with …b5 and …b4 before White develops', 'Gana espacio en el flanco de dama de inmediato, para seguir con …b5 y …b4 antes de que las blancas se desarrollen'),
         ],
         answer: 1,
         why: l(
@@ -385,8 +385,8 @@ export const SICILIAN: Lesson[] = [
         text: l('What makes the half-open c-file valuable?', '¿Qué hace valiosa a la columna c semiabierta?'),
         options: [
           l('It gives your queen and rooks a road toward White’s queenside and the c3-square', 'Da a tu dama y torres un camino hacia el flanco de dama blanco y la casilla c3'),
-          l('It proves the c-pawn is still alive', 'Demuestra que el peón c sigue vivo'),
-          l('It stops White from castling kingside', 'Impide que las blancas enroquen corto'),
+          l('It lets the c8-bishop develop freely, since the c-pawn no longer blocks its diagonal', 'Permite que el alfil de c8 se desarrolle libremente, ya que el peón c ya no bloquea su diagonal'),
+          l('It lets Black trade rooks quickly on the c-file and steer toward a safe, simplified endgame', 'Permite a las negras cambiar torres rápidamente en la columna c y dirigirse a un final seguro y simplificado'),
         ],
         answer: 0,
         why: l(
@@ -413,8 +413,8 @@ export const SICILIAN: Lesson[] = [
         text: l('Why answer the Alapin with a quick …d5?', '¿Por qué responder a la Alapin con un rápido …d5?'),
         options: [
           l('White spent a tempo on c3, so Black can fight for the centre before the ideal pawn pair appears', 'Las blancas gastaron un tiempo en c3, así que las negras pueden luchar por el centro antes de que aparezca la pareja ideal de peones'),
-          l('It immediately checkmates White', 'Da mate inmediato a las blancas'),
-          l('It keeps every piece on the back rank', 'Mantiene todas las piezas en la última fila'),
+          l('It reaches a symmetrical structure where Black can simply copy White’s moves and equalise without risk', 'Lleva a una estructura simétrica en la que las negras pueden copiar las jugadas blancas e igualar sin riesgo'),
+          l('It prevents White from ever playing d4, so the c3-pawn becomes a permanently wasted move', 'Impide que las blancas jueguen d4 alguna vez, así que el peón de c3 queda como una jugada perdida para siempre'),
         ],
         answer: 0,
         why: l(
@@ -500,8 +500,8 @@ export const SICILIAN: Lesson[] = [
         text: l('What is the real point of …a6?', '¿Cuál es el verdadero objetivo de …a6?'),
         options: [
           l('It controls b5 and prepares queenside expansion', 'Controla b5 y prepara la expansión en el flanco de dama'),
-          l('It attacks White’s king directly', 'Ataca directamente al rey blanco'),
-          l('It is only a waiting move', 'Es solo una jugada de espera'),
+          l('It prepares …a5–a4, gaining space to cramp White’s queenside', 'Prepara …a5–a4, ganando espacio para asfixiar el flanco de dama blanco'),
+          l('It is purely defensive, covering b5 with no attacking follow-up planned', 'Es puramente defensiva: cubre b5 sin ningún plan de ataque posterior'),
         ],
         answer: 0,
         why: l(
@@ -539,8 +539,8 @@ export const SICILIAN: Lesson[] = [
         text: l('Why is passive defence usually losing in opposite-side castling?', '¿Por qué la defensa pasiva suele perder con enroques opuestos?'),
         options: [
           l('The attacks are pawn races; the side that only defends arrives too late', 'Los ataques son carreras de peones; quien solo defiende llega demasiado tarde'),
-          l('Castling queenside is illegal in the Sicilian', 'El enroque largo es ilegal en la Siciliana'),
-          l('Black must trade queens immediately', 'Las negras deben cambiar damas de inmediato'),
+          l('Black’s king is safer, so slow manoeuvring gives White no real attacking chances', 'El rey negro está más seguro, así que maniobrar lentamente no da a las blancas verdaderas opciones de ataque'),
+          l('Trading pieces early stops the attack, so Black should simply exchange everything', 'Cambiar piezas pronto detiene el ataque, así que las negras deberían cambiarlo todo sin más'),
         ],
         answer: 0,
         why: l(
@@ -706,8 +706,8 @@ export const SICILIAN: Lesson[] = [
         text: l('What do these Sicilian traps have in common?', '¿Qué tienen en común estas trampas sicilianas?'),
         options: [
           l('White grabs material or space before development, and Black answers through open lines', 'Las blancas toman material o espacio antes del desarrollo, y las negras responden por líneas abiertas'),
-          l('Black memorises twenty computer moves', 'Las negras memorizan veinte jugadas de computadora'),
-          l('The c-pawn always returns to c5', 'El peón c siempre vuelve a c5'),
+          l('White’s king is stuck in the centre, so Black’s attack always lands on an uncastled king', 'El rey blanco queda atrapado en el centro, así que el ataque negro siempre cae sobre un rey sin enrocar'),
+          l('Black traps a piece on the queenside after White ignores the …b5–b4 pawn advance', 'Las negras atrapan una pieza en el flanco de dama después de que las blancas ignoran el avance …b5–b4'),
         ],
         answer: 0,
         why: l(

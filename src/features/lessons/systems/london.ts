@@ -167,8 +167,8 @@ const LONDON_SETUP: Lesson = {
       text: l('Why does Bf4 come before e3 in the London?', '¿Por qué Af4 va antes que e3 en el London?'),
       options: [
         l('After e3 the bishop would be locked behind its own pawns', 'Después de e3 el alfil quedaría encerrado tras sus propios peones'),
-        l('Bf4 attacks Black’s queen', 'Af4 ataca a la dama negra'),
-        l('e3 is a weak move in every opening', 'e3 es una jugada débil en toda apertura'),
+        l('Playing e3 first would let Black pin a knight on f3 with …Bg4', 'Jugar e3 primero permitiría a las negras clavar un caballo en f3 con …Ag4'),
+        l('Bf4 first keeps a quick c4 transposition to the Queen’s Gambit open', 'Af4 primero mantiene abierta una rápida transposición con c4 al Gambito de Dama'),
       ],
       answer: 0,
       why: l(
@@ -242,9 +242,9 @@ export const LONDON: Lesson[] = [
           'Las negras ofrecen cambiar alfiles con …Ad6 y el jugador del London responde Ag3, retrocediendo una casilla. ¿Por qué ahí?',
         ),
         options: [
-          l('Bg3 attacks Black’s queen', 'Ag3 ataca a la dama negra'),
+          l('Retreating avoids the trade entirely, since Black will never capture on g3', 'Retirarse evita el cambio por completo, ya que las negras nunca capturarán en g3'),
           l('If Black takes, hxg3 opens the h-file and the pawns stay healthy', 'Si las negras cambian, hxg3 abre la columna h y los peones siguen sanos'),
-          l('It prepares to castle queenside', 'Prepara el enroque largo'),
+          l('Bg3 prepares Bh4 next, pinning the f6 knight against Black’s queen', 'Ag3 prepara Ah4 a continuación, clavando el caballo de f6 contra la dama negra'),
         ],
         answer: 1,
         why: l(
@@ -283,9 +283,9 @@ export const LONDON: Lesson[] = [
           before: PYRAMID_LAST,
         text: l('What makes the London so popular from beginner to grandmaster?', '¿Qué hace al London tan popular, de principiante a gran maestro?'),
         options: [
-          l('It wins material by force in the opening', 'Gana material por fuerza en la apertura'),
+          l('It refutes Black’s main defences and guarantees White a clear opening edge', 'Refuta las defensas principales de las negras y garantiza a las blancas una clara ventaja de apertura'),
           l('One setup against almost everything — plans instead of memorised theory', 'Una estructura contra casi todo: planes en vez de teoría memorizada'),
-          l('It always forces an early queen trade', 'Siempre fuerza un cambio de damas temprano'),
+          l('Its sharp gambit lines punish any Black player who hasn’t memorised them', 'Sus agudas líneas de gambito castigan a cualquier jugador negro que no las haya memorizado'),
         ],
         answer: 1,
         why: l(
@@ -376,9 +376,9 @@ export const LONDON: Lesson[] = [
           before: L2_BIND_LAST,
         text: l('Why is f4 the move that turns Ne5 into a real bind?', '¿Por qué f4 convierte Ce5 en una camisa de fuerza real?'),
         options: [
-          l('It attacks the queen and wins a tempo', 'Ataca a la dama y gana un tiempo'),
+          l('It frees f3 so the queen can swing to h3 for a kingside attack', 'Libera f3 para que la dama pueda pasar a h3 en un ataque al flanco de rey'),
           l('It gives the knight a second pawn defender and keeps …e5 shut', 'Da al caballo un segundo peón defensor y mantiene …e5 cerrado'),
-          l('It opens the f-file for an immediate mate', 'Abre la columna f para un mate inmediato'),
+          l('It lets the f-pawn advance to f5 and break open Black’s e6 pawn chain', 'Permite que el peón f avance a f5 y rompa la cadena de peones negra en e6'),
         ],
         answer: 1,
         why: l(
@@ -452,9 +452,9 @@ export const LONDON: Lesson[] = [
           before: L2_BF5_LAST,
         text: l('Black develops the bishop early with …Bf5. Why switch to c4 and Qb3?', 'Las negras desarrollan pronto el alfil con …Af5. ¿Por qué cambiar a c4 y Db3?'),
         options: [
-          l('Because the bishop must always be exchanged at once', 'Porque ese alfil debe cambiarse siempre de inmediato'),
+          l('Because the f5 bishop now eyes c2, so c4 is needed to cut its diagonal', 'Porque el alfil de f5 apunta ahora a c2, así que c4 es necesario para cortar su diagonal'),
           l('Because the bishop abandoned b7, so White mirrors Black’s own …Qb6 idea', 'Porque el alfil abandonó b7, así que las blancas copian la idea de …Db6'),
-          l('Because the London pyramid cannot be built any more', 'Porque ya no se puede construir la pirámide del London'),
+          l('Because …Bf5 lets White simply win the d5 pawn with an early cxd5', 'Porque …Af5 permite a las blancas ganar sin más el peón de d5 con un temprano cxd5'),
         ],
         answer: 1,
         why: l(
@@ -557,8 +557,8 @@ export const LONDON: Lesson[] = [
         text: l('Why is …Qxb2 so dangerous for Black here?', '¿Por qué …Dxb2 es tan peligrosa para las negras aquí?'),
         options: [
           l('The queen wins a pawn but loses time, squares, and the c7 point', 'La dama gana un peón pero pierde tiempo, casillas y el punto c7'),
-          l('The b2 pawn is always untouchable in every opening', 'El peón b2 siempre es intocable en toda apertura'),
-          l('White’s bishop on f4 can capture the queen immediately', 'El alfil de f4 puede capturar la dama de inmediato'),
+          l('White plays Rb1 and the queen on b2 is trapped at once, simply lost', 'Las blancas juegan Tb1 y la dama en b2 queda atrapada al instante, perdida sin más'),
+          l('The danger is Bb5, pinning the c6 knight and winning it outright', 'El peligro es Ab5, clavando el caballo de c6 y ganándolo directamente'),
         ],
         answer: 0,
         why: l(

@@ -245,9 +245,9 @@ export const STONEWALL: Lesson[] = [
           before: SW_WALL_LAST,
         text: l('Why does the queen’s knight go to d2 before the wall is finished?', '¿Por qué el caballo de dama va a d2 antes de terminar el muro?'),
         options: [
-          l('It is hiding from Black’s bishop', 'Se esconde del alfil negro'),
+          l('It leaves c3 free for the pawn, which is its main job here', 'Deja c3 libre para el peón, que es su función principal aquí'),
           l('It guards e4, so Black cannot plant a knight there for free', 'Protege e4, para que las negras no planten allí un caballo gratis'),
-          l('It prepares an immediate queenside attack', 'Prepara un ataque inmediato en el flanco de dama'),
+          l('It supports an immediate e3-e4 push to open the centre', 'Apoya un avance inmediato e3-e4 para abrir el centro'),
         ],
         answer: 1,
         why: l(
@@ -297,9 +297,9 @@ export const STONEWALL: Lesson[] = [
           before: SW_BASE_LAST,
         text: l('What is the Stonewall’s biggest positional cost?', '¿Cuál es el mayor coste posicional del Stonewall?'),
         options: [
-          l('The king can never castle safely', 'El rey nunca puede enrocarse seguro'),
+          l('The f4 pawn weakens the g1-a7 diagonal for the king', 'El peón de f4 debilita la diagonal g1-a7 del rey'),
           l('The c1 bishop is bad and e4 is a lasting hole', 'El alfil de c1 es malo y e4 es un agujero duradero'),
-          l('White loses the d4 pawn by force', 'Las blancas pierden el peón d4 por fuerza'),
+          l('The d3 bishop is cut off by the pawns on d4 and e3', 'El alfil de d3 queda bloqueado por los peones de d4 y e3'),
         ],
         answer: 1,
         why: l(
@@ -375,8 +375,8 @@ export const STONEWALL: Lesson[] = [
         text: l('Why can a capture on e5 actually help White’s attack?', '¿Por qué una captura en e5 puede ayudar al ataque blanco?'),
         options: [
           l('The f-pawn recaptures, drives away f6 defenders and keeps a wedge on e5', 'El peón f recaptura, expulsa a los defensores de f6 y deja una cuña en e5'),
-          l('White wins a rook immediately after every trade', 'Las blancas ganan una torre inmediatamente tras todo cambio'),
-          l('It proves the Stonewall bishop is already active', 'Demuestra que el alfil del Stonewall ya está activo'),
+          l('Recapturing with the d-pawn gives White a free d4 square for a knight', 'Recapturar con el peón d deja a las blancas la casilla d4 libre para un caballo'),
+          l('It trades off Black’s best minor piece and simplifies toward an endgame', 'Cambia la mejor pieza menor negra y simplifica hacia un final'),
         ],
         answer: 0,
         why: l(
@@ -429,8 +429,8 @@ export const STONEWALL: Lesson[] = [
         text: l('Why is c3 usually better than grabbing on c5?', '¿Por qué c3 suele ser mejor que capturar en c5?'),
         options: [
           l('Taking gives Black free development and removes White’s central control', 'Capturar regala desarrollo a las negras y elimina el control central blanco'),
-          l('c3 wins the c5 pawn immediately', 'c3 gana el peón c5 inmediatamente'),
-          l('The rules do not allow dxc5 here', 'Las reglas no permiten dxc5 aquí'),
+          l('dxc5 is bad mainly because White cannot hold the extra pawn afterwards', 'dxc5 es malo sobre todo porque las blancas no pueden conservar luego el peón de más'),
+          l('c3 prepares b2-b4 so White can switch play to the queenside instead', 'c3 prepara b2-b4 para que las blancas trasladen el juego al flanco de dama'),
         ],
         answer: 0,
         why: l(
@@ -457,8 +457,8 @@ export const STONEWALL: Lesson[] = [
         text: l('What should you do before launching a Stonewall sacrifice?', '¿Qué debes hacer antes de lanzar un sacrificio Stonewall?'),
         options: [
           l('Check that h7 is truly short of defenders and your queen or rook can join', 'Comprobar que h7 realmente tiene pocos defensores y que tu dama o torre pueden unirse'),
-          l('Always sacrifice on h7 whenever Black castles', 'Sacrificar siempre en h7 cuando las negras enrocan'),
-          l('Trade the d3 bishop first because it blocks the attack', 'Cambiar primero el alfil de d3 porque estorba al ataque'),
+          l('Bring the c1 bishop out first so every white piece is fully developed', 'Sacar primero el alfil de c1 para que todas las piezas blancas estén desarrolladas'),
+          l('Count material: only sacrifice if you can regain the piece within two moves', 'Contar material: sacrificar solo si puedes recuperar la pieza en dos jugadas'),
         ],
         answer: 0,
         why: l(
@@ -576,8 +576,8 @@ export const STONEWALL: Lesson[] = [
         text: l('What do the winning Stonewall tactics have in common?', '¿Qué tienen en común las tácticas ganadoras del Stonewall?'),
         options: [
           l('The f6 defender disappears and several white pieces already aim at the king', 'El defensor de f6 desaparece y varias piezas blancas ya apuntan al rey'),
-          l('White always wins because the bad bishop is secretly strong', 'Las blancas siempre ganan porque el alfil malo secretamente es fuerte'),
-          l('They work even when Black can block the bishop with …f5', 'Funcionan incluso cuando las negras pueden bloquear al alfil con …f5'),
+          l('Black has already played ...g6, so the dark squares are automatically lost', 'Las negras ya jugaron ...g6, así que las casillas oscuras están perdidas automáticamente'),
+          l('White first trades the bad c1 bishop, then the attack runs almost by itself', 'Las blancas cambian primero el alfil malo de c1 y luego el ataque marcha casi solo'),
         ],
         answer: 0,
         why: l(

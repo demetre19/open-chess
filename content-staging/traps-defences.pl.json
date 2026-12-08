@@ -4,68 +4,73 @@
       "title": "Sycylijskie pułapki I",
       "intro": "Pięć sycylijskich pułapek: syberyjska mat, dwie sieci Smith-Morra hetman, widelec Wing Gambit i zatruty Najdorf pionek. Wywierć przynętę, znak ostrzegawczy i bezpieczną drogę.",
       "steps": [
+        "Czarny hetman na c7 i skoczek na g4 celują w h2: Nd4 atakuje hetmana na e2, a po Nxd4 Qh2 daje mata. Uważaj na h3 zagrane automatycznie, gdy te figury otaczają twojego króla. Zapobiegnij temu przez Nb5, atakując hetmana, zanim ruszysz pionem h.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Białe chcą zagrać h3 i po prostu kopnąć Twój skoczek. Co powinno sprawić, że ten ruch zaalarmuje obrońcę?",
         "Białe rozegrały automatyczne h3. Uruchom syberyjską pułapkę.",
-        "Teraz broń się jako białe z pamięci: spotkaj Ng4 z Nb5, goń hetman i dopiero wtedy wciśnij środek.",
+        "Teraz broń się białymi: na Ng4 odpowiedz Nb5, przegoń hetmana i dopiero potem pchaj pionami w centrum.",
+        "Biały goniec na c4 celuje w f7, a czarny król i hetman stoją na tej samej linii d: Bxf7+ odciąga króla, a Qxd8 zdobywa hetmana. Uważaj na e5 oferowane właśnie wtedy, gdy ta linia może się otworzyć. Zapobiegnij temu przez Ng4, atakując gońca zamiast brać piona.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne mogą wygrać e5 pionek. Jaka ukryta funkcja sprawia, że ​​dxe5 jest niebezpieczny?",
         "Black chwycił e5 pionek. Zdetonuj pułapkę Magnusa Smitha.",
-        "Teraz przetrwaj jako Czarny z pamięci: kiedy pojawi się e5, zaatakuj goniec Ng4 zamiast chwytać pionek.",
+        "Teraz przetrwaj czarnymi: gdy pojawi się e5, zaatakuj gońca przez Ng4 zamiast brać piona.",
+        "Biały goniec c4 i otwarta linia d współpracują: po dxe5 Bxf7+ odciąga króla, a Qxd8 zdobywa hetmana. Uważaj na piona e5 oferowanego, zanim czarne rozwiną figury. Zapobiegnij temu przez Nfd7, trzymając linię d zamkniętą i odbijając później.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne zaraz wygrają e5 pionek. Na co ofiara powinna zwrócić uwagę jako pierwsza?",
         "Czarny złapał zatrutego e5 pionek. Przebij f7.",
-        "Teraz jako Czarny odrzuć przynętę z pamięci: wycofaj skoczek, odzyskaj później i zamknij akta hetmany.",
+        "Teraz czarnymi odrzuć przynętę: wycofaj skoczka, odbij później i trzymaj linię hetmanów zamkniętą.",
+        "Czarny hetman na d5 może użyć e5 jako trampoliny: Qe5+ szachuje króla i ustawia się w linii z wieżą a1 na długiej przekątnej. Uważaj na axb4 otwierające tę przekątną, zanim białe się rozwiną. Zapobiegnij temu przez Nf3 i Bb2, kryjąc kluczowe pola przed odbiciem.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Białe chcą automatycznie odbić na b4. Jaka cecha taktyczna powinna zatrzymać rękę?",
         "Białe odbite na b4. Sprężynowany widelec Wing Gambit.",
-        "Teraz wybierz bezpieczną drogę białych z pamięci: rozwijaj się z Nf3 i Bb2, zanim w ogóle pomyślisz o odzyskaniu b4.",
+        "Teraz wybierz bezpieczną drogę białymi: rozwiń się przez Nf3 i Bb2, zanim w ogóle pomyślisz o odbiciu b4.",
+        "Czarny hetman na b2 nie jest jeszcze złapany; widzi a1, więc Qxa1+ zdobywa wieżę, jeśli białe rozwijają się nieostrożnie. Uważaj na hetmana siedzącego głęboko w twojej pozycji, którego żadna figura nie atakuje. Zapobiegnij temu przez Rb1, przeganiając hetmana przed ekspansją e5.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Białe mogą po prostu opracować Be2. Dlaczego to posunięcie jest taktycznym błędem po Qxb2?",
         "Biały wybrał nieostrożny Be2. Ukaraj otrutego - pionek chwyt.",
-        "Teraz graj białymi z pamięci: nigdy nie ignoruj ​​hetman na b2. Uderz Rb1 i wykorzystaj wolny czas, aby zerwać z e5."
+        "Teraz graj białymi: nigdy nie ignoruj hetmana na b2. Zaatakuj go przez Rb1 i wykorzystaj zyskany czas na przełom e5."
       ],
       "why": {
-        "1": "Kopnięcie nie rozwiązuje zagrożenia. Nd4 atakuje hetman białych i jeśli skoczek zostanie zbity, c7 hetman osiąga h2, ponieważ g4 skoczek nadal go strzeże.",
-        "2": "Nd4! używa hetman jako przynęty i jednocześnie broni. Po Nxd4, Qh2 ma postać mat: skoczek na g4 obejmuje pole mata.",
-        "5": "Po dxe5 otwiera się plik d. Bxf7+ odciąga król od obrony, a białe po prostu biorą czarne hetman na d8.",
-        "6": "Bxf7+! jest ugięciem, a nie poświęceniem z hetman. Kxf7 traci gardę d8, więc Qxd8 wygrywa hetman za goniec.",
-        "9": "dxe5 czyści plik hetmany. Bxf7+ wymusza Kxf7, po czym Qxd8 od razu wygrywa hetman czarnych.",
-        "10": "Goniec ma na celu usunięcie król z obrony hetman. Gdy Kxf7 zostanie wymuszone, Qxd8 jest czystym zwycięstwem.",
-        "13": "Po axb4 przekątna od d5 do a1 jest otwarta. Qe5+ daje check i atakuje wieża, więc blok traci materiał zamiast go oszczędzać.",
-        "14": "Qe5+! to podwójny atak: najpierw należy zapisać król, więc następnie zbiera się wieża na a1.",
-        "17": "B2 hetman nie jest jeszcze osaczony. Spogląda w bok wzdłuż drugiego rzędu i Be2 pozostawia a1 wieża bezbronnym.",
-        "18": "Qxa1+ wygrywa wieża czekiem. Białe musiały natychmiast zaatakować hetman Rb1, a nie rozwijać się za nim."
+        "2": "Kopnięcie nie rozwiązuje zagrożenia. Nd4 atakuje hetman białych i jeśli skoczek zostanie zbity, c7 hetman osiąga h2, ponieważ g4 skoczek nadal go strzeże.",
+        "3": "Nd4! używa hetman jako przynęty i jednocześnie broni. Po Nxd4, Qh2 ma postać mat: skoczek na g4 obejmuje pole mata.",
+        "7": "Po dxe5 otwiera się plik d. Bxf7+ odciąga król od obrony, a białe po prostu biorą czarne hetman na d8.",
+        "8": "Bxf7+! jest ugięciem, a nie poświęceniem z hetman. Kxf7 traci gardę d8, więc Qxd8 wygrywa hetman za goniec.",
+        "12": "dxe5 czyści plik hetmany. Bxf7+ wymusza Kxf7, po czym Qxd8 od razu wygrywa hetman czarnych.",
+        "13": "Goniec ma na celu usunięcie król z obrony hetman. Gdy Kxf7 zostanie wymuszone, Qxd8 jest czystym zwycięstwem.",
+        "17": "Po axb4 przekątna od d5 do a1 jest otwarta. Qe5+ daje check i atakuje wieża, więc blok traci materiał zamiast go oszczędzać.",
+        "18": "Qe5+! to podwójny atak: najpierw należy zapisać król, więc następnie zbiera się wieża na a1.",
+        "22": "B2 hetman nie jest jeszcze osaczony. Spogląda w bok wzdłuż drugiego rzędu i Be2 pozostawia a1 wieża bezbronnym.",
+        "23": "Qxa1+ wygrywa wieża czekiem. Białe musiały natychmiast zaatakować hetman Rb1, a nie rozwijać się za nim."
       },
       "options": {
-        "1": [
+        "2": [
           "G4 skoczek chroni h2, podczas gdy c6 skoczek może uderzyć w hetman na e2",
-          "Na g4 skoczek nie ma pola odwrotu",
-          "Czarny hetman po prostu atakuje e4 pionek"
+          "Skoczek może się wycofać po h3, bo hetman na c7 nadmiernie go broni",
+          "Biały hetman jest przywiązany do e4, więc konstrukcja matowa jeszcze nie ma znaczenia"
         ],
-        "5": [
+        "7": [
           "Król i hetman współdzielą plik d, więc Bxf7+ może odwrócić król",
-          "C6 pionek jest cofnięty",
-          "Goniec białych atakuje jedynie solidne f7 pionek"
+          "Pion g6 już broni f7, więc poświęcenie gońca to tania groźba",
+          "Czarne mogą odbić na d8 królem po każdej wymianie hetmanów"
         ],
-        "9": [
+        "12": [
           "Plik d zostanie otwarty, podczas gdy f7 będzie bronione tylko przez król",
-          "Skoczek czarnych jest już uwięziony",
-          "Białe c3 skoczek wisi"
-        ],
-        "13": [
-          "Hetman na d5 może przeczekać e5, wciąż atakując a1",
-          "Czarne c5 pionek zaraz będzie promowane",
-          "Plik A jest już kontrolowany przez Blacka"
+          "Skoczek na f6 broni d7, więc łatwo odpowiedzieć na każdy szach",
+          "Skoczek c3 blokuje białego hetmana, więc linia d jest nieszkodliwa"
         ],
         "17": [
+          "Hetman na d5 może przeczekać e5, wciąż atakując a1",
+          "Pion b4 kontroluje c3, więc białe mogą odbić, zanim czarne będą gotowe",
+          "Hetman na d5 musi się ratować, zanim stworzy realną groźbę"
+        ],
+        "22": [
           "Hetman już widzi a1, więc spokojny rozwój traci wieża z czekiem",
-          "Goniec na g5 jest przypięty",
-          "Czarne nic nie zagrażają i są jedynie o pionek w górę"
+          "Czarnemu hetmanowi brakuje pól, więc Be2 zamyka klatkę przed Rb1",
+          "Skoczek na c3 kryje pola ucieczki, więc czarny hetman jest w niebezpieczeństwie"
         ]
       },
       "notes": {
-        "0": {
+        "1": {
           "1": "Odpowiedz e4 z Sycylijczykiem; chcesz niezrównoważonej walki, a nie symetrii.",
           "3": "Usuń centralny pionek i zaproś białych do zakupu szybkiego rozwoju.",
           "5": "Zaakceptuj pionek. Ceną jest czas, więc każdy figura musi szybko wyjść.",
@@ -75,7 +80,7 @@
           "13": "Opracuj skoczek i przygotuj się do ewakuacji król.",
           "15": "Przejdź do g4. skoczek atakuje f2 i, co najważniejsze, chroni h2."
         },
-        "3": {
+        "4": {
           "0": "Zajmij centrum i zaproś sycylijską walkę.",
           "2": "Natychmiast naciśnij c-pionek i wyzwij czarne, aby otworzyły grę.",
           "4": "Zaproponuj c-pionek; prędkość ma tutaj większe znaczenie niż materiał.",
@@ -87,7 +92,7 @@
           "16": "Najpierw zaatakuj hetman. To bezpieczny ruch, który traper ma nadzieję, że przegapisz.",
           "18": "Jedź środkiem do przodu dopiero po rozbrojeniu pomysłu na krycie."
         },
-        "4": {
+        "6": {
           "0": "Zdobądź centrum i zaproś Open Sicilian.",
           "2": "Rozwijaj się z naciskiem na d4 i e5.",
           "4": "Otwórz środek przed współrzędną Blacka figury.",
@@ -97,7 +102,7 @@
           "12": "Zamień skoczki, aby przerwa w pliku d i e5 stała się wymuszona.",
           "14": "Naciśnij e5. pionek jest przynętą otwierającą drogę czarnym do hetman."
         },
-        "7": {
+        "9": {
           "1": "Wybierz Sycylijczyka i walcz asymetrycznie.",
           "3": "Wspieraj centrum i utrzymuj elastyczność swojej struktury.",
           "5": "Wymiana na środku, gdy biały ją otworzy.",
@@ -107,7 +112,7 @@
           "13": "Odzyskaj i zachowaj zwarty środek.",
           "15": "Zaatakuj goniec i odrzuć pionek. To jest bezpieczna droga."
         },
-        "8": {
+        "11": {
           "0": "Otwórz grę i zaproś do walki Smith-Morra.",
           "2": "Natychmiast naciśnij c-pionek i przyspiesz otwieranie.",
           "4": "Zaoferuj flankę pionek dla szybkiego rozwoju.",
@@ -115,7 +120,7 @@
           "8": "Skieruj goniec bezpośrednio na f7, zanim czarne zakończą wywoływanie.",
           "10": "Naciśnij e5. Jeśli czarny go złapie, hetman i król znajdą się w aktach D."
         },
-        "11": {
+        "14": {
           "1": "Spotkaj się na e4 z Sycylijczykiem i podejmij ostrą walkę.",
           "3": "Wymień centralny pionek, gdy zostaniesz zakwestionowany.",
           "5": "Zaakceptuj gambit, ale traktuj rozwój jako swój pierwszy obowiązek.",
@@ -124,13 +129,13 @@
           "11": "Wycofaj się i odrzuć pionek. skoczek pozostaje elastyczny, a sprawa pozostaje zamknięta.",
           "13": "Odbij dopiero, gdy białe uwolnią centralne napięcie."
         },
-        "12": {
+        "16": {
           "1": "Wybierz Sycylijczyka i zaproś na pokaz skrzydeł White'a.",
           "3": "Zaakceptuj pierwszy pionek; środek jest ważniejszy niż flanka.",
           "5": "Uderz natychmiast w środek za pomocą k5.",
           "7": "Odbij za pomocą hetman i umieść go na śmiercionośnej przekątnej."
         },
-        "15": {
+        "19": {
           "0": "Wybierz centrum, zanim podejmiesz jakąkolwiek przygodę ze skrzydłami.",
           "2": "Oferuj pionek tylko wtedy, gdy zyskasz na to otwarte linie.",
           "4": "Zaoferuj drugi pionek tylko dlatego, że kupuje otwarte linie i rozwój.",
@@ -138,7 +143,7 @@
           "8": "Najpierw się rozwijaj. Przykryj e5 i zachowaj a1 wieża przed dotknięciem b4.",
           "10": "Umieść goniec na dłuższej przekątnej i zakończ bezpieczną konfigurację."
         },
-        "16": {
+        "21": {
           "1": "Zagraj w kolejność ruchów Najdorfa: elastyczna, ostra i gotowa na b2.",
           "3": "Wspieraj e5 i trzymaj się uczciwie skoczek białych.",
           "5": "Wymień na środku przed zatwierdzeniem swojej królowej.",
@@ -148,7 +153,7 @@
           "13": "Oko b2. pionek zostaje zatruty tylko wtedy, gdy białe znają dokładne antidotum.",
           "15": "Weź pionek i przeciągnij hetman daleko od domu."
         },
-        "19": {
+        "24": {
           "0": "Zajmij środek i rzuć wyzwanie bezpośrednio Sycylijczykowi.",
           "2": "Przed otwarciem centrum opracuj skoczek.",
           "4": "Otwórz grę, gdy hetman czarnych śpi.",
@@ -162,7 +167,7 @@
         }
       },
       "theirNotes": {
-        "0": {
+        "1": {
           "0": "Białe zajmują centrum i zachęcają do natychmiastowej konfrontacji.",
           "2": "D4 uderza w twoje c-pionek, zanim będziesz mógł skonsolidować.",
           "4": "C3 to oferta Morry: jeden pionek dla otwartych plików i szybkości.",
@@ -173,7 +178,7 @@
           "14": "Qe2 obsługuje e5 i łączy wieże, ale hetman staje się celem taktycznym.",
           "16": "H3 próbuje kopnąć Twój skoczek bez sprawdzania geometrii krycia."
         },
-        "3": {
+        "4": {
           "1": "Czarny wybiera sycylijską nierównowagę.",
           "3": "Czarne akceptują centralną wymianę i zapraszają do zagrania.",
           "5": "Czarny akceptuje pionek i stara się przetrwać Twoją przewagę w rozwoju.",
@@ -184,7 +189,7 @@
           "15": "Ng4 jest przynętą: h3 wygląda naturalnie, ale pomija siatkę hetman i skoczek.",
           "17": "Qb8 zapisuje hetman, zachowując presję taktyczną."
         },
-        "4": {
+        "6": {
           "1": "Czarne wybierają Sycylijczyka i walczą ze środkiem.",
           "3": "D6 obsługuje e5 i przygotowuje elastyczną konfigurację.",
           "5": "Czarne wymiany, aby zmniejszyć środkową przestrzeń białych.",
@@ -194,7 +199,7 @@
           "13": "Bxc6 utrzymuje figury w centrum, ale pozostawia hetman i król w tym samym pliku.",
           "15": "dxe5 wygrywa pionek i nie zauważa, że ​​f7 stało się decydującym celem."
         },
-        "7": {
+        "9": {
           "0": "Białe zajmują środek jako pierwsze.",
           "2": "Nf3 rozwija i atakuje twoją strukturę pionek.",
           "4": "D4 otwiera pozycję, zanim jesteś w pełni rozwinięty.",
@@ -204,7 +209,7 @@
           "12": "Nxc6 uszkadza Twoją konstrukcję.",
           "14": "E5 to przynęta: dxe5 otwiera fatalny plik d."
         },
-        "8": {
+        "11": {
           "1": "Czarny odpowiada Sycylijczykiem.",
           "3": "Czarny akceptuje centralną wymianę.",
           "5": "Czarne podejmują gambit pionek i mają nadzieję na konsolidację.",
@@ -212,7 +217,7 @@
           "9": "Nf6 atakuje pionek i wygląda na prosty rozwój.",
           "11": "dxe5 bierze przynętę i otwiera plik d."
         },
-        "11": {
+        "14": {
           "0": "Białe otwierają centrum i zapraszają do walki sycylijskiej.",
           "2": "D4 uderza w twoje c-pionek, zanim będziesz mógł skonsolidować.",
           "4": "C3 to oferta Smith-Morra: a pionek dotyczący szybkości.",
@@ -221,14 +226,14 @@
           "10": "E5 to przynęta, która kusi dxe5.",
           "12": "exd6 otwiera linie, ale twój król nie jest już powiązany z plikiem D."
         },
-        "12": {
+        "16": {
           "0": "Białe zajmują środek jako pierwsze.",
           "2": "Wing Gambit odbija twoje c-pionek i próbuje otworzyć stronę królową.",
           "4": "A3 oferuje drugi pionek do otwarcia pliku a.",
           "6": "exd5 otwiera centrum i zaprasza Twój hetman do przodu.",
           "8": "axb4 to zachłanne odzyskanie: pozostawia król i wieża na tej samej przekątnej."
         },
-        "15": {
+        "19": {
           "1": "Czarny wybiera Sycylijczyka.",
           "3": "Czarne zgadzają się i pytają, czy Twoje skrzydło pionek naprawdę ma znaczenie.",
           "5": "D5 kontrataków w środku.",
@@ -236,7 +241,7 @@
           "9": "E5 zajmuje centralną przestrzeń, gdy jesteś jeszcze niezagospodarowany.",
           "11": "Nc6 rozwija i zwiększa ciśnienie."
         },
-        "16": {
+        "21": {
           "0": "Biały zaczyna od najbardziej naturalnego, centralnego twierdzenia.",
           "2": "Nf3 rozwija i atakuje Twoje centrum.",
           "4": "D4 otwiera grę, gdy twoja hetmanowska strona jest nierozwinięta.",
@@ -247,7 +252,7 @@
           "14": "Qd2 celowo pozostawia b2 jako przynętę.",
           "16": "Be2 wygląda na spokojny rozwój, ale zapomina o wieża na a1."
         },
-        "19": {
+        "24": {
           "1": "Czarny wybiera Sycylijczyka.",
           "3": "D6 utrzymuje elastyczną pozycję.",
           "5": "Czarny wymienia i zmniejsza twoją centralną obecność.",
@@ -264,68 +269,73 @@
       "title": "Pułapki sycylijskie II",
       "intro": "Pięć kolejnych sycylijskich pułapek: sztuczki z kolejnością ruchu Smoka i Przyspieszonego Smoka, Alapin i Grand Prix luźne gońce oraz złamanie pinu Kan. Poznaj ostrzeżenie, cios i antidotum.",
       "steps": [
+        "Białe mogą odwrócić sytuację przez Bb5+: szach wymusza zasłonę, a potem Qxg4 po prostu zdobywa odsłoniętego skoczka. Uważaj na ...Ng4, zanim czarne zroszują lub wesprą skoczka. Zapobiegasz temu przez Bg7 i roszadę przed atakiem na gońca.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarny chce nękać Twój goniec za pomocą Ng4. Dlaczego ten skok do skoczek jest przedwczesny?",
         "Czarne za wcześnie wskoczyły na g4. Uruchom pułapkę Smoka goniec.",
-        "Teraz, jako czarne, pamiętajcie o zasadzie Smoka: najpierw bezpieczne goniec do g7 i król, potem pomyślcie o ataku na e3.",
+        "Teraz czarnymi stosuj zasadę Smoka: najpierw goniec na g7 i bezpieczny król, potem myśl o ataku na e3.",
+        "Czarny pion c4 łapie gońca na d3: po pustym szachu Qa4+ b5 go zasłania, a cxd3 zgarnia figurę. Uważaj na gońca bez odwrotu, gdy pion już go atakuje. Zapobiegasz temu przez Be2, wybierając bezpieczeństwo zamiast bezcelowego szacha.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Białe widzą czek hetman na a4. Dlaczego czek jest iluzją?",
         "Białe wybrały pusty czek hetman. Uruchom pułapkę Alapina goniec.",
-        "Teraz broń się białymi z pamięci: kiedy ...c4 atakuje goniec, wybierz Be2 zamiast czeku, który niczego nie oszczędza.",
+        "Teraz broń się białymi: gdy ...c4 atakuje gońca, wybierz Be2 zamiast szacha, który niczego nie ratuje.",
+        "Czarny hetman może wejść na a5 z szachem, a potem uderzyć w niebronionego gońca na b5; spokojny rozwój nie da ci czasu, by go uratować. Uważaj na gońca b5 pozostawionego bez obrony po tym, jak pion c bije na d4. Zapobiegasz temu ruchem a4, najpierw zabezpieczając przestrzeń na skrzydle hetmańskim.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Białe chcą spokojnego, rozwijającego się ruchu d3. Jaka cecha taktyczna sprawia, że ​​jest nieostrożny?",
         "Białe zagrały automatyczne d3. Uruchom pułapkę Grand Prix goniec.",
-        "Teraz odsuń białe od pułapki z pamięci: po Ne2 zagraj a4 i zabezpiecz goniec przed spokojnym rozwojem.",
+        "Teraz wyprowadź białe z pułapki: po Ne2 zagraj a4 i zabezpiecz gońca przed spokojnym rozwojem.",
+        "Ruch Qb6 czarnych atakuje b2, a gdy skoczek z d4 się ruszy, także gońca na e3 przez otwartą przekątną. Uważaj na f3 zagrane z przyzwyczajenia, gdy zarówno b2, jak i e3 są niebronione. Zapobiegasz temu ruchem Bb3, usuwając się na bok, zanim stracisz tempo na f3.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Białe chcą standardowego jugosłowiańskiego ruchu f3. Dlaczego zawodzi dokładnie w tej pozycji?",
         "Białe grały na pamięć f3. Uruchom pułapkę Przyspieszonego Smoka hetman.",
-        "Teraz chroń białe przed pamięcią: w Accelerated Dragon włóż goniec na b3, zanim wydasz tempo na f3.",
+        "Teraz chroń białe: w przyspieszonym smoku schowaj gońca na b3, zanim stracisz tempo na f3.",
+        "Czarne wykorzystują związanie skoczka c3, by e4 stał się nie do obrony: Nf6 i d5 uderzają w centrum, a związany skoczek nie może naprawdę odbić. Uważaj na Bb4 wiążącego obrońcę, gdy twój ruch hetmanem tylko udaje pomoc. Zapobiegasz temu ruchem Bd2, natychmiast zrywając związanie.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Biały chce połączyć figury z Qd2. Dlaczego ten naturalny ruch wciąż zawodzi taktycznie?",
         "Białe pozostawiły szpilkę przy życiu za pomocą Qd2. Uruchom centralną pułapkę Kan.",
-        "Teraz wybierz bezpieczną drogę białych z pamięci: kiedy Kan goniec wpisz c3, odpowiedz na szpilkę za pomocą Bd2 przed dotknięciem hetman."
+        "Teraz wybierz bezpieczną drogę białymi: gdy goniec w wariancie Kana wiąże c3, odpowiedz na związanie Bd2, zanim ruszysz hetmana."
       ],
       "why": {
-        "1": "Skoczek nie jest jeszcze bezpieczny, ponieważ Czarny nie ma jeszcze roszada. Bb5+ wymusza blok, po którym białe mogą po prostu zebrać skoczek na g4.",
-        "2": "Bb5+! zmienia temat poprzez sprawdzenie. Kiedy goniec blokuje na d7, Qxg4 wygrywa skoczek, który myślał, że atakuje.",
-        "5": "Qa4+ wykonuje ruch, podczas gdy goniec pozostaje atakowany. Czarne bloki z b5, hetman muszą się wycofać, a cxd3 zbiera figura.",
-        "6": "...b5! jest zarówno blokiem, jak i tarczą dla pionek. Po wycofaniu się hetman ...cxd3 od razu wygrywa goniec.",
-        "9": "Goniec na b5 jest luźny i otwarcie przekątnej pozwala czarnym hetman na wykonanie szacha wzdłuż a5-e1. Zablokowanie czeku nie chroni goniec.",
-        "10": "Qa5+! to podwójny atak. Białe muszą odpowiedzieć na czek, a następnie Qxb5 usuwa luźny goniec.",
-        "13": "F3 broni pionek, ale nie goniec. Qb6 tworzy podwójny atak i nawet wymiana na c6 pozostawia czarne zbierające e3 z szachem.",
-        "14": "Qb6! traci dwa punkty. Po Nxc6, Qxe3+ najpierw wygrywa goniec, a obrażenia królowej pojawiają się później.",
-        "17": "Qd2 wygląda jak wzmocnienie, ale c3 skoczek jest nadal przypięty. Czarnych gra...Nf6 i...d5 oraz e4 nie da się tak naprawdę obronić.",
-        "18": "...d5! jest kluczową przerwą. C3 skoczek nie może się ruszyć z powodu kręgla, więc czarne wygrywają środkowy pionek."
+        "2": "Skoczek nie jest jeszcze bezpieczny, ponieważ Czarny nie ma jeszcze roszada. Bb5+ wymusza blok, po którym białe mogą po prostu zebrać skoczek na g4.",
+        "3": "Bb5+! zmienia temat poprzez sprawdzenie. Kiedy goniec blokuje na d7, Qxg4 wygrywa skoczek, który myślał, że atakuje.",
+        "7": "Qa4+ wykonuje ruch, podczas gdy goniec pozostaje atakowany. Czarne bloki z b5, hetman muszą się wycofać, a cxd3 zbiera figura.",
+        "8": "...b5! jest zarówno blokiem, jak i tarczą dla pionek. Po wycofaniu się hetman ...cxd3 od razu wygrywa goniec.",
+        "12": "Goniec na b5 jest luźny i otwarcie przekątnej pozwala czarnym hetman na wykonanie szacha wzdłuż a5-e1. Zablokowanie czeku nie chroni goniec.",
+        "13": "Qa5+! to podwójny atak. Białe muszą odpowiedzieć na czek, a następnie Qxb5 usuwa luźny goniec.",
+        "17": "F3 broni pionek, ale nie goniec. Qb6 tworzy podwójny atak i nawet wymiana na c6 pozostawia czarne zbierające e3 z szachem.",
+        "18": "Qb6! traci dwa punkty. Po Nxc6, Qxe3+ najpierw wygrywa goniec, a obrażenia królowej pojawiają się później.",
+        "22": "Qd2 wygląda jak wzmocnienie, ale c3 skoczek jest nadal przypięty. Czarnych gra...Nf6 i...d5 oraz e4 nie da się tak naprawdę obronić.",
+        "23": "...d5! jest kluczową przerwą. C3 skoczek nie może się ruszyć z powodu kręgla, więc czarne wygrywają środkowy pionek."
       },
       "options": {
-        "1": [
+        "2": [
           "Sprawdzenie Zwischenzuga na b5 powoduje zawieszenie skoczek",
-          "Skoczek atakuje dwukrotnie e3",
-          "W goniec White'a nie ma żadnego odwrotu"
+          "Czarny hetman może bronić g4 wzdłuż czwartej linii poziomej po szachu",
+          "Białe muszą najpierw ruszyć gońcem, więc skoczek może się wycofać"
         ],
-        "5": [
+        "7": [
           "B5 blokuje czek i pozostawia d3 goniec uwięziony przez pionek",
-          "Czek natychmiast wygrywa hetman czarnych",
-          "Hetman na d5 jest przypięty do król"
+          "Czarny hetman stoi odsłonięty na d5, więc szach zmusza go do odejścia od piona c4",
+          "Białe mogą w następnym ruchu zaatakować piona przez Be2, więc ruch hetmanem nic nie traci"
         ],
-        "9": [
+        "12": [
           "Qa5+ sprawdza król i atakuje niebronione b5 goniec",
-          "Goniec czarnych jest uwięziony na g7",
-          "Skoczek na e2 jest już odporny na zbicie"
-        ],
-        "13": [
-          "Qb6 atakuje jednocześnie b2 i niedostatecznie bronione e3 goniec",
-          "Czarne już dają mata białym",
-          "G7 goniec jest przypięty do król"
+          "Skoczek na e2 kontroluje c3, więc czarne nie mogą wykorzystać szacha z a5",
+          "Białe mogą odbić hetmanem na b5, więc goniec nie jest niebroniony"
         ],
         "17": [
+          "Qb6 atakuje jednocześnie b2 i niedostatecznie bronione e3 goniec",
+          "Wymiana skoczków białych na c6 zyskuje tempo, więc czarne nie mogą zaatakować e3",
+          "Goniec na e3 jest broniony przez hetmana, więc zagrożony jest tylko b2"
+        ],
+        "22": [
           "Przypięty c3 skoczek nie może obronić e4, więc przełamanie ...d5 wygrywa pionek",
-          "Hetman czarnych jest już uwięziony",
-          "Goniec na b4 zawiesza się bez powodu"
+          "Białe mogą wzmocnić e4 przez f3, więc związanie tylko kosztuje czarne czas",
+          "Gońca na b4 można przegonić przez a3, zanim wpłynie na centrum"
         ]
       },
       "notes": {
-        "0": {
+        "1": {
           "0": "Zajmij centrum i zaproś strukturę Smoka.",
           "2": "Rozwijaj skoczek, atakując centralne ciemne kwadraty.",
           "4": "Otwórz pozycję, zanim fianchetto czarnych będzie gotowe.",
@@ -333,7 +343,7 @@
           "8": "Wesprzyj skoczek i przygotuj szybką grę w figura.",
           "10": "Opracuj goniec tam, gdzie wydaje się on bezbronny. Ta wrażliwość jest przynętą."
         },
-        "3": {
+        "4": {
           "1": "Wybierz Sycylijczyka i zaakceptuj ostrą, centralną walkę.",
           "3": "Zachowaj elastyczność konstrukcji i wspieraj centralne przerwy.",
           "5": "Zamień, gdy białe otworzą środek.",
@@ -342,7 +352,7 @@
           "11": "Najpierw dokończ fianchetto; goniec na e3 może poczekać.",
           "13": "Roszada przed rozpoczęciem jakiegokolwiek skoczek nękania."
         },
-        "4": {
+        "6": {
           "1": "Wybierz Sycylijczyka i zaproś antysycylijskie ustawienie białych.",
           "3": "Kontratak w środku, zanim c3 i d4 staną się ścianą.",
           "5": "Odzyskaj za pomocą hetman; aktywność rekompensuje wczesny ruch hetman.",
@@ -350,7 +360,7 @@
           "9": "Rozwijaj skoczek i naciskaj na centrum.",
           "11": "Naciśnij c-pionek na goniec. pionek jest wyzwalaczem pułapki."
         },
-        "7": {
+        "9": {
           "0": "Wybierz Alapina i zachowaj zwarty środek.",
           "2": "Przygotuj d4 bez wchodzenia na teoretyczne pole minowe.",
           "4": "Zamień środkowy pionek i zatwierdź hetman.",
@@ -359,7 +369,7 @@
           "10": "Rozwijaj się aktywnie, ale śledź atak c-pionek.",
           "12": "Odsuń się skromnie. Sejf goniec jest wart więcej niż bezsensowna kontrola."
         },
-        "8": {
+        "11": {
           "1": "Wybierz Sycylijczyka i zaproś White'a, aby pokazał plan Grand Prix.",
           "3": "Rozwiń skoczek w kierunku środkowych ciemnych kwadratów.",
           "5": "Fianchetto i wywarł długi ukośny nacisk na środek białych.",
@@ -368,7 +378,7 @@
           "11": "Odbij za pomocą c-pionek, cofając skoczek białych.",
           "13": "Przygotuj rozwój, podczas gdy b5 goniec po cichu brakuje ochrony."
         },
-        "11": {
+        "14": {
           "0": "Wybierz celowo strukturę Grand Prix.",
           "2": "Opracuj skoczek przed popełnieniem f-pionek.",
           "4": "Zdobądź miejsce na skrzydle królewskim i zadeklaruj swój plan ataku.",
@@ -378,7 +388,7 @@
           "12": "Zamiast udawać, że szpilka nadal działa, wycofaj się i przeorganizuj.",
           "14": "Najpierw zabezpiecz miejsce przy królowej; nie otwieraj niedbale przekątnej a5."
         },
-        "12": {
+        "16": {
           "1": "Użyj rozkazu ruchu Przyspieszonego Smoka i miej dostępne ...d5.",
           "3": "Natychmiast Fianchetto i naciskaj na środek z g7.",
           "5": "Ukończ dom goniec na długiej przekątnej.",
@@ -387,7 +397,7 @@
           "11": "Atakuj e4 i dokończ konfigurację Smoka.",
           "13": "Roszada przed uderzeniem; strzał taktyczny wymaga bezpieczeństwa król."
         },
-        "15": {
+        "19": {
           "0": "Zajmij centrum i rzuć wyzwanie Sycylijczykowi.",
           "2": "Przed otwarciem stanowiska opracuj skoczek.",
           "4": "Otwórz środek, podczas gdy Black spędza czas na fianchetto.",
@@ -397,7 +407,7 @@
           "12": "Skieruj goniec na f7.",
           "14": "Najpierw odsuń się. Bezpieczny kwadrat zapobiega podwójnemu atakowi ...Qb6."
         },
-        "16": {
+        "21": {
           "1": "Wybierz elastyczny Kan: opóźnij zobowiązania i obserwuj konfigurację białych.",
           "3": "Wspieraj centrum bez blokowania goniec.",
           "5": "Wymień, gdy białe otworzą grę.",
@@ -405,7 +415,7 @@
           "9": "Połącz hetman ze środkiem i przygotuj kontrę.",
           "11": "Przypnij skoczek; pin to bateria taktyczna."
         },
-        "19": {
+        "24": {
           "0": "Weź środek przeciwko elastycznemu Kan.",
           "2": "Opracuj przed zatwierdzeniem swojej centralnej struktury.",
           "4": "Otwórz grę, gdy czarne pozostają nierozwinięte.",
@@ -416,7 +426,7 @@
         }
       },
       "theirNotes": {
-        "0": {
+        "1": {
           "1": "Czarne wybierają sycylijski kontratak.",
           "3": "D6 utrzymuje elastyczną pozycję i wspiera e5.",
           "5": "Czarne wymiany, aby zmniejszyć przestrzeń centralną.",
@@ -424,7 +434,7 @@
           "9": "G6 przygotowuje Smoka goniec.",
           "11": "Ng4 zbyt wcześnie goni za goniec i zapomina, że ​​król jest wciąż w środku."
         },
-        "3": {
+        "4": {
           "0": "Białe zajmują środek.",
           "2": "Nf3 rozwija się podczas ataku na centralne place.",
           "4": "D4 szybko otwiera pozycję.",
@@ -433,7 +443,7 @@
           "10": "Be3 przygotowuje konfigurację ataku w stylu jugosłowiańskim.",
           "12": "F3 wzmacnia e4 i przygotowuje późniejszą burzę pionek."
         },
-        "4": {
+        "6": {
           "0": "Białe jako pierwsze zajmują środek.",
           "2": "C3 przygotowuje d4, nie pozwalając na otwarcie Sycylijczyka.",
           "4": "exd5 usuwa centralny punkt oparcia.",
@@ -442,7 +452,7 @@
           "10": "Bd3 rozwija się aktywnie, ale wkracza w cel c-pionek.",
           "12": "Qa4+ to kuszący czek, który nie robi nic, aby uratować goniec."
         },
-        "7": {
+        "9": {
           "1": "Czarny wybiera Sycylijczyka.",
           "3": "D5 natychmiast kontratakuje twój środek.",
           "5": "Qxd5 centralizuje hetman wcześnie.",
@@ -451,7 +461,7 @@
           "11": "C4 podjeżdża pod Twój goniec.",
           "13": "B5 obsługuje pionek i zyskuje przestrzeń po stronie hetmańskiej."
         },
-        "8": {
+        "11": {
           "0": "Białe zajmują środek.",
           "2": "Nc3 rozpoczyna konfigurację Grand Prix.",
           "4": "F4 deklaruje zamiar ataku po skrzydle królewskim.",
@@ -461,7 +471,7 @@
           "12": "Ne2 wycofuje skoczek do bierności.",
           "14": "D3 to automatyczny rozwój, który zapomina o luźnym goniec na b5."
         },
-        "11": {
+        "14": {
           "1": "Czarny odpowiada Sycylijczykiem.",
           "3": "Nc6 rozwija się w kierunku centrum.",
           "5": "G6 przygotowuje fianchetto.",
@@ -470,7 +480,7 @@
           "11": "cxd4 cofa Twój skoczek.",
           "13": "E6 przygotowuje spokojny rozwój."
         },
-        "12": {
+        "16": {
           "0": "Białe jako pierwsze zajmują środek.",
           "2": "Nf3 rozwija się naturalnie.",
           "4": "D4 otwiera środek przeciwko twojemu fianchetto.",
@@ -480,7 +490,7 @@
           "12": "Bc4 patrzy na f7, ale pozostawia e3 w zależności od dokładnych obliczeń.",
           "14": "F3 z przyzwyczajenia podpiera e4 i zapomina o luźnym goniec na e3."
         },
-        "15": {
+        "19": {
           "1": "Czarny wybiera Sycylijczyka.",
           "3": "G6 przygotowuje Smoka goniec.",
           "5": "Bg7 szybko kończy fianchetto.",
@@ -489,7 +499,7 @@
           "11": "Nf6 atakuje Twój e-pionek.",
           "13": "O-O zabezpiecza król przed taktyką."
         },
-        "16": {
+        "21": {
           "0": "Białe zajmują środek.",
           "2": "Nf3 rozwija się naturalnie.",
           "4": "D4 otwiera grę, zanim jesteś w pełni rozwinięty.",
@@ -498,7 +508,7 @@
           "10": "Be3 rozwija goniec bez adresowania pinów.",
           "12": "Qd2 łączy ciężki figury, ale nie łamie pinu na c3."
         },
-        "19": {
+        "24": {
           "1": "Czarny wybiera Sycylijczyka.",
           "3": "E6 utrzymuje strukturę elastyczną.",
           "5": "cxd4 ogranicza Twoją centralną obecność.",
@@ -512,68 +522,73 @@
       "title": "Pułapki francuskie i Caro",
       "intro": "Pięć karzących pułapek Francuzów i Caro-Kann: luźny hetmany, grecki prezent, stłumiony mat i ofiara dwójki skoczki. Poznaj konfigurację, alarm i antidotum.",
       "steps": [
+        "Białe najpierw usuwają skoczka z d4, a potem przez Bb5+ odcinają czarnego hetmana od króla i go zdobywają. Uważaj, by hetman nie stanął niebroniony na d4, gdy dostępny jest szach z b5. Zapobiegasz temu ruchem Bd7, osłaniając szach przed biciem.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne najwyraźniej mogą wygrać d4 z Nxd4. Jaki jest taktyczny znak ostrzegawczy?",
         "Czarne złapały d4 pionek. Uruchom zaawansowaną francuską pułapkę hetman.",
-        "Teraz wybierz bezpieczną drogę czarnych z pamięci: zagraj Bd7 przed dotknięciem d4, a pułapka sprawdzająca zniknie.",
+        "Teraz wybierz bezpieczną drogę czarnymi: zagraj Bd7, zanim ruszysz d4, a pułapka z szachem znika.",
+        "Białe wymieniają obrońcę f6, a potem Qe4 jednym ruchem atakuje h7 i wieżę a8 po długiej przekątnej. Uważaj na b6 otwierające tę przekątną, gdy twój skoczek królewski wciąż może zostać zabity. Zapobiegasz temu ruchem c5, uderzając w centrum bez odsłaniania a8.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne chcą standardowego fianchetto po stronie hetmańskiej z b6. Co sprawia, że ​​wyczucie czasu jest niebezpieczne?",
         "Czarne zagrały automatyczne b6. Wykonaj klasyczny podwójny atak francuski.",
-        "Teraz unikaj pułapki, grając Czarnymi z pamięci: najpierw zerwij z c5, a nie b6, tak aby a8 nigdy nie stało się prezentem.",
+        "Teraz uniknij pułapki czarnymi: najpierw podważ centrum przez c5, nie b6, a a8 nigdy nie stanie się prezentem.",
+        "Goniec białych na d3 i skoczki wokół skrzydła królewskiego umożliwiają Bxh7+, wyciągając twojego króla pod Ng5+ i matową nagonkę. Uważaj na roszadę tylko dlatego, że jest dozwolona, gdy h7 jest pod bezpośrednim ostrzałem. Zapobiegasz temu ruchem f6, atakując e5 przed roszadą.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne mogą roszada zapewnić sobie pozorne bezpieczeństwo. Dlaczego strona królewska wcale nie jest bezpieczna?",
         "Czarny roszada z przyzwyczajenia. Wiosna greckiego prezentu Tarrascha.",
-        "Teraz broń się jako czarne z pamięci: wykonaj ruch król za pomocą f6 i zaatakuj łańcuch, zanim w ogóle pomyślisz o roszada.",
+        "Teraz broń się czarnymi: odpowiedz na ruch króla posunięciem f6 i zaatakuj łańcuch pionów, zanim w ogóle pomyślisz o roszadzie.",
+        "Skoczek białych może skoczyć z e4 na d6 z matem, bo twoje własne figury otaczają króla, a Qe2 wiąże pionka e7. Uważaj na Ngf6, które zamyka królowi ostatnie pole ucieczki. Zapobiegasz temu przez Ndf6 – skoczek z d7 atakuje e4.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne chcą rozwinąć drugi skoczek na f6. Dlaczego ten kwadrat jest tutaj fatalny?",
         "Czarny rozwinął zły skoczek. Dostarcz Caro-Kann zduszony mat.",
-        "Teraz unikaj mat jako czarnych z pamięci: d7 skoczek przechodzi do f6, nigdy g8 skoczek.",
+        "Teraz uniknij mata czarnymi: na f6 idzie skoczek z d7, nigdy skoczek z g8.",
+        "Skoczek, goniec i hetman białych zbiegają się na f7: Nxf7 odsłania króla, a potem Qxe6+ i Qf7 kończą matem. Uważaj na rutynowe Bg7, gdy f7 broni wciąż tylko król. Zapobiegasz temu przez Qe7, włączając hetmana do obrony.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Black jest gotowy do zakończenia prac nad Bg7. Jaka cecha sprawia, że ​​ten ruch jest zbyt powolny?",
         "Czarny opracował goniec zbyt późno. Wiosna Dwóch skoczki ofiara.",
-        "Teraz broń się jako czarne z pamięci: przed rutynowym rozwojem dodaj hetman do f7 i e6 za pomocą Qe7."
+        "Teraz broń się czarnymi: przed rutynowym rozwojem dołącz hetmana do obrony f7 i e6 ruchem Qe7."
       ],
       "why": {
-        "1": "Przechwytywanie wygląda na wolne tylko dlatego, że skoczek zostaje odzyskany. Kiedy hetman wyląduje na d4, Bb5+ używa otwartej przekątnej, aby oddzielić hetman i król.",
-        "2": "Najpierw usuń skoczek, a następnie użyj Bb5+, aby wymusić sprawdzenie król. Kiedy dym się rozwieje, białe przejmują hetman czarnych.",
-        "5": "Ciche pozycje nadal wymagają taktyki. Gdy f6 skoczek zniknie, Qe4 tworzy zagrożenie matujące i atakuje wieża za otwartą przekątną.",
-        "6": "Bxf6 usuwa obrońcę, następnie Qe4 grozi mat na h7 i wieża na a8. Czarne nie mogą odpowiedzieć czysto na oba ataki.",
-        "9": "Czek tak naprawdę nie sprawił Whiteowi kłopotu. Tymczasem Bxh7+, po którym następuje Ng5+, ujawnia król czarnych, zanim para hetmanów figury może pomóc.",
-        "10": "Bxh7+! przeciąga król. Po Kxh7, Ng5+ rozpoczyna polowanie na krycie, a następnie Qd3, ponieważ zwykła trasa Qh5 jest zablokowana.",
-        "13": "Po Ngf6 król zostaje otoczony przez własną armię. Nd6 to mat, ponieważ przypięty e7 pionek nie może przechwycić skoczek.",
-        "14": "Nd6# to czyste uduszenie: hetman, goniec, skoczki i pionki blokują król, podczas gdy Qe2 sprawia, że ​​e7 jest przypiętym obrońcą.",
-        "17": "Czarny spędził kilka tempów na ratowaniu jasnego kwadratu goniec. Tymczasem białe zbudowały bezpośredni atak, a f7 broni się jedynie za pomocą król.",
-        "18": "Nxf7! usuwa schronienie król. Qxe6+ cofa król, a Qf7 to mat, ponieważ h7 goniec nie może pomóc."
+        "2": "Przechwytywanie wygląda na wolne tylko dlatego, że skoczek zostaje odzyskany. Kiedy hetman wyląduje na d4, Bb5+ używa otwartej przekątnej, aby oddzielić hetman i król.",
+        "3": "Najpierw usuń skoczek, a następnie użyj Bb5+, aby wymusić sprawdzenie król. Kiedy dym się rozwieje, białe przejmują hetman czarnych.",
+        "7": "Ciche pozycje nadal wymagają taktyki. Gdy f6 skoczek zniknie, Qe4 tworzy zagrożenie matujące i atakuje wieża za otwartą przekątną.",
+        "8": "Bxf6 usuwa obrońcę, następnie Qe4 grozi mat na h7 i wieża na a8. Czarne nie mogą odpowiedzieć czysto na oba ataki.",
+        "12": "Czek tak naprawdę nie sprawił Whiteowi kłopotu. Tymczasem Bxh7+, po którym następuje Ng5+, ujawnia król czarnych, zanim para hetmanów figury może pomóc.",
+        "13": "Bxh7+! przeciąga król. Po Kxh7, Ng5+ rozpoczyna polowanie na krycie, a następnie Qd3, ponieważ zwykła trasa Qh5 jest zablokowana.",
+        "17": "Po Ngf6 król zostaje otoczony przez własną armię. Nd6 to mat, ponieważ przypięty e7 pionek nie może przechwycić skoczek.",
+        "18": "Nd6# to czyste uduszenie: hetman, goniec, skoczki i pionki blokują król, podczas gdy Qe2 sprawia, że ​​e7 jest przypiętym obrońcą.",
+        "22": "Czarny spędził kilka tempów na ratowaniu jasnego kwadratu goniec. Tymczasem białe zbudowały bezpośredni atak, a f7 broni się jedynie za pomocą król.",
+        "23": "Nxf7! usuwa schronienie król. Qxe6+ cofa król, a Qf7 to mat, ponieważ h7 goniec nie może pomóc."
       },
       "options": {
-        "1": [
+        "2": [
           "Hetman pozostanie luźny na d4, podczas gdy Bb5+ daje zwycięski czek",
-          "Czarny skoczek atakuje f3",
-          "Środek białych jest trwale uszkodzony"
+          "Czarny hetman może się wycofać wzdłuż linii d, więc bicie jest bezpieczne",
+          "Goniec białych musi najpierw opuścić d3, więc czarne zyskują czas na koordynację"
         ],
-        "5": [
+        "7": [
           "Po wymianie skoczek, Qe4 trafia zarówno h7, jak i nagie a8 wieża",
-          "B6 pionek można natychmiast przechwycić",
-          "Hetman białych jest uwięziony na e2"
+          "Pion b6 kontroluje c5 i a5, więc długa przekątna nie jest naprawdę otwarta",
+          "Hetman białych jest za daleko od h7, więc jedynym celem jest wieża a8"
         ],
-        "9": [
+        "12": [
           "D3 goniec i oba skoczki są już umieszczone pod atakiem Greckiego Daru",
-          "Król białych na f1 kontroluje całą szachownicę",
-          "Hetman Blacka jest przypięty do król"
-        ],
-        "13": [
-          "Własny figury Blacka tłumi król, podczas gdy Qe2 przypina e7 pionek",
-          "Białe mogą wygrać skoczek prostym rozwidleniem pionek",
-          "Hetman na d8 już wisi"
+          "Czarny skoczek z c6 zdąży dojść na e7, by osłonić się przed poświęceniem na skrzydle królewskim",
+          "Król białych na f1 sprawia, że figury atakujące nie mogą się skoordynować do poświęcenia"
         ],
         "17": [
+          "Własny figury Blacka tłumi król, podczas gdy Qe2 przypina e7 pionek",
+          "Hetman z d8 może bić na d6, gdy skoczek da szacha",
+          "Czarne mogą odpowiedzieć na szacha ruchem króla na f8 bez strat"
+        ],
+        "22": [
           "Wszystkie skoczek, goniec i hetman zbiegają się na f7, zanim król będzie mógł mieć roszada",
-          "H7 goniec atakuje hetman białych",
-          "Czarny wieża już chroni f7"
+          "Pionek g6 kontroluje h5 i f5, więc białe nie zdołają skupić wystarczających sił na f7",
+          "Hetman czarnych broni f7 z d8, więc jednego dodatkowego atakującego można zignorować"
         ]
       },
       "notes": {
-        "0": {
+        "1": {
           "0": "Zajmij centrum i zaproś francuską walkę.",
           "2": "Zbuduj szeroki środek, zanim czarne będą mogły go osłabić.",
           "4": "Awansuj i zdobywaj przestrzeń; łańcuch staje się platformą ataku.",
@@ -582,7 +597,7 @@
           "10": "Umieść goniec na przekątnej sprawdzającej i zaproś do złapania pionek.",
           "12": "Odzyskaj spokojnie; figura na d4 jest przynętą, a nie zyskiem."
         },
-        "3": {
+        "4": {
           "1": "Wybierz Francuzów i cierpliwie walcz z przewagą przestrzenną białych.",
           "3": "Natychmiast zmierz się z centrum.",
           "5": "Podważ podstawę łańcucha pionek.",
@@ -593,7 +608,7 @@
           "15": "Teraz przechwytuj; ta sama taktyka już nie istnieje.",
           "17": "Wróć za pomocą hetman i ciesz się aktywną pozycją."
         },
-        "4": {
+        "6": {
           "0": "Otwórz centrum i zaproś klasycznych Francuzów.",
           "2": "Zajmij centrum przed wybraniem celów z figura.",
           "4": "Rozwijaj się naturalnie i naciskaj e5.",
@@ -604,7 +619,7 @@
           "14": "Rozwiń drugi skoczek bez zwalniania nacisku.",
           "16": "Przygotuj hetman, jednocześnie ukrywając zagrożenie."
         },
-        "7": {
+        "9": {
           "1": "Wybierz Francuzów i zaakceptuj centralną walkę.",
           "3": "Natychmiast skonkuruj z centrum White'a pionek.",
           "5": "Rozwiń skoczek z naciskiem na e4.",
@@ -615,7 +630,7 @@
           "15": "Roszada przed otwarciem linii Queenside.",
           "17": "Najpierw uderz w środek; długa przekątna pozostaje bezpiecznie zamknięta."
         },
-        "8": {
+        "11": {
           "0": "Wejdź do Tarrasch i zachowaj c-pionek wolny, aby wesprzeć centrum.",
           "2": "Zbuduj centralny duet.",
           "4": "Rozwijaj hetman skoczek skromnie i miej pod ręką c3.",
@@ -627,7 +642,7 @@
           "16": "Wymień i zachowaj strukturę centralną w stanie nienaruszonym.",
           "18": "Odsuń się od król; kontrola goniec jest przynętą, a nie problemem."
         },
-        "11": {
+        "14": {
           "1": "Wybierz Francuzów i przygotuj się do ataku na łańcuch białych.",
           "3": "Natychmiast zmierz się z centrum.",
           "5": "Rozwiń skoczek i naciśnij e5.",
@@ -639,14 +654,14 @@
           "17": "Najpierw sprawdź, ale nie zakładaj, że ruch król oznacza, że ​​jesteś bezpieczny.",
           "19": "Rzuć wyzwanie zaawansowanemu pionek przed roszada; nigdy nie przekazuj greckiego prezentu."
         },
-        "12": {
+        "16": {
           "0": "Wybierz centrum i zaproś klasyczną Caro-Kann.",
           "2": "Ukończ szeroką strukturę centralną.",
           "4": "Rozwijaj się broniąc e-pionek.",
           "6": "Odbij aktywnie; skoczek jest także parą figura.",
           "8": "Wsuń hetman za skoczek i potajemnie przypnij e7 pionek."
         },
-        "15": {
+        "19": {
           "1": "Wybierz Caro-Kann i zachowaj zwartą konstrukcję.",
           "3": "Rzuć wyzwanie centrum, zanim opracujesz gońce.",
           "5": "Wymień centralny pionek.",
@@ -654,7 +669,7 @@
           "9": "Użyj d7 skoczek, aby rzucić wyzwanie e4; nigdy nie blokuj własnego król w.",
           "11": "Odzyskaj i napraw przestrzeń oddechową król."
         },
-        "16": {
+        "21": {
           "0": "Zaproś Dwójkę skoczki Caro-Kann i rozwijaj się szybko.",
           "2": "Wspieraj centrum bez blokowania figury.",
           "4": "Opracuj drugi skoczek i zakończ konfigurację Dwóch skoczki.",
@@ -666,7 +681,7 @@
           "16": "Dodaj goniec do ataku f7.",
           "18": "Cofnij się z hetman i przeładuj ofiarę."
         },
-        "19": {
+        "24": {
           "1": "Wybierz Caro-Kann i utrzymuj kompaktową pozycję.",
           "3": "Natychmiast rzuć wyzwanie centrum.",
           "5": "Wymień centralny pionek.",
@@ -680,7 +695,7 @@
         }
       },
       "theirNotes": {
-        "0": {
+        "1": {
           "1": "Czarny wybiera solidną francuską strukturę.",
           "3": "D5 natychmiast atakuje twoje centrum.",
           "5": "C5 atakuje podstawę twojego łańcucha pionek.",
@@ -689,7 +704,7 @@
           "11": "cxd4 usuwa obrońcę i wydaje się rozjaśniać środek.",
           "13": "Nxd4 chwyta pionek, zanim goniec osiągnie d7."
         },
-        "3": {
+        "4": {
           "0": "Białe zajmują środek.",
           "2": "D4 uzupełnia szerokie centrum pionek.",
           "4": "E5 zyskuje miejsce i blokuje łańcuch.",
@@ -700,7 +715,7 @@
           "14": "O-O usuwa król przed zwolnieniem napięcia.",
           "16": "Nxd4 akceptuje wymianę."
         },
-        "4": {
+        "6": {
           "1": "Czarne wybierają francuską obronę.",
           "3": "D5 natychmiast atakuje środek.",
           "5": "Nf6 rozwija i atakuje Twój e-pionek.",
@@ -711,7 +726,7 @@
           "15": "O-O zabezpiecza król i wygląda na to, że niebezpieczeństwo się skończyło.",
           "17": "B6 przygotowuje goniec, ale otwiera długą przekątną w stronę a8."
         },
-        "7": {
+        "9": {
           "0": "Białe zajmują środek.",
           "2": "D4 uzupełnia środkowy duet.",
           "4": "Nc3 rozwija się pod wpływem ciśnienia centralnego.",
@@ -722,7 +737,7 @@
           "14": "Nf3 rozwija się cicho.",
           "16": "Qe2 przygotowuje podwójny atak na h7 i a8."
         },
-        "8": {
+        "11": {
           "1": "Czarny wybiera solidny francuski.",
           "3": "D5 atakuje twoje centrum.",
           "5": "Nf6 rozwija i atakuje zaawansowany pionek.",
@@ -734,7 +749,7 @@
           "17": "Bb4+ daje kuszący czek i wydaje się zakłócać Twój król.",
           "19": "O-O wygląda automatycznie, ale łączy się bezpośrednio z poświęceniem."
         },
-        "11": {
+        "14": {
           "0": "Biały wybiera elastycznego Tarrascha.",
           "2": "D4 kończy środek.",
           "4": "Nd2 rozwija się skromnie, zachowując c-pionek.",
@@ -746,14 +761,14 @@
           "16": "cxd4 utrzymuje konstrukcję w nienaruszonym stanie.",
           "18": "Kf1 omija twój czek, zachowując atak figury."
         },
-        "12": {
+        "16": {
           "1": "Czarny wybiera solidną Caro-Kann.",
           "3": "D5 rzuca wyzwanie twojemu środkowi.",
           "5": "dxe4 wygrywa pionek i zaprasza do odzyskania.",
           "7": "Nd7 rozwija się w trakcie przygotowywania drugiego skoczek.",
           "9": "Ngf6 wygląda na nieszkodliwy rozwój, ale blokuje ostatnie powietrze król."
         },
-        "15": {
+        "19": {
           "0": "Biały zajmuje centrum.",
           "2": "D4 uzupełnia szeroki środek.",
           "4": "Nc3 broni centralnego pionek.",
@@ -761,7 +776,7 @@
           "8": "Qe2 ukrywa pinezkę za skoczek.",
           "10": "Nxf6+ wymienia wymagający skoczek."
         },
-        "16": {
+        "21": {
           "1": "Czarny wybiera strukturę Caro-Kanna.",
           "3": "D5 natychmiast rzuca wyzwanie centrum.",
           "5": "dxe4 usuwa centralny pionek.",
@@ -773,7 +788,7 @@
           "17": "E6 blokuje środek, pozostawiając f7 niedostatecznie bronioną.",
           "19": "Bg7 wygląda jak normalny rozwój i brakuje mu poświęcenia."
         },
-        "19": {
+        "24": {
           "0": "White rozwija i zaprasza odmianę Two skoczki.",
           "2": "Nc3 wspiera ośrodek i przygotowuje odzyskanie skoczek.",
           "4": "Nf3 rozwija drugi skoczek i wspiera centrum.",
@@ -791,68 +806,73 @@
       "title": "Pułapki Caro i skandynawskie",
       "intro": "Pięć pułapek Caro-Kanna i Skandynawów: ścigana goniec, ofiara Fantasy f7, dwie pułapki hetman i islandzki nalot godowy.",
       "steps": [
+        "Skrzydłowe pionki białych tworzą sieć wokół gońca na g6: h5 odbiera mu ostatnie pole, a fxe4 zdobywa go po wymuszonym powrocie. Uważaj na automatyczne e6, gdy goniec wciąż nie ma ucieczki. Zapobiegasz temu przez h5, od razu zatrzymując ostatnie posunięcie pionka.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne chcą automatycznie rozwijającego się ruchu e6. Dlaczego termin jest niewłaściwy?",
         "Czarne wybrały rutynę e6. Uruchom pułapkę Natarcia goniec.",
-        "Teraz zapisz z pamięci goniec jako Czarny: odpowiedz h4 na h5, zanim w ogóle pomyślisz o e6.",
+        "Teraz ratuj gońca czarnymi: na h4 odpowiedz h5, zanim w ogóle pomyślisz o e6.",
+        "Białe poświęcają jakość przez Rxf5, bo exf5 porzuca f7, pozwalając skoczkowi z g5 wskoczyć i zaatakować hetmana i wieżę. Uważaj na niebronionego gońca na f5 przy królu bez roszady. Zapobiegasz temu przez Bg6, zabezpieczając gońca przed rutynowym rozwojem.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarny chce zakończyć prace nad Be7. Dlaczego ten ruch nie jest bezpieczny?",
         "Czerń rozwijała się zbyt wolno. Uruchom pułapkę Fantasy f7.",
-        "Teraz przetrwaj jako czarne z pamięci: kiedy pojawi się Ng5, zabezpiecz luźne goniec za pomocą Bg6 zamiast wykonywać rutynowe ruchy.",
+        "Teraz przetrwaj czarnymi: gdy pojawi się Ng5, zabezpiecz niebronionego gońca przez Bg6 zamiast rutynowych ruchów.",
+        "Skoczek białych używa b5 jako trampoliny na d6 z matem; twoje figury tłoczą się wokół króla, a nawet Qd8 jest zablokowane przez skoczka na d7. Uważaj na Nbd7, które zamyka hetmanowi drogę powrotu, gdy Nb5 jest możliwe. Zapobiegasz temu przez Qc7, najpierw usuwając hetmana.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne chcą zakończyć rozwój Queenside z Nbd7. Co powinno włączyć alarm?",
         "Czarny rozwinął się w klatkę. Wiosna Skandynawów stłumiła mat.",
-        "Teraz broń się jako czarne z pamięci: najpierw przesuń hetman do c7, aby Nb5 nie powodował już kontynuacji krycia.",
+        "Teraz broń się czarnymi: najpierw przenieś hetmana na c7, aby Nb5 nie groziło już matem.",
+        "Hetman czarnych może bić na d4, bo Bd2 blokuje własnego hetmana białych; po Nf3 Qxf2 to mat, a króla zamykają jego własne figury. Uważaj na rozwijanie gońca na dokładnie tę linię, która broniła d4. Zapobiegasz temu przez Ne2 i a3, utrzymując linię hetmana otwartą.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Białe chcą naturalnego, rozwijającego się ruchu Bd2. Dlaczego jest to taktycznie katastrofalne?",
         "Białe rozwinęły goniec na niewłaściwym polu. Wiosna islandzki nalot hetman.",
-        "Teraz broń się jako białe z pamięci: po Ne4 rozwiń Ne2 i kwestionuj goniec; Bd2 jest samoprzypinający.",
+        "Teraz broń się białymi: po Ne4 rozwiń Ne2 i zaatakuj gońca; Bd2 to samozwiązanie.",
+        "Ruch białych hxg4 otwiera linię h i atakuje twojego hetmana; Qxh1 zdobywa wieżę tylko dlatego, że białe zamykają potem hetmana w klatce ruchem Ne2. Uważaj na Qh5, który ratuje związanie, ale stawia hetmana na tej samej linii co biała wieża. Zapobiegasz temu ruchem Bh5, przestawiając gońca zamiast hetmana.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarny może uratować pin za pomocą Qh5. Dlaczego posunięcie z hetman jest błędem?",
         "Czarny wypróbował Qh5. Uruchom skandynawską pułapkę hetman.",
-        "Teraz unikaj pułapki hetman, grając czarnymi z pamięci: kiedy nadejdzie h3, przesuń goniec, a nie hetman."
+        "Teraz uniknij pułapki na hetmana czarnymi: gdy pojawi się h3, cofnij gońca, a nie hetmana."
       ],
       "why": {
-        "1": "Czarne muszą natychmiast uporać się z h5. Gra na e6 pozostawia goniec bez odwrotu, więc na e4 musi się poddać.",
-        "2": "H5! usuwa ostatni kwadrat. goniec może powrócić jedynie na e4, gdzie fxe4 zbiera go i pozostawia białymi figura przed sobą.",
-        "5": "Liczy się rozwój. Rxf5 usuwa luźny goniec, a gdy e-pionek odzyskuje, porzuca także obronę f7.",
-        "6": "Rxf5! to ofiara wymiany z konkretnym punktem: exf5 otwiera drogę dla Nxf7, bronionego widelca, który odzyskuje materiał z miażdżącą pozycją.",
-        "9": "Nbd7 blokuje lot król i ścieżkę hetman z powrotem wzdłuż pliku d. Nb5 zagraża Nd6 mat, a Qd8 nie pomaga, ponieważ przeszkadza d7 skoczek.",
-        "10": "Nb5! stwarza decydujące zagrożenie mat. Nawet po Qd8, skoczek na d7 blokuje hetman, więc Nd6 to mat.",
-        "13": "Hetman White'a był figura obserwujący d4 w aktach. Bd2 staje na przeszkodzie, więc Qxd4 staje się legalny, a hetman przechwytuje na f2 z mat.",
-        "14": "Qxd4! wykorzystuje zablokowanego obrońcę. Nf3 atakuje hetman, ale Qxf2 to mat, ponieważ król nie ma trasy przez własny figury.",
-        "17": "Hetman znajduje się w aktach h. Po hxg4 pionek go atakuje, więc złapanie wieża jest jedynie praktyczną próbą, podczas gdy białe budują klatkę.",
-        "18": "hxg4! poświęca wieża tylko z wyglądu. Qxh1 to praktyczna próba czarnych, ale Ne2 rozpoczyna klatkę i czarne faktycznie grają bez hetman."
+        "2": "Czarne muszą natychmiast uporać się z h5. Gra na e6 pozostawia goniec bez odwrotu, więc na e4 musi się poddać.",
+        "3": "H5! usuwa ostatni kwadrat. goniec może powrócić jedynie na e4, gdzie fxe4 zbiera go i pozostawia białymi figura przed sobą.",
+        "7": "Liczy się rozwój. Rxf5 usuwa luźny goniec, a gdy e-pionek odzyskuje, porzuca także obronę f7.",
+        "8": "Rxf5! to ofiara wymiany z konkretnym punktem: exf5 otwiera drogę dla Nxf7, bronionego widelca, który odzyskuje materiał z miażdżącą pozycją.",
+        "12": "Nbd7 blokuje lot król i ścieżkę hetman z powrotem wzdłuż pliku d. Nb5 zagraża Nd6 mat, a Qd8 nie pomaga, ponieważ przeszkadza d7 skoczek.",
+        "13": "Nb5! stwarza decydujące zagrożenie mat. Nawet po Qd8, skoczek na d7 blokuje hetman, więc Nd6 to mat.",
+        "17": "Hetman White'a był figura obserwujący d4 w aktach. Bd2 staje na przeszkodzie, więc Qxd4 staje się legalny, a hetman przechwytuje na f2 z mat.",
+        "18": "Qxd4! wykorzystuje zablokowanego obrońcę. Nf3 atakuje hetman, ale Qxf2 to mat, ponieważ król nie ma trasy przez własny figury.",
+        "22": "Hetman znajduje się w aktach h. Po hxg4 pionek go atakuje, więc złapanie wieża jest jedynie praktyczną próbą, podczas gdy białe budują klatkę.",
+        "23": "hxg4! poświęca wieża tylko z wyglądu. Qxh1 to praktyczna próba czarnych, ale Ne2 rozpoczyna klatkę i czarne faktycznie grają bez hetman."
       },
       "options": {
-        "1": [
+        "2": [
           "G6 goniec to jedno pchnięcie od uwięzienia, a e6 nie tworzy pola ucieczki",
-          "C6 pionek jest pod bezpośrednim atakiem",
-          "H-pionek White'a jest po prostu nagrodą"
+          "Goniec może wycofać się na f5, bo pionek g jest potrzebny do obrony centrum",
+          "Czarne mogą odpowiedzieć na h5 ruchem h6, trzymając gońca poza łańcuchem pionów i w bezpieczeństwie"
         ],
-        "5": [
+        "7": [
           "F5 goniec jest luźne i poświęcenie wymiany odsłania f7",
-          "E6 pionek broni się trzy razy",
-          "Skoczek białych na g5 jest uwięziony"
+          "Czarne mogą przesłonić na e7 i zrobić roszadę, zanim poświęcenie stanie się realne",
+          "Wieża białych jest związana ze skoczkiem, więc Rxf5 kosztuje zbyt dużo materiału"
         ],
-        "9": [
+        "12": [
           "Własny figury Blacka tłumi król, a Nb5 stwarza zagrożenie krycia, na które hetman tak naprawdę nie może odpowiedzieć",
-          "Goniec czarnych zostaje zaatakowany dwukrotnie",
-          "Hetman White'a jest przypięty do król"
-        ],
-        "13": [
-          "Goniec blokuje hetman białych, zatem czarne mogą wykonać d4 i mat na f2",
-          "Skoczek na e4 jest już uwięziony",
-          "Czarny goniec na b4 wisi bez odszkodowania"
+          "Hetman czarnych może wrócić na d8 w jednym ruchu, więc skok skoczka to tylko niegroźna, prowincjonalna groźba",
+          "Skoczek z b8 wciąż może dojść na c6, więc białe nie mają trwałego pola do matującego skoku"
         ],
         "17": [
+          "Goniec blokuje hetman białych, zatem czarne mogą wykonać d4 i mat na f2",
+          "Białe mogą odbić hetmanem po Qxd4, więc rajd traci impet",
+          "Skoczek na e4 jest niebroniony, więc czarne muszą go najpierw wymienić"
+        ],
+        "22": [
           "hxg4 odkrywa atak na hetman, więc czarne muszą wydać odpowiedź na jego ratowanie",
-          "H3 pionek zostaje zaatakowany dwukrotnie",
-          "Goniec White’a jest już uwięziony"
+          "Czarny hetman może zbić wieżę i uciec, zanim białe domkną klatkę",
+          "Goniec na g4 nadal wiąże skoczka, więc hxg4 tylko osłabia białego króla"
         ]
       },
       "notes": {
-        "0": {
+        "1": {
           "0": "Zajmij centrum i zaproś Advance Caro-Kann.",
           "2": "Zbuduj szeroki środek, zanim czarne się w nim zadomowią.",
           "4": "Zyskaj przestrzeń i zamknij centralną konstrukcję.",
@@ -860,7 +880,7 @@
           "8": "Goń dalej i nie oferuj goniec żadnych wygodnych pól.",
           "10": "Naciśnij ponownie i zapytaj, dokąd naprawdę zmierza goniec."
         },
-        "3": {
+        "4": {
           "1": "Wybierz Caro-Kann i zachowaj kompaktowe centrum.",
           "3": "Rzuć wyzwanie środkowi białych, zanim się rozwiniesz.",
           "5": "Rozwijaj goniec poza łańcuchem pionek.",
@@ -868,7 +888,7 @@
           "9": "Zachowaj goniec, zamiast oddawać go na rzecz pionek.",
           "11": "Zmierz się z ostatnim atakiem; Plac ucieczki w goniec ma większe znaczenie niż rutynowy rozwój."
         },
-        "4": {
+        "6": {
           "0": "Wejdź do Caro-Kann i przygotuj strukturę Fantasy pionek.",
           "2": "Weź szeroki środek.",
           "4": "Najpierw się broń, potem zaoferuj f-pionek dla szybkości.",
@@ -878,7 +898,7 @@
           "12": "Roszada i połącz wieża z atakiem.",
           "14": "Skocz do g5; f7 jest już prawdziwym celem."
         },
-        "7": {
+        "9": {
           "1": "Wybierz Caro-Kann i zachowaj kompaktowość.",
           "3": "Natychmiast rzuć wyzwanie centrum.",
           "5": "Wymień centralny pionek.",
@@ -888,7 +908,7 @@
           "13": "Rozwiń skoczek przed dotknięciem rutynowych ruchów goniec.",
           "15": "Wycofaj goniec w bezpieczne miejsce; luźne figury są prawdziwym problemem."
         },
-        "8": {
+        "11": {
           "0": "Zacznij od centrum i zaproś skandynawskie wyzwanie.",
           "2": "Przechwyć pionek i spraw, by Czarny spędził czas z hetman.",
           "4": "Atakuj hetman podczas opracowywania skoczek.",
@@ -897,7 +917,7 @@
           "10": "Dodaj goniec do ukrytej szpilki i przygotuj pułapkę.",
           "12": "Umieść hetman za skoczek; W król Blacka brakuje już powietrza."
         },
-        "11": {
+        "14": {
           "1": "Natychmiast rzuć wyzwanie centrum ze Skandynawią.",
           "3": "Odzyskaj i zaakceptuj aktywny, ale odsłonięty hetman.",
           "5": "Wycofaj się, utrzymując nacisk na białe.",
@@ -906,7 +926,7 @@
           "11": "Wspieraj ośrodek i przygotuj rozwój Queenside.",
           "13": "Przesuń hetman poza niebezpieczną przekątną, zanim dotkniesz pola d7."
         },
-        "12": {
+        "16": {
           "1": "Zaoferuj skandynawski pionek i rozwijaj się, zamiast odbijać.",
           "3": "Natychmiast rzuć wyzwanie centrum.",
           "5": "Poświęć kolejny pionek dla otwartych linii i szybkości.",
@@ -914,7 +934,7 @@
           "9": "Przeprowadź destrukcyjny czek, zanim białe się skonsolidują.",
           "11": "Scentralizuj skoczek; prawdziwym celem jest obrońca d4."
         },
-        "15": {
+        "19": {
           "0": "Otwórz centrum i podejmij skandynawskie wyzwanie.",
           "2": "Zaakceptuj pionek tylko wtedy, gdy wiesz, ile kosztuje rozwój.",
           "4": "Zachowaj dodatkowy pionek i przygotuj się na jego zwrot w razie potrzeby.",
@@ -924,7 +944,7 @@
           "12": "Najpierw rozwiń skoczek do e2; nigdy nie blokuj własnej obrony hetman.",
           "14": "Kwestionuj goniec i zakończ koordynację, zanim zgarniesz więcej."
         },
-        "16": {
+        "21": {
           "0": "Otwórz centrum i zaproś skandynawskie wyzwanie.",
           "2": "Przechwyć pionek i wyeksponuj hetman.",
           "4": "Atakuj hetman podczas rozwijania.",
@@ -932,7 +952,7 @@
           "8": "Rozwiń skoczek i zwiększ ciśnienie centralne.",
           "10": "Kwestionuj goniec i kuś Blacka, aby utrzymał go przy życiu za pomocą hetman."
         },
-        "19": {
+        "24": {
           "1": "Natychmiast rzuć wyzwanie centrum.",
           "3": "Odzyskaj za pomocą hetman i zaakceptuj utratę tempa.",
           "5": "Wycofaj się aktywnie, nie stając się celem.",
@@ -942,7 +962,7 @@
         }
       },
       "theirNotes": {
-        "0": {
+        "1": {
           "1": "Czarny wybiera solidną Caro-Kann.",
           "3": "D5 natychmiast rzuca wyzwanie twojemu środkowi.",
           "5": "Bf5 rozwija się poza łańcuchem przed e6.",
@@ -950,7 +970,7 @@
           "9": "Bg6 zachowuje goniec, ale używa innego tempa.",
           "11": "E6 wygląda naturalnie i zapomina, że ​​goniec nadal nie ma schronienia."
         },
-        "3": {
+        "4": {
           "0": "Białe zajmują środek.",
           "2": "D4 uzupełnia środkowy duet.",
           "4": "E5 blokuje konstrukcję i zyskuje przestrzeń.",
@@ -958,7 +978,7 @@
           "8": "F3 powoduje cofanie goniec.",
           "10": "H4 grozi usunięciem ostatniego pola ucieczki z goniec."
         },
-        "4": {
+        "6": {
           "1": "Czarny wybiera Caro-Kann.",
           "3": "D5 atakuje twoje centrum.",
           "5": "dxe4 akceptuje pierwsze przechwytywanie centralne.",
@@ -968,7 +988,7 @@
           "13": "Nf6 rozwija się i wygląda, jakby niebezpieczeństwo minęło.",
           "15": "Be7 to rutynowy rozwój, który powoduje śmiertelną ekspozycję f7."
         },
-        "7": {
+        "9": {
           "0": "Biały zajmuje centrum.",
           "2": "D4 uzupełnia szeroki środek.",
           "4": "Nc3 broni się przed zaoferowaniem pionek.",
@@ -978,7 +998,7 @@
           "12": "O-O zapewnia bezpieczeństwo król.",
           "14": "Ng5 dodaje kolejnego atakującego do f7."
         },
-        "8": {
+        "11": {
           "1": "Czarne wybierają natychmiastowy skandynawski kontratak.",
           "3": "Qxd5 odzyskuje wcześnie i ujawnia hetman.",
           "5": "Qa5 wycofuje się, utrzymując pewną aktywność.",
@@ -987,7 +1007,7 @@
           "11": "C6 stabilizuje środek, ale używa innego tempa.",
           "13": "Nbd7 wygląda jak normalny rozwój i uzupełnia siatkę tłumiącą."
         },
-        "11": {
+        "14": {
           "0": "Białe otwierają centrum i czekają na Twoje wyzwanie.",
           "2": "exd5 akceptuje pionek i ujawnia Twój hetman.",
           "4": "Nc3 atakuje Twój hetman i rozwija się.",
@@ -996,7 +1016,7 @@
           "10": "Bd2 po cichu przygotowuje pułapkę hetman.",
           "12": "Qe2 chowa się za skoczek i tworzy pinezkę."
         },
-        "12": {
+        "16": {
           "0": "Białe zajmują środek.",
           "2": "exd5 akceptuje pionek.",
           "4": "C4 próbuje zatrzymać dodatkowy materiał.",
@@ -1005,7 +1025,7 @@
           "10": "Nc3 blokuje czek, ale przypina obrońcę d4.",
           "12": "Bd2 wygląda jak naturalny rozwój i blokuje własną obronę d4 hetman."
         },
-        "15": {
+        "19": {
           "1": "Czarny oferuje skandynawski pionek.",
           "3": "Nf6 rozwija się zamiast odzyskiwać.",
           "5": "E6 oferuje drugi pionek.",
@@ -1014,7 +1034,7 @@
           "11": "Ne4 centralizuje i koncentruje się na ustawieniach defensywnych.",
           "13": "O-O zabezpiecza król i utrzymuje inicjatywę."
         },
-        "16": {
+        "21": {
           "1": "Czarne natychmiast uderzają w środek.",
           "3": "Qxd5 odtwarza dane przed opracowaniem.",
           "5": "Qa5 wycofuje się, ale pozostaje odsłonięty.",
@@ -1022,7 +1042,7 @@
           "9": "Bg4 przypina skoczek i wygląda na aktywny.",
           "11": "Qh5 zapisuje PIN, ale porzuca goniec i wchodzi w odkrytą pułapkę hetman."
         },
-        "19": {
+        "24": {
           "0": "Białe otwierają środek jako pierwsze.",
           "2": "exd5 podejmuje skandynawskie wyzwanie.",
           "4": "Nc3 atakuje Twój hetman.",
@@ -1036,68 +1056,73 @@
       "title": "Niecodzienne pułapki e4",
       "intro": "Pięć pułapek niecodziennej obrony e4: nadmiernie wysunięty środek Alechina, kołek Pirca, siatka matowa Owena, czek Nimzowitscha pomiędzy i nalot Modern f7.",
       "steps": [
+        "Czarny hetman wykorzystuje h4 i e4 jako pola do szachów, atakując króla, a potem wieżę na h1, a białe pionki nie mogą pomóc. Uważaj na odruchowe d6, gdy król wciąż stoi za masą pionków, a figury są nierozwinięte. Zapobiegasz temu ruchem Nf3, rozwijając figurę przed kolejnym ruchem pionem.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Białe chcą dalej maszerować z k6. Dlaczego zaawansowany łańcuch pionek jest iluzją taktyczną?",
         "Białe przesunęły się o jeden pionek za daleko. Wiosna Czterech pionki kontratak.",
-        "Teraz weź z pamięci bezpieczną drogę białych: kiedy masa pionek sama przestanie się poruszać, rozwiń Nf3 zamiast wciskać d6.",
+        "Teraz wybierz bezpieczną drogę białymi: gdy masa pionków przestanie sama iść do przodu, rozwiń Nf3 zamiast pchać d6.",
+        "Czarny skoczek wskakuje na c3, zmuszając białego hetmana do odparcia ataku; wtedy goniec na c4 zostaje bez obrony i pada. Uważaj na automatyczną roszadę, gdy twoje figury są związane wokół centrum. Zapobiegasz temu ruchem Qe2, wzmacniając pozycję przed roszadą.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Biały chce zakończyć prace nad O-O. Jaki szczegół taktyczny sprawia, że ​​roszada jest tutaj nieostrożny?",
         "Biały roszada do szpilki. Uruchom austriacką centralną pułapkę.",
-        "Teraz broń się jako białe z pamięci: przed roszada wzmocnij środek Qe2, aby kręgiel nie mógł wygrać e4.",
+        "Teraz broń się białymi bezpieczną drogą: przed roszadą wzmocnij centrum ruchem Qe2, żeby związanie nie zdobyło e4.",
+        "Biały pion może najpierw dać szacha gxh7+, a gdy twój skoczek zbije hetmana, zablokuje ucieczkę króla, więc Bg6 daje mata. Uważaj na Nf6 atakujący hetmana, gdy twój król nie ma luftu. Zapobiegasz temu ruchami e6 i c5, osłaniając króla zamiast zbierać pionki.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne mogą zaatakować Twój hetman za pomocą Nf6. Dlaczego ten pozornie aktywny ruch jest śmiertelny?",
         "Czarne zaatakowały hetman zbyt późno. Stłumione wykończenie Spring Owen.",
-        "Teraz przetrwaj jako czarne z pamięci: trzymaj król przykryty e6 i kontratakuj c5, a nie linię f5 przechwytującą pionek.",
+        "Teraz przetrwaj czarnymi bezpieczną drogą: osłaniaj króla ruchem e6 i kontratakuj c5, zamiast grać wariant f5 z łapaniem pionków.",
+        "Białe wcale nie tracą hetmana: Bb5+ to szach pośredni, a po c6 pion d rozrywa skrzydło hetmańskie czarnych. Uważaj na Bxd1 zdobywające materiał, gdy wciąż grozi szach przeciwnika. Zapobiegasz temu ruchami Nb8 i Nf6, wycofując się, zamiast polegać na związaniu.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarne mogą zbić Twój hetman na d1. Dlaczego nie należy się bać?",
         "Black chwycił hetman. Włącz czek Nimzowitsch pomiędzy.",
-        "Teraz broń się jako czarne z pamięci: kiedy d5 atakuje skoczek, wycofaj się na b8 i rozwijaj, zamiast polegać na szpilce.",
+        "Teraz broń się czarnymi bezpieczną drogą: gdy d5 atakuje skoczka, cofnij go na b8 i rozwijaj figury, zamiast polegać na związaniu.",
+        "Biały goniec już celuje w f7, a skoczek może pójść za nim ruchami Ng5+ i Ne6, zdobywając hetmana, gdy król zostanie odepchnięty. Uważaj na Nd7, które odcina hetmanowi obronę e6. Zapobiegasz temu ruchem Nf6, rozwijając figurę bez przecinania tej linii obrony.",
         "Zagraj w ruchy zastawiającego pułapki. Zobacz, jak zwyczajnie wyglądające odpowiedzi tworzą taktyczną słabość.",
         "Czarny chce cichego rozwoju dzięki Nd7. Dlaczego ten naturalny ruch powoduje kłopoty?",
         "Czarne zagrały pasywne Nd7. Uruchom nowoczesną pułapkę f7.",
-        "Teraz broń się jako czarne z pamięci: użyj Nf6, a nie Nd7, więc hetman pilnuje e6 i f7."
+        "Teraz broń się czarnymi bezpieczną drogą: graj Nf6, a nie Nd7, żeby hetman nadal pilnował e6 i f7."
       ],
       "why": {
-        "1": "Białe zamiast się rozwijać, nacisnęły pionki. Po d6 Qh4+ wymusza słabość, a Qe4+ atakuje zarówno król, jak i osaczony wieża.",
-        "2": "Qh4+! rozpoczyna sekwencję. Po g3 Qe4+ jest podwójnym atakiem, który wygrywa wieża i eksponuje całą nadmiernie wysuniętą pozycję.",
-        "5": "Kołek oznacza, że białe nie mogą odbić z skoczek. Czarne usuwają obrońcę za pomocą Nxc3, a następnie biorą odsłonięty goniec lub środkowy pionek.",
-        "6": "Nxc3! usuwa obrońcę. hetman białych musi rozwiązać atak, a Bxc4 zbiera odsłonięty figura z czystym dodatkowym pionek i pozycją.",
-        "9": "Białe nie muszą od razu zapisywać hetman. gxh7+ jest na pierwszym miejscu; po Nxh5 goniec ląduje na g6 z mat.",
-        "10": "gxh7+! utrzymuje inicjatywę. Nxh5 blokuje ucieczkę król, a Bg6 to mat na środku planszy.",
-        "13": "Przechwytywanie ignoruje sprawdzenie. Bb5+ wymusza c6, następnie dxc6 otwiera skrzydło hetmańskie, podczas gdy białe wyłaniają się daleko przed siebie.",
-        "14": "Bb5+! zmienia kolejność ruchu. Po c6 dxc6 miażdży; Czarny nigdy nie ma czasu, aby cieszyć się zdobytym hetman.",
-        "17": "Czarny król jest nadal pośrodku, a hetman nie chroni już e6. Bxf7+, po którym następuje Ng5+, zamieniają cichy ruch rozwojowy w polowanie na król.",
-        "18": "Bxf7+! przeciąga król. Ng5+ odbija go, następnie Ne6 wygrywa hetman, ponieważ d7 skoczek zablokował jego obronę."
+        "2": "Białe zamiast się rozwijać, nacisnęły pionki. Po d6 Qh4+ wymusza słabość, a Qe4+ atakuje zarówno król, jak i osaczony wieża.",
+        "3": "Qh4+! rozpoczyna sekwencję. Po g3 Qe4+ jest podwójnym atakiem, który wygrywa wieża i eksponuje całą nadmiernie wysuniętą pozycję.",
+        "7": "Kołek oznacza, że białe nie mogą odbić z skoczek. Czarne usuwają obrońcę za pomocą Nxc3, a następnie biorą odsłonięty goniec lub środkowy pionek.",
+        "8": "Nxc3! usuwa obrońcę. hetman białych musi rozwiązać atak, a Bxc4 zbiera odsłonięty figura z czystym dodatkowym pionek i pozycją.",
+        "12": "Białe nie muszą od razu zapisywać hetman. gxh7+ jest na pierwszym miejscu; po Nxh5 goniec ląduje na g6 z mat.",
+        "13": "gxh7+! utrzymuje inicjatywę. Nxh5 blokuje ucieczkę król, a Bg6 to mat na środku planszy.",
+        "17": "Przechwytywanie ignoruje sprawdzenie. Bb5+ wymusza c6, następnie dxc6 otwiera skrzydło hetmańskie, podczas gdy białe wyłaniają się daleko przed siebie.",
+        "18": "Bb5+! zmienia kolejność ruchu. Po c6 dxc6 miażdży; Czarny nigdy nie ma czasu, aby cieszyć się zdobytym hetman.",
+        "22": "Czarny król jest nadal pośrodku, a hetman nie chroni już e6. Bxf7+, po którym następuje Ng5+, zamieniają cichy ruch rozwojowy w polowanie na król.",
+        "23": "Bxf7+! przeciąga król. Ng5+ odbija go, następnie Ne6 wygrywa hetman, ponieważ d7 skoczek zablokował jego obronę."
       },
       "options": {
-        "1": [
+        "2": [
           "Król jest nadal w centrum, a hetman może dotrzeć do h4 podwójnym atakiem",
-          "D6 pionek jest już zaliczonym pionek",
-          "Czarny skoczek na b4 nie ma odwrotu"
+          "Masa białych pionków kontroluje centrum, więc szach hetmanem to tylko strata czasu",
+          "Czarny skoczek na b4 nie ma pól, więc kontratak przychodzi za późno"
         ],
-        "5": [
+        "7": [
           "C3 skoczek jest przypięty, więc e4 nie jest tak naprawdę bronione",
-          "Goniec czarnych na e6 jest już nagrodzony",
-          "Król White'a jest bezpieczniejszy w centrum"
+          "Skoczek na d5 stoi niestabilnie, więc roszada daje białym czas",
+          "Czarny goniec na e6 jest związany, więc roszada konsoliduje pozycję"
         ],
-        "9": [
+        "12": [
           "G-pionek może sprawdzić jako pierwszy, a pościg hetman blokuje jedyną ucieczkę król",
-          "Skoczek na g8 bronił hetman",
-          "Hetman białych jest uwięziony na h5"
-        ],
-        "13": [
-          "Bb5+ to czek pośredni, który pozostawia białym zwycięski materiał",
-          "Hetman na d1 jest już uwięziony",
-          "Goniec Blacka broni król"
+          "Czarne mogą odpowiedzieć na szach pionem ruchem Kg8, więc atak na hetmana jest ważniejszy",
+          "Biały hetman jest zbyt cenny, więc atak musi ustać, gdy tylko zostanie zaatakowany"
         ],
         "17": [
+          "Bb5+ to czek pośredni, który pozostawia białym zwycięski materiał",
+          "Skoczek na e5 też wisi, więc czarne najpierw zdobywają obie figury",
+          "Białego hetmana można odbić po wycofaniu gońca, więc materiał jest równy"
+        ],
+        "22": [
           "Skoczek blokuje obronę e6 przez hetman, tak samo jak f7 staje się bezbronne",
-          "Goniec na g7 jest już uwięziony",
-          "Goniec White'a nie ma użytecznego celu"
+          "Czarny skoczek może następnie dojść na f6, więc Nd7 tylko chwilowo psuje koordynację",
+          "Goniec z fianchetta pilnuje centrum, więc f7 pozostaje wystarczająco chronione"
         ]
       },
       "notes": {
-        "0": {
+        "1": {
           "1": "Natychmiast zaatakuj centrum i sprowokuj burzę pionek.",
           "3": "Wycofaj się centralnie; każdy biały ruch pionek tworzy przyszły cel.",
           "5": "Żeton na zaawansowanym pionek, zanim białe się skonsolidują.",
@@ -1107,7 +1132,7 @@
           "13": "Rozwijaj aktywnie goniec, podczas gdy pionki wygląda imponująco.",
           "15": "Podważ ostatni łańcuch pionek, zanim stanie się on rzeczywisty."
         },
-        "3": {
+        "4": {
           "0": "Zajmij centrum i podejmij wyzwanie Alechina.",
           "2": "Goń za skoczek, ale pamiętaj, że za nim przestrzeń wymaga rozwoju.",
           "4": "Zbuduj centrum i przygotuj normalną grę zgodnie z figura.",
@@ -1118,7 +1143,7 @@
           "14": "Rozwijaj się nawet na niewygodnym kwadracie, zamiast pozostawiać figury w stanie uśpienia.",
           "16": "Rozwijaj się teraz. Na pierwszym miejscu musi znaleźć się król, a nie kolejne naciśnięcie pionek."
         },
-        "4": {
+        "6": {
           "1": "Skorzystaj z rozkazu ruchu Pirc i zaproś austriacką burzę pionek.",
           "3": "Opracuj skoczek przed popełnieniem król goniec.",
           "5": "Fianchetto i wytworzyć nacisk o długiej przekątnej.",
@@ -1128,7 +1153,7 @@
           "13": "Scentralizuj skoczek i zmuś białe do obliczenia szpilki.",
           "15": "Rozwijaj goniec i atakuj nadmiernie rozbudowane centrum."
         },
-        "7": {
+        "9": {
           "0": "Zajmij centrum i zaproś austriacką bitwę.",
           "2": "Ukończ szeroki środek przed atakiem.",
           "4": "Opracuj skoczek i wspieraj e4.",
@@ -1139,7 +1164,7 @@
           "14": "Skieruj goniec na f7, ale policz obrońców e4.",
           "16": "Chroń odpowiednio e4 przed roszada; automatyczne ruchy tracą."
         },
-        "8": {
+        "11": {
           "0": "Zajmij środek i pozwól czarnym pokazać ryzykowne ustawienie Owena.",
           "2": "Skompletuj centralny duet i zaproś do wypadu f-pionek.",
           "4": "Opracuj goniec, w którym patrzy na stronę królewską.",
@@ -1147,33 +1172,33 @@
           "8": "Daj kontrolę i popchnij schron pionek do przodu.",
           "10": "Utrzymuj lawinę pionek w ruchu; hetman jest przynętą dla skoczek."
         },
-        "11": {
+        "14": {
           "1": "Wybierz strukturę Owena tylko z powściągliwością.",
           "3": "Fianchetto i naciśnij środek.",
           "5": "Najpierw zabezpiecz środek; nie wciskaj f5.",
           "7": "Zmierz się z centralnym pionek, zanim rozwinie się atak białych."
         },
-        "12": {
+        "16": {
           "0": "Poznaj Nimzowitsch z prostym centralnym sterowaniem.",
           "2": "Rozwiń skoczek i unikaj otwierania niepotrzebnych wierszy.",
           "4": "Weź szeroki środek i poproś czarnego, aby uzasadnił szpilkę.",
           "6": "Zyskaj przestrzeń i zmuś skoczek do zadeklarowania się.",
           "8": "Przyjmij ofiarę hetman, która wcale nie jest ofiarą."
         },
-        "15": {
+        "19": {
           "1": "Wybierz Nimzowitsch i zapewnij elastyczność swojego rozwoju.",
           "3": "Wesprzyj ośrodek i przygotuj solidną konstrukcję.",
           "5": "Przypnij skoczek dopiero po sprawdzeniu pól odwrotu.",
           "7": "Odwrót zaatakowany skoczek; Materiał i koordynacja są ważniejsze niż duma.",
           "9": "Opracuj drugi skoczek i zakończ bezpieczną konfigurację."
         },
-        "16": {
+        "21": {
           "0": "Stań w centrum przeciwko nowoczesności i rozwijaj się naturalnie.",
           "2": "Przed wybraniem celu uzupełnij szeroki środek.",
           "4": "Natychmiast skieruj goniec na f7.",
           "6": "Rozwiń skoczek tak, aby mógł przystąpić do ataku."
         },
-        "19": {
+        "24": {
           "1": "Wybierz Nowoczesną, ale utrzymuj łączność obrońców król.",
           "3": "Fianchetto i naciśnij środek.",
           "5": "Wspieraj centrum, nie stając się biernym.",
@@ -1181,7 +1206,7 @@
         }
       },
       "theirNotes": {
-        "0": {
+        "1": {
           "0": "Białe zajmują środek.",
           "2": "E5 natychmiast goni Twój skoczek.",
           "4": "D4 buduje pierwszą szeroką masę pionek.",
@@ -1192,7 +1217,7 @@
           "14": "Na3 rozwija się niezręcznie, ponieważ naturalne kwadraty są zajęte.",
           "16": "D6 to fatalne, chciwe pchnięcie w linię twojego hetman."
         },
-        "3": {
+        "4": {
           "1": "Czarne atakują twoje centrum za pomocą Alechina.",
           "3": "Nd5 wycofuje się, ale pozostaje w centrum.",
           "5": "D6 atakuje twój zaawansowany pionek.",
@@ -1202,7 +1227,7 @@
           "13": "Bf5 aktywnie się rozwija.",
           "15": "E6 podważa twój ostatni łańcuch pionek."
         },
-        "4": {
+        "6": {
           "0": "Biały zajmuje centrum.",
           "2": "D4 uzupełnia szeroki środek.",
           "4": "Nc3 broni i rozwija.",
@@ -1213,7 +1238,7 @@
           "14": "Bc4 wskazuje na f7, pozostawiając przypięty skoczek na c3.",
           "16": "O-O wygląda automatycznie i pozostawia e4 niedostatecznie bronioną."
         },
-        "7": {
+        "9": {
           "1": "Czarny wybiera elastyczny Pirc.",
           "3": "Nf6 rozwija i atakuje Twoje centrum.",
           "5": "G6 przygotowuje fianchetto.",
@@ -1223,7 +1248,7 @@
           "13": "Nd5 centralizuje skoczek.",
           "15": "Be6 rozwija i atakuje Twoją centralną konfigurację."
         },
-        "8": {
+        "11": {
           "1": "Czarne od razu wybierają Obronę Owena i fianchettoes.",
           "3": "Bb7 naciska na Twój środek od długiej przekątnej.",
           "5": "F5 to ambitny kontratak, który obnaża król.",
@@ -1231,33 +1256,33 @@
           "9": "G6 blokuje czek, ale osłabia każde ciemne pole.",
           "11": "Nf6 atakuje Twój hetman i przechodzi prosto do mat."
         },
-        "11": {
+        "14": {
           "0": "Białe zajmują środek.",
           "2": "D4 uzupełnia szeroki środek.",
           "4": "Bd3 patrzy na twoją stronę królewską.",
           "6": "Nf3 rozwija i wspiera centrum."
         },
-        "12": {
+        "16": {
           "1": "Czarne wybierają elastyczną obronę Nimzowitscha.",
           "3": "D6 wspiera środek bez całkowitego zaangażowania.",
           "5": "Bg4 przypina Twój skoczek i wygląda na aktywny nacisk.",
           "7": "Ne5 atakuje Twój skoczek i wydaje się zwiększać wartość PIN.",
           "9": "Bxd1 bierze hetman, nie zauważając, że twój ruch czekania jest najważniejszy."
         },
-        "15": {
+        "19": {
           "0": "Białe zajmują środek.",
           "2": "Nf3 rozwija i atakuje centralne place.",
           "4": "D4 buduje szeroki środek.",
           "6": "D5 atakuje Twój skoczek i prosi o lewę.",
           "8": "Be2 rozwija się spokojnie."
         },
-        "16": {
+        "21": {
           "1": "Czarny wybiera Nowoczesną i opóźnia centralną okupację.",
           "3": "Bg7 uzupełnia fianchetto.",
           "5": "D6 wspiera środek, ale pozostaje pasywny.",
           "7": "Nd7 blokuje obronę e6 przez hetman i pozostawia f7 niestabilne."
         },
-        "19": {
+        "24": {
           "0": "Białe zajmują środek.",
           "2": "D4 uzupełnia szeroki środek.",
           "4": "Bc4 wskazuje na f7.",

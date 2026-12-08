@@ -310,8 +310,8 @@ const PIRC_SETUP_LESSON: Lesson = {
       text: l('Why must …Nf6 come before …g6 in this repertoire?', '¿Por qué …Cf6 debe ir antes que …g6 en este repertorio?'),
       options: [
         l('It attacks e4 and usually provokes Nc3, blocking White’s c-pawn', 'Ataca e4 y normalmente provoca Cc3, bloqueando el peón c blanco'),
-        l('It wins a piece by force', 'Gana una pieza por fuerza'),
-        l('It prevents White from castling', 'Impide que las blancas enroquen'),
+        l('It develops a piece first so Black can castle kingside faster', 'Desarrolla primero una pieza para que las negras enroquen corto más rápido'),
+        l('It stops White from playing f4 and building an Austrian Attack', 'Impide que las blancas jueguen f4 y monten el Ataque Austriaco'),
       ],
       answer: 0,
       why: l(
@@ -386,8 +386,8 @@ export const PIRC: Lesson[] = [
         text: l('Why does this repertoire choose 2…Nf6 before …g6?', '¿Por qué este repertorio elige 2…Cf6 antes de …g6?'),
         options: [
           l('It attacks e4 and lures Nc3, blocking White’s c-pawn', 'Ataca e4 y provoca Cc3, bloqueando el peón c blanco'),
-          l('It prepares to castle next move', 'Prepara enrocar en la siguiente jugada'),
-          l('It wins the e4 pawn immediately', 'Gana el peón de e4 de inmediato'),
+          l('It prepares …e5 at once, striking the centre first', 'Prepara …e5 de inmediato, golpeando primero el centro'),
+          l('It rules out the aggressive Austrian Attack with f4', 'Descarta el agresivo Ataque Austriaco con f4'),
         ],
         answer: 0,
         why: l(
@@ -460,8 +460,8 @@ export const PIRC: Lesson[] = [
         text: l('What is the Pirc’s central bargain?', '¿Cuál es el trato central de la Pirc?'),
         options: [
           l('Black gives White space temporarily, then attacks the centre as a target', 'Las negras ceden espacio temporalmente y luego atacan el centro como objetivo'),
-          l('Black is simply passive and hopes to survive', 'Las negras son simplemente pasivas y esperan sobrevivir'),
-          l('Black always wins the e4 pawn by force', 'Las negras siempre ganan el peón e4 por fuerza'),
+          l('Black keeps a solid shell and waits for White to overextend alone', 'Las negras mantienen un caparazón sólido y esperan a que las blancas se sobreextiendan solas'),
+          l('Black gambits a central pawn early for rapid kingside development', 'Las negras entregan pronto un peón central a cambio de un rápido desarrollo en el flanco de rey'),
         ],
         answer: 0,
         why: l(
@@ -539,8 +539,8 @@ export const PIRC: Lesson[] = [
         text: l('Why can Black happily trade the bishop on f3 here?', '¿Por qué pueden las negras cambiar felizmente el alfil en f3 aquí?'),
         options: [
           l('The knight was a key defender of the centre, and the bishop had no good retreat', 'El caballo era un defensor clave del centro y el alfil no tenía buena retirada'),
-          l('Bishops are always worse than knights', 'Los alfiles siempre son peores que los caballos'),
-          l('It prevents White from ever castling', 'Impide que las blancas enroquen alguna vez'),
+          l('It forces White to recapture with the g-pawn, wrecking the kingside structure', 'Obliga a las blancas a recapturar con el peón g, destrozando su estructura del flanco de rey'),
+          l('Black’s light-squared bishop is a bad piece here, so any trade improves Black', 'El alfil de casillas claras negro es una pieza mala aquí, así que cualquier cambio mejora a las negras'),
         ],
         answer: 0,
         why: l(
@@ -591,8 +591,8 @@ export const PIRC: Lesson[] = [
         text: l('Why is …b5 timely in this position?', '¿Por qué es oportuna …b5 en esta posición?'),
         options: [
           l('It threatens …b4, driving away the defender of e4 before White is coordinated', 'Amenaza …b4, expulsando al defensor de e4 antes de que las blancas estén coordinadas'),
-          l('It is mate in four', 'Es mate en cuatro'),
-          l('It is good because flank pawns never create weaknesses', 'Es buena porque los peones de flanco nunca crean debilidades'),
+          l('It gains queenside space and prepares to castle long behind the pawns', 'Gana espacio en el flanco de dama y prepara el enroque largo tras los peones'),
+          l('It prepares …Bb7 to pressure e4 along the long light-squared diagonal', 'Prepara …Ab7 para presionar e4 por la gran diagonal de casillas claras'),
         ],
         answer: 0,
         why: l(
@@ -755,8 +755,8 @@ export const PIRC: Lesson[] = [
         text: l('White can now exchange queens. Why is Black not automatically worse?', 'Las blancas ahora pueden cambiar damas. ¿Por qué las negras no están automáticamente peor?'),
         options: [
           l('A rook can recapture, and Black’s active pieces matter more than the loosened structure', 'Una torre puede recapturar, y las piezas activas negras importan más que la estructura suelta'),
-          l('Black is already checkmating White', 'Las negras ya están dando mate a las blancas'),
-          l('Queen trades always favour the second player', 'Los cambios de damas siempre favorecen a las negras'),
+          l('After the queen trade, Black simply wins the e4 pawn by force with …Nxe4 immediately', 'Tras el cambio de damas, las negras ganan sin más el peón e4 por la fuerza con …Cxe4 de inmediato'),
+          l('White has not castled yet, so the queen trade leaves White’s king exposed in the centre', 'Las blancas aún no han enrocado, así que el cambio de damas deja a su rey expuesto en el centro'),
         ],
         answer: 0,
         why: l(

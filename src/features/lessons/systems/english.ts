@@ -210,8 +210,8 @@ const ENGLISH_SETUP: Lesson = {
       text: l('Why does the English begin with the flank pawn c4?', '¿Por qué la Inglesa empieza con el peón de flanco c4?'),
       options: [
         l('It fights for d5 while keeping White’s central pawns uncommitted', 'Lucha por d5 manteniendo descomprometidos los peones centrales blancos'),
-        l('It attacks the black king immediately', 'Ataca al rey negro inmediatamente'),
-        l('It makes …d5 impossible for the rest of the game', 'Hace imposible …d5 para el resto de la partida'),
+        l('It aims to gain queenside space with b4-b5 before developing pieces', 'Busca ganar espacio en el flanco de dama con b4-b5 antes de desarrollar las piezas'),
+        l('It commits White to a closed positional game and rules out d4', 'Compromete a las blancas con un juego cerrado y posicional y descarta d4'),
       ],
       answer: 0,
       why: l(
@@ -289,8 +289,8 @@ export const ENGLISH: Lesson[] = [
         text: l('Why do strong players choose 1.c4 instead of an immediate central pawn?', '¿Por qué los jugadores fuertes eligen 1.c4 en vez de un peón central inmediato?'),
         options: [
           l('It keeps move-order flexibility and makes Black’s preparation less useful', 'Mantiene flexibilidad de orden y reduce la preparación negra'),
-          l('It attacks the enemy king from the first move', 'Ataca al rey enemigo desde la primera jugada'),
-          l('It prevents Black from ever playing ...d5', 'Impide que las negras jueguen ...d5 para siempre'),
+          l('It discourages ...e5 completely, so Black must accept a passive setup', 'Desalienta por completo ...e5, así que las negras deben aceptar un esquema pasivo'),
+          l('It gains more central space than 1.d4 or 1.e4 would in the same position', 'Gana más espacio central del que ganarían 1.d4 o 1.e4 en la misma posición'),
         ],
         answer: 0,
         why: l(
@@ -352,8 +352,8 @@ export const ENGLISH: Lesson[] = [
         text: l('Why is d5 the million-dollar square of the English?', '¿Por qué d5 es la casilla millonaria de la Inglesa?'),
         options: [
           l('White’s first pawn, both knights and the g2-bishop can all fight for it', 'El primer peón, ambos caballos y el alfil g2 pueden luchar por ella'),
-          l('It is the only square Black can ever use', 'Es la única casilla que las negras pueden usar'),
-          l('A pawn automatically promotes if it reaches d5', 'Un peón corona automáticamente si llega a d5'),
+          l('Black’s pieces cannot reach d5, so White may occupy it at leisure', 'Las piezas negras no pueden llegar a d5, así que las blancas pueden ocuparla con calma'),
+          l('It is mainly an outpost for White’s queen to pressure f7 later on', 'Es sobre todo un puesto avanzado para que la dama blanca presione f7 más adelante'),
         ],
         answer: 0,
         why: l(
@@ -487,8 +487,8 @@ export const ENGLISH: Lesson[] = [
         text: l('Why is Bh1 sometimes better than trading on h3?', '¿Por qué Ah1 es a veces mejor que cambiar en h3?'),
         options: [
           l('The g2-bishop controls the centre and long diagonal, so preserving it keeps the system’s pressure', 'El alfil g2 controla el centro y la gran diagonal, así que conservarlo mantiene la presión del sistema'),
-          l('Bishops on h1 attack the queen automatically', 'Los alfiles en h1 atacan automáticamente a la dama'),
-          l('Trading bishops is never correct in chess', 'Cambiar alfiles nunca es correcto'),
+          l('After a trade on h3 Black’s queen recaptures and starts a quick mating attack on the light squares', 'Tras el cambio en h3 la dama negra recaptura e inicia un rápido ataque de mate en las casillas blancas'),
+          l('Retreating to h1 frees g2 for the king, which is the main idea behind avoiding the exchange', 'Retirarse a h1 libera g2 para el rey, y esa es la idea principal de evitar el cambio'),
         ],
         answer: 0,
         why: l(
@@ -517,8 +517,8 @@ export const ENGLISH: Lesson[] = [
         text: l('Why prepare b4 with Rb1 and a3 instead of pushing it blindly?', '¿Por qué preparar b4 con Tb1 y a3 en vez de empujarlo a ciegas?'),
         options: [
           l('The rook uses the opening b-file and the a-pawn protects the advanced b-pawn', 'La torre usa la columna b que se abre y el peón a protege al peón b avanzado'),
-          l('Rooks are required to move before pawns in the English', 'Las torres deben moverse antes que los peones en la Inglesa'),
-          l('a3 is only a waiting move with no purpose', 'a3 es solo una jugada de espera sin propósito'),
+          l('The rook on b1 escapes the long diagonal of Black’s g7-bishop before the b-file opens', 'La torre en b1 sale de la gran diagonal del alfil negro de g7 antes de que se abra la columna b'),
+          l('a3 mainly prevents ...Nb4 jumps, and b4 itself is only an optional afterthought', 'a3 sirve sobre todo para impedir ...Cb4, y b4 en sí es solo un añadido opcional'),
         ],
         answer: 0,
         why: l(
@@ -634,8 +634,8 @@ export const ENGLISH: Lesson[] = [
         text: l('Why does blind copying usually fail in the symmetrical English?', '¿Por qué suele fallar copiar ciegamente en la Inglesa simétrica?'),
         options: [
           l('White’s extra tempo means White can break first and turn copied moves into targets', 'El tiempo extra blanco permite romper primero y convertir las copias en objetivos'),
-          l('Black is forbidden to copy for more than three moves', 'Las negras tienen prohibido copiar más de tres jugadas'),
-          l('Symmetrical positions are always drawn immediately', 'Las posiciones simétricas siempre son tablas inmediatas'),
+          l('Symmetry hands Black the initiative because the second player can react to every move', 'La simetría da la iniciativa a las negras porque el segundo jugador puede reaccionar a cada jugada'),
+          l('Mirrored pawns make the position too closed, so neither side can create real play', 'Los peones en espejo cierran demasiado la posición, y ningún bando puede crear juego real'),
         ],
         answer: 0,
         why: l(

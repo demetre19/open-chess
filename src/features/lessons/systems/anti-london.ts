@@ -177,8 +177,8 @@ const ANTI_LONDON_SETUP: Lesson = {
       text: l('White has delayed Nbd2. Why are …c5 and …Qb6 the correct early punches?', 'Las blancas han retrasado Cbd2. ¿Por qué …c5 y …Db6 son los golpes tempranos correctos?'),
       options: [
         l('They hit d4 and b2 before White’s queen knight can shield them', 'Golpean d4 y b2 antes de que el caballo de dama pueda protegerlos'),
-        l('They win the London bishop immediately', 'Ganan el alfil londinense de inmediato'),
-        l('They work only because White cannot castle', 'Funcionan solo porque las blancas no pueden enrocar'),
+        l('They prepare …c4, gaining space and fixing White’s queenside pawns', 'Preparan …c4, ganando espacio y fijando los peones blancos del flanco de dama'),
+        l('They invite Qb3 and a queen trade, giving Black a calm, equal endgame', 'Invitan a Db3 y a un cambio de damas, dando a las negras un final tranquilo e igualado'),
       ],
       answer: 0,
       why: l(
@@ -194,9 +194,9 @@ const ANTI_LONDON_SETUP: Lesson = {
           before: AL_NH5_QUIZ_LAST,
       text: l('Why is …Nh5 correct only after White has committed pieces like Nbd2?', '¿Por qué …Ch5 es correcta solo después de que las blancas comprometan piezas como Cbd2?'),
       options: [
-        l('Because …Nh5 always wins a piece at any moment', 'Porque …Ch5 siempre gana una pieza en cualquier momento'),
+        l('Because after Nbd2 the f4 bishop has no retreat squares and is simply trapped', 'Porque tras Cbd2 el alfil de f4 no tiene casillas de retirada y queda atrapado'),
         l('Because White is less flexible now, and the bishop hunt no longer costs the centre', 'Porque las blancas son menos flexibles y cazar el alfil ya no cuesta el centro'),
-        l('Because the knight was useless on f6', 'Porque el caballo era inútil en f6'),
+        l('Because it clears the long diagonal for the g7 bishop and prepares a quick …e5', 'Porque despeja la gran diagonal para el alfil de g7 y prepara un rápido …e5'),
       ],
       answer: 1,
       why: l(
@@ -272,9 +272,9 @@ export const ANTI_LONDON: Lesson[] = [
           before: QB6_LAST,
         text: l('Why is …Qb6 so annoying here?', '¿Por qué es tan molesta …Db6 aquí?'),
         options: [
-          l('It always wins the b2 pawn immediately', 'Siempre gana el peón de b2 de inmediato'),
+          l('It piles on d4 with the c6 knight, forcing White to release the centre with dxc5', 'Presiona d4 junto al caballo de c6, obligando a las blancas a soltar el centro con dxc5'),
           l('It attacks the square the London bishop abandoned and slows White’s setup', 'Ataca la casilla que el alfil del Londres abandonó y frena la estructura blanca'),
-          l('It prepares to castle queenside', 'Prepara el enroque largo'),
+          l('It frees the d8 square, preparing …Bg4 and …e6 before White can castle', 'Libera la casilla d8, preparando …Ag4 y …e6 antes de que las blancas enroquen'),
         ],
         answer: 1,
         why: l(
@@ -335,9 +335,9 @@ export const ANTI_LONDON: Lesson[] = [
           before: NH5_TIMING_LAST,
         text: l('White has just committed the knight to d2. Why is …Nh5 attractive now?', 'Las blancas acaban de comprometer el caballo en d2. ¿Por qué es atractiva …Ch5 ahora?'),
         options: [
-          l('It wins the f4 bishop by force immediately', 'Gana el alfil de f4 por fuerza de inmediato'),
+          l('It clears the long diagonal for the g7 bishop and prepares a quick …e5 break', 'Despeja la gran diagonal para el alfil de g7 y prepara una rápida ruptura …e5'),
           l('White can no longer use the knight actively, so the bishop hunt costs little time', 'Las blancas ya no pueden usar ese caballo activamente, así que cazar el alfil cuesta poco tiempo'),
-          l('It is always correct on move one', 'Siempre es correcta en la primera jugada'),
+          l('The f6 knight was misplaced anyway, so rerouting it via h5 to f4 is the real aim', 'El caballo de f6 estaba mal situado, así que el verdadero objetivo es llevarlo a f4 vía h5'),
         ],
         answer: 1,
         why: l(
@@ -401,8 +401,8 @@ export const ANTI_LONDON: Lesson[] = [
         text: l('Why does Georgiev prefer …Qd7 here instead of copying …Qb6?', '¿Por qué prefiere Georgiev …Dd7 aquí en vez de copiar …Db6?'),
         options: [
           l('It defends b7 without releasing the queenside tension', 'Defiende b7 sin soltar la tensión del flanco de dama'),
-          l('It attacks the f4 bishop', 'Ataca el alfil de f4'),
-          l('It prevents White from castling', 'Impide que las blancas enroquen'),
+          l('It connects the rooks so Black can castle queenside', 'Conecta las torres para que las negras enroquen largo'),
+          l('It guards the f5 bishop, preparing …e6 and quick castling', 'Protege el alfil de f5, preparando …e6 y un enroque rápido'),
         ],
         answer: 0,
         why: l(

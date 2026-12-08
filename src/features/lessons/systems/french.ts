@@ -249,8 +249,8 @@ export const FRENCH: Lesson[] = [
         text: l('Why should …c5 come immediately after White advances e5?', '¿Por qué …c5 debe venir inmediatamente después de que las blancas avancen e5?'),
         options: [
           l('It attacks d4, the base feeding the e5 pawn', 'Ataca d4, la base que alimenta al peón e5'),
-          l('It wins the e5 pawn at once', 'Gana el peón e5 de inmediato'),
-          l('It prevents White from ever castling', 'Impide que las blancas enroquen alguna vez'),
+          l('It aims at the e5 head, which is the chain’s weakest link', 'Apunta a la cabeza en e5, que es el eslabón más débil de la cadena'),
+          l('It gains queenside space before White can play c4 themselves', 'Gana espacio en el flanco de dama antes de que las blancas jueguen c4'),
         ],
         answer: 0,
         why: l(
@@ -312,8 +312,8 @@ export const FRENCH: Lesson[] = [
         text: l('Why support …d5 with the e-pawn instead of copying …e5?', '¿Por qué apoyar …d5 con el peón e en vez de copiar …e5?'),
         options: [
           l('Black keeps a central presence while preparing counterattack instead of mirroring White', 'Las negras mantienen presencia central y preparan contragolpe en vez de copiar a las blancas'),
-          l('Because …e5 is illegal after 1.e4', 'Porque …e5 es ilegal tras 1.e4'),
-          l('Because the e6-pawn attacks White’s queen', 'Porque el peón e6 ataca a la dama blanca'),
+          l('…e6 mainly opens the f8-bishop’s diagonal, which matters more than any central fight', '…e6 sobre todo abre la diagonal del alfil de f8, lo cual importa más que la lucha central'),
+          l('Black wants to keep the e-file closed so White can never build a kingside attack', 'Las negras quieren mantener cerrada la columna e para que las blancas nunca ataquen en el flanco de rey'),
         ],
         answer: 0,
         why: l(
@@ -363,8 +363,8 @@ export const FRENCH: Lesson[] = [
         text: l('Why attack d4 before worrying about the e5-pawn itself?', '¿Por qué atacar d4 antes de preocuparse por el propio peón e5?'),
         options: [
           l('d4 is the base; remove its support and e5 becomes weak or overextended', 'd4 es la base; sin ese apoyo, e5 queda débil o demasiado avanzado'),
-          l('d4 is always undefended in every position', 'd4 siempre está indefenso en toda posición'),
-          l('The rules force White to move the d-pawn', 'Las reglas obligan a las blancas a mover el peón d'),
+          l('Hitting e5 first with …f6 is better, since the head is the weakest link', 'Golpear e5 primero con …f6 es mejor, porque la cabeza es el eslabón más débil'),
+          l('Attacking d4 mainly serves to open the c-file for Black’s rooks later', 'Atacar d4 sirve sobre todo para abrir la columna c a las torres negras más tarde'),
         ],
         answer: 0,
         why: l(
@@ -391,8 +391,8 @@ export const FRENCH: Lesson[] = [
         text: l('What is the correct attitude toward the “bad” French bishop?', '¿Cuál es la actitud correcta hacia el alfil francés “malo”?'),
         options: [
           l('Trade it, bring it outside the chain, or reroute it — never accept it as a permanent spectator', 'Cámbialo, sácalo de la cadena o reencamínalo; nunca lo aceptes como espectador permanente'),
-          l('Hide it behind the pawns for the whole game', 'Escóndelo detrás de los peones toda la partida'),
-          l('Sacrifice it immediately for nothing', 'Sacrifícalo inmediatamente por nada'),
+          l('Keep it on c8 behind the pawns, since it defends e6 and the light squares near the king', 'Mantenerlo en c8 detrás de los peones, ya que defiende e6 y las casillas claras cerca del rey'),
+          l('Free it at once with an early …f6, even if this leaves e6 weak and the king exposed', 'Liberarlo enseguida con un …f6 temprano, aunque deje e6 débil y el rey expuesto'),
         ],
         answer: 0,
         why: l(
@@ -460,8 +460,8 @@ export const FRENCH: Lesson[] = [
         text: l('Why can Black accept Bxh6 doubling the h-pawns in some French positions?', '¿Por qué pueden las negras aceptar que Axh6 doble los peones h en algunas posiciones francesas?'),
         options: [
           l('White spends time and gives up the dark bishop, while the open g-file and pressure on dark squares can compensate', 'Las blancas gastan tiempo y entregan el alfil de casillas negras, mientras la columna g abierta y la presión en casillas oscuras compensan'),
-          l('Doubled pawns are always good', 'Los peones doblados siempre son buenos'),
-          l('The knight on h6 was useless forever', 'El caballo de h6 era inútil para siempre'),
+          l('The h6-knight was misplaced anyway, so losing it for a bishop is pure gain regardless of the pawn structure', 'El caballo de h6 estaba mal situado de todos modos, así que cambiarlo por un alfil es pura ganancia sea cual sea la estructura'),
+          l('The doubled h-pawns cover g5 and g6, and that alone is enough to stop any White kingside attack for good', 'Los peones h doblados controlan g5 y g6, y eso basta por sí solo para frenar cualquier ataque blanco en el flanco de rey'),
         ],
         answer: 0,
         why: l(
@@ -500,8 +500,8 @@ export const FRENCH: Lesson[] = [
         text: l('In the Winawer, why does Black exchange the bishop on c3?', 'En la Winawer, ¿por qué cambian las negras el alfil en c3?'),
         options: [
           l('It doubles White’s c-pawns and creates fixed targets, while the remaining pieces attack dark squares', 'Dobla los peones c blancos y crea objetivos fijos, mientras las piezas restantes atacan casillas oscuras'),
-          l('Because bishops are worthless in the French', 'Porque los alfiles no valen nada en la Francesa'),
-          l('It wins a queen immediately', 'Gana una dama inmediatamente'),
+          l('It saves time, since the b4-bishop was attacked by a3 and any retreat would simply lose tempi', 'Ahorra tiempo, ya que el alfil de b4 estaba atacado por a3 y cualquier retirada solo perdería tiempos'),
+          l('It gives Black the bishop pair in return, so the light squares around White’s king become weak', 'A cambio le da a las negras la pareja de alfiles, de modo que las casillas claras del rey blanco se debilitan'),
         ],
         answer: 0,
         why: l(
@@ -654,8 +654,8 @@ export const FRENCH: Lesson[] = [
         text: l('What is the common thread in French traps?', '¿Cuál es el hilo común de las trampas francesas?'),
         options: [
           l('White grabs or attacks before development, and the chain tension turns into loose pieces and open lines', 'Las blancas toman o atacan antes del desarrollo, y la tensión de la cadena se convierte en piezas flojas y líneas abiertas'),
-          l('Black can ignore the centre forever', 'Las negras pueden ignorar el centro para siempre'),
-          l('The bad bishop wins every game by itself', 'El alfil malo gana solo todas las partidas'),
+          l('Black wins by keeping every pawn fixed and waiting, since White’s space edge collapses by itself', 'Las negras ganan manteniendo fijos todos los peones y esperando, pues la ventaja de espacio blanca se derrumba sola'),
+          l('The traps all rely on Black’s light-squared bishop breaking out onto the long diagonal early on', 'Todas las trampas dependen de que el alfil de casillas claras negro salga pronto a la gran diagonal'),
         ],
         answer: 0,
         why: l(

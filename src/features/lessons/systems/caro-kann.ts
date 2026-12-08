@@ -223,8 +223,8 @@ export const CARO_KANN: Lesson[] = [
         text: l('Why should …Bf5 come before …e6 in the Caro?', '¿Por qué …Af5 debe venir antes que …e6 en la Caro?'),
         options: [
           l('Because …e6 would lock the bishop behind its own pawn chain', 'Porque …e6 encerraría al alfil detrás de su propia cadena'),
-          l('Because …Bf5 wins the e4 pawn immediately', 'Porque …Af5 gana el peón e4 inmediatamente'),
-          l('Because …e6 is illegal until Black castles', 'Porque …e6 es ilegal hasta que las negras enrocan'),
+          l('Because …e6 first would invite d4-d5, cramping Black’s whole centre', 'Porque …e6 primero invitaría a d4-d5, restringiendo todo el centro de las negras'),
+          l('Because …Bf5 stops White from ever playing Bd3 and castling short', 'Porque …Af5 impide que las blancas jueguen Ad3 y enroquen corto'),
         ],
         answer: 0,
         why: l(
@@ -295,8 +295,8 @@ export const CARO_KANN: Lesson[] = [
         text: l('Why does Black prepare …d5 with …c6 instead of playing a developing move first?', '¿Por qué las negras preparan …d5 con …c6 en vez de desarrollar primero una pieza?'),
         options: [
           l('So exd5 can be met by cxd5, keeping a protected central pawn', 'Para responder a exd5 con cxd5 y mantener un peón central protegido'),
-          l('Because the c6 pawn attacks the d4 pawn', 'Porque el peón de c6 ataca al peón de d4'),
-          l('To prepare queenside castling immediately', 'Para preparar el enroque largo de inmediato'),
+          l('To open the d8–a5 diagonal for an early queen check on a5', 'Para abrir la diagonal d8–a5 y dar pronto jaque de dama en a5'),
+          l('To prepare …b5 and a queenside pawn storm before developing', 'Para preparar …b5 y un avance de peones en el flanco de dama antes de desarrollar'),
         ],
         answer: 0,
         why: l(
@@ -469,8 +469,8 @@ export const CARO_KANN: Lesson[] = [
         text: l('White has just captured your knight on f6. Why choose the quiet …exf6 recapture?', 'Las blancas acaban de capturar tu caballo en f6. ¿Por qué elegir la tranquila recaptura …exf6?'),
         options: [
           l('It keeps the king covered and leaves the light bishop free', 'Mantiene cubierto al rey y deja libre al alfil claro'),
-          l('It wins White’s knight on e4', 'Gana el caballo blanco de e4'),
-          l('It prevents White from developing any pieces', 'Impide que las blancas desarrollen piezas'),
+          l('It creates a healthy kingside majority that wins endgames', 'Crea una mayoría sana en el flanco de rey que gana finales'),
+          l('It captures toward the centre and prepares an immediate …e5 break', 'Captura hacia el centro y prepara la ruptura inmediata …e5'),
         ],
         answer: 0,
         why: l(
@@ -529,8 +529,8 @@ export const CARO_KANN: Lesson[] = [
         text: l('White’s queen protects the e4 knight. Which move keeps you out of the mate net?', 'La dama blanca protege al caballo de e4. ¿Qué jugada te mantiene fuera de la red de mate?'),
         options: [
           l('Ndf6 — challenge the knight with the correct knight', 'Ndf6 — desafiar al caballo con el caballo correcto'),
-          l('Ngf6 — develop the other knight naturally', 'Ngf6 — desarrollar el otro caballo naturalmente'),
-          l('e6 — solidify and ignore the knight', 'e6 — consolidar e ignorar el caballo'),
+          l('Ngf6 — develop the kingside knight and prepare castling', 'Ngf6 — desarrollar el caballo del flanco de rey y preparar el enroque'),
+          l('e6 — open the f8 bishop and keep the structure solid', 'e6 — abrir el alfil de f8 y mantener la estructura sólida'),
         ],
         answer: 0,
         why: l(
@@ -610,8 +610,8 @@ export const CARO_KANN: Lesson[] = [
         text: l('What is the tactical flaw hidden inside White’s early f3?', '¿Cuál es el defecto táctico oculto en el f3 temprano de las blancas?'),
         options: [
           l('It weakens the h4–e1 diagonal toward the king', 'Debilita la diagonal h4–e1 hacia su rey'),
-          l('It blocks the queen’s path to b3', 'Bloquea el camino de la dama a b3'),
-          l('It makes queenside castling illegal', 'Hace ilegal el enroque largo'),
+          l('It takes the f3 square away from the g1 knight', 'Le quita la casilla f3 al caballo de g1'),
+          l('It weakens the e3 square for a black knight landing', 'Debilita la casilla e3 para que aterrice un caballo negro'),
         ],
         answer: 0,
         why: l(

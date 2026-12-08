@@ -275,8 +275,8 @@ const DUTCH_SETUP: Lesson = {
       text: l('Why play …Nf6 before choosing between …g6 and …e6?', '¿Por qué jugar …Cf6 antes de elegir entre …g6 y …e6?'),
       options: [
         l('It develops while controlling e4 and keeps both Dutch structures available', 'Desarrolla controlando e4 y mantiene disponibles ambas estructuras holandesas'),
-        l('It attacks the white queen immediately', 'Ataca la dama blanca de inmediato'),
-        l('It prevents castling on both sides', 'Impide el enroque de ambos bandos'),
+        l('It commits Black to the Leningrad, since …g6 and …Bg7 must follow next', 'Compromete a las negras con el Leningrado, ya que …g6 y …Ag7 deben seguir'),
+        l('It is mainly a defensive move, guarding h7 before White’s queen arrives', 'Es sobre todo una jugada defensiva que protege h7 antes de que llegue la dama blanca'),
       ],
       answer: 0,
       why: l(
@@ -337,8 +337,8 @@ export const DUTCH: Lesson[] = [
         text: l("Why play f5 instead of a normal developing move first?", "¿Por qué jugar f5 en vez de primero hacer una jugada normal de desarrollo?"),
         options: [
           l("To fight for e4 before White owns it", "Para luchar por e4 antes de que las blancas lo posean"),
-          l("To develop the king faster", "Para desarrollar el rey más rápido"),
-          l("To attack the queen immediately", "Para atacar la dama de inmediato"),
+          l("To prepare a quick kingside pawn storm", "Para preparar un rápido avance de peones en el flanco de rey"),
+          l("To mirror d4 and claim equal space early", "Para responder simétricamente a d4 y ganar el mismo espacio"),
         ],
         answer: 0,
         why: l(
@@ -386,8 +386,8 @@ export const DUTCH: Lesson[] = [
         text: l("What is the Stonewall bargain?", "¿Cuál es el trato del Stonewall?"),
         options: [
           l("A rock on e4 in exchange for a bad bishop and holes", "Una roca en e4 a cambio de un alfil malo y huecos"),
-          l("A free pawn with no weakness", "Un peón gratis sin debilidad"),
-          l("A forced checkmate attack", "Un ataque de mate forzado"),
+          l("Solid pawns that leave Black with no weak squares", "Peones sólidos que no dejan a las negras ninguna casilla débil"),
+          l("An open f-file in exchange for a slightly weak e6 pawn", "Una columna f abierta a cambio de un peón e6 algo débil"),
         ],
         answer: 0,
         why: l(
@@ -477,8 +477,8 @@ export const DUTCH: Lesson[] = [
         text: l("Why can Black accept a loose or isolated pawn after …e5?", "¿Por qué pueden aceptar las negras un peón suelto o aislado tras …e5?"),
         options: [
           l("Activity and open lines are immediate compensation", "La actividad y las líneas abiertas son compensación inmediata"),
-          l("Because pawn structure never matters", "Porque la estructura de peones nunca importa"),
-          l("Because White cannot move pieces", "Porque las blancas no pueden mover piezas"),
+          l("The isolated pawn will soon be traded off for free", "El peón aislado pronto se cambiará sin coste alguno"),
+          l("White’s pieces are badly placed to attack any pawns", "Las piezas blancas están mal situadas para atacar peones"),
         ],
         answer: 0,
         why: l(
@@ -512,8 +512,8 @@ export const DUTCH: Lesson[] = [
         text: l("Why does White so often try to exchange dark-squared bishops against the Stonewall?", "¿Por qué intentan tan a menudo las blancas cambiar los alfiles de casillas oscuras contra el Stonewall?"),
         options: [
           l("Without that bishop, Black’s dark squares become holes", "Sin ese alfil, las casillas oscuras negras se convierten en huecos"),
-          l("Because bishops cannot move backwards", "Porque los alfiles no pueden retroceder"),
-          l("Because the trade wins a queen", "Porque el cambio gana una dama"),
+          l("The bishop trade opens the c-file for White’s rooks", "El cambio de alfiles abre la columna c para las torres blancas"),
+          l("Trading minor pieces always favors the side with more space", "Cambiar piezas menores siempre favorece al bando con más espacio"),
         ],
         answer: 0,
         why: l(
@@ -585,8 +585,8 @@ export const DUTCH: Lesson[] = [
         text: l("Why is greed dangerous in the Staunton gambit?", "¿Por qué es peligrosa la avaricia en el gambito Staunton?"),
         options: [
           l("Every capture gives White time and open lines", "Cada captura da a las blancas tiempo y líneas abiertas"),
-          l("Pawns on e4 are poisonous pieces", "Los peones en e4 son piezas venenosas"),
-          l("Black is not allowed to castle", "Las negras no pueden enrocarse"),
+          l("Extra pawns cannot be converted in the endgame", "Los peones de más no se pueden convertir en el final"),
+          l("White always regains the pawns, so Black gains nothing", "Las blancas siempre recuperan los peones, así que las negras no ganan nada"),
         ],
         answer: 0,
         why: l(

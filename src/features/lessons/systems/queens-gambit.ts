@@ -246,8 +246,8 @@ const QUEENS_GAMBIT_SETUP: Lesson = {
       text: l('Why does Bg5 usually come before e3?', '¿Por qué Ag5 suele venir antes que e3?'),
       options: [
         l('The bishop must escape before e3 closes its diagonal', 'El alfil debe salir antes de que e3 cierre su diagonal'),
-        l('Bg5 wins the black queen by force', 'Ag5 gana la dama negra por fuerza'),
-        l('e3 is illegal after Black plays …Nf6', 'e3 es ilegal después de …Cf6'),
+        l('Bg5 forces Black to play ...h6 and weaken the kingside', 'Ag5 obliga a las negras a jugar ...h6 y debilitar el flanco de rey'),
+        l('Playing e3 first would allow ...Bb4, pinning the c3-knight', 'Jugar e3 primero permitiría ...Ab4, clavando el caballo de c3'),
       ],
       answer: 0,
       why: l(
@@ -334,8 +334,8 @@ export const QUEENS_GAMBIT: Lesson[] = [
         text: l('Why is the Queen’s Gambit not really a gambit?', '¿Por qué el Gambito de Dama no es realmente un gambito?'),
         options: [
           l('Black cannot keep the extra pawn without wrecking their position', 'Las negras no pueden conservar el peón extra sin arruinar su posición'),
-          l('White is secretly attacking the king immediately', 'Las blancas atacan en secreto al rey desde el principio'),
-          l('The c-pawn was never important in the opening', 'El peón c nunca fue importante en la apertura'),
+          l('White simply regains the pawn immediately with an early Qa4+ check', 'Las blancas recuperan el peón de inmediato con un temprano jaque Da4+'),
+          l('Black must return the pawn at once or face an immediate mating attack', 'Las negras deben devolver el peón enseguida o sufrir un ataque de mate inmediato'),
         ],
         answer: 0,
         why: l(
@@ -361,8 +361,8 @@ export const QUEENS_GAMBIT: Lesson[] = [
         text: l('Why does Bg5 usually come before e3?', '¿Por qué Ag5 suele venir antes de e3?'),
         options: [
           l('It pins a knight and keeps the bishop outside the pawn chain', 'Clava un caballo y mantiene el alfil fuera de la cadena de peones'),
-          l('It threatens an immediate checkmate on d8', 'Amenaza un mate inmediato en d8'),
-          l('It prepares to castle queenside quickly', 'Prepara un enroque largo rápido'),
+          l('It provokes ...h6 so White can gain a tempo later with Bh4', 'Provoca ...h6 para que las blancas ganen un tiempo después con Ah4'),
+          l('It prepares Bxf6 at once to double Black’s kingside pawns', 'Prepara Axf6 de inmediato para doblar los peones del flanco de rey negro'),
         ],
         answer: 0,
         why: l(
@@ -401,8 +401,8 @@ export const QUEENS_GAMBIT: Lesson[] = [
         text: l('What is White’s main strategic reward after Black gives up the centre?', '¿Cuál es la principal recompensa estratégica blanca cuando las negras abandonan el centro?'),
         options: [
           l('More space, easier development and central pawn breaks', 'Más espacio, desarrollo más fácil y rupturas centrales'),
-          l('A forced checkmate in five moves', 'Un mate forzado en cinco jugadas'),
-          l('The right to win the queen automatically', 'El derecho a ganar la dama automáticamente'),
+          l('A healthy extra pawn that Black can never win back', 'Un peón de más sano que las negras nunca podrán recuperar'),
+          l('An easier endgame, since Black’s queenside majority is weak', 'Un final más fácil, ya que la mayoría negra en el flanco de dama es débil'),
         ],
         answer: 0,
         why: l(
@@ -491,8 +491,8 @@ export const QUEENS_GAMBIT: Lesson[] = [
         text: l('Why can two pawns successfully attack three?', '¿Por qué dos peones pueden atacar con éxito a tres?'),
         options: [
           l('They force exchanges that leave one isolated weakness behind', 'Provocan cambios que dejan atrás una debilidad aislada'),
-          l('Pawns moving backward are impossible to capture', 'Los peones que retroceden no pueden capturarse'),
-          l('The b-pawn is always worth more than the c-pawn', 'El peón b siempre vale más que el peón c'),
+          l('They win the race because Black’s majority cannot advance', 'Ganan la carrera porque la mayoría negra no puede avanzar'),
+          l('They create a passed b-pawn that White’s rooks can escort', 'Crean un peón b pasado que las torres blancas pueden escoltar'),
         ],
         answer: 0,
         why: l(
@@ -529,8 +529,8 @@ export const QUEENS_GAMBIT: Lesson[] = [
         text: l('Why would White willingly accept an isolated d-pawn?', '¿Por qué aceptarían las blancas un peón d aislado?'),
         options: [
           l('It buys activity, open files and central space', 'Compra actividad, columnas abiertas y espacio central'),
-          l('Isolated pawns can never be captured', 'Los peones aislados nunca pueden ser capturados'),
-          l('It guarantees a better endgame', 'Garantiza un final mejor'),
+          l('The d4-pawn is strongest once the queens are traded', 'El peón de d4 es más fuerte una vez cambiadas las damas'),
+          l('It lets White blockade d5 with a knight for good', 'Permite a las blancas bloquear d5 con un caballo para siempre'),
         ],
         answer: 0,
         why: l(
@@ -608,8 +608,8 @@ export const QUEENS_GAMBIT: Lesson[] = [
         text: l('Why must White not grab on d5 with the knight?', '¿Por qué no deben las blancas tomar en d5 con el caballo?'),
         options: [
           l('The pin is a trap: ...Nxd5 exposes White to a losing queen-and-bishop sequence', 'La clavada es trampa: ...Cxd5 expone a las blancas a una secuencia perdedora de dama y alfil'),
-          l('The knight on c3 must never move', 'El caballo de c3 no debe moverse nunca'),
-          l('Capturing any pawn before move ten is illegal in chess', 'Capturar peones antes de la jugada diez es ilegal'),
+          l('After ...Nxd5 Black merely regains the pawn and equalises comfortably', 'Tras ...Cxd5 las negras solo recuperan el peón e igualan cómodamente'),
+          l('Black’s ...Nxd5 removes a key defender and leaves White’s king stuck in the centre', '...Cxd5 de las negras elimina un defensor clave y deja al rey blanco atrapado en el centro'),
         ],
         answer: 0,
         why: l(
@@ -648,8 +648,8 @@ export const QUEENS_GAMBIT: Lesson[] = [
         text: l('What is White’s healthiest attitude to ...Qa5?', '¿Cuál es la actitud más sana ante ...Da5?'),
         options: [
           l('Unpin calmly, defend c3 and keep developing rather than panicking', 'Desclavar con calma, defender c3 y seguir desarrollando sin entrar en pánico'),
-          l('Attack the queen at any cost, even hanging pieces', 'Atacar la dama a toda costa, incluso dejando piezas'),
-          l('Ignore the pin because pins never matter', 'Ignorar la clavada porque nunca importa'),
+          l('Play Bxf6 immediately to remove the pinning threat at its source', 'Jugar Axf6 de inmediato para eliminar la amenaza de clavada de raíz'),
+          l('Gain time by chasing the queen with b4 and a3 pawn advances', 'Ganar tiempos persiguiendo a la dama con los avances de peón b4 y a3'),
         ],
         answer: 0,
         why: l(

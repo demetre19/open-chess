@@ -1,5 +1,5 @@
 import type { Lesson, LessonStep } from '../lessonData'
-import { after, arrows, l, marks, uci } from '../systems/build'
+import { after, arrows, l, lastMoveOf, marks, uci } from '../systems/build'
 
 // Sources studied: opening-trap references and databases, GothamChess trap transcripts, and original
 // engine verification. Explanations are original; only public moves and tactical ideas are used.
@@ -132,7 +132,6 @@ const ES: Record<string, string> = {
   "Black grabbed the e5 pawn. Detonate the Magnus Smith Trap.": "Las negras tomaron e5 peón. Detona la trampa Magnus Smith.",
   "Black grabbed the queen. Spring the Nimzowitsch in-between check.": "Las negras tomaron la dama. Libere el control intermedio de Nimzowitsch.",
   "Black is about to win the e5 pawn. What should the victim notice first?": "Las negras están a punto de ganar e5 peón. ¿Qué debería notar primero la víctima?",
-  "Black is already checkmating White": "Las negras ya están haciendo jaque mate a las blancas.",
   "Black is ready to finish development with Bg7. What feature makes that move too slow?": "Black está listo para finalizar el desarrollo con Bg7. ¿Qué característica hace que ese movimiento sea demasiado lento?",
   "Black jumped to g4 too soon. Spring the Dragon bishop trap.": "Las negras saltaron a g4 demasiado pronto. Lanza la trampa del Dragón alfil.",
   "Black must deal with h5 immediately. Playing e6 leaves the bishop without a retreat, so it has to give itself up on e4.": "Las negras deben ocuparse de h5 inmediatamente. Jugar e6 deja a alfil sin retirada, por lo que tiene que entregarse en e4.",
@@ -142,7 +141,6 @@ const ES: Record<string, string> = {
   "Black spent several tempi rescuing the light-squared bishop. Meanwhile White built a direct attack, and f7 is defended only by the king.": "Las negras pasaron varios tempos rescatando el alfil de casillas claras. Mientras tanto, las blancas construyeron un ataque directo y f7 está defendido sólo por rey.",
   "Black strikes the centre immediately.": "Las negras golpean el centro inmediatamente.",
   "Black takes the gambit pawn and hopes to consolidate.": "Las negras adoptan la táctica peón y esperan consolidarse.",
-  "Black threatens nothing and is just a pawn up": "Las negras no amenazan nada y sólo tienen peón de ventaja.",
   "Black tried Qh5. Spring the Scandinavian queen trap.": "Las negras intentaron Qh5. Salta la trampa escandinava dla dama.",
   "Black wants quiet development with Nd7. Why does that natural move walk into trouble?": "Las negras quieren un desarrollo tranquilo con Nd7. ¿Por qué ese movimiento natural se mete en problemas?",
   "Black wants the automatic developing move e6. Why is the timing wrong?": "Las negras quieren la jugada de desarrollo automático e6. ¿Por qué no es el momento adecuado?",
@@ -151,22 +149,9 @@ const ES: Record<string, string> = {
   "Black wants to finish development with Be7. Why is that move not safe?": "Black quiere terminar el desarrollo con Be7. ¿Por qué ese movimiento no es seguro?",
   "Black wants to finish queenside development with Nbd7. What should ring the alarm?": "Las negras quieren terminar el desarrollo del flanco de dama con Nbd7. ¿Qué debería hacer sonar la alarma?",
   "Black wants to harass your bishop with Ng4. Why is that knight jump premature?": "Las negras quieren acosar a tu alfil con Ng4. ¿Por qué es prematuro ese salto del caballo?",
-  "Black’s bishop is attacked twice": "El alfil de las negras es atacado dos veces",
-  "Black’s bishop is defended by the king": "El alfil de las negras es defendido por el rey",
-  "Black’s bishop is trapped on g7": "El alfil de las negras está atrapado en g7",
-  "Black’s bishop on b4 is hanging without compensation": "El alfil de las negras en b4 cuelga sin compensación",
-  "Black’s bishop on e6 is already en prise": "El alfil de las negras en e6 ya está en premio",
-  "Black’s c5 pawn is about to promote": "El c5 peón de las negras está a punto de ascender",
   "Black’s king is still in the centre and the queen no longer guards e6. Bxf7+ followed by Ng5+ turns the quiet development move into a king hunt.": "El rey de las negras todavía está en el centro y la dama ya no protege e6. Bxf7+ seguido de Ng5+ convierte el silencioso movimiento de desarrollo en una búsqueda de rey.",
-  "Black’s knight is already trapped": "El caballo de las negras ya está atrapado",
-  "Black’s knight is attacking f3": "El caballo de las negras está atacando f3.",
-  "Black’s knight on b4 has no retreat": "El caballo de las negras en b4 no tiene retirada",
   "Black’s own pieces crowd the king, and Nb5 creates a mating threat the queen cannot really answer": "El propio piezas de las negras abarrota al rey, y Nb5 crea una amenaza de mate que la dama realmente no puede responder.",
   "Black’s own pieces smother the king while Qe2 pins the e7 pawn": "El propio piezas de las negras sofoca el rey mientras que Qe2 fija el e7 peón",
-  "Black’s queen is already trapped": "La dama de las negras ya está atrapado",
-  "Black’s queen is merely attacking the e4 pawn": "La dama de las negras simplemente está atacando e4 peón",
-  "Black’s queen is pinned to the king": "La dama de las negras está clavado al rey",
-  "Black’s rook already guards f7": "La torre de las negras ya protege f7",
   "Block the check actively, but notice the knight jump.": "Bloquee activamente el cheque, pero observe el salto caballo.",
   "Break the advanced pawn instead of retreating passively.": "Rompe el peón avanzado en lugar de retroceder pasivamente.",
   "Break the pin properly. Bd2 keeps e4 real instead of illusory.": "Rompe el pasador correctamente. Bd2 mantiene e4 real en lugar de ilusorio.",
@@ -439,32 +424,7 @@ const ES: Record<string, string> = {
   "Ng4 is the bait: h3 looks natural but overlooks the queen-and-knight net.": "Ng4 es el cebo: h3 parece natural pero pasa por alto la red dama y caballo.",
   "Ng5 adds another attacker to f7.": "Ng5 añade otro atacante a f7.",
   "Ngf6 looks like harmless development but blocks the king’s last air.": "Ngf6 parece un desarrollo inofensivo pero bloquea el último aire del rey.",
-  "Now as Black, refuse the bait from memory: retreat the knight, recapture later, and keep the queens’ file closed.": "Ahora, como negras, rechaza el anzuelo de la memoria: retira el caballo, recaptura más tarde y mantén el archivo dla damas cerrado.",
-  "Now as Black, remember the Dragon rule: bishop to g7 and king safe first, then think about attacking e3.": "Ahora, con negras, recuerda la regla del Dragón: alfil a g7 y rey seguro primero, luego piensa en atacar e3.",
-  "Now avoid the mate as Black from memory: the d7 knight goes to f6, never the g8 knight.": "Ahora evita de memoria el mate con negras: el d7 caballo va a f6, nunca el g8 caballo.",
-  "Now avoid the queen trap as Black from memory: when h3 comes, move the bishop, not the queen.": "Ahora evita la trampa de dama con las negras de memoria: cuando llegue h3, mueve alfil, no dama.",
-  "Now avoid the trap as Black from memory: break with c5 first, not b6, so a8 never becomes a gift.": "Ahora evita la trampa con las negras de memoria: rompe con c5 primero, no con b6, así a8 nunca se convierte en un regalo.",
   "Now capture; the same tactic no longer exists.": "Ahora captura; La misma táctica ya no existe.",
-  "Now defend as Black from memory: before routine development, add the queen to f7 and e6 with Qe7.": "Ahora defiende con negras de memoria: antes del desarrollo de rutina, añade dama a f7 y e6 con Qe7.",
-  "Now defend as Black from memory: meet the king move with f6 and attack the chain before even thinking about castling.": "Ahora defiende con negras de memoria: enfrenta el movimiento rey con f6 y ataca la cadena antes incluso de pensar en enroque.",
-  "Now defend as Black from memory: move the queen to c7 first, so Nb5 no longer comes with a mating follow-up.": "Ahora defiende con negras de memoria: mueve dama a c7 primero, así Nb5 ya no viene con un seguimiento de mate.",
-  "Now defend as Black from memory: use Nf6, not Nd7, so the queen keeps watch over e6 and f7.": "Ahora defiende con las negras de memoria: usa Nf6, no Nd7, para que dama vigile e6 y f7.",
-  "Now defend as Black from memory: when d5 attacks the knight, retreat to b8 and develop instead of relying on a pin.": "Ahora defiéndete como las negras de memoria: cuando d5 ataque caballo, retírate a b8 y desarrolla en lugar de depender de una clavada.",
-  "Now defend as White from memory: after Ne4, develop Ne2 and question the bishop; Bd2 is self-pinning.": "Ahora defiende con blancas de memoria: después de Ne4, desarrolla Ne2 y cuestiona el alfil; Bd2 es autofijante.",
-  "Now defend as White from memory: before castling, reinforce the centre with Qe2 so the pin cannot win e4.": "Ahora defiende con las blancas de memoria: antes de enroque, refuerza el centro con Qe2 para que la clavada no pueda ganar e4.",
-  "Now defend as White from memory: meet Ng4 with Nb5, chase the queen, and only then push the centre.": "Ahora defiende con las blancas de memoria: encuentra Ng4 con Nb5, persigue la dama y sólo entonces empuja el centro.",
-  "Now defend as White from memory: when ...c4 attacks the bishop, choose Be2 rather than a check that saves nothing.": "Ahora defiende con las blancas de memoria: cuando ...c4 ataque alfil, elige Be2 en lugar de un jaque que no salva nada.",
-  "Now play White from memory: never ignore the queen on b2. Hit it with Rb1 and use the free time to break with e5.": "Ahora juega con blancas de memoria: nunca ignores dama en b2. Golpéalo con Rb1 y usa el tiempo libre para romper con e5.",
-  "Now protect White from memory: in the Accelerated Dragon, tuck the bishop on b3 before spending a tempo on f3.": "Ahora protege a las blancas de la memoria: en el Dragón Acelerado, mete el alfil en b3 antes de gastar un tempo en f3.",
-  "Now save the bishop as Black from memory: answer h4 with h5 before you even think about e6.": "Ahora guarda el alfil como negro de la memoria: responde h4 con h5 antes de siquiera pensar en e6.",
-  "Now steer White away from the trap from memory: after Ne2, play a4 and secure the bishop before quiet development.": "Ahora aleje a las blancas de la trampa de memoria: después de Ne2, juegue a4 y asegure alfil antes de un desarrollo tranquilo.",
-  "Now survive as Black from memory: keep the king covered with e6 and counter with c5, not the pawn-grabbing f5 line.": "Ahora sobrevive como negras de memoria: mantén el rey cubierto con e6 y contraataca con c5, no la línea f5 que agarra peón.",
-  "Now survive as Black from memory: when Ng5 appears, secure the loose bishop with Bg6 instead of making routine moves.": "Ahora sobrevive como Black de memoria: cuando aparezca Ng5, asegura el alfil suelto con Bg6 en lugar de realizar movimientos de rutina.",
-  "Now survive as Black from memory: when e5 appears, attack the bishop with Ng4 instead of grabbing the pawn.": "Ahora sobrevive como las negras de memoria: cuando aparezca e5, ataca el alfil con Ng4 en lugar de agarrar el peón.",
-  "Now take Black’s safe road from memory: play Bd7 before touching d4, and the checking trap disappears.": "Ahora tome el camino seguro de las negras de memoria: juegue Bd7 antes de tocar d4, y la trampa de jaque desaparecerá.",
-  "Now take White’s safe road from memory: develop with Nf3 and Bb2 before you even think about recapturing b4.": "Ahora tome el camino seguro de las blancas desde la memoria: desarrolle con Nf3 y Bb2 antes de siquiera pensar en recuperar b4.",
-  "Now take White’s safe road from memory: when the Kan bishop pins c3, answer the pin with Bd2 before touching the queen.": "Ahora tome el camino seguro de las blancas de memoria: cuando el Kan alfil cubra c3, responda a la clavada con Bd2 antes de tocar la dama.",
-  "Now take White’s safe road from memory: when the pawn mass stops moving by itself, develop Nf3 instead of pushing d6.": "Ahora tomemos el camino seguro de las blancas de memoria: cuando la masa peón deje de moverse por sí sola, desarrolle Nf3 en lugar de presionar d6.",
   "Nxc3 develops while restoring material pressure.": "Nxc3 se desarrolla mientras se restablece la presión del material.",
   "Nxc3 recaptures and accelerates development.": "Nxc3 recupera y acelera el desarrollo.",
   "Nxc3! removes the defender. White’s queen must solve the attack, and Bxc4 collects the exposed piece with a clean extra pawn and position.": "Nxc3! elimina al defensor. La dama de las blancas debe resolver el ataque, y Bxc4 recoge la pieza expuesto con un peón y una posición extra limpios.",
@@ -666,52 +626,31 @@ const ES: Record<string, string> = {
   "Take the centre before accepting any wing adventure.": "Toma el centro antes de aceptar cualquier aventura ala.",
   "Take the pawn and drag your queen far from home.": "Toma el peón y arrastra tu dama lejos de casa.",
   "The Wing Gambit deflects your c-pawn and tries to open the queenside.": "El Wing Gambit desvía tu c-peón e intenta abrir el flanco de dama.",
-  "The a-file is already controlled by Black": "La columna a ya está controlada por las negras.",
   "The b2 queen is not cornered yet. It looks sideways along the second rank, and Be2 leaves the a1 rook defenceless.": "El b2 dama aún no está acorralado. Mira de lado a lo largo de la segunda fila y Be2 deja indefensa a1 torre.",
-  "The b6 pawn can be captured immediately": "El b6 peón se puede capturar inmediatamente",
   "The bishop blocks White’s queen, so Black can take d4 and mate on f2": "El alfil bloquea la dama de las blancas, por lo que las negras pueden tomar d4 y mate en f2.",
   "The bishop is given to move the king off the queen’s defence. Once Kxf7 is forced, Qxd8 is a clean win.": "El alfil se da para alejar al rey de la defensa dla dama. Una vez que se fuerza Kxf7, Qxd8 es una victoria limpia.",
-  "The bishop on b4 is hanging for no reason": "El alfil en b4 está colgado sin motivo alguno",
   "The bishop on b5 is loose, and opening the diagonal lets Black’s queen give check along a5-e1. Blocking the check does not defend the bishop.": "El alfil en b5 está flojo, y abrir la diagonal permite que la dama de las negras dé jaque a lo largo de a5-e1. El bloqueo del cheque no defiende el alfil.",
-  "The bishop on g5 is pinned": "El alfil en g5 está fijado",
-  "The bishop on g7 is already trapped": "El alfil en g7 ya está atrapado",
   "The c3 knight is pinned, so e4 is not really defended": "El c3 caballo está inmovilizado, por lo que e4 no está realmente defendido",
-  "The c6 pawn is backward": "El c6 peón está al revés",
-  "The c6 pawn is under a direct attack": "El c6 peón está bajo ataque directo",
   "The capture ignores check. Bb5+ forces c6, then dxc6 tears open the queenside while White emerges far ahead.": "La captura ignora el cheque. Bb5+ fuerza c6, luego dxc6 abre el flanco de dama mientras las blancas emergen muy por delante.",
   "The capture only looks free because the knight is recaptured. When the queen lands on d4, Bb5+ uses the open diagonal to separate queen and king.": "La captura sólo parece libre porque se recaptura el caballo. Cuando dama aterriza en d4, Bb5+ usa la diagonal abierta para separar dama y rey.",
   "The check did not really inconvenience White. Meanwhile Bxh7+ followed by Ng5+ exposes Black’s king before the queenside pieces can help.": "El cheque realmente no molestó a White. Mientras tanto, Bxh7+ seguido de Ng5+ expone el rey de las negras antes de que la piezas del flanco de dama pueda ayudar.",
-  "The check wins Black’s queen immediately": "El jaque gana inmediatamente la dama de las negras.",
   "The d-file will open while f7 is defended only by the king": "La columna d se abrirá mientras f7 esté defendida sólo por el rey",
   "The d3 bishop and both knights are already placed for a Greek Gift attack": "El d3 alfil y ambos caballos ya están colocados para un ataque de Gift griego.",
-  "The d6 pawn is already a passed pawn": "El d6 peón ya es un peón aprobado",
-  "The e6 pawn is defended three times": "El e6 peón se defiende tres veces",
   "The f5 bishop is loose, and sacrificing the exchange exposes f7": "El f5 alfil está flojo y sacrificar la calidad expone f7",
   "The g-pawn can check first, and the queen chase blocks the king’s only escape": "El g-peón puede pasar primero, y la persecución dla dama bloquea la única salida del rey.",
   "The g4 knight guards h2 while the c6 knight can hit the queen on e2": "El g4 caballo protege h2 mientras que el c6 caballo puede atacar la dama en e2.",
-  "The g4 knight has no retreat square": "El g4 caballo no tiene casilla de retirada",
   "The g6 bishop is one push from being trapped, and e6 does not create an escape square": "El g6 alfil está a un paso de quedar atrapado, y e6 no crea una casilla de escape",
-  "The g7 bishop is pinned against the king": "El g7 alfil está inmovilizado contra el rey",
-  "The h3 pawn is attacked twice": "El h3 peón es atacado dos veces",
-  "The h7 bishop is attacking White’s queen": "El h7 alfil está atacando la dama de las blancas.",
   "The kick does not solve the threat. Nd4 attacks White’s queen, and if the knight is captured the c7 queen reaches h2 because the g4 knight still guards it.": "La patada no soluciona la amenaza. Nd4 ataca la dama de las blancas, y si el caballo es capturado, c7 dama alcanza h2 porque g4 caballo todavía lo protege.",
   "The king and queen share the d-file, so Bxf7+ can deflect the king": "El rey y la dama comparten la columna d, por lo que Bxf7+ puede desviar el rey",
   "The king is still in the centre and the queen can reach h4 with a double attack": "El rey sigue en el centro y la dama puede llegar a h4 con un doble ataque.",
-  "The knight attacks e3 twice": "El caballo ataca e3 dos veces",
   "The knight blocks the queen’s defence of e6 just as f7 becomes vulnerable": "El caballo bloquea la defensa de e6 por parte dla dama justo cuando f7 se vuelve vulnerable",
   "The knight is not yet safe because Black has not castled. Bb5+ forces a block, after which White can simply collect the knight on g4.": "El caballo aún no está seguro porque las negras no tienen enroque. Bb5+ fuerza un bloqueo, después del cual las blancas pueden simplemente recolectar caballo en g4.",
-  "The knight on e2 is already immune to capture": "El caballo en e2 ya es inmune a la captura",
-  "The knight on e4 is already trapped": "El caballo en e4 ya está atrapado",
-  "The knight on g8 was defending the queen": "El caballo en g8 defendía la dama",
   "The knight, bishop and queen all converge on f7 before the king can castle": "Caballo, alfil y dama convergen en f7 antes de que rey pueda enroque",
   "The pin means White cannot recapture with the knight. Black removes the defender with Nxc3 and then takes the exposed bishop or central pawn.": "La clavada significa que las blancas no pueden recuperar con caballo. Las negras eliminan al defensor con Nxc3 y luego toman el alfil expuesto o el peón central.",
   "The pinned c3 knight cannot defend e4, so the ...d5 break wins the pawn": "El c3 caballo inmovilizado no puede defender e4, por lo que la ruptura ...d5 gana el peón",
   "The queen already sees a1, so quiet development loses the rook with check": "La dama ya ve a1, por lo que el desarrollo tranquilo pierde la torre con jaque",
   "The queen is on the h-file. After hxg4 the pawn attacks it, so grabbing the rook is only the practical try while White builds a cage.": "La dama está en el archivo h. Después de hxg4, peón lo ataca, por lo que apoderarse de torre es sólo el intento práctico mientras las blancas construyen una jaula.",
-  "The queen on d1 is already trapped": "La dama en d1 ya está atrapado",
   "The queen on d5 can check through e5 while still attacking a1": "La dama en d5 puede pasar a través de e5 mientras sigue atacando a1",
-  "The queen on d5 is pinned to the king": "La dama en d5 está fijado al rey",
-  "The queen on d8 is already hanging": "La dama en d8 ya está colgado",
   "The queen will stand loose on d4 while Bb5+ gives a winning check": "La dama permanecerá suelto en d4 mientras Bb5+ da un jaque ganador",
   "The quiet positions still have tactics. Once the f6 knight disappears, Qe4 creates a mating threat and attacks the rook behind the opened diagonal.": "Las posiciones tranquilas todavía tienen tácticas. Una vez que f6 caballo desaparece, Qe4 crea una amenaza de mate y ataca a torre detrás de la diagonal abierta.",
   "Tuck the bishop away, but count the cost in tempi.": "Guarde el alfil, pero cuente el costo en tiempos.",
@@ -722,7 +661,6 @@ const ES: Record<string, string> = {
   "Use the b4 outpost and target c2.": "Usa el puesto avanzado b4 y apunta a c2.",
   "Use the d7 knight to challenge e4; never block your own king in.": "Utilice d7 caballo para desafiar e4; nunca bloquees tu propio rey.",
   "White can simply develop Be2. Why is that move a tactical blunder after Qxb2?": "Las blancas pueden simplemente desarrollar Be2. ¿Por qué ese movimiento es un error táctico después de Qxb2??",
-  "White can win the knight with a simple pawn fork": "Las blancas pueden ganar el caballo con una simple bifurcación peón",
   "White castled into the pin. Spring the Austrian central trap.": "Blanco enroque en el pin. Salta la trampa central austriaca.",
   "White chooses the flexible Tarrasch.": "Las blancas eligen al flexible Tarrasch.",
   "White chose the careless Be2. Punish the poisoned-pawn grab.": "Las blancas eligieron el descuidado Be2. Castigar al agarrador envenenado-peón.",
@@ -756,19 +694,6 @@ const ES: Record<string, string> = {
   "White wants to keep marching with d6. Why is the advanced pawn chain a tactical illusion?": "Las blancas quieren seguir marchando con d6. ¿Por qué la cadena avanzada peón es una ilusión táctica?",
   "White wants to play h3 and simply kick your knight. What should make that move alarm the defender?": "Las blancas quieren jugar h3 y simplemente patear tu caballo. ¿Qué debería hacer que ese movimiento alarme al defensor?",
   "White wants to recapture on b4 automatically. What tactical feature should stop the hand?": "Las blancas quieren recuperar automáticamente en b4. ¿Qué característica táctica debería detener la mano?",
-  "White’s bishop has no retreat at all": "El alfil de las blancas no tiene retirada alguna",
-  "White’s bishop has no useful target": "El alfil de las blancas no tiene un objetivo útil",
-  "White’s bishop is already trapped": "El alfil de las blancas ya está atrapado",
-  "White’s bishop is merely attacking a rock-solid f7 pawn": "El alfil de las blancas simplemente está atacando una sólida f7 peón",
-  "White’s c3 knight is hanging": "El c3 caballo de las blancas está colgado",
-  "White’s centre is permanently broken": "El centro de las blancas está permanentemente roto.",
-  "White’s h-pawn is simply en prise": "La h-peón de las blancas es simplemente en premio",
-  "White’s king is safer in the centre": "El rey de las blancas es más seguro en el centro",
-  "White’s king on f1 controls the whole board": "El rey de las blancas en f1 controla todo el tablero",
-  "White’s knight on g5 is trapped": "El caballo de las blancas en g5 está atrapado",
-  "White’s queen is pinned to the king": "La dama de las blancas está fijado al rey",
-  "White’s queen is trapped on e2": "La dama de las blancas está atrapado en e2",
-  "White’s queen is trapped on h5": "La dama de las blancas está atrapado en h5",
   "White’s queen was the piece watching d4 along the file. Bd2 steps in the way, so Qxd4 becomes legal and the queen captures on f2 with mate.": "La dama de las blancas era la pieza que vigilaba d4 a lo largo de la columna. Bd2 se interpone en el camino, por lo que Qxd4 se vuelve legal y dama captura en f2 con mate.",
   "a3 offers a second pawn to open the a-file.": "A3 ofrece un segundo peón para abrir la columna a.",
   "a6 prepares expansion and guards b5.": "A6 prepara la expansión y protege b5.",
@@ -894,6 +819,106 @@ const ES: Record<string, string> = {
   "h6 gives the bishop a retreat but costs a tempo.": "H6 le da a alfil una retirada pero le cuesta un tempo.",
   "hxg4 discovers an attack on the queen, so Black must spend the reply rescuing it": "hxg4 descubre un ataque a la dama, por lo que las negras deben gastar la respuesta en rescatarlo.",
   "hxg4! sacrifices the rook only in appearance. Qxh1 is Black’s practical try, but Ne2 begins the cage and Black is effectively playing without a queen.": "hxg4! sacrifica la torre sólo en apariencia. Qxh1 es el intento práctico de las negras, pero Ne2 comienza la jaula y las negras efectivamente están jugando sin dama.",
+  "Black’s queen on c7 and knight on g4 both aim at h2: Nd4 hits the e2 queen, and after Nxd4, Qh2 is mate. Watch for h3 played automatically while those pieces surround your king. Prevent it with Nb5, hitting the queen before you touch the h-pawn.": "La dama negra en c7 y el caballo en g4 apuntan a h2: Nd4 ataca a la dama de e2 y, tras Nxd4, Qh2 es mate. Cuidado con jugar h3 de forma automática mientras esas piezas rodean a tu rey. Evítalo con Nb5, atacando a la dama antes de tocar el peón h.",
+  "The knight can retreat after h3 because the queen on c7 overprotects it": "El caballo puede retirarse tras h3 porque la dama de c7 lo sobreprotege",
+  "White’s queen is tied to e4, so the mating construction cannot matter yet": "La dama blanca está atada a e4, así que el esquema de mate aún no importa",
+  "Now defend as White: meet Ng4 with Nb5, chase the queen, and only then push the centre.": "Ahora defiende con blancas: responde a Ng4 con Nb5, persigue a la dama y solo después avanza en el centro.",
+  "White’s bishop on c4 is aimed at f7 while the black king and queen share the d-file: Bxf7+ deflects the king and Qxd8 wins the queen. Watch for e5 offered just as that file can open. Prevent it with Ng4, attacking the bishop instead of grabbing the pawn.": "El alfil blanco de c4 apunta a f7 mientras el rey y la dama negros comparten la columna d: Bxf7+ desvía al rey y Qxd8 gana la dama. Cuidado con e5 ofrecido justo cuando esa columna puede abrirse. Evítalo con Ng4, atacando al alfil en lugar de capturar el peón.",
+  "The g6 pawn already covers f7, so the bishop sacrifice is a cheap threat": "El peón de g6 ya cubre f7, así que el sacrificio de alfil es una amenaza barata",
+  "Black can recapture on d8 with the king after any queen exchange": "Las negras pueden recapturar en d8 con el rey tras cualquier cambio de damas",
+  "Now survive as Black: when e5 appears, attack the bishop with Ng4 instead of grabbing the pawn.": "Ahora sobrevive con negras: cuando aparezca e5, ataca al alfil con Ng4 en lugar de capturar el peón.",
+  "White’s c4 bishop and the open d-file work together: after dxe5, Bxf7+ pulls the king away and Qxd8 wins the queen. Watch for the e5 pawn offered before Black has developed. Prevent it with Nfd7, keeping the d-file closed and recapturing later.": "El alfil blanco de c4 y la columna d abierta colaboran: tras dxe5, Bxf7+ aleja al rey y Qxd8 gana la dama. Cuidado con el peón e5 ofrecido antes de que las negras hayan desarrollado. Evítalo con Nfd7, manteniendo cerrada la columna d y recapturando más tarde.",
+  "The knight on f6 covers d7, so any check is easy to meet": "El caballo de f6 cubre d7, así que cualquier jaque es fácil de parar",
+  "The c3 knight blocks White’s queen, so the d-file is harmless": "El caballo de c3 bloquea a la dama blanca, así que la columna d es inofensiva",
+  "Now as Black, refuse the bait: retreat the knight, recapture later, and keep the queens’ file closed.": "Ahora, con negras, rechaza el cebo: retira el caballo, recaptura más tarde y mantén cerrada la columna de las damas.",
+  "Black’s queen on d5 can use e5 as a springboard: Qe5+ checks the king and lines up the a1 rook on the long diagonal. Watch for axb4 opening that diagonal before White develops. Prevent it with Nf3 and Bb2, covering the key squares before recapturing.": "La dama negra en d5 puede usar e5 como trampolín: Qe5+ da jaque al rey y se alinea con la torre de a1 en la gran diagonal. Cuidado con axb4, que abre esa diagonal antes de que las blancas desarrollen. Evítalo con Nf3 y Bb2, cubriendo las casillas clave antes de recapturar.",
+  "The b4 pawn controls c3, so White can recapture before Black is ready": "El peón de b4 controla c3, así que las blancas pueden recapturar antes de que las negras estén listas",
+  "The queen on d5 must save itself before it can create a real threat": "La dama de d5 debe salvarse antes de poder crear una amenaza real",
+  "Now take White’s safe road: develop with Nf3 and Bb2 before you even think about recapturing b4.": "Ahora toma el camino seguro con blancas: desarrolla con Nf3 y Bb2 antes siquiera de pensar en recapturar en b4.",
+  "Black’s queen on b2 is not trapped yet; it sees a1, so Qxa1+ wins the rook if White develops carelessly. Watch for the queen sitting deep in your position with no pieces attacking it. Prevent it with Rb1, chasing the queen before expanding with e5.": "La dama negra en b2 aún no está atrapada; ve a1, así que Qxa1+ gana la torre si las blancas desarrollan sin cuidado. Cuidado con la dama metida en tu posición sin piezas que la ataquen. Evítalo con Rb1, persiguiendo a la dama antes de expandirte con e5.",
+  "Black’s queen is short of squares, so Be2 completes the cage before Rb1": "La dama negra tiene pocas casillas, así que Be2 completa la jaula antes de Rb1",
+  "The knight on c3 covers the escape squares, so Black’s queen is in danger": "El caballo de c3 cubre las casillas de escape, así que la dama negra está en peligro",
+  "Now play White: never ignore the queen on b2. Hit it with Rb1 and use the free time to break with e5.": "Ahora juega con blancas: nunca ignores a la dama en b2. Atácala con Rb1 y aprovecha el tiempo ganado para romper con e5.",
+  "White can turn the tables with Bb5+: the check forces a block, then Qxg4 simply wins the exposed knight. Watch for ...Ng4 before Black has castled or supported the knight. You prevent it with Bg7 and castling before attacking the bishop.": "Las blancas pueden darle la vuelta con Bb5+: el jaque obliga a interponer y luego Qxg4 simplemente gana el caballo expuesto. Cuidado con ...Ng4 antes de que las negras hayan enrocado o apoyado el caballo. Lo evitas con Bg7 y enroque antes de atacar al alfil.",
+  "Black’s queen can guard g4 along the fourth rank after a check": "La dama negra puede proteger g4 por la cuarta fila tras un jaque",
+  "White must move the bishop first, so the knight can retreat": "Las blancas deben mover primero el alfil, así que el caballo puede retirarse",
+  "Now as Black, follow the Dragon rule: bishop to g7 and king safe first, then think about attacking e3.": "Ahora, con negras, sigue la regla del Dragón: primero alfil a g7 y rey a salvo, y luego piensa en atacar e3.",
+  "Black’s c4 pawn traps the bishop on d3: after the empty Qa4+ check, b5 blocks it and cxd3 collects the piece. Watch for a bishop with no retreat while a pawn is already attacking it. You prevent it with Be2, choosing safety over a pointless check.": "El peón negro de c4 atrapa al alfil de d3: tras el jaque vacío Qa4+, b5 lo tapa y cxd3 se lleva la pieza. Cuidado con un alfil sin retirada mientras un peón ya lo ataca. Lo evitas con Be2, eligiendo la seguridad en lugar de un jaque inútil.",
+  "Black’s queen is exposed on d5, so the check forces it off the c4 pawn": "La dama negra está expuesta en d5, así que el jaque la obliga a abandonar el peón de c4",
+  "White can attack the pawn with Be2 next, so the queen move loses nothing": "Las blancas pueden atacar el peón con Be2 a continuación, así que la jugada de dama no pierde nada",
+  "Now defend as White: when ...c4 attacks the bishop, choose Be2 rather than a check that saves nothing.": "Ahora defiende con las blancas: cuando ...c4 ataque al alfil, elige Be2 en lugar de un jaque que no salva nada.",
+  "Black’s queen can reach a5 with check and then hit the loose bishop on b5; quiet development gives you no time to save it. Watch for Bb5 left undefended after the c-pawn recaptures on d4. You prevent it with a4, securing queenside space first.": "La dama negra puede llegar a a5 con jaque y luego atacar el alfil desprotegido de b5; un desarrollo tranquilo no te da tiempo para salvarlo. Vigila el Bb5 sin defensa después de que el peón c recapture en d4. Lo evitas con a4, asegurando primero espacio en el flanco de dama.",
+  "The knight on e2 covers c3, so Black cannot use the a5 check": "El caballo de e2 cubre c3, así que las negras no pueden usar el jaque en a5",
+  "White’s queen can recapture on b5, so the bishop is not loose": "La dama blanca puede recapturar en b5, así que el alfil no está desprotegido",
+  "Now steer White away from the trap: after Ne2, play a4 and secure the bishop before quiet development.": "Ahora aleja a las blancas de la trampa: tras Ne2, juega a4 y asegura el alfil antes del desarrollo tranquilo.",
+  "Black’s Qb6 attacks b2 and, once the d4 knight moves, the bishop on e3 through the opened diagonal. Watch for f3 played by habit while both b2 and e3 are loose. You prevent it with Bb3, stepping aside before spending a tempo on f3.": "La jugada Qb6 de las negras ataca b2 y, en cuanto se mueva el caballo de d4, también el alfil de e3 por la diagonal abierta. Vigila f3 jugado por costumbre mientras b2 y e3 están desprotegidos. Lo evitas con Bb3, apartándote antes de gastar un tiempo en f3.",
+  "White’s knight exchange on c6 gains tempo, so Black cannot attack e3": "El cambio de caballos de las blancas en c6 gana un tiempo, así que las negras no pueden atacar e3",
+  "The bishop on e3 is protected by the queen, so only b2 is vulnerable": "El alfil de e3 está protegido por la dama, así que solo b2 es vulnerable",
+  "Now protect White: in the Accelerated Dragon, tuck the bishop on b3 before spending a tempo on f3.": "Ahora protege a las blancas: en el Dragón Acelerado, retira el alfil a b3 antes de gastar un tiempo en f3.",
+  "Black uses the pin on the c3 knight to make e4 indefensible: Nf6 and d5 strike the centre, and the pinned knight cannot truly recapture. Watch for Bb4 pinning the defender while your queen move only pretends to help. You prevent it with Bd2, breaking the pin immediately.": "Las negras aprovechan la clavada del caballo de c3 para que e4 sea indefendible: Nf6 y d5 golpean el centro, y el caballo clavado no puede recapturar de verdad. Vigila Bb4 clavando al defensor mientras tu jugada de dama solo aparenta ayudar. Lo evitas con Bd2, rompiendo la clavada de inmediato.",
+  "White can reinforce e4 with f3, so the pin only costs Black time": "Las blancas pueden reforzar e4 con f3, así que la clavada solo hace perder tiempo a las negras",
+  "The bishop on b4 can be chased by a3 before it affects the centre": "El alfil de b4 puede ser expulsado con a3 antes de que influya en el centro",
+  "Now take White’s safe road: when the Kan bishop pins c3, answer the pin with Bd2 before touching the queen.": "Ahora toma el camino seguro con las blancas: cuando el alfil de la Kan clave c3, responde a la clavada con Bd2 antes de tocar la dama.",
+  "White first removes the knight on d4, then uses Bb5+ to separate Black’s queen from its king and win it. Watch for the queen landing loose on d4 while the b5 check is available. You prevent it with Bd7, covering the check before capturing.": "Las blancas eliminan primero el caballo de d4 y luego usan Bb5+ para separar la dama negra de su rey y ganarla. Vigila que la dama quede desprotegida en d4 mientras el jaque en b5 esté disponible. Lo evitas con Bd7, cubriendo el jaque antes de capturar.",
+  "Black’s queen can retreat along the d-file, so the capture is safe": "La dama negra puede retirarse por la columna d, así que la captura es segura",
+  "White’s bishop must leave d3 first, so Black gains time to coordinate": "El alfil blanco debe salir primero de d3, así que las negras ganan tiempo para coordinarse",
+  "Now take Black’s safe road: play Bd7 before touching d4, and the checking trap disappears.": "Ahora toma el camino seguro con las negras: juega Bd7 antes de tocar d4 y la trampa del jaque desaparece.",
+  "White exchanges the f6 defender, then Qe4 attacks h7 and the a8 rook along the long diagonal in one move. Watch for b6 opening that diagonal while your king’s knight can still be removed. You prevent it with c5, striking the centre without exposing a8.": "Las blancas cambian el defensor de f6 y luego Qe4 ataca h7 y la torre de a8 por la gran diagonal en una sola jugada. Vigila b6 abriendo esa diagonal mientras tu caballo de rey aún puede ser eliminado. Lo evitas con c5, golpeando el centro sin exponer a8.",
+  "The b6 pawn controls c5 and a5, so the long diagonal is not really opened": "El peón de b6 controla c5 y a5, así que la gran diagonal no se abre realmente",
+  "White’s queen is too far from h7, so the a8 rook is the only target": "La dama blanca está demasiado lejos de h7, así que la torre de a8 es el único objetivo",
+  "Now avoid the trap as Black: break with c5 first, not b6, so a8 never becomes a gift.": "Ahora evita la trampa con las negras: rompe primero con c5, no con b6, para que a8 nunca sea un regalo.",
+  "White’s bishop on d3 and knights around the kingside make Bxh7+ possible, dragging your king out for Ng5+ and a mating hunt. Watch for castling merely because it is legal while h7 is under direct fire. You prevent it with f6, challenging e5 before castling.": "El alfil blanco de d3 y los caballos cerca del flanco de rey hacen posible Bxh7+, sacando a tu rey para Ng5+ y una cacería de mate. Vigila enrocarte solo porque es legal mientras h7 está bajo fuego directo. Lo evitas con f6, desafiando e5 antes de enrocarte.",
+  "Black’s knight on c6 can reach e7 in time to cover the kingside sacrifice": "El caballo negro de c6 puede llegar a e7 a tiempo para cubrir el sacrificio en el flanco de rey",
+  "White’s king on f1 means the attacking pieces cannot coordinate for a sacrifice": "El rey blanco en f1 hace que las piezas atacantes no puedan coordinarse para un sacrificio",
+  "Now defend as Black: meet the king move with f6 and attack the chain before even thinking about castling.": "Ahora defiende con negras: responde a la jugada de rey con f6 y ataca la cadena antes de pensar siquiera en enrocar.",
+  "White’s knight can jump from e4 to d6 with mate because your own pieces surround the king and Qe2 pins the e7 pawn. Watch for Ngf6 blocking the king’s last escape square. You prevent it with Ndf6, using the d7 knight to challenge e4 instead.": "El caballo blanco puede saltar de e4 a d6 con mate porque tus propias piezas rodean al rey y Qe2 clava el peón de e7. Cuidado con Ngf6, que tapa la última casilla de escape del rey. Lo evitas con Ndf6, usando el caballo de d7 para disputar e4.",
+  "The queen on d8 can capture on d6 once the knight gives check": "La dama en d8 puede capturar en d6 en cuanto el caballo da jaque",
+  "Black can meet the check by moving the king to f8 without loss": "Las negras pueden responder al jaque llevando el rey a f8 sin perder nada",
+  "Now avoid the mate as Black: the d7 knight goes to f6, never the g8 knight.": "Ahora evita el mate con negras: el caballo de d7 va a f6, nunca el de g8.",
+  "White’s knight, bishop and queen all converge on f7: Nxf7 exposes the king, then Qxe6+ and Qf7 finish the mate. Watch for routine Bg7 while f7 is still defended only by the king. You prevent it with Qe7, adding the queen to the defence.": "El caballo, el alfil y la dama blancos convergen sobre f7: Nxf7 expone al rey, y luego Qxe6+ y Qf7 rematan el mate. Cuidado con un Bg7 rutinario mientras f7 sigue defendido solo por el rey. Lo evitas con Qe7, sumando la dama a la defensa.",
+  "The g6 pawn covers h5 and f5, so White cannot coordinate enough force on f7": "El peón de g6 controla h5 y f5, así que las blancas no pueden coordinar suficientes fuerzas sobre f7",
+  "Black’s queen defends f7 from d8, so one extra attacker can be ignored": "La dama negra defiende f7 desde d8, así que se puede ignorar un atacante más",
+  "Now defend as Black: before routine development, add the queen to f7 and e6 with Qe7.": "Ahora defiende con negras: antes del desarrollo rutinario, refuerza f7 y e6 con la dama mediante Qe7.",
+  "White’s flank pawns form a net around the g6 bishop: h5 removes its last square and fxe4 wins it after the forced return. Watch for e6 played automatically while the bishop still has no escape. You prevent it with h5, stopping the final pawn push at once.": "Los peones de flanco blancos forman una red alrededor del alfil de g6: h5 le quita su última casilla y fxe4 lo gana tras la retirada forzada. Cuidado con jugar e6 automáticamente mientras el alfil sigue sin escapatoria. Lo evitas con h5, frenando de inmediato el último avance de peón.",
+  "The bishop can drop back to f5 because the g-pawn is needed to defend the centre": "El alfil puede retroceder a f5 porque el peón g hace falta para defender el centro",
+  "Black can meet h5 with h6, keeping the bishop outside the pawn chain and safe": "Las negras pueden responder a h5 con h6, manteniendo el alfil fuera de la cadena de peones y a salvo",
+  "Now save the bishop as Black: answer h4 with h5 before you even think about e6.": "Ahora salva el alfil con negras: responde a h4 con h5 antes de pensar siquiera en e6.",
+  "White sacrifices the exchange with Rxf5 because exf5 abandons f7, letting the g5 knight jump in and attack queen and rook. Watch for a loose bishop on f5 plus your king still uncastled. You prevent it with Bg6, securing the bishop before routine development.": "Las blancas sacrifican la calidad con Rxf5 porque exf5 abandona f7, lo que permite al caballo de g5 entrar y atacar dama y torre. Cuidado con un alfil suelto en f5 y tu rey aún sin enrocar. Lo evitas con Bg6, asegurando el alfil antes del desarrollo rutinario.",
+  "Black can interpose on e7 and castle before the sacrifice becomes real": "Las negras pueden interponer en e7 y enrocar antes de que el sacrificio sea real",
+  "White’s rook is tied to the knight, so Rxf5 costs too much material": "La torre blanca está atada al caballo, así que Rxf5 cuesta demasiado material",
+  "Now survive as Black: when Ng5 appears, secure the loose bishop with Bg6 instead of making routine moves.": "Ahora sobrevive con negras: cuando aparezca Ng5, asegura el alfil suelto con Bg6 en lugar de hacer jugadas rutinarias.",
+  "White’s knight uses b5 as a springboard to d6 mate; your own pieces crowd the king and even Qd8 is blocked by the knight on d7. Watch for Nbd7 closing the queen’s path back while Nb5 is available. You prevent it with Qc7, moving the queen clear first.": "El caballo blanco usa b5 como trampolín hacia d6 con mate; tus propias piezas encierran al rey e incluso Qd8 queda bloqueada por el caballo de d7. Cuidado con Nbd7, que cierra el camino de vuelta de la dama mientras Nb5 está disponible. Lo evitas con Qc7, apartando primero la dama.",
+  "Black’s queen can return to d8 in one move, so the knight jump is only a harmless provincial threat": "La dama negra puede volver a d8 en una jugada, así que el salto del caballo es solo una amenaza inofensiva",
+  "The knight on b8 can still reach c6, so White has no durable square for the mating jump": "El caballo de b8 aún puede llegar a c6, así que las blancas no tienen una casilla estable para el salto de mate",
+  "Now defend as Black: move the queen to c7 first, so Nb5 no longer comes with a mating follow-up.": "Ahora defiende con negras: lleva primero la dama a c7, para que Nb5 ya no venga con una continuación de mate.",
+  "Black’s queen can take on d4 because Bd2 blocks White’s own queen; after Nf3, Qxf2 is mate with the king caged by its pieces. Watch for developing a bishop onto the exact file that was defending d4. You prevent it with Ne2 and a3, keeping the queen’s line open.": "La dama negra puede tomar en d4 porque Bd2 tapa a la propia dama blanca; tras Nf3, Qxf2 es mate con el rey encerrado por sus piezas. Cuidado con desarrollar un alfil justo en la columna que defendía d4. Lo evitas con Ne2 y a3, manteniendo abierta la línea de la dama.",
+  "White can recapture with the queen after Qxd4, so the raid loses momentum": "Las blancas pueden recapturar con la dama tras Qxd4, así que la incursión pierde impulso",
+  "The knight on e4 is unsupported, so Black must exchange it first": "El caballo de e4 no tiene apoyo, así que las negras deben cambiarlo primero",
+  "Now defend as White: after Ne4, develop Ne2 and question the bishop; Bd2 is self-pinning.": "Ahora defiende con blancas: tras Ne4, desarrolla con Ne2 y cuestiona al alfil; Bd2 se clava a sí mismo.",
+  "White’s hxg4 opens the h-file and attacks your queen; Qxh1 wins a rook only because White then cages the queen with Ne2. Watch for Qh5 rescuing a pin while standing on the same file as White’s rook. You prevent it with Bh5, moving the bishop instead.": "El hxg4 de las blancas abre la columna h y ataca a tu dama; Qxh1 gana una torre solo porque luego las blancas encierran a la dama con Ne2. Vigila Qh5, que intenta salvar una clavada colocándose en la misma columna que la torre blanca. Lo evitas con Bh5, moviendo el alfil en su lugar.",
+  "Black’s queen can take the rook and escape before White finishes the cage": "La dama negra puede tomar la torre y escapar antes de que las blancas completen la jaula",
+  "The bishop on g4 still pins the knight, so hxg4 only weakens White’s king": "El alfil de g4 sigue clavando al caballo, así que hxg4 solo debilita al rey blanco",
+  "Now avoid the queen trap as Black: when h3 comes, move the bishop, not the queen.": "Ahora evita la trampa de la dama con negras: cuando llegue h3, mueve el alfil, no la dama.",
+  "Black’s queen uses h4 and e4 as checking squares, attacking the king and then the rook on h1 while White’s pawns cannot help. Watch for d6 pushed by habit with the king still undeveloped behind the pawn mass. You prevent it with Nf3, developing before another pawn move.": "La dama negra usa h4 y e4 como casillas de jaque, atacando al rey y luego a la torre de h1 sin que los peones blancos puedan ayudar. Vigila d6 jugado por costumbre con el rey aún sin desarrollo detrás de la masa de peones. Lo evitas con Nf3, desarrollando antes de otra jugada de peón.",
+  "White’s pawn mass controls the centre, so the queen check only wastes time": "La masa de peones blancos controla el centro, así que el jaque de dama solo pierde tiempo",
+  "Black’s knight on b4 is out of squares, so the counterattack comes too late": "El caballo negro en b4 no tiene casillas, así que el contraataque llega demasiado tarde",
+  "Now take White’s safe road: when the pawn mass stops moving by itself, develop Nf3 instead of pushing d6.": "Ahora sigue el camino seguro de las blancas: cuando la masa de peones deje de avanzar por sí sola, desarrolla con Nf3 en lugar de jugar d6.",
+  "Black’s knight jumps into c3, forcing White’s queen to solve the attack; then the bishop on c4 is loose and falls. Watch for automatic castling while your pieces are tied up around the centre. You prevent it with Qe2, reinforcing the position before castling.": "El caballo negro salta a c3 y obliga a la dama blanca a resolver el ataque; entonces el alfil de c4 queda suelto y cae. Vigila el enroque automático mientras tus piezas están atadas en el centro. Lo evitas con Qe2, reforzando la posición antes de enrocar.",
+  "The knight on d5 is unstable, so castling gives White time": "El caballo de d5 es inestable, así que enrocar da tiempo a las blancas",
+  "Black’s bishop on e6 is tied up, so castling consolidates": "El alfil negro de e6 está atado, así que enrocar consolida",
+  "Now defend as White along the safe road: before castling, reinforce the centre with Qe2 so the pin cannot win e4.": "Ahora defiende con blancas por el camino seguro: antes de enrocar, refuerza el centro con Qe2 para que la clavada no gane e4.",
+  "White’s pawn can check first with gxh7+, and when your knight takes the queen it blocks the king’s escape so Bg6 is mate. Watch for Nf6 attacking the queen while your king has no air. You prevent it with e6 and c5, keeping the king covered instead of grabbing pawns.": "El peón blanco puede dar jaque primero con gxh7+, y cuando tu caballo toma la dama bloquea la huida del rey, así que Bg6 es mate. Vigila Nf6 atacando a la dama mientras tu rey no tiene aire. Lo evitas con e6 y c5, manteniendo al rey cubierto en lugar de capturar peones.",
+  "Black can answer the pawn check with Kg8, so attacking the queen comes first": "Las negras pueden responder al jaque de peón con Kg8, así que atacar a la dama va primero",
+  "White’s queen is too valuable, so the attack must stop once it is attacked": "La dama blanca es demasiado valiosa, así que el ataque debe detenerse en cuanto sea atacada",
+  "Now survive as Black along the safe road: keep the king covered with e6 and counter with c5, not the pawn-grabbing f5 line.": "Ahora sobrevive con negras por el camino seguro: mantén al rey cubierto con e6 y contraataca con c5, no con la línea de f5 que captura peones.",
+  "White is not really losing the queen: Bb5+ is an in-between check, and after c6 the d-pawn tears open Black’s queenside. Watch for Bxd1 grabbing material while an enemy check is still pending. You prevent it with Nb8 and Nf6, retreating before relying on the pin.": "Las blancas no pierden realmente la dama: Bb5+ es un jaque intermedio, y tras c6 el peón d destroza el flanco de dama negro. Vigila Bxd1, que captura material mientras aún queda pendiente un jaque enemigo. Lo evitas con Nb8 y Nf6, retirándote antes de confiar en la clavada.",
+  "The knight on e5 is hanging too, so Black wins both pieces first": "El caballo de e5 también está colgando, así que las negras ganan primero ambas piezas",
+  "White’s queen can be recaptured after the bishop retreats, staying even": "La dama blanca puede recapturarse después de que el alfil se retire, quedando igualados",
+  "Now defend as Black along the safe road: when d5 attacks the knight, retreat to b8 and develop instead of relying on a pin.": "Ahora defiende con negras por el camino seguro: cuando d5 ataque al caballo, retírate a b8 y desarrolla en lugar de confiar en una clavada.",
+  "White’s bishop already points at f7 and the knight can follow with Ng5+ and Ne6, winning the queen once the king is driven back. Watch for Nd7 blocking the queen’s defence of e6. You prevent it with Nf6, developing without cutting that defensive line.": "El alfil blanco ya apunta a f7 y el caballo puede seguir con Ng5+ y Ne6, ganando la dama una vez que el rey es replegado. Vigila Nd7, que bloquea la defensa de e6 por parte de la dama. Lo evitas con Nf6, desarrollando sin cortar esa línea defensiva.",
+  "Black’s knight can reach f6 next, so Nd7 only loses coordination briefly": "El caballo negro puede llegar a f6 en la siguiente jugada, así que Nd7 solo pierde coordinación brevemente",
+  "The fianchetto bishop guards the centre, so f7 remains protected enough": "El alfil en fianchetto vigila el centro, así que f7 sigue suficientemente protegido",
+  "Now defend as Black along the safe road: use Nf6, not Nd7, so the queen keeps watch over e6 and f7.": "Ahora defiende con negras por el camino seguro: juega Nf6, no Nd7, para que la dama siga vigilando e6 y f7.",
 }
 const L = (en: string) => l(en, ES[en] ?? en)
 
@@ -931,6 +956,8 @@ type TrapSpec = {
   counterNotes: string[]
   counterTheir: string[]
   counterText: string
+  /** the "How it works" card: the attack drawn as arrows, and three beats — mechanism, warning sign, prevention */
+  concept: { threat: string; text: string }
 }
 
 const solverArrows = (fen: string, solution: string) => {
@@ -943,6 +970,11 @@ function trapSteps(t: TrapSpec): LessonStep[] {
   const fen = after(t.logicLine)
   const spotFen = after(t.spotBefore)
   return [
+    {
+      kind: 'concept', fen, before: lastMoveOf(t.logicLine), text: L(t.concept.text),
+      arrows: [...arrows('threat', t.concept.threat), ...solverArrows(fen, t.solution).slice(0, 1)],
+      marks: marks('weak', t.focus),
+    },
     {
       kind: 'walk', fen: START, side: t.setter, mode: 'guided', line: t.logicLine,
       notes: mine(t.logicLine, t.setter, t.logicNotes),
@@ -958,7 +990,7 @@ function trapSteps(t: TrapSpec): LessonStep[] {
       arrows: solverArrows(fen, t.solution), marks: marks('key', t.focus),
     },
     {
-      kind: 'walk', fen: START, side: victim, mode: 'recall', line: t.counterLine,
+      kind: 'walk', fen: START, side: victim, mode: 'guided', line: t.counterLine,
       notes: mine(t.counterLine, victim, t.counterNotes),
       theirNotes: theirs(t.counterLine, victim, t.counterTheir),
       text: L(t.counterText),
@@ -1003,12 +1035,16 @@ const SICILIAN_A: TrapSpec[] = [
     spotQuestion: "White wants to play h3 and simply kick your knight. What should make that move alarm the defender?",
     spotOptions: [
       "The g4 knight guards h2 while the c6 knight can hit the queen on e2",
-      "The g4 knight has no retreat square",
-      "Black’s queen is merely attacking the e4 pawn"
+      "The knight can retreat after h3 because the queen on c7 overprotects it",
+      "White’s queen is tied to e4, so the mating construction cannot matter yet"
   ],
     spotAnswer: 0,
     spotWhy: "The kick does not solve the threat. Nd4 attacks White’s queen, and if the knight is captured the c7 queen reaches h2 because the g4 knight still guards it.",
     focus: "h2",
+    concept: {
+      threat: "c7h2 g4h2",
+      text: "Black’s queen on c7 and knight on g4 both aim at h2: Nd4 hits the e2 queen, and after Nxd4, Qh2 is mate. Watch for h3 played automatically while those pieces surround your king. Prevent it with Nb5, hitting the queen before you touch the h-pawn.",
+    },
     solution: "Nd4 Nxd4 Qh2#",
     springText: "White has played the automatic h3. Spring the Siberian Trap.",
     springWhy: "Nd4! uses the queen as bait and a weapon at once. After Nxd4, Qh2 is mate: the knight on g4 covers the mating square.",
@@ -1036,7 +1072,7 @@ const SICILIAN_A: TrapSpec[] = [
       "Ng4 is the bait: h3 looks natural but overlooks the queen-and-knight net.",
       "Qb8 saves the queen while preserving the tactical pressure."
   ],
-    counterText: "Now defend as White from memory: meet Ng4 with Nb5, chase the queen, and only then push the centre.",
+    counterText: "Now defend as White: meet Ng4 with Nb5, chase the queen, and only then push the centre.",
   },
   {
     setter: "w",
@@ -1065,12 +1101,16 @@ const SICILIAN_A: TrapSpec[] = [
     spotQuestion: "Black can win the e5 pawn. What hidden feature makes dxe5 dangerous?",
     spotOptions: [
       "The king and queen share the d-file, so Bxf7+ can deflect the king",
-      "The c6 pawn is backward",
-      "White’s bishop is merely attacking a rock-solid f7 pawn"
+      "The g6 pawn already covers f7, so the bishop sacrifice is a cheap threat",
+      "Black can recapture on d8 with the king after any queen exchange"
   ],
     spotAnswer: 0,
     spotWhy: "After dxe5 the d-file opens. Bxf7+ drags the king away from the defence, and White simply takes the black queen on d8.",
     focus: "f7",
+    concept: {
+      threat: "c4f7 d1d8",
+      text: "White’s bishop on c4 is aimed at f7 while the black king and queen share the d-file: Bxf7+ deflects the king and Qxd8 wins the queen. Watch for e5 offered just as that file can open. Prevent it with Ng4, attacking the bishop instead of grabbing the pawn.",
+    },
     solution: "Bxf7+ Kxf7 Qxd8",
     springText: "Black grabbed the e5 pawn. Detonate the Magnus Smith Trap.",
     springWhy: "Bxf7+! is a deflection, not a queen sacrifice. Kxf7 loses the guard of d8, so Qxd8 wins the queen for the bishop.",
@@ -1095,7 +1135,7 @@ const SICILIAN_A: TrapSpec[] = [
       "Nxc6 damages your structure.",
       "e5 is bait: dxe5 opens the fatal d-file."
   ],
-    counterText: "Now survive as Black from memory: when e5 appears, attack the bishop with Ng4 instead of grabbing the pawn.",
+    counterText: "Now survive as Black: when e5 appears, attack the bishop with Ng4 instead of grabbing the pawn.",
   },
   {
     setter: "w",
@@ -1120,12 +1160,16 @@ const SICILIAN_A: TrapSpec[] = [
     spotQuestion: "Black is about to win the e5 pawn. What should the victim notice first?",
     spotOptions: [
       "The d-file will open while f7 is defended only by the king",
-      "Black’s knight is already trapped",
-      "White’s c3 knight is hanging"
+      "The knight on f6 covers d7, so any check is easy to meet",
+      "The c3 knight blocks White’s queen, so the d-file is harmless"
   ],
     spotAnswer: 0,
     spotWhy: "dxe5 clears the queens’ file. Bxf7+ forces Kxf7, after which Qxd8 wins Black’s queen outright.",
     focus: "f7",
+    concept: {
+      threat: "c4f7 d1d8",
+      text: "White’s c4 bishop and the open d-file work together: after dxe5, Bxf7+ pulls the king away and Qxd8 wins the queen. Watch for the e5 pawn offered before Black has developed. Prevent it with Nfd7, keeping the d-file closed and recapturing later.",
+    },
     solution: "Bxf7+ Kxf7 Qxd8",
     springText: "Black captured the poisoned e5 pawn. Strike through f7.",
     springWhy: "The bishop is given to move the king off the queen’s defence. Once Kxf7 is forced, Qxd8 is a clean win.",
@@ -1148,7 +1192,7 @@ const SICILIAN_A: TrapSpec[] = [
       "e5 is the bait that tempts dxe5.",
       "exd6 opens lines, but your king is no longer tied to the d-file."
   ],
-    counterText: "Now as Black, refuse the bait from memory: retreat the knight, recapture later, and keep the queens’ file closed.",
+    counterText: "Now as Black, refuse the bait: retreat the knight, recapture later, and keep the queens’ file closed.",
   },
   {
     setter: "b",
@@ -1170,12 +1214,16 @@ const SICILIAN_A: TrapSpec[] = [
     spotQuestion: "White wants to recapture on b4 automatically. What tactical feature should stop the hand?",
     spotOptions: [
       "The queen on d5 can check through e5 while still attacking a1",
-      "Black’s c5 pawn is about to promote",
-      "The a-file is already controlled by Black"
+      "The b4 pawn controls c3, so White can recapture before Black is ready",
+      "The queen on d5 must save itself before it can create a real threat"
   ],
     spotAnswer: 0,
     spotWhy: "After axb4 the diagonal from d5 to a1 is open. Qe5+ gives check and attacks the rook, so the block loses material instead of saving it.",
     focus: "a1",
+    concept: {
+      threat: "d5e5 e5a1",
+      text: "Black’s queen on d5 can use e5 as a springboard: Qe5+ checks the king and lines up the a1 rook on the long diagonal. Watch for axb4 opening that diagonal before White develops. Prevent it with Nf3 and Bb2, covering the key squares before recapturing.",
+    },
     solution: "Qe5+ Be2 Qxa1",
     springText: "White recaptured on b4. Spring the Wing Gambit fork.",
     springWhy: "Qe5+! is a double attack: the king must be saved first, so the rook on a1 is collected next.",
@@ -1196,7 +1244,7 @@ const SICILIAN_A: TrapSpec[] = [
       "e5 grabs central space while you are still undeveloped.",
       "Nc6 develops and increases the pressure."
   ],
-    counterText: "Now take White’s safe road from memory: develop with Nf3 and Bb2 before you even think about recapturing b4.",
+    counterText: "Now take White’s safe road: develop with Nf3 and Bb2 before you even think about recapturing b4.",
   },
   {
     setter: "b",
@@ -1226,12 +1274,16 @@ const SICILIAN_A: TrapSpec[] = [
     spotQuestion: "White can simply develop Be2. Why is that move a tactical blunder after Qxb2?",
     spotOptions: [
       "The queen already sees a1, so quiet development loses the rook with check",
-      "The bishop on g5 is pinned",
-      "Black threatens nothing and is just a pawn up"
+      "Black’s queen is short of squares, so Be2 completes the cage before Rb1",
+      "The knight on c3 covers the escape squares, so Black’s queen is in danger"
   ],
     spotAnswer: 0,
     spotWhy: "The b2 queen is not cornered yet. It looks sideways along the second rank, and Be2 leaves the a1 rook defenceless.",
     focus: "a1",
+    concept: {
+      threat: "b2a1",
+      text: "Black’s queen on b2 is not trapped yet; it sees a1, so Qxa1+ wins the rook if White develops carelessly. Watch for the queen sitting deep in your position with no pieces attacking it. Prevent it with Rb1, chasing the queen before expanding with e5.",
+    },
     solution: "Qxa1+",
     springText: "White chose the careless Be2. Punish the poisoned-pawn grab.",
     springWhy: "Qxa1+ wins the rook with check. White had to attack the queen immediately with Rb1, not develop behind it.",
@@ -1259,7 +1311,7 @@ const SICILIAN_A: TrapSpec[] = [
       "Qxb2 accepts the bait and strands the queen far from defence.",
       "Qa3 is the main retreat, but the queen is almost out of the game."
   ],
-    counterText: "Now play White from memory: never ignore the queen on b2. Hit it with Rb1 and use the free time to break with e5.",
+    counterText: "Now play White: never ignore the queen on b2. Hit it with Rb1 and use the free time to break with e5.",
   }
 ]
 
@@ -1294,12 +1346,16 @@ const SICILIAN_B: TrapSpec[] = [
     spotQuestion: "Black wants to harass your bishop with Ng4. Why is that knight jump premature?",
     spotOptions: [
       "A checking Zwischenzug on b5 leaves the knight hanging",
-      "The knight attacks e3 twice",
-      "White’s bishop has no retreat at all"
+      "Black’s queen can guard g4 along the fourth rank after a check",
+      "White must move the bishop first, so the knight can retreat"
   ],
     spotAnswer: 0,
     spotWhy: "The knight is not yet safe because Black has not castled. Bb5+ forces a block, after which White can simply collect the knight on g4.",
     focus: "g4",
+    concept: {
+      threat: "f1b5 d1g4",
+      text: "White can turn the tables with Bb5+: the check forces a block, then Qxg4 simply wins the exposed knight. Watch for ...Ng4 before Black has castled or supported the knight. You prevent it with Bg7 and castling before attacking the bishop.",
+    },
     solution: "Bb5+ Bd7 Qxg4",
     springText: "Black jumped to g4 too soon. Spring the Dragon bishop trap.",
     springWhy: "Bb5+! changes the subject with check. When the bishop blocks on d7, Qxg4 wins the knight that thought it was attacking.",
@@ -1322,7 +1378,7 @@ const SICILIAN_B: TrapSpec[] = [
       "Be3 prepares the Yugoslav-style attacking setup.",
       "f3 reinforces e4 and prepares a later pawn storm."
   ],
-    counterText: "Now as Black, remember the Dragon rule: bishop to g7 and king safe first, then think about attacking e3.",
+    counterText: "Now as Black, follow the Dragon rule: bishop to g7 and king safe first, then think about attacking e3.",
   },
   {
     setter: "b",
@@ -1348,12 +1404,16 @@ const SICILIAN_B: TrapSpec[] = [
     spotQuestion: "White sees a queen check on a4. Why is the check an illusion?",
     spotOptions: [
       "b5 blocks the check and leaves the d3 bishop trapped by the pawn",
-      "The check wins Black’s queen immediately",
-      "The queen on d5 is pinned to the king"
+      "Black’s queen is exposed on d5, so the check forces it off the c4 pawn",
+      "White can attack the pawn with Be2 next, so the queen move loses nothing"
   ],
     spotAnswer: 0,
     spotWhy: "Qa4+ spends a move while the bishop remains attacked. Black blocks with b5, the queen must retreat, and cxd3 collects the piece.",
     focus: "d3",
+    concept: {
+      threat: "c4d3 b7b5",
+      text: "Black’s c4 pawn traps the bishop on d3: after the empty Qa4+ check, b5 blocks it and cxd3 collects the piece. Watch for a bishop with no retreat while a pawn is already attacking it. You prevent it with Be2, choosing safety over a pointless check.",
+    },
     solution: "b5 Qd1 cxd3",
     springText: "White chose the empty queen check. Spring the Alapin bishop trap.",
     springWhy: "...b5! is both a block and a shield for the pawn. Once the queen retreats, ...cxd3 wins the bishop outright.",
@@ -1376,7 +1436,7 @@ const SICILIAN_B: TrapSpec[] = [
       "c4 drives at your bishop.",
       "b5 supports the pawn and gains queenside space."
   ],
-    counterText: "Now defend as White from memory: when ...c4 attacks the bishop, choose Be2 rather than a check that saves nothing.",
+    counterText: "Now defend as White: when ...c4 attacks the bishop, choose Be2 rather than a check that saves nothing.",
   },
   {
     setter: "b",
@@ -1404,12 +1464,16 @@ const SICILIAN_B: TrapSpec[] = [
     spotQuestion: "White wants the quiet developing move d3. What tactical feature makes it careless?",
     spotOptions: [
       "Qa5+ checks the king and attacks the undefended b5 bishop",
-      "Black’s bishop is trapped on g7",
-      "The knight on e2 is already immune to capture"
+      "The knight on e2 covers c3, so Black cannot use the a5 check",
+      "White’s queen can recapture on b5, so the bishop is not loose"
   ],
     spotAnswer: 0,
     spotWhy: "The bishop on b5 is loose, and opening the diagonal lets Black’s queen give check along a5-e1. Blocking the check does not defend the bishop.",
     focus: "b5",
+    concept: {
+      threat: "d8a5 a5b5",
+      text: "Black’s queen can reach a5 with check and then hit the loose bishop on b5; quiet development gives you no time to save it. Watch for Bb5 left undefended after the c-pawn recaptures on d4. You prevent it with a4, securing queenside space first.",
+    },
     solution: "Qa5+ Bd2 Qxb5",
     springText: "White played the automatic d3. Spring the Grand Prix bishop trap.",
     springWhy: "Qa5+! is a double attack. White must answer the check, and Qxb5 then removes the loose bishop.",
@@ -1433,7 +1497,7 @@ const SICILIAN_B: TrapSpec[] = [
       "cxd4 drives your knight backward.",
       "e6 prepares calm development."
   ],
-    counterText: "Now steer White away from the trap from memory: after Ne2, play a4 and secure the bishop before quiet development.",
+    counterText: "Now steer White away from the trap: after Ne2, play a4 and secure the bishop before quiet development.",
   },
   {
     setter: "b",
@@ -1461,12 +1525,16 @@ const SICILIAN_B: TrapSpec[] = [
     spotQuestion: "White wants the standard Yugoslav move f3. Why does it fail in this exact position?",
     spotOptions: [
       "Qb6 attacks b2 and the insufficiently defended e3 bishop at once",
-      "Black is already checkmating White",
-      "The g7 bishop is pinned against the king"
+      "White’s knight exchange on c6 gains tempo, so Black cannot attack e3",
+      "The bishop on e3 is protected by the queen, so only b2 is vulnerable"
   ],
     spotAnswer: 0,
     spotWhy: "f3 defends the pawn but not the bishop. Qb6 creates a double attack, and even exchanging on c6 leaves Black collecting e3 with check.",
     focus: "e3",
+    concept: {
+      threat: "d8b6 b6e3",
+      text: "Black’s Qb6 attacks b2 and, once the d4 knight moves, the bishop on e3 through the opened diagonal. Watch for f3 played by habit while both b2 and e3 are loose. You prevent it with Bb3, stepping aside before spending a tempo on f3.",
+    },
     solution: "Qb6 Nxc6 Qxe3+ Qe2 Qxe2+ Bxe2 dxc6",
     springText: "White played f3 by rote. Spring the Accelerated Dragon queen trap.",
     springWhy: "Qb6! hits two loose points. After Nxc6, Qxe3+ wins the bishop first and the queenside damage comes later.",
@@ -1490,7 +1558,7 @@ const SICILIAN_B: TrapSpec[] = [
       "Nf6 attacks your e-pawn.",
       "O-O secures the king before tactics."
   ],
-    counterText: "Now protect White from memory: in the Accelerated Dragon, tuck the bishop on b3 before spending a tempo on f3.",
+    counterText: "Now protect White: in the Accelerated Dragon, tuck the bishop on b3 before spending a tempo on f3.",
   },
   {
     setter: "b",
@@ -1516,12 +1584,16 @@ const SICILIAN_B: TrapSpec[] = [
     spotQuestion: "White wants to connect pieces with Qd2. Why does that natural move still fail tactically?",
     spotOptions: [
       "The pinned c3 knight cannot defend e4, so the ...d5 break wins the pawn",
-      "Black’s queen is already trapped",
-      "The bishop on b4 is hanging for no reason"
+      "White can reinforce e4 with f3, so the pin only costs Black time",
+      "The bishop on b4 can be chased by a3 before it affects the centre"
   ],
     spotAnswer: 0,
     spotWhy: "Qd2 looks like reinforcement, but the c3 knight is still pinned. Black plays ...Nf6 and ...d5, and e4 cannot be truly defended.",
     focus: "e4",
+    concept: {
+      threat: "b4c3 d7d5",
+      text: "Black uses the pin on the c3 knight to make e4 indefensible: Nf6 and d5 strike the centre, and the pinned knight cannot truly recapture. Watch for Bb4 pinning the defender while your queen move only pretends to help. You prevent it with Bd2, breaking the pin immediately.",
+    },
     solution: "Nf6 f3 d5 Nb3 dxe4 fxe4 Nxe4",
     springText: "White left the pin alive with Qd2. Spring the Kan central trap.",
     springWhy: "...d5! is the key break. The c3 knight cannot move because of the pin, so Black wins the central pawn cleanly.",
@@ -1543,7 +1615,7 @@ const SICILIAN_B: TrapSpec[] = [
       "Qc7 centralises the queen and watches e5.",
       "Bb4 pins your knight and sets the central trap."
   ],
-    counterText: "Now take White’s safe road from memory: when the Kan bishop pins c3, answer the pin with Bd2 before touching the queen.",
+    counterText: "Now take White’s safe road: when the Kan bishop pins c3, answer the pin with Bd2 before touching the queen.",
   }
 ]
 
@@ -1580,12 +1652,16 @@ const FRENCH_CARO: TrapSpec[] = [
     spotQuestion: "Black can apparently win d4 with Nxd4. What is the tactical warning sign?",
     spotOptions: [
       "The queen will stand loose on d4 while Bb5+ gives a winning check",
-      "Black’s knight is attacking f3",
-      "White’s centre is permanently broken"
+      "Black’s queen can retreat along the d-file, so the capture is safe",
+      "White’s bishop must leave d3 first, so Black gains time to coordinate"
   ],
     spotAnswer: 0,
     spotWhy: "The capture only looks free because the knight is recaptured. When the queen lands on d4, Bb5+ uses the open diagonal to separate queen and king.",
     focus: "d4",
+    concept: {
+      threat: "d3b5 d1d4",
+      text: "White first removes the knight on d4, then uses Bb5+ to separate Black’s queen from its king and win it. Watch for the queen landing loose on d4 while the b5 check is available. You prevent it with Bd7, covering the check before capturing.",
+    },
     solution: "Nxd4 Qxd4 Bb5+ Bd7 Bxd7+ Kxd7 Qxd4",
     springText: "Black grabbed the d4 pawn. Spring the Advance French queen trap.",
     springWhy: "First remove the knight, then use Bb5+ to force the king through the check. When the smoke clears, White owns Black’s queen.",
@@ -1612,7 +1688,7 @@ const FRENCH_CARO: TrapSpec[] = [
       "O-O removes the king before releasing the tension.",
       "Nxd4 accepts the exchange."
   ],
-    counterText: "Now take Black’s safe road from memory: play Bd7 before touching d4, and the checking trap disappears.",
+    counterText: "Now take Black’s safe road: play Bd7 before touching d4, and the checking trap disappears.",
   },
   {
     setter: "w",
@@ -1643,12 +1719,16 @@ const FRENCH_CARO: TrapSpec[] = [
     spotQuestion: "Black wants the standard queenside fianchetto with b6. What makes the timing dangerous?",
     spotOptions: [
       "After the knight exchange, Qe4 hits both h7 and the naked a8 rook",
-      "The b6 pawn can be captured immediately",
-      "White’s queen is trapped on e2"
+      "The b6 pawn controls c5 and a5, so the long diagonal is not really opened",
+      "White’s queen is too far from h7, so the a8 rook is the only target"
   ],
     spotAnswer: 0,
     spotWhy: "The quiet positions still have tactics. Once the f6 knight disappears, Qe4 creates a mating threat and attacks the rook behind the opened diagonal.",
     focus: "a8",
+    concept: {
+      threat: "g5f6 e2e4 e4a8 e4h7",
+      text: "White exchanges the f6 defender, then Qe4 attacks h7 and the a8 rook along the long diagonal in one move. Watch for b6 opening that diagonal while your king’s knight can still be removed. You prevent it with c5, striking the centre without exposing a8.",
+    },
     solution: "Bxf6 Bxf6 Qe4",
     springText: "Black played the automatic b6. Spring the Classical French double attack.",
     springWhy: "Bxf6 removes the defender, then Qe4 threatens mate on h7 and the rook on a8. Black cannot answer both attacks cleanly.",
@@ -1675,7 +1755,7 @@ const FRENCH_CARO: TrapSpec[] = [
       "Nf3 develops quietly.",
       "Qe2 prepares the double attack on h7 and a8."
   ],
-    counterText: "Now avoid the trap as Black from memory: break with c5 first, not b6, so a8 never becomes a gift.",
+    counterText: "Now avoid the trap as Black: break with c5 first, not b6, so a8 never becomes a gift.",
   },
   {
     setter: "w",
@@ -1708,12 +1788,16 @@ const FRENCH_CARO: TrapSpec[] = [
     spotQuestion: "Black can castle into apparent safety. Why is the kingside not safe at all?",
     spotOptions: [
       "The d3 bishop and both knights are already placed for a Greek Gift attack",
-      "White’s king on f1 controls the whole board",
-      "Black’s queen is pinned to the king"
+      "Black’s knight on c6 can reach e7 in time to cover the kingside sacrifice",
+      "White’s king on f1 means the attacking pieces cannot coordinate for a sacrifice"
   ],
     spotAnswer: 0,
     spotWhy: "The check did not really inconvenience White. Meanwhile Bxh7+ followed by Ng5+ exposes Black’s king before the queenside pieces can help.",
     focus: "h7",
+    concept: {
+      threat: "d3h7 f3g5",
+      text: "White’s bishop on d3 and knights around the kingside make Bxh7+ possible, dragging your king out for Ng5+ and a mating hunt. Watch for castling merely because it is legal while h7 is under direct fire. You prevent it with f6, challenging e5 before castling.",
+    },
     solution: "Bxh7+ Kxh7 Ng5+",
     springText: "Black castled by habit. Spring the Tarrasch Greek Gift.",
     springWhy: "Bxh7+! drags the king out. After Kxh7, Ng5+ begins the mating hunt, with Qd3 next because the usual Qh5 route is blocked.",
@@ -1742,7 +1826,7 @@ const FRENCH_CARO: TrapSpec[] = [
       "cxd4 keeps the structure intact.",
       "Kf1 sidesteps your check while preserving attacking pieces."
   ],
-    counterText: "Now defend as Black from memory: meet the king move with f6 and attack the chain before even thinking about castling.",
+    counterText: "Now defend as Black: meet the king move with f6 and attack the chain before even thinking about castling.",
   },
   {
     setter: "w",
@@ -1765,12 +1849,16 @@ const FRENCH_CARO: TrapSpec[] = [
     spotQuestion: "Black wants to develop the second knight to f6. Why is that square fatal here?",
     spotOptions: [
       "Black’s own pieces smother the king while Qe2 pins the e7 pawn",
-      "White can win the knight with a simple pawn fork",
-      "The queen on d8 is already hanging"
+      "The queen on d8 can capture on d6 once the knight gives check",
+      "Black can meet the check by moving the king to f8 without loss"
   ],
     spotAnswer: 0,
     spotWhy: "After Ngf6 the king is surrounded by its own army. Nd6 is checkmate because the pinned e7 pawn cannot capture the knight.",
     focus: "d6",
+    concept: {
+      threat: "e4d6 e2e7",
+      text: "White’s knight can jump from e4 to d6 with mate because your own pieces surround the king and Qe2 pins the e7 pawn. Watch for Ngf6 blocking the king’s last escape square. You prevent it with Ndf6, using the d7 knight to challenge e4 instead.",
+    },
     solution: "Nd6#",
     springText: "Black developed the wrong knight. Deliver the Caro-Kann smothered mate.",
     springWhy: "Nd6# is pure suffocation: queen, bishop, knights and pawns all block the king, while Qe2 makes e7 a pinned defender.",
@@ -1791,7 +1879,7 @@ const FRENCH_CARO: TrapSpec[] = [
       "Qe2 hides the pin behind the knight.",
       "Nxf6+ exchanges the challenging knight."
   ],
-    counterText: "Now avoid the mate as Black from memory: the d7 knight goes to f6, never the g8 knight.",
+    counterText: "Now avoid the mate as Black: the d7 knight goes to f6, never the g8 knight.",
   },
   {
     setter: "w",
@@ -1824,12 +1912,16 @@ const FRENCH_CARO: TrapSpec[] = [
     spotQuestion: "Black is ready to finish development with Bg7. What feature makes that move too slow?",
     spotOptions: [
       "The knight, bishop and queen all converge on f7 before the king can castle",
-      "The h7 bishop is attacking White’s queen",
-      "Black’s rook already guards f7"
+      "The g6 pawn covers h5 and f5, so White cannot coordinate enough force on f7",
+      "Black’s queen defends f7 from d8, so one extra attacker can be ignored"
   ],
     spotAnswer: 0,
     spotWhy: "Black spent several tempi rescuing the light-squared bishop. Meanwhile White built a direct attack, and f7 is defended only by the king.",
     focus: "f7",
+    concept: {
+      threat: "e5f7 c4f7 e2e6",
+      text: "White’s knight, bishop and queen all converge on f7: Nxf7 exposes the king, then Qxe6+ and Qf7 finish the mate. Watch for routine Bg7 while f7 is still defended only by the king. You prevent it with Qe7, adding the queen to the defence.",
+    },
     solution: "Nxf7 Kxf7 Qxe6+ Kf8 Qf7#",
     springText: "Black developed the bishop too late. Spring the Two Knights sacrifice.",
     springWhy: "Nxf7! removes the king’s shelter. Qxe6+ drives the king backward, and Qf7 is mate because the h7 bishop cannot help.",
@@ -1858,7 +1950,7 @@ const FRENCH_CARO: TrapSpec[] = [
       "Bc4 joins the attack on f7.",
       "Qe2 reloads the sacrifice instead of retreating passively."
   ],
-    counterText: "Now defend as Black from memory: before routine development, add the queen to f7 and e6 with Qe7.",
+    counterText: "Now defend as Black: before routine development, add the queen to f7 and e6 with Qe7.",
   }
 ]
 
@@ -1893,12 +1985,16 @@ const CARO_SCANDI: TrapSpec[] = [
     spotQuestion: "Black wants the automatic developing move e6. Why is the timing wrong?",
     spotOptions: [
       "The g6 bishop is one push from being trapped, and e6 does not create an escape square",
-      "The c6 pawn is under a direct attack",
-      "White’s h-pawn is simply en prise"
+      "The bishop can drop back to f5 because the g-pawn is needed to defend the centre",
+      "Black can meet h5 with h6, keeping the bishop outside the pawn chain and safe"
   ],
     spotAnswer: 0,
     spotWhy: "Black must deal with h5 immediately. Playing e6 leaves the bishop without a retreat, so it has to give itself up on e4.",
     focus: "g6",
+    concept: {
+      threat: "h4h5 f3e4",
+      text: "White’s flank pawns form a net around the g6 bishop: h5 removes its last square and fxe4 wins it after the forced return. Watch for e6 played automatically while the bishop still has no escape. You prevent it with h5, stopping the final pawn push at once.",
+    },
     solution: "h5 Be4 fxe4",
     springText: "Black chose the routine e6. Spring the Advance bishop trap.",
     springWhy: "h5! removes the last square. The bishop can only return to e4, where fxe4 collects it and leaves White a piece ahead.",
@@ -1919,7 +2015,7 @@ const CARO_SCANDI: TrapSpec[] = [
       "f3 keeps driving your bishop backward.",
       "h4 threatens to remove the bishop’s final escape square."
   ],
-    counterText: "Now save the bishop as Black from memory: answer h4 with h5 before you even think about e6.",
+    counterText: "Now save the bishop as Black: answer h4 with h5 before you even think about e6.",
   },
   {
     setter: "w",
@@ -1948,12 +2044,16 @@ const CARO_SCANDI: TrapSpec[] = [
     spotQuestion: "Black wants to finish development with Be7. Why is that move not safe?",
     spotOptions: [
       "The f5 bishop is loose, and sacrificing the exchange exposes f7",
-      "The e6 pawn is defended three times",
-      "White’s knight on g5 is trapped"
+      "Black can interpose on e7 and castle before the sacrifice becomes real",
+      "White’s rook is tied to the knight, so Rxf5 costs too much material"
   ],
     spotAnswer: 0,
     spotWhy: "Development count matters. Rxf5 removes the loose bishop, and when the e-pawn recaptures it also abandons the defence of f7.",
     focus: "f7",
+    concept: {
+      threat: "f1f5 g5f7 c4f7",
+      text: "White sacrifices the exchange with Rxf5 because exf5 abandons f7, letting the g5 knight jump in and attack queen and rook. Watch for a loose bishop on f5 plus your king still uncastled. You prevent it with Bg6, securing the bishop before routine development.",
+    },
     solution: "Rxf5 exf5 Nxf7",
     springText: "Black developed too slowly. Spring the Fantasy f7 trap.",
     springWhy: "Rxf5! is an exchange sacrifice with a concrete point: exf5 opens the way for Nxf7, a defended fork that wins back material with a crushing position.",
@@ -1978,7 +2078,7 @@ const CARO_SCANDI: TrapSpec[] = [
       "O-O brings the king to safety.",
       "Ng5 adds another attacker to f7."
   ],
-    counterText: "Now survive as Black from memory: when Ng5 appears, secure the loose bishop with Bg6 instead of making routine moves.",
+    counterText: "Now survive as Black: when Ng5 appears, secure the loose bishop with Bg6 instead of making routine moves.",
   },
   {
     setter: "w",
@@ -2005,12 +2105,16 @@ const CARO_SCANDI: TrapSpec[] = [
     spotQuestion: "Black wants to finish queenside development with Nbd7. What should ring the alarm?",
     spotOptions: [
       "Black’s own pieces crowd the king, and Nb5 creates a mating threat the queen cannot really answer",
-      "Black’s bishop is attacked twice",
-      "White’s queen is pinned to the king"
+      "Black’s queen can return to d8 in one move, so the knight jump is only a harmless provincial threat",
+      "The knight on b8 can still reach c6, so White has no durable square for the mating jump"
   ],
     spotAnswer: 0,
     spotWhy: "Nbd7 blocks the king’s flight and the queen’s path back along the d-file. Nb5 threatens Nd6 mate, and Qd8 does not help because the d7 knight is in the way.",
     focus: "d6",
+    concept: {
+      threat: "c3b5 b5d6",
+      text: "White’s knight uses b5 as a springboard to d6 mate; your own pieces crowd the king and even Qd8 is blocked by the knight on d7. Watch for Nbd7 closing the queen’s path back while Nb5 is available. You prevent it with Qc7, moving the queen clear first.",
+    },
     solution: "Nb5 Qd8 Nd6#",
     springText: "Black developed into the cage. Spring the Scandinavian smothered mate.",
     springWhy: "Nb5! creates the decisive mate threat. Even after Qd8, the knight on d7 blocks the queen, so Nd6 is mate.",
@@ -2033,7 +2137,7 @@ const CARO_SCANDI: TrapSpec[] = [
       "Bd2 quietly prepares the queen trap.",
       "Qe2 hides behind the knight and creates the pin."
   ],
-    counterText: "Now defend as Black from memory: move the queen to c7 first, so Nb5 no longer comes with a mating follow-up.",
+    counterText: "Now defend as Black: move the queen to c7 first, so Nb5 no longer comes with a mating follow-up.",
   },
   {
     setter: "b",
@@ -2059,12 +2163,16 @@ const CARO_SCANDI: TrapSpec[] = [
     spotQuestion: "White wants the natural developing move Bd2. Why is it tactically disastrous?",
     spotOptions: [
       "The bishop blocks White’s queen, so Black can take d4 and mate on f2",
-      "The knight on e4 is already trapped",
-      "Black’s bishop on b4 is hanging without compensation"
+      "White can recapture with the queen after Qxd4, so the raid loses momentum",
+      "The knight on e4 is unsupported, so Black must exchange it first"
   ],
     spotAnswer: 0,
     spotWhy: "White’s queen was the piece watching d4 along the file. Bd2 steps in the way, so Qxd4 becomes legal and the queen captures on f2 with mate.",
     focus: "f2",
+    concept: {
+      threat: "d8d4 d4f2 e4f2",
+      text: "Black’s queen can take on d4 because Bd2 blocks White’s own queen; after Nf3, Qxf2 is mate with the king caged by its pieces. Watch for developing a bishop onto the exact file that was defending d4. You prevent it with Ne2 and a3, keeping the queen’s line open.",
+    },
     solution: "Qxd4 Nf3 Qxf2#",
     springText: "White developed the bishop onto the wrong square. Spring the Icelandic queen raid.",
     springWhy: "Qxd4! exploits the blocked defender. Nf3 attacks the queen, but Qxf2 is mate because the king has no route through its own pieces.",
@@ -2088,7 +2196,7 @@ const CARO_SCANDI: TrapSpec[] = [
       "Ne4 centralises and targets your defensive setup.",
       "O-O secures the king and keeps the initiative."
   ],
-    counterText: "Now defend as White from memory: after Ne4, develop Ne2 and question the bishop; Bd2 is self-pinning.",
+    counterText: "Now defend as White: after Ne4, develop Ne2 and question the bishop; Bd2 is self-pinning.",
   },
   {
     setter: "w",
@@ -2113,12 +2221,16 @@ const CARO_SCANDI: TrapSpec[] = [
     spotQuestion: "Black can save the pin with Qh5. Why is that queen move a mistake?",
     spotOptions: [
       "hxg4 discovers an attack on the queen, so Black must spend the reply rescuing it",
-      "The h3 pawn is attacked twice",
-      "White’s bishop is already trapped"
+      "Black’s queen can take the rook and escape before White finishes the cage",
+      "The bishop on g4 still pins the knight, so hxg4 only weakens White’s king"
   ],
     spotAnswer: 0,
     spotWhy: "The queen is on the h-file. After hxg4 the pawn attacks it, so grabbing the rook is only the practical try while White builds a cage.",
     focus: "h1",
+    concept: {
+      threat: "h3g4 h1h5",
+      text: "White’s hxg4 opens the h-file and attacks your queen; Qxh1 wins a rook only because White then cages the queen with Ne2. Watch for Qh5 rescuing a pin while standing on the same file as White’s rook. You prevent it with Bh5, moving the bishop instead.",
+    },
     solution: "hxg4 Qxh1 Ne2",
     springText: "Black tried Qh5. Spring the Scandinavian queen trap.",
     springWhy: "hxg4! sacrifices the rook only in appearance. Qxh1 is Black’s practical try, but Ne2 begins the cage and Black is effectively playing without a queen.",
@@ -2139,7 +2251,7 @@ const CARO_SCANDI: TrapSpec[] = [
       "Nf3 develops and defends the centre.",
       "h3 asks whether your bishop is truly safe."
   ],
-    counterText: "Now avoid the queen trap as Black from memory: when h3 comes, move the bishop, not the queen.",
+    counterText: "Now avoid the queen trap as Black: when h3 comes, move the bishop, not the queen.",
   }
 ]
 
@@ -2179,12 +2291,16 @@ const MISC_E4: TrapSpec[] = [
     spotQuestion: "White wants to keep marching with d6. Why is the advanced pawn chain a tactical illusion?",
     spotOptions: [
       "The king is still in the centre and the queen can reach h4 with a double attack",
-      "The d6 pawn is already a passed pawn",
-      "Black’s knight on b4 has no retreat"
+      "White’s pawn mass controls the centre, so the queen check only wastes time",
+      "Black’s knight on b4 is out of squares, so the counterattack comes too late"
   ],
     spotAnswer: 0,
     spotWhy: "White pushed pawns instead of developing. After d6, Qh4+ forces a weakness and Qe4+ attacks both the king and the cornered rook.",
     focus: "h1",
+    concept: {
+      threat: "d8h4 h4e4 e4h1",
+      text: "Black’s queen uses h4 and e4 as checking squares, attacking the king and then the rook on h1 while White’s pawns cannot help. Watch for d6 pushed by habit with the king still undeveloped behind the pawn mass. You prevent it with Nf3, developing before another pawn move.",
+    },
     solution: "Qh4+ g3 Qe4+ Qe2 Qxh1",
     springText: "White pushed one pawn too far. Spring the Four Pawns counterattack.",
     springWhy: "Qh4+! starts the sequence. After g3, Qe4+ is the double attack that wins the rook and exposes the whole overextended position.",
@@ -2210,7 +2326,7 @@ const MISC_E4: TrapSpec[] = [
       "Bf5 develops actively.",
       "e6 undermines your final pawn chain."
   ],
-    counterText: "Now take White’s safe road from memory: when the pawn mass stops moving by itself, develop Nf3 instead of pushing d6.",
+    counterText: "Now take White’s safe road: when the pawn mass stops moving by itself, develop Nf3 instead of pushing d6.",
   },
   {
     setter: "b",
@@ -2240,12 +2356,16 @@ const MISC_E4: TrapSpec[] = [
     spotQuestion: "White wants to finish development with O-O. What tactical detail makes castling careless here?",
     spotOptions: [
       "The c3 knight is pinned, so e4 is not really defended",
-      "Black’s bishop on e6 is already en prise",
-      "White’s king is safer in the centre"
+      "The knight on d5 is unstable, so castling gives White time",
+      "Black’s bishop on e6 is tied up, so castling consolidates"
   ],
     spotAnswer: 0,
     spotWhy: "The pin means White cannot recapture with the knight. Black removes the defender with Nxc3 and then takes the exposed bishop or central pawn.",
     focus: "e4",
+    concept: {
+      threat: "d5c3 e6c4",
+      text: "Black’s knight jumps into c3, forcing White’s queen to solve the attack; then the bishop on c4 is loose and falls. Watch for automatic castling while your pieces are tied up around the centre. You prevent it with Qe2, reinforcing the position before castling.",
+    },
     solution: "Nxc3 Qd3 Bxc4",
     springText: "White castled into the pin. Spring the Austrian central trap.",
     springWhy: "Nxc3! removes the defender. White’s queen must solve the attack, and Bxc4 collects the exposed piece with a clean extra pawn and position.",
@@ -2271,7 +2391,7 @@ const MISC_E4: TrapSpec[] = [
       "Nd5 centralises the knight.",
       "Be6 develops and attacks your central setup."
   ],
-    counterText: "Now defend as White from memory: before castling, reinforce the centre with Qe2 so the pin cannot win e4.",
+    counterText: "Now defend as White along the safe road: before castling, reinforce the centre with Qe2 so the pin cannot win e4.",
   },
   {
     setter: "w",
@@ -2296,12 +2416,16 @@ const MISC_E4: TrapSpec[] = [
     spotQuestion: "Black can attack your queen with Nf6. Why is that apparently active move fatal?",
     spotOptions: [
       "The g-pawn can check first, and the queen chase blocks the king’s only escape",
-      "The knight on g8 was defending the queen",
-      "White’s queen is trapped on h5"
+      "Black can answer the pawn check with Kg8, so attacking the queen comes first",
+      "White’s queen is too valuable, so the attack must stop once it is attacked"
   ],
     spotAnswer: 0,
     spotWhy: "White does not have to save the queen immediately. gxh7+ comes first; after Nxh5 the bishop lands on g6 with mate.",
     focus: "g6",
+    concept: {
+      threat: "g6h7 d3g6",
+      text: "White’s pawn can check first with gxh7+, and when your knight takes the queen it blocks the king’s escape so Bg6 is mate. Watch for Nf6 attacking the queen while your king has no air. You prevent it with e6 and c5, keeping the king covered instead of grabbing pawns.",
+    },
     solution: "gxh7+ Nxh5 Bg6#",
     springText: "Black attacked the queen too late. Spring Owen’s smothered finish.",
     springWhy: "gxh7+! keeps the initiative. Nxh5 blocks the king’s escape, and Bg6 is mate in the middle of the board.",
@@ -2318,7 +2442,7 @@ const MISC_E4: TrapSpec[] = [
       "Bd3 eyes your kingside.",
       "Nf3 develops and supports the centre."
   ],
-    counterText: "Now survive as Black from memory: keep the king covered with e6 and counter with c5, not the pawn-grabbing f5 line.",
+    counterText: "Now survive as Black along the safe road: keep the king covered with e6 and counter with c5, not the pawn-grabbing f5 line.",
   },
   {
     setter: "w",
@@ -2341,12 +2465,16 @@ const MISC_E4: TrapSpec[] = [
     spotQuestion: "Black can capture your queen on d1. Why should you not be afraid?",
     spotOptions: [
       "Bb5+ is an in-between check that leaves White winning material",
-      "The queen on d1 is already trapped",
-      "Black’s bishop is defended by the king"
+      "The knight on e5 is hanging too, so Black wins both pieces first",
+      "White’s queen can be recaptured after the bishop retreats, staying even"
   ],
     spotAnswer: 0,
     spotWhy: "The capture ignores check. Bb5+ forces c6, then dxc6 tears open the queenside while White emerges far ahead.",
     focus: "b5",
+    concept: {
+      threat: "f1b5 d5c6",
+      text: "White is not really losing the queen: Bb5+ is an in-between check, and after c6 the d-pawn tears open Black’s queenside. Watch for Bxd1 grabbing material while an enemy check is still pending. You prevent it with Nb8 and Nf6, retreating before relying on the pin.",
+    },
     solution: "Bb5+ c6 dxc6",
     springText: "Black grabbed the queen. Spring the Nimzowitsch in-between check.",
     springWhy: "Bb5+! changes the move order. After c6, dxc6 is crushing; Black never gets time to enjoy the captured queen.",
@@ -2365,7 +2493,7 @@ const MISC_E4: TrapSpec[] = [
       "d5 attacks your knight and asks for the trick.",
       "Be2 develops calmly."
   ],
-    counterText: "Now defend as Black from memory: when d5 attacks the knight, retreat to b8 and develop instead of relying on a pin.",
+    counterText: "Now defend as Black along the safe road: when d5 attacks the knight, retreat to b8 and develop instead of relying on a pin.",
   },
   {
     setter: "w",
@@ -2386,12 +2514,16 @@ const MISC_E4: TrapSpec[] = [
     spotQuestion: "Black wants quiet development with Nd7. Why does that natural move walk into trouble?",
     spotOptions: [
       "The knight blocks the queen’s defence of e6 just as f7 becomes vulnerable",
-      "The bishop on g7 is already trapped",
-      "White’s bishop has no useful target"
+      "Black’s knight can reach f6 next, so Nd7 only loses coordination briefly",
+      "The fianchetto bishop guards the centre, so f7 remains protected enough"
   ],
     spotAnswer: 0,
     spotWhy: "Black’s king is still in the centre and the queen no longer guards e6. Bxf7+ followed by Ng5+ turns the quiet development move into a king hunt.",
     focus: "f7",
+    concept: {
+      threat: "c4f7 f3g5 g5e6",
+      text: "White’s bishop already points at f7 and the knight can follow with Ng5+ and Ne6, winning the queen once the king is driven back. Watch for Nd7 blocking the queen’s defence of e6. You prevent it with Nf6, developing without cutting that defensive line.",
+    },
     solution: "Bxf7+ Kxf7 Ng5+ Ke8 Ne6",
     springText: "Black played the passive Nd7. Spring the Modern f7 trap.",
     springWhy: "Bxf7+! drags the king out. Ng5+ drives it back, then Ne6 wins the queen because the d7 knight has blocked its defence.",
@@ -2408,7 +2540,7 @@ const MISC_E4: TrapSpec[] = [
       "Bc4 points at f7.",
       "Nf3 prepares the attacking jump."
   ],
-    counterText: "Now defend as Black from memory: use Nf6, not Nd7, so the queen keeps watch over e6 and f7.",
+    counterText: "Now defend as Black along the safe road: use Nf6, not Nd7, so the queen keeps watch over e6 and f7.",
   }
 ]
 

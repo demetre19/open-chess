@@ -294,8 +294,8 @@ const NIMZO_SETUP: Lesson = {
       text: l('Why does Black wait for Nc3 before playing …Bb4?', '¿Por qué esperan las negras a Cc3 antes de jugar …Ab4?'),
       options: [
         l('The bishop move only creates a pin when the knight is on c3', 'La jugada de alfil solo crea clavada cuando el caballo está en c3'),
-        l('The bishop cannot move before e6 is played twice', 'El alfil no puede moverse antes de jugar e6 dos veces'),
-        l('Black is trying to castle queenside', 'Las negras intentan enrocarse largo'),
+        l('Without Nc3, …Bb4+ is simply met by Bd2 and loses a tempo', 'Sin Cc3, …Ab4+ se responde con Ad2 y pierde un tiempo'),
+        l('Black wants to keep the option of …d5 open for one more move', 'Las negras quieren mantener abierta la opción de …d5 una jugada más'),
       ],
       answer: 0,
       why: l(
@@ -364,9 +364,9 @@ export const NIMZO: Lesson[] = [
         fen: after("d4 Nf6 c4 e6 Nc3 Bb4"),
         text: l("Why is the pin on c3 more than a cheap threat?", "¿Por qué la clavada en c3 es más que una amenaza barata?"),
         options: [
-          l("It wins the knight at once", "Gana el caballo al instante"),
+          l("It sets up …Ne4 to win the pinned knight", "Prepara …Ce4 para ganar el caballo clavado"),
           l("It reduces White’s control of e4", "Reduce el control blanco de e4"),
-          l("It forces White to castle", "Obliga a las blancas a enrocarse"),
+          l("It forces White to spend a tempo on a3 at once", "Obliga a las blancas a gastar un tiempo en a3 de inmediato"),
         ],
         answer: 1,
         why: l(
@@ -387,9 +387,9 @@ export const NIMZO: Lesson[] = [
         fen: after("d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3"),
         text: l("What exactly did Black buy by giving up the bishop pair?", "¿Qué compraron exactamente las negras al entregar la pareja de alfiles?"),
         options: [
-          l("Immediate checkmate", "Mate inmediato"),
+          l("A lead in development and a quick kingside attack", "Ventaja en desarrollo y un rápido ataque en el flanco de rey"),
           l("Static targets and knight-friendly squares", "Objetivos estáticos y casillas amigables para caballos"),
-          l("An extra rook", "Una torre extra"),
+          l("A pawn-up endgame once the queens are traded", "Un final con peón de más tras cambiar las damas"),
         ],
         answer: 1,
         why: l(
@@ -528,8 +528,8 @@ export const NIMZO: Lesson[] = [
         text: l("In the Hübner structure Black has just played …e5. Why willingly close the centre?", "En la estructura Hübner las negras acaban de jugar …e5. ¿Por qué cerrar el centro voluntariamente?"),
         options: [
           l("Closed positions muffle White’s bishop pair", "Las posiciones cerradas amortiguan la pareja de alfiles blanca"),
-          l("It hides Black’s queen", "Esconde la dama negra"),
-          l("It wins the d-pawn immediately", "Gana el peón d de inmediato"),
+          l("It prepares an immediate kingside storm with …f5", "Prepara un asalto inmediato en el flanco de rey con …f5"),
+          l("It immediately wins the d4-pawn with …exd4", "Gana de inmediato el peón de d4 con …exd4"),
         ],
         answer: 0,
         why: l(
@@ -589,8 +589,8 @@ export const NIMZO: Lesson[] = [
         text: l("Before grabbing a weak pawn, what tactical question must you always ask?", "Antes de capturar un peón débil, ¿qué pregunta táctica debes hacerte siempre?"),
         options: [
           l("Who recaptures, and what is loose afterwards?", "¿Quién recaptura y qué queda suelto después?"),
-          l("Does the pawn look tasty?", "¿El peón parece sabroso?"),
-          l("Can I copy my opponent?", "¿Puedo copiar a mi rival?"),
+          l("Is the pawn on a square my bishop already controls?", "¿Está el peón en una casilla que ya controla mi alfil?"),
+          l("Is it a passed pawn that will matter in the endgame?", "¿Es un peón pasado que importará en el final?"),
         ],
         answer: 0,
         why: l(
