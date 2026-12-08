@@ -22,7 +22,7 @@
     "Teraz białymi: nie bierz na e5. Wymień skoczka, roszuj, a szyling nie ma ataku.",
     "Zagraj białymi. Włoska pułapka Greco zaprasza …Sxe4, potem używa otwartych linii i niezaroszanego króla.",
     "Czarne zaraz wezmą na e4. Co powinno je ostrzec?",
-    "Czarne wzięły na e4. Odpal pułapkę Greco.",
+    "Czarne wzięły na c3. Odpal pułapkę Greco.",
     "Teraz czarnymi: nie bierz e4. Wymień na c3 i zagraj …d5 — pułapka Greco nie ma celu."
    ],
    "why": {
@@ -35,7 +35,7 @@
     "13": "Hxg2! otwiera sieć mata: Wf1 Hxe4+ Ge2 Sf3#. „Darmowe” pionki kupiły czarnemu hetmanowi autostradę do białego króla.",
     "14": "Hxg2! Wf1 Hxe4+ Ge2 Sf3# — skoczek f3 odcina ucieczkę, hetman zamyka pudełko. Dwa pionki to tania cena za mata.",
     "17": "O-O! ignoruje skoczka: po …Sxc3 bxc3 Gxc3, Ga3! blokuje roszadę i zostawia czarnego króla na otwartych liniach. Dodatkowy pionek nie ma wartości.",
-    "18": "O-O! Sxc3 bxc3 Gxc3 Ga3! — goniec zamyka f8, więc czarne nie mogą wykonać roszady. Gb5 i Te1+ zamieniają otwarte linie w zwycięski atak; jakość nigdy się nie liczyła."
+    "18": "Ga3! zamyka f8, więc czarne nie mogą wykonać roszady. Gb5 i Te1+ zamieniają otwarte linie w zwycięski atak; jakość nigdy się nie liczyła."
    },
    "options": {
     "1": [
@@ -195,7 +195,7 @@
     "Teraz białymi: obalenie Stafforda jest spokojne. Chroń f2 przez Ge2, roszuj i pozwól trikom czarnych uderzyć w próżnię.",
     "Zagraj białymi. Obalenie Stafforda to nie trik — to spokojna precyzja, która obraca przynętę czarnych przeciw nim.",
     "Dlaczego Ge2 tłumi Stafforda lepiej niż naturalne Gg5?",
-    "Czarne i tak biorą na e4. Obal to — policz materiał.",
+    "Czarne i tak biorą na e4. Obal to — szach gońca nie ma zębów.",
     "Teraz sam przejdź obalenie: bij na e4, na Gxf2+ odpowiedz Kxf2 i zbierz hetmana przez Wxd1.",
     "Zagraj białymi. Philidor wygląda na skałę — dopóki struktura Hanhama nie zostawi f7 samemu sobie.",
     "Czarne odbiły pionkiem i czują się bezpieczne. Dlaczego f7 nagle jest celem?",
@@ -210,7 +210,7 @@
     "9": "Sxe4! przerywa związanie kontratakiem. Jeśli białe wezmą hetmana, Gxf2+! Ke2 Gg4# to mat; jeśli go uratują, czarne po prostu wygrywają gońca.",
     "10": "Sxe4! przerywa związanie z tempem. Po chciwym Gxd8??, Gxf2+! Ke2 Gg4# zamyka wszystkie ucieczki — dwa gońce i skoczek matują odsłoniętego króla.",
     "13": "Stafford potrzebuje luźnego f2. Ge2 go broni, więc Gxf2+ nie jest szachem, a atak czarnych nie ma pierwszego ruchu. Spokojna precyzja bije trik.",
-    "14": "dxe4! zdobywa skoczka. Jeśli czarne spróbują Gxf2+, Kxf2 Hxd1, to Wxd1! wieża zamiata pierwszy szereg i białe mają figurę więcej.",
+    "14": "dxe4! zdobywa skoczka, a Gxf2+ bezpiecznie spotyka Kxf2. Jeśli potem czarne wezmą hetmana, Gxd1 lub Wxd1 zostawia białe z figurą więcej — dokładne odbicie mało znaczy.",
     "17": "Skoczek, który mógł bronić f7, zniknął. Gxf7+! Kxf7 Hxd8 zdobywa hetmana — a jeśli czarne zasłonią Gb4+, Hd2! Gxd2+ Sxd2 wciąż daje białym dużą przewagę.",
     "18": "Gxf7+! Kxf7 Hxd8 zdobywa hetmana za gońca. Gb4+ to ostatni oddech: Hd2! Gxd2+ Sxd2 i białe zachowują wszystko. Skoczek Hanhama miał dwie roboty — i obie zawiódł."
    },
@@ -352,9 +352,9 @@
     "Czarne właśnie zagrały …Hd7. Dlaczego ten naturalny ruch hetmanem traci figurę?",
     "Czarny hetman wszedł na linię d. Ukarz związanie.",
     "Teraz czarnymi: na Nd4 odpowiedz …Sxe5, nie …Hd7. Oddaj skoczka, utrzymaj atak, a związanie nigdy nie ukąsi.",
-    "Zagraj białymi. Pułapka Würzburga zaprasza szacha hetmanem — a potem zdobywa tego hetmana wymuszoną sekwencją.",
-    "Czarne rozważają …Hh4+. Co powinno je ostrzec?",
-    "Czarne dały szacha hetmanem. Przejdź wymuszone zwycięstwo.",
+    "Graj białymi. W wariancie Würzburg szach hetmanem czarnych działa tylko przy dokładnych ruchach. Po Sf3 naturalne …Hg4?? wpada w związanie na linii g.",
+    "Czarny hetman jest atakowany i chce dalej bronić skoczka na g3. Dlaczego …Hg4 to błąd?",
+    "Czarne obroniły skoczka ruchem …Hg4. Wykorzystaj linię g.",
     "Teraz czarnymi: odmów szacha hetmanem. Wymień skoczki, rozwijaj się, a gambit wiedeński nie ugryzie."
    ],
    "why": {
@@ -366,8 +366,8 @@
     "10": "hxg4! otwiera linię h, a po wymuszonym Se1 Hh4! to atak matowy. „Darmowy” skoczek był haczykiem.",
     "13": "Wieża e1 wiąże gońca e6 z hetmanem. Sxe6! go zdobywa; jeśli …Hxe6, Wxe4! zdobywa skoczka, bo pionek d5 jest związany. Jeden ruch hetmana na linię d i cały łańcuch się wali.",
     "14": "Sxe6! zdobywa gońca: pionek d5 jest związany i nie może odbić. Po …Hxe6 Wxe4! zbiera skoczka darmowo. Hetman na d7 był całą obroną — i przegrywającym ruchem.",
-    "17": "Po g3! Sxg3 białe nie odbijają od razu: Sf3! bije hetmana, a wymuszona linia Sxd5! Gg4 Sf4! zdobywa czarnego hetmana za wieżę. „Wygrywający szach” przegrywa partię.",
-    "18": "g3! Sxg3 Sf3! Hh5 Sxd5! Gg4 Sf4! — hetman uwięziony. Gxf3 Sxh5 Gxd1 hxg3 Gxc2 b3 zdobywa też gońca. Szach hetmanem kosztował hetmana i figurę."
+    "17": "Po …Hg4?? Wg1! sprawia, że skoczek stoi przed hetmanem. Jeśli skoczek odejdzie, Wxg4 bierze hetmana; jeśli zostanie, skoczek pada. Tylko …Hh5 utrzymuje szach czarnych w grze.",
+    "18": "Wg1! atakuje skoczka, za którym stoi hetman. …Sxf1 bierze gońca, ale otwiera linię, a Wxg4 zdobywa hetmana za wieżę."
    },
    "options": {
     "1": [
@@ -391,9 +391,9 @@
      "Czarny król odsłonięty na g8"
     ],
     "17": [
-     "g3! wymusza zdobycie hetmana po …Sxg3 — cała linia jest policzona",
-     "Szach jest mocny i białe muszą zasłonić Hf3",
-     "Białe powinny cofnąć króla na f1"
+     "Wg1! ustawia wieżę na linii g przeciw skoczkowi i hetmanowi",
+     "Hg4 zostawia pionka d5 bez obrony",
+     "Białe mogą teraz zrobić długą roszadę"
     ]
    },
    "notes": {
@@ -441,7 +441,9 @@
      "2": "Wiedeń: rozwijaj się i szykuj f4.",
      "4": "Gambit wiedeński — uderz e5, zanim czarne się umocnią.",
      "6": "Weź pionka — linia e otwiera się ku królowi.",
-     "8": "Umocnij e4 i zaproś szacha hetmanem — przynęta Würzburga."
+     "8": "Umocnij e4 i zaproś szacha hetmanem — przynęta Würzburga.",
+     "10": "Zasłoń się pionkiem — g3! oddaje narożną wieżę.",
+     "12": "Zaatakuj hetmana: musi opuścić h4 i nadal bronić skoczka na g3."
     },
     "19": {
      "9": "Nie szachuj hetmanem — wymień skoczka i zabij atak.",
@@ -495,7 +497,9 @@
      "3": "Czarne rozwijają się i biją e4.",
      "5": "Czarne kontratakują w centrum — główna obrona.",
      "7": "Czarne biorą e4 — naturalne, a szach hetmanem wygląda mocno.",
-     "9": "Szach hetmanem wygląda na wygrywający — to spust pułapki."
+     "9": "Szach hetmanem wygląda miażdżąco — działa tylko przy dokładnych ruchach.",
+     "11": "Czarne biorą pionka i celują w wieżę na h1.",
+     "13": "Hg4?? broni skoczka — i ustawia hetmana za nim na linii g."
     },
     "19": {
      "4": "Białe oddają pionka f za atak — nie bierz przynęty.",
@@ -710,9 +714,9 @@
     "5": "Skoczek c3 patrzy na d5 od chwili lądowania. Hxd5?? Sxd5! zdobywa hetmana — „darmowy” pionek słonia był przynętą.",
     "6": "Sxd5! — skoczek c3 bronił d5 cały czas. Oferta pionka słonia była pułapką na hetmana, nie prezentem.",
     "9": "Kxf7! przyjmuje prezent i wszystko zachowuje. „Atak” białych nie ma wejścia hetmana ani drugiej fali — Jerome to blef, a spokojna obrona wygrywa.",
-    "10": "Kxf7! Sxe5+ Sxe5! Hh5+ Kf8! — każda biała figura jest wymieniona lub odparta, atak się kończy. Poświęcenie gońca w Jerome nic nie daje.",
-    "13": "g3 atakuje hetmana, ale osłabia e4. Hxe4+! zdobywa pionka z szachem; po He2 Hxe2+! zdobywa hetmana. „Atak na hetmana” był pułapką.",
-    "14": "Hxe4+! zdobywa pionka z szachem; po He2 Hxe2+! zdobywa hetmana. g3 stworzyło słabość, którą chciało wykorzystać.",
+    "10": "Kxf7! Sxe5+ Sxe5! — jedyna biała figura atakująca znika i Jerome umiera. Atak nie ma drugiej fali.",
+    "13": "g3 atakuje hetmana, ale osłabia e4. Hxe4+! zdobywa pionka z szachem; jeśli białe zasłonią He2, czarne wymienią hetmany i zachowają dodatkowego pionka. „Atak na hetmana” był pułapką.",
+    "14": "Hxe4+! zdobywa pionka z szachem. Po He2, Hxe2+! wymienia hetmany i zostawia czarne z dodatkowym pionkiem oraz lepszą końcówką. g3 stworzyło słabość, którą chciało wykorzystać.",
     "17": "Król e8 to cel. Sxf7! Kxf7 Hf3+ Ke6 i król wleczony do centrum — ten sam wzór Wątróbki, z pionkiem d4 w ataku.",
     "18": "Sxf7! Kxf7 Hf3+ — król wyciągnięty, hetman dołącza z tempem. Pionek d4 trzyma centrum otwarte. Lolli to Wątróbka z przewagą."
    },
@@ -733,7 +737,7 @@
      "Czarne są już przegrane po Gxf7+"
     ],
     "13": [
-     "Pionek g3 zostawia e4 luźne — Hxe4+! zdobywa pionka z szachem, hetman wraca na h1",
+     "Pionek g3 zostawia e4 luźne — Hxe4+! zdobywa pionka z szachem i prowadzi do wygranej końcówki",
      "Białe wygrywają, bo hetman jest atakowany",
      "Czarne muszą cofnąć hetmana na f6"
     ],
@@ -779,7 +783,8 @@
     },
     "12": {
      "3": "Rozwijaj się i broń e5 — główna droga Szkockiej.",
-     "7": "Wypad hetmana: bije e4 i f2 naraz."
+     "7": "Rozwiń się aktywnie i przed wypadem hetmana patrz na luźne czarne pola.",
+     "9": "Wypad hetmana: bije e4 i f2 naraz."
     },
     "15": {
      "8": "Nie odpędzaj hetmana — rozwijaj się i chroń e4. Szach nie nadejdzie."
@@ -835,7 +840,8 @@
     "12": {
      "4": "Białe otwierają centrum — Szkocka.",
      "6": "Białe odbijają — naturalnie.",
-     "8": "Białe odpędzają hetmana — naturalny ruch i przegrywający."
+     "8": "Białe wspierają skoczka, ale tracą tempo — hetman może teraz być uciążliwy.",
+     "10": "Białe odpędzają hetmana — naturalny ruch i przegrywający."
     },
     "15": {
      "7": "Wypad hetmana celuje w e4 i f2."

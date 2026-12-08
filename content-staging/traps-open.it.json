@@ -22,7 +22,7 @@
     "Ora col Bianco: non prendere in e5. Cambia il cavallo, arrocca e lo scellino non ha attacco.",
     "Gioca il Bianco. La trappola italiana di Greco invita …Cxe4, poi usa le linee aperte e il re non arroccato.",
     "Il Nero sta per prendere in e4. Cosa deve allarmarlo?",
-    "Il Nero ha preso in e4. Scatena la trappola di Greco.",
+    "Il Nero ha preso in c3. Scatena la trappola di Greco.",
     "Ora col Nero: non prendere e4. Cambia in c3 e gioca …d5: la trappola di Greco non ha bersaglio."
    ],
    "why": {
@@ -35,7 +35,7 @@
     "13": "Dxg2! apre la rete di matto: Tf1 Dxe4+ Ae2 Cf3#. I pedoni «gratis» hanno comprato alla donna nera un’autostrada verso il re bianco.",
     "14": "Dxg2! Tf1 Dxe4+ Ae2 Cf3#: il cavallo f3 copre ogni fuga e la donna sigilla la scatola. Due pedoni erano un prezzo basso per il matto.",
     "17": "O-O! ignora il cavallo: dopo …Cxc3 bxc3 Axc3, Aa3! impedisce l’arrocco e lascia il re nero sulle linee aperte. Il pedone in più non vale nulla.",
-    "18": "O-O! Cxc3 bxc3 Axc3 Aa3! — l’alfiere chiude f8, quindi il Nero non può arroccare. Ab5 e Te1+ trasformano le linee aperte in un attacco vincente; la qualità non è mai contata."
+    "18": "Aa3! chiude f8, quindi il Nero non può arroccare. Ab5 e Te1+ trasformano le linee aperte in un attacco vincente; la qualità non è mai contata."
    },
    "options": {
     "1": [
@@ -195,7 +195,7 @@
     "Ora col Bianco: la confutazione dello Stafford è tranquilla. Copri f2 con Ae2, arrocca e lascia che i trucchi neri colpiscano l’aria.",
     "Gioca il Bianco. La confutazione dello Stafford non è un trucco: è precisione tranquilla che rivolta l’esca nera contro di lui.",
     "Perché Ae2 smorza lo Stafford più del naturale Ag5?",
-    "Il Nero prende in e4 comunque. Confuta: conta il materiale.",
+    "Il Nero prende in e4 comunque. Confuta: lo scacco dell’alfiere non ha denti.",
     "Ora percorri tu la confutazione: prendi in e4, rispondi ad Axf2+ con Rxf2 e raccogli la donna con Txd1.",
     "Gioca il Bianco. Il Philidor sembra solido — finché la struttura Hanham lascia f7 da solo.",
     "Il Nero ha ripreso col pedone e si sente al sicuro. Perché f7 è improvvisamente il bersaglio?",
@@ -210,7 +210,7 @@
     "9": "Cxe4! rompe l’inchiodatura contrattaccando. Se il Bianco prende la donna, Axf2+! Re2 Ag4# è matto; se la salva, il Nero vince semplicemente l’alfiere.",
     "10": "Cxe4! rompe l’inchiodatura con tempo. Dopo l’avido Axd8??, Axf2+! Re2 Ag4# chiude ogni fuga: i due alfieri e il cavallo mattono il re esposto.",
     "13": "Lo Stafford ha bisogno di f2 indifeso. Ae2 lo copre, quindi Axf2+ non è scacco e l’attacco nero non ha prima mossa. La precisione tranquilla batte il trucco.",
-    "14": "dxe4! vince il cavallo. Se il Nero tenta Axf2+, Rxf2 Dxd1, allora Txd1! la torre spazza la prima traversa e il Bianco ha un pezzo in più.",
+    "14": "dxe4! vince il cavallo, e Axf2+ viene neutralizzato in sicurezza da Rxf2. Se poi il Nero prende la donna, Axd1 o Txd1 lasciano il Bianco con un pezzo in più: la ripresa esatta conta poco.",
     "17": "Il cavallo che poteva difendere f7 è sparito. Axf7+! Rxf7 Dxd8 vince la donna — e se il Nero copre con Ab4+, Dd2! Axd2+ Cxd2 lascia il Bianco molto avanti.",
     "18": "Axf7+! Rxf7 Dxd8 vince la donna per un alfiere. Ab4+ è l’ultimo respiro: Dd2! Axd2+ Cxd2 e il Bianco mantiene tutto. Il cavallo Hanham faceva due lavori — e falliva in entrambi."
    },
@@ -352,9 +352,9 @@
     "Il Nero ha appena giocato …Dd7. Perché quella mossa naturale di donna perde un pezzo?",
     "La donna nera è entrata nella colonna d. Punta l’inchiodamento.",
     "Ora col Nero: rispondi a Cd4 con …Cxe5, non …Dd7. Dai il cavallo, mantieni l’attacco e l’inchiodamento non morde mai.",
-    "Gioca il Bianco. La trappola Würzburg invita lo scacco di donna nero — poi vince quella donna con una sequenza forzata.",
-    "Il Nero sta considerando …Dh4+. Cosa deve dissuaderlo?",
-    "Il Nero ha dato lo scacco di donna. Percorri la vittoria forzata.",
+    "Gioca col Bianco. Nella linea Würzburg lo scacco di donna nero funziona solo con mosse esatte. Dopo Cf3, la naturale …Dg4?? cade in un’inchiodatura sulla colonna g.",
+    "La donna nera è attaccata e vuole continuare a difendere il cavallo in g3. Perché …Dg4 è un errore?",
+    "Il Nero ha difeso il cavallo con …Dg4. Sfrutta la colonna g.",
     "Ora col Nero: rifiuta lo scacco di donna. Cambia i cavalli, sviluppa e il gambetto viennese non morde."
    ],
    "why": {
@@ -366,8 +366,8 @@
     "10": "hxg4! riapre la colonna h, e dopo il forzato Ce1, Dh4! è attacco di matto. Il cavallo «gratis» era l’amo.",
     "13": "La torre e1 inchioda l’alfiere e6 alla donna. Cxe6! lo vince; se …Dxe6, Txe4! vince il cavallo perché il pedone d5 è inchiodato. Una mossa di donna sulla colonna d e tutta la catena crolla.",
     "14": "Cxe6! vince l’alfiere: il pedone d5 è inchiodato e non può riprendere. Dopo …Dxe6, Txe4! raccoglie il cavallo gratis. La donna in d7 era tutta la difesa — ed è stata la mossa perdente.",
-    "17": "Dopo g3! Cxg3, il Bianco non riprende subito: Cf3! colpisce la donna, e la linea forzata Cxd5! Ag4 Cf4! vince la donna nera per una torre. Lo «scacco vincente» perde la partita.",
-    "18": "g3! Cxg3 Cf3! Dh5 Cxd5! Ag4 Cf4! — la donna è intrappolata. Axf3 Cxh5 Axd1 hxg3 Axc2 b3 vince anche l’alfiere. Lo scacco di donna è costato donna e pezzo."
+    "17": "Dopo …Dg4??, Tg1! mette il cavallo davanti alla donna. Se il cavallo si muove, Txg4 prende la donna; se resta, il cavallo cade. Solo …Dh5 mantiene giocabile lo scacco nero.",
+    "18": "Tg1! attacca il cavallo con la donna dietro. …Cxf1 prende un alfiere ma apre la colonna, e Txg4 vince la donna per una torre."
    },
    "options": {
     "1": [
@@ -391,9 +391,9 @@
      "Il re nero è esposto in g8"
     ],
     "17": [
-     "g3! vince la donna per forza dopo …Cxg3: tutta la linea è calcolata",
-     "Lo scacco è forte e il Bianco deve coprire con Df3",
-     "Il Bianco deve ritirare il re in f1"
+     "Tg1! allinea la torre con il cavallo e la donna sulla colonna g",
+     "Dg4 lascia in presa il pedone d5",
+     "Il Bianco ora può arroccare lungo"
     ]
    },
    "notes": {
@@ -441,7 +441,9 @@
      "2": "La Vienna: sviluppa e prepara f4.",
      "4": "Il gambetto viennese: colpisci e5 prima che il Nero consolidi.",
      "6": "Prendi il pedone: la colonna e si apre verso il re nero.",
-     "8": "Consolida e4 e invita lo scacco di donna: l’esca Würzburg."
+     "8": "Consolida e4 e invita lo scacco di donna: l’esca Würzburg.",
+     "10": "Para con il pedone: g3! offre l’angolo della torre.",
+     "12": "Attacca la donna: deve lasciare h4 e continuare a difendere il cavallo in g3."
     },
     "19": {
      "9": "Non dare scacco di donna: cambia il cavallo e uccidi l’attacco.",
@@ -495,7 +497,9 @@
      "3": "Il Nero sviluppa e colpisce e4.",
      "5": "Il Nero contrattacca al centro: la difesa principale.",
      "7": "Il Nero prende e4: naturale, e lo scacco di donna sembra forte.",
-     "9": "Lo scacco di donna sembra vincente: è il grilletto della trappola."
+     "9": "Lo scacco di donna sembra schiacciante: solo mosse esatte lo tengono in vita.",
+     "11": "Il Nero prende il pedone e punta la torre in h1.",
+     "13": "Dg4?? tiene difeso il cavallo e allinea la donna dietro di esso sulla colonna g."
     },
     "19": {
      "4": "Il Bianco offre il pedone f per l’attacco: non abboccare.",
@@ -710,9 +714,9 @@
     "5": "Il cavallo c3 guarda d5 da quando è arrivato. Dxd5?? Cxd5! vince la donna: il pedone «gratis» dell’Elefante era l’esca.",
     "6": "Cxd5! — il cavallo c3 copriva d5 da sempre. L’offerta di pedone dell’Elefante era una trappola per la donna, non un regalo.",
     "9": "Rxf7! accetta il regalo e mantiene tutto. L’«attacco» bianco non ha entrata di donna né seconda ondata: il Jerome è un bluff e la difesa calma vince.",
-    "10": "Rxf7! Cxe5+ Cxe5! Dh5+ Rf8! — ogni pezzo bianco è scambiato o respinto, e l’attacco è finito. Il sacrificio di alfiere del Jerome non vince nulla.",
-    "13": "g3 attacca la donna ma indebolisce e4. Dxe4+! vince un pedone con scacco; dopo De2, Dxe2+! vince la donna. L’«attacco alla donna» era la trappola.",
-    "14": "Dxe4+! vince un pedone con scacco; dopo De2, Dxe2+! vince la donna. Il g3 ha creato la debolezza che voleva sfruttare.",
+    "10": "Rxf7! Cxe5+ Cxe5! — l’unico pezzo d’attacco del Bianco scompare e il Jerome muore. L’attacco non ha una seconda ondata.",
+    "13": "g3 attacca la donna ma indebolisce e4. Dxe4+! vince un pedone con scacco; se il Bianco blocca con De2, il Nero cambia le donne e conserva il pedone in più. L’«attacco alla donna» era la trappola.",
+    "14": "Dxe4+! vince un pedone con scacco. Dopo De2, Dxe2+! cambia le donne e lascia il Nero con il pedone in più e il finale migliore. Il g3 ha creato la debolezza che voleva sfruttare.",
     "17": "Il re e8 è il bersaglio. Cxf7! Rxf7 Df3+ Re6 e il re è trascinato al centro: lo stesso schema del Fegato Fritto, col pedone d4 già nell’attacco.",
     "18": "Cxf7! Rxf7 Df3+ — il re è trascinato fuori e la donna si unisce con tempo. Il pedone d4 tiene il centro aperto. Il Lolli è il Fegato Fritto con vantaggio."
    },
@@ -733,7 +737,7 @@
      "Il Nero è già perso dopo Axf7+"
     ],
     "13": [
-     "Il pedone g3 lascia e4 debole: Dxe4+! vince un pedone con scacco e la donna torna in h1",
+     "Il pedone g3 lascia e4 debole: Dxe4+! vince un pedone con scacco e porta a un finale vincente",
      "Il Bianco vince perché la donna è attaccata",
      "Il Nero deve ritirare la donna in f6"
     ],
@@ -779,7 +783,8 @@
     },
     "12": {
      "3": "Sviluppa e guarda e5: la strada principale dello Scozzese.",
-     "7": "La sortita di donna: colpisce e4 e f2 insieme."
+     "7": "Sviluppa attivamente e punta le case scure prima della sortita di donna.",
+     "9": "La sortita di donna: colpisce e4 e f2 insieme."
     },
     "15": {
      "8": "Non cacciare la donna: sviluppa e copri e4. Lo scacco non arriva mai."
@@ -835,7 +840,8 @@
     "12": {
      "4": "Il Bianco apre il centro: lo Scozzese.",
      "6": "Il Bianco riprende: naturale.",
-     "8": "Il Bianco caccia la donna: la mossa naturale, e quella che perde."
+     "8": "Il Bianco sostiene il cavallo ma spende un tempo: ora la donna può diventare fastidiosa.",
+     "10": "Il Bianco caccia la donna: la mossa naturale, e quella che perde."
     },
     "15": {
      "7": "La sortita di donna nera punta e4 e f2."
