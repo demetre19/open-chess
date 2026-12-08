@@ -16,7 +16,7 @@ import { db, put, type LessonProgressRow } from '../../db/db'
 import { localize, localizeList } from '../../i18n/content'
 import { usePuzzle, type PuzzleStatus } from '../puzzles/usePuzzle'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
-import { ActionGrid, HintButton, NextButton, RetryButton } from '../puzzles/PuzzleBoard'
+import { ActionGrid, CompactNext, HintButton, RetryButton } from '../puzzles/PuzzleBoard'
 import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
 import { analyzeEndgameFailure, type FailureWhy, type TryMove } from '../endgames/failureWhy'
 import { unlock } from '../achievements/achievements'
@@ -660,11 +660,16 @@ export default function LessonPlayer() {
             <GraduationCap size={22} weight="fill" className="shrink-0 text-[#3d8fd1]" />
             <h1 className="min-w-0 flex-1 text-lg font-extrabold leading-tight">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
             <span className="tabular text-sm text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
-            <span className="flex shrink-0" aria-label={t('lessons.stars', { count: starsNow })}>
-              {[1, 2, 3].map((i) => (
-                <Star key={i} size={18} weight={i <= starsNow ? 'fill' : 'bold'} className={i <= starsNow ? 'text-warn' : 'text-fg-3 opacity-40'} />
-              ))}
-            </span>
+            {/* a finished step's Next sits here, under the board on a phone: no scrolling to move on */}
+            {!finished && state === 'stepDone' ? (
+              <CompactNext onClick={next} testId="lesson-next" />
+            ) : (
+              <span className="flex shrink-0" aria-label={t('lessons.stars', { count: starsNow })}>
+                {[1, 2, 3].map((i) => (
+                  <Star key={i} size={18} weight={i <= starsNow ? 'fill' : 'bold'} className={i <= starsNow ? 'text-warn' : 'text-fg-3 opacity-40'} />
+                ))}
+              </span>
+            )}
           </div>
           {/* each bar is a button: jump to any step, back to re-read or ahead to skip */}
           <div className="flex gap-1 px-4 pt-1">
@@ -676,6 +681,12 @@ export default function LessonPlayer() {
               </button>
             ))}
           </div>
+          {/* the countdown only when there is a reason to read; otherwise it simply moves on */}
+          {autoOn && autoWhy && (
+            <div className="px-4">
+              <AutoAdvanceBar ms={autoMs} runKey={`${stepIdx}-${attempt}`} />
+            </div>
+          )}
           <div className="p-4">
             {finished ? (
               <div className="pop text-center">
@@ -748,7 +759,7 @@ export default function LessonPlayer() {
                     </button>
                   </div>
                 )}
-                {step.kind !== 'concept' && <TurnBadge fen={board.fen} className="mb-2" />}
+                {step.kind !== 'concept' && state !== 'stepDone' && <TurnBadge fen={board.fen} className="mb-2" />}
                 <p className="text-lg font-bold">
                   <GlossaryText text={localize(step.text, lang, `lessons.${lesson.id}.steps.${keyIdx}`)} />
                 </p>
@@ -901,30 +912,22 @@ export default function LessonPlayer() {
               </button>
             </div>
           )}
-          {!finished && (state === 'stepDone' || step.kind === 'puzzle' || step.kind === 'practice') && (
+          {!finished && state !== 'stepDone' && (step.kind === 'puzzle' || step.kind === 'practice') && (
             <ActionGrid>
-              {state === 'stepDone' ? (
-                <div className="col-span-full">
-                  <NextButton onClick={next}>{t('common.next')}</NextButton>
-                  {/* the countdown only when there is a reason to read; otherwise it simply moves on */}
-                  {autoOn && autoWhy && <AutoAdvanceBar ms={autoMs} runKey={`${stepIdx}-${attempt}`} />}
-                </div>
-              ) : (
-                <>
-                  {!line && (
-                    <>
-                      <button className="btn" onClick={undo} disabled={!canUndo} aria-label={t('lessons.undo')} title={t('lessons.undo')} data-testid="undo">
-                        <ArrowUUpLeft size={18} weight="bold" /> {t('lessons.undo')}
-                      </button>
-                      <button className="btn" onClick={redo} disabled={!canRedo} aria-label={t('lessons.redo')} title={t('lessons.redo')} data-testid="redo">
-                        <ArrowUUpRight size={18} weight="bold" /> {t('lessons.redo')}
-                      </button>
-                    </>
-                  )}
-                  <HintButton onClick={hint} disabled={state !== 'playing'} />
-                  <RetryButton onClick={() => setAttempt((a) => a + 1)}>{t('common.retry')}</RetryButton>
-                </>
-              )}
+              <>
+                {!line && (
+                  <>
+                    <button className="btn" onClick={undo} disabled={!canUndo} aria-label={t('lessons.undo')} title={t('lessons.undo')} data-testid="undo">
+                      <ArrowUUpLeft size={18} weight="bold" /> {t('lessons.undo')}
+                    </button>
+                    <button className="btn" onClick={redo} disabled={!canRedo} aria-label={t('lessons.redo')} title={t('lessons.redo')} data-testid="redo">
+                      <ArrowUUpRight size={18} weight="bold" /> {t('lessons.redo')}
+                    </button>
+                  </>
+                )}
+                <HintButton onClick={hint} disabled={state !== 'playing'} />
+                <RetryButton onClick={() => setAttempt((a) => a + 1)}>{t('common.retry')}</RetryButton>
+              </>
             </ActionGrid>
           )}
         </Panel>

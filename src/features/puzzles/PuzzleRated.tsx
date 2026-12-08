@@ -8,7 +8,7 @@ import { dailyPuzzle, getPuzzleRating, nextPuzzle, noPuzzleReason, recordAttempt
 import { usePuzzle } from './usePuzzle'
 import { loadThemeProgress } from './curriculum'
 import { PuzzleStatus } from './TrainerStatus'
-import { AnalyzeButton, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
+import { AnalyzeButton, CompactNext, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
 import { PuzzleWhyCard } from './PuzzleWhyCard'
 
 export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
@@ -144,6 +144,7 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
                   )}
                 </span>
               )}
+              {done && !daily && !(theme && session.total > 0 && session.total % SESSION_SIZE === 0) && <CompactNext onClick={() => void load()} />}
             </div>
           </div>
 
@@ -183,7 +184,7 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
               </div>
             </div>
           ) : (
-            <PuzzleActions pz={pz} onNext={daily ? undefined : () => void load()} onRetry={retry}>
+            <PuzzleActions pz={pz} onRetry={retry}>
               <AnalyzeButton puzzle={puzzle} />
             </PuzzleActions>
           )}

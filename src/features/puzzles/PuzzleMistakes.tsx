@@ -7,7 +7,7 @@ import { Panel, Skeleton } from '../../ui/kit'
 import { recordAttempt } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
 import { PuzzleStatus } from './TrainerStatus'
-import { PuzzleActions, PuzzleBoard } from './PuzzleBoard'
+import { CompactNext, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
 import { PuzzleWhyCard } from './PuzzleWhyCard'
 import { forToday, isGoodAlternative, mistakePuzzles, type ScheduledMistake } from './mistakes'
 import { unlock } from '../achievements/achievements'
@@ -98,6 +98,14 @@ export default function PuzzleMistakes() {
                 {i + 1} / {list.length}
               </span>
             )}
+            {done && !last && (
+              <CompactNext
+                onClick={() => {
+                  setI(i + 1)
+                  setKey((k) => k + 1)
+                }}
+              />
+            )}
           </div>
           {all && (
             <div className="border-b border-line px-4 py-1.5 text-sm" aria-live="polite">
@@ -132,14 +140,6 @@ export default function PuzzleMistakes() {
           )}
           <PuzzleActions
             pz={pz}
-            onNext={
-              last
-                ? undefined
-                : () => {
-                    setI(i + 1)
-                    setKey((k) => k + 1)
-                  }
-            }
             onRetry={() => setKey((k) => k + 1)}
           >
             <button className="btn" onClick={() => puzzle && nav(`/review/${puzzle.gameId}`)}>

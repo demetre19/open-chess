@@ -26,10 +26,15 @@ export function ActionGrid({ children }: { children: ReactNode }) {
   return <div className="grid grid-cols-2 gap-2 border-t border-line p-3">{children}</div>
 }
 
-export function NextButton({ onClick, children }: { onClick: () => void; children: ReactNode }) {
+/**
+ * Next, small, at the top of a trainer's panel: on a phone that is right under the board, so a
+ * solved step moves on without scrolling to the bottom of the page.
+ */
+export function CompactNext({ onClick, testId }: { onClick: () => void; testId?: string }) {
+  const { t } = useTranslation()
   return (
-    <button className="btn btn-primary col-span-2 btn-lg" onClick={onClick}>
-      {children} <ArrowRight size={20} weight="bold" />
+    <button className="btn btn-primary pop min-h-10 shrink-0 gap-1 px-4 text-sm font-extrabold" onClick={onClick} data-testid={testId ?? 'next'}>
+      {t('common.next')} <ArrowRight size={16} weight="bold" />
     </button>
   )
 }
@@ -73,17 +78,15 @@ export function AnalyzeButton({ puzzle }: { puzzle: Puzzle | null }) {
 }
 
 /**
- * Hint and Solution while the puzzle runs; Next (when there is one), Retry and the screen's own
- * follow-up (`children`) once it is over.
+ * Hint and Solution while the puzzle runs; Retry and the screen's own follow-up (`children`) once
+ * it is over. Next is a CompactNext in the panel's header, where a phone shows it without scrolling.
  */
-export function PuzzleActions({ pz, onNext, onRetry, children }: { pz: PuzzleState; onNext?: () => void; onRetry: () => void; children: ReactNode }) {
-  const { t } = useTranslation()
+export function PuzzleActions({ pz, onRetry, children }: { pz: PuzzleState; onRetry: () => void; children: ReactNode }) {
   const done = pz.status === 'solved' || pz.status === 'failed'
   return (
     <ActionGrid>
       {done ? (
         <>
-          {onNext && <NextButton onClick={onNext}>{t('puzzles.next')}</NextButton>}
           <RetryButton onClick={onRetry} />
           {children}
         </>

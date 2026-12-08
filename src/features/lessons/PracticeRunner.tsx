@@ -24,6 +24,7 @@ import { LESSONS } from './lessonData'
 import { SYSTEMS } from './systems'
 import { hasDrill } from './systems/drill'
 import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
+import { CompactNext } from '../puzzles/PuzzleBoard'
 import { TurnBadge } from '../../board/TurnBadge'
 import { GlossaryText } from '../glossary/GlossaryText'
 import {
@@ -261,6 +262,8 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
             </Link>
             {kind === 'exam' ? <Trophy size={22} weight="fill" className="shrink-0 text-warn" /> : <Brain size={22} weight="fill" className="shrink-0 text-accent" />}
             <h1 className="min-w-0 flex-1 text-lg font-extrabold leading-tight">{title}</h1>
+            {/* an answered item's Next sits here, under the board on a phone */}
+            {done && !summary && <CompactNext onClick={next} testId="practice-next" />}
           </div>
           <div className="px-4 pt-3">
             <div className="h-2 overflow-hidden rounded-full bg-raise">
@@ -271,6 +274,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                 {t('practice.left', { count: left })}
               </p>
             )}
+            {done && !summary && autoWhyText && <AutoAdvanceBar ms={autoMs} runKey={`${item ? itemKey(item) : ''}-${attempt}`} />}
           </div>
 
           <div className="p-4">
@@ -326,7 +330,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                     <Question size={16} weight="bold" /> {t('lessons.question')}
                   </span>
                 )}
-                {board.fen && <TurnBadge fen={board.fen} className="mb-2" />}
+                {board.fen && !done && <TurnBadge fen={board.fen} className="mb-2" />}
                 <p className="text-lg font-bold">
                   <GlossaryText text={prompt} />
                 </p>
@@ -393,14 +397,6 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                     </div>
                   )}
                 </div>
-                {done && (
-                  <>
-                    <button className="btn btn-primary btn-lg mt-2 w-full" onClick={next} data-testid="practice-next">
-                      {t('common.next')} <ArrowRight size={20} weight="bold" />
-                    </button>
-                    {autoWhyText && <AutoAdvanceBar ms={autoMs} runKey={`${item ? itemKey(item) : ''}-${attempt}`} />}
-                  </>
-                )}
               </>
             )}
           </div>
