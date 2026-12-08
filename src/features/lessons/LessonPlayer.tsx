@@ -557,7 +557,9 @@ export default function LessonPlayer() {
     return out
   }, [step, lesson, walkPlayed, lang, stepIdx])
   const nextRef = useRef<() => void>(() => {})
-  const autoWhy = step && lesson && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why ? localize(step.why, lang, `lessons.${lesson.id}.why.${stepIdx}`) : null
+  // right first time moves straight on; the reason is held up to read only after a miss
+  const missed = quizMissed || (step?.kind === 'puzzle' && pz.failed)
+  const autoWhy = missed && step && lesson && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why ? localize(step.why, lang, `lessons.${lesson.id}.why.${stepIdx}`) : null
   const autoOn = !!step && !finished && state === 'stepDone' && step.kind !== 'concept'
   const autoMs = readDelay(autoWhy)
   useAutoAdvance(autoOn, autoMs, () => nextRef.current(), `${stepIdx}-${attempt}`)

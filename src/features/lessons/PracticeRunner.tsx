@@ -168,8 +168,9 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   }
 
   // every answered item moves on by itself — no Next to press; a reason gets time to be read
+  // right first time moves straight on; the reason is held up to read only after a miss
   const autoWhyText =
-    step && item && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why
+    wrong && step && item && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why
       ? localize(step.why, lang, item.fen ? `lessons.${item.lessonId}.notes.${item.src}.${item.ply}` : `lessons.${item.lessonId}.why.${item.src}`)
       : null
   const autoMs = readDelay(autoWhyText) + (wrong ? 600 : 0)
