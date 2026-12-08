@@ -17,7 +17,7 @@ import { saveGame } from '../../db/games'
 import { localize } from '../../i18n/content'
 import { BoardScreenSkeleton, ConfirmSheet, Sheet, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
-import { useSettings, type AssistSettings } from '../../settings'
+import { preferredSide, useSettings, type AssistSettings } from '../../settings'
 import { botAcceptsDraw, botName } from '../play/bots'
 import { AssistToggles } from '../play/AssistToggles'
 import { BotAvatar, type Mood } from '../play/BotAvatar'
@@ -163,7 +163,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
     // two players at one screen have no colour to draw: the board starts from White's side
     if (twoPlayers) return 'w'
     const c = params.get('color')
-    return c === 'w' || c === 'b' ? c : Math.random() < 0.5 ? 'w' : 'b'
+    return c === 'w' || c === 'b' ? c : preferredSide(() => (Math.random() < 0.5 ? 'w' : 'b'))
   }
   const [userColor, setUserColor] = useState<Side>(() => resumed?.userColor ?? pickColor())
   const botSide = other(userColor)

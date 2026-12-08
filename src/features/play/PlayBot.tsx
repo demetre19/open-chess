@@ -38,7 +38,7 @@ import { saveGame } from '../../db/games'
 import { clearLiveGame, loadLiveGame } from './liveGame'
 import { winPercent } from '../review/classify'
 import { BoardScreenSkeleton, ConfirmSheet, Sheet, toast } from '../../ui/kit'
-import { useSettings } from '../../settings'
+import { preferredSide, useSettings } from '../../settings'
 import { sparringCandidates, pickSparring } from '../openings/sparring'
 import { bookMoves } from '../openings/bookCache'
 import { epd } from '../../chess/util'
@@ -123,8 +123,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     if (c === 'w' || c === 'b') return c
     // from a given position the user takes the side to move, as on the analysis board,
     // unless they chose random
-    if (c !== 'r' && startFen !== START_FEN) return new Chess(startFen).turn()
-    return Math.random() < 0.5 ? 'w' : 'b'
+    if (c !== 'r' && startFen !== START_FEN) return preferredSide(() => new Chess(startFen).turn())
+    return preferredSide(() => (Math.random() < 0.5 ? 'w' : 'b'))
   }, [params, startFen, rules])
   const [userColor, setUserColor] = useState<'w' | 'b'>(() => resumed?.userColor ?? pickColor())
   const [orientation, setOrientation] = useState<Side>(userColor)
@@ -517,7 +517,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   }
 
   const restart = (sameColor: boolean) => {
-    const c = rules?.userColor ?? (sameColor ? (userColor === 'w' ? 'b' : 'w') : pickColor())
+    // a rematch swaps sides, unless the player always takes one side
+    const c = rules?.userColor ?? (sameColor ? preferredSide(() => (userColor === 'w' ? 'b' : 'w')) : pickColor())
     resetEnd()
     autosave.forget()
     botTurn.reset()

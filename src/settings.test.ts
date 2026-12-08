@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { backupSettings, detectLang, mergeSettings, settingsPatch, useSettings } from './settings'
+import { backupSettings, detectLang, mergeSettings, preferredSide, settingsPatch, useSettings } from './settings'
 
 describe('settings in backups', () => {
   const current = { ...useSettings.getState(), lichessToken: 'lip_secret' }
@@ -66,5 +66,24 @@ describe('browser language', () => {
   it('falls back to English', () => {
     expect(detectLang(['de-DE', 'pt-BR'])).toBe('en')
     expect(detectLang([])).toBe('en')
+  })
+})
+
+describe('play as', () => {
+  it('a fixed side wins over whatever the app would pick, and Any keeps the app’s pick', () => {
+    const before = useSettings.getState().playAs
+    useSettings.getState().set({ playAs: 'w' })
+    expect(preferredSide(() => 'b')).toBe('w')
+    useSettings.getState().set({ playAs: 'b' })
+    expect(preferredSide(() => 'w')).toBe('b')
+    useSettings.getState().set({ playAs: 'any' })
+    expect(preferredSide(() => 'b')).toBe('b')
+    useSettings.getState().set({ playAs: before })
+  })
+
+  it('an unknown saved value falls back to Any instead of breaking games', () => {
+    const cur = useSettings.getState()
+    expect(mergeSettings({ playAs: 'purple' }, cur).playAs).toBe(cur.playAs)
+    expect(mergeSettings({ playAs: 'w' }, cur).playAs).toBe('w')
   })
 })

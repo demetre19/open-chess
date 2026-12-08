@@ -83,7 +83,8 @@ export default function PlayHub() {
     rememberPlaySetup({ picks: next })
   }
   // from a given position the user takes the side to move by default
-  const [color, setColor] = useState<ColorChoice>(() => (startFen ? new Chess(startFen).turn() : memory.color))
+  // a fixed side from Settings beats the last pick; a given position starts with the side to move
+  const [color, setColor] = useState<ColorChoice>(() => { const p = useSettings.getState().playAs; return p !== 'any' ? p : startFen ? new Chess(startFen).turn() : memory.color })
   const pickColor = (c: ColorChoice) => {
     setColor(c)
     rememberPlaySetup({ color: c })

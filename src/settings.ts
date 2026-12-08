@@ -63,6 +63,8 @@ export interface Settings {
   coachVoice: boolean
   /** a move's written reason also floats on the board beside it (the side panel always has it) */
   boardNotes: boolean
+  /** the side you take whenever the app would choose for you: bot games, leagues, variants, endgame practice */
+  playAs: 'any' | 'w' | 'b'
   /** opening sparring: bots steer the game into the user's repertoire lines */
   sparring: boolean
   /** whose replies the openings drill imitates: masters, or lichess players of a rating band */
@@ -77,6 +79,7 @@ const CHOICES: Partial<Record<keyof Settings, readonly string[]>> = {
   pieces: PIECE_SETS,
   soundSet: SOUND_SETS,
   coach: ['off', 'key', 'full'],
+  playAs: ['any', 'w', 'b'],
   opponentBand: ['masters', '1200', '1400', '1600', '1800', '2000', '2200', '2500'],
 }
 
@@ -101,6 +104,7 @@ export const useSettings = create<Settings>()(
       coach: 'full',
       coachVoice: false,
       boardNotes: true,
+      playAs: 'any',
       sparring: false,
       opponentBand: 'masters',
       set: (patch) => set(patch),
@@ -201,4 +205,10 @@ export function applyDocumentSettings(s: Pick<Settings, 'board' | 'lang' | 'piec
   const meta = document.querySelector('meta[name="theme-color"]')
   const rail = meta && getComputedStyle(root).getPropertyValue('--bg-rail').trim()
   if (rail) meta.setAttribute('content', rail)
+}
+
+/** The side to take when the app would otherwise pick one: the player's fixed choice, else `fallback`. */
+export function preferredSide(fallback: () => 'w' | 'b'): 'w' | 'b' {
+  const p = useSettings.getState().playAs
+  return p === 'any' ? fallback() : p
 }

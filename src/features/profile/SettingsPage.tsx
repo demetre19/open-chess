@@ -134,6 +134,19 @@ export default function SettingsPage() {
           <Toggle checked={s.animation} onChange={(v) => s.set({ animation: v })} label={t('settings.animation')} />
           <Toggle checked={s.highContrast} onChange={(v) => s.set({ highContrast: v })} label={t('settings.highContrast')} hint={t('settings.highContrastHint')} />
           <Toggle checked={s.autoQueen} onChange={(v) => s.set({ autoQueen: v })} label={t('settings.autoQueen')} />
+          <div>
+            <div className="mb-1.5 text-sm font-bold text-fg-3">{t('settings.playAs')}</div>
+            <Segmented
+              value={s.playAs}
+              onChange={(playAs) => s.set({ playAs })}
+              options={[
+                { value: 'any', label: t('settings.playAsAny') },
+                { value: 'w', label: t('common.white') },
+                { value: 'b', label: t('common.black') },
+              ]}
+            />
+            <p className="mt-1 text-sm text-fg-3">{t('settings.playAsHint')}</p>
+          </div>
         </Panel>
 
         <Panel className="grid gap-4 p-4">

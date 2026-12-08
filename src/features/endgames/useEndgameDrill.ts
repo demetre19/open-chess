@@ -1,3 +1,4 @@
+import { preferredSide } from '../../settings'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Chess } from 'chess.js'
 import { fenTurn, parseUci, playUci } from '../../chess/util'
@@ -328,7 +329,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     let live = true
     void Promise.all([loadEndgameRow(pattern.id, 'w'), loadEndgameRow(pattern.id, 'b')]).then(([w, b]) => {
       if (!live) return
-      setUserColor(sessionColor(w, b))
+      setUserColor(preferredSide(() => sessionColor(w, b)))
       setColorReady(true)
     })
     return () => {
