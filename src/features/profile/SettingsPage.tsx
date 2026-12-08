@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { DownloadSimple, Eye, EyeSlash } from '@phosphor-icons/react'
-import { LinkRow, PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
+import { DownloadSimple, Eye, EyeSlash, Warning } from '@phosphor-icons/react'
+import { ConfirmSheet, LinkRow, PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
+import { resetTraining } from './resetTraining'
 import { useSettings, BOARD_THEMES, PIECE_SETS, SOUND_SETS, LANGS, LANG_NAMES } from '../../settings'
 import { play, preloadSounds } from '../../chess/sounds'
 import { REPO_URL } from '../../ui/links'
@@ -15,6 +16,8 @@ export default function SettingsPage() {
   const s = useSettings()
   // the token is pasted from another page: showing it lets the player check what was pasted
   const [showToken, setShowToken] = useState(false)
+  const [resetAsk, setResetAsk] = useState(false)
+  const [resetGames, setResetGames] = useState(false)
   return (
     <div className="mx-auto max-w-2xl pb-8">
       <PageHeader title={t('settings.title')} />
@@ -210,6 +213,32 @@ export default function SettingsPage() {
           icon={<DownloadSimple size={20} weight="bold" className="shrink-0 text-fg-3" aria-hidden />}
           title={t('profile.backup')}
           sub={t('settings.backupSub')}
+        />
+
+        <Panel className="border-2 border-danger/50 p-4" data-testid="reset-training">
+          <h2 className="flex items-center gap-2 text-base font-extrabold text-danger">
+            <Warning size={20} weight="fill" aria-hidden /> {t('settings.reset.title')}
+          </h2>
+          <p className="mt-1 text-sm text-fg-2">{t('settings.reset.body')}</p>
+          <label className="mt-3 flex min-h-11 items-center gap-3 text-sm font-semibold">
+            <input type="checkbox" className="h-5 w-5 accent-danger" checked={resetGames} onChange={(e) => setResetGames(e.target.checked)} data-testid="reset-games" />
+            {t('settings.reset.games')}
+          </label>
+          <button className="btn btn-danger mt-2 w-full" onClick={() => setResetAsk(true)} data-testid="reset-open">
+            {t('settings.reset.button')}
+          </button>
+        </Panel>
+        <ConfirmSheet
+          open={resetAsk}
+          title={t('settings.reset.confirmTitle')}
+          body={resetGames ? t('settings.reset.confirmBodyGames') : t('settings.reset.confirmBody')}
+          confirmLabel={t('settings.reset.confirm')}
+          onCancel={() => setResetAsk(false)}
+          onConfirm={() => {
+            setResetAsk(false)
+            // a fresh start everywhere: the reload drops every in-memory copy of the old record
+            void resetTraining({ games: resetGames }).then(() => window.location.reload())
+          }}
         />
 
         <p className="px-1 text-sm text-fg-3">

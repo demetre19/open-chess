@@ -2,6 +2,7 @@
  * The game in progress, saved after every move so leaving the screen, the Android
  * back button or a reload never loses it. One slot per mode; finished games move to the DB.
  */
+import { Chess } from 'chess.js'
 import type { ChallengePly } from './challenges'
 
 export interface LiveGame {
@@ -25,6 +26,8 @@ export interface LiveGame {
   clock?: { w: number; b: number }
   /** challenge bots: their state after each ply (see challenges.ts) */
   challenge?: ChallengePly[]
+  /** assists spent so far, so a reload can't turn a helped game into a "clean" one */
+  assists?: { hints: number; undos: number }
   savedAt: number
 }
 
@@ -35,8 +38,20 @@ const strings = (x: unknown): x is string[] => Array.isArray(x) && x.every((s) =
 /** Whether a stored game can be replayed: variant games by their UCI moves, the others by SAN. */
 function valid(g: LiveGame, kind: LiveGame['kind']): boolean {
   if (g.kind !== kind || !strings(g.sans)) return false
-  if (kind !== 'variant') return g.sans.length > 0
+  if (kind !== 'variant') return g.sans.length > 0 && !finished(g)
   return typeof g.variantId === 'string' && strings(g.moves) && g.moves.length > 0
+}
+
+/** A slot left by a finished game (the page closed before the end could clear it) is not resumable:
+ * replaying it would end the game a second time and pay out its result again. */
+function finished(g: LiveGame): boolean {
+  try {
+    const c = new Chess(g.fen)
+    for (const san of g.sans) c.move(san)
+    return c.isGameOver()
+  } catch {
+    return true
+  }
 }
 
 export function loadLiveGame(kind: LiveGame['kind']): LiveGame | null {

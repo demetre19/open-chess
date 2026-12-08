@@ -57,6 +57,8 @@ export function useGameEnd<E extends { result: GameResult }>(options: GameEndOpt
       if (endRef.current) return
       endRef.current = e
       const o = latest.current
+      // the game is over the moment it ends, not when its save lands: a reload in between must not resume it
+      if (o.liveKind) clearLiveGame(o.liveKind)
       o.onEnd?.(e)
       setEnd(e)
       play(o.sound(e))
@@ -68,10 +70,8 @@ export function useGameEnd<E extends { result: GameResult }>(options: GameEndOpt
         const game = token.current
         const row = await o.save(e).catch(() => null)
         if (game !== token.current) return
-        if (row) {
-          if (o.liveKind) clearLiveGame(o.liveKind)
-          setSavedId(row.id)
-        } else toast(t('play.saveFailed'), 'error')
+        if (row) setSavedId(row.id)
+        else toast(t('play.saveFailed'), 'error')
         await o.onSaved?.(row?.id ?? null)
         // a rematch while the rating change was being written: this end's dialog must not open on the new game
         if (game !== token.current) return

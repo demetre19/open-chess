@@ -1160,7 +1160,17 @@
     "opponentModelHelp": "Masters needs no token and models best play. Rating bands imitate the opponents you actually face — they use the lichess explorer with your token.",
     "boardNotes": "Move notes on the board",
     "boardNotesHint": "The reason for each move also floats on the board beside it. The side panel always shows it.",
-    "boardNotesShort": "Notes on board"
+    "boardNotesShort": "Notes on board",
+    "reset": {
+      "title": "Reset training",
+      "body": "Wipes your XP, level, streaks, lesson progress, reviews, exams, puzzle rating, drill and endgame progress, achievements and league. Your settings and your repertoire lines stay.",
+      "games": "Also delete my saved games",
+      "button": "Reset training…",
+      "confirmTitle": "Wipe all training progress?",
+      "confirmBody": "This cannot be undone. Everything you have earned goes back to zero; settings and repertoire lines stay. Make a backup on the Profile page first if you might want it back.",
+      "confirmBodyGames": "This cannot be undone. Everything you have earned goes back to zero AND all saved games are deleted; settings and repertoire lines stay. Make a backup on the Profile page first if you might want it back.",
+      "confirm": "Wipe it"
+    }
   },
   "training": {
     "title": "Your weak spots",

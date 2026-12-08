@@ -133,8 +133,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const [hint, setHint] = useState<DrawShape[]>([])
   const [hintWhy, setHintWhy] = useState<{ san: string; why: string } | null>(null)
   /** assists spent in this game — achievements and the end-of-game honesty report count them */
-  const hintCount = useRef(0)
-  const undoCount = useRef(0)
+  const hintCount = useRef(resumed?.assists?.hints ?? 0)
+  const undoCount = useRef(resumed?.assists?.undos ?? 0)
   // learning games: undo as often as you like — taking a move back is how a mistake is studied.
   // games with something at stake (rated league games, challenges): three, the stars empty as you spend them
   const limitedUndo = rated || !!bot.challenge
@@ -265,6 +265,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
         sans,
         clock: clock.enabled ? { w: clock.left('w'), b: clock.left('b') } : undefined,
         challenge: challenge.kind ? challenge.plies.current : undefined,
+        assists: { hints: hintCount.current, undos: undoCount.current },
       }
     },
     // read at unmount: the live game object is replaced on resume and rematch
@@ -524,6 +525,9 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     setHint([])
     setHintWhy(null)
     setUndosLeft(3)
+    // a new game starts with a clean assist record
+    hintCount.current = 0
+    undoCount.current = 0
     botChat.reset()
     clearLiveGame('bot')
     setTimeout(() => say('greet'), 500)
