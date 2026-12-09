@@ -24108,6 +24108,58 @@
         "watch": "Hxb5?? byłoby błędem: nie, po …Sa5 pion b5 jest broniony dwa razy. Po prostu się rozwijaj.",
         "example": "Hetman cofnął się, a twój skoczek przejmuje skrzydło hetmańskie: mur się zamyka, a …Gd6 nadchodzi następny."
       }
+    },
+    "stonewall": {
+      "root": {
+        "you": "Przeciw wszystkiemu budujesz ten sam mur na czarnych polach: d4, e3, f4 i c3. Kontroluje e5, pole, które twój skoczek chce posiąść.",
+        "plan": "Grasz Gd3 przed f4, potem Sf3, c3, Sbd2 i roszadę. Gdy mur stoi, osadź Se5 i podnieś wieżę."
+      },
+      "nf6": {
+        "name": "…Sf6: jeszcze bez …d5",
+        "you": "Pozostają elastyczni i mogą zrobić fianchetto. Bez …d5 twój mur nie ma celu, więc zamiast f4 przechodzisz do szerokiego centrum e4.",
+        "plan": "e3, Gd3, c3 i Sd2, potem e4. Nie wymuszaj muru: weź centralną przestrzeń, którą ci oferują.",
+        "watch": "…g6 i …Gg7: ich goniec będzie naciskał twoje centrum z dalekiej przekątnej. Miej gotowe c3.",
+        "example": "Gdy wybierają fianchetto zamiast …d5, bierzesz centrum przez e4 zamiast wymuszać f4."
+      },
+      "d5": {
+        "name": "…d5: zajmują centrum",
+        "you": "Stawiają piona w centrum, więc twój Stonewall ma się o co oprzeć. Teraz twoje f4 kontroluje e5 i ustala czarne pola.",
+        "plan": "Najpierw grasz e3, potem Gd3 i f4, zanim Sf3 zablokuje twojego piona. Zbuduj mur i zrób roszadę przed atakiem.",
+        "watch": "…c5 jest właściwą próbą. Nigdy nie odpowiadaj osłabieniem muru: c3 utrzymuje d4.",
+        "example": "Mur zaczyna się od e3 i Gd3, potem f4 kontroluje e5. Goniec już celował w ich królewskie skrzydło."
+      },
+      "bd6": {
+        "name": "…Gd6: aktywny goniec",
+        "you": "Ich goniec patrzy na twój mur i h2. Jest aktywny, lecz odsłonięty: twoje centralne piony mogą później zyskiwać na nim tempa.",
+        "plan": "Sf3, roszada, a c3 dokładnie gdy przyjdzie …c5. Potem Sbd2 i Se5: twój mur nadal decyduje o partii.",
+        "watch": "…O-O i …c5: gdy ich król się ukryje, zaatakują twoją bazę d4.",
+        "example": "Nie gonisz gońca. Kończysz rozwój, na …c5 odpowiadasz c3 i przygotowujesz skok skoczka na e5."
+      },
+      "be7": {
+        "name": "…Ge7: spokojna linia",
+        "you": "Wybierają bezpieczeństwo i zostawiają …c5 w zapasie. To daje ci wolne tempo na ukończenie muru dokładnie według planu.",
+        "plan": "Grasz Sf3 i roszadę. Gdy …c5 wreszcie zaatakuje twoje d4, wtedy c3; nie wydawaj tego ruchu wcześniej.",
+        "watch": "Opóźnione …c5 i tak nadchodzi. Pilnuj d4 i pamiętaj, że c3 należy do piona, nie do skoczka."
+      },
+      "c5": {
+        "name": "…c5: natychmiastowa presja",
+        "you": "Atakują podstawę twojego muru, zanim zostanie ukończony. To kluczowa próba: wesprzyj d4 zamiast rozwiązywać napięcie.",
+        "plan": "c3 od razu, potem Sf3, roszada i Sbd2. Utrzymuj centrum zamknięte, dopóki twoje figury nie zajmą idealnych pól.",
+        "watch": "…cxd4: jeśli wymienią, odbierz pionem e i zachowaj nienaruszoną więź na czarnych polach.",
+        "example": "c3 czyni d4 cegłą, nie słabością. Najpierw kończysz mur i dopiero potem myślisz o ataku."
+      },
+      "nc6": {
+        "name": "…Sc6: presja rośnie",
+        "you": "Ich skoczek zwiększa presję na d4 i kontroluje e5. Twoja odpowiedź to spokojny rozwój: mur jest już wzmocniony.",
+        "plan": "Sf3, roszada i Sbd2. Nie rozwiązuj napięcia zbyt wcześnie; gdy twoje figury wyjdą, Se5 będzie nagrodą.",
+        "watch": "…cxd4 może uwolnić ich figury. Odbierz pionem e i utrzymaj czarne pola pod swoimi pionami."
+      },
+      "b6": {
+        "name": "…b6: daleka przekątna",
+        "you": "Przygotowują …Gb7, celując w e4 i twojego skoczka f3. To wolne: możesz ukończyć mur zanim presja dotrze.",
+        "plan": "Sf3, roszada i Sbd2. Osłoń e4, zanim stanie się celem, a potem sam użyj e5 dla swojego skoczka.",
+        "watch": "…Gb7 i …cxd4: presja wzdłuż dalekiej przekątnej. Sd2 jest cichą strażą, której cały system potrzebuje."
+      }
     }
   }
 }

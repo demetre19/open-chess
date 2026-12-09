@@ -24085,6 +24085,58 @@
         "watch": "Dxb5?? sarebbe un errore: no, dopo …Ca5 il pedone b5 è difeso due volte. Sviluppa e basta.",
         "example": "La donna è arretrata e il tuo cavallo rivendica il lato di donna: il muro si chiude e …Ad6 arriva dopo."
       }
+    },
+    "stonewall": {
+      "root": {
+        "you": "Costruisci lo stesso muro di case scure contro tutto: d4, e3, f4 e c3. Controlla e5, la casa che il tuo cavallo vuole possedere.",
+        "plan": "Giochi Ad3 prima di f4, poi Cf3, c3, Cbd2 e arrocco. Quando il tuo muro è in piedi, pianta Ce5 e solleva una torre."
+      },
+      "nf6": {
+        "name": "…Cf6: ancora senza …d5",
+        "you": "Restano flessibili e possono fianchettare. Senza …d5 il tuo muro non ha un bersaglio, quindi passi da f4 a un ampio centro e4.",
+        "plan": "e3, Ad3, c3 e Cd2, poi e4. Non forzare il muro: prendi lo spazio centrale che ti hanno offerto.",
+        "watch": "…g6 e …Ag7: il loro alfiere premerà il tuo centro dalla grande diagonale. Tieni pronto c3.",
+        "example": "Quando scelgono il fianchetto invece di …d5, prendi il centro con e4 invece di forzare f4."
+      },
+      "d5": {
+        "name": "…d5: prendono il centro",
+        "you": "Mettono un pedone al centro, quindi il tuo Stonewall ha un appoggio. Ora il tuo f4 controlla e5 e fissa le case scure.",
+        "plan": "Giochi prima e3, poi Ad3 e f4 prima che Cf3 blocchi il tuo pedone. Costruisci il tuo muro e arrocca prima di attaccare.",
+        "watch": "…c5 è la sfida corretta. Non rispondere mai indebolendo il muro: c3 tiene d4 in piedi.",
+        "example": "Il muro inizia con e3 e Ad3, poi f4 controlla e5. L'alfiere puntava già verso il loro re."
+      },
+      "bd6": {
+        "name": "…Ad6: l'alfiere attivo",
+        "you": "Il loro alfiere guarda il tuo muro e h2. È attivo ma anche esposto: i tuoi pedoni centrali potranno guadagnare tempi contro di esso.",
+        "plan": "Cf3, arrocco e c3 esattamente quando arriva …c5. Poi Cbd2 e Ce5: il tuo muro decide ancora la partita.",
+        "watch": "…O-O e …c5: quando il loro re si nasconde, attaccheranno la tua base d4.",
+        "example": "Non insegui l'alfiere. Completi lo sviluppo, rispondi a …c5 con c3 e prepari il salto del cavallo in e5."
+      },
+      "be7": {
+        "name": "…Ae7: la linea tranquilla",
+        "you": "Scelgono la sicurezza e tengono …c5 in riserva. Questo ti regala un tempo per completare il muro esattamente come previsto.",
+        "plan": "Giochi Cf3 e arrocchi. Quando …c5 finalmente attacca il tuo d4, allora c3; non spendere prima quella mossa.",
+        "watch": "Il …c5 ritardato arriva comunque. Controlla d4 e ricorda che c3 appartiene al pedone, non al cavallo."
+      },
+      "c5": {
+        "name": "…c5: pressione immediata",
+        "you": "Attaccano la base del tuo muro prima che sia finito. È la prova critica: sostieni d4 invece di allentare la tensione.",
+        "plan": "c3 subito, poi Cf3, arrocco e Cbd2. Tieni chiuso il centro mentre i tuoi pezzi raggiungono le case ideali.",
+        "watch": "…cxd4: se cambiano, riprendi con il pedone e e mantieni intatta la tua presa sulle case scure.",
+        "example": "c3 rende d4 un mattone, non una debolezza. Prima completi il muro e solo dopo pensi all'attacco."
+      },
+      "nc6": {
+        "name": "…Cc6: la pressione cresce",
+        "you": "Il loro cavallo aggiunge pressione su d4 e controlla e5. La tua risposta è sviluppo calmo: il muro è già rinforzato.",
+        "plan": "Cf3, arrocco e Cbd2. Non allentare presto la tensione; quando i tuoi pezzi saranno fuori, Ce5 sarà la tua ricompensa.",
+        "watch": "…cxd4 può liberare i loro pezzi. Riprendi con il pedone e e tieni le case scure sotto i tuoi pedoni."
+      },
+      "b6": {
+        "name": "…b6: la grande diagonale",
+        "you": "Preparano …Ab7, mirando a e4 e al tuo cavallo f3. È lento: puoi finire il muro prima che arrivi la pressione.",
+        "plan": "Cf3, arrocco e Cbd2. Copri e4 prima che diventi un bersaglio, poi usa tu stesso e5 per il tuo cavallo.",
+        "watch": "…Ab7 e …cxd4: pressione lungo la grande diagonale. Cd2 è la guardia silenziosa di cui tutto il sistema ha bisogno."
+      }
     }
   }
 }
