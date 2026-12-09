@@ -4,6 +4,7 @@ import es from './es.json'
 import en from './en.json'
 import { useSettings, type Lang } from '../settings'
 import { polishPlurals } from './polishPlurals'
+import { ensureContentLang } from './content'
 
 // Spanish (default) and English (fallback) ship in the main bundle; the rest load when picked.
 const lazyLangs: Partial<Record<Lang, () => Promise<{ default: object }>>> = {
@@ -16,6 +17,8 @@ const lazyLangs: Partial<Record<Lang, () => Promise<{ default: object }>>> = {
 }
 
 async function ensureLang(lang: Lang) {
+  // lesson and bot overlays travel with the chosen language too, outside the main bundle
+  await ensureContentLang(lang)
   const load = lazyLangs[lang]
   if (!load || i18n.hasResourceBundle(lang, 'translation')) return
   const resource = (await load()).default

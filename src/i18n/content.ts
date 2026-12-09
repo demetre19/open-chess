@@ -1,9 +1,4 @@
 import type { Lang } from '../settings'
-import fr from './content/fr.json'
-import it from './content/it.json'
-import zh from './content/zh.json'
-import ja from './content/ja.json'
-import pl from './content/pl.json'
 
 /**
  * Lesson and bot texts live next to their data in Spanish and English; the
@@ -11,7 +6,38 @@ import pl from './content/pl.json'
  * (e.g. "lessons.forks.title"). Anything missing falls back to English, and so
  * does a language with no overlay yet (Turkish).
  */
-const OVERLAYS: Partial<Record<Lang, unknown>> = { fr, it, zh, ja, pl }
+// Overlay JSONs are several megabytes: only the language in use downloads, never the whole set.
+const loaders: Partial<Record<Lang, () => Promise<{ default: unknown }>>> = {
+  fr: () => import('./content/fr.json'),
+  it: () => import('./content/it.json'),
+  zh: () => import('./content/zh.json'),
+  ja: () => import('./content/ja.json'),
+  pl: () => import('./content/pl.json'),
+}
+const OVERLAYS: Partial<Record<Lang, unknown>> = {}
+const loading = new Map<Lang, Promise<void>>()
+
+/** Loads the content overlay of a language once; English and Spanish need none. */
+export function ensureContentLang(lang: Lang): Promise<void> {
+  if (OVERLAYS[lang]) return Promise.resolve()
+  const load = loaders[lang]
+  if (!load) return Promise.resolve()
+  let job = loading.get(lang)
+  if (!job) {
+    job = load().then(
+      (m) => {
+        OVERLAYS[lang] = m.default
+        loading.delete(lang)
+      },
+      (e) => {
+        loading.delete(lang)
+        throw e
+      },
+    )
+    loading.set(lang, job)
+  }
+  return job
+}
 
 function lookup(lang: Lang, path: string): unknown {
   let node = OVERLAYS[lang]
