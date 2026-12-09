@@ -1114,7 +1114,6 @@ export const ENDGAME_THEORY: Lesson[] = [
           'Juegas con negras. Los peones siguen en la quinta fila. Empieza la carrera hacia la zona de tablas.',
         ),
         moves: uci(OPB_RACE, 'Kc8 a6 Kb8 a7 Ka8'),
-        also: uci(OPB_RACE, 'Bc7+'),
         why: l(
           'The king must reach the corner zone before the pawns climb: ...Kc8! heads straight for b8 and a8. One move later and the pawns are on their sixth, and then the king arrives to find the chain already impossible. Waiting with the bishop also holds for now, but the king walk is the plan.',
           'El rey debe llegar a la zona de tablas antes de que los peones suban: ¡...Rc8! va directo hacia b8 y a8. Una jugada más tarde los peones estarían en la sexta, y el rey llegaría cuando la cadena ya sea imposible. Esperar con el alfil también aguanta por ahora, pero el plan es la marcha del rey.',
@@ -1146,7 +1145,6 @@ export const ENDGAME_THEORY: Lesson[] = [
           'El peón ha llegado a b6. Construye la cadena invencible.',
         ),
         moves: uci(OPB_CHAIN, 'Ba7 b7+ Kb8'),
-        also: ['b8f4', 'b8h2', 'b8g3', 'b8e5'],
         why: l(
           '...Ba7! steps in front of the king’s future square. After b7+ ...Kb8 the chain is complete: bishop protects king, king protects bishop, and White’s pawn is nailed to b7. ...Bd6? walks into the pawn: b7 comes with tempo and the blockade collapses.',
           '¡...Ta7! se planta delante de la futura casilla del rey. Tras b7+ ...Rb8 la cadena está completa: el alfil protege al rey, el rey protege al alfil, y el peón blanco queda clavado en b7. ¿...Td6? choca con el peón: b7 llega con tiempo y el bloqueo se derrumba.',
@@ -1244,7 +1242,6 @@ export const ENDGAME_THEORY: Lesson[] = [
           'Juegas con negras. El peón está en a5 y el rey blanco ya apoya su marcha. Una sola casilla salva la partida.',
         ),
         moves: uci(WB_RACE, 'Kc8 a6 Kb8 a7 Ka8'),
-        also: ['d7c7'],
         why: l(
           '...Kc8! is the only move. The king then answers a6 with ...Kb8 and a7+ with ...Ka8 — the corner dance, and White has no progress. Every other square loses at once: ...Kd8 or ...Ke8 and the pawn walks home while the king is still on the way.',
           '¡...Rc8! es la única jugada. El rey responde luego a a6 con ...Rb8 y a a7+ con ...Ra8: el baile de la esquina, y las blancas no progresan. Cualquier otra casilla pierde al instante: ...Rd8 o ...Re8 y el peón llega a casa mientras el rey sigue de camino.',
