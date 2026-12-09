@@ -181,10 +181,10 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
       })
       void unlock('first-endgame-convert')
       if (scoreRef.current.combo + (repair.current ? 0 : 1) >= 5) void unlock('endgame-combo-5')
-      if (!repair.current) {
-        void gradeEndgame(pattern.id, userColor, true, ms, seedUsed.current)
-        recordAttempt(epd(chess.current.fen()), userColor, true, ms, 'endgame')
-      }
+      if (!repair.current) void gradeEndgame(pattern.id, userColor, true, ms, seedUsed.current)
+      // grading skips the repair because the failure already rescheduled the card; the training
+      // telemetry does not — converting the position after the repair is still a success
+      recordAttempt(epd(chess.current.fen()), userColor, true, ms, 'endgame')
       repair.current = false
       later(() => prepareRef.current?.(), SUCCESS_PAUSE)
     },
