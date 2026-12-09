@@ -163,11 +163,14 @@ export function VariationCoach({ coach, side }: { coach: VariationCoachState; si
   const [exampleOn, setExampleOn] = useState(false)
   const path = (field: string) => `variations.${system}.${node?.id ?? 'root'}.${field}`
   const text = (l10n: { en: string; es: string }, field: string) => localize(l10n, lang, path(field))
-  // off the system's lines: the card says so once, then the chip goes quiet again
+  const rootText = (l10n: { en: string; es: string }, field: string) => localize(l10n, lang, `variations.${system}.root.${field}`)
+  // off the system's lines: the card says so once, with the system's general plan — the variation's
+  // own plan is stale advice here, its position never came — and once the answer is played the
+  // moment has passed and the coach goes quiet again
   const left = ev.spot.state !== 'in'
   if (!node && !left) return null
-  if (left && !ev.justLeft && !open) return null
-  const label = node ? text(node.name, 'name') : t('variations.outOfBook')
+  if (left && !ev.justLeft) return null
+  const label = node && !left ? text(node.name, 'name') : t('variations.outOfBook')
   return (
     <div className="pop" data-testid="variation-coach">
       <button
@@ -186,7 +189,7 @@ export function VariationCoach({ coach, side }: { coach: VariationCoachState; si
             <>
               <p className="text-sm font-extrabold text-warn">{t(ev.spot.state === 'they-left' ? 'variations.outOfBook' : 'variations.youLeft')}</p>
               <p className="mt-1 leading-snug text-fg">
-                <GlossaryText text={node ? text(node.plan, 'plan') : `${text(v.root.you, 'you')} ${text(v.root.plan, 'plan')}`} />
+                <GlossaryText text={`${t('variations.stillWorks')} ${rootText(v.root.you, 'you')} ${rootText(v.root.plan, 'plan')}`} />
               </p>
             </>
           ) : node ? (

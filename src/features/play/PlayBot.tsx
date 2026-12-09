@@ -60,6 +60,8 @@ import { useGameEnd } from './game/useGameEnd'
 import { useLiveGameAutosave } from './game/useLiveGameAutosave'
 import { gradeBadge } from './game/gradeBadge'
 import { LiveCoach, WhyBad, coachEntryFor } from './LiveCoach'
+import { useVariationCoach, VariationCoach } from '../lessons/VariationCoach'
+import { pickSystem } from '../lessons/systems/variations/tree'
 
 /** The bot from the URL: a built-in one, or a clone read from the database. */
 export default function PlayBot() {
@@ -408,6 +410,18 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     () => (assist.feedback ? coachEntryFor(game.moves, userColor, (m) => help.reviewOf(m), coachVerbosity) : null),
     [game.moves, userColor, assist.feedback, qualityKey],
   )
+
+  // the variation coach: which of the learner's systems this game is in, told variation by
+  // variation. Silent in rated games and when the live coach is off — one voice per moment.
+  const gameFens = useMemo(
+    () => [game.startFen, ...game.moves.slice(0, game.ply).map((m) => m.after)],
+    [game.startFen, game.moves, game.ply],
+  )
+  const coachSystem = useMemo(
+    () => (coachVerbosity === 'off' || rated ? null : pickSystem(gameFens, userColor)),
+    [gameFens, userColor, coachVerbosity, rated],
+  )
+  const variationCoach = useVariationCoach(coachSystem, gameFens)
   useEffect(() => {
     if (lastFeedback === 'blunder' && !endRef.current) botChat.remark('blunder', 0.7, moveCount)
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -575,6 +589,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
           </p>
         </div>
       )}
+      {variationCoach && <VariationCoach coach={variationCoach} side={userColor} />}
       <LiveCoach entry={coachEntry} />
       <WhyBad
         entry={whyEntry}
