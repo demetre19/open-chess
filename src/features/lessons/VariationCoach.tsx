@@ -66,12 +66,12 @@ function warmSeen(system: string) {
   seenWarmed.add(system)
   void loadSeen(system).then((all) => {
     // entries counted while the read was in flight win over the stored record
-    seenCache.set(system, { ...all, ...(seenCache.get(system) ?? {}) })
+    seenCache.set(system, { ...all, ...seenCache.get(system) })
   })
 }
 
 function noteSeen(system: string, nodeId: string) {
-  const cur = { ...(seenCache.get(system) ?? {}) }
+  const cur = { ...seenCache.get(system) }
   cur[nodeId] = (cur[nodeId] ?? 0) + 1
   seenCache.set(system, cur)
   void kvSet(seenKey(system), cur)
@@ -79,7 +79,7 @@ function noteSeen(system: string, nodeId: string) {
 
 /** A drill miss inside the variation: the teaching comes back next time. */
 export function resetVariationSeen(system: string, nodeId: string): void {
-  const cur = { ...(seenCache.get(system) ?? {}) }
+  const cur = { ...seenCache.get(system) }
   if (!(nodeId in cur)) return
   delete cur[nodeId]
   seenCache.set(system, cur)

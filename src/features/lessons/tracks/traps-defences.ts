@@ -926,7 +926,7 @@ const plies = (line: string) => line.split(/\s+/).filter(Boolean).length
 const keyList = (line: string, side: 'w' | 'b', mine: boolean) => {
   const out: number[] = []
   for (let i = 0; i < plies(line); i++) {
-    const learner = i % 2 === 0 === (side === 'w')
+    const learner = (i % 2 === 0) === (side === 'w')
     if (learner === mine) out.push(i)
   }
   return out
