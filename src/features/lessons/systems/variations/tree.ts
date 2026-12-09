@@ -107,6 +107,9 @@ export function pickSystem(fens: string[], color: 'w' | 'b'): string | null {
   for (const system of Object.keys(VARIATIONS)) {
     const ix = indexOf(system)
     if (!ix || ix.side !== color) continue
+    // the current position must be on the tree: 3.Bb5 shares the Italian's trunk, but the
+    // game has left it — naming Italian there would coach a position the system never plays
+    if (!ix.owner.has(epd(fens[fens.length - 1]))) continue
     let score = 0
     for (const fen of fens) if (fen.split(' ')[1] !== color && fen !== START && ix.owner.has(epd(fen))) score++
     if (score > bestScore) {

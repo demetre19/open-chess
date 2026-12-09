@@ -58,7 +58,7 @@ describe('lessons content', () => {
           expect(playUci(c, u), `${u} legal in ${c.fen()}`).not.toBeNull()
         }
         const name = lesson.id
-        if (name.includes('mate')) expect(c.isCheckmate()).toBe(true)
+        if (/(^|[-_])(check)?mate([s-]|$)/.test(name)) expect(c.isCheckmate()).toBe(true)
       })
     }
   }
