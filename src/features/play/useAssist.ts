@@ -38,6 +38,12 @@ export interface ExternalLines {
 /** How long a position waits for outside lines before searching itself. */
 const EXTERNAL_WAIT_MS = 8000
 
+/** Lines an outside continuous search has for `fen` right now, however deep they already are. */
+export function externalNow(ext: ExternalLines | undefined, fen: string): { fen: string; lines: PvLine[]; score: Score } | null {
+  if (!ext || ext.fen !== fen || !ext.lines[0]) return null
+  return { fen, lines: ext.lines, score: ext.lines[0].score }
+}
+
 /** Whether outside lines are as good as our own search of `fen` to `depth` (the review's) would be. */
 export function externalCovers(ext: ExternalLines | undefined, fen: string, depth: number): boolean {
   if (!ext || ext.fen !== fen || !ext.lines[0]) return false
@@ -234,9 +240,16 @@ export function useAssist({
     }
   }, [external, depth])
 
-  // evaluation of the viewed position
+  // evaluation of the viewed position: a continuous outside search is shown as it deepens,
+  // never replaced by a shallower in-game search; without one the assistance search runs as before
   useEffect(() => {
     if (!enabled) return
+    const outside = multipv > 2 ? externalNow(external, fen) : null
+    if (outside) {
+      setCurrent(outside)
+      return
+    }
+    if (multipv > 2 && external?.fen === fen) return
     let alive = true
     void (multipv > 2 ? evaluateWide(fen, ply) : evaluate(fen, ply))
       .then((r) => alive && setCurrent({ fen, lines: r.lines, score: r.score }))
@@ -245,7 +258,7 @@ export function useAssist({
       alive = false
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [fen, enabled, multipv, depth])
+  }, [fen, enabled, multipv, depth, external])
 
   // opponent's threat: their best move if it were their turn
   useEffect(() => {

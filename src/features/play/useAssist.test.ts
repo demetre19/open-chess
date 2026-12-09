@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { externalCovers, gradeStart, historyFens } from './useAssist'
+import { externalCovers, externalNow, gradeStart, historyFens } from './useAssist'
 
 describe('gradeStart', () => {
   it('starts after the last graded move', () => {
@@ -42,5 +42,18 @@ describe('externalCovers', () => {
   it('never uses lines of another position', () => {
     expect(externalCovers({ fen: start, lines: [line(1), line(2)], depth: 20, done: true }, start.replace(' w ', ' b '), 14)).toBe(false)
     expect(externalCovers(undefined, start, 14)).toBe(false)
+  })
+})
+
+describe('externalNow', () => {
+  it('uses outside lines immediately, even before they reach the feedback depth', () => {
+    const lines = [line(1), line(2), line(3)]
+    expect(externalNow({ fen: start, lines, depth: 3, done: false }, start)).toEqual({ fen: start, lines, score: lines[0].score })
+  })
+
+  it('never shows lines of another position or an empty search', () => {
+    expect(externalNow({ fen: start, lines: [line(1)], depth: 20, done: false }, start.replace(' w ', ' b '))).toBeNull()
+    expect(externalNow({ fen: start, lines: [], depth: 0, done: false }, start)).toBeNull()
+    expect(externalNow(undefined, start)).toBeNull()
   })
 })
