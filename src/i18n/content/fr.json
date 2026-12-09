@@ -24173,6 +24173,48 @@
         "plan": "Cf3, roque et Cbd2. Couvrez e4 avant qu'il ne devienne une cible, puis utilisez vous-même e5 pour votre cavalier.",
         "watch": "…Fb7 et …cxd4 : pression sur la grande diagonale. Cd2 est le garde silencieux dont tout le système a besoin."
       }
+    },
+    "anti-london": {
+      "root": {
+        "you": "Vous ne copiez pas leur pyramide lente. Vous construisez un roque compact, puis vous frappez d4 et b2 pendant que leur fou est loin.",
+        "plan": "Vous jouez …Cf6, …g6, …Fg7, …d5 et roque. Puis …c5, …Cc6 et souvent …Ch5 ou …Db6 lancent la pression."
+      },
+      "bf4": {
+        "name": "Ff4 : le Londres accéléré",
+        "you": "Leur fou sort avant tout le reste. Il freine …e5 pour l'instant, mais b2 est déjà plus faible et votre plan ne change pas.",
+        "plan": "Vous jouez …g6, …Fg7 et …d5. Ne chassez pas encore le fou : rendez d'abord votre position impossible à ébranler.",
+        "watch": "Cf3 et c3 complètent leur pyramide. Votre réponse n'est pas la peur, mais le développement suivi de …c5."
+      },
+      "nc3": {
+        "name": "Cc3 : le cavalier Jobava",
+        "you": "Ils veulent e4 et des chances d'attaque rapide. Pour vous, le cavalier bloque aussi c2-c3, donc leur pion d4 peut devenir une cible.",
+        "plan": "Vous jouez …d5 aussitôt, puis …g6 et …Fg7. Ne laissez jamais e4 arriver sans combat au centre.",
+        "watch": "Ff4 et Dd2 peuvent viser votre roi. Restez compact, roquez et utilisez …c5 avant que leur attaque soit réelle."
+      },
+      "nf3": {
+        "name": "Cf3 : la pyramide patiente",
+        "you": "Ils contrôlent e5 et préparent le Londres normal. Vous pouvez prendre d5 maintenant et donner à votre fianchetto un centre solide derrière lui.",
+        "plan": "Vous jouez …d5, …g6 et …Fg7. S'ils continuent lentement, roquez et frappez le centre avec …c5.",
+        "watch": "Ff4 et e3 sont calmes, pas inoffensifs : leur fou regardera h7 une fois que vous aurez roqué."
+      },
+      "c3": {
+        "name": "c3 : le mur est complet",
+        "you": "Leur centre est solide, donc le démonter tout de suite ne marchera pas. Vous mettez d'abord votre roi en sécurité, puis vous attaquez la base.",
+        "plan": "Vous roquez, puis jouez …c5. S'ils défendent calmement, …Ch5 chasse le fou et …Db6 frappe b2 et d4.",
+        "watch": "Fd3 vise h7. N'ouvrez pas le centre avant de roquer et ne laissez jamais leur cavalier vivre gratuitement en e5."
+      },
+      "quiet-bishop": {
+        "name": "Fd3 ou Fe2 : développement calme",
+        "you": "Ils se développent sans garder d4 davantage. Vous pouvez roquer d'abord, puis choisir le moment de …c5.",
+        "plan": "Vous roquez, jouez …c5 et répondez au jeu lent par …Cc6. Si le fou reste en f4, …Ch5 reste une menace utile.",
+        "watch": "Ce5 est leur idée active. Quand il arrive, défiez-le avec des pièces ou préparez …f6 au lieu de l'ignorer."
+      },
+      "h3": {
+        "name": "h3 : ils craignent …Ch5",
+        "you": "Ils dépensent un tempo pour sauver le fou de votre cavalier. C'est une petite victoire : leur développement vient de ralentir.",
+        "plan": "Vous roquez et jouez …c5 quand même. Sans …Ch5, utilisez …b6, …Fb7 et …Cc6 pour presser le centre calmement.",
+        "watch": "h3 donne aussi à leur fou une case en h2. Ne dépensez pas de coups à le chasser quand le développement vaut plus."
+      }
     }
   }
 }
