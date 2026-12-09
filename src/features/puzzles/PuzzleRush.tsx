@@ -138,9 +138,9 @@ function RushRun({ mode }: { mode: string }) {
 
   const pz = usePuzzle(phase === 'running' ? puzzle : null, {
     stopOnWrong: true,
-    onDone: (solved) => {
+    onDone: (solved, completed = solved) => {
       if (!puzzle || over.current) return
-      void recordAttempt(puzzle, solved, 'rush', false)
+      void recordAttempt(puzzle, solved, 'rush', false, undefined, completed)
       const next = [...played, { puzzle, solved }]
       setPlayed(next)
       const nextScore = score + (solved ? 1 : 0)

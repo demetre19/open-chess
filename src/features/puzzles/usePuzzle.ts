@@ -34,7 +34,8 @@ export interface PuzzleOptions {
   mateCounts?: boolean
   /** false: a line finished after a miss ends without the success chime (opening cards) */
   chimeAfterMiss?: boolean
-  onDone?: (solved: boolean) => void
+  /** `solved` is clean; `completed` means the line was played to its end even after help or mistakes */
+  onDone?: (solved: boolean, completed?: boolean) => void
   /** the first wrong move (or hint) of the line */
   onMiss?: () => void
   /**
@@ -136,9 +137,9 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   /** The solver's colour: the side to move once the setup move (if any) is played. */
   const solverColor: 'w' | 'b' = puzzle ? (setup ? setupSolver(puzzle) : fenTurn(puzzle.fen)) : 'w'
 
-  const finish = useCallback((solved: boolean) => {
+  const finish = useCallback((solved: boolean, completed = false) => {
     setStatus(solved ? 'solved' : 'failed')
-    optsRef.current.onDone?.(solved)
+    optsRef.current.onDone?.(solved, completed)
   }, [])
 
   const miss = useCallback(() => {
@@ -166,7 +167,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
         step.current++
         if (step.current >= puzzle.moves.length) {
           if (!failed || optsRef.current.chimeAfterMiss !== false) play('correct')
-          finish(!failed)
+          finish(!failed, true)
           return
         }
         setStatus('correct')
@@ -183,7 +184,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
           // answer) — waiting for another solver move that never comes would hang the step
           if (step.current >= puzzle.moves.length) {
             if (!failed || optsRef.current.chimeAfterMiss !== false) play('correct')
-            finish(!failed)
+            finish(!failed, true)
             return
           }
           setStatus('playing')

@@ -213,7 +213,7 @@ export async function getPuzzleRating(): Promise<Glicko> {
   return kvGet<Glicko>('puzzleRating', DEFAULT_GLICKO)
 }
 
-export async function recordAttempt(p: Puzzle, solved: boolean, mode: PuzzleAttemptRow['mode'], rated: boolean, theme?: string) {
+export async function recordAttempt(p: Puzzle, solved: boolean, mode: PuzzleAttemptRow['mode'], rated: boolean, theme?: string, completed = solved) {
   // read-modify-write of the rating: a sync pull or another tab must not slip in between
   return db.transaction('rw', db.kv, db.puzzleAttempts, async () => {
     let ratingAfter: number | undefined
@@ -229,6 +229,7 @@ export async function recordAttempt(p: Puzzle, solved: boolean, mode: PuzzleAtte
       puzzleId: p.id,
       rating: p.rating,
       solved,
+      completed,
       mode,
       theme,
       date: Date.now(),
