@@ -22190,6 +22190,337 @@
         "you": "Ils échangent en d4. Reprenez avec votre pion e : le nouveau pion d4 maintient le soutien de votre cavalier en e5.",
         "plan": "exd4, roque, puis f4 ou Df3 : votre cavalier en e5 reste ancré et vos pièces se rassemblent à l'aile roi."
       }
+    },
+    "caro-kann": {
+      "root": {
+        "you": "Votre pion central reçoit un garde du corps avant de bouger. …c6 prépare …d5, et votre fou de cases blanches s'échappe avant que …e6 ne ferme la porte.",
+        "plan": "…c6, puis …d5. Prenez en e4 quand un cavalier le défend, frappez d4 avec …c5 après e5, et sortez votre fou avant …e6."
+      },
+      "two-knights": {
+        "name": "Cc3 : ils gardent le pion d à la maison",
+        "you": "Ils défendent e4 mais renoncent au contrôle du centre. Rien d'inquiétant : votre …d5 prend quand même l'espace qu'ils ont refusé.",
+        "plan": "…d5, puis …Fg4 cloue leur cavalier en f3. Si h3 pose la question, prenez en f3 et bâtissez votre mur avec …e6.",
+        "example": "Clouez, échangez quand on vous le demande, puis le mur …e6 : votre fou a déjà fait son travail dehors avant que la porte ne se ferme."
+      },
+      "d4": {
+        "name": "d4 : ils bâtissent le grand centre",
+        "you": "Ils placent deux pions côte à côte, mais ce centre est une cible. Votre …d5 attaque e4 avant qu'ils puissent bien le protéger.",
+        "plan": "…d5 tout de suite. S'ils défendent e4, prenez-le ; s'ils poussent e5, frappez d4 avec …c5 ; s'ils échangent, reprenez avec votre pion c."
+      },
+      "classical": {
+        "name": "Cc3 : le cavalier classique",
+        "you": "Leur cavalier défend e4 mais bloque le pion c. Vous échangez le centre au lieu de défendre d5 coup après coup.",
+        "plan": "…dxe4, puis …Ff5 avant …e6. Si Cg3 l'attaque, reculez en g6, développez avec …Cd7 et vos cavaliers défient e4.",
+        "watch": "h4 peut chasser votre fou une fois en g6. Votre réponse est …h6, qui fait de h7 une case de fuite.",
+        "example": "Vous échangez le centre, développez le fou dehors et échangez leur fou dangereux avant qu'il ne vise h7."
+      },
+      "modern": {
+        "name": "Cd2 : le cavalier qui libère c3",
+        "you": "Leur cavalier est moins actif qu'en c3, mais il laisse le pion c libre. Vous échangez quand même le centre et vous développez vite.",
+        "plan": "…dxe4. Si De2 protège ensuite leur cavalier, répondez …Cdf6 : votre cavalier contre-attaque sans tomber dans le mat Cd6.",
+        "watch": "Le piège est réel : après …Cd7, …Cgf6?? peut perdre aussitôt sur Cd6 mat quand leur dame protège e4.",
+        "example": "Leur dame derrière le cavalier est un signal d'alarme : vous défiez e4 avec le cavalier de d7 et le filet de mat ne se referme jamais."
+      },
+      "advance": {
+        "name": "e5 : ils prennent de l'espace",
+        "you": "Ils gagnent de l'espace avant de se développer, mais d4 devient la base faible de la chaîne. Votre contre-coup doit venir tout de suite.",
+        "plan": "…c5 ! tout de suite, puis …Cc6 et …Fg4 avant …e6. Vous attaquez d4 avec chaque pièce jusqu'à ce que leur fier centre se fissure.",
+        "watch": "c3 soude la chaîne. Continuez à compter les attaquants sur d4 au lieu de prendre le pion trop tôt.",
+        "example": "Vous frappez la base, ajoutez le cavalier, échangez les pions c et clouez le dernier défenseur de d4 : trois pièces visent la base."
+      },
+      "exchange": {
+        "name": "exd5 : ils échangent",
+        "you": "Ils choisissent la symétrie et renoncent à leur espace. Votre pion c reprend, garde un point fort central et votre fou libre.",
+        "plan": "…cxd5, puis …Cc6, …Cf6 et …Ff5 avant …e6. Terminez votre développement, roquez et gardez un œil sur d4.",
+        "watch": "c4 transforme l'échange tranquille en Panov. Votre cible change alors : leur futur pion isolé en d4.",
+        "example": "Reprise de pion, cavaliers dehors et votre fou de cases blanches arrive en f5 avant …e6 : pas de mauvais fou pour vous ici."
+      },
+      "fantasy": {
+        "name": "f3 : le centre de la Fantaisie",
+        "you": "Leur pion f soutient e4, mais il laisse ouverte la diagonale e1–h4. Vous pouvez frapper le centre avant que leur roi soit à l'abri.",
+        "plan": "…dxe4, puis répondez à fxe4 par …e5. S'ils prennent en e5, votre …Dh4+ récupère le pion et expose la tour h1.",
+        "watch": "Si vous jouez lentement, e4 et d4 avancent. Contestez ce centre maintenant, tant que f3 leur coûte encore la sécurité du roi.",
+        "example": "L'avidité en e5 ouvre la diagonale : votre dame fait échec, reprend le pion avec échec puis ramasse la tour h1."
+      },
+      "classical-nf3": {
+        "name": "Cf3 : ils se développent simplement",
+        "you": "Ils cessent de chasser votre fou et se développent. Rien n'est forcé : vous pouvez bâtir la structure classique à votre rythme.",
+        "plan": "…Cd7 d'abord. Si Fd3 arrive, échangez-le par …Fxd3 ; puis …e6, …Cgf6 et roque derrière votre centre solide.",
+        "watch": "Fd3 vise h7. Échangez ce fou avant qu'un sacrifice en h7 ne devienne possible.",
+        "example": "Vous vous développez, éliminez le fou qui visait h7, fermez le mur avec …e6 et finissez par …Cgf6, qui attaque e4."
+      },
+      "classical-h4": {
+        "name": "h4 : ils chassent votre fou",
+        "you": "Leur pion h veut aller en h5, et votre pion h7 bloque la retraite du fou. Si vous l'ignorez, le fou peut être piégé.",
+        "plan": "…h6 ! d'abord. Après h5, reculez avec …Fh7, puis continuez avec …Cd7, …e6 et …Cgf6 une fois votre fou à l'abri.",
+        "watch": "h5 est la menace : f5, e4 et d3 étant contrôlées, votre fou a besoin de h7 libre ou il n'a plus de case.",
+        "example": "Un temps sauve la vie de votre fou : …h6 fait de la place, …Fh7 le garde sur la diagonale active et le développement continue."
+      },
+      "advance-nf3": {
+        "name": "Cf3 : ils défendent d4 avec une pièce",
+        "you": "Ils se développent et défendent d4, mais n'ont pas soudé la chaîne avec c3. Votre cavalier ajoute tout de suite un second attaquant.",
+        "plan": "…Cc6, puis …cxd4 et votre fou en g4 avant …e6. Chaque pièce que vous développez pose une question à d4.",
+        "example": "Vous ajoutez de la pression, échangez les pions c, clouez le cavalier qui garde d4 et seulement ensuite fermez votre mur avec …e6."
+      },
+      "advance-c3": {
+        "name": "c3 : ils étayent la chaîne",
+        "you": "Ils renforcent d4, mais le coup est lent et prend c3 à leur cavalier. Vous avez le temps d'encercler cette base.",
+        "plan": "…Cc6, puis …cxd4 dès que Cf3 apparaît. Votre fou va en g4 avant …e6, et votre autre cavalier se dirige vers f5.",
+        "watch": "Ca3–c2 peut ajouter lentement un défenseur. Votre pression est positionnelle : accumulez d'abord, gagnez le pion seulement s'il est sûr.",
+        "example": "Pressez d4, clouez son défenseur avec …Fg4, bâtissez le mur …e6, puis …Cge7 met votre cavalier en route vers f5."
+      },
+      "exchange-nf3": {
+        "name": "Cf3 : l'Échange tranquille",
+        "you": "Ils se développent sans questionner votre centre. Vous avez le luxe de la Caro : le fou dehors d'abord, puis le mur …e6.",
+        "plan": "…Cc6, …Cf6, …Ff5 et seulement ensuite …e6. Finissez par …Fe7 et roquez ; leur pion d4 est votre cible à long terme.",
+        "watch": "Ce5 peut planter leur cavalier dans votre camp. Contestez-le ou échangez-le calmement ; ne le laissez pas s'installer pour de bon.",
+        "example": "La structure rêvée de l'Échange : cavaliers dehors, votre fou actif en f5 avant …e6, puis …Fe7 et le roque."
+      },
+      "panov": {
+        "name": "c4 : l'attaque Panov",
+        "you": "Ils frappent d5 encore et acceptent un futur pion isolé. Leurs pièces s'activent, mais d4 sera votre cible à long terme.",
+        "plan": "…Cf6, …e6 et …Fe7 d'abord. Quand Fd3 arrive, jouez …dxc4 : leur fou bouge deux fois et vous laissez d4 isolé.",
+        "watch": "Leur fou en d3 vise h7. Roquez avant de prendre des pions ou d'ouvrir le centre.",
+        "example": "Pas de panique pour d5 : vous vous développez, prenez seulement quand cela coûte un temps à leur fou, roquez, puis bloquez d4."
+      }
+    },
+    "french": {
+      "root": {
+        "you": "Votre pion e6 soutient d5, donc leur pion e4 se heurte à un mur solide. Le prix : votre fou de c8 reste derrière vos propres pions.",
+        "plan": "Vous jouez …e6 et …d5, puis …c5 frappe d4, la base de leur chaîne. Plus tard …f6 peut frapper sa tête en e5."
+      },
+      "nc3": {
+        "name": "Cc3 : le cavalier défend e4",
+        "you": "Leur cavalier défend e4, mais il se trouve sur la diagonale de leur roi. Vous le clouez et ce n'est plus un vrai défenseur.",
+        "plan": "…Fb4 ! S'ils poussent e5, vous frappez d4 avec …c5. Si Ce2, vous prenez en e4. Si a3, vous prenez en c3 et doublez leurs pions.",
+        "watch": "e5 pour gagner de l'espace et priver votre cavalier de f6. Votre réponse est toujours la même : …c5 contre leur pion d4.",
+        "example": "Contre e5 vous frappez d4 avec …c5, doublez leurs pions c et placez votre cavalier en e7, où il ne bouche rien."
+      },
+      "nd2": {
+        "name": "Cd2 : la Tarrasch",
+        "you": "Leur cavalier en d2 défend e4 mais ne vous donne rien à clouer et ne presse pas d5. Vous pouvez frapper d4 tout de suite.",
+        "plan": "…c5 ! puis …Cc6. S'ils échangent en d5, reprenez avec votre pion e : votre fou de c8 est libre et vos pièces sortent vite.",
+        "watch": "Fb5 clouant votre cavalier c6, puis dxc5. Ne vous accrochez pas à c5 : reprenez avec votre fou et continuez à vous développer.",
+        "example": "Après l'échange en d5 votre jeu s'ouvre : fou en d6, puis …Cge7 et roque. Vos pièces sont libres."
+      },
+      "advance": {
+        "name": "e5 : l'Avance",
+        "you": "Leur pion e5 prend de l'espace et prive votre cavalier de f6. Mais d4 le soutient, et d4 est la base que vous pouvez attaquer.",
+        "plan": "…c5 tout de suite, puis …Cc6 et …Db6 : trois coups sur d4, et votre dame vise aussi b2.",
+        "watch": "c3 et Cf3 pour soutenir d4. Continuez d'ajouter des attaquants : plus tard …Ch6-f5 en apporte un de plus.",
+        "example": "Couche après couche : votre pion, votre cavalier et votre dame frappent d4, et votre dame vise aussi leur pion b2."
+      },
+      "exchange": {
+        "name": "exd5 : l'Échange",
+        "you": "Ils échangent le centre pour une partie calme. Après …exd5 votre fou de c8 est libre et la position est égale : vous pouvez jouer pour gagner.",
+        "plan": "…exd5, puis …Cc6, …Fd6, …Cge7 et roque. Votre cavalier en e7 peut sauter en f5 ou g6.",
+        "watch": "Copier leurs coups pour toujours mène à la nulle. Brisez la symétrie avec des pièces actives, ou roquez de l'autre côté.",
+        "example": "Votre cavalier va en e7, pas en f6 : il évite le clouage Fg5 et peut atteindre f5 ou g6. Puis vous roquez."
+      },
+      "ne2": {
+        "name": "Ce2 : ils évitent le clouage",
+        "you": "Leur cavalier cloué en c3 ne défend pas vraiment e4, et le cavalier e2 ne le défend pas du tout. Votre …dxe4 le prend simplement.",
+        "plan": "…dxe4. Si a3, prenez en c3 et jouez …Cc6 : votre cavalier frappe d4 et votre pion de plus en e4 les gêne.",
+        "watch": "Dg4 attaquant g7. Ne le défendez pas : …Cxd4 ! et si Dxg7, …Cxc2+ et …Dd3 est mat.",
+        "example": "Leur dame va chercher g7, mais …Cxd4 frappe c2. Leur roi est encore au centre, donc votre attaque arrive la première."
+      },
+      "winawer": {
+        "name": "e5 : la Winawer avance",
+        "you": "Ils bloquent le centre avec e5. Leur cavalier en c3 est toujours cloué, donc d4 manque de soutien : vous le frappez maintenant.",
+        "plan": "…c5 ! Si a3, prenez en c3 : leurs pions c doublés deviennent vos cibles. Puis …Ce7 et roque.",
+        "watch": "Dg4 attaquant g7 une fois votre fou noir parti. Roquez, et répondez à Fd3 par …f5 pour couper le fou de h7.",
+        "example": "Contre Dg4 vous roquez. Quand Fd3 vise h7, …f5 est votre pare-feu : il bloque le fou et attaque e5."
+      },
+      "bd3": {
+        "name": "Fd3 : ils offrent d4",
+        "you": "Leur fou en d3 cache un piège : prenez d4 trop tôt et Fb5+ ouvre leur dame sur la vôtre. Vous couvrez b5 d'abord.",
+        "plan": "…cxd4, cxd4, puis …Fd7 ! Il enlève b5. Maintenant d4 est à vous : …Cxd4 et …Dxd4 vous gagnent leur pion central.",
+        "watch": "Fb5+ dès que votre dame arrive en d4 avec b5 libre : leur dame en d1 prend alors la vôtre.",
+        "example": "Avec b5 couvert, d4 tombe et vous avez un pion de plus. Ils ont un peu de jeu en échange : finissez votre développement calmement."
+      },
+      "be2": {
+        "name": "Fe2 : un fou tranquille",
+        "you": "Leur fou en e2 n'apporte rien à d4. Vous avez le temps d'amener un attaquant de plus avant qu'ils ne roquent.",
+        "plan": "…cxd4 cxd4, puis …Ch6 et …Cf5 : le bord est un escalier, et depuis f5 votre cavalier rejoint l'attaque sur d4.",
+        "watch": "Fxh6 pour doubler vos pions. Prenez d'abord b2 avec votre dame, puis …gxh6 : leur fou noir a disparu pour de bon.",
+        "example": "Votre cavalier arrive en f5. Maintenant deux cavaliers et votre dame frappent d4, et ils doivent continuer à le défendre."
+      }
+    },
+    "italian": {
+      "root": {
+        "you": "Votre fou en c4 fixe f7, la case la plus faible de leur camp. Chacun de vos coups développe une pièce ou frappe le centre.",
+        "plan": "e4, Cf3, Fc4, puis c3 et d4 pour prendre le centre. Roquez tôt ; s'ils jouent …Cf6, votre Cg5 frappe f7."
+      },
+      "bc5": {
+        "name": "…Fc5 : ils copient votre fou",
+        "you": "Leur fou vise f2 comme le vôtre vise f7. Mais il se tient là où un pion en d4 peut l'attaquer : votre centre gagne du temps.",
+        "plan": "c3, puis d4 : votre pion attaque e5 et le fou de c5 d'un coup. Après …exd4 cxd4 …Fb4+, Cc3 et roque.",
+        "watch": "…Cf6 attaquant votre pion e4 pendant que vous construisez. Ne le défendez pas passivement : d4 d'abord.",
+        "example": "Vos pions prennent le centre avec gain de temps. Après …Fb4+, Cc3 offre un pion pour finir votre développement vite."
+      },
+      "be7": {
+        "name": "…Fe7 : ils jouent la sécurité",
+        "you": "Leur fou se cache en e7 : aucune pression sur f2, aucune lutte pour d4. Le centre est libre, à vous de le prendre.",
+        "plan": "d4 tout de suite. Après …exd4, Cxd4, Cc3 et roque : vos pièces prennent l'espace, les leurs restent à l'étroit.",
+        "watch": "…Cf6 attaquant e4 une fois le centre ouvert. Cc3 le protège avant que vous ne roquiez.",
+        "example": "Votre cavalier s'installe en d4, vous développez et roquez. Vous avez plus d'espace ; eux doivent trouver un plan."
+      },
+      "d6": {
+        "name": "…d6 : ils enferment leur fou",
+        "you": "…d6 enferme leur fou de cases noires derrière son propre pion. Ils sont solides mais lents : vous pouvez ouvrir le centre maintenant.",
+        "plan": "d4 ! Après …exd4, Cxd4, Cc3 et roque. Vos pièces sortent vite ; les leurs restent à l'étroit derrière d6.",
+        "example": "Même plan que contre …Fe7 : cavalier en d4, Cc3, roque. Vous avez plus d'espace et le jeu le plus facile."
+      },
+      "g6": {
+        "name": "…g6 : ils fianchettent",
+        "you": "Ils veulent …Fg7 pour viser votre centre de loin, mais …g6 a coûté un temps loin du centre. Profitez-en pour prendre le milieu.",
+        "plan": "c3 et d4. S'ils prennent, reprenez cxd4 : vos pions se tiennent côte à côte en d4 et e4. Puis Cc3 et roque.",
+        "watch": "…Fg7 vise droit sur d4. Reprenez avec votre pion c pour que d4 ait toujours un défenseur.",
+        "example": "Deux pions côte à côte en d4 et e4 : leur fou de g7 se heurte à un mur. Cc3 achève votre développement."
+      },
+      "bxc3": {
+        "name": "…Fxc3 : ils prennent votre cavalier",
+        "you": "Ils ont pris votre cavalier c3, mais leur cavalier e4 et leur fou c3 sont en l'air. Frappez avant qu'ils ne se regroupent.",
+        "plan": "d5 ! attaque le cavalier c6. Si …Ff6, Te1 et Txe4 : votre tour regagne la pièce sur la colonne e ouverte.",
+        "watch": "Ne reprenez pas en c3 par réflexe : …d5 fermerait alors votre fou et leurs pièces se démêleraient.",
+        "example": "Votre tour regagne la pièce en e4 et Fg5 renforce le clouage. Leur roi est toujours au centre."
+      },
+      "nxc3": {
+        "name": "…Cxc3 : ils échangent en c3",
+        "you": "Ils ont pris votre cavalier ; bxc3 attaque maintenant leur fou b4. S'ils prennent aussi votre tour a1, leur roi reste au centre.",
+        "plan": "bxc3. Si …Fxc3, Fa3 ! les empêche de roquer, puis Te1+ : votre tour et vos fous chassent le roi.",
+        "watch": "…d5 est leur meilleure réponse : il attaque votre fou c4. Prenez d'abord le fou b4 avec cxb4, puis échec en e1.",
+        "example": "Ils ont pris une tour, mais Fa3 a gardé leur roi au centre. Te1+ et Fxe7 l'ouvrent : vous regagnez bien plus."
+      },
+      "two-knights": {
+        "name": "…Cf6 : les Deux Cavaliers",
+        "you": "Ils attaquent votre pion e4 au lieu de vous copier. Mais seul leur roi garde f7, et il n'a pas encore roqué.",
+        "plan": "Cg5 ! Votre cavalier et votre fou frappent f7 ensemble. Leur meilleure réponse est …d5, qui vous donne un pion.",
+        "watch": "…Cxe4 si vous traînez : votre pion e4 n'a pas encore de défenseur."
+      },
+      "d5": {
+        "name": "…d5 : ils bloquent votre fou",
+        "you": "Ils vous donnent un pion pour couper la ligne c4–f7. Prenez-le : exd5 garde les lignes ouvertes pendant que leur roi est au centre.",
+        "plan": "exd5. Si …Ca5, échec avec Fb5+ ; si …Cxd5, votre cavalier prend en f7."
+      },
+      "na5": {
+        "name": "…Ca5 : ils chassent votre fou",
+        "you": "Leur cavalier a quitté le centre pour attaquer votre fou. Vous avez un pion de plus : gardez le fou et le pion en sécurité.",
+        "plan": "Fb5+ c6, dxc6 bxc6, puis Fe2 : votre fou est à l'abri et vos pièces sortent avant qu'ils ne frappent.",
+        "watch": "…h6 et …e4 chassent votre cavalier g5. Il recule en f3, puis saute en e5.",
+        "example": "Vous gardez le pion de plus. Ils chassent votre cavalier, mais il atterrit en e5, un solide avant-poste central."
+      },
+      "traxler": {
+        "name": "…Fc5 : le pari Traxler",
+        "you": "Ils ignorent f7 et visent plutôt votre f2. Votre fou prend en f7 avec échec avant que leur attaque ne commence.",
+        "plan": "Fxf7+ ! Après …Re7, Fc4 revient : votre roi est sûr, vous avez un pion de plus et leur roi ne pourra jamais roquer.",
+        "watch": "Cxf7 est tentant mais mène à …Fxf2+ et une attaque folle sur votre roi. Prenez avec le fou.",
+        "example": "Leur roi est coincé en e7 et ne roquera jamais. Vous avez un pion net de plus et toutes vos pièces à l'abri."
+      },
+      "fried-liver": {
+        "name": "…Cxd5 : dans le Fried Liver",
+        "you": "Leur cavalier a repris en d5 et laisse f7 gardé par le seul roi. Sacrifiez votre cavalier et tirez ce roi dehors.",
+        "plan": "Cxf7 ! Rxf7, puis Df3+ attaque le roi et le cavalier d5. Cc3 ajoute votre troisième attaquant sur d5.",
+        "watch": "…Re6 pour tenir d5 : leur roi reste au milieu. Continuez d'ajouter des attaquants sur d5, sans les échanger.",
+        "example": "Leur roi est coincé en e6 à garder d5. Cc3 met la pression, vous roquez et votre tour rejoint la chasse."
+      }
+    },
+    "sicilian": {
+      "root": {
+        "you": "Vous répondez à e4 par …c5 : un pion latéral frappe d4. S'il s'échange contre leur pion d, vous gardez deux pions centraux et une colonne c semi-ouverte.",
+        "plan": "Lignes ouvertes : …d6, …cxd4, …Cf6, …a6, puis …e5. Lignes secondaires : frappez le centre avec …d5 ou bâtissez votre mur avec …g6."
+      },
+      "closed": {
+        "name": "Cc3 : ils ferment la Sicilienne",
+        "you": "Ils évitent d4, donc votre colonne c ne s'ouvre pas encore. Rien ne presse : vos pièces se battent d'abord pour d4.",
+        "plan": "…Cc6, …g6, …Fg7 et …d6 : votre fou balaie la grande diagonale. Puis …e6 et …Cge7, ou …Tb8 et …b5.",
+        "watch": "f4 et f5 : ils lancent leurs pions sur votre roi. Gardez …e6 prêt pour que f5 ne vienne jamais gratuitement.",
+        "example": "Votre structure miroir : cavalier en c6, fou en g7, pion en d6. Votre fou long presse déjà d4 et leur cavalier de c3."
+      },
+      "nf3": {
+        "name": "Cf3 : la grande route",
+        "you": "Leur cavalier soutient d4, donc le centre ouvert arrive. Vous couvrez e5 et gardez toutes les options.",
+        "plan": "…d6 maintenant. Si d4 arrive, prenez avec …cxd4, puis …Cf6 attaque e4 et …a6 vous donne la Najdorf.",
+        "watch": "Fb5+ : un échec pour échanger les fous et éviter vos lignes principales. Parez avec …Fd7.",
+        "example": "Votre Najdorf en sept coups : la colonne c est semi-ouverte, votre cavalier attaque e4 et …a6 contrôle b5."
+      },
+      "wing": {
+        "name": "b4 : le gambit de l'aile",
+        "you": "Ils donnent un pion de l'aile pour détourner votre pion c de d4. Leurs coups vont au bord, pas au centre.",
+        "plan": "Prenez avec …cxb4, puis …d5 ! Vous ouvrez le centre pendant que leurs pièces dorment, et votre dame reprend en d5.",
+        "watch": "a3 : ils veulent échanger votre pion b4 et ouvrir des lignes. Ignorez-le et frappez avec …d5.",
+        "example": "Vous gardez le pion, votre dame règne sur d5 et …e5 prend le centre qu'ils ont laissé vide."
+      },
+      "alapin": {
+        "name": "c3 : l'Alapine",
+        "you": "Ils veulent d4 avec un pion derrière. c3 leur coûte un temps et prive leur cavalier de c3 : vous avez le temps de frapper d'abord.",
+        "plan": "Frappez d'abord avec …d5 ! Après exd5 votre dame reprend, puis …cxd4, …Cc6 et …Fg4 mettent la pression sur d4.",
+        "watch": "Cc3 : une fois votre dame en d5, leur cavalier sort avec gain de temps. Ayez une case sûre prête.",
+        "example": "Leur pion d4 est maintenant isolé. Votre cavalier l'attaque et votre fou cloue le cavalier qui le défend."
+      },
+      "morra": {
+        "name": "d4 : le gambit Smith-Morra",
+        "you": "Ils offrent un pion contre de la vitesse. Vous pouvez le prendre, mais désormais chacun de vos coups doit développer ou défendre.",
+        "plan": "…cxd4 et …dxc3, puis votre mur : …Cc6, …d6, …e6, …Cf6, …Fe7 et roque. Ne courez jamais après un troisième pion.",
+        "watch": "Fc4 vise f7, puis De2 et Td1 contre votre pion d6. …e6 émousse le fou.",
+        "example": "Vous gardez un pion, puis bâtissez votre mur d6–e6. Leur fou de c4 se casse maintenant les dents sur du granit."
+      },
+      "grand-prix": {
+        "name": "f4 : le Grand Prix",
+        "you": "Ils pointent leurs pions vers votre roi, mais f4 affaiblit leur propre roi et vous laisse d4. Pas de panique.",
+        "plan": "…Cc6, …g6, …Fg7 et …d6 : votre mur de cases noires. Votre fou de g7 protège votre roi et vise d4.",
+        "watch": "Fb5 et Fxc6 : ils doublent vos pions. Acceptez ; votre paire de fous et les lignes ouvertes vous dédommagent.",
+        "example": "Votre mur tient avant que leur tempête ne commence. Votre roi roquera derrière un fou qui surveille chaque case noire."
+      },
+      "moscow": {
+        "name": "Fb5+ : l'échec de Moscou",
+        "you": "Ils évitent la Sicilienne ouverte et proposent l'échange des fous. Acceptez : vous ne perdez pas de temps et restez solide.",
+        "plan": "…Fd7, puis reprenez avec votre dame en d7. Suivent …Cc6, …Cf6 et …e6, et plus tard …d5 vous libère.",
+        "watch": "c3 et d4 : ils bâtissent un grand centre. Votre …e6 prépare …d5 pour le frapper.",
+        "example": "Votre dame a repris et reste active. Avec …e6 vous êtes prêt pour …d5 dès qu'ils jouent d4."
+      },
+      "open": {
+        "name": "d4 : la Sicilienne ouverte",
+        "you": "Ils ouvrent le centre. Votre pion c peut maintenant s'échanger contre leur pion d : ce marché, c'est la Sicilienne.",
+        "plan": "…cxd4, puis votre …Cf6 attaque e4 avec gain de temps. Après Cc3, …a6 contrôle b5 et prépare …e5 ou …b5.",
+        "watch": "Leur cavalier en d4 sera fort. Attaquez e4 avec …Cf6 avant qu'ils aient le temps d'attaquer.",
+        "example": "Chacun de vos coups a servi : l'échange, un cavalier avec gain de temps et …a6, le coup Najdorf."
+      },
+      "najdorf-bc4": {
+        "name": "Fc4 : leur fou vise f7",
+        "you": "Leur fou vise f7 et e6. Il est fort, mais en l'air en c4 : votre pion b peut le chasser avec gain de temps.",
+        "plan": "…e6 ferme la diagonale, puis …Fe7 et …b5 ! attaque le fou. …Fb7 et le roque complètent votre installation.",
+        "watch": "Sacrifices en e6 : Cf5 ou Fxe6 quand votre roi est encore au centre. Roquez vite.",
+        "example": "…b5 gagne de l'espace avec gain de temps, et vous roquez avant que leurs sacrifices en e6 ne marchent."
+      },
+      "najdorf-be2": {
+        "name": "Fe2 : la Najdorf tranquille",
+        "you": "Ils se développent calmement et n'attaquent pas. Vous pouvez chasser leur cavalier de d4 et prendre votre part du centre.",
+        "plan": "…e5 ! renvoie le cavalier. Puis …Fe7, …O-O et …Fe6, et quand tout est sorti, …d5 vous libère.",
+        "watch": "Le trou d5 : leur cavalier ou leur fou veut s'y installer. Couvrez-le avec …Fe6 et votre cavalier de f6.",
+        "example": "Vous développez tout et prenez en f4. Ensuite …Cc6 et …d5 ouvrent le centre à vos conditions."
+      },
+      "najdorf-be3": {
+        "name": "Fe3 : l'attaque anglaise",
+        "you": "Ils prévoient f3, Dd2, grand roque et une avalanche avec g4. C'est une course : votre jeu vient à l'aile dame.",
+        "plan": "…e5, …Fe6, …Fe7 et roque, puis …Cbd7 et …b5. Vos pions et la colonne c foncent sur leur roi.",
+        "watch": "g4–g5 chasse votre cavalier de f6, puis d5 tombe entre leurs mains. Chaque temps compte : ne tergiversez pas.",
+        "example": "Rois sur des ailes opposées : ils poussent g4, et votre …b5 doit arriver aussi vite."
+      },
+      "alapin-be2": {
+        "name": "Fe2 : ils défont votre clouage",
+        "you": "Ils se déclouent calmement et continuent de garder d4. Leur pion d est isolé : c'est votre cible à long terme.",
+        "plan": "…e6, …Cf6, …Fe7 et roque. Puis accumulez sur d4 avec vos tours sur les colonnes d et c.",
+        "watch": "Cc3 attaque votre dame avec gain de temps. Ayez …Dd6 ou …Da5 prêts pour qu'elle s'écarte en sécurité.",
+        "example": "Votre dame va en d6 et garde un œil sur d4. Votre fou maintient le clouage, et le pion isolé reste une cible."
+      },
+      "alapin-nc3": {
+        "name": "Cc3 : ils attaquent votre dame",
+        "you": "Leur cavalier de f3 garde encore d4, et il est cloué. Éliminez-le d'abord : votre dame peut attendre un coup.",
+        "plan": "…Fxf3 ! Si gxf3, votre dame prend d4 et leurs pions sont brisés. Si Cxd5, …Fxd1 reprend leur dame.",
+        "watch": "Après Cxd5 Fxd1, Cc7+ fourchette votre roi et votre tour. Jouez …Rd7, puis sauvez votre fou avec …Fh5.",
+        "example": "Ils reprennent avec le pion, et vous gagnez d4. Vous avez un pion de plus et leurs pions sont brisés."
+      }
     }
   }
 }

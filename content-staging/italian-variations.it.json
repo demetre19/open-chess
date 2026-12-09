@@ -1,0 +1,83 @@
+{
+  "variations": {
+    "italian": {
+      "root": {
+        "you": "Il tuo alfiere in c4 fissa f7, la casa più debole del loro campo. Ogni tua mossa sviluppa un pezzo o colpisce il centro.",
+        "plan": "e4, Cf3, Ac4, poi c3 e d4 per prendere il centro. Arrocca presto; se giocano …Cf6, il tuo Cg5 colpisce f7."
+      },
+      "bc5": {
+        "name": "…Ac5: copiano il tuo alfiere",
+        "you": "Il loro alfiere guarda f2 come il tuo guarda f7. Ma sta dove un pedone in d4 può attaccarlo: il tuo centro guadagna tempo.",
+        "plan": "c3, poi d4: il tuo pedone attacca e5 e l'alfiere di c5 insieme. Dopo …exd4 cxd4 …Ab4+, Cc3 e arrocco.",
+        "watch": "…Cf6 attaccando il tuo pedone e4 mentre costruisci. Non difenderlo passivamente: prima viene d4.",
+        "example": "I tuoi pedoni prendono il centro guadagnando tempo. Dopo …Ab4+, Cc3 offre un pedone per finire lo sviluppo in fretta."
+      },
+      "be7": {
+        "name": "…Ae7: giocano sul sicuro",
+        "you": "Il loro alfiere si nasconde in e7: nessuna pressione su f2, nessuna lotta per d4. Il centro è libero, prendilo tu.",
+        "plan": "d4 subito. Dopo …exd4, Cxd4, Cc3 e arrocco: i tuoi pezzi prendono spazio, i loro restano stretti.",
+        "watch": "…Cf6 attaccando e4 quando il centro si apre. Cc3 lo difende prima che tu arrocchi.",
+        "example": "Il tuo cavallo si piazza in d4, sviluppi e arrocchi. Hai più spazio; loro devono trovare un piano."
+      },
+      "d6": {
+        "name": "…d6: chiudono il loro alfiere",
+        "you": "…d6 chiude il loro alfiere camposcuro dietro il proprio pedone. Sono solidi ma lenti: puoi aprire il centro adesso.",
+        "plan": "d4! Dopo …exd4, Cxd4, Cc3 e arrocco. I tuoi pezzi escono in fretta; i loro restano stretti dietro d6.",
+        "example": "Stesso piano che contro …Ae7: cavallo in d4, Cc3, arrocco. Hai più spazio e il gioco più facile."
+      },
+      "g6": {
+        "name": "…g6: fianchettano",
+        "you": "Vogliono …Ag7 per colpire il tuo centro da lontano, ma …g6 ha speso una mossa fuori dal centro. Usa quel tempo per prenderlo.",
+        "plan": "c3 e d4. Se catturano, riprendi cxd4: i tuoi pedoni stanno affiancati in d4 ed e4. Poi Cc3 e arrocco.",
+        "watch": "…Ag7 punta dritto su d4. Riprendi con il pedone c così d4 ha sempre un difensore.",
+        "example": "Due pedoni affiancati in d4 ed e4: il loro alfiere di g7 sbatte contro un muro. Cc3 completa il tuo sviluppo."
+      },
+      "bxc3": {
+        "name": "…Axc3: prendono il tuo cavallo",
+        "you": "Hanno preso il tuo cavallo in c3, ma il loro cavallo in e4 e l'alfiere in c3 sono sospesi. Colpiscili prima che si riorganizzino.",
+        "plan": "d5! attacca il cavallo di c6. Se …Af6, Te1 e Txe4: la tua torre recupera il pezzo sulla colonna e aperta.",
+        "watch": "Non riprendere in c3 per riflesso: …d5 chiuderebbe il tuo alfiere e i loro pezzi si districherebbero.",
+        "example": "La tua torre recupera il pezzo in e4 e Ag5 rinforza l'inchiodatura. Il loro re è ancora al centro."
+      },
+      "nxc3": {
+        "name": "…Cxc3: cambiano in c3",
+        "you": "Hanno preso il tuo cavallo; ora bxc3 attacca il loro alfiere in b4. Se prendono anche la tua torre in a1, il loro re resta al centro.",
+        "plan": "bxc3. Se …Axc3, Aa3! impedisce l'arrocco, poi Te1+: la tua torre e i tuoi alfieri danno la caccia al re.",
+        "watch": "…d5 è la loro risposta migliore: attacca il tuo alfiere in c4. Prendi prima l'alfiere b4 con cxb4, poi scacco in e1.",
+        "example": "Hanno preso una torre, ma Aa3 ha tenuto il loro re al centro. Te1+ e Axe7 lo aprono: recuperi molto di più."
+      },
+      "two-knights": {
+        "name": "…Cf6: i Due Cavalli",
+        "you": "Attaccano il tuo pedone e4 invece di copiarti. Ma solo il loro re difende f7, e non ha ancora arroccato.",
+        "plan": "Cg5! Il tuo cavallo e il tuo alfiere colpiscono f7 insieme. La loro risposta migliore è …d5, che ti regala un pedone.",
+        "watch": "…Cxe4 se perdi tempo: il tuo pedone e4 non ha ancora un difensore."
+      },
+      "d5": {
+        "name": "…d5: bloccano il tuo alfiere",
+        "you": "Ti danno un pedone per tagliare la linea c4–f7. Prendilo: exd5 tiene aperte le linee mentre il loro re è al centro.",
+        "plan": "exd5. Se …Ca5, scacco con Ab5+; se …Cxd5, il tuo cavallo cattura in f7."
+      },
+      "na5": {
+        "name": "…Ca5: inseguono il tuo alfiere",
+        "you": "Il loro cavallo ha lasciato il centro per attaccare il tuo alfiere. Hai un pedone in più: tieni al sicuro alfiere e pedone.",
+        "plan": "Ab5+ c6, dxc6 bxc6, poi Ae2: il tuo alfiere è al sicuro e i tuoi pezzi escono prima che colpiscano.",
+        "watch": "…h6 ed …e4 cacciano il tuo cavallo in g5. Torna in f3, poi salta in e5.",
+        "example": "Tieni il pedone in più. Cacciano il tuo cavallo, ma atterra in e5, un forte avamposto centrale."
+      },
+      "traxler": {
+        "name": "…Ac5: l'azzardo Traxler",
+        "you": "Ignorano f7 e puntano invece il tuo f2. Il tuo alfiere cattura in f7 con scacco prima che parta il loro attacco.",
+        "plan": "Axf7+! Dopo …Re7, Ac4 indietro: il tuo re è al sicuro, hai un pedone in più e il loro re non potrà mai arroccare.",
+        "watch": "Cxf7 è allettante ma porta a …Axf2+ e a un attacco selvaggio sul tuo re. Prendi con l'alfiere.",
+        "example": "Il loro re è bloccato in e7 e non arroccherà mai. Hai un pedone pulito in più e tutti i pezzi al sicuro."
+      },
+      "fried-liver": {
+        "name": "…Cxd5: dentro il Fegato Fritto",
+        "you": "Il loro cavallo ha ripreso in d5, lasciando f7 difeso solo dal re. Sacrifica il tuo cavallo e tira fuori quel re.",
+        "plan": "Cxf7! Rxf7, poi Df3+ attacca il re e il cavallo d5. Cc3 aggiunge il tuo terzo attaccante su d5.",
+        "watch": "…Re6 per tenere d5: il loro re resta in mezzo. Continua ad aggiungere attaccanti su d5, senza cambiarli.",
+        "example": "Il loro re è bloccato in e6 a difendere d5. Cc3 aumenta la pressione, arrocchi e la tua torre si unisce alla caccia."
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "variations": {
+    "french": {
+      "root": {
+        "you": "Il tuo pedone e6 sostiene d5, così il loro pedone e4 si scontra con un muro solido. Il prezzo: il tuo alfiere c8 resta dietro i tuoi pedoni.",
+        "plan": "Giochi …e6 e …d5, poi …c5 colpisce d4, la base della loro catena. Più tardi …f6 può colpirne la testa in e5."
+      },
+      "nc3": {
+        "name": "Cc3: il cavallo difende e4",
+        "you": "Il loro cavallo difende e4, ma sta sulla diagonale del loro re. Lo inchiodi e smette di essere un vero difensore.",
+        "plan": "…Ab4! Se spingono e5, colpisci d4 con …c5. Se Ce2, prendi in e4. Se a3, prendi in c3 e raddoppi i loro pedoni.",
+        "watch": "e5 per guadagnare spazio e togliere f6 al tuo cavallo. La tua risposta è sempre la stessa: …c5 contro il loro pedone d4.",
+        "example": "Contro e5 colpisci d4 con …c5, raddoppi i loro pedoni c e metti il cavallo in e7, dove non blocca nulla."
+      },
+      "nd2": {
+        "name": "Cd2: la Tarrasch",
+        "you": "Il loro cavallo in d2 difende e4 ma non ti dà nulla da inchiodare e non preme su d5. Puoi colpire d4 subito.",
+        "plan": "…c5! poi …Cc6. Se cambiano in d5, riprendi con il pedone e: il tuo alfiere c8 è libero e i tuoi pezzi escono in fretta.",
+        "watch": "Ab5 che inchioda il tuo cavallo c6, poi dxc5. Non aggrapparti a c5: riprendi con l'alfiere e continua a svilupparti.",
+        "example": "Dopo il cambio in d5 il tuo gioco si apre: alfiere in d6, poi …Cge7 e arrocco. I tuoi pezzi sono liberi."
+      },
+      "advance": {
+        "name": "e5: la Spinta",
+        "you": "Il loro pedone e5 prende spazio e toglie f6 al tuo cavallo. Ma d4 lo sostiene, e d4 è la base che puoi attaccare.",
+        "plan": "…c5 subito, poi …Cc6 e …Db6: tre colpi su d4, e la tua donna punta anche b2.",
+        "watch": "c3 e Cf3 per sostenere d4. Continua ad aggiungere attaccanti: più tardi …Ch6-f5 ne porta uno in più.",
+        "example": "Strato dopo strato: il tuo pedone, il tuo cavallo e la tua donna colpiscono d4, e la donna punta anche il loro pedone b2."
+      },
+      "exchange": {
+        "name": "exd5: la variante di cambio",
+        "you": "Cambiano il centro per una partita tranquilla. Dopo …exd5 il tuo alfiere c8 è libero e la posizione è pari: puoi giocare per vincere.",
+        "plan": "…exd5, poi …Cc6, …Ad6, …Cge7 e arrocco. Il tuo cavallo in e7 può saltare in f5 o g6.",
+        "watch": "Copiare le loro mosse per sempre porta alla patta. Rompi la simmetria con pezzi attivi, o arrocca sull'altro lato.",
+        "example": "Il tuo cavallo va in e7, non in f6: evita l'inchiodatura Ag5 e può raggiungere f5 o g6. Poi arrocchi."
+      },
+      "ne2": {
+        "name": "Ce2: evitano l'inchiodatura",
+        "you": "Il loro cavallo inchiodato in c3 non difende davvero e4, e il cavallo in e2 non lo difende affatto. Il tuo …dxe4 lo prende e basta.",
+        "plan": "…dxe4. Se a3, prendi in c3 e gioca …Cc6: il tuo cavallo colpisce d4 e il tuo pedone in più in e4 li soffoca.",
+        "watch": "Dg4 che attacca g7. Non difenderlo: …Cxd4! e se Dxg7, …Cxc2+ e …Dd3 è matto.",
+        "example": "La loro donna va a prendere g7, ma …Cxd4 colpisce c2. Il loro re è ancora al centro, così il tuo attacco arriva prima."
+      },
+      "winawer": {
+        "name": "e5: la Winawer con la spinta",
+        "you": "Bloccano il centro con e5. Il loro cavallo in c3 è ancora inchiodato, quindi d4 ha poco sostegno: colpiscilo ora.",
+        "plan": "…c5! Se a3, prendi in c3: i loro pedoni c doppiati diventano i tuoi bersagli. Poi …Ce7 e arrocco.",
+        "watch": "Dg4 che attacca g7 quando il tuo alfiere camposcuro non c'è più. Arrocca, e rispondi ad Ad3 con …f5 per tagliare h7 all'alfiere.",
+        "example": "Contro Dg4 arrocchi. Quando Ad3 punta h7, …f5 è il tuo firewall: blocca l'alfiere e attacca e5."
+      },
+      "bd3": {
+        "name": "Ad3: offrono d4",
+        "you": "Il loro alfiere in d3 nasconde un trucco: prendi d4 troppo presto e Ab5+ apre la loro donna sulla tua. Prima copri b5.",
+        "plan": "…cxd4, cxd4, poi …Ad7! Toglie b5. Ora d4 è tuo: …Cxd4 e …Dxd4 ti fanno vincere il loro pedone centrale.",
+        "watch": "Ab5+ appena la tua donna arriva in d4 con b5 libero: la loro donna in d1 allora prende la tua.",
+        "example": "Con b5 coperto, d4 cade e sei in vantaggio di un pedone. Hanno un po' di gioco in cambio: finisci lo sviluppo con calma."
+      },
+      "be2": {
+        "name": "Ae2: un alfiere tranquillo",
+        "you": "Il loro alfiere in e2 non aggiunge nulla a d4. Hai tempo per portare un altro attaccante prima che arrocchino.",
+        "plan": "…cxd4 cxd4, poi …Ch6 e …Cf5: il bordo è una scala, e da f5 il tuo cavallo si unisce all'attacco su d4.",
+        "watch": "Axh6 per raddoppiarti i pedoni. Prima prendi b2 con la donna, poi …gxh6: il loro alfiere camposcuro è sparito per sempre.",
+        "example": "Il tuo cavallo arriva in f5. Ora due cavalli e la tua donna colpiscono d4, e loro devono continuare a difenderlo."
+      }
+    }
+  }
+}

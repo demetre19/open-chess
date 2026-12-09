@@ -1,0 +1,101 @@
+{
+  "variations": {
+    "sicilian": {
+      "root": {
+        "you": "Na e4 odpowiadasz …c5: boczny pion uderza w d4. Jeśli wymieni się na ich piona d, zachowujesz dwa piony centralne i półotwartą linię c.",
+        "plan": "Linie otwarte: …d6, …cxd4, …Sf6, …a6, potem …e5. Boczne warianty: uderz w centrum przez …d5 albo zbuduj swój mur przez …g6."
+      },
+      "closed": {
+        "name": "Sc3: zamykają Sycylijkę",
+        "you": "Unikają d4, więc twoja linia c jeszcze się nie otwiera. Nikt cię nie pogania: twoje figury najpierw walczą o d4.",
+        "plan": "…Sc6, …g6, …Gg7 i …d6: twój goniec przeczesuje długą przekątną. Potem …e6 i …Sge7 albo …Wb8 i …b5.",
+        "watch": "f4 i f5: rzucają piony na twojego króla. Miej …e6 w gotowości, żeby f5 nigdy nie przyszło za darmo.",
+        "example": "Twój lustrzany układ: skoczek na c6, goniec na g7, pion na d6. Twój długi goniec już naciska d4 i ich skoczka na c3."
+      },
+      "nf3": {
+        "name": "Sf3: główna droga",
+        "you": "Ich skoczek wspiera d4, więc otwarte centrum nadchodzi. Pilnujesz e5 i zostawiasz sobie wszystkie opcje.",
+        "plan": "…d6 już teraz. Jeśli przyjdzie d4, bijesz …cxd4, potem …Sf6 atakuje e4, a …a6 daje ci Najdorfa.",
+        "watch": "Gb5+: szach, by wymienić gońce i ominąć twoje główne linie. Zasłoń przez …Gd7.",
+        "example": "Twój Najdorf w siedmiu ruchach: linia c jest półotwarta, twój skoczek atakuje e4, a …a6 pilnuje b5."
+      },
+      "wing": {
+        "name": "b4: gambit skrzydłowy",
+        "you": "Oddają pion skrzydłowy, by odciągnąć twojego piona c od d4. Ich ruchy idą na brzeg, nie do centrum.",
+        "plan": "Bij …cxb4, potem …d5! Otwierasz centrum, gdy ich figury stoją w domu, a twój hetman odbija na d5.",
+        "watch": "a3: chcą wymienić twój pion b4 i otworzyć linie. Zignoruj to i uderz przez …d5.",
+        "example": "Zatrzymujesz piona, twój hetman rządzi na d5, a …e5 zajmuje centrum, które zostawili puste."
+      },
+      "alapin": {
+        "name": "c3: Alapin",
+        "you": "Chcą d4 z pionem za plecami. c3 kosztuje ich tempo i zabiera c3 ich skoczkowi: masz czas, by uderzyć pierwszy.",
+        "plan": "Uderz pierwszy przez …d5! Po exd5 twój hetman odbija, potem …cxd4, …Sc6 i …Gg4 naciskają d4.",
+        "watch": "Sc3: gdy twój hetman stoi na d5, ich skoczek wychodzi z tempem. Miej gotowe bezpieczne pole.",
+        "example": "Ich pion d4 jest teraz izolowany. Twój skoczek go atakuje, a goniec wiąże skoczka, który go broni."
+      },
+      "morra": {
+        "name": "d4: gambit Smitha-Morry",
+        "you": "Oferują piona za szybkość. Możesz go wziąć, ale od teraz każdy twój ruch musi rozwijać albo bronić.",
+        "plan": "…cxd4 i …dxc3, potem twój mur: …Sc6, …d6, …e6, …Sf6, …Ge7 i roszada. Nigdy nie goń trzeciego piona.",
+        "watch": "Gc4 celuje w f7, potem He2 i Wd1 przeciw twojemu pionowi d6. …e6 tępi gońca.",
+        "example": "Zatrzymujesz jednego piona i budujesz mur d6–e6. Ich goniec na c4 gryzie teraz granit."
+      },
+      "grand-prix": {
+        "name": "f4: Grand Prix",
+        "you": "Celują pionami w twojego króla, ale f4 osłabia ich własnego króla i zostawia ci d4. Bez paniki.",
+        "plan": "…Sc6, …g6, …Gg7 i …d6: twój mur na ciemnych polach. Twój goniec na g7 chroni króla i patrzy na d4.",
+        "watch": "Gb5 i Gxc6: dublują ci piony. Przyjmij to; para gońców i otwarte linie ci to wynagrodzą.",
+        "example": "Twój mur stoi, zanim zacznie się ich szturm. Twój król zroszuje za gońcem, który pilnuje każdego ciemnego pola."
+      },
+      "moscow": {
+        "name": "Gb5+: szach moskiewski",
+        "you": "Unikają otwartej Sycylijki i proponują wymianę gońców. Przyjmij: nie tracisz czasu i stoisz solidnie.",
+        "plan": "…Gd7, potem odbij hetmanem na d7. Dalej …Sc6, …Sf6 i …e6, a później …d5 cię uwalnia.",
+        "watch": "c3 i d4: budują duże centrum. Twoje …e6 szykuje …d5, by w nie uderzyć.",
+        "example": "Twój hetman odbił i został aktywny. Z …e6 jesteś gotów na …d5, gdy tylko zagrają d4."
+      },
+      "open": {
+        "name": "d4: otwarta Sycylijka",
+        "you": "Otwierają centrum. Twój pion c może teraz wymienić się na ich piona d: ta wymiana to właśnie Sycylijka.",
+        "plan": "…cxd4, potem twoje …Sf6 atakuje e4 z tempem. Po Sc3 …a6 pilnuje b5 i szykuje …e5 lub …b5.",
+        "watch": "Ich skoczek na d4 będzie silny. Zaatakuj e4 przez …Sf6, zanim zdążą atakować.",
+        "example": "Każdy twój ruch miał zadanie: wymiana, skoczek z tempem i …a6, ruch Najdorfa."
+      },
+      "najdorf-bc4": {
+        "name": "Gc4: ich goniec celuje w f7",
+        "you": "Ich goniec patrzy na f7 i e6. Jest silny, ale luźny na c4: twój pion b może go przegonić z tempem.",
+        "plan": "…e6 zamyka przekątną, potem …Ge7 i …b5! atakuje gońca. …Gb7 i roszada kończą twój układ.",
+        "watch": "Ofiary na e6: Sf5 lub Gxe6, gdy twój król jest jeszcze w centrum. Roszuj szybko.",
+        "example": "…b5 zyskuje przestrzeń z tempem, a ty roszujesz, zanim ich ofiary na e6 zadziałają."
+      },
+      "najdorf-be2": {
+        "name": "Ge2: spokojny Najdorf",
+        "you": "Rozwijają się spokojnie i nie atakują. Możesz już przegonić ich skoczka z d4 i wziąć swoją część centrum.",
+        "plan": "…e5! odsyła skoczka. Potem …Ge7, …O-O i …Ge6, a gdy wszystko wyjdzie, …d5 cię uwalnia.",
+        "watch": "Dziura na d5: ich skoczek lub goniec chce tam stanąć. Pilnuj jej przez …Ge6 i skoczka z f6.",
+        "example": "Rozwijasz wszystko i bijesz na f4. Potem …Sc6 i …d5 otwierają centrum na twoich warunkach."
+      },
+      "najdorf-be3": {
+        "name": "Ge3: atak angielski",
+        "you": "Planują f3, Hd2, długą roszadę i szturm przez g4. To wyścig: twoja gra przychodzi na skrzydle hetmańskim.",
+        "plan": "…e5, …Ge6, …Ge7 i roszada, potem …Sbd7 i …b5. Twoje piony i linia c idą na ich króla.",
+        "watch": "g4–g5 przegania twojego skoczka z f6, a wtedy d5 wpada w ich ręce. Liczy się każde tempo: nie przestawiaj figur.",
+        "example": "Królowie na przeciwnych skrzydłach: pchają g4, a twoje …b5 musi przyjść równie szybko."
+      },
+      "alapin-be2": {
+        "name": "Ge2: zdejmują twoje związanie",
+        "you": "Spokojnie zdejmują związanie i dalej pilnują d4. Ich pion d jest izolowany: to twój długofalowy cel.",
+        "plan": "…e6, …Sf6, …Ge7 i roszada. Potem nacieraj na d4 wieżami z linii d i c.",
+        "watch": "Sc3 atakuje twojego hetmana z tempem. Miej gotowe …Hd6 lub …Ha5, żeby bezpiecznie odszedł.",
+        "example": "Twój hetman idzie na d6 i dalej pilnuje d4. Goniec utrzymuje związanie, a izolowany pion zostaje celem."
+      },
+      "alapin-nc3": {
+        "name": "Sc3: atakują twojego hetmana",
+        "you": "Ich skoczek z f3 nadal broni d4 i jest związany. Najpierw go usuń: twój hetman może poczekać jeden ruch.",
+        "plan": "…Gxf3! Jeśli gxf3, twój hetman bierze d4, a ich piony są rozbite. Jeśli Sxd5, …Gxd1 odbiera ich hetmana.",
+        "watch": "Po Sxd5 Gxd1 Sc7+ widłuje twojego króla i wieżę. Zagraj …Kd7, potem ratuj gońca przez …Gh5.",
+        "example": "Odbijają pionem, a ty wygrywasz d4. Masz piona więcej, a ich piony są rozbite."
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "variations": {
+    "french": {
+      "root": {
+        "you": "Twój pion e6 podpiera d5, więc ich pion e4 trafia na solidny mur. Cena: twój goniec c8 stoi za twoimi własnymi pionami.",
+        "plan": "Grasz …e6 i …d5, potem …c5 uderza w d4, podstawę ich łańcucha. Później …f6 może uderzyć w jego czoło na e5."
+      },
+      "nc3": {
+        "name": "Sc3: skoczek broni e4",
+        "you": "Ich skoczek broni e4, ale stoi na przekątnej ich króla. Wiążesz go i przestaje być prawdziwym obrońcą.",
+        "plan": "…Gb4! Jeśli pchną e5, uderzasz w d4 przez …c5. Jeśli Se2, bijesz na e4. Jeśli a3, bijesz na c3 i dublujesz im piony.",
+        "watch": "e5, by zyskać przestrzeń i odebrać twojemu skoczkowi f6. Twoja odpowiedź jest zawsze ta sama: …c5 w ich pion d4.",
+        "example": "Przeciw e5 uderzasz w d4 przez …c5, dublujesz im piony c i stawiasz skoczka na e7, gdzie niczego nie zasłania."
+      },
+      "nd2": {
+        "name": "Sd2: wariant Tarrascha",
+        "you": "Ich skoczek na d2 broni e4, ale nie daje ci nic do związania i nie naciska d5. Możesz od razu uderzyć w d4.",
+        "plan": "…c5! a potem …Sc6. Jeśli wymienią na d5, odbij pionem e: twój goniec c8 jest wolny, a twoje figury szybko wychodzą.",
+        "watch": "Gb5 wiążący twojego skoczka c6, potem dxc5. Nie trzymaj się c5: odbij gońcem i rozwijaj się dalej.",
+        "example": "Po wymianie na d5 twoja gra się otwiera: goniec na d6, potem …Sge7 i roszada. Twoje figury są wolne."
+      },
+      "advance": {
+        "name": "e5: wariant zaawansowany",
+        "you": "Ich pion e5 zabiera przestrzeń i odbiera twojemu skoczkowi f6. Ale d4 go podtrzymuje, a d4 to podstawa, którą możesz atakować.",
+        "plan": "…c5 od razu, potem …Sc6 i …Hb6: trzy uderzenia w d4, a twój hetman celuje też w b2.",
+        "watch": "c3 i Sf3, by podeprzeć d4. Dokładaj atakujących: później …Sh6-f5 dokłada jeszcze jednego.",
+        "example": "Warstwa po warstwie: twój pion, skoczek i hetman uderzają w d4, a hetman celuje też w ich pion b2."
+      },
+      "exchange": {
+        "name": "exd5: wariant wymienny",
+        "you": "Wymieniają centrum dla spokojnej gry. Po …exd5 twój goniec c8 jest wolny, a pozycja równa: możesz grać o wygraną.",
+        "plan": "…exd5, potem …Sc6, …Gd6, …Sge7 i roszada. Twój skoczek z e7 może skoczyć na f5 lub g6.",
+        "watch": "Kopiowanie ich ruchów w nieskończoność prowadzi do remisu. Przełam symetrię aktywnymi figurami albo zroszuj na drugie skrzydło.",
+        "example": "Twój skoczek idzie na e7, nie na f6: unika związania Gg5 i może dojść na f5 lub g6. Potem roszujesz."
+      },
+      "ne2": {
+        "name": "Se2: unikają związania",
+        "you": "Ich związany skoczek na c3 nie broni naprawdę e4, a skoczek z e2 nie broni go wcale. Twoje …dxe4 po prostu go bierze.",
+        "plan": "…dxe4. Jeśli a3, bij na c3 i graj …Sc6: twój skoczek uderza w d4, a twój dodatkowy pion na e4 ich krępuje.",
+        "watch": "Hg4 z atakiem na g7. Nie broń go: …Sxd4! a jeśli Hxg7, …Sxc2+ i …Hd3 to mat.",
+        "example": "Ich hetman idzie po g7, ale …Sxd4 uderza w c2. Ich król wciąż stoi w centrum, więc twój atak dochodzi pierwszy."
+      },
+      "winawer": {
+        "name": "e5: wariant Winawera z e5",
+        "you": "Zamykają centrum przez e5. Ich skoczek na c3 jest wciąż związany, więc d4 ma mało wsparcia: uderzasz w nie teraz.",
+        "plan": "…c5! Jeśli a3, bij na c3: ich zdublowane piony c stają się twoimi celami. Potem …Se7 i roszada.",
+        "watch": "Hg4 z atakiem na g7, gdy twojego czarnopolowego gońca już nie ma. Zroszuj, a na Gd3 odpowiedz …f5, by odciąć gońca od h7.",
+        "example": "Przeciw Hg4 roszujesz. Gdy Gd3 celuje w h7, …f5 to twoja zapora: blokuje gońca i atakuje e5."
+      },
+      "bd3": {
+        "name": "Gd3: oferują d4",
+        "you": "Ich goniec na d3 kryje pułapkę: weź d4 za wcześnie, a Gb5+ odsłoni ich hetmana na twojego. Najpierw kryjesz b5.",
+        "plan": "…cxd4, cxd4, potem …Gd7! Odbiera b5. Teraz d4 jest twoje: …Sxd4 i …Hxd4 zdobywają dla ciebie ich centralnego piona.",
+        "watch": "Gb5+ w chwili, gdy twój hetman stanie na d4 przy wolnym b5: ich hetman z d1 bije wtedy twojego.",
+        "example": "Gdy b5 jest pokryte, d4 pada i masz piona więcej. Mają za to trochę gry: spokojnie dokończ rozwój."
+      },
+      "be2": {
+        "name": "Ge2: spokojny goniec",
+        "you": "Ich goniec na e2 nic nie dodaje do d4. Masz czas, by sprowadzić jeszcze jednego atakującego, zanim zroszują.",
+        "plan": "…cxd4 cxd4, potem …Sh6 i …Sf5: brzeg to schody, a z f5 twój skoczek dołącza do ataku na d4.",
+        "watch": "Gxh6, by zdublować ci piony. Najpierw weź hetmanem b2, potem …gxh6: ich czarnopolowy goniec zniknął na dobre.",
+        "example": "Twój skoczek ląduje na f5. Teraz dwa skoczki i twój hetman uderzają w d4, a oni muszą go dalej bronić."
+      }
+    }
+  }
+}
