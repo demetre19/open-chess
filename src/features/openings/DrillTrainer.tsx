@@ -261,7 +261,8 @@ export default function DrillTrainer() {
       own.push(uciArrow(drill.correctArrow, 'green'))
       if (drill.frozen) own.push(uciArrow(drill.frozen.wrong, 'red'))
     }
-    return [...own, ...(vc?.shapes ?? [])].length ? [...own, ...(vc?.shapes ?? [])] : undefined
+    // an empty array, never undefined: chessground only wipes drawn shapes when it is told to
+    return [...own, ...(vc?.shapes ?? [])]
   }, [drill.correctArrow, drill.phase, drill.frozen, vc?.shapes])
 
   // a miss inside a variation brings its teaching back next time
