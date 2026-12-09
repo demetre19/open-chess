@@ -109,7 +109,7 @@ export interface VariationCoachState {
  * Everything a training surface needs to host the coach. `shapes` is merged into the board's
  * shapes: the plan in green, their threat in red, only while the learner asked to see them.
  */
-export function useVariationCoach(system: string | null, fens: string[]): VariationCoachState | null {
+export function useVariationCoach(system: string | null, fens: string[], opts?: { passive?: boolean }): VariationCoachState | null {
   const ev = useMemo(() => (system && fens.length ? variationEvent(system, fens) : null), [system, fens])
   const v = system ? variationsOf(system) : null
   const node = ev?.spot.node ?? null
@@ -126,13 +126,13 @@ export function useVariationCoach(system: string | null, fens: string[]): Variat
   if (ev && eventKey && eventKey !== handled) {
     setHandled(eventKey)
     const seen = node ? (seenCache.get(system!)?.[node.id] ?? 0) : 0
-    if (shouldSpeak(ev.entered, ev.justLeft, seen)) setOpen(true)
+    if (!opts?.passive && shouldSpeak(ev.entered, ev.justLeft, seen)) setOpen(true)
   }
   // an entry counts once per arrival at the node's position, never per render; counting is
   // fire-and-forget and has no visual effect, so it may be async
   const counted = useRef('')
   useEffect(() => {
-    if (!ev || !system || !node || !ev.entered) return
+    if (!ev || !system || !node || !ev.entered || opts?.passive) return
     const key = `${system}:${node.id}:${epd(fenOf(node))}`
     if (counted.current === key) return
     counted.current = key

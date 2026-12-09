@@ -27,6 +27,7 @@ import { teachingSquares } from './visualAids'
 import { shuffled } from './quizOrder'
 import { MethodCard, ShowMe } from './ShowMe'
 import { useWalk } from './useWalk'
+import { useVariationCoach, VariationCoach } from './VariationCoach'
 import { kvGet, kvSet } from '../../db/db'
 import { lessonItems, markMissed } from './practice'
 import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
@@ -275,6 +276,25 @@ export default function LessonPlayer() {
     onDone: () => stepComplete(),
   })
   const state: State = line ? puzzleState(pz.status) : practiceState
+  // the variation coach follows the walk: the positions the line has reached so far, matched
+  // against the system's tree. Passive here — the walk itself is already the teacher — but the
+  // chip names the variation and its plan is one tap away
+  const walkFens = useMemo(() => {
+    if (!walkStep) return []
+    try {
+      const c = new Chess(walkStep.fen)
+      const out = [c.fen()]
+      for (const san of walkStep.line.split(/\s+/).filter(Boolean).slice(0, (wk.lastPly ?? -1) + 1)) {
+        c.move(san)
+        out.push(c.fen())
+      }
+      return out
+    } catch {
+      return []
+    }
+  }, [walkStep, wk.lastPly])
+  const variationCoach = useVariationCoach(walkStep && lesson.system ? lesson.system : null, walkFens, { passive: true })
+
   const board = line
     ? pz
     : walkStep
@@ -309,8 +329,8 @@ export default function LessonPlayer() {
   // a quiz asks on a plain board — its arrows would give the answer away — and explains only after a wrong pick
   const drawn = step && (step.kind === 'concept' || (step.kind === 'quiz' && quizMissed) || (step.kind === 'puzzle' && state === 'stepDone')) ? step : null
   const shapes = useMemo(
-    () =>
-      practiceArrow
+    () => {
+      const own = practiceArrow
         ? [uciArrow(practiceArrow.uci, 'green')]
         : walkStep
           ? wk.shapes
@@ -318,8 +338,11 @@ export default function LessonPlayer() {
             ? [uciArrow(pz.frozen.wrong, 'red')]
             : line && pz.shown
               ? [uciArrow(pz.shown.from + pz.shown.to, 'green')]
-              : drawn?.arrows?.map((a) => uciArrow(a.uci, BRUSH[a.tone])),
-    [walkStep, wk.shapes, drawn, line, pz.shown, pz.frozen, practiceArrow],
+              : drawn?.arrows?.map((a) => uciArrow(a.uci, BRUSH[a.tone]))
+      const all = [...(own ?? []), ...(variationCoach?.shapes ?? [])]
+      return all.length ? all : undefined
+    },
+    [walkStep, wk.shapes, drawn, line, pz.shown, pz.frozen, practiceArrow, variationCoach?.shapes],
   )
   const boardHighlights = useMemo(() => {
     // endgame geometry drawn on the board: the queen's box, the pawn's square
@@ -774,6 +797,11 @@ export default function LessonPlayer() {
                         <BoardNotesSwitch />
                       </span>
                     </div>
+                    {variationCoach && (
+                      <div className="mt-2">
+                        <VariationCoach coach={variationCoach} side={step.side} />
+                      </div>
+                    )}
                     {wk.run > 1 && (
                       <p className="pop mt-2 rounded-lg bg-danger/10 px-3 py-1.5 text-sm font-bold text-fg" data-testid="walk-again">
                         {t('lessons.walk.again', { run: wk.run })}
