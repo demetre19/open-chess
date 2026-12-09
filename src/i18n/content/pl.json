@@ -22703,6 +22703,154 @@
         "watch": "Hetman na c3 celuje w a5 i g7: miej gotowe …Wc8 i …Kf8–…Kg8, żeby nic nie wisiało.",
         "example": "Wygrali parę gońców, ale ich hetman siedzi na polu, którego chce ich własny skoczek. Struktura tu bije materiał."
       }
+    },
+    "dutch": {
+      "root": {
+        "you": "Białe zajmują centrum d4. Twoja odpowiedź jest zawsze ta sama: f5, walka o e4 od pierwszego ruchu.",
+        "plan": "Grasz …f5, …Sf6, a potem wybierasz: Leningrad (…g6 i przełamanie …e5) albo Stonewall (…e6, …d5, Se4)."
+      },
+      "bg5": {
+        "name": "…Gg5: celują w twojego skoczka",
+        "you": "Pomijają centrum, żeby dokuczać twojemu skoczkowi z g5. Na razie nic nie gryzie — twój skoczek wciąż jest na g8.",
+        "plan": "Grasz …g6, …Gg7, roszada: spokojna powłoka. Potem …h6 każe ich goncowi wybrać, zanim ruszy twój skoczek.",
+        "watch": "…Sf6 zaprasza Gxf6, co podwaja twoje piony f. Najpierw dokończ powłokę; …h6 zmusi gońca do wyboru.",
+        "example": "Najpierw powłoka, potem skoczek: …h6 każe ich goncowi wybrać pole przed …Sf6."
+      },
+      "nc3": {
+        "name": "…Sc3: przygotowują e4",
+        "you": "Rozwijają się z groźbą: skoczek wspiera e4, a ich własny pion c jest zablokowany. Twoje zadanie: trzymać e4 pod kontrolą.",
+        "plan": "Grasz …Sf6. Jeśli zwiążą go Gg5, …d5! — pion bierze centrum, a goniec traci cel.",
+        "watch": "Gg5 grozi Gxf6, co podwaja twoje piony. …d5! bierze centrum i rozbraja związanie.",
+        "example": "Związanie przychodzi i …d5 na nie odpowiada: twój pion bierze centrum, a ich goniec tylko patrzy."
+      },
+      "nf3": {
+        "name": "…Sf3: cichy początek",
+        "you": "Rozwijają się bez walki o e4. Na razie żadnych groźb — wolny ruch na zbudowanie twojej struktury.",
+        "plan": "Grasz …Sf6, które kontroluje e4. Potem powłoka Leningrad: …g6, …Gg7, roszada, …d6 — wszystko celuje w …e5.",
+        "watch": "Ich skoczek już kontroluje e5 — pole, którego chce twoje przełamanie. …d6 i …He8 budują wsparcie."
+      },
+      "c4": {
+        "name": "…c4: klasyczna główna",
+        "you": "Biorą przestrzeń na skrzydle hetmańskim i kontrolują d5, ale d4 straciło obrońcę. Ty najpierw budujesz, potem uderzasz.",
+        "plan": "Grasz …Sf6, potem powłokę: …g6, …Gg7, roszada. Twoje figury celują w centrum, zanim oni się ustawią.",
+        "watch": "Sc3 i e4 to ich plan. Twój pion f pilnuje e4 — pchnięte za wcześnie, po prostu traci piona."
+      },
+      "staunton": {
+        "name": "…e4: gambit Stauntona",
+        "you": "Staunton: e4 uderza w twojego samotnego piona f5 i kupuje im otwarte linie. Weź piona — to pożyczka.",
+        "plan": "Bierzesz …fxe4, potem rozwijasz się pełną parą. Gdy f3 kopnie, …d5! oddaje go za centrum.",
+        "watch": "f3 przyjdzie rozsadzić centrum. Ich szybkość jest niebezpieczna — odpowiadaj rozwojem, nie chciwością.",
+        "example": "Weź raz, rozwijaj się szybko — a gdy f3 kopnie, …d5 oddaje piona za solidne centrum."
+      },
+      "krejcik": {
+        "name": "…g4: natychmiastowy cios",
+        "you": "g4 dźga twojego samotnego piona f5. Weź atakującego: pion to pożyczka, nie łup.",
+        "plan": "Bierzesz …fxg4. Gdy przyjdzie h3, …d5! buduje twoje centrum zamiast wiecznie strzec łupu.",
+        "watch": "h3 zaraz, uderza w twojego samotnego piona. Trzymanie się go oddaje im tempo za tempem.",
+        "example": "Weź raz; odpowiedz na h3 przez …d5. Jeśli odbiorą, twój goniec zabierze go z powrotem."
+      },
+      "bf4": {
+        "name": "…Gf4: goniec patrzy na c7",
+        "you": "Ich goniec patrzy na c7 wzdłuż długiej przekątnej. Jeden twój ruch pionem zamyka te drzwi.",
+        "plan": "Grasz …g6, …Gg7, …d6 — powłoka, a …d6 jednym ruchem blokuje przekątną c7. Potem roszada.",
+        "watch": "Gd3 zaraz uderzyłby w twojego piona f5, dopóki jest sam — …g6 najpierw daje mu ochroniarza."
+      },
+      "nf3c4": {
+        "name": "…c4: przestrzeń, potem marzenie e4",
+        "you": "Przestrzeń i kontrola d5 dla nich, ale jeszcze bez ataku na f5. Najpierw twoja powłoka.",
+        "plan": "Grasz …g6, …Gg7, roszada. Trzymaj e4 pod kontrolą przez całą drogę: skoczek i pion f celują tam.",
+        "watch": "Sc3, potem e4 — ich marzenie. Pchnięte nieostrożnie, e4 traci piona: Sxe4, a twój pion f odbija.",
+        "example": "Najpierw powłoka. Ich pchnięcie e4 i tak wpada na Sxe4 — pion zdobyty, a twój pion f trafia do centrum."
+      },
+      "nf3g3": {
+        "name": "…g3: fianchettują",
+        "you": "Fianchettują: ich goniec będzie patrzył na twoje skrzydło królewskie długą przekątną. Odpowiadasz tym samym.",
+        "plan": "Kopiujesz: …g6, …Gg7, roszada. Potem …d6 i …He8 — wszystko celuje w przełamanie …e5.",
+        "watch": "Gg2 patrzy na twoje skrzydło królewskie całą partię. Przełamanie …e5 odbija ich własną przekątną na b2.",
+        "example": "Powłoka Leningrad, potem hetman za centrum: zaraz przyjdzie …e5, a twój goniec się obudzi."
+      },
+      "c4nc3": {
+        "name": "…Sc3: e4 w jednym ruchu",
+        "you": "Skoczek wspiera e4 — ich wymarzone centrum jest w jednym ruchu. Twój pion f i skoczek wciąż je pilnują.",
+        "plan": "Grasz …g6, …Gg7, roszada. Dokończ rozwój; ich pchnięcie e4 tylko cię karmi.",
+        "watch": "Jeśli przyjdzie e4, weź: Sxe4! Dwie twoje figury atakują piona, jeden skoczek go broni.",
+        "example": "Pchają e4 na twojego piona f i skoczka: Sxe4 zdobywa piona i sadzi twojego w centrum."
+      },
+      "c4g3": {
+        "name": "…g3: fianchetto, najpierw c4",
+        "you": "Ten sam pomysł fianchetto, tylko z c4 zagrane najpierw. Budują długą przekątną — ty budujesz swoją.",
+        "plan": "Kopiujesz: …g6, …Gg7, roszada. Potem …d6 i …He8, cała powłoka celuje w przełamanie …e5.",
+        "watch": "Ich Gg2 pojedzie się w pojedynek z twoim na długiej przekątnej. …e5 otwiera twoją stronę na b2.",
+        "example": "Ta sama powłoka, inna kolejność: roszada, …d6, …He8 — wszystko celuje w przełamanie …e5."
+      }
+    },
+    "vienna": {
+      "root": {
+        "you": "Odkładasz Sf3: skoczek broni e4, a f4, Hg4 i spokojny rozwój wciąż są w grze.",
+        "plan": "Grasz e4, Sc3, a potem wybierasz po ich ustawieniu: f4 przeciw …Sf6, Hg4 przeciw kopiującym, Gc4 i d3 przeciw spokojnym liniom."
+      },
+      "bc5": {
+        "name": "…Gc5: ich goniec patrzy na f2",
+        "you": "Ich goniec celuje w f2, zanim w ogóle wyjdzie skoczek. Bez fajerwerków — wygrywasz lepszym rozwojem.",
+        "plan": "Gc4, d3, Sf3 i roszada. Trzymaj f4 w zapasie: przy bezpiecznym królu linia f otworzy się w twoim tempie.",
+        "watch": "…Sf6 atakuje e4 — bez paniki, twój skoczek go broni. W tej linii nie ma pułapek: cała twoja przewaga to lepszy rozwój.",
+        "example": "Spokojna droga: odpowiedz gońcem, trzymaj centrum zwarte, roszuj — potem pomyśl o f4, gdy król jest bezpieczny."
+      },
+      "copy": {
+        "name": "…Sc6: kopiują ciebie",
+        "you": "Kopiują twój układ i bronią e5 — ale lustro pęka: bez skoczka na f3 Hg4 wyskakuje pierwsze.",
+        "plan": "Gc4. Jeśli skopiują przez …Gc5, Hg4! uderza w g7, zanim uporządkują skrzydło króla — karzesz kopiowanie.",
+        "watch": "…Gc5 dopełnia kopię — to moment, w którym Hg4 działa, bo ich g7 jest bez obrony.",
+        "example": "Kopiują gońca, ty skaczesz Hg4; jeśli wezmą f2 z szachem, hetman wpadł w sieć."
+      },
+      "gambit": {
+        "name": "…Sf6: zaproszenie do gambita",
+        "you": "Rozwijają się i atakują e4 — i wpadają w gambita wiedeńskiego: ich skoczek f6 to cel twojego kopnięcia e5.",
+        "plan": "f4! Uderza w e5 i otwiera linię f, zanim twój skoczek w ogóle ruszy. Ich najlepsze to …d5 — walczysz w centrum.",
+        "watch": "…exf4: jeśli wezmą, e5! kopie skoczka — pion był przynętą, nie prezentem.",
+        "example": "Ich najlepsza riposta to …d5. Odbierasz, skaczą na e4, a Hf3 od razu atakuje intruza."
+      },
+      "c6": {
+        "name": "…c6: przygotowują …d5",
+        "you": "Ruch wydany na plan …d5, nie na rozwój. Karzesz od razu: centrum jest do wzięcia.",
+        "plan": "d4! Po …exd4 twój hetman siada w środku; potem Gf4 wali w cofnięty pion d6.",
+        "watch": "…Sc6 uderza w twojego hetmana — każde wycofanie trzyma cię z przodu, a ich pion c6 nadal blokuje własne …d5.",
+        "example": "Wymieniają się w pasywny mur: twój hetman jest w centrum, Gf4 celuje w słabe d6, a ty roszujesz długo pierwszy."
+      },
+      "d6": {
+        "name": "…d6: solidny mur",
+        "you": "Wzmacniają e5 i omijają wszystkie pułapki. Tu nie ma nokautu — wygrywasz lepszym rozwojem.",
+        "plan": "Sf3, Gc4, d3 i roszada. Trzymaj f4 w kieszeni: przy bezpiecznym królu linia f otworzy się w twoim tempie.",
+        "watch": "…Gg4: jeśli później zwiążą twojego Sf3, h3 go kopie i otworzy linię twojej wieży.",
+        "example": "Tu bez sztuczek: rozwijaj, roszuj, i trzymaj f4 na czas, gdy linia f naprawdę będzie mogła się otworzyć."
+      },
+      "wrong": {
+        "name": "…Sc6: bierne odrzucenie",
+        "you": "Odrzucają bez walki: e5 wciąż wisi, a ich skoczek musi ruszyć znowu — bierzesz z tempem.",
+        "plan": "fxe5! Skoczek musi odebrać, a d4 uderza znowu, gdy przejmujesz całe centrum.",
+        "example": "Skoczek biegnie dwa razy, a twoje piony wciąż nadchodzą: d4, potem e5 — przestrzeń, tempo, wielkie centrum."
+      },
+      "main": {
+        "name": "…d5: prawdziwa walka",
+        "you": "Ich najlepsze: uderzyć w centrum, zanim je utrwalisz, oddając piona za aktywność. Przyjmujesz walkę.",
+        "plan": "fxe5! Jeśli …Sxe4, Hf3 od razu atakuje intruza; po …Sxc3, bxc3 — brzydkie piony, które budują twój łańcuch d4.",
+        "watch": "…Sxe4 i …Sxc3: wymieniają, zanim skoczek wpadnie w pułapkę — odbierz pionem b, żeby d4 żyło.",
+        "example": "Wymieniają intruza, odbudowujesz przez bxc3, a gdy …c5 uderza w łańcuch, Hg3 przenosi cel na g7."
+      },
+      "decline": {
+        "name": "…d6: poprawne odrzucenie",
+        "you": "Poprawny sposób odrzucenia: solidny, bez sztuczek. Nokautu tu nie będzie — przewyższ ich rozwojem.",
+        "plan": "Sf3, Gb5, d3 i roszada. Potem linia f: twoja wieża nią włada, gdy twoje lekkie figury wyjdą.",
+        "watch": "…exf4: nawet jeśli wezmą później, e5! i tak kopie skoczka — idee gambita nigdy nie umierają do końca.",
+        "example": "Poprawne odrzucenie nie daje nokautu: rozwijaj, roszuj najpierw — linia f jest na potem, gdy figury wyjdą."
+      },
+      "accepted": {
+        "name": "…exf4: biorą przynętę",
+        "you": "Ten pion nigdy nie był darmowy: wzięcie kosztuje czas i centrum. Twoje kopnięcie e5 odsyła skoczka do domu.",
+        "plan": "e5! Ich skoczek nie ma pola do przodu. Sf3 blokuje …Hh4+, potem d4 — budujesz centrum, które pion kupił.",
+        "watch": "…d6 bije twój wysunięty pion e5 — d4 go podtrzymuje i domyka centrum.",
+        "example": "Skoczek nie ma pola do przodu i wlecze się do domu. Sf3 blokuje szach z h4, potem d4 buduje centrum."
+      }
     }
   }
 }

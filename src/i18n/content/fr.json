@@ -22716,6 +22716,154 @@
         "watch": "La dame en c3 vise a5 et g7 : gardez …Tc8 et …Rf8–…Rg8 prêts pour que rien ne pend.",
         "example": "Ils ont gagné la paire de fous, mais leur dame s'assoit sur la case que leur propre cavalier veut. La structure bat le matériel."
       }
+    },
+    "dutch": {
+      "root": {
+        "you": "Ils prennent le centre avec d4. Votre réponse est toujours la même : f5, la lutte pour e4 dès le premier coup.",
+        "plan": "Vous jouez …f5, …Cf6, puis vous choisissez : Leningrad (…g6 et la rupture …e5) ou Stonewall (…e6, …d5, Ce4)."
+      },
+      "bg5": {
+        "name": "…Fg5 : ils visent votre cavalier",
+        "you": "Ils zappent le centre pour embêter votre cavalier depuis g5. Rien ne mord encore — votre cavalier est toujours en g8.",
+        "plan": "Vous jouez …g6, …Fg7, roque : la coquille tranquille. Puis …h6 demande au fou de choisir avant que votre cavalier ne bouge.",
+        "watch": "…Cf6 invite Fxf6, qui double vos pions f. Finissez la coquille d'abord ; …h6 force le fou à choisir.",
+        "example": "La coquille d'abord, le cavalier ensuite : …h6 force leur fou à choisir une case avant …Cf6."
+      },
+      "nc3": {
+        "name": "…Cc3 : ils préparent e4",
+        "you": "Ils développent avec une menace : le cavalier soutient e4, pendant que leur propre pion c est bloqué. À vous de garder e4 couverte.",
+        "plan": "Vous jouez …Cf6. S'ils l'épinglent avec Fg5, …d5 ! — le pion prend le centre et le fou n'a plus de cible.",
+        "watch": "Fg5 menace Fxf6, qui double vos pions. …d5 ! prend le centre et l'épingle ne pique plus.",
+        "example": "L'épingle arrive et …d5 y répond : votre pion prend le centre pendant que leur fou regarde."
+      },
+      "nf3": {
+        "name": "…Cf3 : le début tranquille",
+        "you": "Ils se développent sans se battre pour e4. Aucune menace pour l'instant — un coup libre pour bâtir votre structure.",
+        "plan": "Vous jouez …Cf6, qui couvre e4. Puis la coquille Leningrad : …g6, …Fg7, roque, …d6 — tout vise …e5.",
+        "watch": "Leur cavalier couvre déjà e5 — la case que veut votre rupture. …d6 et …De8 construisent l'appui."
+      },
+      "c4": {
+        "name": "…c4 : la principale classique",
+        "you": "Ils prennent de l'espace à l'aile dame et contrôlent d5, mais d4 a perdu un défenseur. Vous construisez d'abord, frappez ensuite.",
+        "plan": "Vous jouez …Cf6, puis la coquille : …g6, …Fg7, roque. Vos pièces pointent vers le centre avant qu'ils ne s'installent.",
+        "watch": "Cc3 puis e4, voilà leur plan. Votre pion f garde e4 — poussé trop tôt, il perd simplement un pion."
+      },
+      "staunton": {
+        "name": "…e4 : le gambit Staunton",
+        "you": "Le Staunton : e4 frappe votre pion f5 en l'air et leur achète des lignes ouvertes. Prenez le pion — c'est un prêt.",
+        "plan": "Vous prenez avec …fxe4, puis vous développez à toute vitesse. Quand f3 attaque, …d5 ! le rend contre le centre.",
+        "watch": "f3 arrive pour ouvrir le centre en grand. Leur vitesse est le danger — répondez par le développement, pas par l'avidité.",
+        "example": "Prenez une fois, développez vite — et quand f3 attaque, …d5 rend le pion contre un centre solide."
+      },
+      "krejcik": {
+        "name": "…g4 : l'attaque immédiate",
+        "you": "g4 poignarde votre pion f5, resté seul. Prenez l'attaquant : le pion est un prêt, pas un trophée.",
+        "plan": "Vous capturez avec …fxg4. Quand h3 arrive, …d5 ! bâtit votre centre au lieu de garder le butin pour toujours.",
+        "watch": "h3 ensuite, qui attaque votre pion en l'air. S'y accrocher leur offre tempo sur tempo.",
+        "example": "Prenez une fois ; répondez h3 par …d5. S'ils reprennent, votre fou le reprend à son tour."
+      },
+      "bf4": {
+        "name": "…Ff4 : le fou vise c7",
+        "you": "Leur fou regarde c7 par la grande diagonale. Un coup de pion de votre part lui ferme cette porte.",
+        "plan": "Vous jouez …g6, …Fg7, …d6 — la coquille, et …d6 bloque la diagonale de c7 d'un coup. Puis le roque.",
+        "watch": "Fd3 ensuite frapperait votre pion f5 pendant qu'il est seul — …g6 lui donne d'abord un garde du corps."
+      },
+      "nf3c4": {
+        "name": "…c4 : l'espace, puis le rêve e4",
+        "you": "Espace et contrôle de d5 pour eux, mais pas encore d'attaque sur f5. Votre coquille passe d'abord.",
+        "plan": "Vous jouez …g6, …Fg7, roque. Gardez e4 couverte tout du long : votre cavalier et votre pion f pointent tous deux là.",
+        "watch": "Cc3 puis e4, leur rêve. Poussé imprudemment, e4 perd un pion : Cxe4, et votre pion f reprend.",
+        "example": "La coquille d'abord. Leur poussée e4 tombe quand même sur Cxe4 — un pion gagné, et votre pion f finit au centre."
+      },
+      "nf3g3": {
+        "name": "…g3 : ils fianchettent",
+        "you": "Ils fianchettent : leur fou regardera votre aile roi par la grande diagonale. Vous répondez pareil.",
+        "plan": "Vous les copiez : …g6, …Fg7, roque. Puis …d6 et …De8 — tout pointe vers la rupture …e5.",
+        "watch": "Fg2 regarde votre aile roi toute la partie. La rupture …e5 renvoie leur propre diagonale vers b2.",
+        "example": "La coquille Leningrad, puis la dame derrière le centre : vient ensuite …e5, et votre fou se réveille."
+      },
+      "c4nc3": {
+        "name": "…Cc3 : e4 à un coup",
+        "you": "Le cavalier soutient e4 — leur centre de rêve est à un coup. Votre pion f et votre cavalier le gardent encore.",
+        "plan": "Vous jouez …g6, …Fg7, roque. Finissez le développement ; leur poussée e4 ne fait que vous nourrir.",
+        "watch": "Si e4 vient, prenez : Cxe4 ! Deux de vos pièces attaquent le pion, un cavalier le défend.",
+        "example": "Ils poussent e4 contre votre pion f et votre cavalier : Cxe4 gagne le pion et plante le vôtre au centre."
+      },
+      "c4g3": {
+        "name": "…g3 : le fianchetto, c4 d'abord",
+        "you": "Même idée de fianchetto, avec c4 joué d'abord. Ils bâtissent la grande diagonale — vous la vôtre aussi.",
+        "plan": "Vous copiez : …g6, …Fg7, roque. Puis …d6 et …De8, toute la coquille visant la rupture …e5.",
+        "watch": "Leur Fg2 se battra en duel avec le vôtre sur la grande diagonale. …e5 ouvre votre côté vers b2.",
+        "example": "Même coquille, autre ordre : roque, …d6, …De8 — tout vise la rupture …e5."
+      }
+    },
+    "vienna": {
+      "root": {
+        "you": "Vous retardez Cf3 : le cavalier garde e4 pendant que f4, Dg4 et le développement calme restent au menu.",
+        "plan": "Vous jouez e4, Cc3, puis vous choisissez selon leur structure : f4 contre …Cf6, Dg4 contre les imitateurs, Fc4 et d3 contre les lignes tranquilles."
+      },
+      "bc5": {
+        "name": "…Fc5 : leur fou vise f2",
+        "you": "Leur fou fixe f2 avant même que leur cavalier ne sorte. Pas de feu d'artifice ici — vous gagnez en développant mieux.",
+        "plan": "Fc4, d3, Cf3 et roque. Gardez f4 en réserve : roi en sécurité, la colonne f s'ouvre à votre rythme.",
+        "watch": "…Cf6 attaque e4 — pas de panique, votre cavalier le défend. Aucun piège dans cette ligne : votre seul avantage, c'est le développement.",
+        "example": "La route tranquille : répondez au fou, gardez le centre compact, roquez — puis pensez à f4, roi en sécurité."
+      },
+      "copy": {
+        "name": "…Cc6 : ils vous copient",
+        "you": "Ils imitent votre structure et défendent e5 — mais le miroir se fissure : sans cavalier en f3, Dg4 saute en premier.",
+        "plan": "Fc4. S'ils copient avec …Fc5, Dg4 ! frappe g7 avant que leur aile roi soit organisée — vous punissez la copie.",
+        "watch": "…Fc5 achève la copie — c'est le moment où Dg4 fonctionne, car leur g7 est sans défense.",
+        "example": "Ils copient le fou, vous sautez Dg4 ; s'ils prennent f2 avec échec, la dame est entrée dans un filet."
+      },
+      "gambit": {
+        "name": "…Cf6 : l'invitation au gambit",
+        "you": "Ils se développent et attaquent e4 — et tombent dans le Gambit viennois : leur cavalier en f6 est la cible de votre e5.",
+        "plan": "f4 ! Cela frappe e5 et ouvre la colonne f avant même que votre cavalier ne bouge. Leur meilleur coup est …d5 — vous vous battez au centre.",
+        "watch": "…exf4 : s'ils prennent, e5 ! chasse le cavalier — le pion était un appât, pas un cadeau.",
+        "example": "Leur meilleure riposte est …d5. Vous reprenez, ils sautent en e4, et Df3 attaque l'intrus aussitôt."
+      },
+      "c6": {
+        "name": "…c6 : ils préparent …d5",
+        "you": "Un coup dépensé pour préparer …d5, pas pour se développer. Vous punissez aussitôt : le centre est à prendre.",
+        "plan": "d4 ! Après …exd4 votre dame s'installe au centre ; Ff4 ensuite se rue sur le pion arriéré d6.",
+        "watch": "…Cc6 attaque votre dame — n'importe quelle retraite vous garde devant, et leur pion c6 bloque toujours leur propre …d5.",
+        "example": "Ils échangent vers un mur passif : votre dame est centrale, Ff4 vise le faible d6, et vous roquez long en premier."
+      },
+      "d6": {
+        "name": "…d6 : le mur solide",
+        "you": "Ils renforcent e5 et esquivent tous les pièges. Aucun knockout ici — vous gagnez en développant mieux.",
+        "plan": "Cf3, Fc4, d3 et roque. Gardez f4 en poche : roi en sécurité, la colonne f s'ouvre à votre rythme.",
+        "watch": "…Fg4 : s'ils clouent votre Cf3 plus tard, h3 le chasse et ouvre la colonne de votre tour.",
+        "example": "Aucun truc ici : développez, roquez, et gardez f4 prêt pour quand la colonne f pourra vraiment s'ouvrir."
+      },
+      "wrong": {
+        "name": "…Cc6 : le refus passif",
+        "you": "Ils refusent sans lutter : e5 reste en l'air et leur cavalier doit bouger encore — vous prenez avec tempo.",
+        "plan": "fxe5 ! Le cavalier doit reprendre, et d4 le frappe encore pendant que vous prenez tout le centre.",
+        "example": "Le cavalier court deux fois et vos pions continuent d'avancer : d4, puis e5 — espace, tempo, un énorme centre."
+      },
+      "main": {
+        "name": "…d5 : la vraie lutte",
+        "you": "Leur meilleur coup : frapper le centre avant que vous ne le consolidiez, en rendant le pion pour l'activité. Vous acceptez la lutte.",
+        "plan": "fxe5 ! Si …Cxe4, Df3 attaque l'intrus aussitôt ; après …Cxc3, bxc3 — des pions moches qui bâtissent votre chaîne d4.",
+        "watch": "…Cxe4 et …Cxc3 : ils échangent avant que le cavalier ne soit piégé — reprenez avec le pion b pour garder d4 vivant.",
+        "example": "Ils échangent l'intrus, vous reconstruisez avec bxc3, et quand …c5 frappe la chaîne, Dg3 change de cible vers g7."
+      },
+      "decline": {
+        "name": "…d6 : le refus correct",
+        "you": "La bonne façon de refuser : solide, sans truc. Vous ne gagnerez pas par knockout — dépassez-les au développement.",
+        "plan": "Cf3, Fb5, d3 et roque. Puis la colonne f : votre tour la domine dès que vos pièces mineures sont sorties.",
+        "watch": "…exf4 : s'ils prennent plus tard, e5 ! chasse toujours le cavalier — les idées du gambit ne meurent jamais tout à fait.",
+        "example": "Le refus correct ne donne pas de knockout : développez, roquez d'abord — la colonne f attend que vos pièces soient sorties."
+      },
+      "accepted": {
+        "name": "…exf4 : ils prennent l'appât",
+        "you": "Le pion n'a jamais été gratuit : le prendre perd du temps et le centre. Votre e5 renvoie le cavalier à la maison.",
+        "plan": "e5 ! Leur cavalier n'a aucune case en avant. Cf3 empêche …Dh4+, puis d4 — vous bâtissez le centre que le pion a acheté.",
+        "watch": "…d6 attaque votre e5 avancé — d4 le soutient et achève le centre.",
+        "example": "Le cavalier n'a aucune case en avant et rentre à pas lourds. Cf3 parate l'échec de h4, puis d4 bâtit le centre."
+      }
     }
   }
 }

@@ -1,0 +1,72 @@
+{
+  "variations": {
+    "vienna": {
+      "root": {
+        "you": "Ritardi Cf3: il cavallo difende e4 mentre f4, Dg4 e lo sviluppo tranquillo restano sul tavolo.",
+        "plan": "Giochi e4, Cc3, poi scegli in base alla loro struttura: f4 contro …Cf6, Dg4 contro chi copia, Ac4 e d3 contro le linee tranquille."
+      },
+      "bc5": {
+        "name": "…Ac5: il loro alfiere guarda f2",
+        "you": "Il loro alfiere fissa f2 prima ancora che il cavallo esca. Niente fuochi d'artificio: vinci sviluppando meglio.",
+        "plan": "Ac4, d3, Cf3 e arrocco. Tieni f4 in riserva: col re al sicuro, la colonna f si apre a tuo tempo.",
+        "watch": "…Cf6 attacca e4 — niente panico, il tuo cavallo lo difende. Qui non ci sono trappole: il tuo vantaggio è sviluppare meglio.",
+        "example": "La strada tranquilla: rispondi all'alfiere, tieni il centro compatto, arrocca — poi pensa a f4 col re al sicuro."
+      },
+      "copy": {
+        "name": "…Cc6: copiano te",
+        "you": "Imitano la tua struttura e difendono e5 — ma lo specchio si crepa: senza cavallo in f3, Dg4 salta fuori per primo.",
+        "plan": "Ac4. Se copiano con …Ac5, Dg4! colpisce g7 prima che il loro lato re sia organizzato — punisci la copia.",
+        "watch": "…Ac5 completa la copia — è il momento in cui Dg4 funziona, perché il loro g7 è indifeso.",
+        "example": "Copiano l'alfiere, salti con Dg4; se prendono f2 con scacco, la donna è entrata in una rete."
+      },
+      "gambit": {
+        "name": "…Cf6: l'invito al gambetto",
+        "you": "Sviluppano e attaccano e4 — e cadono nel Gambitto Viennese: il loro cavallo in f6 è il bersaglio del tuo calcio e5.",
+        "plan": "f4! Colpisce e5 e apre la colonna f prima ancora che il tuo cavallo muova. La loro risposta migliore è …d5 — combatti al centro.",
+        "watch": "…exf4: se lo prendono, e5! caccia il cavallo — il pedone era esca, non un regalo.",
+        "example": "La loro contromossa migliore è …d5. Riprendi, saltano in e4, e Df3 attaca subito l'intruso."
+      },
+      "c6": {
+        "name": "…c6: preparano …d5",
+        "you": "Una mossa spesa per preparare …d5, non per svilupparsi. La punisci subito: il centro è da prendere.",
+        "plan": "d4! Dopo …exd4 la tua donna si siede al centro; poi Af4 si abbatte sul pedone arretrato d6.",
+        "watch": "…Cc6 colpisce la tua donna — qualsiasi ritirata ti tiene avanti, e il loro pedone c6 blocca ancora il loro …d5.",
+        "example": "Cambiano verso un muro passivo: la tua donna è centrale, Af4 punta il debole d6, e arrocchi lungo per primo."
+      },
+      "d6": {
+        "name": "…d6: il muro solido",
+        "you": "Rinforzano e5 e schivano ogni trappola. Qui non esiste il ko — vinci sviluppando meglio.",
+        "plan": "Cf3, Ac4, d3 e arrocco. Tieni f4 in tasca: col re al sicuro, la colonna f si apre a tuo tempo.",
+        "watch": "…Ag4: se inchiodano il tuo Cf3 più avanti, h3 lo caccia e apre la colonna della tua torre.",
+        "example": "Niente trucchi: sviluppa, arrocca, e tieni f4 pronto per quando la colonna f potrà davvero aprirsi."
+      },
+      "wrong": {
+        "name": "…Cc6: il rifiuto passivo",
+        "you": "Rifiutano senza combattere: e5 resta libero e il loro cavallo deve muovere di nuovo — prendi con tempo.",
+        "plan": "fxe5! Il cavallo deve riprendere, e d4 lo colpisce di nuovo mentre ti impossessi di tutto il centro.",
+        "example": "Il cavallo corre due volte e i tuoi pedoni continuano ad arrivare: d4, poi e5 — spazio, tempo, un centro enorme."
+      },
+      "main": {
+        "name": "…d5: la vera lotta",
+        "you": "La loro mossa migliore: colpire il centro prima che tu lo consolidi, restituendo il pedone per attività. Accetti la lotta.",
+        "plan": "fxe5! Se …Cxe4, Df3 attaca subito l'intruso; dopo …Cxc3, bxc3 — pedoni brutti che costruiscono la tua catena d4.",
+        "watch": "…Cxe4 e …Cxc3: cambiano prima che il cavallo venga intrappolato — riprendi col pedone b per tenere vivo d4.",
+        "example": "Cambiano l'intruso, ricostruisci con bxc3 e, quando …c5 colpisce la catena, Dg3 cambia bersaglio su g7."
+      },
+      "decline": {
+        "name": "…d6: il rifiuto corretto",
+        "you": "Il modo corretto di rifiutare: solido, senza trucchi. Non vincerai per ko — superali nello sviluppo.",
+        "plan": "Cf3, Ab5, d3 e arrocco. Poi la colonna f: la tua torre la domina quando i tuoi pezzi minori sono fuori.",
+        "watch": "…exf4: se lo prendono più avanti, e5! caccia comunque il cavallo — le idee del gambetto non muoiono mai del tutto.",
+        "example": "Il rifiuto corretto non dà ko: sviluppa, arrocca prima — la colonna f è per dopo, quando i pezzi sono fuori."
+      },
+      "accepted": {
+        "name": "…exf4: prendono l'esca",
+        "you": "Il pedone non è mai stato gratis: prenderlo perde tempo e centro. Il tuo calcio e5 rimanda il cavallo a casa.",
+        "plan": "e5! Il loro cavallo non ha case in avanti. Cf3 impedisce …Dh4+, poi d4 — costruisci il centro che il pedone ha comprato.",
+        "watch": "…d6 colpisce il tuo e5 avanzato — d4 lo sostiene e completa il centro.",
+        "example": "Il cavallo non ha case in avanti e torna a casa a fatica. Cf3 para lo scacco di h4, poi d4 costruisce il centro."
+      }
+    }
+  }
+}

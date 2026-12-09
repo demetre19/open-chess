@@ -1,0 +1,72 @@
+{
+  "variations": {
+    "vienna": {
+      "root": {
+        "you": "Odkładasz Sf3: skoczek broni e4, a f4, Hg4 i spokojny rozwój wciąż są w grze.",
+        "plan": "Grasz e4, Sc3, a potem wybierasz po ich ustawieniu: f4 przeciw …Sf6, Hg4 przeciw kopiującym, Gc4 i d3 przeciw spokojnym liniom."
+      },
+      "bc5": {
+        "name": "…Gc5: ich goniec patrzy na f2",
+        "you": "Ich goniec celuje w f2, zanim w ogóle wyjdzie skoczek. Bez fajerwerków — wygrywasz lepszym rozwojem.",
+        "plan": "Gc4, d3, Sf3 i roszada. Trzymaj f4 w zapasie: przy bezpiecznym królu linia f otworzy się w twoim tempie.",
+        "watch": "…Sf6 atakuje e4 — bez paniki, twój skoczek go broni. W tej linii nie ma pułapek: cała twoja przewaga to lepszy rozwój.",
+        "example": "Spokojna droga: odpowiedz gońcem, trzymaj centrum zwarte, roszuj — potem pomyśl o f4, gdy król jest bezpieczny."
+      },
+      "copy": {
+        "name": "…Sc6: kopiują ciebie",
+        "you": "Kopiują twój układ i bronią e5 — ale lustro pęka: bez skoczka na f3 Hg4 wyskakuje pierwsze.",
+        "plan": "Gc4. Jeśli skopiują przez …Gc5, Hg4! uderza w g7, zanim uporządkują skrzydło króla — karzesz kopiowanie.",
+        "watch": "…Gc5 dopełnia kopię — to moment, w którym Hg4 działa, bo ich g7 jest bez obrony.",
+        "example": "Kopiują gońca, ty skaczesz Hg4; jeśli wezmą f2 z szachem, hetman wpadł w sieć."
+      },
+      "gambit": {
+        "name": "…Sf6: zaproszenie do gambita",
+        "you": "Rozwijają się i atakują e4 — i wpadają w gambita wiedeńskiego: ich skoczek f6 to cel twojego kopnięcia e5.",
+        "plan": "f4! Uderza w e5 i otwiera linię f, zanim twój skoczek w ogóle ruszy. Ich najlepsze to …d5 — walczysz w centrum.",
+        "watch": "…exf4: jeśli wezmą, e5! kopie skoczka — pion był przynętą, nie prezentem.",
+        "example": "Ich najlepsza riposta to …d5. Odbierasz, skaczą na e4, a Hf3 od razu atakuje intruza."
+      },
+      "c6": {
+        "name": "…c6: przygotowują …d5",
+        "you": "Ruch wydany na plan …d5, nie na rozwój. Karzesz od razu: centrum jest do wzięcia.",
+        "plan": "d4! Po …exd4 twój hetman siada w środku; potem Gf4 wali w cofnięty pion d6.",
+        "watch": "…Sc6 uderza w twojego hetmana — każde wycofanie trzyma cię z przodu, a ich pion c6 nadal blokuje własne …d5.",
+        "example": "Wymieniają się w pasywny mur: twój hetman jest w centrum, Gf4 celuje w słabe d6, a ty roszujesz długo pierwszy."
+      },
+      "d6": {
+        "name": "…d6: solidny mur",
+        "you": "Wzmacniają e5 i omijają wszystkie pułapki. Tu nie ma nokautu — wygrywasz lepszym rozwojem.",
+        "plan": "Sf3, Gc4, d3 i roszada. Trzymaj f4 w kieszeni: przy bezpiecznym królu linia f otworzy się w twoim tempie.",
+        "watch": "…Gg4: jeśli później zwiążą twojego Sf3, h3 go kopie i otworzy linię twojej wieży.",
+        "example": "Tu bez sztuczek: rozwijaj, roszuj, i trzymaj f4 na czas, gdy linia f naprawdę będzie mogła się otworzyć."
+      },
+      "wrong": {
+        "name": "…Sc6: bierne odrzucenie",
+        "you": "Odrzucają bez walki: e5 wciąż wisi, a ich skoczek musi ruszyć znowu — bierzesz z tempem.",
+        "plan": "fxe5! Skoczek musi odebrać, a d4 uderza znowu, gdy przejmujesz całe centrum.",
+        "example": "Skoczek biegnie dwa razy, a twoje piony wciąż nadchodzą: d4, potem e5 — przestrzeń, tempo, wielkie centrum."
+      },
+      "main": {
+        "name": "…d5: prawdziwa walka",
+        "you": "Ich najlepsze: uderzyć w centrum, zanim je utrwalisz, oddając piona za aktywność. Przyjmujesz walkę.",
+        "plan": "fxe5! Jeśli …Sxe4, Hf3 od razu atakuje intruza; po …Sxc3, bxc3 — brzydkie piony, które budują twój łańcuch d4.",
+        "watch": "…Sxe4 i …Sxc3: wymieniają, zanim skoczek wpadnie w pułapkę — odbierz pionem b, żeby d4 żyło.",
+        "example": "Wymieniają intruza, odbudowujesz przez bxc3, a gdy …c5 uderza w łańcuch, Hg3 przenosi cel na g7."
+      },
+      "decline": {
+        "name": "…d6: poprawne odrzucenie",
+        "you": "Poprawny sposób odrzucenia: solidny, bez sztuczek. Nokautu tu nie będzie — przewyższ ich rozwojem.",
+        "plan": "Sf3, Gb5, d3 i roszada. Potem linia f: twoja wieża nią włada, gdy twoje lekkie figury wyjdą.",
+        "watch": "…exf4: nawet jeśli wezmą później, e5! i tak kopie skoczka — idee gambita nigdy nie umierają do końca.",
+        "example": "Poprawne odrzucenie nie daje nokautu: rozwijaj, roszuj najpierw — linia f jest na potem, gdy figury wyjdą."
+      },
+      "accepted": {
+        "name": "…exf4: biorą przynętę",
+        "you": "Ten pion nigdy nie był darmowy: wzięcie kosztuje czas i centrum. Twoje kopnięcie e5 odsyła skoczka do domu.",
+        "plan": "e5! Ich skoczek nie ma pola do przodu. Sf3 blokuje …Hh4+, potem d4 — budujesz centrum, które pion kupił.",
+        "watch": "…d6 bije twój wysunięty pion e5 — d4 go podtrzymuje i domyka centrum.",
+        "example": "Skoczek nie ma pola do przodu i wlecze się do domu. Sf3 blokuje szach z h4, potem d4 buduje centrum."
+      }
+    }
+  }
+}

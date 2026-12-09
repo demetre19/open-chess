@@ -1,0 +1,84 @@
+{
+  "variations": {
+    "dutch": {
+      "root": {
+        "you": "Prendono il centro con d4. La tua risposta è sempre la stessa: f5, la lotta per e4 dalla prima mossa.",
+        "plan": "Giochi …f5, …Cf6, poi scegli: Leningrado (…g6 e la rottura …e5) o Stonewall (…e6, …d5, Ce4)."
+      },
+      "bg5": {
+        "name": "…Ag5: puntano al tuo cavallo",
+        "you": "Saltano il centro per infastidire il tuo cavallo da g5. Non mordono ancora — il tuo cavallo è ancora in g8.",
+        "plan": "Giochi …g6, …Ag7, arrocco: la corazza tranquilla. Poi …h6 chiede all'alfiere di decidere prima che il tuo cavallo si muova.",
+        "watch": "…Cf6 invita Axf6, che raddoppia i tuoi pedoni f. Finisci prima la corazza; …h6 costringe l'alfiere a scegliere.",
+        "example": "Prima la corazza, poi il cavallo: …h6 costringe il loro alfiere a scegliere una casa prima di …Cf6."
+      },
+      "nc3": {
+        "name": "…Cc3: preparano e4",
+        "you": "Sviluppano con una minaccia: il cavallo sostiene e4, mentre il loro pedone c resta bloccato. Il tuo compito: tenere e4 coperta.",
+        "plan": "Giochi …Cf6. Se lo inchiodano con Ag5, …d5! — il pedone prende il centro e l'alfiere resta senza bersaglio.",
+        "watch": "Ag5 minaccia Axf6, che raddoppia i tuoi pedoni. …d5! prende il centro e toglie il morso all'inchiodatura.",
+        "example": "L'inchiodatura arriva e …d5 risponde: il tuo pedone prende il centro mentre il loro alfiere guarda."
+      },
+      "nf3": {
+        "name": "…Cf3: l'inizio tranquillo",
+        "you": "Sviluppano senza lottare per e4. Nessuna minaccia per ora — una mossa libera per costruire la tua struttura.",
+        "plan": "Giochi …Cf6, che copre e4. Poi la corazza Leningrado: …g6, …Ag7, arrocco, …d6 — tutto punta a …e5.",
+        "watch": "Il loro cavallo copre già e5 — la casa che vuole la tua rottura. …d6 e …De8 costruiscono l'appoggio."
+      },
+      "c4": {
+        "name": "…c4: la principale classica",
+        "you": "Prendono spazio sul lato di donna e controllano d5, ma d4 ha perso un difensore. Tu costruisci prima, colpisci dopo.",
+        "plan": "Giochi …Cf6, poi la corazza: …g6, …Ag7, arrocco. I tuoi pezzi puntano al centro prima che si sistemino.",
+        "watch": "Cc3 e poi e4: il loro piano. Il tuo pedone f copre e4 — spinto troppo presto, perde semplicemente un pedone."
+      },
+      "staunton": {
+        "name": "…e4: il gambetto Staunton",
+        "you": "Lo Staunton: e4 colpisce il tuo pedone f5 scoperto e compra loro linee aperte. Prendi il pedone — è un prestito.",
+        "plan": "Prendi con …fxe4, poi sviluppa a tutta velocità. Quando f3 attacca, …d5! lo restituisce per il centro.",
+        "watch": "f3 arriva per spalancare il centro. La loro velocità è il pericolo — rispondi con sviluppo, non con ingordigia.",
+        "example": "Prendi una volta, sviluppa veloce — e quando f3 attacca, …d5 restituisce il pedone per un centro solido."
+      },
+      "krejcik": {
+        "name": "…g4: l'attacco immediato",
+        "you": "g4 pugnala il tuo pedone f5, rimasto solo. Cattura l'attaccante: il pedone è un prestito, non un trofeo.",
+        "plan": "Catturi con …fxg4. Quando arriva h3, …d5! costruisce il tuo centro invece di difendere il bottino per sempre.",
+        "watch": "h3 dopo, che attacca il tuo pedone scoperto. Aggrapparti ad esso regala tempo dopo tempo.",
+        "example": "Prendi una volta; rispondi ad h3 con …d5. Se riprendono, il tuo alfiere lo riprende a sua volta."
+      },
+      "bf4": {
+        "name": "…Af4: l'alfiere guarda c7",
+        "you": "Il loro alfiere guarda c7 lungo la lunga diagonale. Una tua mossa di pedone gli chiude quella porta.",
+        "plan": "Giochi …g6, …Ag7, …d6 — la corazza, e …d6 blocca la diagonale di c7 in una volta. Poi l'arrocco.",
+        "watch": "Ad3 dopo colpirebbe il tuo pedone f5 mentre è solo — …g6 prima gli dà una scorta."
+      },
+      "nf3c4": {
+        "name": "…c4: spazio, poi il sogno e4",
+        "you": "Spazio e controllo di d5 per loro, ma ancora nessun attacco a f5. La tua corazza viene prima.",
+        "plan": "Giochi …g6, …Ag7, arrocco. Tieni e4 coperta per tutta la strada: cavallo e pedone f puntano lì.",
+        "watch": "Cc3 e poi e4: il loro sogno. Spinto con leggerezza, e4 perde un pedone: Cxe4, e il tuo pedone f riprende.",
+        "example": "Prima la corazza. La loro spinta e4 finisce comunque su Cxe4 — un pedone vinto, e il tuo pedone f finisce al centro."
+      },
+      "nf3g3": {
+        "name": "…g3: fianchettano",
+        "you": "Fianchettano: il loro alfiere guarderà il tuo lato di re lungo la lunga diagonale. Rispondi allo stesso modo.",
+        "plan": "Li copi: …g6, …Ag7, arrocco. Poi …d6 e …De8 — tutto punta alla rottura …e5.",
+        "watch": "Ag2 guarda il tuo lato di re per tutta la partita. La rottura …e5 rimanda la loro diagonale verso b2.",
+        "example": "La corazza Leningrado, poi la donna dietro il centro: arriva …e5, e il tuo alfiere si sveglia."
+      },
+      "c4nc3": {
+        "name": "…Cc3: e4 a una mossa",
+        "you": "Il cavallo sostiene e4 — il loro centro da sogno è a una mossa. Il tuo pedone f e il cavallo lo coprono ancora.",
+        "plan": "Giochi …g6, …Ag7, arrocco. Finisci lo sviluppo; la loro spinta e4 ti nutre soltanto.",
+        "watch": "Se arriva e4, prendila: Cxe4! Due dei tuoi pezzi attaccano il pedone, un cavallo lo difende.",
+        "example": "Spingono e4 contro il tuo pedone f e il cavallo: Cxe4 vince il pedone e pianta il tuo al centro."
+      },
+      "c4g3": {
+        "name": "…g3: il fianchetto, c4 prima",
+        "you": "Stessa idea di fianchetto, con c4 giocata prima. Costruiscono la lunga diagonale — tu la tua pure.",
+        "plan": "Copi: …g6, …Ag7, arrocco. Poi …d6 e …De8, tutta la corazza puntata alla rottura …e5.",
+        "watch": "Il loro Ag2 duellerà col tuo sulla lunga diagonale. …e5 apre il tuo lato verso b2.",
+        "example": "Stessa corazza, altro ordine: arrocco, …d6, …De8 — tutto punta alla rottura …e5."
+      }
+    }
+  }
+}

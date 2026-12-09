@@ -1,0 +1,72 @@
+{
+  "variations": {
+    "vienna": {
+      "root": {
+        "you": "Vous retardez Cf3 : le cavalier garde e4 pendant que f4, Dg4 et le développement calme restent au menu.",
+        "plan": "Vous jouez e4, Cc3, puis vous choisissez selon leur structure : f4 contre …Cf6, Dg4 contre les imitateurs, Fc4 et d3 contre les lignes tranquilles."
+      },
+      "bc5": {
+        "name": "…Fc5 : leur fou vise f2",
+        "you": "Leur fou fixe f2 avant même que leur cavalier ne sorte. Pas de feu d'artifice ici — vous gagnez en développant mieux.",
+        "plan": "Fc4, d3, Cf3 et roque. Gardez f4 en réserve : roi en sécurité, la colonne f s'ouvre à votre rythme.",
+        "watch": "…Cf6 attaque e4 — pas de panique, votre cavalier le défend. Aucun piège dans cette ligne : votre seul avantage, c'est le développement.",
+        "example": "La route tranquille : répondez au fou, gardez le centre compact, roquez — puis pensez à f4, roi en sécurité."
+      },
+      "copy": {
+        "name": "…Cc6 : ils vous copient",
+        "you": "Ils imitent votre structure et défendent e5 — mais le miroir se fissure : sans cavalier en f3, Dg4 saute en premier.",
+        "plan": "Fc4. S'ils copient avec …Fc5, Dg4 ! frappe g7 avant que leur aile roi soit organisée — vous punissez la copie.",
+        "watch": "…Fc5 achève la copie — c'est le moment où Dg4 fonctionne, car leur g7 est sans défense.",
+        "example": "Ils copient le fou, vous sautez Dg4 ; s'ils prennent f2 avec échec, la dame est entrée dans un filet."
+      },
+      "gambit": {
+        "name": "…Cf6 : l'invitation au gambit",
+        "you": "Ils se développent et attaquent e4 — et tombent dans le Gambit viennois : leur cavalier en f6 est la cible de votre e5.",
+        "plan": "f4 ! Cela frappe e5 et ouvre la colonne f avant même que votre cavalier ne bouge. Leur meilleur coup est …d5 — vous vous battez au centre.",
+        "watch": "…exf4 : s'ils prennent, e5 ! chasse le cavalier — le pion était un appât, pas un cadeau.",
+        "example": "Leur meilleure riposte est …d5. Vous reprenez, ils sautent en e4, et Df3 attaque l'intrus aussitôt."
+      },
+      "c6": {
+        "name": "…c6 : ils préparent …d5",
+        "you": "Un coup dépensé pour préparer …d5, pas pour se développer. Vous punissez aussitôt : le centre est à prendre.",
+        "plan": "d4 ! Après …exd4 votre dame s'installe au centre ; Ff4 ensuite se rue sur le pion arriéré d6.",
+        "watch": "…Cc6 attaque votre dame — n'importe quelle retraite vous garde devant, et leur pion c6 bloque toujours leur propre …d5.",
+        "example": "Ils échangent vers un mur passif : votre dame est centrale, Ff4 vise le faible d6, et vous roquez long en premier."
+      },
+      "d6": {
+        "name": "…d6 : le mur solide",
+        "you": "Ils renforcent e5 et esquivent tous les pièges. Aucun knockout ici — vous gagnez en développant mieux.",
+        "plan": "Cf3, Fc4, d3 et roque. Gardez f4 en poche : roi en sécurité, la colonne f s'ouvre à votre rythme.",
+        "watch": "…Fg4 : s'ils clouent votre Cf3 plus tard, h3 le chasse et ouvre la colonne de votre tour.",
+        "example": "Aucun truc ici : développez, roquez, et gardez f4 prêt pour quand la colonne f pourra vraiment s'ouvrir."
+      },
+      "wrong": {
+        "name": "…Cc6 : le refus passif",
+        "you": "Ils refusent sans lutter : e5 reste en l'air et leur cavalier doit bouger encore — vous prenez avec tempo.",
+        "plan": "fxe5 ! Le cavalier doit reprendre, et d4 le frappe encore pendant que vous prenez tout le centre.",
+        "example": "Le cavalier court deux fois et vos pions continuent d'avancer : d4, puis e5 — espace, tempo, un énorme centre."
+      },
+      "main": {
+        "name": "…d5 : la vraie lutte",
+        "you": "Leur meilleur coup : frapper le centre avant que vous ne le consolidiez, en rendant le pion pour l'activité. Vous acceptez la lutte.",
+        "plan": "fxe5 ! Si …Cxe4, Df3 attaque l'intrus aussitôt ; après …Cxc3, bxc3 — des pions moches qui bâtissent votre chaîne d4.",
+        "watch": "…Cxe4 et …Cxc3 : ils échangent avant que le cavalier ne soit piégé — reprenez avec le pion b pour garder d4 vivant.",
+        "example": "Ils échangent l'intrus, vous reconstruisez avec bxc3, et quand …c5 frappe la chaîne, Dg3 change de cible vers g7."
+      },
+      "decline": {
+        "name": "…d6 : le refus correct",
+        "you": "La bonne façon de refuser : solide, sans truc. Vous ne gagnerez pas par knockout — dépassez-les au développement.",
+        "plan": "Cf3, Fb5, d3 et roque. Puis la colonne f : votre tour la domine dès que vos pièces mineures sont sorties.",
+        "watch": "…exf4 : s'ils prennent plus tard, e5 ! chasse toujours le cavalier — les idées du gambit ne meurent jamais tout à fait.",
+        "example": "Le refus correct ne donne pas de knockout : développez, roquez d'abord — la colonne f attend que vos pièces soient sorties."
+      },
+      "accepted": {
+        "name": "…exf4 : ils prennent l'appât",
+        "you": "Le pion n'a jamais été gratuit : le prendre perd du temps et le centre. Votre e5 renvoie le cavalier à la maison.",
+        "plan": "e5 ! Leur cavalier n'a aucune case en avant. Cf3 empêche …Dh4+, puis d4 — vous bâtissez le centre que le pion a acheté.",
+        "watch": "…d6 attaque votre e5 avancé — d4 le soutient et achève le centre.",
+        "example": "Le cavalier n'a aucune case en avant et rentre à pas lourds. Cf3 parate l'échec de h4, puis d4 bâtit le centre."
+      }
+    }
+  }
+}
