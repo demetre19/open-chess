@@ -1,0 +1,122 @@
+{
+  "variations": {
+    "slav": {
+      "root": {
+        "you": "Vous tenez d5 avec …c6 pour que votre fou c8 reste libre. D'abord des murs solides, ensuite les contres.",
+        "plan": "…c6, …Cf6, …Ff5 hors du mur, puis …e6. Votre structure n'a aucune faiblesse : laissez-les d'abord s'étirer trop loin."
+      },
+      "nf3": {
+        "name": "Cf3 : ils retardent c4",
+        "you": "Ils se développent avec souplesse et remettent le gambit à plus tard. Vous vous développez aussi : …Cf6, puis …Ff5 hors du mur.",
+        "plan": "Vous jouez …Cf6 et …Ff5. Quand c4 arrive enfin, …c6 ferme le mur avec votre fou déjà dehors.",
+        "watch": "e3 et Fd3 : ils veulent frapper votre fou f5. Gardez …Fd6 ou …Fg6 prêts en réponse.",
+        "example": "Le mur s'est fermé avec le fou dehors : la position slave de rêve, atteinte sans la moindre concession."
+      },
+      "c4": {
+        "name": "c4 : le gambit arrive",
+        "you": "Ils attaquent d5 par l'aile. …c6 le garde et laisse votre fou clair libre : toute l'idée de la Slave.",
+        "plan": "…c6, puis …Cf6. S'ils prennent un jour en d5, reprenez du pion et gardez votre point d'appui.",
+        "watch": "Prendre par …dxc4 : seulement si cela leur coûte du temps. …c6 d'abord est presque toujours juste.",
+        "example": "Au moment où leur cavalier a laissé d4 sans défense en esprit, vous avez pris : ce pion leur coûte un tempo à récupérer."
+      },
+      "zukertort-wall": {
+        "name": "Cc3 : le mur tient",
+        "you": "La Slave transposée avec votre fou déjà dehors. Maintenant …e6 complète le mur : plus rien à craindre.",
+        "plan": "…e6, …Fd6 et roque. Votre paire de fous vise leur roque pendant que le leur est encore à la maison.",
+        "watch": "Ce5 : ils veulent votre fou f5. …Fd6 propose l'échange à vos conditions, ou …Fg6 se retire.",
+        "example": "Les deux rois ont roqué. Votre fou regarde h7 à travers le mur ; le leur reste enterré derrière ses pions."
+      },
+      "qb3": {
+        "name": "Db3 : l'incursion trop tôt",
+        "you": "La dame attaque b7 pendant que leur développement traîne. Vous ne défendez jamais passivement : …Db6 contre-attaque aussitôt.",
+        "plan": "…Db6 ! Elle défend b7 et frappe d4 et b2. Si les dames s'échangent, votre finale est mieux développée.",
+        "watch": "La prise Dxb7 : après …Dxb6 ou …Tb8, la dame est piégée loin de chez elle. Laissez-les essayer.",
+        "example": "Les dames ont disparu et votre structure est restée impeccable : aucune faiblesse, aucune pièce passive, aucune panique."
+      },
+      "modern": {
+        "name": "Cf3 : l'ordre moderne",
+        "you": "Ils développent et contrôlent e5, sans encore rien menacer. …Cf6 garde la tension flexible : vous choisissez plus tard quand la relâcher.",
+        "plan": "Vous jouez …Cf6, puis …dxc4 dès que cela leur coûte un tempo, ou …Ff5 d'abord s'ils restent calmes.",
+        "watch": "Cc3 et a4 : l'ordre de la ligne principale. Votre …Ff5 doit sortir avant que …e6 ne ferme la porte.",
+        "example": "Vous avez pris le pion et le fou s'est échappé avant …e6 : la structure tchèque, avec un pion de plus pour l'instant."
+      },
+      "exchange": {
+        "name": "cxd5 : l'échange",
+        "you": "Ils relâchent toute la tension centrale pour presser tranquillement. Reprenez du pion : votre base d5 est permanente.",
+        "plan": "…cxd5, puis …Cf6, …Cc6, …Ff5 et …e6 : le mur complet. Votre fou clair n'est jamais enterré.",
+        "watch": "Ff4 et Db3 : pression sur b7 et le pion d5. …Ca5 répond à la dame, …e6 et …Fd6 tiennent le centre.",
+        "example": "La symétrie est restaurée, mais vous avez joué en dernier : dans les structures égales, le tempo décide, et le vôtre arrive."
+      },
+      "three-knights": {
+        "name": "Cc3 : ils invitent la prise",
+        "you": "Le troisième attaquant rejoint d5. Prenez le pion maintenant : chaque coup passé à le récupérer est un coup où vous développez.",
+        "plan": "Vous prenez …dxc4 ! Puis …Ff5 avant …e6. Si a4 arrive, votre fou est déjà sorti et …b5 garde le pion supplémentaire.",
+        "watch": "a4 empêche …b5 avant même qu'il existe. Répondez aussitôt par …Ff5 : le fou doit échapper au …e6 qui vient.",
+        "example": "Ils ont frappé le fou avec Ce5, vous avez fermé le mur : le fou vit sur g6 ou se sacrifice avec honneur."
+      },
+      "qc2": {
+        "name": "Dc2 : ils gardent avec la dame",
+        "you": "La dame reprendra en c4 et restera active. Vous lui faites prouver l'idée : …dxc4, et laissez-la dépenser le tempo.",
+        "plan": "…dxc4 ! Après Dxc4, …Ff5 et …e6 : leur dame est sortie, mais votre mur est terminé et votre fou libre.",
+        "watch": "Dxc4 suivi de e3 et Cc3 : ils développent pendant que la dame se prélasse. Roquez et contestez le centre avec …c5 ou …Ce4.",
+        "example": "La dame a pris et ne garde plus rien de précis. Votre mur est complet et le fou surveille depuis l'extérieur."
+      },
+      "quiet": {
+        "name": "e3 : le mur tranquille",
+        "you": "Ils ont choisi une construction lente plutôt que la pression. Vous utilisez ce coup libre : …Ff5 sort avant tout …e6 à vous.",
+        "plan": "Vous jouez …Ff5 ! Puis …e6, …Fd6 et roque : votre paire de fous vise leur roque à travers le mur.",
+        "watch": "Ce5 frappe f5 : …Fd6 propose l'échange, ou …Fg6 conserve la longue diagonale.",
+        "example": "Tout est développé, le fou dehors, le roi prêt à roquer : voilà la Slave bien jouée."
+      },
+      "alapin": {
+        "name": "a4 : ils arrêtent …b5 tôt",
+        "you": "Ils ont dépensé un tempo pour a4 au lieu de développer. Votre fou s'échappe maintenant : …Ff5 avant que …e6 n'arrive.",
+        "plan": "Vous jouez …Ff5 ! Puis …e6 et …Fb4 pressent e4. Le pion supplémentaire sur c4 est à vous jusqu'à preuve du contraire.",
+        "watch": "Ce5 frappe le fou : …Fd6 ou …Fg6, et rappelez-vous que votre …Fb4 attaque e4 avec tempo.",
+        "example": "Ils ont chassé avec f3, votre fou a cloué la poussée e4 avec …Fb4 : le pion supplémentaire vit toujours."
+      },
+      "alekhine": {
+        "name": "e3 : l'ordre Alekhine",
+        "you": "Ils ont développé avant a4, donc …b5 garde le pion. La course est lancée : votre fou doit atteindre a6 ou b7 en sécurité.",
+        "plan": "…b5 ! Si a4, alors …b4 et …Fa6 : le fou frappe le pion c4 par-derrière et votre mur se ferme avec …e6.",
+        "watch": "a4 axb5 axb5 : la colonne a s'ouvre et votre pion b5 tombe. …Fa6 garde le fou en sécurité pendant tout cela.",
+        "example": "La chaîne de pions tient : leur pion a est occupé, votre pion c4 est en sécurité, et …Fa6 attend."
+      },
+      "geller": {
+        "name": "e4 : le rêve Geller",
+        "you": "Ils ont pris tout le centre d'un coup. Trop étirés : …b5 protège votre pion et demande au centre de faire ses preuves.",
+        "plan": "Vous jouez …b5 ! Puis développez vite : …Fb7 ou …Ff5, …e6 et roque. Leur centre doit bouger ou devenir faible.",
+        "watch": "e5 et a4 : ils poussent le centre et ouvrent des lignes. …c5 frappe la base dès qu'elle tient.",
+        "example": "Le centre a avancé, mais votre cavalier a atterri en d5 : chaque poussée supplémentaire leur coûte maintenant matériel ou temps."
+      },
+      "krause": {
+        "name": "Ce5 : ils frappent votre fou",
+        "you": "Le cavalier attaque f5. Fermez d'abord le mur avec …e6 : puis f3 arrive, et votre …Fb4 cloue la poussée e4.",
+        "plan": "Vous fermez avec …e6, puis …Fb4 contre f3 et e4. Si e4 arrive un jour, …Fxe4 ! prend le pion central.",
+        "watch": "f3 soutient e5 et prépare e4 : votre …Fb4 fait coûter du matériel à ces deux coups.",
+        "example": "Ils ont poussé e4 derrière le bouclier f3, et votre fou l'a simplement mangé : le clouage rendait le pion indéfendable."
+      },
+      "czech": {
+        "name": "e3 : le système tchèque",
+        "you": "Ils récupèrent le pion tranquillement. Votre fou est déjà dehors : …e6 termine le mur et …Fb4 amène la pression.",
+        "plan": "…e6, puis après Fxc4 …Fb4 et roque : votre paire de fous et la colonne c semi-ouverte sont vos atouts à long terme.",
+        "watch": "Encore Ce5 : l'éternelle question. …Fd6 y répond et laisse la paire de fous rêver de h7.",
+        "example": "Murs dressés, rois en sécurité, paire de fous prête. La Slave vous a offert une course de développement et vous l'avez gagnée."
+      },
+      "exchange-wall": {
+        "name": "Cf3 : la dernière pièce se développe",
+        "you": "Leur structure est complète et tranquille. Maintenant …e6 ferme votre mur et …Fd6 ou …Db6 prépare votre contre-jeu.",
+        "plan": "…e6 ! Puis répondez à Fd3 par …Fg6 ou …Fxd3 : votre fou ne meurt jamais derrière le mur.",
+        "watch": "Fd3 frappe f5 : encore l'éternelle question. …Fg6 garde la diagonale, …Fxd3 échange à vos conditions.",
+        "example": "Le mur est fermé et votre fou vit sur g6, visant toujours leur roi à travers la structure."
+      },
+      "exchange-qb3": {
+        "name": "Db3 : ils frappent le tendre b7",
+        "you": "La dame attaque b7, mais elle est entrée sur le terrain de chasse du cavalier c6. Vous la frappez par …Ca5 ! avec tempo.",
+        "plan": "…Ca5 ! La dame doit bouger, et votre cavalier vise c4 et b3. Puis …e6 termine le mur.",
+        "watch": "Dxb5 ?? serait une erreur : non, après …Ca5 le pion b5 est défendu deux fois. Développez simplement.",
+        "example": "La dame a reculé et votre cavalier revendique l'aile dame : le mur se ferme et …Fd6 arrive ensuite."
+      }
+    }
+  }
+}

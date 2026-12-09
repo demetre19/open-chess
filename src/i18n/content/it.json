@@ -22828,6 +22828,338 @@
         "watch": "…d6 colpisce il tuo e5 avanzato — d4 lo sostiene e completa il centro.",
         "example": "Il cavallo non ha case in avanti e torna a casa a fatica. Cf3 para lo scacco di h4, poi d4 costruisce il centro."
       }
+    },
+    "catalan": {
+      "root": {
+        "you": "Offri il pedone c4 come un prestito. Che lo prendano o no, il tuo alfiere si sistema in g2 e fissa attraverso il loro centro.",
+        "plan": "d4, c4, Cf3, g3, Ag2, arrocco. Poi pressa c4 se lo hanno preso, o tieni la tensione e carica la tua rottura e4."
+      },
+      "nf6": {
+        "name": "…Cf6: restano flessibili",
+        "you": "Ritardano …d5 e aspettano di vedere la tua struttura. Non cambia nulla: poni comunque la domanda centrale con c4.",
+        "plan": "Costruisci la tua cattedrale: c4, Cf3, g3, Ag2, arrocco. Poi lotta per e4 e la grande diagonale.",
+        "watch": "…b6 e …Ab7: l'Indiana di Donna — il loro alfiere ti contende la grande diagonale.",
+        "example": "La via dell'Indiana di Donna: risolvono il loro alfiere c8, costruisci lo stesso alfiere — e il tuo punta d5."
+      },
+      "d5": {
+        "name": "…d5: il centro classico",
+        "you": "Reclamano il centro con un pedone. Da ora d5 deve rispondere al tuo c4 — quella tensione è la tua leva.",
+        "plan": "c4 pone la domanda, Cf3 sviluppa, g3 e Ag2 costruiscono la tua diagonale. Tieni la tensione: non cambiare presto su d5.",
+        "watch": "…c6 o …e6: sostengono d5 — e chiudono il loro stesso alfiere c8 dietro la catena.",
+        "example": "La Catalana chiusa: arroccano anche loro, ma il tuo alfiere fissa già attraverso d5 verso il loro lato di donna."
+      },
+      "slav": {
+        "name": "…c6: il guscio slavo",
+        "you": "Sostengono d5 senza bloccare l'alfiere c8. Solido ma lento: una mossa spesa che non combatte mai il tuo piano.",
+        "plan": "Cf3, g3, Ag2 e arrocco. Appena entra …e6, il loro alfiere resta chiuso lo stesso e la tua diagonale è quella pericolosa.",
+        "watch": "…dxc4: la presa slava. Non inseguirla — finisci prima Ag2; il pedone torna sempre.",
+        "example": "Il guscio si chiude: solido, ma …e6 chiude l'alfiere c8 e la tua grande diagonale è quella pericolosa."
+      },
+      "qgd": {
+        "name": "…e6: l'alfiere chiuso",
+        "you": "Rinforzano d5 e aprono l'alfiere f8. Il prezzo: l'alfiere c8 è sepolto, mentre il tuo alfiere prende la diagonale aperta.",
+        "plan": "Cf3, g3, Ag2 e arrocco. Il tuo alfiere prende la diagonale pericolosa; poi carica la rottura e4 dietro di lui.",
+        "watch": "…dxc4: anche qui possono prendere. Stessa regola di sempre — fianchetto prima, recupera il pedone dopo.",
+        "example": "La macchina prende forma: tensione tenuta, alfiere che fissa, donna pronta a sostenere la rottura e4."
+      },
+      "closed": {
+        "name": "…Ae7: lasciano il pedone",
+        "you": "Si sviluppano con calma e ti lasciano finire la cattedrale. Il tuo alfiere fisserà d5 mentre il loro dorme in c8.",
+        "plan": "Ag2, arrocco, poi tieni la tensione c4-d5. Non cambiare presto: la tua minaccia cxd5 li fa dubitare.",
+        "watch": "…dxc4: anche più tardi il pedone d5 può prendere. Comunque Ag2 prima — il pedone è solo un prestito.",
+        "example": "La macchina catalana montata: re al sicuro, alfiere che fissa, donna e cavallo che caricano la rottura e4."
+      },
+      "open": {
+        "name": "…dxc4: prendono il prestito",
+        "you": "Hanno preso il tuo pedone. Il centro si è aperto, ma ogni mossa spesa a difendere c4 costa tempo e allenta b6, c6, a7.",
+        "plan": "Ag2 prima — non inseguire mai prima che il tuo alfiere esca. Poi arrocco, Dc2 o Da4, e recupera con pressione.",
+        "watch": "…b5: il loro unico modo per tenerlo. Allenta tutto il lato di donna — a4 sega subito la catena.",
+        "example": "Il patto pulito: arrocchi, pressi c4, riprendi il pedone — e tieni la struttura migliore."
+      },
+      "c5break": {
+        "name": "…c5: colpiscono il centro",
+        "you": "Colpiscono il centro con …c5. Prendi su d5: dopo …exd5 i loro pedoni c5 e d5 sono entrambi in sospeso — la tua mappa.",
+        "plan": "cxd5 exd5, poi Cc3: i loro pedoni c5 e d5 sono in sospeso. Allinea i tuoi pezzi; cambia quando conviene.",
+        "watch": "…cxd4: se la schivi, aprono il centro a modo loro. Prendi tu per primo su d5.",
+        "example": "I pedoni in sospeso c5 e d5: il tuo cavallo e il tuo alfiere si allineano contro di loro per il resto della partita."
+      },
+      "c6solid": {
+        "name": "…c6: rinforzano d5",
+        "you": "Rinunciano alla tensione centrale per un guscio compatto. Il centro è chiuso: tocca a te caricare la rottura e4.",
+        "plan": "Dc2 sostiene e4 e guarda c4, Cbd2 aggiunge un aiuto, Td1, poi e4! Apri il centro con tutti i tuoi pezzi dietro.",
+        "watch": "…b6 e …Ab7: il loro alfiere finalmente si sveglia — ma …b6 allenta c6, una casa in più per la tua diagonale.",
+        "example": "La rottura caricata: donna, cavallo e torre dietro e4 — il centro si apre contro i loro pezzi stretti."
+      },
+      "openbe7": {
+        "name": "…Ae7: ignorano il bottino",
+        "you": "Si sviluppano senza difendere il pedone: non può essere tenuto. Arrocchi con un tempo libero, poi scegli la tua sonda.",
+        "plan": "O-O, poi Dc2 — colpisce c4 e prepara e4. Recupera quando conviene; la tua pressione è il vero premio.",
+        "watch": "…a6: preparano la tenuta …b5 — a4 la ferma subito e tiene allungato il loro lato di donna.",
+        "example": "Dc2 e a4 rendono c4 intenibile; la donna riprende e tiene la struttura più sana."
+      },
+      "opennc6": {
+        "name": "…Cc6: il cavallo schermo",
+        "you": "Si sviluppano, colpiscono d4 e parcheggiano il cavallo dove nasconde la torre a8 al tuo alfiere. Arrocca: il bluff non costa nulla.",
+        "plan": "Arrocca prima. Se spingono …b5, il tuo Ce5! toglie lo schermo — e se lo prendono, Axa8 raccoglie la torre.",
+        "watch": "…b5: lo schermo resta e la catena cresce. Allora Ce5! — quel cavallo è l'unico difensore di a8.",
+        "example": "Tengono lo schermo con …Ab7: Cxc6 lo toglie comunque, e la ripresa arriva con scacco."
+      },
+      "opena6": {
+        "name": "…a6: preparano …b5",
+        "you": "Preparano la tenuta …b5. Ogni pedone che avanza smette di difendere ciò che sta dietro — case su misura per il tuo alfiere.",
+        "plan": "O-O prima. Quando arriva …b5, Ce5! salta — il cavallo punta c6 e c4 mentre il tuo alfiere si apre verso a8.",
+        "watch": "…b5: il tentativo di tenuta. Ce5 è la tua risposta — la catena lascia c6, c4 e a8 tutti sciolti.",
+        "example": "…c6 risponde, ma Cxc6 prende un pedone e il cavallo scappa in e5 — la catena sciolta paga subito."
+      },
+      "holdb5": {
+        "name": "…b5: tengono il pedone",
+        "you": "Si aggrappano al prestito e si espandono con …b5. La catena è fragile: a4 sega la base, e ogni cambio sveglia il tuo alfiere.",
+        "plan": "Gioca a4! subito. Se spingono …b4, Ce5 salta nelle case abbandonate; altrimenti il tuo axb5 strappa la catena.",
+        "watch": "…b4: superano il tuo pedone a. Ce5! colpisce c4 e c6 mentre l'alfiere si apre verso a8.",
+        "example": "a4 sega subito la base. Se rispondono con …a6, bxa6! strappa la catena e tocca l'alfiere."
+      },
+      "openc5": {
+        "name": "…c5: un colpo centrale precoce",
+        "you": "Colpiscono d4 prima di finire lo sviluppo. La tua Da4+! usa lo scacco per toccare il bottino e costringerli a interporre.",
+        "plan": "Da4+ Cc6, arrocco, poi Dxc4: il prestito torna mentre la tua donna resta attiva nel loro lato di donna.",
+        "watch": "…cxd4: il colpo che preparavano. Da4+ risponde prima — con scacco, e la tua donna guarda c4.",
+        "example": "Prima lo scacco, poi il pedone: dopo l'arrocco, Dxc4 recupera il prestito con la donna ancora in gioco."
+      },
+      "screenkeep": {
+        "name": "…Ab7: tengono lo schermo",
+        "you": "…Ab7 tiene lo schermo davanti al tuo alfiere — ma lascia il cavallo c6 senza buona ripresa contro Cxc6.",
+        "plan": "Cxc6! Togli lo schermo. Se riprende il loro alfiere, il tuo Axc6+ arriva con scacco sulla grande diagonale.",
+        "watch": "…Cxe5: la loro via d'uscita — ma allora Axa8 raccoglie comunque la torre. Lo schermo non si può salvare.",
+        "example": "Cxc6 toglie lo schermo. La ripresa dell'alfiere cammina verso Axc6+ — con scacco, e a4 continua a segare il lato di donna sciolto."
+      },
+      "screengive": {
+        "name": "…Cxe5: prendono il cavallo",
+        "you": "Hanno preso il tuo cavallo — e lo schermo è sparito con lui. La torre a8 è il prezzo della catena …b5 sciolta.",
+        "plan": "Axa8! Hai dato un cavallo, prendi una torre, e la diagonale resta aperta. Se tendono una trappola con …Ab7, prendi anche l'alfiere.",
+        "example": "Il tentativo di trappola fallisce: Axb7! e quando la donna risponde, dxe5 incassa anche il cavallo."
+      },
+      "chainbb7": {
+        "name": "…Ab7: ignorano a4",
+        "you": "Si sviluppano e lasciano in piedi la tua leva a4. axb5! — cattura verso il centro: c6 e la diagonale si allentano subito.",
+        "plan": "axb5, poi se rispondono con …a6, bxa6! — il loro alfiere che riprende incontra il tuo Ce5 e la diagonale aperta.",
+        "watch": "…a6: attaccano il tuo pedone avanzato. bxa6! — cattura in avanti; Ce5 riapre poi lo sguardo su a8.",
+        "example": "bxa6! strappa il pedone. Se l'alfiere riprende, Ce5 riapre la diagonale — a8 e c4 pendono insieme."
+      },
+      "chainb4": {
+        "name": "…b4: superano il pedone",
+        "you": "Hanno superato il tuo pedone a per tenere il prestito. Più i pedoni avanzano, più lasciano dietro: c4, c6, a8.",
+        "plan": "Ce5! Salta nel buco: colpisce c4 e c6 mentre il tuo alfiere apre lo sguardo su a8. Punisci l'eccesso.",
+        "watch": "…Ab7: lo schermo torna — ma Ce5 colpisce già c4 e c6, e la catena non difende nessuna delle due.",
+        "example": "Ce5! atterra nel buco. Quando salgono con …Cd5, il pedone c4 cade — la catena non difendeva nulla."
+      },
+      "chainc6": {
+        "name": "…c6: rinforzano b5",
+        "you": "Puntellano la catena con …c6. Non la salva: il tuo axb5 strappa comunque la base, e la colonna c si sveglia dietro.",
+        "plan": "axb5 comunque. Ogni cambio attorno a b5 e c4 sveglia il tuo alfiere e rende caro il pedone prestato.",
+        "watch": "…cxb5: riprendono con il pedone c e aprono la colonna c. Ce5 atterra prima sulle case abbandonate.",
+        "example": "axb5 strappa comunque la base. La colonna c si apre, ma il tuo cavallo arriva sulle case abbandonate prima."
+      }
+    },
+    "english": {
+      "root": {
+        "you": "Una prima mossa contro tutto: c4 lotta per d5 mentre il tuo centro resta flessibile. Guarda la loro risposta, poi scegli la tua forma.",
+        "plan": "Cc3, g3 e Ag2 puntano su d5. Poi scegli: centro flessibile contro …e5, il muro e4 contro le copie, i cambi contro …d5."
+      },
+      "nf6": {
+        "name": "…Cf6: non si impegnano",
+        "you": "Nessun pedone centrale per ora: vogliono prima vedere la tua struttura. Per te non cambia nulla — la stessa costruzione va bene.",
+        "plan": "Cc3, g3 e Ag2 imitano il loro fianchetto. Poi scegli il centro: e4 blocca d5, d4 apre il gioco.",
+        "watch": "…g6 e …Ag7: il loro alfiere combatterà contro il tuo sulla grande diagonale.",
+        "example": "Costruisci lo stesso fianchetto: la grande diagonale resta il campo di battaglia e il tuo centro resta flessibile."
+      },
+      "c5": {
+        "name": "…c5: ti copiano",
+        "you": "Copiano il tuo pedone d'ala e contestano d4. La simmetria costa loro la mossa: tocca a te rompere per primo.",
+        "plan": "Cc3, g3, Ag2, poi e4 forma il tuo muro Botvinnik. Dopo Rb1, a3 e b4 ti comprano spazio sul lato di donna.",
+        "watch": "…e5 copia la tua presa ma blocca il loro stesso alfiere in g7: e5 e d6 diventano bersagli fissi.",
+        "example": "Di nuovo il muro: c4, e4 e d3 bloccano d5. Il tuo tempo extra decide quando e dove rompere."
+      },
+      "d5": {
+        "name": "…d5: prendono il centro",
+        "you": "Un pedone centrale risponde al tuo pedone d'ala: il cambio che l'Inglese desidera. Il tuo pedone c diventa centrale.",
+        "plan": "cxd5! Se riprendono con la donna, Cc3 la colpisce sviluppando; poi Cf3 e d4 ti danno il centro.",
+        "watch": "…Dd5: la donna esce troppo presto — Cc3 la colpisce sviluppando e lei continua a schivare mentre costruisci.",
+        "example": "L'uscita anticipata della donna ti paga: Cc3 la colpisce sviluppando e d4 prende il centro."
+      },
+      "e5": {
+        "name": "…e5: la Siciliana invertita",
+        "you": "Prendono il centro come in una Siciliana — ma hai tu il tempo extra. Quel tempo è il tuo vantaggio d'apertura.",
+        "plan": "Cc3, g3, Ag2, e3 e Cge2: la tua casa flessibile. Copri d5 con i pezzi, poi rompi con d4 al momento giusto.",
+        "watch": "…Ac5 fissa f2: e3 chiude quella diagonale e prepara la tua d4.",
+        "example": "La casa flessibile: entrambi i cavalli e l'alfiere in g2 puntano su d5, e d4 aspetta il suo momento."
+      },
+      "e6": {
+        "name": "…e6: preparano …d5",
+        "you": "Solido, ma il loro alfiere di c8 è chiuso. Lasciali impegnarsi con …d5: il tuo pedone c si cambia con uno centrale.",
+        "plan": "Prima Cc3. Quando arriva …d5, cxd5 e exd5, poi d4: occupi il centro che hai provocato aprire.",
+        "watch": "…d5 sta arrivando: accoglila. Il cambio apre il tuo centro mentre il loro alfiere resta chiuso.",
+        "example": "Si impegnano con …d5, cambi e occupi con d4. Ag5 sviluppa con una puntatura mentre il loro alfiere aspetta."
+      },
+      "nc6": {
+        "name": "…Cc6: difendono e5",
+        "you": "…Cc6 sostiene e5 ma lascia d5 libera: il tuo alfiere in g2 e entrambi i cavalli puntano lì.",
+        "plan": "Prima Ag2; e3 aspetta che il loro alfiere si impegni. Poi Cge2 ti tiene flessibile per la rottura d4.",
+        "watch": "…Ac5 e …Af5: alfieri attivi, ma il loro re è ancora al centro — d4 lo punirà.",
+        "example": "Ag2 si unisce alla lotta per d5, e3 smorza il loro alfiere attivo e Cge2 lascia libero il tuo pedone f."
+      },
+      "d5hit": {
+        "name": "…d5: colpiscono subito",
+        "you": "Contestano d5 subito: il tuo pedone d'ala si cambia al rialzo con uno centrale. Il piano funziona.",
+        "plan": "cxd5! Poi Ag2: se riprendono con il cavallo, il tuo alfiere e il tuo cavallo in c3 lo pressano entrambi.",
+        "watch": "…Dd5? perde la donna: il tuo cavallo puntava già d5. Puniscila con Cxd5.",
+        "example": "Il cavallo di d5 deve muoversi sotto il fuoco; Cf3 rinnova la pressione, ora su e5."
+      },
+      "bf5": {
+        "name": "…Af5: attivo ma non arroccato",
+        "you": "Il loro alfiere è attivo, ma il loro re siede ancora al centro. È il tuo segnale per rompere.",
+        "plan": "d4! Colpisce e5 e apre linee mentre il loro re resta su e8. Se prendono, riprende il tuo pedone e.",
+        "watch": "…Af5 fissa c2 lungo f5-e4-d3. d4 apre il centro prima che quella puntatura conti.",
+        "example": "La rottura entra: e5 cade, riprende il tuo pedone e e arrocchi al sicuro nel centro aperto."
+      },
+      "castle": {
+        "name": "…O-O: arroccano per primi",
+        "you": "Hanno messo in sicurezza il re prima che il centro si aprisse: ora scegli tu il momento. Arrocchia anche tu e completa il tuo muro.",
+        "plan": "O-O, poi d3 completa il tuo muro. Se …Af5 e …Dd7 vengono a cacciare il tuo alfiere, Re1 e Ah1 lo salvano.",
+        "watch": "…Dd7 e …Ah3: due mosse solo per cambiare il tuo alfiere migliore. Prima Re1, poi Ah1 lo nasconde.",
+        "example": "Spendono due mosse a cacciare il tuo alfiere: Re1 lo riceve, Ah1 lo nasconde e la grande diagonale vive."
+      },
+      "nxd5": {
+        "name": "…Cxd5: la ripresa del cavallo",
+        "you": "Un pezzo ha ripreso su d5: ora è un bersaglio. Il tuo alfiere in g2 e il tuo cavallo in c3 puntano entrambi lì.",
+        "plan": "Ag2! Preme il cavallo lungo la grande diagonale. Poi arrocca, finisci lo sviluppo e i tuoi pezzi prendono d5.",
+        "watch": "…Cxc3: se cambiano, riprendi con bxc3 — apre la tua colonna b verso il loro pedone b7.",
+        "example": "Prima Ag2, poi Cf3: il loro cavallo lascia d5, i tuoi pezzi reclamano il centro e arrocchi."
+      },
+      "qxd5": {
+        "name": "…Dd5: hanno preso con la donna",
+        "you": "La donna ha preso il pedone centrale — ma il tuo cavallo in c3 puntava già d5. Puniscila.",
+        "plan": "Cxd5! Donna per cavallo. Poi Db3 sviluppa con il tuo doppio attacco su d5 e b7.",
+        "watch": "Dopo …Cxd5, Db3! sviluppa con un doppio attacco su d5 e b7.",
+        "example": "Donna per cavallo, poi Db3 sviluppa con un doppio attacco: d5 e b7 sono in presa."
+      }
+    },
+    "slav": {
+      "root": {
+        "you": "Tieni d5 con …c6 così il tuo alfiere c8 resta libero. Prima muri solidi, poi contrattacchi.",
+        "plan": "…c6, …Cf6, …Af5 fuori dal muro, poi …e6. La tua struttura non ha debolezze: lascia che siano loro a esporsi troppo."
+      },
+      "nf3": {
+        "name": "Cf3: rimandano c4",
+        "you": "Si sviluppano con flessibilità e rimandano il gambetto di una mossa. Ti sviluppi anche tu: …Cf6, poi …Af5 fuori dal muro.",
+        "plan": "Giochi …Cf6 e …Af5. Quando c4 finalmente arriva, …c6 chiude il muro con il tuo alfiere già fuori.",
+        "watch": "e3 e Ad3: vogliono colpire il tuo alfiere f5. Tieni pronti …Ad6 o …Ag6 come risposta.",
+        "example": "Il muro si è chiuso con l'alfiere fuori: la posizione slava dei sogni, raggiunta senza alcuna concessione."
+      },
+      "c4": {
+        "name": "c4: arriva il gambetto",
+        "you": "Attaccano d5 dal fianco. …c6 lo difende e lascia libero il tuo alfiere chiaro: tutto il senso della Slava.",
+        "plan": "…c6, poi …Cf6. Se mai prendono in d5, riprendi con il pedone e conserva il tuo punto d'appoggio.",
+        "watch": "Prendere con …dxc4: solo quando costa loro tempo. …c6 prima è quasi sempre giusto.",
+        "example": "Appena il loro cavallo ha lasciato d4 indifesa nello spirito, hai preso: quel pedone costa loro un tempo per recuperarlo."
+      },
+      "zukertort-wall": {
+        "name": "Cc3: il muro regge",
+        "you": "La Slava trasposta con il tuo alfiere già fuori. Ora …e6 completa il muro: non resta nulla da temere.",
+        "plan": "…e6, …Ad6 e arrocco. La tua coppia di alfieri punta il loro arrocco mentre il loro è ancora a casa.",
+        "watch": "Ce5: vogliono il tuo alfiere f5. …Ad6 offre il cambio alle tue condizioni, oppure …Ag6 si scansa.",
+        "example": "Entrambi hanno arroccato. Il tuo alfiere fissa h7 attraverso il muro; il loro resta sepolto dietro i propri pedoni."
+      },
+      "qb3": {
+        "name": "Db3: l'incursione troppo presto",
+        "you": "La donna attacca b7 mentre il loro sviluppo è in ritardo. Non difendi mai passivamente: …Db6 contrattacca subito.",
+        "plan": "…Db6! Difende b7 e colpisce d4 e b2. Se le donne si cambiano, il tuo finale è sviluppato meglio.",
+        "watch": "La presa Dxb7: dopo …Dxb6 o …Tb8 la donna è intrappolata lontano da casa. Lascia che ci provino.",
+        "example": "Le donne sono uscite e la tua struttura è rimasta impeccabile: nessuna debolezza, nessun pezzo passivo, nessun panico."
+      },
+      "modern": {
+        "name": "Cf3: l'ordine moderno",
+        "you": "Sviluppano e controllano e5, senza ancora minacciare nulla. …Cf6 mantiene la tensione flessibile: decidi tu più tardi quando scioglierla.",
+        "plan": "Giochi …Cf6, poi …dxc4 appena costa loro un tempo, oppure prima …Af5 se restano tranquilli.",
+        "watch": "Cc3 e a4: l'ordine della linea principale. Il tuo …Af5 deve uscire prima che …e6 chiuda la porta.",
+        "example": "Hai preso il pedone e l'alfiere è scappato prima di …e6: la struttura ceca, con un pedone in più per ora."
+      },
+      "exchange": {
+        "name": "cxd5: il cambio",
+        "you": "Sciolgono tutta la tensione centrale per stringere in silenzio. Riprendi con il pedone: la tua base d5 è permanente.",
+        "plan": "…cxd5, poi …Cf6, …Cc6, …Af5 e …e6: il muro completo. Il tuo alfiere chiaro non viene mai sepolto.",
+        "watch": "Af4 e Db3: pressione su b7 e sul pedone d5. …Ca5 risponde alla donna, …e6 e …Ad6 tengono il centro.",
+        "example": "Simmetria ripristinata, ma hai mosso tu per ultimo: nelle strutture pari decide il tempo, e il tuo sta arrivando."
+      },
+      "three-knights": {
+        "name": "Cc3: invitano la presa",
+        "you": "Il terzo attaccante si aggiunge su d5. Prendi il pedone ora: ogni mossa spesa a recuperarlo è una mossa in cui ti sviluppi.",
+        "plan": "Prendi …dxc4! Poi …Af5 prima di …e6. Se arriva a4, il tuo alfiere è già fuori e …b5 conserva il pedone extra.",
+        "watch": "a4 ferma …b5 prima ancora che esista. Rispondi subito con …Af5: l'alfiere deve sfuggire al prossimo …e6.",
+        "example": "Hanno colpito l'alfiere con Ce5, tu hai chiuso il muro: l'alfiere vive su g6 o si sacrifica con onore."
+      },
+      "qc2": {
+        "name": "Dc2: difendono con la donna",
+        "you": "La donna riprenderà in c4 e resterà attiva. Le fai provare l'idea: …dxc4, e lascia che spenda il tempo.",
+        "plan": "…dxc4! Dopo Dxc4, …Af5 e …e6: la loro donna è fuori, ma il tuo muro è completo e l'alfiere libero.",
+        "watch": "Dxc4 seguito da e3 e Cc3: sviluppano mentre la donna si gode la posizione. Arrocca e contesta il centro con …c5 o …Ce4.",
+        "example": "La donna ha preso e ora non difende nulla di preciso. Il tuo muro è completo e l'alfiere osserva da fuori."
+      },
+      "quiet": {
+        "name": "e3: il muro tranquillo",
+        "you": "Hanno scelto una costruzione lenta invece della pressione. Usi la mossa libera: …Af5 esce prima di qualunque tuo …e6.",
+        "plan": "Giochi …Af5! Poi …e6, …Ad6 e arrocco: la tua coppia di alfieri punta il loro arrocco attraverso il muro.",
+        "watch": "Ce5 colpisce f5: …Ad6 offre il cambio, oppure …Ag6 conserva la lunga diagonale.",
+        "example": "Tutto sviluppato, alfiere fuori, re pronto ad arroccare: ecco la Slava giocata bene."
+      },
+      "alapin": {
+        "name": "a4: fermano presto …b5",
+        "you": "Hanno speso un tempo su a4 invece di sviluppare. Il tuo alfiere scappa ora: …Af5 prima che arrivi …e6.",
+        "plan": "Giochi …Af5! Poi …e6 e …Ab4 premono e4. Il pedone extra su c4 è tuo finché non dimostrano il contrario.",
+        "watch": "Ce5 colpisce l'alfiere: …Ad6 o …Ag6, e ricorda che il tuo …Ab4 attacca e4 con tempo.",
+        "example": "Hanno cacciato con f3, il tuo alfiere ha inchiodato la spinta e4 con …Ab4: il pedone extra vive ancora."
+      },
+      "alekhine": {
+        "name": "e3: l'ordine Alekhine",
+        "you": "Hanno sviluppato prima di a4, quindi …b5 conserva il pedone. La corsa è aperta: il tuo alfiere deve arrivare in a6 o b7 al sicuro.",
+        "plan": "…b5! Se a4, allora …b4 e …Aa6: l'alfiere colpisce il pedone c4 da dietro e il tuo muro si chiude con …e6.",
+        "watch": "a4 axb5 axb5: la colonna a si apre e il tuo pedone b5 cade. …Aa6 tiene l'alfiere al sicuro durante tutto questo.",
+        "example": "La catena di pedoni regge: il loro pedone a è occupato, il tuo pedone c4 è al sicuro, e …Aa6 aspetta."
+      },
+      "geller": {
+        "name": "e4: il sogno Geller",
+        "you": "Hanno preso tutto il centro in una volta. Troppo esteso: …b5 protegge il tuo pedone e chiede al centro di dimostrarsi.",
+        "plan": "Giochi …b5! Poi sviluppa in fretta: …Ab7 o …Af5, …e6 e arrocco. Il loro centro deve muoversi o diventare debole.",
+        "watch": "e5 e a4: spingono il centro e aprono linee. …c5 colpisce la base appena regge.",
+        "example": "Il centro è avanzato, ma il tuo cavallo è atterrato in d5: ora ogni spinta ulteriore costa loro materiale o tempo."
+      },
+      "krause": {
+        "name": "Ce5: colpiscono il tuo alfiere",
+        "you": "Il cavallo attacca f5. Prima chiudi il muro con …e6: poi arriva f3, e il tuo …Ab4 inchioda la spinta e4.",
+        "plan": "Chiudi con …e6, poi …Ab4 contro f3 e e4. Se e4 arriva mai, …Axe4! prende il pedone centrale.",
+        "watch": "f3 sostiene e5 e prepara e4: il tuo …Ab4 fa costare materiale a entrambe le mosse.",
+        "example": "Hanno spinto e4 dietro lo scudo f3, e il tuo alfiere lo ha semplicemente mangiato: l'inchiodatura rendeva il pedone indifendibile."
+      },
+      "czech": {
+        "name": "e3: il sistema ceco",
+        "you": "Recuperano il pedone con calma. Il tuo alfiere è già fuori: …e6 finisce il muro e …Ab4 porta pressione.",
+        "plan": "…e6, poi dopo Axc4 …Ab4 e arrocco: la tua coppia di alfieri e la colonna c semiaperta sono i tuoi vantaggi a lungo termine.",
+        "watch": "Ancora Ce5: l'eterna domanda. …Ad6 risponde e lascia la coppia di alfieri a sognare h7.",
+        "example": "Muri alzati, re al sicuro, coppia di alfieri pronta. La Slava ti ha regalato una corsa di sviluppo e tu l'hai vinta."
+      },
+      "exchange-wall": {
+        "name": "Cf3: si sviluppa l'ultimo pezzo",
+        "you": "La loro struttura è completa e tranquilla. Ora …e6 chiude il tuo muro e …Ad6 o …Db6 preparano il tuo controgioco.",
+        "plan": "…e6! Poi rispondi ad Ad3 con …Ag6 o …Axd3: il tuo alfiere non muore mai dietro il muro.",
+        "watch": "Ad3 colpisce f5: ancora l'eterna domanda. …Ag6 conserva la diagonale, …Axd3 cambia alle tue condizioni.",
+        "example": "Il muro è chiuso e il tuo alfiere vive su g6, puntando ancora il loro re attraverso la struttura."
+      },
+      "exchange-qb3": {
+        "name": "Db3: colpiscono il tenero b7",
+        "you": "La donna attacca b7, ma è entrata nel territorio di caccia del cavallo c6. La colpisci con …Ca5! e tempo.",
+        "plan": "…Ca5! La donna deve muoversi, e il tuo cavallo punta c4 e b3. Poi …e6 finisce il muro.",
+        "watch": "Dxb5?? sarebbe un errore: no, dopo …Ca5 il pedone b5 è difeso due volte. Sviluppa e basta.",
+        "example": "La donna è arretrata e il tuo cavallo rivendica il lato di donna: il muro si chiude e …Ad6 arriva dopo."
+      }
     }
   }
 }
