@@ -1,0 +1,124 @@
+{
+  "variations": {
+    "queens-gambit": {
+      "root": {
+        "you": "d4 należy do ciebie; ich pion d5 to cel, na którym opiera się całe twoje otwarcie. Każdy twój ruch go uderza albo się do tego przygotowuje.",
+        "plan": "c4, Sc3, Gg5 albo Gf4, e3, Sf3, Gd3 i roszada. Wymieniaj na d5, kiedy to tobie pasuje: struktura karlsbadzka jest twoją przyjaciółką."
+      },
+      "nf6": {
+        "name": "…Sf6: zostają elastyczni",
+        "you": "Na jeden ruch blokują c4 przed uderzeniem w d5 i czekają. Nic nie tracisz: c4 i tak zajmuje przestrzeń.",
+        "plan": "c4 od razu. Jeśli odpowiadają …e6, jesteś w swoich głównych wariantach: Sf3, Sc3 i Gg5 krępuje przed e3.",
+        "watch": "…Gb4+ i …c5: chcą uderzyć w d4, zanim twoja struktura stanie. Sf3 osłania jedno i drugie.",
+        "example": "Wariant ortodoksyjny przyszedł tylnymi drzwiami: twój goniec krępuje skoczka f6, zanim e3 go zamknie."
+      },
+      "d5": {
+        "name": "…d5: klasyczne centrum",
+        "you": "Zajmują centrum pionem. Ten pion d5 to teraz twoja dźwignia: c4 uderza w niego ze skrzydła.",
+        "plan": "c4! To presja, nie pion, na który liczysz. Ich odpowiedź decyduje o wszystkim: …c6, …dxc4 albo …e6."
+      },
+      "slav": {
+        "name": "…c6: obrona słowiańska",
+        "you": "Bronią d5, nie zamykając gońca c8. Solidnie, ale wolno: twój rozwój jest ważniejszy.",
+        "plan": "Grasz Sc3, Sf3, potem Gf4 albo Gg5. Wymieniaj na d5, kiedy tobie to służy: struktura symetryczna sprzyja temu, kto zaczyna.",
+        "watch": "…Gf5: ich goniec wychodzi przed …e6. Odpowiedz e3 i Gd3, nigdy pochopnymi wymianami.",
+        "example": "Ich goniec wyszedł, twój czeka na d3. Centrum jeszcze nierozstrzygnięte: pierwszy błąd zdecyduje."
+      },
+      "qga": {
+        "name": "…dxc4: biorą pion",
+        "you": "Zabrali twój pion-dźwignię. Nieważne: centrum jest teraz twoje, a pion wraca z tempem.",
+        "plan": "Otwierasz gońca e3, potem Gxc4 odbiera pion wraz z rozwojem. Nigdy nie ganiaj drugiego pionu.",
+        "watch": "…b5, żeby z nim uciec: a4! podcina straż i pion sam spada.",
+        "example": "Trzy ruchy i pożyczka spłacona, twój goniec na najlepszej przekątnej, a centrum pełne."
+      },
+      "qga-b5": {
+        "name": "…b5: bronią pionu",
+        "you": "Pchają dalej, żeby zatrzymać twój pion. Chciwość ma cenę: a4 zrywa straż.",
+        "plan": "a4! Jeśli pchną …b4 albo wezmą, pion b5 spada, a twoje figury zalewają otwarte skrzydło hetmańskie.",
+        "example": "Łańcuch pionów pękł, twój hetman celuje na f3–b7, a ich król wciąż tkwi w centrum."
+      },
+      "qga-e6": {
+        "name": "…e6: najpierw się umacniają",
+        "you": "Bronią piona łańcuchem zamiast uciekać. Cierpliwe, ale każdy ruch obronny to tempo dla ciebie.",
+        "plan": "Gxc4 odbiera od razu, potem Sf3 i roszada. Twoje centrum plus przewaga w rozwoju to już przewaga.",
+        "example": "Uderzają w centrum przez …c5, ty roszujesz w bezpieczne miejsce: każda wymiana w centrum sprzyja lepiej rozwiniętemu."
+      },
+      "qga-nf6": {
+        "name": "…Sf6: się rozwijają",
+        "you": "Rozwijają się i kontrolują e4. Pion wciąż wisi: odbierasz go przed wszystkim innym.",
+        "plan": "Grasz Gxc4! Potem Sf3, a jeśli ich goniec krępuje przez …Gg4, twój Hb3 celuje w b7 i d5 naraz.",
+        "watch": "…Gg4: krępują twojego skoczka f3. Hb3 zmusza ich do odpowiedzi, nie do ataku.",
+        "example": "Pion oddany, król bezpieczny, centrum nietknięte. Jak wezmą więcej materiału, przewaga w rozwoju ich ukarze."
+      },
+      "qga-nc6": {
+        "name": "…Sc6: naciskają d4",
+        "you": "Ich skoczek dołącza do nacisku na d4. Twój pion jest solidny: Sf3 dodaje ostatniego obrońcę, a Hb3 patrzy na b7.",
+        "plan": "Dokładasz Sf3, potem Hb3! Dwa cele: pion b7 i pole d5, które ich skoczek zostawił za sobą.",
+        "watch": "…Gg4 krępuje f3: i tak odpowiedz Hb3, albo h3, by zapytać gońca.",
+        "example": "Oni krępują, ty kontratakujesz: ich b7 pada pod twoim hetmanem, a ich goniec patrzy na bronionego skoczka."
+      },
+      "qga-e6b": {
+        "name": "…e6: solidny mur",
+        "you": "Kończą mur. Nie mają żadnego pionu do obrony: ty po prostu się rozwijasz: Sf3, Sc3, roszada.",
+        "plan": "Sf3, Ge2 albo Gd3, Sc3, O-O. Potem Hb3 albo He2 i linia c: twoja struktura nie ma słabości.",
+        "example": "Obie strony roszują. W każdym wyścigu figur jesteś o tempo przed: tyle kosztuje wzięcie piona."
+      },
+      "qgd": {
+        "name": "…e6: klasyczna obrona hetmańska",
+        "you": "Wzmacniają d5 i otwierają gońca f8, ale c8 jest zakopany. Ten goniec to ich dożywotni problem, a ty trzymasz go zakopanego.",
+        "plan": "Sc3, potem Gg5: krępuj skoczka f6, zanim e3 zamknie twojego własnego gońca. Potem Gd3 i roszada.",
+        "watch": "…c5, Tarrasch: od razu uderzają w centrum. cxd5 utrwala ich izolowanego piona.",
+        "example": "Krępowanie to cała istota: ich skoczek f6 nie może ruszyć bez utraty hetmana, więc e3 przychodzi za darmo."
+      },
+      "tarrasch": {
+        "name": "…c5: obrona Tarrascha",
+        "you": "Walczą o centrum figurami, nie pionami. Rachunek przyjdzie później: twój cxd5 zostawia im izolowanego piona na d5.",
+        "plan": "Wymieniasz cxd5 exd5, potem Sf3 i g3: rozwijaj spokojnie, wymieniaj każdą dużą figurę, wycieraj pion d5.",
+        "watch": "Ich aktywne figury: im więcej wymian, tym gorzej dla ich izolowanego piona. Przyjmij każdą wymianę z przyjemnością.",
+        "example": "Nikt jeszcze nie zaatakował, ale mapa narysowana: ich pion d5 będzie do końca partii potrzebował ochroniarza."
+      },
+      "qgd-nf6": {
+        "name": "…Sf6: linia główna",
+        "you": "Rozwijają się i kontrolują e4, ale c8 pozostaje zamknięte. Twój Gg5 krępuje skoczka, zanim się wyrwą.",
+        "plan": "Gg5! Krępowanie trzyma całą ich pozycję. Potem e3, Sf3, Gd3 i roszada we własnym tempie.",
+        "watch": "…Sbd7 i …h6: chcą przegonić twojego gońca. cxd5 sprawdza krępowanie, zanim cokolwiek zwiążesz.",
+        "example": "Odkręcili przez …Ge7, a ty i tak skończyłeś rozwój: krępowanie kupiło ci dwa darmowe ruchy."
+      },
+      "knight-trap": {
+        "name": "…Sbd7: krępowanie ze strażą",
+        "you": "Dają straż skoczkowi f6, by kwestionować twojego gońca. cxd5 to sprawdza: jeśli skoczek kiedykolwiek odbierze, ich hetman pada.",
+        "plan": "cxd5! Jeśli …exd5, gra zwalnia i jest dobra dla ciebie. Jeśli …Sxd5?? — Gxd8 zabiera ich hetmana.",
+        "watch": "…h6 i …g5: polowanie na gońca. Cofaj się po przekątnej i trzymaj krępowanie przy życiu.",
+        "example": "Wzięli skoczkiem i ich hetmana nie ma: krępowanie nigdy nie było blefem. Król odbiera, ty masz hetmana przewagi."
+      },
+      "carlsbad": {
+        "name": "…c6: mapa karlsbadzka",
+        "you": "Utrwalają centrum przed rozwojem. cxd5 rysuje teraz słynną mapę: twój pion b maszeruje na ich c6.",
+        "plan": "Grasz cxd5 exd5, potem e3, Gd3, Sge2 i f3: twój atak mniejszości b4–b5 pęka ich skrzydło hetmańskie.",
+        "watch": "…Se4: uderzają w twojego gońca g5 i skaczą do centrum. Wymień go albo najpierw cofnij gońca.",
+        "example": "Karlsbad stoi: skoczki na d7/f6 po ich stronie, a twoje b4 w drodze. Ta struktura wygrywa partie sama z siebie."
+      },
+      "orthodox": {
+        "name": "…Ge7: wariant ortodoksyjny",
+        "you": "Odkręcili skoczka i zroszują. Solidne dla nich, darmowe ruchy dla ciebie: najpierw dokończ swoją strukturę.",
+        "plan": "e3, Sf3, Gd3 i O-O. Potem Se5: twój skoczek siada na polu, o którym marzy ich zakopany goniec.",
+        "watch": "…Se4: ich skoczek skacze na twojego gońca g5. Wymień: Ge7, a potem Sxe4 upraszcza wszystko.",
+        "example": "Wszystko rozwinięte, król bezpieczny. Ich następne …dxc4 daje tempo, ale centrum oddaje za darmo."
+      },
+      "orthodox-c6": {
+        "name": "…c6: trzymają napięcie",
+        "you": "Trzymają d5 bronione i nie chcą puścić centrum. Wtedy roszujesz i szykujesz ten sam plan Se5.",
+        "plan": "O-O, potem Wc1 i Se5: linia c za twoją wieżą i silny skoczek czynią z napięcia twoją broń.",
+        "watch": "…dxc4 w dowolnej chwili: Gxc4 i centrum twoje. Napięcie sprzyja tylko lepiej rozwiniętemu.",
+        "example": "Jeśli kiedyś puszczą napięcie przez …dxc4, twój goniec odbierze, a centrum będzie twoje za darmo."
+      },
+      "orthodox-release": {
+        "name": "…dxc4: puszczają centrum",
+        "you": "Czekali, aż twój goniec się zwiąże, i wzięli: ten pion kosztuje ich centrum. Odbieraj aktywnie.",
+        "plan": "Odbierasz Gxc4, potem He2 i Wc1: twój hetman celuje w e4/g4, wieża ma linię c, a Se5 nadchodzi.",
+        "watch": "…Sd5: chcą wymienić twojego ciemnego gońca. Najpierw Ge7, potem przyjmij skoczka figurami.",
+        "example": "Uderzyli przez …c5, ty roszujesz i odbierasz skoczkiem: centrum twoje, a ich król odsłonięty."
+      }
+    }
+  }
+}
