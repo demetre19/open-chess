@@ -22605,6 +22605,81 @@
         "watch": "…Cd5: vogliono cambiare il tuo alfiere scuro. Prima Ae7, poi ricevi il cavallo con i pezzi.",
         "example": "Hanno colpito con …c5, tu hai arroccato e ripreso con il cavallo: il centro è tuo e il loro re è esposto."
       }
+    },
+    "nimzo": {
+      "root": {
+        "you": "Il tuo alfiere salta in b4 e inchioda il cavallo che difende e4. Lotti per il centro con i pezzi, non con i pedoni.",
+        "plan": "…Ab4, poi …c5 o …d5 colpisce il centro. Quando prendono il tuo alfiere, i loro pedoni si sdoppiano e diventano i tuoi bersagli."
+      },
+      "nc3": {
+        "name": "Cc3: arriva il bersaglio dell'inchiodatura",
+        "you": "Il loro cavallo ora difende e4. È esattamente il pezzo che il tuo alfiere vuole inchiodare: …Ab4 e la lotta per e4 inizia.",
+        "plan": "…Ab4! Da b4 il tuo alfiere preme e4 e minaccia combinazioni con …Ce4. Poi …c5 o …d5 colpisce il centro.",
+        "watch": "Dc2 difende c3 e prepara e4. Il tuo …b6 e …Ab7 tengono la pressione senza paura del cambio.",
+        "example": "L'inchiodatura è pronta e il tuo pedone colpisce il centro: ogni mossa bianca deve rispondere a due domande insieme."
+      },
+      "nf3": {
+        "name": "Cf3: schivano l'inchiodatura",
+        "you": "Niente cavallo in c3, niente Nimzoindiana. Cambi piano senza rimpianti: …b6 costruisce l'Indiana di donna e punta comunque a e4.",
+        "plan": "…b6, …Ab7, …Ae7 e arrocco. Il tuo alfiere in b7 fissa e4 per tutta la partita.",
+        "watch": "g3 e Ag2: fianchettano contro il tuo alfiere b7. Tieni chiusa la grande diagonale con …Ae7 prima di …Ab7.",
+        "example": "I due fianchetti si fronteggiano. Il tuo alfiere sopravviverà al loro: il loro non ha un pedone con cui aprire."
+      },
+      "nf3-c5": {
+        "name": "Cf3: difendono senza e4",
+        "you": "Proteggono d4 e rinunciano per ora alla spinta e4. Tu colpisci subito il centro: …c5 rende scomoda ogni mossa.",
+        "plan": "…c5! Poi …Cc6 si aggiunge alla pressione su d4. Quando il loro alfiere si cambia in c3, i loro pedoni si sdoppiano e tu possiedi le case nere.",
+        "watch": "Dc2 e a3: vogliono definire la struttura a modo loro. Prendi in c3 solo quando la ripresa gli fa male.",
+        "example": "Hanno sdoppiato i tuoi pedoni — e ti hanno consegnato le case nere per sempre. I tuoi cavalli regneranno su c5 e e4."
+      },
+      "qc2": {
+        "name": "Dc2: la guardia classica",
+        "you": "La donna difende c3 per preparare e4. Sistem presto il tuo alfiere: …b6 lo manda in b7, dove sopravvive all'inchiodatura.",
+        "plan": "…b6, …Ab7, poi …Ae7 e arrocco. Il tuo alfiere di donna e la colonna c ti danno vero gioco sul lato di donna.",
+        "watch": "Ag5 inchioda il tuo cavallo f6 e attacca la sua difesa di e4. …h6 pone all'alfiere una domanda a cui deve rispondere.",
+        "example": "Hanno inchiodato, tu hai chiesto: l'alfiere deve indietreggiare o cambiare, e in entrambi i casi la tua lotta per e4 continua."
+      },
+      "saemisch": {
+        "name": "a3: chiedono al tuo alfiere",
+        "you": "Vogliono la coppia di alfieri e prenderanno pedoni sdoppiati per averla. Tu li lasci: i pedoni sdoppiati in c sono bersagli a vita.",
+        "plan": "…Axc3+! Poi arrocco, …d5 e colpisci i pedoni c con …Ce8–…c6 o le tue torri sulla colonna c.",
+        "watch": "f3 ed e4: costruiscono un grande centro prima che tu possa punire i pedoni. …Ce8 e …f5 rispondono sul lato di re.",
+        "example": "Il cambio è fatto: loro hanno due alfieri, tu l'unica debolezza della struttura. Il tempo gioca per te."
+      },
+      "rubinstein": {
+        "name": "e3: la Rubinstein",
+        "you": "Saldano d4 con un pedone e tengono ogni opzione. Tu arrocchi prima: il centro si aprirà quando la tua inchiodatura comincia a lavorare.",
+        "plan": "…O-O, poi …d5 e …c5. Il tuo alfiere tiene l'inchiodatura; il loro alfiere sepolto in c1 è il pezzo che non si sveglia mai.",
+        "watch": "Ad3 e O-O: si sviluppano con calma. …d5 fissa il centro prima che cresca il loro vantaggio di spazio.",
+        "example": "Il centro è fissato e i tuoi pezzi pronti: il colpo c5 arriva mentre il loro alfiere dorme ancora a casa."
+      },
+      "e4-blunder": {
+        "name": "e4?: dimenticano l'inchiodatura",
+        "you": "Hanno spinto e4 mentre il tuo alfiere inchioda ancora il cavallo. Il pedone di centro è semplicemente tuo: …Cxe4.",
+        "plan": "…Cxe4! Se Dg4 tenta la forchetta g7–cavallo, …Cf6 o …Df6 risponde. Sei un pedone sopra con una posizione migliore.",
+        "example": "Hanno morso alla forchetta, tu ti sei spostato: un pedone sopra, e la loro donna lontana da casa."
+      },
+      "kmoch": {
+        "name": "f3: indeboliscono il loro re",
+        "you": "Preparano e4 a costo della copertura del re. Tu reclami il centro prima che arrivi il pedone: …d5.",
+        "plan": "Rispondi …d5! Poi dopo a3, …Axc3+ e …c5: il loro grande centro si erge su case deboli davanti a un re esposto.",
+        "watch": "e4 a tutti i costi: se il centro si assesta, …dxe4 fxe4 ti dà linee aperte verso il loro re esposto.",
+        "example": "Alfiere per pedoni sdoppiati di nuovo, e ora …c5 colpisce la base: il loro centro è un bersaglio, non un bene."
+      },
+      "bg5-pin": {
+        "name": "Ag5: inchiodano il tuo cavallo",
+        "you": "L'inchiodatura attacca il tuo cavallo f6, la guardia di e4. …h6 obbliga l'alfiere a dichiararsi prima che faccia danno.",
+        "plan": "…h6! Se indietreggiano, l'inchiodatura è finita. Se cambiano, il tuo piano …Axc3 sdoppia i loro pedoni comunque.",
+        "watch": "Ah4 tiene l'inchiodatura: allora …g5 la caccia fino a g3, dove il tuo cavallo salta in e4 con tempo.",
+        "example": "L'alfiere è corso fino a g3, e il tuo cavallo è atterrato in e4 comunque: l'inchiodatura non ha comprato nulla."
+      },
+      "a3-ask": {
+        "name": "a3: chiedono di nuovo",
+        "you": "Stessa domanda, nuova mossa: vogliono il tuo alfiere fuori. Prendi in c3 — la donna deve riprendere e perde coordinazione.",
+        "plan": "Giochi …Axc3+! Dopo Dxc3 arrocchi e giochi …d6 e …Cbd7: la loro donna in c3 blocca i loro stessi pezzi.",
+        "watch": "La donna in c3 mira a5 e g7: tieni pronti …Tc8 e …Rf8–…Rg8 perché nulla resti appeso.",
+        "example": "Hanno vinto la coppia di alfieri, ma la loro donna siede sulla casa che il loro stesso cavallo vuole. La struttura batte il materiale."
+      }
     }
   }
 }

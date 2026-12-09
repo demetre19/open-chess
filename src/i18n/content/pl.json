@@ -22628,6 +22628,81 @@
         "watch": "…Sd5: chcą wymienić twojego ciemnego gońca. Najpierw Ge7, potem przyjmij skoczka figurami.",
         "example": "Uderzyli przez …c5, ty roszujesz i odbierasz skoczkiem: centrum twoje, a ich król odsłonięty."
       }
+    },
+    "nimzo": {
+      "root": {
+        "you": "Twój goniec skacze na b4 i krępuje skoczka, który broni e4. Walczysz o centrum figurami, nie pionami.",
+        "plan": "…Gb4, potem …c5 albo …d5 uderza w centrum. Kiedy wezmą twojego gońca, ich piony się podwoją i staną się twoimi celami."
+      },
+      "nc3": {
+        "name": "Sc3: pojawia się cel krępowania",
+        "you": "Ich skoczek teraz broni e4. To dokładnie ta figura, którą twój goniec chce krępować: …Gb4 i walka o e4 się zaczyna.",
+        "plan": "…Gb4! Z b4 twój goniec naciska e4 i grozi kombinacjami przez …Se4. Potem …c5 albo …d5 uderza w centrum.",
+        "watch": "Hc2 broni c3 i szykuje e4. Twoje …b6 i …Gb7 trzymają nacisk bez strachu przed wymianą.",
+        "example": "Krępowanie jest ustawione, a twój pion uderza w centrum: każdy ruch białych musi odpowiedzieć na dwa pytania naraz."
+      },
+      "nf3": {
+        "name": "Sf3: omijają krępowanie",
+        "you": "Brak skoczka na c3, brak nimzoindianki. Zmieniasz plan bez żalu: …b6 buduje obronę hetmańską i i tak celuje w e4.",
+        "plan": "…b6, …Gb7, …Ge7 i roszada. Twój goniec na b7 patrzy na e4 przez całą partię.",
+        "watch": "g3 i Gg2: fianchetto przeciwko twojemu gońcowi b7. Trzymaj wielką przekątną zamkniętą …Ge7 przed …Gb7.",
+        "example": "Dwa fianchetta twarzą w twarz. Twój goniec przeżyje ich: ich nie ma piona, którym mógłby otworzyć."
+      },
+      "nf3-c5": {
+        "name": "Sf3: bronią bez e4",
+        "you": "Chronią d4 i rezygnują na razie z pchnięcia e4. Ty natychmiast uderzasz w centrum: …c5 czyni każdy ruch niezręcznym.",
+        "plan": "…c5! Potem …Sc6 dołącza do nacisku na d4. Gdy ich goniec wymieni się na c3, ich piony się podwoją, a ty posiadasz ciemne pola.",
+        "watch": "Hc2 i a3: chcą zdefiniować strukturę po swojemu. Bierz na c3 tylko wtedy, gdy odbiór ich boli.",
+        "example": "Podwoili twoje piony — i oddali ci ciemne pola na zawsze. Twoje skoczki będą rządzić c5 i e4."
+      },
+      "qc2": {
+        "name": "Hc2: klasyczna straż",
+        "you": "Hetman broni c3, by przygotować e4. Załatw swojego gońca wcześnie: …b6 wysyła go na b7, gdzie przeżyje krępowanie.",
+        "plan": "…b6, …Gb7, potem …Ge7 i roszada. Twój długi goniec i linia c dają ci prawdziwą grę na skrzydle hetmańskim.",
+        "watch": "Gg5 krępuje twojego skoczka f6 i atakuje jego straż e4. …h6 zadaje gońcowi pytanie, na które musi odpowiedzieć.",
+        "example": "Skrępowali, ty zapytałeś: goniec musi się cofnąć albo wymienić, a w obu wypadkach twoja walka o e4 trwa."
+      },
+      "saemisch": {
+        "name": "a3: pytają twojego gońca",
+        "you": "Chcą parę gońców i wezmą podwojone piony za nią. Ty im pozwalasz: podwojone piony c to cele na całe życie.",
+        "plan": "…Gxc3+! Potem roszada, …d5 i atakuj piony c przez …Se8–…c6 albo swoje wieże na linii c.",
+        "watch": "f3 i e4: budują wielkie centrum, zanim ukarzesz piony. …Se8 i …f5 odpowiadają na skrzydle królewskim.",
+        "example": "Wymiana dokonana: oni mają parę gońców, ty jedyną słabość struktury. Czas gra dla ciebie."
+      },
+      "rubinstein": {
+        "name": "e3: system Rubinsteina",
+        "you": "Utwardzają d4 pionem i zachowują wszystkie opcje. Ty roszujesz najpierw: centrum otworzy się, gdy twoje krępowanie zacznie działać.",
+        "plan": "…O-O, potem …d5 i …c5. Twój goniec trzyma krępowanie; ich zakopany goniec c1 to figura, która nigdy się nie budzi.",
+        "watch": "Gd3 i O-O: rozwijają się spokojnie. …d5 utrwala centrum, zanim urośnie ich przewaga przestrzeni.",
+        "example": "Centrum utrwalone, twoje figury gotowe: cios c5 spada, gdy ich goniec wciąż śpi w domu."
+      },
+      "e4-blunder": {
+        "name": "e4?: zapominają o krępowaniu",
+        "you": "Pchnęli e4, gdy twój goniec wciąż krępuje skoczka. Pion centrum jest po prostu twój: …Sxe4.",
+        "plan": "…Sxe4! Jeśli Hg4 spróbuje widełek g7–skoczek, …Sf6 albo …Hf6 odpowiada. Masz piona przewagi i lepszą pozycję.",
+        "example": "Ukąsili widełki, ty się odsunąłeś: pion przewagi, a ich hetman daleko od domu."
+      },
+      "kmoch": {
+        "name": "f3: osłabiają swojego króla",
+        "you": "Szykują e4 kosztem osłony króla. Ty zajmujesz centrum, zanim przyjdzie pion: …d5.",
+        "plan": "Odpowiadasz …d5! Potem po a3, …Gxc3+ i …c5: ich wielkie centrum stoi na słabych polach przed odsłoniętym królem.",
+        "watch": "e4 za wszelką cenę: jeśli centrum wstanie, …dxe4 fxe4 daje ci otwarte linie do ich odsłoniętego króla.",
+        "example": "Znowu goniec za podwojone piony, a teraz …c5 uderza w podstawę: ich centrum to cel, nie atut."
+      },
+      "bg5-pin": {
+        "name": "Gg5: krępują twojego skoczka",
+        "you": "Krępowanie atakuje twojego skoczka f6, strażnika e4. …h6 zmusza gońca do zajęcia stanowiska, zanim wyrządzi szkodę.",
+        "plan": "…h6! Jeśli się cofną, krępowanie się kończy. Jeśli wymienią, twój plan …Gxc3 i tak podwaja ich piony.",
+        "watch": "Gh4 trzyma krępowanie: wtedy …g5 przegania je na g3, gdzie twój skoczek skacze na e4 z tempem.",
+        "example": "Goniec pobiegł aż na g3, a twój skoczek i tak wylądował na e4: krępowanie nic im nie kupiło."
+      },
+      "a3-ask": {
+        "name": "a3: pytają ponownie",
+        "you": "To samo pytanie, nowy ruch: chcą twojego gońca precz. Weź na c3 — hetman musi odbierać i traci koordynację.",
+        "plan": "Grasz …Gxc3+! Po Hxc3 roszujesz i grasz …d6 oraz …Sbd7: ich hetman na c3 blokuje ich własne figury.",
+        "watch": "Hetman na c3 celuje w a5 i g7: miej gotowe …Wc8 i …Kf8–…Kg8, żeby nic nie wisiało.",
+        "example": "Wygrali parę gońców, ale ich hetman siedzi na polu, którego chce ich własny skoczek. Struktura tu bije materiał."
+      }
     }
   }
 }

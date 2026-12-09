@@ -22641,6 +22641,81 @@
         "watch": "…Cd5 : ils veulent échanger votre fou noir. Fe7 d'abord, puis recevez le cavalier avec des pièces.",
         "example": "Ils ont frappé par …c5, vous avez roqué et repris avec le cavalier : le centre est à vous, leur roi est exposé."
       }
+    },
+    "nimzo": {
+      "root": {
+        "you": "Votre fou saute en b4 et cloue le cavalier qui garde e4. Vous vous battez pour le centre avec des pièces, pas des pions.",
+        "plan": "…Fb4, puis …c5 ou …d5 frappe le centre. Quand ils prennent votre fou, leurs pions doublent et deviennent vos cibles."
+      },
+      "nc3": {
+        "name": "Cc3 : la cible du clouage arrive",
+        "you": "Leur cavalier garde e4. C'est exactement la pièce que votre fou veut clouer : …Fb4 et la lutte pour e4 commence.",
+        "plan": "…Fb4 ! Depuis b4 votre fou presse e4 et menace des tours avec …Ce4. Puis …c5 ou …d5 frappe le centre.",
+        "watch": "Dc2 garde c3 et prépare e4. Votre …b6 et …Fb7 gardent la pression sans craindre l'échange.",
+        "example": "Le clouage est en place et votre pion frappe le centre : chaque coup blanc doit répondre à deux questions à la fois."
+      },
+      "nf3": {
+        "name": "Cf3 : ils esquivent le clouage",
+        "you": "Pas de cavalier en c3, pas de Nimzo. Vous changez de plan sans regret : …b6 construit l'Indienne de dame et vise e4 quand même.",
+        "plan": "…b6, …Fb7, …Fe7 et roque. Votre fou en b7 fixe e4 pendant toute la partie.",
+        "watch": "g3 et Fg2 : ils fianchettent contre votre fou b7. Gardez la grande diagonale fermée avec …Fe7 avant …Fb7.",
+        "example": "Les deux fianchetto se font face. Votre fou survivra au leur : le leur n'a aucun pion pour ouvrir."
+      },
+      "nf3-c5": {
+        "name": "Cf3 : ils défendent sans e4",
+        "you": "Ils protègent d4 et renoncent pour l'instant à la poussée e4. Vous frappez le centre aussitôt : …c5 rend chaque coup gênant.",
+        "plan": "…c5 ! Puis …Cc6 se joint à la pression sur d4. Quand leur fou s'échange en c3, leurs pions doublent et vous possédez les cases noires.",
+        "watch": "Dc2 et a3 : ils veulent définir la structure à leur façon. Prenez en c3 seulement quand la reprise leur fait mal.",
+        "example": "Ils ont doublé vos pions — et vous ont livré les cases noires pour toujours. Vos cavaliers régneront sur c5 et e4."
+      },
+      "qc2": {
+        "name": "Dc2 : la garde classique",
+        "you": "La reine garde c3 pour préparer e4. Résolvez votre fou tôt : …b6 l'envoie en b7, où il survit au clouage.",
+        "plan": "…b6, …Fb7, puis …Fe7 et roque. Votre grand fou et la colonne c vous donnent un vrai jeu à l'aile dame.",
+        "watch": "Fg5 cloue votre cavalier f6 et attaque sa garde de e4. …h6 pose au fou une question à laquelle il doit répondre.",
+        "example": "Ils ont cloué, vous avez demandé : le fou doit reculer ou s'échanger, et dans les deux cas votre lutte pour e4 continue."
+      },
+      "saemisch": {
+        "name": "a3 : ils questionnent votre fou",
+        "you": "Ils veulent la paire de fous et accepteront des pions doublés pour l'obtenir. Vous les laissez faire : les pions doublés de c sont des cibles à vie.",
+        "plan": "…Fxc3+ ! Puis roque, …d5 et attaquez les pions c avec …Ce8–…c6 ou vos tours sur la colonne c.",
+        "watch": "f3 et e4 : ils bâtissent un grand centre avant que vous ne punissiez les pions. …Ce8 et …f5 répondent à l'aile roi.",
+        "example": "L'échange est fait : ils ont deux fous, vous la seule faiblesse de la structure. Le temps joue pour vous."
+      },
+      "rubinstein": {
+        "name": "e3 : la Rubinstein",
+        "you": "Ils solidifient d4 avec un pion et gardent toutes leurs options. Vous roquez d'abord : le centre s'ouvrira quand votre clouage se mettra au travail.",
+        "plan": "…O-O, puis …d5 et …c5. Votre fou garde le clouage ; leur fou enterré en c1 est la pièce qui ne se réveille jamais.",
+        "watch": "Fd3 et O-O : ils se développent tranquillement. …d5 fixe le centre avant que leur avance d'espace ne grandisse.",
+        "example": "Le centre est fixé et vos pièces prêtes : le coup c5 arrive pendant que leur fou dort encore à la maison."
+      },
+      "e4-blunder": {
+        "name": "e4 ? : ils oublient le clouage",
+        "you": "Ils ont poussé e4 pendant que votre fou cloue encore le cavalier. Le pion du centre est simplement à vous : …Cxe4.",
+        "plan": "…Cxe4 ! Si Dg4 tente la fourchette g7–cavalier, …Cf6 ou …Df6 répond. Vous êtes un pion de mieux avec une meilleure position.",
+        "example": "Ils ont mordu à la fourchette, vous vous êtes écarté : un pion de mieux, et leur reine loin de chez elle."
+      },
+      "kmoch": {
+        "name": "f3 : ils affaiblissent leur roi",
+        "you": "Ils préparent e4 au prix de la couverture du roi. Vous réclamez le centre avant l'arrivée du pion : …d5.",
+        "plan": "Vous répondez …d5 ! Puis après a3, …Fxc3+ et …c5 : leur grand centre se dresse sur des cases faibles devant un roi exposé.",
+        "watch": "e4 à tout prix : si le centre s'installe, …dxe4 fxe4 vous donne des lignes ouvertes vers leur roi exposé.",
+        "example": "Fou contre pions doublés encore, et maintenant …c5 frappe la base : leur centre est une cible, pas un atout."
+      },
+      "bg5-pin": {
+        "name": "Fg5 : ils clouent votre cavalier",
+        "you": "Le clouage attaque votre cavalier f6, le gardien de e4. …h6 oblige le fou à se déclarer avant de faire des dégâts.",
+        "plan": "…h6 ! S'ils reculent, le clouage est fini. S'ils échangent, votre plan …Fxc3 leur double les pions quand même.",
+        "watch": "Fh4 garde le clouage : alors …g5 le chasse jusqu'en g3, où votre cavalier saute en e4 avec tempo.",
+        "example": "Le fou a couru jusqu'en g3, et votre cavalier a atterri en e4 quand même : le clouage ne leur a rien acheté."
+      },
+      "a3-ask": {
+        "name": "a3 : ils redemandent",
+        "you": "Même question, nouveau coup : ils veulent votre fou dehors. Prenez en c3 — la reine doit reprendre et perd sa coordination.",
+        "plan": "Vous jouez …Fxc3+ ! Après Dxc3 vous roquez et jouez …d6 et …Cbd7 : leur reine en c3 bloque leurs propres pièces.",
+        "watch": "La reine en c3 vise a5 et g7 : gardez …Tc8 et …Rf8–…Rg8 prêts pour que rien ne pend.",
+        "example": "Ils ont gagné la paire de fous, mais leur reine s'assoit sur la case que leur propre cavalier veut. La structure bat le matériel."
+      }
     }
   }
 }
