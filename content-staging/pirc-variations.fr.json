@@ -1,0 +1,106 @@
+{
+  "variations": {
+    "pirc": {
+      "root": {
+        "you": "Vous les laissez prendre le centre, puis vous l'attaquez. Votre flexibilité est l'idée : leur structure de pions choisit votre contre.",
+        "plan": "Vous jouez …d6, …Cf6, …g6 et …Fg7. Contre les schémas calmes vous roquez d'abord ; contre les grands centres vous frappez avec …e5 ou …c5."
+      },
+      "d4": {
+        "name": "d4 : pas de centre de pion roi",
+        "you": "Ils choisissent une partie de pion dame, donc la bataille Pirc ne commence jamais. Vous gardez la même carapace flexible et contestez le centre directement.",
+        "plan": "Vous jouez …d6 puis …e5. Sans pion en e4, votre contre vient dans le centre plutôt que contre une grande chaîne de pions.",
+        "watch": "c4 prend encore de l'espace. Ne dérivez pas : développez-vous et utilisez votre pion central avant que leurs pièces ne se coordonnent."
+      },
+      "e4": {
+        "name": "e4 : ils relèvent le défi",
+        "you": "Ils prennent le centre que vous offriez. Restez flexible : chaque nouveau pion avancé donne à votre contre-jeu une cible plus claire.",
+        "plan": "Vous jouez …d6, puis …Cf6 et …g6. N'attaquez pas avant que d4 et Cc3 montrent quelle structure Pirc ils veulent.",
+        "watch": "d4 et Cc3 construisent le large centre. C'est prévu : vous l'avez invité pour le saper."
+      },
+      "attack150": {
+        "name": "Fe3 : l'attaque 150",
+        "you": "Ils pointent le fou vers h6 et préparent Dd2. C'est un schéma d'attaque : retardez le roque et gardez votre roi flexible.",
+        "plan": "Vous jouez …c6 et …b5. Étendez-vous d'abord, terminez …Fg7, et ne roquez que lorsque leur idée d'attaque est contrôlée.",
+        "watch": "Dd2 et Fh6 veulent éliminer votre fou défenseur. Ne roquez pas dans cet échange sans contre."
+      },
+      "bh6": {
+        "name": "Fh6 : ils oublient e4",
+        "you": "Leur attaque semble effrayante, mais le coup de fou laisse e4 en l'air. Vous pouvez gagner le pion car rien d'important ne le défend.",
+        "plan": "Vous jouez d'abord …b4, chassant le cavalier, puis …Cxe4. Ne prenez pas avant d'avoir déplacé leur défenseur.",
+        "watch": "Après avoir gagné le pion, vous restez peu développé. Terminez …Fg7 et roquez ; ne transformez pas un pion en aventure risquée."
+      },
+      "f3-wall": {
+        "name": "f3 : le solide mur 150",
+        "you": "Ils renforcent e4 au lieu de se précipiter. Votre prise de pion disparaît, mais leurs cases noires et leur développement lent vous laissent finir la carapace.",
+        "plan": "Vous terminez …Fg7, puis roquez et choisissez …e5 ou …c5. N'attaquez pas avant que votre roi soit sûr contre Dd2 et Fe3.",
+        "watch": "Leur dame et leur fou visent encore h6. Gardez le fou défenseur sauf si vous pouvez l'échanger à vos conditions."
+      },
+      "slow": {
+        "name": "g3 ou h3 : restriction lente",
+        "you": "Ils passent du temps à vous restreindre au lieu d'attaquer. Votre fianchetto vit alors librement : vous pouvez finir le développement sans crainte.",
+        "plan": "Vous jouez …Fg7, roquez, puis choisissez …e5. Contre leur restriction, une rupture centrale normale est plus forte que l'imitation.",
+        "watch": "Lent ne veut pas dire inoffensif. S'ils jouent ensuite Cf3 et Fe3, votre contre demande encore de la préparation."
+      },
+      "classical": {
+        "name": "Cf3 : la Pirc classique",
+        "you": "Ils se développent naturellement et gardent d4. C'est moins violent que f4, mais solide : finissez le fianchetto et roquez avant de frapper.",
+        "plan": "Vous jouez …Fg7 et roquez. Puis …Fg4, …Cc6 et …e5 pressent leur centre depuis plusieurs directions.",
+        "watch": "Leur schéma est calme parce qu'il attend votre erreur. Ne jouez pas …e5 avant d'avoir roqué dans la tension centrale."
+      },
+      "quiet-classical": {
+        "name": "Fe2 : la classique tranquille",
+        "you": "Ils choisissent le développement sûr et le roque rapide. Vous pouvez d'abord refléter cette sécurité, puis utiliser vos pièces plutôt que des pions prématurés.",
+        "plan": "Vous roquez, puis jouez …Fg4 et …Cc6. Si le centre s'ouvre, votre roi est déjà sûr et vos pièces sont actives.",
+        "watch": "Fe2 laisse d4 dépendre des pièces. Les clouages et la pression comptent ici plus qu'une poussée directe de pions."
+      },
+      "classical-be3": {
+        "name": "Fe3 : développement classique actif",
+        "you": "Ils soutiennent une future Dd2 tout en gardant le centre classique. N'attendez pas : votre rupture centrale vient dès que le roi est sûr.",
+        "plan": "Vous roquez puis jouez …e5. S'ils échangent, acceptez le milieu de partie sans dames : votre structure n'a aucune faiblesse.",
+        "watch": "dxe5 peut simplifier. Ne craignez pas l'échange des dames ; leur avantage d'espace disparaît avec lui."
+      },
+      "austrian": {
+        "name": "f4 : l'attaque autrichienne",
+        "you": "Ils prennent un maximum d'espace et préparent e5. C'est le test le plus tranchant : votre contre doit frapper la chaîne avant qu'elle ne devienne permanente.",
+        "plan": "Vous jouez …Fg7 puis …c5. Attaquez d4 maintenant, avant que e5 et f5 ne transforment leur espace en attaque directe.",
+        "watch": "e5 est toujours dans l'air. S'il arrive avant que vous soyez prêt, reculez et attaquez plus tard le pion avancé."
+      },
+      "austrian-e5": {
+        "name": "e5 : ils chassent le cavalier tôt",
+        "you": "Ils gagnent de l'espace mais fixent leur propre pion comme cible. La retraite de votre cavalier n'est pas passive : elle conserve toutes les pièces pour la contre-attaque.",
+        "plan": "Vous jouez …Cfd7 puis …c5. Attaquez la base en d4 et la tête en e5 ; n'échangez pas des pièces simplement parce que vous avez reculé.",
+        "watch": "Cf3 soutient le centre. Une fois arrivé, votre …c5 devient urgent plutôt qu'optionnel."
+      },
+      "austrian-nf3": {
+        "name": "Cf3 : la ligne principale autrichienne",
+        "you": "Ils soutiennent e5 et laissent d4 dépendre des pièces. Votre réponse est une pression immédiate : …c5 avant que leur machine d'attaque soit complète.",
+        "plan": "Vous jouez …c5. Leur réponse décide de la tactique : soyez prêt pour Fb5+, d5, dxc5 ou e5, mais n'arrêtez jamais d'attaquer la base.",
+        "watch": "C'est la partie la plus tranchante de la Pirc. Un coup automatique peut perdre : calculez d'abord leurs réponses forcées."
+      },
+      "austrian-tension": {
+        "name": "Fb5+, d5 ou e5 : réponses forcées",
+        "you": "Ils essaient de punir votre rupture par la force. Pas de panique : développez, roquez ou reculez selon le coup exact, puis frappez encore la chaîne.",
+        "plan": "Contre Fb5+ vous jouez …Fd7 ; contre d5 vous roquez et utilisez …b5 ; contre e5 vous reculez avec …Cfd7 et attaquez d4.",
+        "watch": "Ces lignes sont tactiques. Ne mémorisez pas une seule réponse pour les trois : leur différence fait toute la partie."
+      },
+      "dxc5": {
+        "name": "dxc5 : ils relâchent la tension",
+        "you": "Ils gagnent un pion temporaire mais ouvrent des lignes dans leur propre centre. Attaquez c5 aussitôt et faites-leur prouver que le pion est réel.",
+        "plan": "Vous jouez …Da5 puis …Dxc5. Après …Fg4 et …Cc6, vos pièces essaiment le centre pendant que leur pion de plus coûte du temps.",
+        "watch": "Ils peuvent échanger votre fou avec h3. Sachez si la dame ou la tour reprend en f3 avant de prendre."
+      },
+      "qxf3": {
+        "name": "Dxf3 : la dame se trompe de case",
+        "you": "Leur reprise de dame semble naturelle, mais elle laisse e4 vulnérable une fois que vous avez roqué. Punissez le centre lâche par un coup de pion direct.",
+        "plan": "Roquez d'abord, puis répondez à e5 par …dxe5 et gagnez le pion avancé. Ne vous précipitez pas avant que votre roi soit sûr.",
+        "watch": "C'est une ressource tactique, pas une règle générale. S'ils reprennent correctement avec la tour, la même prise de pion peut échouer."
+      },
+      "rxf3": {
+        "name": "Txf3 : ils reprennent prudemment",
+        "you": "Ils choisissent la reprise plus sûre, donc la petite tactique disparaît. Votre récompense est positionnelle : leurs pièces sont passives.",
+        "plan": "Roquez et terminez le développement. Pressez le centre avec vos pièces ; ne forcez pas une prise de pion que leur tour empêche désormais.",
+        "watch": "Leur centre conserve de l'espace. La partie n'est pas gagnée : utilisez votre jeu de pièces plus sain avant qu'ils ne se coordonnent."
+      }
+    }
+  }
+}

@@ -24221,6 +24221,108 @@
         "plan": "Prima arrocchi. Poi usi …Ca6 e …e5, oppure …c5, per colpire la base prima che il loro centro rotoli.",
         "watch": "e5 può cacciare il tuo cavallo e aprire linee. Gioca il contrattacco centrale prima che arrivi, mai quando sei già schiacciato."
       }
+    },
+    "pirc": {
+      "root": {
+        "you": "Lasci che prendano il centro, poi lo attacchi. La tua flessibilità è il punto: la loro struttura di pedoni sceglie il tuo contrattacco.",
+        "plan": "Giochi …d6, …Cf6, …g6 e …Ag7. Contro gli schemi tranquilli arrocchi prima; contro i grandi centri colpisci con …e5 o …c5."
+      },
+      "d4": {
+        "name": "d4: niente centro di pedone di re",
+        "you": "Scelgono una partita di pedone di donna, quindi la battaglia Pirc non inizia mai. Mantieni la stessa corazza flessibile e contesti direttamente il centro.",
+        "plan": "Giochi …d6 e poi …e5. Senza un pedone in e4, il tuo contrattacco arriva nel centro invece che contro una grande catena di pedoni.",
+        "watch": "c4 prende ancora spazio. Non vagare: sviluppa e usa il tuo pedone centrale prima che i loro pezzi si coordinino."
+      },
+      "e4": {
+        "name": "e4: accettano la sfida",
+        "you": "Prendono il centro che hai offerto. Ora resti flessibile: ogni ulteriore spinta di pedone dà al tuo controgioco un bersaglio più chiaro.",
+        "plan": "Giochi …d6, poi …Cf6 e …g6. Non attaccare prima che d4 e Cc3 ti mostrino quale struttura Pirc vogliono.",
+        "watch": "d4 e Cc3 costruiscono il centro ampio. È previsto: lo hai invitato per minarlo."
+      },
+      "attack150": {
+        "name": "Ae3: l'Attacco 150",
+        "you": "Puntano l'alfiere verso h6 e preparano Dd2. È uno schiera mento d'attacco: ritarda l'arrocco e mantieni flessibile il tuo re.",
+        "plan": "Giochi …c6 e …b5. Espanditi prima, completa …Ag7 e arrocca solo quando la loro idea d'attacco è sotto controllo.",
+        "watch": "Dd2 e Ah6 vogliono eliminare il tuo alfiere difensore. Non arroccare dentro quel cambio senza un contrattacco."
+      },
+      "bh6": {
+        "name": "Ah6: dimenticano e4",
+        "you": "Il loro attacco sembra temibile, ma la mossa dell'alfiere lascia e4 scoperto. Puoi vincere il pedone perché nulla di importante lo difende.",
+        "plan": "Giochi prima …b4, cacciando il cavallo, poi …Cxe4. Non prendere prima di aver spostato il loro difensore.",
+        "watch": "Dopo aver vinto il pedone sei ancora poco sviluppato. Completa …Ag7 e arrocca; non trasformare un pedone in un'avventura rischiosa."
+      },
+      "f3-wall": {
+        "name": "f3: il solido muro 150",
+        "you": "Rinforzano e4 invece di affrettarsi. La tua presa di pedone sparisce, ma le loro case nere e lo sviluppo lento ti danno tempo per completare la corazza.",
+        "plan": "Completi …Ag7, poi arrocchi e scegli …e5 o …c5. Non attaccare prima che il tuo re sia al sicuro contro Dd2 e Ae3.",
+        "watch": "La loro donna e l'alfiere puntano ancora h6. Conserva l'alfiere difensore a meno che tu possa cambiarlo alle tue condizioni."
+      },
+      "slow": {
+        "name": "g3 o h3: contenimento lento",
+        "you": "Impiegano tempo a limitarti invece di attaccare. Questo dà al tuo fianchetto vita libera: puoi completare lo sviluppo senza paura.",
+        "plan": "Giochi …Ag7, arrocchi e poi scegli …e5. Contro il loro contenimento, una normale rottura centrale è più forte dell'imitazione.",
+        "watch": "Lento non significa innocuo. Se poi giocano Cf3 e Ae3, il tuo contrattacco ha ancora bisogno di preparazione."
+      },
+      "classical": {
+        "name": "Cf3: la Pirc classica",
+        "you": "Sviluppano naturalmente e difendono d4. È meno violento di f4, ma solido: completa il fianchetto e arrocca prima di colpire.",
+        "plan": "Giochi …Ag7 e arrocchi. Poi …Ag4, …Cc6 ed …e5 premono il loro centro da diverse direzioni.",
+        "watch": "Il loro schieramento è tranquillo perché aspetta il tuo errore. Non giocare …e5 prima di arroccare dentro la tensione centrale."
+      },
+      "quiet-classical": {
+        "name": "Ae2: la classica tranquilla",
+        "you": "Scelgono sviluppo sicuro e arrocco rapido. Puoi prima rispecchiare quella sicurezza, poi usare i tuoi pezzi invece di pedoni prematuri.",
+        "plan": "Arrocchi, poi giochi …Ag4 e …Cc6. Se il centro si apre, il tuo re è già al sicuro e i tuoi pezzi sono attivi.",
+        "watch": "Ae2 lascia d4 dipendere dai pezzi. Inchiodature e pressione contano qui più di una tempesta diretta di pedoni."
+      },
+      "classical-be3": {
+        "name": "Ae3: sviluppo classico attivo",
+        "you": "Sostengono una futura Dd2 mantenendo il centro classico. Non aspettare: la tua rottura centrale arriva appena il re è al sicuro.",
+        "plan": "Arrocchi e poi giochi …e5. Se cambiano, accetta il mediogioco senza donne: la tua struttura non ha debolezze.",
+        "watch": "dxe5 può semplificare. Non temere il cambio delle donne; il loro vantaggio di spazio sparisce con esso."
+      },
+      "austrian": {
+        "name": "f4: l'Attacco austriaco",
+        "you": "Prendono il massimo spazio e preparano e5. È il test più tagliente: il tuo contrattacco deve colpire la catena prima che diventi permanente.",
+        "plan": "Giochi …Ag7 e poi …c5. Attacca d4 ora, prima che e5 e f5 trasformino il loro spazio in attacco diretto.",
+        "watch": "e5 è sempre nell'aria. Se arriva prima che tu sia pronto, ritirati e attacca il pedone avanzato più tardi."
+      },
+      "austrian-e5": {
+        "name": "e5: cacciano presto il cavallo",
+        "you": "Guadagnano spazio ma fissano il proprio pedone come bersaglio. La ritirata del tuo cavallo non è passiva: conserva ogni pezzo per il contrattacco.",
+        "plan": "Giochi …Cfd7, poi …c5. Attacca la base in d4 e la testa in e5; non cambiare pezzi solo perché ti sei ritirato.",
+        "watch": "Cf3 sostiene il centro. Quando arriva, il tuo …c5 è urgente piuttosto che opzionale."
+      },
+      "austrian-nf3": {
+        "name": "Cf3: la linea principale austriaca",
+        "you": "Sostengono e5 e lasciano d4 dipendere dai pezzi. La tua risposta è pressione immediata: …c5 prima che la loro macchina d'attacco sia completa.",
+        "plan": "Giochi …c5. La loro risposta decide la tattica: preparati ad Ab5+, d5, dxc5 o e5, ma non smettere mai di attaccare la base.",
+        "watch": "Questa è la parte più tagliente della Pirc. Una mossa automatica può perdere: calcola prima le loro risposte forzate."
+      },
+      "austrian-tension": {
+        "name": "Ab5+, d5 o e5: risposte forzate",
+        "you": "Cercano di punire la tua rottura con la forza. Niente panico: sviluppa, arrocca o ritirati secondo la mossa esatta, poi colpisci di nuovo la catena.",
+        "plan": "Contro Ab5+ giochi …Ad7; contro d5 arrocchi e usi …b5; contro e5 ritiri con …Cfd7 e attacchi d4.",
+        "watch": "Queste linee sono tattiche. Non memorizzare una risposta sola per tutte e tre: la differenza fra loro è l'intera partita."
+      },
+      "dxc5": {
+        "name": "dxc5: rilasciano la tensione",
+        "you": "Vincono un pedone temporaneo ma aprono linee nel proprio centro. Attacca subito c5 e costringili a dimostrare che il pedone è reale.",
+        "plan": "Giochi …Da5, poi …Dxc5. Dopo …Ag4 e …Cc6, i tuoi pezzi affollano il centro mentre il loro pedone in più costa tempo.",
+        "watch": "Possono cambiare il tuo alfiere con h3. Devi sapere se la donna o la torre riprende in f3 prima di prendere."
+      },
+      "qxf3": {
+        "name": "Dxf3: la donna entra sulla casa sbagliata",
+        "you": "La loro ripresa di donna sembra naturale, ma lascia e4 vulnerabile dopo il tuo arrocco. Puoi punire il centro scoperto con una spinta diretta di pedone.",
+        "plan": "Arrocca prima, poi rispondi a e5 con …dxe5 e vinci il pedone avanzato. Non affrettarti prima che il tuo re sia al sicuro.",
+        "watch": "È una risorsa tattica, non una regola generale. Se riprendono correttamente con la torre, la stessa presa di pedone può fallire."
+      },
+      "rxf3": {
+        "name": "Txf3: riprendono con cautela",
+        "you": "Scelgono la ripresa più sicura, quindi il piccolo trucco tattico sparisce. Il tuo premio è posizionale: i loro pezzi sono passivi.",
+        "plan": "Arrocca e completa lo sviluppo. Premi il centro con i pezzi; non forzare una presa di pedone che la loro torre ora impedisce.",
+        "watch": "Il loro centro ha ancora spazio. La partita non è vinta: usa il tuo gioco di pezzi più sano prima che si coordinino."
+      }
     }
   }
 }
