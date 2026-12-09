@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli'
 
 const config: CapacitorConfig = {
   appId: 'com.openchess.app',
-  appName: 'Open Chess',
+  appName: 'Learn Chess Free',
   webDir: 'dist',
   backgroundColor: '#302e2b',
   plugins: {

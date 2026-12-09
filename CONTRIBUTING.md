@@ -1,4 +1,4 @@
-# Contribuir a Open Chess
+# Contribuir a Learn Chess Free
 
 ¡Gracias por querer ayudar! Algunas pautas para que tu PR entre rápido.
 

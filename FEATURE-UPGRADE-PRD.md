@@ -1,10 +1,10 @@
-# Open Chess — Feature Upgrade PRD
+# Learn Chess Free — Feature Upgrade PRD
 
 *2026-12-07 · audit-driven roadmap · supersedes nothing, extends TRAINER-SCOPE.md*
 
 ## 1. Purpose
 
-Open Chess has completed its original trainer scope (openings drill, live coach, endgames, XP).
+Learn Chess Free has completed its original trainer scope (openings drill, live coach, endgames, XP).
 This PRD is the next roadmap, driven by two inputs collected on 2026-12-07:
 
 1. **An external audit** of openchess.app (incl. its `/library` surface), lichess, chess.com,
@@ -286,7 +286,7 @@ it gets shut down.
 
 The audit's pricing tables are the proof of the model: chess.com 3 puzzles/day, 1 review/day,
 explorer 4 moves deep, coach explanations Diamond-only; Chessable's mistakes-to-puzzles capped at
-10; ChessTempo 2 endgame problems/day; openchess.app 2 libraries/100 lines and €59/yr. Open Chess
+10; ChessTempo 2 endgame problems/day; openchess.app 2 libraries/100 lines and €59/yr. Learn Chess Free
 already does the core of all of it, unlimited, free. The gap list above is about *pedagogic
 completeness and visible progression*, never about catching up on volume.
 

@@ -38,8 +38,8 @@ const pgnDate = (date: Date) => `${date.getFullYear()}.${String(date.getMonth() 
 export async function saveGame(input: SaveGameInput): Promise<GameRow> {
   const date = new Date()
   const headers: [string, string][] = [
-    ['Event', input.source === 'bot' ? 'Open Chess vs bot' : 'Open Chess'],
-    ['Site', 'Open Chess'],
+    ['Event', input.source === 'bot' ? 'Learn Chess Free vs bot' : 'Learn Chess Free'],
+    ['Site', 'Learn Chess Free'],
     ['Date', pgnDate(date)],
     ['White', input.white],
     ['Black', input.black],

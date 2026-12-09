@@ -72,7 +72,7 @@ export function Layout() {
       <nav className="hidden w-[168px] shrink-0 flex-col overflow-y-auto bg-rail py-3 lg:flex" aria-label={t('nav.main')}>
         <Link to="/" className="mb-2 flex items-center gap-2 px-3 py-2">
           <Logo size={30} />
-          <span className="whitespace-nowrap text-lg font-extrabold">Open Chess</span>
+          <span className="whitespace-nowrap text-lg font-extrabold">Learn Chess Free</span>
         </Link>
         {railTop.map((i) => (
           <RailLink key={i.to} item={i} current={i.to === current} />

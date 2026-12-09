@@ -77,7 +77,7 @@ export function Home() {
     <div className="mx-auto max-w-6xl px-4 pb-8 pt-4 lg:px-6 lg:pt-6">
       <div className="mb-5 flex items-center gap-3 lg:hidden">
         <Logo size={34} />
-        <span className="text-xl font-extrabold tracking-tight">Open Chess</span>
+        <span className="text-xl font-extrabold tracking-tight">Learn Chess Free</span>
       </div>
       <div className="mb-4 flex items-start justify-between gap-3">
         <h1 className="text-xl font-extrabold tracking-tight text-balance lg:text-2xl">{t('home.greeting')}</h1>

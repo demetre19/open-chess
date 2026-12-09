@@ -79,5 +79,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Open Chess $TAG" --generate-notes
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Learn Chess Free $TAG" --generate-notes
           gh release upload "$TAG" "$RUNNER_TEMP/open-chess-$TAG.apk" --clobber

@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="public/icon-512.png" width="112" alt="Open Chess" />
+<img src="public/icon-512.png" width="112" alt="Learn Chess Free" />
 
-# Open Chess
+# Learn Chess Free
 
 ### Entrenamiento de ajedrez en serio, gratis y en tu dispositivo.
 
@@ -22,7 +22,7 @@ En el navegador o como app de Android. **Sin anuncios, sin suscripción y sin cu
   <a href="https://demetre19.github.io/open-chess/">▶ Pruébala ahora</a>
 </h3>
 
-*Fork de [jupiutrera/open-chess](https://github.com/jupiutrera/open-chess) — todo el crédito del proyecto original es de su autor; el desarrollo continúa aquí de forma independiente.*
+*Learn Chess Free es un fork de [Open Chess](https://github.com/jupiutrera/open-chess), de jupiutrera — todo el crédito del proyecto original es de su autor; el desarrollo continúa aquí de forma independiente.*
 
 
 [English](README.md) · [Funcionalidades](#-funcionalidades) · [Capturas](#-capturas) · [Cómo funciona](#-cómo-funciona) · [Empezar](#-empezar) · [Contribuir](#-contribuir)
@@ -50,9 +50,9 @@ En el navegador o como app de Android. **Sin anuncios, sin suscripción y sin cu
 
 En la mayoría de webs de ajedrez, lo que de verdad te hace mejorar va con suscripción: revisar partidas sin límite, puzzles ilimitados, lecciones y un entrenador de aperturas. Pero el motor que hace ese trabajo, **Stockfish**, es software libre y ya corre en cualquier navegador, y **Lichess** publica sus puzzles y aperturas como dominio público.
 
-Open Chess junta esas piezas en una sola app, con una interfaz limpia y familiar. Todo ocurre en tu dispositivo: el análisis, los bots y tus datos. Lo único que no hace es jugar online contra otras personas.
+Learn Chess Free junta esas piezas en una sola app, con una interfaz limpia y familiar. Todo ocurre en tu dispositivo: el análisis, los bots y tus datos. Lo único que no hace es jugar online contra otras personas.
 
-| | Plan gratuito habitual | **Open Chess** |
+| | Plan gratuito habitual | **Learn Chess Free** |
 |---|:---:|:---:|
 | Revisión de partida completa (brillantes, errores, precisión…) | Limitada | ✅ **Ilimitada** |
 | Puzzles y rondas contrarreloj | Limitados | ✅ **104.000, sin límite** |
@@ -272,11 +272,11 @@ Las contribuciones son bienvenidas: nuevas lecciones, más bots, **traducciones 
 - Las lecciones son datos en `src/features/lessons/lessonData.ts`, y un test comprueba que todas sus jugadas son legales.
 - Para añadir un idioma, copia `src/i18n/en.json` y `src/i18n/content/fr.json` y regístralo como explica CONTRIBUTING. Un test comprueba que no falte ninguna clave.
 
-La mayor parte del código la escriben agentes de programación. [Cómo se construye Open Chess con agentes](docs/built-with-agents.md) (en inglés) explica el método, y [AGENTS.md](AGENTS.md) recoge las reglas que siguen.
+La mayor parte del código la escriben agentes de programación. [Cómo se construye Learn Chess Free con agentes](docs/built-with-agents.md) (en inglés) explica el método, y [AGENTS.md](AGENTS.md) recoge las reglas que siguen.
 
 ## 📜 Créditos y licencias
 
-Open Chess se distribuye bajo **GPL-3.0-or-later** y se apoya en:
+Learn Chess Free se distribuye bajo **GPL-3.0-or-later** y se apoya en:
 
 | Recurso | Autor | Licencia |
 |---|---|---|
@@ -297,14 +297,14 @@ Open Chess se distribuye bajo **GPL-3.0-or-later** y se apoya en:
 | Fuente [Geist](https://vercel.com/font) | Vercel | OFL-1.1 |
 
 > [!NOTE]
-> La GPL-3.0 cubre el código. Los recursos de arriba mantienen su propia licencia, y la carpeta de cada juego lleva su archivo de licencia (`src/assets/pieces/*/LICENSE.md`, `public/sounds/*/LICENSE.md`). Varios juegos de piezas son **no comerciales** (CC BY-NC-SA) y no están bajo la GPL: Open Chess es y será gratuito, pero si haces un fork con fines comerciales, quítalos o sustitúyelos.
+> La GPL-3.0 cubre el código. Los recursos de arriba mantienen su propia licencia, y la carpeta de cada juego lleva su archivo de licencia (`src/assets/pieces/*/LICENSE.md`, `public/sounds/*/LICENSE.md`). Varios juegos de piezas son **no comerciales** (CC BY-NC-SA) y no están bajo la GPL: Learn Chess Free es y será gratuito, pero si haces un fork con fines comerciales, quítalos o sustitúyelos.
 
-Open Chess es un proyecto independiente, sin relación con chess.com ni con Lichess y sin su respaldo. Sus nombres solo aparecen para describir la compatibilidad (importar tus partidas) y los datos abiertos que usa la app.
+Learn Chess Free es un proyecto independiente, sin relación con chess.com ni con Lichess y sin su respaldo. Sus nombres solo aparecen para describir la compatibilidad (importar tus partidas) y los datos abiertos que usa la app.
 
 <div align="center">
 <br/>
 
-**Si Open Chess te ahorra una suscripción, dale una ⭐ al repo.**<br/>
+**Si Learn Chess Free te ahorra una suscripción, dale una ⭐ al repo.**<br/>
 <sub>Así llega a más gente que quiere entrenar sin pagar.</sub>
 
 </div>
