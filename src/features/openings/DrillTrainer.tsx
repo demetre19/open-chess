@@ -33,6 +33,8 @@ import { useSettings } from '../../settings'
 import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
 import { TurnBadge } from '../../board/TurnBadge'
 import { GlossaryText } from '../glossary/GlossaryText'
+import { useVariationCoach, VariationCoach, resetVariationSeen } from '../lessons/VariationCoach'
+import { pickSystem } from '../lessons/systems/variations/tree'
 
 /** XP gains float up next to the counter and fade — every correct move pays visibly. */
 function XpPops({ pops }: { pops: { id: number; amount: number }[] }) {
@@ -249,10 +251,38 @@ export default function DrillTrainer() {
     () => drill.frozen && drill.undoMiss(),
     () => undefined,
   )
+  // the variation coach watches the same positions the drill walks; in a repertoire drill it
+  // recognizes the system from the learner's own moves
+  const coachSystem = system ?? pickSystem(drill.walkFens, side)
+  const vc = useVariationCoach(coachSystem, drill.walkFens)
   const shapes: DrawShape[] | undefined = useMemo(() => {
-    if (!drill.correctArrow || drill.phase !== 'missed') return undefined
-    return [uciArrow(drill.correctArrow, 'green'), ...(drill.frozen ? [uciArrow(drill.frozen.wrong, 'red')] : [])]
-  }, [drill.correctArrow, drill.phase, drill.frozen])
+    const own: DrawShape[] = []
+    if (drill.correctArrow && drill.phase === 'missed') {
+      own.push(uciArrow(drill.correctArrow, 'green'))
+      if (drill.frozen) own.push(uciArrow(drill.frozen.wrong, 'red'))
+    }
+    return [...own, ...(vc?.shapes ?? [])].length ? [...own, ...(vc?.shapes ?? [])] : undefined
+  }, [drill.correctArrow, drill.phase, drill.frozen, vc?.shapes])
+
+  // a miss inside a variation brings its teaching back next time
+  useEffect(() => {
+    if (!drill.frozen || !coachSystem || !vc?.node) return
+    void resetVariationSeen(coachSystem, vc.node.id)
+  }, [drill.frozen, coachSystem, vc?.node])
+
+  // undoing or restarting from deep in the panel must bring the board back into view: the
+  // learner clicked a button far below it, and the move they owe is up there
+  const scrollToBoard = () => {
+    setTimeout(() => document.querySelector('cg-board')?.scrollIntoView({ block: 'start' }), 60)
+  }
+  const undoAndScroll = () => {
+    drill.undoMiss()
+    scrollToBoard()
+  }
+  const retryAndScroll = () => {
+    drill.retryWalk()
+    scrollToBoard()
+  }
 
   // the written note of the move just played floats beside it — theirs after their reply, yours after yours
   const boardNote = useMemo(() => {
@@ -353,6 +383,7 @@ export default function DrillTrainer() {
           {/* the interactive prompt comes first: on mobile it must sit next to the board without
               scrolling — the plan panel hangs below, there when the student scrolls for it */}
           <div className="min-h-[120px] p-4">
+            {vc && <VariationCoach coach={vc} side={side} />}
             {drill.phase === 'user' && (
               <div className="pop">
                 <div className="flex flex-wrap items-center gap-2">
@@ -367,7 +398,7 @@ export default function DrillTrainer() {
                   <BoardNotesSwitch />
                 </div>
                 {drill.armed && hintFor === drill.armed.uci && <WhyLine fenBefore={drill.armed.fen} uci={drill.armed.uci} system={system} />}
-                {drill.armed && drill.armed.reps < 2 && hintFor !== drill.armed.uci && (
+                {drill.armed && drill.armed.reps < 2 && hintFor !== drill.armed.uci && !vc?.open && (
                   <PreMoveTeaching fen={drill.armed.fen} uci={drill.armed.uci} system={system} />
                 )}
               </div>
@@ -379,10 +410,10 @@ export default function DrillTrainer() {
                   <WhyLine fenBefore={drill.frozen.fenBefore} uci={drill.frozen.correct} system={system} />
                 </div>
                 <div className="mt-2 flex flex-wrap gap-2">
-                  <button className="btn btn-primary min-h-11 flex-1 font-bold" onClick={drill.undoMiss} data-testid="frozen-undo">
+                  <button className="btn btn-primary min-h-11 flex-1 font-bold" onClick={undoAndScroll} data-testid="frozen-undo">
                     {t('lessons.frozen.undo')}
                   </button>
-                  <button className="btn min-h-11 flex-1 font-bold" onClick={drill.retryWalk} data-testid="frozen-retry">
+                  <button className="btn min-h-11 flex-1 font-bold" onClick={retryAndScroll} data-testid="frozen-retry">
                     <Repeat size={18} weight="bold" /> {t('openings.drill.restartWalk')}
                   </button>
                 </div>
@@ -396,7 +427,7 @@ export default function DrillTrainer() {
             {drill.lastOpponent && drill.phase !== 'session-done' && <DeviationVerdict fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} />}
             {/* every reason of this walk, yours and theirs, from move one — the newest stands out */}
             <LogicTrain steps={train} />
-            {system && drill.phase !== 'session-done' && drill.lastCorrect && <WhatFollows system={system} fen={drill.fen} />}
+            {system && drill.phase !== 'session-done' && drill.lastCorrect && !vc?.open && <WhatFollows system={system} fen={drill.fen} />}
             {drill.phase === 'session-done' && (
               <div className="pop">
                 <p className="mb-3 flex items-center gap-2 text-lg font-extrabold text-accent">

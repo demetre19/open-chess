@@ -21399,5 +21399,79 @@
         "matto balestra"
       ]
     }
+  },
+  "variations": {
+    "london": {
+      "root": {
+        "you": "Una sola struttura contro tutto: giochi idee, non linee memorizzate. Il tuo alfiere esce in f4 prima che e3 lo chiuda.",
+        "plan": "d4, Af4, e3, Cf3, c3, Ad3, Cbd2 e arrocco. Poi lotta per e5: Ce5 è la tua casa preferita."
+      },
+      "nf6": {
+        "name": "…Cf6: restano flessibili",
+        "you": "Per ora impediscono e4 e aspettano di vedere la tua struttura. Per te non cambia nulla: il tuo alfiere esce comunque per primo.",
+        "plan": "Af4 subito. Se fianchettano con …g6, puoi cambiare registro: Cc3, e4, Dd2 e arrocco lungo.",
+        "watch": "…g6 e …Ag7: il loro alfiere punterà da lontano il tuo pedone d4 e il tuo lato di donna.",
+        "example": "Contro il fianchetto prendi tutto il centro, arrocchi lungo e ti prepari a spingere il pedone h."
+      },
+      "d5": {
+        "name": "…d5: il centro classico",
+        "you": "Reclamano il centro con un pedone. È il Londinese principale: il tuo alfiere va in f4 ora, prima che e3 lo chiuda.",
+        "plan": "Af4, e3, Cf3, c3, Ad3, Cbd2: costruisci la piramide, arrocca, poi punta e5 con il cavallo."
+      },
+      "bf5": {
+        "name": "…Af5: copiano il tuo alfiere",
+        "you": "Il loro alfiere ha lasciato c8, quindi b7 è senza difensore. Quel pedone è il tuo bersaglio: colpiscilo subito.",
+        "plan": "c4! attaccando d5, poi Db3 o Cc3: carichi su d5 e b7 prima che finiscano di svilupparsi.",
+        "watch": "…dxc4 prendendo il tuo pedone e tenendolo con …b5. Allora a4 spezza la loro catena di pedoni.",
+        "example": "Prendono c4 e lo tengono con …b5. Costruisci un grande centro con e4, poi a4 apre la colonna a alla tua torre."
+      },
+      "quiet": {
+        "name": "…Cf6: la variante principale tranquilla",
+        "you": "Si sviluppano con calma e lasciano in pace il tuo alfiere. Puoi costruire tutta la piramide al tuo ritmo.",
+        "plan": "e3, Cf3, Ad3, c3, Cbd2 e arrocco; poi il tuo cavallo salta in e5, la casa chiave.",
+        "watch": "…Ad6 per cambiare il tuo alfiere forte. Rispondi Ag3: se catturano, la tua colonna h si apre."
+      },
+      "c5": {
+        "name": "…c5: un colpo precoce su d4",
+        "you": "Attaccano d4 prima che la tua piramide sia in piedi. Non prendere in c5: sostieni invece il tuo centro.",
+        "plan": "e3 e c3 rendono il tuo pedone d4 solido come una roccia. Se la loro donna viene in b6, rispondi Db3 e accetta il cambio delle donne.",
+        "watch": "…Db6 attaccando b2: il tuo alfiere ha lasciato c1, quindi nient'altro difende quel pedone.",
+        "example": "Se evitano il cambio delle donne con …c4, la tua donna va in c2: b2 è al sicuro e la tua donna punta h7."
+      },
+      "bxg3": {
+        "name": "…Axg3: cambiano gli alfieri",
+        "you": "Riprendi verso il centro con hxg3: apre la colonna h, una strada libera per la tua torre verso il loro re.",
+        "plan": "hxg3, poi Ad3, c3, Cbd2 e Ce5. Se arrocano corto, la tua torre in h1 punta già h7.",
+        "example": "Arrocare davanti alla colonna h aperta è rischioso per loro: Axh7+ e Ab1+ è uno scacco di scoperta della tua torre."
+      },
+      "castle": {
+        "name": "…O-O: arrocano per primi",
+        "you": "Hanno arroccato, quindi h7 ora è un bersaglio. Il tuo altro alfiere va in d3, puntato dritto su di esso.",
+        "plan": "Ad3, c3, Cbd2, poi Ce5: il tuo cavallo in e5 e il tuo alfiere in d3 puntano entrambi il loro re.",
+        "watch": "…c5 e …Cc6: faranno pressione sul tuo pedone d4. c3 lo tiene solido."
+      },
+      "qe7": {
+        "name": "…De7: preparano …e5",
+        "you": "La loro donna sostiene …e5, la spinta che libererebbe tutto il loro gioco. Devi prendere quella casa per primo.",
+        "plan": "Ce5! Il tuo cavallo si installa sulla casa chiave. Poi f4 lo sostiene con un pedone perché non sia mai cacciato.",
+        "watch": "…e5: se gliela lasci giocare, i loro pezzi prendono vita."
+      },
+      "re8": {
+        "name": "…Te8: la torre sostiene …e5",
+        "you": "Stessa idea con la torre: vogliono …e5. Prendi tu la casa per primo e sorveglia il loro alfiere di d6.",
+        "plan": "Ce5! Se bloccano la loro donna con …Cd7, il loro alfiere di d6 perde la difesa: giochi Cxc6 e Axd6.",
+        "example": "Dopo …Cd7 la loro donna non vede più d6. Cambi i cavalli e prendi l'alfiere gratis."
+      },
+      "bd7": {
+        "name": "…Ad7: difendono c6",
+        "you": "Difendono c6 perché il tuo cavallo non possa cambiarsi e basta. Il loro alfiere è passivo: mantieni la presa.",
+        "plan": "f4! Un pedone ora sostiene il tuo cavallo in e5 per sempre. Più tardi la tua torre può unirsi all'attacco sulla colonna f."
+      },
+      "cxd4": {
+        "name": "…cxd4: lasciano il centro",
+        "you": "Cambiano in d4. Riprendi con il tuo pedone e: il nuovo pedone d4 mantiene il sostegno del tuo cavallo in e5.",
+        "plan": "exd4, arrocco, poi f4 o Df3: il tuo cavallo in e5 resta ancorato e i tuoi pezzi si raccolgono sul lato di re."
+      }
+    }
   }
 }

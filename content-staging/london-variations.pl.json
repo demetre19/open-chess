@@ -1,0 +1,76 @@
+{
+  "variations": {
+    "london": {
+      "root": {
+        "you": "Jeden układ przeciwko wszystkiemu: grasz ideami, nie zapamiętanymi wariantami. Twój goniec wychodzi na f4, zanim e3 go zamknie.",
+        "plan": "d4, Gf4, e3, Sf3, c3, Gd3, Sbd2 i roszada. Potem walcz o e5: Se5 to twoje ulubione pole."
+      },
+      "nf6": {
+        "name": "…Sf6: zostają elastyczni",
+        "you": "Na razie wstrzymują e4 i czekają na twój układ. Dla ciebie nic się nie zmienia: twój goniec i tak wychodzi pierwszy.",
+        "plan": "Gf4 już teraz. Jeśli zafianczettują przez …g6, możesz zmienić bieg: Sc3, e4, Hd2 i długa roszada.",
+        "watch": "…g6 i …Gg7: ich goniec będzie z daleka celował w twój pion d4 i skrzydło hetmanowe.",
+        "example": "Przeciwko fianchetto bierzesz całe centrum, roszujesz długo i szykujesz wypchnięcie piona h."
+      },
+      "d5": {
+        "name": "…d5: klasyczne centrum",
+        "you": "Zajmują centrum pionem. To główny Londyn: twój goniec idzie na f4 już teraz, zanim e3 go zamknie.",
+        "plan": "Gf4, e3, Sf3, c3, Gd3, Sbd2: zbuduj piramidę, zroszuj, a potem wyceluj skoczkiem na e5."
+      },
+      "bf5": {
+        "name": "…Gf5: kopiują twojego gońca",
+        "you": "Ich goniec opuścił c8, więc b7 straciło obrońcę. Ten luźny pion to twój cel: uderz, zanim go osłonią.",
+        "plan": "c4! z atakiem na d5, potem Hb3 lub Sc3: rzucasz się na d5 i b7, zanim skończą rozwój.",
+        "watch": "…dxc4 bierze twojego piona i trzyma go przez …b5. Wtedy a4 rozbija ich łańcuch pionów.",
+        "example": "Biorą c4 i trzymają przez …b5. Budujesz wielkie centrum przez e4, a potem a4 otwiera linię a dla twojej wieży."
+      },
+      "quiet": {
+        "name": "…Sf6: spokojna linia główna",
+        "you": "Rozwijają się spokojnie i zostawiają twojego gońca w spokoju. Możesz zbudować całą piramidę w swoim tempie.",
+        "plan": "e3, Sf3, Gd3, c3, Sbd2 i roszada; potem twój skoczek wskakuje na e5, kluczowe pole.",
+        "watch": "…Gd6, by wymienić twojego silnego gońca. Odpowiedz Gg3: jeśli zbiją, twoja linia h się otwiera."
+      },
+      "c5": {
+        "name": "…c5: wczesny cios na d4",
+        "you": "Atakują d4, zanim twoja piramida stanie. Nie bij na c5: zamiast tego podeprzyj swoje centrum.",
+        "plan": "e3 i c3 czynią twój pion d4 twardym jak skała. Jeśli ich hetman przyjdzie na b6, odpowiedz Hb3 i przyjmij wymianę hetmanów.",
+        "watch": "…Hb6 z atakiem na b2: twój goniec opuścił c1, więc nic innego nie broni tego piona.",
+        "example": "Jeśli unikną wymiany hetmanów przez …c4, twój hetman idzie na c2: b2 jest bezpieczne, a hetman celuje w h7."
+      },
+      "bxg3": {
+        "name": "…Gxg3: wymieniają gońce",
+        "you": "Zbij w stronę centrum przez hxg3: otwiera to linię h, wolną drogę twojej wieży do ich króla.",
+        "plan": "hxg3, potem Gd3, c3, Sbd2 i Se5. Jeśli zroszują krótko, twoja wieża na h1 już celuje w h7.",
+        "example": "Roszada naprzeciw otwartej linii h jest dla nich ryzykowna: Gxh7+ i Gb1+ to szach odsłonięty twojej wieży."
+      },
+      "castle": {
+        "name": "…O-O: roszują pierwsi",
+        "you": "Zroszowali, więc h7 jest teraz celem. Twój drugi goniec idzie na d3, wprost na ten punkt.",
+        "plan": "Gd3, c3, Sbd2, potem Se5: twój skoczek na e5 i goniec na d3 celują w ich króla.",
+        "watch": "…c5 i …Sc6: będą naciskać twój pion d4. c3 trzyma go solidnie."
+      },
+      "qe7": {
+        "name": "…He7: szykują …e5",
+        "you": "Ich hetman wspiera …e5, wybicie, które uwolniłoby całą ich grę. Musisz zająć to pole pierwszy.",
+        "plan": "Se5! Twój skoczek siada na kluczowym polu. Potem f4 wspiera go pionem, by nigdy nie został przepędzony.",
+        "watch": "…e5: jeśli pozwolisz im je zagrać, ich figury ożywają."
+      },
+      "re8": {
+        "name": "…We8: wieża wspiera …e5",
+        "you": "Ta sama idea wieżą: chcą …e5. Ty zajmujesz pole pierwszy i pilnujesz ich gońca na d6.",
+        "plan": "Se5! Jeśli zasłonią hetmana przez …Sd7, ich goniec na d6 traci osłonę: grasz Sxc6 i Gxd6.",
+        "example": "Po …Sd7 ich hetman nie widzi już d6. Wymieniasz skoczki i bierzesz gońca za darmo."
+      },
+      "bd7": {
+        "name": "…Gd7: bronią c6",
+        "you": "Bronią c6, by twój skoczek nie mógł się po prostu wymienić. Ich goniec jest pasywny: utrzymaj ucisk.",
+        "plan": "f4! Pion teraz wspiera twojego skoczka na e5 na stałe. Później twoja wieża może dołączyć do ataku linią f."
+      },
+      "cxd4": {
+        "name": "…cxd4: zwalniają centrum",
+        "you": "Wymieniają na d4. Odbij swoim pionem e: nowy pion d4 nadal podtrzymuje twojego skoczka na e5.",
+        "plan": "exd4, roszada, potem f4 lub Hf3: twój skoczek na e5 zostaje zakotwiczony, a twoje figury zbierają się na skrzydle królewskim."
+      }
+    }
+  }
+}

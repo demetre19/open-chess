@@ -2,6 +2,7 @@ import { STARTER_PACKS } from '../features/openings/starterPacks'
 import { TERMS } from '../features/glossary/terms'
 import { LESSONS } from '../features/lessons/lessonData'
 import { SYSTEMS } from '../features/lessons/systems'
+import { VARIATIONS } from '../features/lessons/systems/variations/registry'
 import { BOTS } from '../features/play/bots'
 import { POOLS } from '../features/play/botChat'
 
@@ -34,6 +35,14 @@ export function contentKeys(): Map<string, unknown> {
   }
   for (const [style, pool] of Object.entries(POOLS)) for (const [ev, lines] of Object.entries(pool)) expected.set(`chat.${style}.${ev}`, lines.en.length)
   for (const pack of STARTER_PACKS) for (const n of [...(pack.notes ?? []), ...(pack.theirNotes ?? [])]) expected.set(`packs.${pack.id}.${n.line}x${n.ply}`, 'string')
+  for (const [system, v] of Object.entries(VARIATIONS)) {
+    for (const f of ['you', 'plan']) expected.set(`variations.${system}.root.${f}`, 'string')
+    for (const n of v.nodes) {
+      for (const f of ['name', 'you', 'plan']) expected.set(`variations.${system}.${n.id}.${f}`, 'string')
+      if (n.watch) expected.set(`variations.${system}.${n.id}.watch`, 'string')
+      if (n.example) expected.set(`variations.${system}.${n.id}.example`, 'string')
+    }
+  }
   for (const term of TERMS) {
     for (const f of ['term', 'what', 'why', ...(term.features ? ['features'] : [])]) expected.set(`glossary.${term.id}.${f}`, 'string')
     expected.set(`glossary.${term.id}.match`, 'words')
