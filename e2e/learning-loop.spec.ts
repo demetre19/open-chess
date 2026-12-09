@@ -81,6 +81,60 @@ const placement = (page: Page) =>
 
 const step = (page: Page, n: number) => expect(page.getByText(`Step ${n} of 9`)).toBeVisible({ timeout: 10_000 })
 
+async function lessonRow(page: Page, lessonId: string) {
+  return page.evaluate(async (id) => {
+    const req = indexedDB.open('open-chess')
+    const db = await new Promise<IDBDatabase>((resolve, reject) => {
+      req.onsuccess = () => resolve(req.result)
+      req.onerror = () => reject(req.error)
+    })
+    const tx = db.transaction('lessonProgress', 'readonly')
+    const rows = await new Promise<any[]>((resolve, reject) => {
+      const q = tx.objectStore('lessonProgress').getAll()
+      q.onsuccess = () => resolve(q.result)
+      q.onerror = () => reject(q.error)
+    })
+    db.close()
+    return rows.find((r) => r.lessonId === id)
+  }, lessonId)
+}
+
+test('a lesson finished before closing recaps counted is repaired as complete', async ({ page }) => {
+  await page.goto('/#/lessons')
+  // let the app's own Dexie open finish its upgrade before opening the same database for seeding
+  await expect
+    .poll(async () =>
+      page.evaluate(async () => {
+        const req = indexedDB.open('open-chess')
+        const db = await new Promise<IDBDatabase>((resolve, reject) => {
+          req.onsuccess = () => resolve(req.result)
+          req.onerror = () => reject(req.error)
+        })
+        const has = db.objectStoreNames.contains('lessonProgress')
+        db.close()
+        return has
+      }),
+    )
+    .toBe(true)
+  await page.evaluate(async () => {
+    const req = indexedDB.open('open-chess')
+    const db = await new Promise<IDBDatabase>((resolve, reject) => {
+      req.onsuccess = () => resolve(req.result)
+      req.onerror = () => reject(req.error)
+    })
+    const tx = db.transaction('lessonProgress', 'readwrite')
+    tx.objectStore('lessonProgress').put({ id: 'london-setup', lessonId: 'london-setup', stepsDone: 8, completed: false, currentStep: 8, updatedAt: Date.now() })
+    await new Promise((resolve, reject) => {
+      tx.oncomplete = resolve
+      tx.onerror = () => reject(tx.error)
+    })
+    db.close()
+  })
+  await page.reload()
+  await expect.poll(async () => (await lessonRow(page, 'london-setup'))?.completed).toBe(true)
+  expect(await lessonRow(page, 'london-setup')).toMatchObject({ lessonId: 'london-setup', stepsDone: 9, completed: true, currentStep: 0 })
+})
+
 test('repeat until right, auto-advance, a shuffled practice round, and the next-day review', async ({ page }) => {
   // a whole lesson played by hand plus its practice round: longer than the default budget
   test.setTimeout(300_000)
@@ -108,11 +162,16 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
     await walk(page, line)
     await step(page, n)
   }
+  // the closing recap is not another gate: reaching it means the taught work is complete,
+  // even if the learner leaves before pressing the recap's Next
+  await expect.poll(async () => (await lessonRow(page, 'london-setup'))?.completed).toBe(true)
   await page.getByRole('button', { name: /^Next/ }).click()
 
   // the stage ends in practice: shuffled, the mistakes included, a wrong item coming back
   await page.waitForURL(/practice\/lesson\/london-setup/)
   await expect(page.getByTestId('practice-left')).toBeVisible()
+  await expect.poll(async () => (await lessonRow(page, 'london-setup'))?.completed).toBe(true)
+  expect(await lessonRow(page, 'london-setup')).toMatchObject({ stepsDone: 9, completed: true })
   let missed = false
   for (let i = 0; i < 30; i++) {
     if (await page.getByTestId('practice-summary').isVisible()) break
@@ -138,11 +197,19 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
     }
     // no Next to press: the item changes by itself (a requeued wrong one keeps the count, not the item)
     await expect
-      .poll(async () => (await page.getByTestId('practice-summary').isVisible()) || (await page.getByTestId('practice-left').getAttribute('data-item')) !== before, { timeout: 10_000 })
+      .poll(
+        async () => {
+          if (await page.getByTestId('practice-summary').isVisible()) return true
+          const left = page.getByTestId('practice-left')
+          return (await left.count()) > 0 && (await left.getAttribute('data-item')) !== before
+        },
+        { timeout: 10_000 },
+      )
       .toBe(true)
   }
   await expect(page.getByTestId('practice-summary')).toContainText('right first time')
   await expect(page.getByTestId('practice-summary')).toContainText('1-day streak')
+  expect(await lessonRow(page, 'london-setup')).toMatchObject({ stepsDone: 9, completed: true })
 
   // tomorrow: everything practised is due again
   await page.evaluate(async () => {
