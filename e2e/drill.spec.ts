@@ -107,10 +107,11 @@ test('drill @mobile @webkit: correct moves score XP, a miss replays the line, cl
   await awaitUserTurn(page)
   await move(page, 'f1', 'c4')
 
-  // a wrong move in the next walk: the repetition banner shows and the line restarts
+  // a wrong move in the next walk: the position freezes with its correction, then the walk restarts
   await awaitUserTurn(page)
   await move(page, 'd2', 'd4')
-  await expect(page.getByText(/repetition is key/i)).toBeVisible({ timeout: 5000 })
+  await expect(page.getByText(/Not that one — look at the position it leaves/i)).toBeVisible({ timeout: 5000 })
+  await page.getByTestId('frozen-retry').click()
 
   // back at the start, the drill takes input again: finish the two clean walks left to target
   for (let w = 0; w < 2; w++) {

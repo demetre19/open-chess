@@ -13,7 +13,7 @@ async function clickSq(page: Page, sq: string) {
 
 test('the coach names the variation in a drill, opens itself first time, draws arrows on demand', async ({ page }) => {
   await page.goto('/#/openings/trainer/w?system=london&part=full')
-  await page.waitForTimeout(2000)
+  await expect(page.locator('[data-drill-phase="user"]')).toBeVisible({ timeout: 10_000 })
   // before any move the coach is silent: the game is in no variation yet
   await expect(page.getByTestId('variation-chip')).toHaveCount(0)
   // 1.d4 — the opponent's reply decides the variation

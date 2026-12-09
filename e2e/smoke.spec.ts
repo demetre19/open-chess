@@ -98,7 +98,7 @@ test('bots with a playing style answer, below and above the engine limiter', asy
   }
 })
 
-test('a league game is rated, without help, and lands in the history', async ({ page }) => {
+test('a league game is rated, without engine help, and lands in the history', async ({ page }) => {
   await page.goto('/#/league')
   await page.getByRole('button', { name: /Club level/ }).click()
   await expect(page.getByTestId('league-rating')).toContainText('1400')
@@ -108,7 +108,8 @@ test('a league game is rated, without help, and lands in the history', async ({ 
   await page.goto('/#/play/bot/league-77-800?color=w&tc=5%2B0')
   await expect(page.locator('cg-board')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Hint' })).toHaveCount(0)
-  await expect(page.getByRole('button', { name: 'Undo' })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: 'Undo' })).toBeVisible()
+  await expect(page.getByTestId('undo-stars')).toBeVisible()
   const moves = page.locator('.tabular button:visible')
   await move(page, 'e2', 'e4')
   await expect(moves).toHaveCount(2, { timeout: 20_000 })
