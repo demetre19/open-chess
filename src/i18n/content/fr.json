@@ -24215,6 +24215,48 @@
         "plan": "Vous roquez et jouez …c5 quand même. Sans …Ch5, utilisez …b6, …Fb7 et …Cc6 pour presser le centre calmement.",
         "watch": "h3 donne aussi à leur fou une case en h2. Ne dépensez pas de coups à le chasser quand le développement vaut plus."
       }
+    },
+    "kings-indian": {
+      "root": {
+        "you": "Vous les laissez construire un large centre, sans jamais l'admirer. Votre fou, vos pions et vos pièces préparent tous à le frapper plus tard.",
+        "plan": "Vous jouez …Cf6, …g6, …Fg7, …d6 et roque. Puis choisissez votre rupture : …e5 contre le centre classique, …c5 contre le Sämisch."
+      },
+      "london": {
+        "name": "Ff4 : pas de grand centre",
+        "you": "Ils développent le fou hors de la chaîne et renoncent au large centre e4. Vous construisez quand même la même carapace indienne.",
+        "plan": "Vous jouez …g6, …Fg7, …d6 et roque. Plus tard …e5 ou …c5 questionne leur centre calme quand votre roi est sûr.",
+        "watch": "c3 et Fd3 rendent leur position solide. N'attaquez pas avant votre développement ; leur fou surveille aussi c7."
+      },
+      "c4": {
+        "name": "c4 : la vraie Défense indienne",
+        "you": "Ils prennent de l'espace à l'aile dame et contrôlent d5. Vous ne disputez pas encore le centre avec vos pions : vous préparez la pression.",
+        "plan": "Vous répondez …g6 et …Fg7. Après …d6 et roque, vos pièces décident si …e5 ou …c5 convient à leur structure.",
+        "watch": "e4 arrive. Laissez-les le construire ; toute l'idée indienne est de frapper ce centre une fois qu'il existe."
+      },
+      "development": {
+        "name": "Cc3 ou Cf3 : développement flexible",
+        "you": "Ils se développent sans encore fixer leur structure centrale. Votre fou va quand même en g7 et commence à surveiller le centre.",
+        "plan": "Vous jouez …Fg7, …d6 et roque. Ne vous pressez pas avec …e5 avant que votre roi soit sûr et que votre cavalier puisse l'appuyer.",
+        "watch": "e4 leur donne de l'espace. L'espace n'est pas encore une attaque : finissez votre carapace avant de le défier."
+      },
+      "classical": {
+        "name": "Cf3 : le centre classique",
+        "you": "Ils construisent le large centre avec des pièces derrière. C'est la bataille principale : roquez d'abord, puis frappez d4 avec …e5.",
+        "plan": "Vous roquez, puis jouez …e5 et …Cc6. Si d5 ferme le centre, préparez …f5 et prenez d'assaut leur roi.",
+        "watch": "d5 gagne de l'espace et chasse votre cavalier. Ensuite, n'ouvrez pas le centre pour eux : votre rupture est …f5."
+      },
+      "samisch": {
+        "name": "f3 : le mur Sämisch",
+        "you": "Ils renforcent e4 et ralentissent leur développement côté roi. Le mur est fort : attaquez sa base au lieu de vous jeter dessus.",
+        "plan": "Vous roquez, puis frappez avec …c5. S'ils ferment par d5, sapez la chaîne avec …e6 et gardez vos pièces actives.",
+        "watch": "Fe3 et Dd2 peuvent lancer une attaque directe. N'ignorez pas votre roi : échangez des pièces quand leur dame approche."
+      },
+      "four-pawns": {
+        "name": "f4 : l'Attaque des quatre pions",
+        "you": "Ils prennent un maximum d'espace et menacent e5. Pour vous, l'avalanche est lâche : chaque pion avancé est aussi une cible.",
+        "plan": "Vous roquez d'abord. Puis utilisez …Ca6 et …e5, ou …c5, pour frapper la base avant que leur centre ne roule.",
+        "watch": "e5 peut chasser votre cavalier et ouvrir des lignes. Jouez le contre central avant qu'il arrive, jamais quand vous êtes écrasé."
+      }
     }
   }
 }
