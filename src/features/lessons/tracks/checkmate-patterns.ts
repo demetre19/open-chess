@@ -670,8 +670,8 @@ export const CHECKMATE_PATTERNS: Lesson[] = [
       mate(
         'rn1qkbnr/ppp2p1p/3p2p1/4p3/2B1P1b1/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 0 5',
         null,
-        'Nxe5 dxe5 Qxg4',
-        l('White to move. The bishop on g4 pins your f3-knight to the queen. Is the pin really absolute?', 'Juegan las blancas. El alfil de g4 clava tu caballo de f3 contra la dama. ¿De verdad la clavada es absoluta?'),
+        'Nxe5 Bxd1 Bxf7+ Ke7 Nd5#',
+        l('White to move: mate in 3 if Black grabs the queen. The bishop on g4 pins your f3-knight to the queen. Is the pin really absolute?', 'Juegan las blancas: mate en 3 si las negras toman la dama. El alfil de g4 clava tu caballo de f3 contra la dama. ¿De verdad la clavada es absoluta?'),
         l('Nxe5! breaks the pin because taking the queen loses to a forced mate. After the best defence …dxe5, Qxg4 simply wins the bishop; after …Bxd1, Bxf7+ Ke7 Nd5# is the mate you just learned. h3? lets …Bxf3 trade bishop for knight, and the moment passes.', '¡Cxe5! rompe la clavada porque capturar la dama pierde ante un mate forzado. Tras la mejor defensa …dxe5, Dxg4 simplemente gana el alfil; tras …Axd1, Axf7+ Re7 Cd5# es el mate que acabas de aprender. ¿h3? permite …Axf3, que cambia alfil por caballo, y el momento pasa.'),
         [...arrows('key', 'f3e5 d1g4'), ...arrows('threat', 'c4f7 c3d5')],
         marks('key', 'g4'),

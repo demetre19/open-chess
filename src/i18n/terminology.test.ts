@@ -18,7 +18,7 @@ const WRONG: Record<string, RegExp> = {
   // alfiere, donna ("cavalieri" stays: it is the Two Knights' Italian name)
   it: /\b(vescov[oi]|regin[ae])\b/i,
   // goniec, skoczek, hetman
-  pl: /(?<![\p{L}])(biskup\p{L}*|rycerz\p{L}*|królow\p{L}*)/iu,
+  pl: /(?<![\p{L}])(biskup\p{L}*|rycerz\p{L}*|królow(?!i\b|ie\b)\p{L}*)/iu,
 }
 
 const strings = (o: unknown) => [...leaves(o)].filter(([, v]) => typeof v === 'string') as [string, string][]
