@@ -26,6 +26,17 @@ import { unlock } from '../achievements/achievements'
 
 export type EndgamePhase = 'preparing' | 'playing' | 'thinking' | 'success' | 'failed'
 
+export interface TutorialState {
+  /** the engine's solution line in UCI, alternating from the served position */
+  script: string[]
+  /** SAN per scripted ply, for the step card */
+  sans: string[]
+  /** index of the ply currently shown (arrow drawn, not yet played); script.length when finished */
+  ply: number
+  /** the served position: exiting the tutorial re-deals it untouched */
+  startFen: string
+}
+
 /** Celebration before the next card: long enough to feel the win, short enough to keep flow. */
 const SUCCESS_PAUSE = 1400
 /** An engine score beyond this (centipawns, for the attacker) means a held draw is not held. */
@@ -74,6 +85,11 @@ export interface EndgameDrill {
   hint: () => void
   /** the escalated (second-press) hint arrow, valid only for its own position's FEN */
   hintArrow: { uci: string; fen: string } | null
+  /** step-by-step tutorial walkthrough of the engine line, or null when it is off */
+  tutorial: TutorialState | null
+  startTutorial: () => void
+  nextTutorialStep: () => void
+  exitTutorial: () => void
 }
 
 const freshScore = (): EndgameScore => ({ xp: 0, combo: 0, bestCombo: 0, successes: 0, failures: 0 })
@@ -98,6 +114,9 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
   const [hintArrow, setHintArrow] = useState<{ uci: string; fen: string } | null>(null)
+  const [tutorial, setTutorial] = useState<TutorialState | null>(null)
+  const tutorialRef = useRef(tutorial)
+  tutorialRef.current = tutorial
   const [userColor, setUserColor] = useState<'w' | 'b'>('w')
   const [elo, setElo] = useState(pattern.baseElo)
   const [score, setScore] = useState<EndgameScore>(freshScore)
@@ -318,6 +337,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
 
   /** Deals a fresh generated position: validated by the engine before it is served. */
   const prepare = useCallback(async () => {
+    setTutorial(null)
     const mine = ++round.current
     clearTimers()
     repair.current = false
@@ -362,7 +382,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
 
   const onMove = useCallback(
     (from: string, to: string, promotion?: string) => {
-      if (phaseRef.current !== 'playing') return
+      if (phaseRef.current !== 'playing' || tutorialRef.current) return
       const mine = round.current
       const fenBefore = chess.current.fen()
       const uci = from + to + (promotion ?? '')
@@ -405,6 +425,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
    */
   const redoPosition = useCallback(() => {
     if (!posFen.current) return
+    setTutorial(null)
     repair.current = true
     const mine = ++round.current
     clearTimers()
@@ -420,6 +441,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
    */
   const undo = useCallback(() => {
     if (phaseRef.current !== 'playing' && phaseRef.current !== 'thinking') return
+    if (tutorialRef.current) return
     if (chess.current.history().length <= floorMoves.current) return
     // drop any engine reply still on its way
     round.current++
@@ -449,6 +471,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
   /** Re-play what undo took back — the engine's recorded answer comes with it, no re-search. */
   const redo = useCallback(() => {
     if (phaseRef.current !== 'playing' || !redoStack.current.length) return
+    if (tutorialRef.current) return
     let last: ReturnType<typeof playUci> = null
     for (const mv of redoStack.current) {
       const m = playUci(chess.current, mv.uci)
@@ -469,6 +492,60 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     // replay — its answer was never recorded, so it must actually move now
     if (chess.current.turn() !== userColor && !chess.current.isGameOver()) void engineReply(round.current)
   }, [userColor, syncStacks, engineReply])
+
+  /**
+   * The step-by-step tutorial: the engine's best line for the served position, walked one ply
+   * at a time — the arrow draws the move, Next plays it. Finishing or exiting re-deals the
+   * served position untouched: watch first, then play it yourself, for real this time.
+   */
+  const startTutorial = useCallback(() => {
+    if (phaseRef.current !== 'playing' || tutorialRef.current || engineDead.current) return
+    if (chess.current.turn() !== userColor) return
+    const startFen = chess.current.fen()
+    void withinMs(sharedEngine().search(startFen, { depth: 16 }), 8000).then((r) => {
+      if (!r || phaseRef.current !== 'playing' || chess.current.fen() !== startFen) return
+      const trial = new Chess(startFen)
+      const script: string[] = []
+      const sans: string[] = []
+      for (const uci of r.lines[0]?.pv ?? []) {
+        if (script.length >= 16) break
+        const m = playUci(trial, uci)
+        if (!m) break
+        script.push(uci)
+        sans.push(m.san)
+      }
+      if (!script.length) return
+      setHintArrow(null)
+      setHighlights(undefined)
+      setTutorial({ script, sans, ply: 0, startFen })
+    })
+  }, [userColor])
+
+  const exitTutorial = useCallback(() => {
+    const t = tutorialRef.current
+    if (!t) return
+    setTutorial(null)
+    serveFen(t.startFen, round.current)
+  }, [serveFen])
+
+  const nextTutorialStep = useCallback(() => {
+    const t = tutorialRef.current
+    if (!t || phaseRef.current !== 'playing') return
+    const uci = t.script[t.ply]
+    if (!uci) return exitTutorial()
+    const m = playUci(chess.current, uci)
+    if (!m) return exitTutorial()
+    playMoveSound(m)
+    setLastMove([m.from, m.to])
+    setFen(chess.current.fen())
+    if (t.ply + 1 >= t.script.length || chess.current.isGameOver()) {
+      // the line's end: linger on the final position a beat, then hand the clean position back
+      setTutorial({ ...t, ply: t.script.length })
+      later(() => exitTutorial(), 1400)
+    } else {
+      setTutorial({ ...t, ply: t.ply + 1 })
+    }
+  }, [exitTutorial, later])
 
   // first press marks the piece; the second press on the same position draws the whole move —
   // green arrow plus the destination square — the same escalation lessons and puzzles use
@@ -498,6 +575,10 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     lastMove,
     highlights,
     hintArrow,
+    tutorial,
+    startTutorial,
+    nextTutorialStep,
+    exitTutorial,
     userColor,
     elo,
     score,

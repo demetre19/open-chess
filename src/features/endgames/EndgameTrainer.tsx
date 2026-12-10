@@ -3,7 +3,7 @@ import { teachingSquares } from '../lessons/visualAids'
 import { TurnBadge } from '../../board/TurnBadge'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Crown, Fire, Lightning, ArrowCounterClockwise, ArrowLeft, ArrowUUpLeft, ArrowUUpRight, Repeat } from '@phosphor-icons/react'
+import { Crown, Fire, Lightning, ArrowCounterClockwise, ArrowLeft, ArrowUUpLeft, ArrowUUpRight, Repeat, GraduationCap, CaretRight } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
@@ -69,6 +69,8 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
         return null
     }
   }, [drill.phase, t])
+  const tut = drill.tutorial
+  const tutUci = tut && tut.ply < tut.script.length ? tut.script[tut.ply] : null
 
   return (
     <BoardLayout
@@ -79,9 +81,9 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
           fen={drill.fen}
           orientation={drill.userColor}
           lastMove={drill.lastMove}
-          highlights={withAids(drill.highlights, drill.fen)}
-          shapes={drill.hintArrow?.fen === drill.fen ? [uciArrow(drill.hintArrow.uci, 'green')] : undefined}
-          movable={drill.phase === 'playing' ? drill.userColor : 'none'}
+          highlights={withAids(tutUci ? new Map([[tutUci.slice(0, 2), 'hint-from'], [tutUci.slice(2, 4), 'hint-to']]) : drill.highlights, drill.fen)}
+          shapes={tutUci ? [uciArrow(tutUci, 'green')] : drill.hintArrow?.fen === drill.fen ? [uciArrow(drill.hintArrow.uci, 'green')] : undefined}
+          movable={drill.tutorial ? 'none' : drill.phase === 'playing' ? drill.userColor : 'none'}
           onMove={drill.onMove}
         />
       }
@@ -119,6 +121,31 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
                 <p className="tabular mt-1 text-sm text-fg-3">{t('endgames.session.holdProgress', { done: drill.holdDone, total: holdGoal })}</p>
               )}
               <div className="mt-3">{status}</div>
+              {drill.tutorial && (
+                <div className="pop mt-3 rounded-xl border-2 border-accent/40 bg-accent/10 p-3" data-testid="tutorial-card">
+                  <p className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wide text-accent">
+                    <GraduationCap size={14} weight="bold" /> {t('endgames.tutorial')}
+                  </p>
+                  {tutUci ? (
+                    <>
+                      <p className="mt-1 text-lg font-extrabold">{t('endgames.tutorialStep', { current: tut!.ply + 1, total: tut!.script.length, san: tut!.sans[tut!.ply] })}</p>
+                      <p className="mt-0.5 text-sm text-fg-2">{t('endgames.tutorialWatch')}</p>
+                    </>
+                  ) : (
+                    <p className="mt-1 text-lg font-extrabold">{t('endgames.tutorialDone')}</p>
+                  )}
+                  <div className="mt-2 flex gap-2">
+                    {tutUci && (
+                      <button className="btn btn-primary min-h-11 flex-1" onClick={drill.nextTutorialStep} data-testid="tutorial-next">
+                        {t('endgames.tutorialNext')} <CaretRight size={18} weight="bold" />
+                      </button>
+                    )}
+                    <button className="btn min-h-11" onClick={drill.exitTutorial} data-testid="tutorial-exit">
+                      {t('endgames.tutorialExit')}
+                    </button>
+                  </div>
+                </div>
+              )}
               {drill.phase === 'failed' && drill.failureWhy && (
                 <div className="pop mt-3 rounded-xl border border-danger/40 bg-danger/10 p-3">
                   <p className="text-ui font-semibold text-fg">{describeWhy(drill.failureWhy.explanation, t, i18n.language)}</p>
@@ -130,7 +157,7 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
               )}
               {/* the technique, step by step: primed before the first card, recalled after every failure —
                   muscle memory starts with knowing what you are even trying to do */}
-              {(drill.phase === 'failed' || ((row === undefined || row.reps === 0) && drill.cardNo <= 1 && (drill.phase === 'playing' || drill.phase === 'preparing'))) && (
+              {(drill.tutorial || drill.phase === 'failed' || ((row === undefined || row.reps === 0) && drill.cardNo <= 1 && (drill.phase === 'playing' || drill.phase === 'preparing'))) && (
                 <p className="pop mt-2 whitespace-pre-line rounded-xl border border-line p-3 text-sm text-fg-3">{t(`endgames.patterns.${pattern.id}.steps`)}</p>
               )}
             </div>
@@ -142,17 +169,20 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
                 </button>
               ) : (
                 <>
-                  <button className="btn" onClick={drill.undo} disabled={!drill.canUndo} aria-label={t('common.undo')} title={t('common.undo')} data-testid="undo">
+                  <button className="btn" onClick={drill.undo} disabled={!drill.canUndo || !!drill.tutorial} aria-label={t('common.undo')} title={t('common.undo')} data-testid="undo">
                     <ArrowUUpLeft size={18} weight="bold" /> {t('common.undo')}
                   </button>
-                  <button className="btn" onClick={drill.redo} disabled={!drill.canRedo} aria-label={t('common.redo')} title={t('common.redo')} data-testid="redo">
+                  <button className="btn" onClick={drill.redo} disabled={!drill.canRedo || !!drill.tutorial} aria-label={t('common.redo')} title={t('common.redo')} data-testid="redo">
                     <ArrowUUpRight size={18} weight="bold" /> {t('common.redo')}
                   </button>
                 </>
               )}
-              <HintButton onClick={drill.hint} disabled={drill.phase !== 'playing'} />
-              <button className="btn" onClick={drill.retry}>
+              <HintButton onClick={drill.hint} disabled={drill.phase !== 'playing' || !!drill.tutorial} />
+              <button className="btn" onClick={drill.retry} disabled={!!drill.tutorial}>
                 <ArrowCounterClockwise size={20} weight="bold" /> {t('endgames.session.retryFresh')}
+              </button>
+              <button className="btn col-span-2" onClick={drill.startTutorial} disabled={drill.phase !== 'playing' || !!drill.tutorial} data-testid="tutorial-start">
+                <GraduationCap size={18} weight="bold" /> {t('endgames.tutorial')}
               </button>
               <Link to="/endgames" className="btn col-span-2 text-center">
                 <ArrowLeft size={18} weight="bold" /> {t('endgames.session.backToHub')}
