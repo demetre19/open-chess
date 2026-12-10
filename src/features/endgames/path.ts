@@ -34,10 +34,13 @@ export const PATH_ORDER: string[] = [
   'philidor',
   'bridge',
   'vancura',
+  'rook-vs-knight',
   // minor pieces and queens: technicalities
   'q-vs-pawn',
   'kbbk',
   'opposite-bishops',
+  'bishop-and-pawn',
+  'knight-and-pawn',
   'q-vs-rook',
   'triangulation',
   'kbnk',

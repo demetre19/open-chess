@@ -135,7 +135,7 @@ function PathNodeCard({ node }: { node: PathNode }) {
     </span>
   )
 
-  const cls = `flex w-full max-w-xl items-center gap-3 rounded-2xl border border-line bg-panel p-2 pe-4 ${locked ? 'opacity-70' : 'transition-colors hover:bg-raise'}`
+  const cls = `flex w-full max-w-xl items-center gap-3 rounded-2xl border border-line bg-panel p-4 pe-5 ${locked ? 'opacity-70' : 'transition-colors hover:bg-raise'}`
   if (locked) {
     return (
       <div className={cls} aria-disabled title={t('endgames.lockedHint')}>

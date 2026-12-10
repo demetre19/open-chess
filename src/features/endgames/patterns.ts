@@ -58,10 +58,13 @@ export const PATTERNS: EndgamePattern[] = [
   { id: 'vancura', category: 'rook', material: { attacker: ['r', 'p'], defender: ['r'] }, goal: 'hold', hold: 10, verdict: 'drawish', baseElo: 1500 },
   { id: 'cutoff', category: 'rook', material: { attacker: ['r', 'p'], defender: ['r'] }, goal: 'promote', verdict: 'win', baseElo: 1400 },
   { id: 'bridge', category: 'rook', material: { attacker: ['r', 'p', 'p'], defender: ['r'] }, goal: 'promote', verdict: 'win', baseElo: 1500 },
+  { id: 'rook-vs-knight', category: 'rook', material: { attacker: ['r'], defender: ['n'] }, goal: 'mate', verdict: 'win', baseElo: 1500, hard: true },
 
   // minor pieces and queen
   { id: 'wrong-bishop', category: 'minor', material: { attacker: ['b', 'p'], defender: [] }, goal: 'hold', hold: 8, verdict: 'drawish', baseElo: 1400 },
   { id: 'opposite-bishops', category: 'minor', material: { attacker: ['b', 'p', 'p'], defender: ['b'] }, goal: 'hold', hold: 10, verdict: 'drawish', baseElo: 1500, hard: true },
+  { id: 'bishop-and-pawn', category: 'minor', material: { attacker: ['b', 'p'], defender: [] }, goal: 'promote', verdict: 'win', baseElo: 1400 },
+  { id: 'knight-and-pawn', category: 'minor', material: { attacker: ['n', 'p'], defender: [] }, goal: 'promote', verdict: 'win', baseElo: 1400 },
   { id: 'q-vs-pawn', category: 'queen', material: { attacker: ['q'], defender: ['p'] }, goal: 'mate', verdict: 'win', baseElo: 1400 },
   { id: 'q-vs-rook', category: 'queen', material: { attacker: ['q'], defender: ['r'] }, goal: 'mate', verdict: 'win', baseElo: 1500, hard: true },
 ]

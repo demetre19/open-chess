@@ -127,7 +127,7 @@ export default function Lessons() {
                     const name = localize(sys.name, lang, `systems.${sys.id}.name`)
                     return (
                       <li key={sys.id} className={`relative flex ${PATH_ZIGZAG[i % PATH_ZIGZAG.length]}`}>
-                        <div className={`flex w-full max-w-xl items-start gap-3 rounded-2xl border border-line bg-panel p-2 pe-4 ${locked ? 'opacity-70' : ''}`}>
+                        <div className={`flex w-full max-w-xl items-start gap-3 rounded-2xl border border-line bg-panel p-4 pe-5 ${locked ? 'opacity-70' : ''}`}>
                           <NodeCircle state={state}>
                             {locked ? (
                               <LockIcon size={20} weight="bold" className="text-fg-3" />
@@ -288,7 +288,7 @@ export default function Lessons() {
                   ) : locked ? null : (
                     <span className="tabular text-xs text-fg-3">{l.steps.length}</span>
                   )
-                  const cls = `flex w-full max-w-xl items-center gap-3 rounded-2xl border border-line bg-panel p-2 pe-4 ${locked ? 'opacity-70' : 'transition-colors hover:bg-raise'}`
+                  const cls = `flex w-full max-w-xl items-center gap-3 rounded-2xl border border-line bg-panel p-4 pe-5 ${locked ? 'opacity-70' : 'transition-colors hover:bg-raise'}`
                   return (
                     <li key={l.id} className={`relative flex ${PATH_ZIGZAG[i % PATH_ZIGZAG.length]}`}>
                       {locked ? (

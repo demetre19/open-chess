@@ -814,6 +814,11 @@
         "idea": "I pedoni passati uniti hanno bisogno di uno scudo, non di una guardia del corpo: falli avanzare insieme con il re accanto e usa la torre per interporti agli scacchi quando arrivano.",
         "steps": "1. Con due pedoni collegati, l'interferenza vince — la loro torre non può fermarli entrambi.\n2. Spingi i pedoni insieme, con il tuo re davanti.\n3. Quando arrivano gli scacchi, i pedoni stessi sono il riparo — mettiti dietro di loro.\n4. Se un pedone deve essere sacrificato per promuovere l'altro, questo è lo scambio corretto."
       },
+      "rook-vs-knight": {
+        "name": "Torre contro cavallo",
+        "idea": "Non separare i tuoi pezzi. La tua torre separa il cavallo sul bordo dal suo re mentre il tuo re si avvicina: un cavallo senza case di fuga è perso, poi il matto di re e torre finisce il lavoro.",
+        "steps": "1. Un cavallo bloccato sul bordo, lontano dal suo re, ha pochissime case di fuga: è questa debolezza il tuo obiettivo.\n2. Usa la tua torre per tagliargli le fughe traversa per traversa e avvicina il tuo re in aiuto.\n3. Tieni i pezzi uniti: torre e re in coppia non gli lasciano nessuna via.\n4. Vinci il cavallo, poi dai matto con re e torre come sempre: rinchiudi il loro re e spingilo al bordo."
+      },
       "wrong-bishop": {
         "name": "L'alfiere sbagliato",
         "idea": "Un pedone di torre non può promuovere contro un re nell'angolo quando l'alfiere non controlla la casa di promozione. Corri all'angolo e resisti — anche con un pezzo in meno, è patta.",
@@ -823,6 +828,16 @@
         "name": "Alfieri di colore opposto",
         "idea": "Gli alfieri di colore opposto sono il grande equalizzatore: il tuo alfiere blocca ciò che il loro non potrà mai attaccare. Piantalo sul cammino dei pedoni e siediti sulla patta.",
         "steps": "1. Gli alfieri di colore opposto fanno patta perché il tuo alfiere blocca su case che il loro non potrà mai attaccare.\n2. Pianta il tuo alfiere davanti ai pedoni passati — nulla di ciò che hanno può smuoverlo.\n3. Nemmeno i sacrifici di pedone possono rompere il blocco: il loro alfiere attacca completamente il colore sbagliato.\n4. Resta passivo ma preciso — una diagonale incauta e la fortezza cade."
+      },
+      "bishop-and-pawn": {
+        "name": "Alfiere e pedone",
+        "idea": "Con l'alfiere che controlla la casa di promozione, il tuo re scorta il pedone fino alla promozione — anche offrendo l'alfiere per distrarre il loro re, se questo vince la corsa. Controlla le case critiche e il pedone avanza da solo.",
+        "steps": "1. Un pedone di torre promuove quando il tuo alfiere copre la casa d'angolo: quella sola casa vale tutta la vittoria.\n2. Porta il tuo re vicino al pedone e scortalo passo passo.\n3. Se il loro re corre verso l'angolo, fallo pagare: a volte offri il tuo alfiere in sacrificio per distrarlo.\n4. Tieni l'alfiere a coprire la casa di promozione fino alla fine: non lasciare mai che il loro re raggiunga prima l'angolo."
+      },
+      "knight-and-pawn": {
+        "name": "Cavallo e pedone",
+        "idea": "Il tuo re deve liberare il cavallo dal compito di guardia del pedone, poi mandarlo a coprire la casa di promozione. Quando il cavallo sorveglia l'ultima casa, il tuo re guida il pedone alla promozione.",
+        "steps": "1. Prima il tuo re assume la guardia del pedone, liberando il cavallo per il suo vero compito.\n2. Manda il cavallo su una casa da cui attacca la casa di promozione: quella casa di guardia vince il finale.\n3. Con la casa di promozione coperta, scorta il pedone fino alla fine sotto la protezione del tuo re.\n4. Attento vicino al bordo: un pedone di torre nell'angolo può ancora pattare con trucchi di stallo."
       },
       "q-vs-pawn": {
         "name": "Donna contro pedone in settima",

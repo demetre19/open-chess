@@ -814,6 +814,11 @@
         "idea": "Bağlantılı geçen piyonların bir korumaya değil, bir kalkana ihtiyacı vardır: onları yanlarındaki şahla birlikte ilerletin ve geldiklerinde şahları engellemek için kaleyi kullanın.",
         "steps": "1. Bağlı iki piyonla girişim kazandırır; rakip kale ikisini birden durduramaz.\n2. Piyonları birlikte yukarı sürün, şahınız önden yürüsün.\n3. Şah çekildiğinde piyonların kendisi sığınaktır; arkalarına geçin.\n4. Bir piyon, diğerini terfi ettirmek için feda edilmek zorundaysa doğru değişim budur."
       },
+      "rook-vs-knight": {
+        "name": "Kale ata karşı",
+        "idea": "Taşlarınızı ayırmayın. Kaleniz kenardaki atı kendi şahından keserken şahınız yaklaşır — kaçış karesi kalmayan at kaybedilir, ardından kale ve şah matı işi bitirir.",
+        "steps": "1. Şahından uzakta kenara saplanmış bir atın çok az kaçış karesi vardır — hedefiniz bu zayıflıktır.\n2. Kalenizle onun kaçışlarını sıra sıra kesin ve yardım için kendi şahınızı yaklaştırın.\n3. Taşlarınızı birlikte tutun: kale ve şah ikilisi ona gidecek yer bırakmaz.\n4. Atı kazanın, sonra her zamanki gibi şah ve kaleyle mat edin — rakip şahı kapatıp kenara sürün."
+      },
       "wrong-bishop": {
         "name": "Yanlış fil",
         "idea": "Fil köşe karesini kontrol etmediğinde, kale piyonu köşedeki şaha karşı vezir olamaz. Köşeye koşun ve sıkı oturun; bir puan düşse bile beraberlik olur.",
@@ -823,6 +828,16 @@
         "name": "Zıt renkli filler",
         "idea": "Zıt renkli filler harika bir dengeleyicidir: filiniz, onların asla saldıramayacağı filleri abluka altına alır. Piyonların yoluna yerleştirin ve çekilişe oturun.",
         "steps": "1. Zıt renkli filler beraberliğe götürür çünkü filiniz, onların filinin asla saldıramayacağı karelerde bloke eder.\n2. Filinizi geçer piyonların önüne dikin; ellerindeki hiçbir şey onu yerinden edemez.\n3. Piyon fedaları bile bloğu kıramaz: rakip fil tamamen yanlış renge saldırır.\n4. Pasif ama kesin kalın; dikkatsiz bir çapraz ve savunma çöker."
+      },
+      "bishop-and-pawn": {
+        "name": "Fil ve piyon",
+        "idea": "Fil terfi karesini kontrol ettiğinde şahınız piyonu eve kadar eşlik eder — yarış kazanılacaksa filinizi rakip şahı oyalayarak feda bile edebilirsiniz. Kritik kareleri kontrol edin, piyon kendi kendine yürür.",
+        "steps": "1. Filiniz köşedeki terfi karesini kapladığında kale piyonu terfi eder — tek başına o kare bütün zafer demektir.\n2. Şahınızı piyonun yanına getirip adım adım ona eşlik edin.\n3. Rakip şah köşeye koşarsa bedelini ödetin: bazen onu oyalamak için filinizi feda edin.\n4. Filinizi terfi bitene kadar terfi karesinin üzerinde tutun — rakip şahın köşeye sizden önce varmasına asla izin vermeyin."
+      },
+      "knight-and-pawn": {
+        "name": "At ve piyon",
+        "idea": "Şahınız piyonu bekleme görevini atınızdan devralmalı, sonra atı terfi karesini tutmaya göndermelidir. At son kareyi gözetlediğinde şahınız piyonu güvenle eve götürür.",
+        "steps": "1. Önce şahınız piyonu bekleme işini devralır ve atı asıl işi için serbest bırakır.\n2. Atı terfi karesine saldıran bir kareye gönderin — o nöbet karesi oyunu kazandırır.\n3. Terfi karesi kaplandıktan sonra piyonu şahınızın koruması altında sona kadar götürün.\n4. Kenara yakınken dikkat edin: köşedeki kale piyonu pat hileleriyle hâlâ berabere yapabilir."
       },
       "q-vs-pawn": {
         "name": "Yedincide vezir vs piyon",

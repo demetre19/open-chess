@@ -814,6 +814,11 @@
         "idea": "Połączone, przekazane pionki potrzebują tarczy, a nie ochroniarza: przesuwaj je razem z królem obok nich i używaj wieży, aby blokować czeki, gdy nadejdą.",
         "steps": "1. Z dwoma połączonymi pionkami interferencja wygrywa — wieża przeciwnika nie zatrzyma obu.\n2. Pchaj pionki razem, a twój król niech prowadzi z przodu.\n3. Gdy nadejdą szachy, same pionki są schronieniem — stań za nimi.\n4. Jeśli jeden pionek trzeba poświęcić, by drugi awansował na hetmana, to jest właściwa wymiana."
       },
+      "rook-vs-knight": {
+        "name": "Wieża przeciw skoczkowi",
+        "idea": "Nie rozdzielaj swoich figur. Wieża odcina skoczka na krawędzi od jego króla, podczas gdy twój król się zbliża — skoczek bez pól ucieczki jest stracony, a potem mat wieżą i królem kończy pracę.",
+        "steps": "1. Skoczek ugrzęźnięty na krawędzi, daleko od swego króla, ma bardzo mało pól ucieczki — ta słabość jest twoim celem.\n2. Użyj wieży, by odcinać mu ucieczkę szereg po szeregu, i sprowadź własnego króla z pomocą.\n3. Trzymaj figury razem: wieża i król jako para nie zostawiają mu żadnego wyjścia.\n4. Wygraj skoczka, a potem daj mata królem i wieżą jak zwykle — zamknij ich króla i wypchnij go do krawędzi."
+      },
       "wrong-bishop": {
         "name": "Zły goniec",
         "idea": "Pionek wieży nie może dać królowej przeciwko królowi w rogu, jeśli goniec nie kontroluje pola narożnego. Biegnij do rogu i siedź spokojnie – nawet kawałek w dół to remis.",
@@ -823,6 +828,16 @@
         "name": "Różnokolorowe gońce",
         "idea": "Różnokolorowe gońce są świetnym wyrównywaczem: twój goniec blokuje to, czego jego goniec nigdy nie będzie w stanie zaatakować. Posadź go na ścieżce pionków i usiądź na losowaniu.",
         "steps": "1. Różnokolorowe gońce dają remis, ponieważ twój goniec blokuje na polach, których ich goniec nigdy nie może atakować.\n2. Ustaw swojego gońca przed wolnymi pionkami — nic, co mają, nie może go wypchnąć.\n3. Nawet ofiary pionków nie przełamią blokady: ich goniec atakuje całkowicie zły kolor.\n4. Bądź bierny, ale precyzyjny — jedna nieostrożna przekątna i twierdza upada."
+      },
+      "bishop-and-pawn": {
+        "name": "Goniec i pion",
+        "idea": "Gdy goniec kontroluje pole promocji, twój król eskortuje pion do promocji — nawet poświęcając gońca, by odciągnąć króla przeciwnika, jeśli to wygrywa wyścig. Kontroluj pola kluczowe, a pion pójdzie sam.",
+        "steps": "1. Pion wieżowy promuje, gdy twój goniec pokrywa pole w rogu — to jedno pole to całe zwycięstwo.\n2. Sprowadź króla przy pion i eskortuj go krok po kroku.\n3. Jeśli ich król pędzi do rogu, każ mu zapłacić: czasem ofiaruj gońca, by go odciągnąć.\n4. Trzymaj gońca na polu promocji aż do promocji — nigdy nie pozwól ich królowi dotrzeć do rogu pierwszemu."
+      },
+      "knight-and-pawn": {
+        "name": "Skoczek i pion",
+        "idea": "Twój król musi zwolnić skoczka z pilnowania piona, a potem wysłać go, by pilnował pola promocji. Gdy skoczek strzeże ostatniego pola, twój król przeprowadza pion do domu.",
+        "steps": "1. Najpierw twój król przejmuje pilnowanie piona, zwalniając skoczka do jego prawdziwej pracy.\n2. Wyślij skoczka na pole, z którego atakuje pole promocji — to pole strażnicze wygrywa końcówkę.\n3. Gdy pole promocji jest pokryte, eskortuj pion do końca pod ochroną króla.\n4. Uważaj przy krawędzi: pion wieżowy w rogu wciąż może zremisować sztuczkami patowymi."
       },
       "q-vs-pawn": {
         "name": "Królowa kontra pionek na siódmym",

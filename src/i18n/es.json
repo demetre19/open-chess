@@ -814,6 +814,11 @@
         "idea": "Los peones pasados ligados necesitan un escudo, no un guardaespaldas: avánzalos juntos con el rey al lado y usa la torre para interponerte a los jaques cuando lleguen.",
         "steps": "1. Con dos peones conectados, la interferencia gana: su torre no puede detener ambos.\n2. Empuja los peones juntos, con tu rey al frente.\n3. Cuando lleguen los jaques, los propios peones son el refugio: ponte detrás de ellos.\n4. Si hay que sacrificar un peón para que el otro corone, ese es el cambio correcto."
       },
+      "rook-vs-knight": {
+        "name": "Torre contra caballo",
+        "idea": "No separes tus piezas. Tu torre corta al caballo del borde de su propio rey mientras tu rey se acerca: un caballo sin casillas de huida está perdido, y luego el mate de torre y rey termina el trabajo.",
+        "steps": "1. Un caballo varado en el borde, lejos de su rey, tiene muy pocas casillas de huida: esa debilidad es tu objetivo.\n2. Usa tu torre para cortarle las huídas fila a fila y acerca a tu propio rey para ayudar.\n3. Mantén tus piezas juntas: torre y rey en pareja no le dejan ningún sitio adonde ir.\n4. Gana el caballo y da mate con rey y torre como siempre: encierra a su rey y empújalo al borde."
+      },
       "wrong-bishop": {
         "name": "El alfil equivocado",
         "idea": "Un peón de torre no puede coronar contra un rey en la esquina cuando el alfil no controla la casilla de coronación. Corre a la esquina y aguanta — incluso con pieza de menos, son tablas.",
@@ -823,6 +828,16 @@
         "name": "Alfiles de distinto color",
         "idea": "Los alfiles de distinto color son el gran igualador: tu alfil bloquea lo que el suyo nunca puede atacar. Plántalo en el camino de los peones y siéntate sobre las tablas.",
         "steps": "1. Los alfiles de distinto color hacen tablas porque tu alfil bloquea en casillas que el suyo nunca puede atacar.\n2. Planta tu alfil delante de los peones pasados: nada de lo que tienen puede desalojarlo.\n3. Ni siquiera los sacrificios de peón pueden romper el bloqueo: su alfil ataca el color completamente equivocado.\n4. Mantente pasivo pero preciso: una diagonal descuidada y la fortaleza cae."
+      },
+      "bishop-and-pawn": {
+        "name": "Alfil y peón",
+        "idea": "Con el alfil controlando la casilla de coronación, tu rey escolta el peón hasta coronar — incluso entregando el alfil para desviar a su rey si eso gana la carrera. Controla las casillas críticas y el peón camina solo hasta el final.",
+        "steps": "1. Un peón de torre corona cuando tu alfil cubre la casilla de la esquina: esa sola casilla es toda la victoria.\n2. Sube a tu rey junto al peón y escóltalo paso a paso.\n3. Si su rey busca la esquina, hazle pagar: a veces ofrece tu alfil en sacrificio para desviarlo.\n4. Mantén el alfil cubriendo la casilla de coronación hasta coronar: nunca dejes que su rey llegue antes a la esquina."
+      },
+      "knight-and-pawn": {
+        "name": "Caballo y peón",
+        "idea": "Tu rey debe liberar al caballo de guardar el peón y luego enviarlo a cubrir la casilla de coronación. Cuando el caballo vigila la última casilla, tu rey lleva el peón a casa.",
+        "steps": "1. Primero tu rey se encarga de guardar el peón; así liberas al caballo para su verdadero trabajo.\n2. Envía el caballo a una casilla desde la que ataque la casilla de coronación: esa casilla de guardia gana el final.\n3. Con la casilla de coronación cubierta, escolta el peón hasta el final bajo la protección de tu rey.\n4. Cuidado cerca del borde: un peón de torre en la esquina aún puede hacer tablas con trucos de ahogado."
       },
       "q-vs-pawn": {
         "name": "Dama contra peón en séptima",

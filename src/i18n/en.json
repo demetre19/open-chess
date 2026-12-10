@@ -814,6 +814,11 @@
         "idea": "Connected passed pawns need a shield, not a bodyguard: advance them together with the king beside them, and use the rook to block the checks when they come.",
         "steps": "1. With two connected pawns, interference wins — their rook cannot stop both.\n2. Push the pawns up together, your king leading in front.\n3. When the checks come, the pawns themselves are the shelter — step behind them.\n4. If one pawn must be sacrificed to queen the other, that is the correct trade."
       },
+      "rook-vs-knight": {
+        "name": "Rook vs knight",
+        "idea": "Don't separate your pieces. Your rook cuts the rim knight off from its king while your king closes in — a knight short of flight squares is lost, then rook-and-king mate finishes.",
+        "steps": "1. A knight stranded on the rim, far from its king, has very few flight squares — that weakness is your target.\n2. Use your rook to cut off its flights rank by rank, and bring your own king up to help.\n3. Keep your pieces together: rook and king working as a pair leave the knight nowhere to go.\n4. Win the knight, then mate with king and rook in the usual way — box their king in and drive it to the edge."
+      },
       "wrong-bishop": {
         "name": "The wrong bishop",
         "idea": "A rook pawn cannot queen against a king in the corner when the bishop does not control the corner square. Run to the corner and sit tight — even a piece down, it is a draw.",
@@ -823,6 +828,16 @@
         "name": "Opposite-colored bishops",
         "idea": "Opposite-colored bishops are the great equalizer: your bishop blockades what theirs can never attack. Plant it on the pawns' path and sit on the draw.",
         "steps": "1. Opposite-colored bishops draw because your bishop blockades on squares theirs can never attack.\n2. Plant your bishop in front of the passed pawns — it cannot be dislodged by anything they have.\n3. Even pawn sacrifices cannot break the blockade: their bishop attacks the wrong color entirely.\n4. Stay passive but precise — one careless diagonal and the fortress falls."
+      },
+      "bishop-and-pawn": {
+        "name": "Bishop and pawn",
+        "idea": "With the bishop controlling the queening square, your king escorts the pawn home — even giving the bishop away to deflect their king if that wins the race. Control the critical squares and the pawn walks in.",
+        "steps": "1. A rook's pawn queens when your bishop covers the corner square — that one square is the whole win.\n2. Bring your king up beside the pawn and escort it step by step.\n3. If their king heads for the corner, make it pay: sometimes offer your bishop as a sacrifice to deflect it.\n4. Keep the bishop covering the queening square until the pawn promotes — never let their king reach the corner first."
+      },
+      "knight-and-pawn": {
+        "name": "Knight and pawn",
+        "idea": "Your king must free the knight from guarding the pawn, then send the knight to cover the queening square. Once the knight watches the last square, your king walks the pawn home.",
+        "steps": "1. First your king takes over guarding the pawn, freeing the knight for its real job.\n2. Send the knight to a square that attacks the queening square — that guard square wins the ending.\n3. With the queening square covered, escort the pawn home under your king's protection.\n4. Take care near the edge: a rook pawn in the corner can still draw by stalemate tricks."
       },
       "q-vs-pawn": {
         "name": "Queen vs pawn on the seventh",

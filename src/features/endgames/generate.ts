@@ -256,7 +256,45 @@ const builders: Record<string, Builder> = {
     if (!place(board, rng, 'd', 'r', ALL)) return null
     return board
   },
-
+  'rook-vs-knight': (rng) => {
+    const board = empty()
+    // Domination: a knight stranded in a corner, far from its own king. Your king on the
+    // inward-diagonal square covers both of its flight squares; your rook either attacks
+    // it along its file/rank or harvests it from afar while the enemy king cannot rescue.
+    const cf = pick(rng, [0, 7] as const)
+    const cr = pick(rng, [0, 7] as const)
+    const knightSq = sq(cf, cr)
+    board[knightSq] = { role: 'd', type: 'n' }
+    board[sq(cf === 0 ? 1 : 6, cr === 0 ? 1 : 6)] = { role: 'a', type: 'k' }
+    const flights: number[] = []
+    for (const [df, dr] of [
+      [1, 2],
+      [2, 1],
+      [-1, 2],
+      [-2, 1],
+      [1, -2],
+      [2, -1],
+      [-1, -2],
+      [-2, -1],
+    ] as const) {
+      const f = cf + df
+      const r = cr + dr
+      if (f >= 0 && !(f > 7) && r >= 0 && !(r > 7)) flights.push(sq(f, r))
+    }
+    if (!placeNear(board, rng, 'd', 'k', ALL, (s) => chebyshev(s, knightSq) >= 4)) return null
+    const dkSq = ALL.find((s) => board[s]?.type === 'k' && board[s]?.role === 'd')!
+    const dkFile = fileOf(dkSq)
+    const dkRank = rankOf(dkSq)
+    if (0.5 > rng()) {
+      const line = ALL.filter((s) => (fileOf(s) === cf || rankOf(s) === cr) && !board[s] && fileOf(s) !== dkFile && rankOf(s) !== dkRank)
+      if (!place(board, rng, 'a', 'r', line)) return null
+    } else if (
+      !placeNear(board, rng, 'a', 'r', ALL, (s) => !flights.includes(s) && chebyshev(s, dkSq) >= 2 && fileOf(s) !== dkFile && rankOf(s) !== dkRank)
+    ) {
+      return null
+    }
+    return board
+  },
   'wrong-bishop': (rng) => {
     const board = empty()
     // rook pawn + bishop that does not control the corner: drawn by construction, hold it
@@ -267,6 +305,59 @@ const builders: Record<string, Builder> = {
     if (!place(board, rng, 'a', 'b', ALL.filter((s) => parity(s) !== parity(corner)))) return null
     if (!placeNear(board, rng, 'd', 'k', ALL, (s) => chebyshev(s, corner) <= 2)) return null
     if (!place(board, rng, 'a', 'k', ALL)) return null
+    return board
+  },
+  'bishop-and-pawn': (rng) => {
+    const board = empty()
+    // Mirror of wrong-bishop with the parity flipped: the bishop controls the corner
+    // square, the enemy king starts too far from it, and your king escorts the pawn home.
+    const pf = pick(rng, [0, 7] as const)
+    const pawn = sq(pf, 2 + int(rng, 4))
+    board[pawn] = { role: 'a', type: 'p' }
+    const corner = sq(pf, 7)
+    if (!placeNear(board, rng, 'd', 'k', ALL, (s) => chebyshev(s, corner) >= 3 && chebyshev(s, pawn) >= 2)) return null
+    const dkSq = ALL.find((s) => board[s]?.type === 'k' && board[s]?.role === 'd')!
+    if (!placeNear(board, rng, 'a', 'b', ALL, (s) => parity(s) === parity(corner) && fileOf(s) !== pf && chebyshev(s, dkSq) >= 2)) return null
+    if (!placeNear(board, rng, 'a', 'k', ALL, (s) => !(chebyshev(s, pawn) > 3))) return null
+    return board
+  },
+  'knight-and-pawn': (rng) => {
+    const board = empty()
+    // Your king escorts the pawn while your knight already watches the queening square,
+    // so the defender's king can never take the pawn on its last step.
+    const pf = 1 + int(rng, 6)
+    const pawn = sq(pf, 3 + int(rng, 3))
+    board[pawn] = { role: 'a', type: 'p' }
+    const promo = sq(pf, 7)
+    const guardSquares = [
+      [pf - 1, 5],
+      [pf + 1, 5],
+      [pf - 2, 6],
+      [pf + 2, 6],
+    ]
+      .filter(([f, r]) => f >= 0 && !(f > 7) && r >= 0 && !(r > 7) && !(chebyshev(sq(f, r), pawn) > 3))
+      .map(([f, r]) => sq(f, r))
+    if (!guardSquares.length) return null
+    const knightSq = pick(rng, guardSquares)
+    board[knightSq] = { role: 'a', type: 'n' }
+    const akSq = pick(rng, ALL.filter((s) => !board[s] && chebyshev(s, pawn) >= 1 && !(chebyshev(s, pawn) > 2)))
+    board[akSq] = { role: 'a', type: 'k' }
+    if (
+      !placeNear(
+        board,
+        rng,
+        'd',
+        'k',
+        ALL,
+        (s) =>
+          chebyshev(s, pawn) >= 2 &&
+          !(chebyshev(s, pawn) > 4) &&
+          chebyshev(s, promo) >= 2 &&
+          chebyshev(s, knightSq) >= 2 &&
+          chebyshev(s, akSq) >= 2,
+      )
+    )
+      return null
     return board
   },
   'opposite-bishops': (rng) => {

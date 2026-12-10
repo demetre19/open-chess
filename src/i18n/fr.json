@@ -814,6 +814,11 @@
         "idea": "Les pions passés liés ont besoin d'un bouclier, pas d'un garde du corps : avancez-les ensemble avec le roi à côté et utilisez la tour pour vous interposer aux échecs.",
         "steps": "1. Avec deux pions liés, l'interférence gagne — leur tour ne peut pas arrêter les deux.\n2. Pousse les pions ensemble, ton roi devant.\n3. Quand les échecs arrivent, les pions eux-mêmes sont l'abri — mets-toi derrière eux.\n4. Si un pion doit être sacrifié pour promouvoir l'autre, c'est le bon échange."
       },
+      "rook-vs-knight": {
+        "name": "Tour contre cavalier",
+        "idea": "Ne séparez pas vos pièces. Votre tour coupe le cavalier du bord de son propre roi pendant que votre roi s'approche : un cavalier sans cases de fuite est perdu, puis le mat tour et roi termine le travail.",
+        "steps": "1. Un cavalier échoué au bord, loin de son roi, a très peu de cases de fuite : c'est cette faiblesse que vous visez.\n2. Utilisez votre tour pour lui couper les fuites traverse par traverse, et amenez votre propre roi à l'aide.\n3. Gardez vos pièces ensemble : tour et roi en duo ne lui laissent aucune issue.\n4. Gagnez le cavalier, puis matez avec roi et tour comme d'habitude : enfermez leur roi et poussez-le au bord."
+      },
       "wrong-bishop": {
         "name": "Le mauvais fou",
         "idea": "Un pion de tour ne peut pas se promouvoir contre un roi dans le coin quand le fou ne contrôle pas la case de promotion. Courez au coin et tenez bon — même avec une pièce de moins, c'est nul.",
@@ -823,6 +828,16 @@
         "name": "Fous de couleurs opposées",
         "idea": "Les fous de couleurs opposées sont le grand égalisateur : votre fou bloque ce que le leur ne pourra jamais attaquer. Plantez-le sur le chemin des pions et asseyez-vous sur la nulle.",
         "steps": "1. Les fous de couleur opposée font nulle parce que ton fou bloque sur des cases que le leur ne peut jamais attaquer.\n2. Plante ton fou devant les pions passés — rien de ce qu'ils ont ne peut l'en déloger.\n3. Même les sacrifices de pions ne peuvent pas briser le blocus : leur fou attaque complètement la mauvaise couleur.\n4. Reste passif mais précis — une diagonale négligente et la forteresse tombe."
+      },
+      "bishop-and-pawn": {
+        "name": "Fou et pion",
+        "idea": "Quand le fou contrôle la case de promotion, votre roi escorte le pion jusqu'à la dame — quitte à offrir le fou pour détourner leur roi si cela gagne la course. Contrôlez les cases critiques et le pion avance tout seul.",
+        "steps": "1. Un pion de tour peut promouvoir quand votre fou couvre la case du coin : cette seule case vaut toute la victoire.\n2. Amenez votre roi près du pion et escortez-le pas à pas.\n3. Si leur roi fonce vers le coin, faites-le payer : offrez parfois votre fou en sacrifice pour le détourner.\n4. Gardez le fou sur la case de promotion jusqu'au bout : ne laissez jamais leur roi atteindre le coin le premier."
+      },
+      "knight-and-pawn": {
+        "name": "Cavalier et pion",
+        "idea": "Votre roi doit libérer le cavalier de la garde du pion, puis l'envoyer couvrir la case de promotion. Quand le cavalier surveille la dernière case, votre roi guide le pion jusqu'à la dame.",
+        "steps": "1. D'abord, votre roi prend la garde du pion et libère le cavalier pour son vrai travail.\n2. Envoyez le cavalier sur une case qui attaque la case de promotion : cette case de garde gagne la finale.\n3. La case de promotion couverte, escortez le pion jusqu'au bout sous la protection de votre roi.\n4. Près du bord, attention : un pion de tour dans le coin peut encore faire nulle par des tours de pat."
       },
       "q-vs-pawn": {
         "name": "Dame contre pion à la septième",
