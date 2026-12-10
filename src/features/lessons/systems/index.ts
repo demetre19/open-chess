@@ -29,6 +29,16 @@ import { BEAT_SICILIAN, BEAT_SICILIAN_INFO } from './beat-sicilian'
 import { BEAT_SLAV, BEAT_SLAV_INFO } from './beat-slav'
 import { BEAT_STONEWALL, BEAT_STONEWALL_INFO } from './beat-stonewall'
 import { BEAT_VIENNA, BEAT_VIENNA_INFO } from './beat-vienna'
+import { RUY_LOPEZ, RUY_LOPEZ_INFO } from './ruy-lopez'
+import { ALEKHINE, ALEKHINE_INFO } from './alekhine'
+import { KINGS_INDIAN_ATTACK, KINGS_INDIAN_ATTACK_INFO } from './kings-indian-attack'
+import { GRUNFELD, GRUNFELD_INFO } from './grunfeld'
+import { MORRA_GAMBIT, MORRA_GAMBIT_INFO } from './morra-gambit'
+import { PETROFF, PETROFF_INFO } from './petroff'
+import { BENONI, BENONI_INFO } from './benoni'
+import { BERLIN, BERLIN_INFO } from './berlin'
+import { SCANDINAVIAN, SCANDINAVIAN_INFO } from './scandinavian'
+import { TROMPOWSKY, TROMPOWSKY_INFO } from './trompowsky'
 
 /**
  * Opening systems taught as paths of levels: level 1 is the setup and the WHY behind every
@@ -79,6 +89,16 @@ export const SYSTEMS: SystemInfo[] = [
   BEAT_SLAV_INFO,
   BEAT_STONEWALL_INFO,
   BEAT_VIENNA_INFO,
+  RUY_LOPEZ_INFO,
+  ALEKHINE_INFO,
+  KINGS_INDIAN_ATTACK_INFO,
+  GRUNFELD_INFO,
+  MORRA_GAMBIT_INFO,
+  PETROFF_INFO,
+  BENONI_INFO,
+  BERLIN_INFO,
+  SCANDINAVIAN_INFO,
+  TROMPOWSKY_INFO,
 ]
 
-export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...STONEWALL, ...QUEENS_GAMBIT, ...CATALAN, ...ITALIAN, ...VIENNA, ...ENGLISH, ...CARO_KANN, ...SICILIAN, ...FRENCH, ...PIRC, ...SLAV, ...KINGS_INDIAN, ...NIMZO, ...DUTCH, ...ANTI_LONDON, ...BEAT_CARO_KANN, ...BEAT_CATALAN, ...BEAT_DUTCH, ...BEAT_ENGLISH, ...BEAT_FRENCH, ...BEAT_ITALIAN, ...BEAT_KINGS_INDIAN, ...BEAT_NIMZO, ...BEAT_PIRC, ...BEAT_QUEENS_GAMBIT, ...BEAT_SICILIAN, ...BEAT_SLAV, ...BEAT_STONEWALL, ...BEAT_VIENNA]
+export const SYSTEM_LESSONS: Lesson[] = [...LONDON, ...STONEWALL, ...QUEENS_GAMBIT, ...CATALAN, ...ITALIAN, ...VIENNA, ...ENGLISH, ...CARO_KANN, ...SICILIAN, ...FRENCH, ...PIRC, ...SLAV, ...KINGS_INDIAN, ...NIMZO, ...DUTCH, ...ANTI_LONDON, ...BEAT_CARO_KANN, ...BEAT_CATALAN, ...BEAT_DUTCH, ...BEAT_ENGLISH, ...BEAT_FRENCH, ...BEAT_ITALIAN, ...BEAT_KINGS_INDIAN, ...BEAT_NIMZO, ...BEAT_PIRC, ...BEAT_QUEENS_GAMBIT, ...BEAT_SICILIAN, ...BEAT_SLAV, ...BEAT_STONEWALL, ...BEAT_VIENNA, ...RUY_LOPEZ, ...ALEKHINE, ...KINGS_INDIAN_ATTACK, ...GRUNFELD, ...MORRA_GAMBIT, ...PETROFF, ...BENONI, ...BERLIN, ...SCANDINAVIAN, ...TROMPOWSKY]

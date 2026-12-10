@@ -1,0 +1,40 @@
+{
+  "variations": {
+    "grunfeld": {
+      "root": {
+        "you": "Vous donnez volontairement un large centre aux Blancs, puis vous traitez chaque pion comme une cible fixe. Votre fou de g7 et …c5 créent la pression.",
+        "plan": "Vous jouez …Cf6, …g6 et …d5. Après l'échange, prenez en c3 ou contre-attaquez avec …Cb6, puis attaquez d4 par …c5."
+      },
+      "bg5": {
+        "name": "Fg5 : le clouage anti-Grünfeld",
+        "you": "Ils évitent l'échange et tournent autour de votre cavalier, mais le fou s'est engagé tôt. Votre contre-attaque commence avant que le clouage n'existe.",
+        "plan": "Vous jouez …Ce4 aussitôt. Après Cxe4 dxe4, gardez votre appui central et frappez d4 par …c5 avant qu'ils ne se dégagent.",
+        "watch": "Cxe4 donne à votre pion e doublé un poste dans leur camp. Ne reculez pas timidement ; votre activité est l'essentiel."
+      },
+      "flexible-nf3": {
+        "name": "Cf3 : retenue flexible",
+        "you": "Ils défendent le centre sans encore le choisir. Votre plan reste inchangé, mais leur dame peut bientôt attaquer d5 et b7.",
+        "plan": "Vous jouez …Fg7. Si Db3 attaque le pion, répondez par …dxc4 puis roquez ; s'ils échangent plus tard, revenez au même siège.",
+        "watch": "Db3 est le système russe. Le passif …e6 enfermerait votre fou, alors répondez avec activité."
+      },
+      "exchange": {
+        "name": "cxd5 : l'invitation à l'échange",
+        "you": "Ils échangent vers le centre et laissent votre cavalier arriver en d5. Vous acceptez ce poste et les forcez à révéler leur structure.",
+        "plan": "Vous reprenez …Cxd5. Si e4 suit, prenez en c3 ; si Cf3 reste calme, jouez le fianchetto et roquez avant de frapper d4.",
+        "watch": "Ne flottez pas après la reprise : e4 chasse votre cavalier, et le jeu lent laisse leur centre se consolider."
+      },
+      "quiet-nf3": {
+        "name": "Cf3 : l'échange tranquille",
+        "you": "Ils refusent e4 et gardent un centre compact. Votre plan s'adapte sans mourir : le fou de g7 presse encore le seul pion fier.",
+        "plan": "Vous jouez …Fg7, roquez et répondez à Fc4 par …Cb6. Puis …c5 et …Cc6 attaquent d4 avant que leurs pièces ne se coordonnent.",
+        "watch": "Fc4 attaque votre cavalier avec tempo. La retraite …Cb6 est un contrecoup car leur fou doit encore perdre un coup."
+      },
+      "classical-exchange": {
+        "name": "e4 : le centre classique",
+        "you": "Ils construisent le centre de pions idéal et chassent votre cavalier. Vous vouliez précisément cela : les pions rigides en c3, d4 et e4 deviennent des cibles.",
+        "plan": "Vous jouez …Cxc3 avant que la retraite soit nécessaire. Après bxc3, jouez le fianchetto et frappez avec …c5, …Cc6 et le roque.",
+        "watch": "Fc4, Ce2 et Fe3 défendent classiquement le centre. Vous devez continuer à interroger d4 au lieu d'admirer leur espace."
+      }
+    }
+  }
+}

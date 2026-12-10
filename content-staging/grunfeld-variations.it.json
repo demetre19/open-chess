@@ -1,0 +1,40 @@
+{
+  "variations": {
+    "grunfeld": {
+      "root": {
+        "you": "Dai apposta al Bianco un centro ampio, poi tratti ogni pedone come un bersaglio fisso. Il tuo alfiere di g7 e …c5 creano la pressione.",
+        "plan": "Giochi …Cf6, …g6 e …d5. Dopo il cambio, prendi in c3 o contrattacchi con …Cb6, poi colpisci d4 con …c5."
+      },
+      "bg5": {
+        "name": "Ag5: l'inchiodatura anti-Grünfeld",
+        "you": "Evitano il cambio e girano intorno al tuo cavallo, ma l'alfiere si è impegnato presto. Il tuo contrattacco inizia prima che l'inchiodatura esista.",
+        "plan": "Giochi subito …Ce4. Dopo Cxe4 dxe4, mantieni il tuo punto d'appoggio centrale e colpisci d4 con …c5 prima che si sbroglino.",
+        "watch": "Cxe4 dà al tuo pedone e raddoppiato un posto nel loro campo. Non indietreggiare timidamente: la tua attività è il punto."
+      },
+      "flexible-nf3": {
+        "name": "Cf3: contenimento flessibile",
+        "you": "Difendono il centro senza ancora sceglierlo. Il tuo schieramento resta identico, ma la loro donna può presto attaccare d5 e b7.",
+        "plan": "Giochi …Ag7. Se Db3 attacca il pedone, rispondi con …dxc4 e arrocca; se cambiano più tardi, torna allo stesso assedio.",
+        "watch": "Db3 è il sistema russo. La passiva …e6 chiuderebbe dentro il tuo alfiere, quindi rispondi con attività."
+      },
+      "exchange": {
+        "name": "cxd5: l'invito al cambio",
+        "you": "Cambiano verso il centro e lasciano arrivare il tuo cavallo in d5. Accetti quel posto centrale e li costringi a rivelare la loro struttura.",
+        "plan": "Ricatturi …Cxd5. Se segue e4, cambia in c3; se Cf3 resta quieto, fianchetta e arrocca prima di colpire d4.",
+        "watch": "Non vagare dopo la ricattura: e4 scaccia il tuo cavallo, mentre il gioco lento lascia consolidare il loro centro."
+      },
+      "quiet-nf3": {
+        "name": "Cf3: il cambio tranquillo",
+        "you": "Rifiutano e4 e mantengono un centro compatto. Il tuo piano si adatta, non muore: l'alfiere di g7 preme ancora sull'unico pedone orgoglioso.",
+        "plan": "Giochi …Ag7, arrocca e rispondi ad Ac4 con …Cb6. Poi …c5 e …Cc6 attaccano d4 prima che i loro pezzi si coordinino.",
+        "watch": "Ac4 attacca il tuo cavallo con tempo. La ritirata …Cb6 è un contraccolpo perché il loro alfiere deve spendere un'altra mossa."
+      },
+      "classical-exchange": {
+        "name": "e4: il centro classico",
+        "you": "Costruiscono il centro di pedoni ideale e scacciano il tuo cavallo. Tu volevi proprio questo: i pedoni rigidi in c3, d4 ed e4 diventano bersagli.",
+        "plan": "Giochi …Cxc3 prima che la ritirata sia necessaria. Dopo bxc3, fianchetta e colpisci con …c5, …Cc6 e arrocco.",
+        "watch": "Ac4, Ce2 e Ae3 difendono il centro classicamente. Devi continuare a interrogare d4 invece di ammirare il loro spazio."
+      }
+    }
+  }
+}

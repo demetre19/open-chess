@@ -87,7 +87,7 @@
    "c4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7 e4 d6 Nge2 e5 d3 Nge7 O-O",
    "c4 d5 cxd5 Qxd5 Nc3 Qa5 Nf3 Nf6 d4 c6 Bd2 Bf5 e4",
    "c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 Bf5 d4",
-   "c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 O-O O-O Bf5 d3 Qd7 Re1 Bh3 Bh1",
+   "c4 e5 Nc3 Nf6 g3 Nc6 Bg2 Bc5 e3 d6 Nge2 O-O O-O",
    "c4 e5 Nc3 Nf6 g3 d5 cxd5 Nxd5 Bg2",
    "c4 e5 Nc3 Nf6 g3 d5 cxd5 Qxd5 Nxd5 Nxd5 Qb3",
    "c4 e6 Nc3 d5 cxd5 exd5 d4 Nf6 Bg5 Be7 e3"
@@ -140,7 +140,7 @@
    "e4 d6 d4 Nf6 Nc3 g6 Be3 c6 Qd2 b5 Bh6 b4 Nd1 Nxe4",
    "e4 d6 d4 Nf6 Nc3 g6 Be3 c6 Qd2 b5 f3 Bg7",
    "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be2 O-O O-O Bg4 Be3 Nc6 Qd2 e5 d5 Ne7",
-   "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be3 O-O Qd2 e5 dxe5 dxe5 Qxd8 Rxd8 Nxe5 Nxe4 Nxe4 Bxe5",
+   "e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be3 O-O",
    "e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 c5 Bb5+ Bd7 e5 Ng4 e6 fxe6 Ng5 Bxb5 Nxb5 Qa5+ c3 Qxb5",
    "e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 c5 d5 O-O Bc4 b5 Bxb5 Nxe4 Nxe4 Qa5+ Nc3 Bxc3+ bxc3 Qxb5",
    "e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 c5 dxc5 Qa5 Bd3 Qxc5 Qe2 Bg4 Be3 Qa5 O-O Nc6 h3 Bxf3 Qxf3 O-O e5 dxe5 fxe5 Qxe5",
@@ -279,7 +279,7 @@
    "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 Na6 O-O e5 Be3 Ng4 Bg5 f6 Bc1 f5 exf5 gxf5 h3",
    "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 Nbd7 O-O e5 Be3 c6 d5",
    "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 c5 d5 e6 O-O exd5 exd5",
-   "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5 f3 f4 Bf2"
+   "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Be3 f5 f3"
   ]
  },
  "beat-nimzo": {
@@ -347,6 +347,73 @@
    "e4 e5 Nc3 Nf6 Nf3 Nc6 Bc4 Bb4 O-O O-O d3 d6",
    "e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3 f5 d4 Be7 Nge2 O-O",
    "e4 e5 Nc3 Nf6 g3 d5 exd5 Nxd5 Bg2 Nxc3 bxc3 Bc5"
+  ]
+ },
+ "ruy-lopez": {
+  "side": "w",
+  "lines": [
+   "e4 e5 Nf3 Nc6 Bb5 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O Bxc3 d5",
+   "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 Na5 Bc2 c5 d4 cxd4 cxd4",
+   "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O d4 Re8 Nbd2 Bf8 Nf1",
+   "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 Re1",
+   "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 d4 b5 Bb3 Nxd4 Nxd4",
+   "e4 e5 Nf3 Nc6 Bb5 f5 Nc3 Nf6 exf5"
+  ]
+ },
+ "alekhine": {
+  "side": "b",
+  "lines": [
+   "e4 Nf6 e5 Nd5 Nc3 Nxc3 bxc3 d6 f4 dxe5 fxe5 Qd5 Nf3 Bg4 Be2 e6 O-O Nc6 h3 Bxf3 Bxf3 Qxe5",
+   "e4 Nf6 e5 Nd5 c4 Nb6 c5 Nd5 Bc4 e6 Nc3 Nxc3 bxc3 d6 cxd6 cxd6 Nf3 Nc6",
+   "e4 Nf6 e5 Nd5 c4 Nb6 c5 Nd5 Bc4 e6 Qb3 Nc6",
+   "e4 Nf6 e5 Nd5 d4 d6 Nf3 dxe5 Nxe5 c6 Be2 Bf5 O-O Nd7 Nf3 e6 c4 N5f6",
+   "e4 Nf6 e5 Nd5 d4 d6 Nf3 dxe5 Nxe5 c6 Nxc6 bxc6",
+   "e4 Nf6 e5 Nd5 d4 d6 c4 Nb6 f4 dxe5 fxe5 Bf5 Nc3 e6 Nf3 Be7 Be3 O-O"
+  ]
+ },
+ "kings-indian-attack": {
+  "side": "w",
+  "lines": [
+   "e4 e6 d3 d5 Nd2 Nf6 Ngf3 g6 g3 Bg7 Bg2 O-O O-O"
+  ]
+ },
+ "grunfeld": {
+  "side": "b",
+  "lines": [
+   "d4 Nf6 c4 g6 Nc3 d5 Bg5 Ne4 Nxe4 dxe4 Qd2 c5 e3 Bg7",
+   "d4 Nf6 c4 g6 Nc3 d5 Nf3 Bg7 Qb3 dxc4 Qxc4 O-O",
+   "d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Nf3 Bg7 e3 O-O Bc4 Nb6",
+   "d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O Bg4"
+  ]
+ },
+ "morra-gambit": {
+  "side": "w",
+  "lines": [
+   "e4 c5 d4 cxd4 c3 d5 exd5 Qxd5 cxd4",
+   "e4 c5 d4 cxd4 c3 d6 cxd4 Nf6 Nc3 g6 Nf3",
+   "e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 d6 Bc4 Nf6 e5 Nxe5 Nxe5 dxe5 Bxf7+ Kxf7 Qxd8",
+   "e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 d6 Bc4 a6 e5",
+   "e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 d6 Bc4 e6 O-O Nf6 Qe2 Be7 Rd1 e5 Be3 Bg4 h3 Bh5 g4 Bg6 Nh4",
+   "e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 e6 Bc4 Nf6 O-O Qc7 Nb5 Qb8 e5",
+   "e4 c5 d4 cxd4 c3 dxc3 Nxc3 a6 Bc4",
+   "e4 c5 d4 cxd4 c3 dxc3 Nxc3 e6 Bc4 a6 Nf3 b5 Bb3 d6 O-O Nc6 Qe2 Be7 Rd1 Ra7 Be3 Rd7 Na4 bxa4 Bxa4",
+   "e4 c5 d4 cxd4 c3 dxc3 Nxc3 e6 Bc4 a6 Nf3 b5 Bb3 d6 O-O Nc6 Qe2 Ra7 Be3"
+  ]
+ },
+ "petroff": {
+  "side": "b",
+  "lines": [
+   "e4 e5 Nf3 Nf6 Bc4 Nxe4 Nc3 Nxc3 dxc3 f6 O-O Nc6",
+   "e4 e5 Nf3 Nf6 Nc3 Bb4 Nxe5 O-O Be2 Re8 Nd3 Bxc3 dxc3 Nxe4 O-O d6",
+   "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Bd3 d5 O-O Be7",
+   "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5 Kb1 b5 Rhe1 Rb8",
+   "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Bf4 O-O Qd2 Nd7 O-O-O Nc5",
+   "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5 Bd3 Bd6 O-O O-O c4 c6",
+   "e4 e5 Nf3 Nf6 Nxe5 d6 Nxf7 Kxf7",
+   "e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 dxe5 Nc5 O-O Be7",
+   "e4 e5 Nf3 Nf6 d4 Nxe4 Nxe5 d6 Nxf7 Qe7",
+   "e4 e5 Nf3 Nf6 d4 Nxe4 dxe5 d5 Nbd2 Nxd2 Bxd2 Be7 Bd3 c5 c3 Nc6",
+   "e4 e5 Nf3 Nf6 d4 Nxe4 dxe5 d5 Nbd2 Nxd2 Qxd2 c5 c4 d4 Bd3 Nc6 O-O Be7"
   ]
  }
 }
