@@ -71,6 +71,7 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
   }
 
   const pz = usePuzzle(puzzle, {
+    xp: true,
     onDone: async (solved, completed = solved) => {
       if (!puzzle || recorded.current === puzzle.id) return
       recorded.current = puzzle.id

@@ -5,6 +5,7 @@ import { play, playMoveSound } from '../../chess/sounds'
 import { useSettings } from '../../settings'
 import { pickPromotion } from './promotion'
 import { solverColor as setupSolver } from './puzzlesData'
+import { puzzleSolveXp, xpAdd } from '../xp'
 
 export type PuzzleStatus = 'loading' | 'playing' | 'correct' | 'wrong' | 'checking' | 'frozen' | 'solved' | 'failed'
 
@@ -45,6 +46,8 @@ export interface PuzzleOptions {
   acceptAlternative?: (fen: string, uci: string) => Promise<boolean>
   /** learning mode: a wrong move reveals the right one (`shown`), which must then be played */
   showAnswerOnMiss?: boolean
+  /** award XP on completion (clean solves earn a speed multiplier); off by default */
+  xp?: boolean
 }
 
 /** The move the solver should play now, as drawn on the board and named in the text. */
@@ -59,6 +62,12 @@ export interface ShownMove {
  * moves (any mate on the final move counts, unless `mateCounts` is false), replies automatically and
  * snaps a wrong move back.
  */
+/** XP paid when the line finished (see `puzzleSolveXp`); `mult` is the speed multiplier earned. */
+export interface PuzzleGain {
+  amount: number
+  mult: number
+}
+
 export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   const [fen, setFen] = useState(puzzle?.fen ?? '8/8/8/8/8/8/8/8 w - - 0 1')
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
@@ -81,6 +90,13 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   const setup = opts.setupMove !== false
   /** the frozen wrong move the board shows while `chess` is already back one ply */
   const frozen = useRef<{ fen: string; wrong: string } | null>(null)
+  /** when this attempt went on the clock (set on reset); the speed bonus reads it in `finish` */
+  const startedAtRef = useRef(0)
+  /** one award per attempt, however often `finish` fires */
+  const awardedRef = useRef(false)
+  /** the tutorial was watched this attempt: a later clean finish counts as helped for XP */
+  const assistedRef = useRef(false)
+  const [gain, setGain] = useState<PuzzleGain | null>(null)
 
   const later = (fn: () => void, ms: number) => {
     timers.current.push(window.setTimeout(fn, ms))
@@ -113,6 +129,10 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     chess.current = new Chess(puzzle.fen)
     frozen.current = null
     step.current = 0
+    startedAtRef.current = Date.now()
+    awardedRef.current = false
+    assistedRef.current = false
+    setGain(null)
     setOwner(puzzle)
     setFailed(false)
     setShown(null)
@@ -144,6 +164,14 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   const finish = useCallback((solved: boolean, completed = false) => {
     setStatus(solved ? 'solved' : 'failed')
     optsRef.current.onDone?.(solved, completed)
+    if (!optsRef.current.xp || awardedRef.current) return
+    awardedRef.current = true
+    const clean = solved && !assistedRef.current
+    const { amount, mult } = puzzleSolveXp(Date.now() - startedAtRef.current, clean, completed)
+    if (amount > 0) {
+      setGain({ amount, mult })
+      void xpAdd(amount)
+    }
   }, [])
 
   const miss = useCallback(() => {
@@ -321,6 +349,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
    */
   const startTutorial = useCallback(() => {
     if (!puzzle || status !== 'playing' || frozen.current || tutorialRef.current) return
+    assistedRef.current = true
     const startFen = chess.current.fen()
     const startStep = step.current
     const first = playUci(new Chess(startFen), puzzle.moves[startStep])
@@ -388,8 +417,8 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   }, [puzzle, exitTutorial])
 
   const actions = { solverColor, onMove, hint, show, showSolution, undoFrozen, hintOrShow, reveal, tutorial, startTutorial, nextTutorialStep, prevTutorialStep, exitTutorial }
-  if (puzzle && owner !== puzzle) return { fen: puzzle.fen, lastMove: puzzle.before ?? null, status: 'loading' as PuzzleStatus, highlights: undefined, failed: false, shown: null, frozen: null, ...actions, tutorial: null }
-  return { fen, lastMove, status, highlights, failed, shown, frozen: frozen.current, ...actions }
+  if (puzzle && owner !== puzzle) return { fen: puzzle.fen, lastMove: puzzle.before ?? null, status: 'loading' as PuzzleStatus, highlights: undefined, failed: false, shown: null, frozen: null, gain: null, ...actions, tutorial: null }
+  return { fen, lastMove, status, highlights, failed, shown, frozen: frozen.current, gain, ...actions }
 }
 
 export type PuzzleState = ReturnType<typeof usePuzzle>

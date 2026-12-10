@@ -137,6 +137,7 @@ function RushRun({ mode }: { mode: string }) {
   }, [phase, score])
 
   const pz = usePuzzle(phase === 'running' ? puzzle : null, {
+    xp: true,
     stopOnWrong: true,
     onDone: (solved, completed = solved) => {
       if (!puzzle || over.current) return

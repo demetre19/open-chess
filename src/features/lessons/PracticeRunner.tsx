@@ -24,7 +24,7 @@ import { LESSONS } from './lessonData'
 import { SYSTEMS } from './systems'
 import { hasDrill } from './systems/drill'
 import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
-import { CompactNext } from '../puzzles/PuzzleBoard'
+import { CompactNext, XpGainChip } from '../puzzles/PuzzleBoard'
 import { TurnBadge } from '../../board/TurnBadge'
 import { GlossaryText } from '../glossary/GlossaryText'
 import {
@@ -117,7 +117,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   // puzzles (and single walk moves): any miss marks the item; it is still solved before going on
   // eslint-disable-next-line react-hooks/exhaustive-deps -- a fresh line per item and per attempt
   const line = useMemo(() => (step?.kind === 'puzzle' ? { ...step } : null), [step, attempt])
-  const pz = usePuzzle(line, { setupMove: false, onMiss: () => setWrong(true), onDone: () => setDone(true), showAnswerOnMiss: kind !== 'exam' })
+  const pz = usePuzzle(line, { setupMove: false, xp: kind !== 'exam', onMiss: () => setWrong(true), onDone: () => setDone(true), showAnswerOnMiss: kind !== 'exam' })
   // whole walks (exams): one run, scored — a miss draws the right move, the line goes on
   const walkStep = step?.kind === 'walk' ? step : null
   const wk = useWalk(walkStep, attempt, { onMiss: () => setWrong(true), onDone: () => setDone(true) }, false)
@@ -404,6 +404,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                   )}
                   {step.kind === 'puzzle' && !done && !pz.frozen && kind !== 'exam' && <ShowMe buttonClassName="max-lg:hidden" shown={pz.shown} logic={why} onShow={pz.status === 'playing' ? pz.show : undefined} />}
                   {done && <TrainerStatus size="sm" tone={wrong ? 'wrong' : 'right'} title={wrong ? t('practice.comesAgain') : t('lessons.quizRight')} />}
+                  {done && <XpGainChip gain={pz.gain} />}
                   {done && why && (
                     <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5">
                       <p className="text-ui font-semibold leading-snug text-fg">

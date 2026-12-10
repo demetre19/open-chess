@@ -41,6 +41,7 @@ export default function PuzzleMistakes() {
   // eslint-disable-next-line react-hooks/exhaustive-deps -- `key` is the retry counter
   const puzzle = useMemo(() => (list?.[i] ? { ...list[i] } : null), [list, i, key])
   const pz = usePuzzle(puzzle, {
+    xp: true,
     // the stored answer is one engine move; another one about as strong is right too
     acceptAlternative: (fen, uci) => (puzzle ? isGoodAlternative(fen, uci, puzzle.moves[1]) : Promise.resolve(false)),
     onDone: (solved, completed = solved) => {

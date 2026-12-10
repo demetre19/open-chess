@@ -1,11 +1,11 @@
 import type { ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowCounterClockwise, ArrowRight, CaretRight, Eye, GraduationCap, Lightbulb, MagnifyingGlass } from '@phosphor-icons/react'
+import { ArrowCounterClockwise, ArrowRight, CaretRight, Eye, GraduationCap, Lightbulb, MagnifyingGlass, Lightning } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { uciArrow } from '../../board/shapes'
 import { puzzleStartFen, type Puzzle } from './puzzlesData'
-import type { PuzzleState } from './usePuzzle'
+import type { PuzzleGain, PuzzleState } from './usePuzzle'
 
 /** The board of a running puzzle, from the solver's side; give it a `key` to start it afresh. */
 export function PuzzleBoard({ pz }: { pz: PuzzleState }) {
@@ -80,6 +80,25 @@ export function AnalyzeButton({ puzzle }: { puzzle: Puzzle | null }) {
 }
 
 /**
+ * The XP a just-finished puzzle paid, with its speed multiplier when the solve beat the clock.
+ * Renders nothing when the line paid nothing (failed, or XP not enabled on this screen).
+ */
+export function XpGainChip({ gain }: { gain: PuzzleGain | null }) {
+  const { t, i18n } = useTranslation()
+  if (!gain) return null
+  return (
+    <p className="pop flex items-center gap-1.5 text-sm font-extrabold text-accent" data-testid="xp-gain">
+      <Lightning size={16} weight="fill" /> {t('puzzles.xpGain', { amount: gain.amount })}
+      {gain.mult > 1 && (
+        <span className="font-bold text-fg-2">
+          · {t('puzzles.speedBonus', { mult: new Intl.NumberFormat(i18n.language, { maximumFractionDigits: 1 }).format(gain.mult) })}
+        </span>
+      )}
+    </p>
+  )
+}
+
+/**
  * Hint and Solution while the puzzle runs; Retry and the screen's own follow-up (`children`) once
  * it is over. Next is a CompactNext in the panel's header, where a phone shows it without scrolling.
  */
@@ -117,6 +136,11 @@ export function PuzzleActions({ pz, onRetry, children }: { pz: PuzzleState; onRe
       <ActionGrid>
         {done ? (
           <>
+            {pz.gain && (
+              <div className="col-span-2">
+                <XpGainChip gain={pz.gain} />
+              </div>
+            )}
             <RetryButton onClick={onRetry} />
             {children}
           </>

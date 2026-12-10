@@ -33,3 +33,16 @@ export function levelProgress(xp: number): { into: number; span: number; level: 
   const span = level ** 2 * 100 - base
   return { into: xp - base, span, level }
 }
+
+/**
+ * Puzzle XP: a clean solve pays 10 x a speed multiplier (<=15s x2, <=45s x1.5); a helped
+ * completion (played to the end after a miss, hint or the tutorial) pays a flat 4; a failed
+ * line pays nothing. Speed only ever adds — a slow solve still pays the base.
+ */
+export function puzzleSolveXp(elapsedMs: number, clean: boolean, completed: boolean): { amount: number; mult: number } {
+  if (clean) {
+    const mult = elapsedMs <= 15_000 ? 2 : elapsedMs <= 45_000 ? 1.5 : 1
+    return { amount: Math.round(10 * mult), mult }
+  }
+  return completed ? { amount: 4, mult: 1 } : { amount: 0, mult: 1 }
+}
