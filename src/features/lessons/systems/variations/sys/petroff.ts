@@ -226,10 +226,10 @@ export const variations: SystemVariations = {
         'Toman un peón con su rey aún en el centro. Puedes usar la columna e abierta antes de que escape el caballo.',
       ),
       plan: l(
-        'You play …d6, and if Nxf7 greedily then …Qe7 gives check while attacking the knight. It simply falls.',
-        'Juegas …d6; si Cxf7 es codicioso, …De7 da jaque y ataca al caballo. Simplemente cae.',
+        'You play …d5, and if Nxf7 greedily then …Qe7 gives check while attacking the knight. It simply falls.',
+        'Juegas …d5; si Cxf7 es codicioso, …De7 da jaque y ataca al caballo. Simplemente cae.',
       ),
-      planArrows: 'd7d6',
+      planArrows: 'd7d5',
       watch: l(
         'Do not chase material before giving the check. The open e-file is the mechanism that makes the refutation work.',
         'No persigas material antes de dar el jaque. La columna e abierta es el mecanismo que hace funcionar la refutación.',

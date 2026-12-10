@@ -1,0 +1,88 @@
+{
+  "variations": {
+    "morra-gambit": {
+      "root": {
+        "you": "Vous offrez un pion, pas une astuce bon marché : chaque pièce sort vite, et les colonnes c et d deviennent vos routes d’attaque.",
+        "plan": "Vous jouez e4, d4 et c3, puis Cxc3, Cf3, Ac4 et le roque. Frappez d6, chronométrez e5 et gardez leur roi au centre."
+      },
+      "central-counter": {
+        "name": "…d5 : la contre au centre",
+        "you": "Ils défient votre centre avant de prendre le pion. Votre gambit devient un Alapin où leur dame est la cible.",
+        "plan": "Vous prenez en d5, recapturez en d4 et développez Cc3 avec tempo. Leurs mouvements précoces de dame vous offrent l’initiative.",
+        "watch": "…Dxd5 laisse la dame exposée. Ne vous accrochez pas à c3 ; le tempo sur leur dame est votre compensation."
+      },
+      "compact-decline": {
+        "name": "…d6 : le refus compact",
+        "you": "Ils gardent un centre compact et refusent vos colonnes ouvertes. Votre récompense est un avantage d’espace stable sans sacrifice à justifier.",
+        "plan": "Vous recapturez cxd4, puis développez Cc3 et Cf3. Protégez e4 avant de roquer pour que leur truc …Cxe4 ne fonctionne jamais.",
+        "watch": "…Cf6, …g6 et …Fg7 construisent une coque solide. Votre pion e4 est le point lâche qu’ils sonderont en premier."
+      },
+      "accepted": {
+        "name": "…dxc3 : le gambit accepté",
+        "you": "Ils gagnent un pion mais dépensent du temps sur une capture de flanc. Vos pièces s’éveillent en premier et les colonnes ouvertes sont vos routes.",
+        "plan": "Vous recapturez Cxc3, puis Cf3, Ac4 et le roque. Pressez d6 et f7 avant que leur pion supplémentaire ne compte.",
+        "watch": "Leur prochain choix nomme la défense : …Cc6 est classique, …e6 peut être Chicago et …a6 attend votre structure."
+      },
+      "classical-nc6": {
+        "name": "…Cc6 : la défense classique",
+        "you": "Ils développent et gardent e5, la façon la plus saine de garder le pion. Vos cavaliers gagnent des cases centrales pendant qu’ils sont encore lents.",
+        "plan": "Vous jouez Cf3, puis Ac4. Surveillez si …d6 ou …e6 vient en premier ; chaque ordre demande un chronométrage différent de e5.",
+        "watch": "…d6 construit le mur classique, tandis que …e6 pointe vers la Sibérienne. Ne pilotez pas votre dame trop tôt en automatique."
+      },
+      "waiting-a6": {
+        "name": "…a6 : la coque en attente",
+        "you": "Ils dépensent un coup à retenir b5 avant de développer. Votre fou peut occuper c4 immédiatement, mais leur …b5 peut suivre avec tempo.",
+        "plan": "Vous jouez Ac4 et continuez à développer. Si …b5 l’attaque, utilisez la case f7 exposée plutôt que de reculer passivement.",
+        "watch": "…b5 chasse votre fou pendant que leur roi est encore central. La tactique du coin de dame commence quand f7 est mou."
+      },
+      "chicago-e6": {
+        "name": "…e6 : l’ordre Chicago",
+        "you": "Ils émoussèrent votre fou à venir et gardent les deux cavaliers à la maison. Votre vitesse compte plus que récupérer le pion.",
+        "plan": "Vous jouez Ac4, Cf3 et roquez vite. Si …a6 et …b5 s’étendent, gardez le fou actif sur la diagonale a2–g8.",
+        "watch": "…a6, …b5 et …Ta7–d7 construisent le bouclier Chicago. Préparez Ca4 avant que leur tour ne neutralise d6."
+      },
+      "first-wall": {
+        "name": "…d6 : le premier mur",
+        "you": "Ils fixent un pion en d6, solide mais désormais visible sur votre future colonne d. Votre fou a déjà une cible permanente.",
+        "plan": "Vous jouez Ac4. Ensuite roquez, utilisez De2 et Td1, et souvenez-vous : e5 seulement quand leur cavalier est arrivé en f6.",
+        "watch": "Leur prochain coup choisit la forme : …e6 est classique, …Cf6 est cupide et …a6 demande si votre chronométrage est exact."
+      },
+      "siberian-e6": {
+        "name": "…e6 : la structure sibérienne",
+        "you": "Ils émoussèrent votre fou tout en gardant …Cf6 et …Dc7 prêts. Votre développement est normal jusqu’à ce que leur dame annonce le piège.",
+        "plan": "Vous jouez Ac4, roquez et accueillez …Dc7 par Cb5 avant De2. Puis e5 gagne en force pendant que leur roi est central.",
+        "watch": "…Dc7 est le signal : ils veulent les tactiques …Cg4 et …Cd4. N’y répondez jamais par De2 automatique."
+      },
+      "early-nf6": {
+        "name": "…Cf6 : le cavalier précoce",
+        "you": "Ils mettent le cavalier en f6 avant de préparer avec …a6 ou …e6. Votre rupture e5 vient maintenant avec tempo.",
+        "plan": "Vous jouez e5 immédiatement. S’ils reprennent la pièce, Axf7+ traîne le roi en avant et Dxd8 récolte la dame.",
+        "watch": "La tactique demande un calcul exact. S’ils reculent simplement, votre espace et votre développement remboursent déjà le pion."
+      },
+      "premature-a6": {
+        "name": "…a6 : le chronométrage avant le développement",
+        "you": "Ils préparent l’expansion à la dame mais laissent f6 vide. Votre rupture e5 ne frappe aucun cavalier encore, donc le chronométrage devient la leçon.",
+        "plan": "Vous roquez et terminez le développement d’abord. Gardez e5 pour …Cf6, quand il gagne du temps au lieu de devenir une cible fixe.",
+        "watch": "Si vous précipitez e5, …e6 le bloque sans cible ni soutien. C’est le piège inverse que votre ordre de coups doit éviter."
+      },
+      "classical-e6": {
+        "name": "…e6 : la coque classique",
+        "you": "Ils bloquent votre fou et acceptent un fou léger passif. Votre structure devient simple : roquez, connectez les tours et pressez d6.",
+        "plan": "Vous roquez, puis jouez De2, Td1 et Ae3. Quand …e5 arrête votre rupture, empilez sur d6 et utilisez le trou d5.",
+        "watch": "…Cf6 attaque e4 et …Fe7 termine leur mur. Un développement rapide compte parce que leur roi est sur le point de roquer."
+      },
+      "chicago-be7": {
+        "name": "…Fe7 : le roque retardé",
+        "you": "Ils développent le fou mais gardent souvent le roi au centre. Votre tour doit revendiquer d1 avant que le bouclier Chicago ne se ferme.",
+        "plan": "Vous jouez Td1, puis Ae3. Si …Ta7–d7 couvre d6, passez à Ca4 et questionnez la chaîne relâchée à la dame.",
+        "watch": "…Ta7–d7 est leur machine défensive. La pression passive échoue une fois la tour en d7, alors préparez la rupture à la dame."
+      },
+      "rook-first-chicago": {
+        "name": "…Ta7 : le Chicago de la tour d’abord",
+        "you": "Vous repérez leur montée de tour commencer avant la fin du développement. Leur roi est coincé, et la chaîne a6-b5 est déjà lâche.",
+        "plan": "Vous jouez Ae3 et centralisez. Soyez prêts pour des sacrifices Ca4 ou Cb5 qui ouvrent la diagonale a4–e8 avant le roque.",
+        "watch": "…Td7 et …Fb7 complètent le bouclier. Une fois consolidés, votre déficit de pion comptera plus que votre pression."
+      }
+    }
+  }
+}

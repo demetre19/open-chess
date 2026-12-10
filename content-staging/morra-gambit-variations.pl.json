@@ -1,0 +1,88 @@
+{
+  "variations": {
+    "morra-gambit": {
+      "root": {
+        "you": "Oferujesz pionka, nie tani trik: każda figura wychodzi szybko, a linie c i d stają się twoimi drogami ataku.",
+        "plan": "Zagrywasz e4, d4 i c3, a potem Sxc3, Sf3, Gc4 i roszujesz. Uderzaj w d6, dobrze wyczuj e5 i trzymaj ich króla w centrum."
+      },
+      "central-counter": {
+        "name": "…d5: centralna kontra",
+        "you": "Kwestionują twoje centrum, nim wezmą pionka. Twój gambit staje się Alapinem, w którym ich hetman jest celem.",
+        "plan": "Bierzesz na d5, odbijasz na d4 i rozwijasz Sc3 z tempem. Ich wczesne ruchy hetmanem oddają ci inicjatywę.",
+        "watch": "…Hxd5 pozostawia hetmana odsłoniętego. Nie uczep się c3; tempo na ich hetmanie jest twoją kompensacją."
+      },
+      "compact-decline": {
+        "name": "…d6: zwarte odrzucenie",
+        "you": "Utrzymują zwarte centrum i odmawiają twoich otwartych linii. Twoją nagrodą jest stabilna przewaga przestrzeni bez poświęcenia do uzasadnienia.",
+        "plan": "Odbijasz cxd4, a potem rozwijasz Sc3 i Sf3. Chroń e4 przed roszadą, by ich trik …Sxe4 nigdy nie zadziałał.",
+        "watch": "…Sf6, …g6 i …Gg7 budują solidną skorupę. Twój pionek e4 jest słabym punktem, który zbadają jako pierwszy."
+      },
+      "accepted": {
+        "name": "…dxc3: przyjęty gambit",
+        "you": "Zyskują pionka, ale zużywają czas na boczne zbicie. Twoje figury budzą się jako pierwsze, a otwarte linie są twoimi drogami.",
+        "plan": "Odbijasz Sxc3, a potem Sf3, Gc4 i roszujesz. Naciskaj d6 i f7, nim ich dodatkowy pionek będzie mógł się liczyć.",
+        "watch": "Ich następny wybór nazywa obronę: …Sc6 jest klasyczna, …e6 może być Chicago, a …a6 czeka na twoje ustawienie."
+      },
+      "classical-nc6": {
+        "name": "…Sc6: klasyczna obrona",
+        "you": "Rozwijają się i strzegą e5 — najzdrowszy sposób zachowania pionka. Twoje skoczki zyskują centralne pola, podczas gdy oni wciąż są powolni.",
+        "plan": "Zagrywasz Sf3, a potem Gc4. Obserwuj, czy najpierw przyjdzie …d6, czy …e6; każda kolejność wymaga innego wyczucia e5.",
+        "watch": "…d6 buduje klasyczny mur, podczas gdy …e6 wskazuje ku Syberyjskiej. Nie pilotuj automatycznie swojego hetmana zbyt wcześnie."
+      },
+      "waiting-a6": {
+        "name": "…a6: czekająca skorupa",
+        "you": "Zużywają ruch, by powstrzymać b5, nim się rozwiną. Twój goniec może zająć c4 od razu, ale ich …b5 może nastąpić z tempem.",
+        "plan": "Zagrywasz Gc4 i dalej się rozwijasz. Jeśli …b5 go zaatakuje, użyj odsłoniętego pola f7, zamiast cofać się biernie.",
+        "watch": "…b5 ściga twojego gońca, podczas gdy ich król wciąż jest centralny. Taktyka kąta hetmańskiego zaczyna się, gdy f7 stanie się miękka."
+      },
+      "chicago-e6": {
+        "name": "…e6: kolejność Chicago",
+        "you": "Stępiają twój nadchodzący goniec i trzymają oba skoczki w domu. Twoja szybkość liczy się bardziej niż odzyskanie pionka.",
+        "plan": "Zagrywasz Gc4, Sf3 i szybko roszujesz. Jeśli …a6 i …b5 się rozszerzą, utrzymuj gońca aktywnie na przekątnej a2–g8.",
+        "watch": "…a6, …b5 i …Ta7–d7 budują tarczę Chicago. Przygotuj Sa4, nim ich wieża zneutralizuje d6."
+      },
+      "first-wall": {
+        "name": "…d6: pierwszy mur",
+        "you": "Utrwalają pionka na d6 — solidny, ale teraz widoczny na twojej przyszłej linii d. Twój goniec ma już trwały cel.",
+        "plan": "Zagrywasz Gc4. Potem roszuj, użyj He2 i Td1, i pamiętaj: e5 dopiero, gdy ich skoczek dotrze na f6.",
+        "watch": "Ich następny ruch wybiera kształt: …e6 jest klasyczne, …Sf6 jest chciwe, a …a6 pyta, czy twoje wyczucie jest dokładne."
+      },
+      "siberian-e6": {
+        "name": "…e6: ustawienie syberyjskie",
+        "you": "Stępiają twojego gońca, trzymając gotowe …Sf6 i …Hc7. Twój rozwój jest normalny, dopóki ich hetman nie ogłosi pułapki.",
+        "plan": "Zagrywasz Gc4, roszujesz i spotykasz …Hc7 przez Sb5 przed He2. Potem e5 zyskuje siłę, podczas gdy ich król jest centralny.",
+        "watch": "…Hc7 jest sygnałem: chcą taktyk …Sg4 i …Sd4. Nigdy nie odpowiadaj na nie automatycznym He2."
+      },
+      "early-nf6": {
+        "name": "…Sf6: wczesny skoczek",
+        "you": "Stawiają skoczka na f6, nim przygotują się przez …a6 lub …e6. Twój przełom e5 nadchodzi teraz z tempem.",
+        "plan": "Zagrywasz e5 od razu. Jeśli wezmą figurę z powrotem, Gxf7+ przeciąga króla do przodu, a Hxd8 zbiera hetmana.",
+        "watch": "Taktyka wymaga dokładnego liczenia. Jeśli po prostu się cofną, twoja przestrzeń i rozwój już spłacają pionka."
+      },
+      "premature-a6": {
+        "name": "…a6: wyczucie przed rozwojem",
+        "you": "Przygotowują ekspansję hetmańską, ale zostawiają f6 puste. Twój przełom e5 nie uderza jeszcze w żadnego skoczka, więc wyczucie staje się lekcją.",
+        "plan": "Roszujesz i najpierw kończysz rozwój. Zachowaj e5 na …Sf6, gdy zyska tempo, zamiast stać się stałym celem.",
+        "watch": "Jeśli pospieszysz e5, …e6 blokuje je bez celu ani wsparcia. To odwrotna pułapka, której twoja kolejność ruchów musi unikać."
+      },
+      "classical-e6": {
+        "name": "…e6: klasyczna skorupa",
+        "you": "Blokują twojego gońca i akceptują pasywnego gońca jasnopolowego. Twoje ustawienie staje się proste: roszuj, połącz wieże i naciskaj d6.",
+        "plan": "Roszujesz, a potem grasz He2, Td1 i Ge3. Gdy …e5 zatrzyma twój przełom, gromadź siły na d6 i używaj dziury d5.",
+        "watch": "…Sf6 atakuje e4, a …Ge7 kończy ich mur. Szybki rozwój ma znaczenie, bo ich król ma zaraz roszować."
+      },
+      "chicago-be7": {
+        "name": "…Ge7: opóźniona roszada",
+        "you": "Rozwijają gońca, ale często trzymają króla w centrum. Twoja wieża musi zająć d1, nim tarcza Chicago się zamknie.",
+        "plan": "Zagrywasz Td1, a potem Ge3. Jeśli …Ta7–d7 pokrywa d6, przejdź na Sa4 i kwestionuj luźny łańcuch hetmański.",
+        "watch": "…Ta7–d7 to ich maszyna obronna. Pasywna presja zawodzi, gdy wieża dociera na d7, więc przygotuj przełom hetmański."
+      },
+      "rook-first-chicago": {
+        "name": "…Ta7: Chicago z wieżą najpierw",
+        "you": "Widzisz, jak ich podniesienie wieży zaczyna się przed końcem rozwoju. Ich król jest zablokowany, a łańcuch a6-b5 jest już luźny.",
+        "plan": "Zagrywasz Ge3 i centralizujesz. Bądź gotowy na poświęcenia Sa4 lub Sb5, które otwierają przekątną a4–e8 przed roszadą.",
+        "watch": "…Td7 i …Gb7 dopełniają tarczę. Gdy się skonsolidują, twój deficyt pionka będzie ważył więcej niż twoja presja."
+      }
+    }
+  }
+}

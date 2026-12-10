@@ -1,0 +1,88 @@
+{
+  "variations": {
+    "morra-gambit": {
+      "root": {
+        "you": "Offri un pedone, non un trucco a basso costo: ogni pezzo esce in fretta, e le colonne c e d diventano le tue strade d’attacco.",
+        "plan": "Giochi e4, d4 e c3, poi Cxc3, Cf3, Ac4 e l’arrocco. Colpisci d6, temporeggia bene e5 e tieni il loro re al centro."
+      },
+      "central-counter": {
+        "name": "…d5: il contrattacco centrale",
+        "you": "Sfida il tuo centro prima di prendere il pedone. Il tuo gambetto diventa un Alapin dove la loro donna è il bersaglio.",
+        "plan": "Prendi su d5, ricatturi su d4 e sviluppi Cc3 con tempo. Le loro prime mosse di donna ti regalano l’iniziativa.",
+        "watch": "…Dxd5 lascia la donna esposta. Non aggrapparti a c3; il tempo sulla loro donna è la tua compensazione."
+      },
+      "compact-decline": {
+        "name": "…d6: il rifiuto compatto",
+        "you": "Mantengono un centro compatto e rifiutano le tue colonne aperte. La tua ricompensa è un stabile vantaggio di spazio senza sacrificio da giustificare.",
+        "plan": "Ricatturi cxd4, poi sviluppi Cc3 e Cf3. Proteggi e4 prima di arroccare affinché il loro trucco …Cxe4 non funzioni mai.",
+        "watch": "…Cf6, …g6 e …Ag7 costruiscono una solida corazza. Il tuo pedone e4 è il punto debole che sonderanno per primi."
+      },
+      "accepted": {
+        "name": "…dxc3: il gambetto accettato",
+        "you": "Guadagnano un pedone ma spendono tempo su una cattura di fianco. I tuoi pezzi si svegliano per primi e le colonne aperte sono le tue strade.",
+        "plan": "Ricatturi Cxc3, poi Cf3, Ac4 e l’arrocco. Pressa d6 e f7 prima che il loro pedone extra possa contare.",
+        "watch": "La loro prossima scelta nomina la difesa: …Cc6 è classica, …e6 può essere Chicago e …a6 attende il tuo impianto."
+      },
+      "classical-nc6": {
+        "name": "…Cc6: la difesa classica",
+        "you": "Sviluppano e proteggono e5, il modo più sano di tenere il pedone. I tuoi cavalli guadagnano case centrali mentre loro sono ancora lenti.",
+        "plan": "Giochi Cf3, poi Ac4. Osserva se viene prima …d6 o …e6; ogni ordine chiede un diverso tempismo di e5.",
+        "watch": "…d6 costruisce il muro classico, mentre …e6 punta verso la Siberiana. Non pilotare automaticamente la tua donna troppo presto."
+      },
+      "waiting-a6": {
+        "name": "…a6: la corazza in attesa",
+        "you": "Spendono una mossa a trattenere b5 prima di svilupparsi. Il tuo alfiere può occupare c4 subito, ma il loro …b5 può seguire con tempo.",
+        "plan": "Giochi Ac4 e continui a svilupparti. Se …b5 lo attacca, usa la casa f7 esposta invece di ritirarti passivamente.",
+        "watch": "…b5 insegue il tuo alfiere mentre il loro re è ancora centrale. La tattica dell’angolo di donna inizia quando f7 è morbida."
+      },
+      "chicago-e6": {
+        "name": "…e6: l’ordine Chicago",
+        "you": "Spuntano il tuo alfiere in arrivo e tengono entrambi i cavalli a casa. La tua velocità conta più del recuperare il pedone.",
+        "plan": "Giochi Ac4, Cf3 e arrochi in fretta. Se …a6 e …b5 si espandono, mantieni attivo l’alfiere sulla diagonale a2–g8.",
+        "watch": "…a6, …b5 e …Ta7–d7 costruiscono lo scudo Chicago. Prepara Ca4 prima che la loro torre neutralizzi d6."
+      },
+      "first-wall": {
+        "name": "…d6: il primo muro",
+        "you": "Fissano un pedone in d6, solido ma ora visibile sulla tua futura colonna d. Il tuo alfiere ha già un bersaglio permanente.",
+        "plan": "Giochi Ac4. Poi arrochi, usa De2 e Td1, e ricorda: e5 solo quando il loro cavallo è arrivato in f6.",
+        "watch": "La loro prossima mossa sceglie la forma: …e6 è classica, …Cf6 è avida e …a6 chiede se il tuo tempismo è esatto."
+      },
+      "siberian-e6": {
+        "name": "…e6: l’impianto siberiano",
+        "you": "Spuntano il tuo alfiere tenendo pronti …Cf6 e …Dc7. Il tuo sviluppo è normale finché la loro donna non annuncia la trappola.",
+        "plan": "Giochi Ac4, arrochi e accogli …Dc7 con Cb5 prima di De2. Poi e5 guadagna forza mentre il loro re è centrale.",
+        "watch": "…Dc7 è il segnale: vogliono tattiche …Cg4 e …Cd4. Non rispondere mai con De2 automatica."
+      },
+      "early-nf6": {
+        "name": "…Cf6: il cavallo precoce",
+        "you": "Mettono il cavallo in f6 prima di prepararsi con …a6 o …e6. La tua rottura e5 ora arriva con tempo.",
+        "plan": "Giochi e5 subito. Se riprendono il pezzo, Axf7+ trascina il re avanti e Dxd8 raccoglie la donna.",
+        "watch": "La tattica richiede calcolo esatto. Se indietreggiano semplicemente, il tuo spazio e lo sviluppo ripagano già il pedone."
+      },
+      "premature-a6": {
+        "name": "…a6: tempismo prima dello sviluppo",
+        "you": "Preparano l’espansione di donna ma lasciano f6 vuoto. La tua rottura e5 non colpisce ancora nessun cavallo, quindi il tempismo diventa la lezione.",
+        "plan": "Arrochi e finisci prima lo sviluppo. Riserva e5 per …Cf6, quando guadagna tempo invece di diventare un bersaglio fisso.",
+        "watch": "Se affretti e5, …e6 lo blocca senza bersaglio né sostegno. È la trappola inversa che il tuo ordine di mosse deve evitare."
+      },
+      "classical-e6": {
+        "name": "…e6: la corazza classica",
+        "you": "Bloccano il tuo alfiere e accettano un alfiere chiaro passivo. Il tuo impianto diventa semplice: arrocca, collega le torri e pressa d6.",
+        "plan": "Arrochi, poi giochi De2, Td1 e Ae3. Quando …e5 ferma la tua rottura, impila su d6 e usa il buco d5.",
+        "watch": "…Cf6 attacca e4 e …Ae7 finisce il loro muro. Lo sviluppo rapido conta perché il loro re sta per arroccare."
+      },
+      "chicago-be7": {
+        "name": "…Ae7: l’arrocco ritardato",
+        "you": "Sviluppano l’alfiere ma spesso tengono il re al centro. La tua torre deve reclamare d1 prima che lo scudo Chicago si chiuda.",
+        "plan": "Giochi Td1, poi Ae3. Se …Ta7–d7 copre d6, passa a Ca4 e interroga la catena sciolta di donna.",
+        "watch": "…Ta7–d7 è la loro macchina difensiva. La pressione passiva fallisce una volta che la torre raggiunge d7, quindi prepara la rottura di donna."
+      },
+      "rook-first-chicago": {
+        "name": "…Ta7: la Chicago con la torre prima",
+        "you": "Vedi la loro salita di torre iniziare prima che lo sviluppo finisca. Il loro re è bloccato, e la catena a6-b5 è già sciolta.",
+        "plan": "Giochi Ae3 e centralizzi. Preparati a sacrifici Ca4 o Cb5 che aprono la diagonale a4–e8 prima dell’arrocco.",
+        "watch": "…Td7 e …Ab7 completano lo scudo. Una volta consolidati, il tuo deficit di pedone conterà più della tua pressione."
+      }
+    }
+  }
+}
