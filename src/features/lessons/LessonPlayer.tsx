@@ -693,36 +693,42 @@ export default function LessonPlayer() {
       }
       side={
         <Panel className="overflow-hidden">
-          <div className="flex items-center gap-2 border-b border-line p-4">
-            <Link to="/lessons" className="btn btn-ghost -ml-2 min-h-11 shrink-0 px-2" aria-label={t('lessons.toList')} title={t('lessons.toList')} data-testid="lesson-back">
-              <CaretLeft size={22} weight="bold" />
-            </Link>
-            <GraduationCap size={22} weight="fill" className="shrink-0 text-[#3d8fd1]" />
-            <h1 className="min-w-0 flex-1 text-lg font-extrabold leading-tight">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
-            <span className="tabular text-sm text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
-            {/* hint lives up here, next to the step you are stuck on — no scrolling for help */}
-            {(step.kind === 'puzzle' || step.kind === 'practice') && !finished && (
-              <button
-                className="btn btn-ghost -mr-1 min-h-11 shrink-0 px-2"
-                onClick={hint}
-                disabled={state !== 'playing'}
-                aria-label={t('puzzles.hint')}
-                title={t('puzzles.hint')}
-                data-testid="lesson-hint"
-              >
-                <Lightbulb size={22} weight="bold" className="text-warn" />
-              </button>
-            )}
-            {/* a finished step's Next sits here, under the board on a phone: no scrolling to move on */}
-            {!finished && state === 'stepDone' ? (
-              <CompactNext onClick={next} testId="lesson-next" />
-            ) : (
-              <span className="flex shrink-0" aria-label={t('lessons.stars', { count: starsNow })}>
-                {[1, 2, 3].map((i) => (
-                  <Star key={i} size={18} weight={i <= starsNow ? 'fill' : 'bold'} className={i <= starsNow ? 'text-warn' : 'text-fg-3 opacity-40'} />
-                ))}
+          <div className="border-b border-line p-4">
+            <div className="flex items-start gap-2">
+              <Link to="/lessons" className="btn btn-ghost -ml-2 min-h-11 shrink-0 px-2" aria-label={t('lessons.toList')} title={t('lessons.toList')} data-testid="lesson-back">
+                <CaretLeft size={22} weight="bold" />
+              </Link>
+              <GraduationCap size={22} weight="fill" className="mt-1 shrink-0 text-[#3d8fd1]" />
+              <h1 className="min-w-0 flex-1 text-lg font-extrabold leading-tight">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
+            </div>
+            <div className="mt-1 flex items-center gap-2 pl-[68px]">
+              <span className="tabular text-sm text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
+              <span className="ml-auto flex items-center gap-2">
+                {/* hint lives up here, next to the step you are stuck on — no scrolling for help */}
+                {(step.kind === 'puzzle' || step.kind === 'practice') && !finished && (
+                  <button
+                    className="btn btn-ghost min-h-11 shrink-0 px-2"
+                    onClick={hint}
+                    disabled={state !== 'playing'}
+                    aria-label={t('puzzles.hint')}
+                    title={t('puzzles.hint')}
+                    data-testid="lesson-hint"
+                  >
+                    <Lightbulb size={22} weight="bold" className="text-warn" />
+                  </button>
+                )}
+                {/* a finished step's Next sits here, under the board on a phone: no scrolling to move on */}
+                {!finished && state === 'stepDone' ? (
+                  <CompactNext onClick={next} testId="lesson-next" />
+                ) : (
+                  <span className="flex shrink-0" aria-label={t('lessons.stars', { count: starsNow })}>
+                    {[1, 2, 3].map((i) => (
+                      <Star key={i} size={18} weight={i <= starsNow ? 'fill' : 'bold'} className={i <= starsNow ? 'text-warn' : 'text-fg-3 opacity-40'} />
+                    ))}
+                  </span>
+                )}
               </span>
-            )}
+            </div>
           </div>
           {/* each bar is a button: jump to any step, back to re-read or ahead to skip */}
           <div className="flex gap-1 px-4 pt-1">
