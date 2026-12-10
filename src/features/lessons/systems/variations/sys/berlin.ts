@@ -150,10 +150,10 @@ export const variations: SystemVariations = {
         'Las blancas enrocan tras recuperar el peón, pero tu centro ahora es una cuña rodante. Tu golpe …d5 viene a continuación.',
       ),
       plan: l(
-        'You push …d5, then …cxd5 opens the game for your bishops while White’s king stands in the crossfire.',
-        'Avanzas …d5 y luego …cxd5 abre el juego para tus alfiles mientras el rey blanco queda en el fuego cruzado.',
+        'You strike …Nxe4 first, winning the pawn back with tempo, then …d5 opens the game for your bishops in the crossfire.',
+        'Golpeas …Cxe4 primero, recuperando el peón con tempo, y luego …d5 abre el juego para tus alfiles en el fuego cruzado.',
       ),
-      planArrows: 'd7d5',
+      planArrows: 'f6e4',
       watch: l(
         'Their pawn on d4 is passed but fragile: …c5 undermines it before it ever queens.',
         'Su peón de d4 es pasado pero frágil: …c5 lo mina antes de que alguna vez corone.',

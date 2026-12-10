@@ -1,0 +1,64 @@
+{
+  "variations": {
+    "scandinavian": {
+      "root": {
+        "you": "Vous échangez le pion central dès le premier coup et ne vous excusez jamais. Votre dame recapture, se développe vite, et vos structures font le reste.",
+        "plan": "Vous recapturez …Dxd5, reculez …Da5 contre Cc3 ou clouez …Fg4 contre Cf3, puis construisez le triangle c6/e6 avec …Cf6 et …Ff5."
+      },
+      "exd5-trade": {
+        "name": "2.exd5 : l’échange accepté",
+        "you": "Les Blancs acceptent l’échange central et attendent un avantage de développement gratuit. Votre recapture de dame collecte l’échange de pions à vos conditions.",
+        "plan": "Vous recapturez …Dxd5. La dame semble exposée, mais chaque tempo que les Blancs dépensent à la chasser développe votre structure.",
+        "watch": "Ne saisissez jamais de pions supplémentaires tôt dans la Scandi : la sécurité de la dame et le développement rapide valent plus que du matériel impossible à tenir."
+      },
+      "nc3-qa5": {
+        "name": "3.Cc3 : la dame recule",
+        "you": "Les Blancs développent avec tempo et attaquent votre dame. Votre retraite …Da5 garde la tension et vise b4 et l’aile dame.",
+        "plan": "Vous jouez …Da5, puis …Cf6 et …c6 : le centre standard où votre fou sort en f5 avant …e6.",
+        "watch": "La dame en a5 semble acculée mais est en sécurité : …c6 et …Dc7 la sauvent toujours avant que les pièges blancs ne tombent."
+      },
+      "nf3-pin": {
+        "name": "3.Cf3 : la réponse du clouage",
+        "you": "Les Blancs développent tranquillement au lieu de chasser votre dame. Votre clouage …Fg4 demande ce que vaut leur centre sans défenseurs.",
+        "plan": "Vous clouez …Fg4, développez …Cc6, et après d4 Cf6 votre dame atteint a5 avec …e6 à suivre : pression sans risque.",
+        "watch": "h3 semble ennuyeux mais ne gagne rien : …Fxf3 échange vers vos structures préférées avec tempo."
+      },
+      "d4-gambit": {
+        "name": "3.d4 : votre contre-gambit",
+        "you": "Les Blancs construisent le centre immédiatement. Votre réponse …e5 gambit un pion pour saisir l’initiative avant que leur centre ne s’établisse.",
+        "plan": "Vous offrez …e5. Si dxe5, …Dxd1+ échange les dames vers votre structure de fin de partie favorite avec des pièces actives.",
+        "watch": "Le pion est une vraie compensation que vous pouvez prouver : …Fb4 cloue Cc3 et …Cge7 développe avant que les Blancs ne consolident."
+      },
+      "standard-centre": {
+        "name": "4.Cf3 : le centre standard",
+        "you": "Les Blancs terminent leur développement et s’interrogent sur votre fou de cases sombres. Votre …c6 construit le triangle et libère …Ff5.",
+        "plan": "Vous jouez …c6, développez …Ff5 hors de la chaîne, et seulement ensuite …e6 : le fou d’abord, le pion ensuite, toujours dans cet ordre.",
+        "watch": "Jouer …e6 avant …Ff5 enterre votre fou derrière la chaîne : le seul péché structurel que ce système ne pardonne jamais."
+      },
+      "bc4-outside": {
+        "name": "6.Ac4 : le fou provoqué",
+        "you": "Les Blancs développent le fou et visent f7. Votre …Ff5 développe hors de la chaîne de pions et demande à leur fou ce qu’il attaque.",
+        "plan": "Vous jouez …Ff5. Après Ad2 e6 votre structure est complète : dame en sécurité en a5/c7, fous actifs, centre solide.",
+        "watch": "Cg5 semble ennuyeux mais ne gagne rien contre …e6 : votre roi roque en sécurité pendant que leur cavalier erre."
+      },
+      "queen-trade": {
+        "name": "dxe5 : les dames sortent",
+        "you": "Les Blancs acceptent votre pion de gambit et échangent les dames ensuite. Votre final est la compensation : fous, développement et cibles.",
+        "plan": "Vous échangez …Dxd1+, développez …Cc6 et …Cge7, et roquez vers la position que votre pion vous a achetée.",
+        "watch": "Rxd1 semble passif mais c’est tout votre point : chaque pièce blanche doit encore mériter ses cases de développement."
+      },
+      "bb4-pin": {
+        "name": "Cc3 Fb4 : le clouage acheté",
+        "you": "Les Blancs défendent le centre avec Cc3 au lieu de prendre. Votre clouage …Fb4 rend le pion e5 intouchable et le cavalier misérable.",
+        "plan": "Vous clouez …Fb4 et reculez …Da5 après Ad2, gardant le pion du gambit et l’initiative gratuitement.",
+        "watch": "Comptez les recaptures en b4 avant de saisir : le clouage ne paie que lorsque votre dame s’échappe avec tempo, pas dans un coin."
+      },
+      "bc4-retreat": {
+        "name": "Ac4 : le fou se développe",
+        "you": "Les Blancs développent Ac4 au lieu de Cf3 et visent f7. Votre …Ff5 développe hors de la chaîne et demande à leur fou ce qu’il attaque.",
+        "plan": "Vous jouez …Ff5. Après Ad2 e6 votre structure est complète : dame en sécurité, fous actifs, centre solide en c6/e6.",
+        "watch": "Cg5 semble ennuyeux mais ne gagne rien contre …e6 : votre roi roque en sécurité pendant que leur cavalier erre."
+      }
+    }
+  }
+}

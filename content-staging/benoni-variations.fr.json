@@ -1,0 +1,100 @@
+{
+  "variations": {
+    "benoni": {
+      "root": {
+        "you": "Vous donnez exprès le coin central aux Blancs, pion d5 compris. Votre rupture …c5 et le fianchetto font de ce pion votre cible.",
+        "plan": "Vous jouez …e6 et …c5, prenez …exd5 cxd5, puis construisez …d6, …g6 et …Fg7 pour que la rupture b5 arrive exactement quand les Blancs se sentent en sécurité."
+      },
+      "c4-space": {
+        "name": "2.c4 : l’invitation Benoni",
+        "you": "Les Blancs gagnent de l’espace à la dame et planifient le centre complet. Votre …e6 invite ce centre à exister, puis l’attaque.",
+        "plan": "Vous jouez …e6. Après Cf3 c5 le combat commence à vos conditions : le centre des Blancs doit faire ses preuves contre les idées …cxd4.",
+        "watch": "Ne craignez jamais l’avantage d’espace : chaque pion que les Blancs avancent au centre devient un crochet pour votre rupture …b5 plus tard."
+      },
+      "nf3-c5": {
+        "name": "3.Cf3 : le coup …c5",
+        "you": "Les Blancs complètent la structure classique et se sentent en sécurité. Votre …c5 frappe la base de leur centre avant qu’il ne s’établisse.",
+        "plan": "Vous rompez …c5 immédiatement. Après d5 exd5 cxd5 le coin Benoni est à vous d’attaquer avec …d6, …g6 et …b5.",
+        "watch": "dxc5 est la ligne Semi-Benoni : vous recapturez …Fxc5 et le centre reste tendu au lieu d’être cédé."
+      },
+      "d5-wedge": {
+        "name": "4.d5 : le coin offert",
+        "you": "Les Blancs poussent d5 et revendiquent le coin orgueilleux. Votre échange …exd5 accepte la structure que vous êtes venu combattre.",
+        "plan": "Vous capturez …exd5, puis cxd5 laisse votre pion en d6 comme geôlier du coin : chaque pion blanc autour est une cible.",
+        "watch": "Après cxd5 le pion d6 semble passif mais c’est tout le système : il fixe le centre des Blancs pour que …b5 le fasse levier."
+      },
+      "nc3-fianchetto": {
+        "name": "6.Cc3 : heure du fianchetto",
+        "you": "Les Blancs développent et soutiennent le coin. Votre fianchetto …g6 vise tout le centre depuis g7 pendant que le roi reste flexible.",
+        "plan": "Vous fianchettez …g6 et roquez …O-O via Fg7 : le fou en g7 plus …b5, c’est tout le moteur Benoni en une image.",
+        "watch": "Af4 semble actif mais entre dans votre rupture …b5 à venir avec tempo : développez …Fg7 d’abord, rompez ensuite."
+      },
+      "e4-tension": {
+        "name": "6.e4 : monter les enchères",
+        "you": "Les Blancs élèvent le centre avec e4 au lieu de développer le cavalier. Votre réponse …g6 garde la même recette Benoni contre lui.",
+        "plan": "Vous jouez …g6, roquez, et accueillez le grand centre avec …a6, …Tb8 et …b5 : le coin se rompt par le côté, pas par le front.",
+        "watch": "e4-e5 semble écrasant mais laisse des décisions en suspens : …Ce5 atterrit après Cc4 quand le centre s’étend trop."
+      },
+      "bf4-pressure": {
+        "name": "7.Af4 : se développer sous pression",
+        "you": "Les Blancs développent le fou et visent votre aile dame. Votre …Fg7 complète la coque et la rupture …b5 approche.",
+        "plan": "Vous fianchettez …Fg7, roquez, et préparez …a6-a4 plus …Tb8 : le coin est assiégé avant que les Blancs ne finissent de développer.",
+        "watch": "e3 semble solide mais ne bloque rien d’important : votre levier de rupture …b5 arrive toujours ensuite avec pleine force."
+      },
+      "a5-break": {
+        "name": "a5 : la rupture arrive",
+        "you": "Les Blancs sondent avec a5 et sentent le coin en sécurité pour toujours. Votre rupture …b5, c’est tout le système qui arrive à l’heure.",
+        "plan": "Vous rompez …b5. Après axb6 Txb6 la tour atterrit sur la colonne ouverte et les défenseurs du coin sont tous des cibles.",
+        "watch": "bxa5 en recapture perd la colonne a pour rien : votre tour prend b6 avec tempo et l’aile dame s’effondre vers l’intérieur."
+      },
+      "dxc5-semi": {
+        "name": "4.dxc5 : la Semi-Benoni",
+        "you": "Les Blancs refusent le coin et saisissent c5 à la place. Votre recapture …Fxc5 garde le centre tendu et vos pièces actives.",
+        "plan": "Vous recapturez …Fxc5, roquez, et frappez le centre avec …d5 dès que le cavalier blanc vient en c3 : tension, pas espace cédé.",
+        "watch": "Le pion en c5 est à vous pour le miner avec …b6 plus tard : la patience Semi-Benoni, pas le feu Benoni, gagne cette version."
+      },
+      "bb2-fianchetto": {
+        "name": "Fb2 : la longue diagonale",
+        "you": "Les Blancs fianchettent contre votre centre et visent g7. Votre …Fe6 développe la dernière pièce et défie toute la structure.",
+        "plan": "Vous jouez …Fe6, roquez en esprit sinon en coups, et accueillez le fianchetto avec des ruptures …d4 dès que le développement est terminé.",
+        "watch": "cxd5 vous offre le centre : après …exd5 vos pions roulent et leur fou en b2 regarde depuis la mauvaise diagonale."
+      },
+      "bd3-alt": {
+        "name": "Fd3 : le fou tranquille",
+        "you": "Les Blancs développent Fd3 au lieu de Fe2 dans la ligne e4. Votre roque …O-O garde la même recette Benoni contre lui.",
+        "plan": "Vous roquez …O-O, puis …a6 et …Tb8 préparent …b5 : le coin se rompt par le côté quel que soit le choix du fou.",
+        "watch": "Fd3 semble solide mais ne surveille rien que votre rupture …b5 ne réponde déjà."
+      },
+      "be2-main": {
+        "name": "Fe2 : le fou en attente",
+        "you": "Les Blancs développent Fe2 et attendent. Votre roque …O-O est la réponse Benoni : complétez la coque, rompez plus tard.",
+        "plan": "Vous roquez …O-O, puis …Te8 et …a6 : la rupture b5 est préparée pendant que le centre des Blancs respire encore votre air.",
+        "watch": "O-O ensuite ne change rien d’essentiel : votre rupture …b5 arrive à l’heure contre l’une ou l’autre adresse du roi."
+      },
+      "oo-re8": {
+        "name": "O-O : roquer vers la rupture",
+        "you": "Les Blancs roquent côté roi et se sentent terminés. Votre montée de tour …Te8 s’aligne derrière le coin pour la rupture à venir.",
+        "plan": "Vous jouez …Te8, puis …a6 et …Tb8 : chaque défenseur du coin sera défié avant que les Blancs ne consolident.",
+        "watch": "d5 ensuite de la part des Blancs entre dans les échanges …cxd5 cxd5 que vous accueillez : le coin a toujours été votre cible, pas leur arme."
+      },
+      "e5-wedge-b": {
+        "name": "e5 : la poussée du coin",
+        "you": "Les Blancs poussent e5 et montent la tension. Votre contre …c6 mine le coin exactement comme la théorie Benoni le prescrit.",
+        "plan": "Vous jouez …c6. Après des idées de …Ce5 et …b5, les pions du coin tombent dans l’ordre où vos pièces les attaquent.",
+        "watch": "dxe5 échange le coin contre votre centre : gardez les pions voisins de e5 et laissez …c6 faire la démolition."
+      },
+      "semi-nc3": {
+        "name": "Cc3 : la Semi se développe",
+        "you": "Les Blancs développent Cc3 dans la Semi-Benoni et visent le centre. Votre roque …O-O garde la tension que les Blancs doivent résoudre.",
+        "plan": "Vous roquez …O-O, puis …d5 frappe le centre dès que le développement le permet : patience Semi, feu Benoni.",
+        "watch": "e3 semble solide mais invite la tension …d5 cxd5 que vous accueillez : le centre reste à vous de rompre, pas à eux de garder."
+      },
+      "semi-b4": {
+        "name": "b4 : tenir le pion",
+        "you": "Les Blancs tiennent c5 avec b4 et gagnent de l’espace à la dame. Votre roque …O-O ignore le pion et développe avec tempo.",
+        "plan": "Vous roquez …O-O, puis …a6 et …b6 minent b4 : le pion saisi par les Blancs devient la cible que les Blancs défendent.",
+        "watch": "b5 ensuite entre dans …a6 ! en récupérant le pion : ne poursuivez jamais l’aile dame avec des pions que vous ne pouvez pas tenir."
+      }
+    }
+  }
+}

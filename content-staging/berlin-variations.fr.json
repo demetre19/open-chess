@@ -1,0 +1,82 @@
+{
+  "variations": {
+    "berlin": {
+      "root": {
+        "you": "Vous invitez le célèbre final berlinois exprès. La paire de fous et le mur solide sont votre récompense pour avoir abandonné le roque.",
+        "plan": "Vous jouez …Cf6 et …Cxe4, échangez les dames à vos conditions, puis dominez le final avec …Fd7, …Rc8 et des ruptures …c5."
+      },
+      "oo-open": {
+        "name": "4.O-O : l’invitation berlinoise",
+        "you": "Les Blancs roquent vite et vous lancent dans le final. Votre cavalier prend e4 et le mur célèbre commence.",
+        "plan": "Vous capturez …Cxe4. Après d4 vous reculez …Cd6 et échangez vers le final du Mur de Berlin où la connaissance de la route gagne.",
+        "watch": "Ne craignez jamais l’échange des dames ici : votre roi marche joyeusement vers c8/d7 pendant que leurs fous perdent des cibles."
+      },
+      "d4-sideline": {
+        "name": "4.d4 : la rupture immédiate",
+        "you": "Les Blancs rompent tout de suite au lieu de roquer. Votre prise de cavalier …Cxd4!? saisit le centre avec tempo et développement.",
+        "plan": "Vous jouez …Cxd4, puis …c6 soutient le pion : après Ac4 exd4 vous gagnez le centre que les Blancs viennent de donner.",
+        "watch": "Le pion en d4 est fort mais temporaire : …c6 et …exd4 arrivent toujours avant que les Blancs ne le consolident."
+      },
+      "wall-trade": {
+        "name": "5.d4 : vers le Mur",
+        "you": "Les Blancs défient le cavalier immédiatement. Votre retraite …Cd6 offre l’échange de dames qui définit toute la défense.",
+        "plan": "Vous jouez …Cd6, acceptez Bxc6 dxc6, et après dxe5 Cf5 les dames sortent : Rxd8 et le mur est construit.",
+        "watch": "Votre roi semble exposé au centre, mais chaque pièce blanche a moins de cibles que ne le promettent les manuels."
+      },
+      "re1-open": {
+        "name": "5.Te1 : le Berlin ouvert",
+        "you": "Les Blancs clouent votre cavalier sur la colonne e au lieu d’échanger les dames. Votre retraite …Cd6 garde la même coque solide.",
+        "plan": "Vous jouez …Cd6, accueillez Cxe5 par …Fe7, et après Af1 Cxe5 Txe5 O-O la position reflète le Mur avec les dames en jeu.",
+        "watch": "La tour en e5 semble dominante mais n’attaque rien : …d4 ensuite égalise immédiatement la lutte centrale."
+      },
+      "nxe5-open": {
+        "name": "6.Cxe5 : récupérer un pion",
+        "you": "Les Blancs prennent e5 et récupèrent le pion avec tempo. Votre calme …Fe7 développe et prépare à le récupérer proprement.",
+        "plan": "Vous jouez …Fe7. Après Af1 votre cavalier reprend …Cxe5, et Txe5 O-O laisse une harmonie parfaite derrière le mur.",
+        "watch": "N’arrachez pas avec des tours ici : d’abord le développement, et le pion revient sans concessions."
+      },
+      "queen-trade": {
+        "name": "Dxd8+ : dames dehors, mur en place",
+        "you": "Les Blancs en ont assez et échangent les dames avec échec. Votre roi recapture et commence la célèbre marche du final.",
+        "plan": "Vous recapturez …Rxd8, partez vers c8 via Fd7, et utilisez …c5, …a5-a4 et les échanges de tours pour dominer lentement la structure.",
+        "watch": "Votre roi est une pièce dans le final, pas une faiblesse : Fd7, Rc8, puis les fous attaquent."
+      },
+      "nc3-endgame": {
+        "name": "Cc3 : le test du final",
+        "you": "Les Blancs développent dans le final et testent le mur directement. Votre …Fd7 prépare …Rc8 et garde toutes les ruptures disponibles.",
+        "plan": "Vous jouez …Fd7, marchez …Rc8, et frappez …b6 plus …c5 chaque fois que les pièces blanches relâchent leur emprise sur le centre.",
+        "watch": "Le pion supplémentaire en e5 des Blancs tombe si vous échangez une paire de tours : patience d’abord, pression ensuite, rupture enfin."
+      },
+      "oo-centre": {
+        "name": "O-O : roquer vers le centre",
+        "you": "Les Blancs roquent après avoir récupéré le pion, mais votre centre est maintenant un coin roulant. Votre coup …d5 vient ensuite.",
+        "plan": "Vous poussez …d5, puis …cxd5 ouvre le jeu pour vos fous pendant que le roi blanc se tient dans le feu croisé.",
+        "watch": "Leur pion en d4 est passé mais fragile : …c5 le sape avant qu’il ne dame jamais."
+      },
+      "qe2-line": {
+        "name": "5.De2 : la ligne de la dame",
+        "you": "Les Blancs esquivent avec De2 au lieu de d4 ou Te1. Votre excursion de cavalier …Cg5! récupère le pion avec activité.",
+        "plan": "Vous jouez …Cg5. Après Cxg5 Dxg5 d4 De7 le pion central revient et les Blancs ont au plus assez pour l’égalité.",
+        "watch": "…Cd4! rôde dans cette ligne : le cavalier atterrit au centre dès que la dame blanche marche négligemment."
+      },
+      "bxc6-trade": {
+        "name": "Bxc6 : échanger vers le Mur",
+        "you": "Les Blancs échangent le fou et clarifient la structure. Votre recapture …dxc6 construit le mur avec la paire de fous intacte.",
+        "plan": "Vous recapturez …dxc6. Après dxe5 Cf5 les dames sortent et le final berlinois que vous vouliez est sur l’échiquier.",
+        "watch": "La chaîne de pions c6/d5 semble statique mais c’est tout l’intérêt : …Rc8 et les ruptures …c5 en font une forteresse."
+      },
+      "dxe5-endgame": {
+        "name": "dxe5 : le final commence",
+        "you": "Les Blancs saisissent le pion en e5 et échangeront les dames ensuite. Votre …Cf5 centralise le cavalier pour le long combat du final.",
+        "plan": "Vous jouez …Cf5. Après Dxd8+ Rxd8 votre roi marche via Fd7 et Rc8 pendant que les deux fous couvrent chaque case de rupture.",
+        "watch": "Le pion e5 tombe si vous échangez une paire de tours : patience d’abord, pression ensuite, rupture enfin, toujours dans cet ordre."
+      },
+      "dxe5-direct": {
+        "name": "6.dxe5 : saisir le pion",
+        "you": "Les Blancs saisissent e5 avant d’échanger les fous et attendent une compensation. Votre …Cxb5 gagne un temps de pièce en le reprenant.",
+        "plan": "Vous capturez …Cxb5. Après a4 d6 la chaîne de pions est à vous pour l’assiéger avec …Fe7 et des idées de …Cxe5 quand vous serez prêt.",
+        "watch": "Te1 ensuite entre dans les tactiques …Cbd4 ! : ne saisissez jamais e5 avec la tour surveillant le centre."
+      }
+    }
+  }
+}

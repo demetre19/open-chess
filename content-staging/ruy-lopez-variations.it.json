@@ -1,0 +1,64 @@
+{
+  "variations": {
+    "ruy-lopez": {
+      "root": {
+        "you": "Giochi la Ruy Lopez per pressare e5 senza fretta. La loro terza mossa sceglie se costruisci piano, combatti un gambetto o punisci l’avidità.",
+        "plan": "Sviluppi con Cf3 e Ab5, arrochi presto, preservi l’alfiere, poi prepari c3–d4. Il tuo cavallo spesso migliora via Cd2–f1."
+      },
+      "classical": {
+        "name": "…Ac5: controgioco classico",
+        "you": "Puntano l’alfiere su f2 e invitano una schermaglia centrale. Il tuo solido impianto spagnolo può usare il tempo che spendono a spostarlo di nuovo.",
+        "plan": "Giochi c3 e d4 prima che il loro alfiere diventi fastidioso. Se prendono e4, arrochi e apri il centro contro i loro pezzi sciolti.",
+        "watch": "…Cf6 ed …exd4 creano pressione rapida su e4. Non difendere passivamente; la tua risposta è spazio centrale e sviluppo."
+      },
+      "morphy": {
+        "name": "…a6: la domanda Morphy",
+        "you": "Spendono un tempo per chiedere al tuo alfiere di decidere. Mantieni viva l’inchiodatura e rendi la loro espansione di donna un gancio a lungo termine.",
+        "plan": "Indietreggi Aa4, arrochi, poi proteggi l’alfiere con Ab3 se viene inseguito. La tua leva principale resta c3 seguito da d4.",
+        "watch": "…b5 guadagna spazio ma lascia a6 e b5 come ganci. Non scambiare su c6 solo perché l’inchiodatura sembra invitante."
+      },
+      "schliemann": {
+        "name": "…f5: il gambetto Schliemann",
+        "you": "Offrono un pedone per linee aperte e allentano il riparo del loro re. Il tuo sviluppo calmo chiede loro di provare il sacrificio.",
+        "plan": "Giochi Cc3, accetti con exf5 quando viene offerto, centralizzi il cavallo in d4, e arrochi prima di attaccare il pedone e avanzato.",
+        "watch": "…e4 caccia il tuo cavallo ma si sovraestende. Se insegui pedoni prima della sicurezza del re, la loro attività diventa reale."
+      },
+      "nf6": {
+        "name": "…Cf6: pressione su e4",
+        "you": "Sviluppano e attaccano il tuo pedone e prima che tu scelga il centro. Puoi arroccare per primo perché e4 non è davvero appeso.",
+        "plan": "Arrochi, poi rispondi a …Ae7 con Te1 e costruisci c3–d4. Se prendono e4 presto, la tua colonna e aperta diventa l’arma.",
+        "watch": "…Cxe4 è giocabile, non un errore. Il tuo guadagno di tempo dipende da pressione centrale rapida, non dal recuperare materiale."
+      },
+      "modern-steinitz": {
+        "name": "…d6: Steinitz moderna",
+        "you": "Rinforzano e5 e mantengono compatta la posizione, ma l’alfiere in f8 resta passivo. La tua rottura centrale guadagna forza.",
+        "plan": "Giochi d4, accogli …b5 con Ab3, e usi c3 per minare qualsiasi pedone in d4. Il tuo sviluppo conta più del recuperare materiale.",
+        "watch": "…Cxd4 può portare a idee dell’Arca di Noè dopo catture di donna avventate. Tieni la tua donna fuori dalla strada del rullo di pedoni."
+      },
+      "closed": {
+        "name": "…Ae7: la corazza chiusa",
+        "you": "Scelgono la solida Difesa Chiusa e accettano un alfiere passivo. Puoi rafforzare e4 prima di aprire il centro.",
+        "plan": "Giochi Te1, preservi l’alfiere dopo …b5, poi prepari c3 e d4. La tua stretta è paziente, non una corsa ai pedoni.",
+        "watch": "…Ca5 può inseguire il tuo alfiere dopo. Tienilo con Ac2 o Ab3 e usa il cavallo fuori posto come bersaglio centrale."
+      },
+      "open-spanish": {
+        "name": "…Cxe4: la Spagnola aperta",
+        "you": "Prendono e4 prima di finire lo sviluppo. La tua colonna e le tue leve centrali contano più del recuperare subito il pedone.",
+        "plan": "Attacchi il cavallo con Te1, accogli …d5 con d3, e ridomandi mentre il loro re è ancora al centro.",
+        "watch": "…d5 sostiene il cavallo. Se affretti il recupero, il Nero completa lo sviluppo e la tua iniziativa evapora."
+      },
+      "na5-chase": {
+        "name": "…Ca5: inseguire l’alfiere",
+        "you": "Guadagnano un tempo sul tuo alfiere ma parcheggiano il cavallo lontano dal centro. La tua miglior punizione è azione centrale, non di donna.",
+        "plan": "Mantieni l’alfiere con Ac2, lascia che venga …c5, poi giochi d4. Il tuo ampio centro espone il cavallo assente in a5.",
+        "watch": "…c5 sostiene la loro espansione ma non difende il centro. Non sprecare i tuoi tempi inseguendo b5 per primo."
+      },
+      "castled-shell": {
+        "name": "…O-O: la corazza della linea principale",
+        "you": "Arrocano nella classica posizione Chiusa. Il tuo centro è pronto, e ora entrambe le parti combattono su quando la tensione si spezza.",
+        "plan": "Giochi d4, poi migliori il cavallo con Cd2–f1. La tua pazienza tiene e5 sotto pressione e libera c2 per l’alfiere.",
+        "watch": "…Te8 rafforza la colonna e. Non forzare il centro prima che i tuoi pezzi migliorino; la stretta spagnola premia la preparazione."
+      }
+    }
+  }
+}

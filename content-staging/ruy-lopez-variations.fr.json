@@ -1,0 +1,64 @@
+{
+  "variations": {
+    "ruy-lopez": {
+      "root": {
+        "you": "Vous jouez la Ruy Lopez pour presser e5 sans précipitation. Leur troisième coup choisit entre construire lentement, combattre un gambit ou punir la cupidité.",
+        "plan": "Vous développez avec Cf3 et Fb5, roquez tôt, préservez le fou, puis préparez c3–d4. Votre cavalier s’améliore souvent via Cd2–f1."
+      },
+      "classical": {
+        "name": "…Fc5 : contre-jeu classique",
+        "you": "Ils pointent le fou vers f2 et invitent une escarmouche centrale. Votre solide structure espagnole peut exploiter le tempo qu’ils dépensent à le déplacer encore.",
+        "plan": "Vous jouez c3 et d4 avant que leur fou ne devienne gênant. S’ils prennent e4, roquez et ouvrez le centre contre leurs pièces lâches.",
+        "watch": "…Cf6 et …exd4 créent une pression rapide sur e4. Ne défendez pas passivement ; votre réponse est l’espace central et le développement."
+      },
+      "morphy": {
+        "name": "…a6 : la question Morphy",
+        "you": "Ils dépensent un tempo à demander à votre fou de décider. Vous gardez le clouage en vie et faites de leur expansion à la dame un crochet à long terme.",
+        "plan": "Vous reculez Fa4, roquez, puis protégez le fou avec Fb3 s’il est chassé. Votre levier principal reste c3 suivi de d4.",
+        "watch": "…b5 gagne de l’espace mais laisse a6 et b5 comme crochets. N’échangez pas en c6 simplement parce que le clouage semble tentant."
+      },
+      "schliemann": {
+        "name": "…f5 : le gambit Schliemann",
+        "you": "Ils offrent un pion pour des lignes ouvertes et relâchent l’abri de leur roi. Votre développement calme les oblige à prouver le sacrifice.",
+        "plan": "Vous jouez Cc3, acceptez avec exf5 quand c’est offert, centralisez le cavalier en d4, et roquez avant d’attaquer le pion e avancé.",
+        "watch": "…e4 chasse votre cavalier mais s’étend trop. Si vous poursuivez des pions avant la sécurité du roi, leur activité devient réelle."
+      },
+      "nf6": {
+        "name": "…Cf6 : pression sur e4",
+        "you": "Ils développent et attaquent votre pion e avant que vous ne choisissiez le centre. Vous pouvez roquer en premier parce que e4 n’est pas vraiment pendu.",
+        "plan": "Vous roquez, puis répondez à …Fe7 par Te1 et construisez c3–d4. S’ils prennent e4 tôt, votre colonne e ouverte devient l’arme.",
+        "watch": "…Cxe4 est jouable, pas une bourde. Votre gain de temps dépend d’une pression centrale rapide, pas de reprendre du matériel."
+      },
+      "modern-steinitz": {
+        "name": "…d6 : Steinitz moderne",
+        "you": "Ils renforcent e5 et gardent la position compacte, mais le fou en f8 reste passif. Votre rupture centrale gagne en force.",
+        "plan": "Vous jouez d4, accueillez …b5 par Fb3, et utilisez c3 pour saper tout pion en d4. Votre développement compte plus que récupérer du matériel.",
+        "watch": "…Cxd4 peut mener aux idées de l’Arche de Noé après des captures de dame imprudentes. Gardez votre dame hors de la route du rouleau de pions."
+      },
+      "closed": {
+        "name": "…Fe7 : la coque fermée",
+        "you": "Ils choisissent la solide Défense Fermée et acceptent un fou passif. Vous pouvez renforcer e4 avant d’ouvrir le centre.",
+        "plan": "Vous jouez Te1, préservez le fou après …b5, puis préparez c3 et d4. Votre étranglement est patient, pas une ruée sur les pions.",
+        "watch": "…Ca5 peut chasser votre fou plus tard. Gardez-le avec Fc2 ou Fb3 et utilisez le cavalier hors-jeu comme cible centrale."
+      },
+      "open-spanish": {
+        "name": "…Cxe4 : l’Espagnole ouverte",
+        "you": "Ils prennent e4 avant de terminer leur développement. Votre colonne et vos leviers centraux comptent plus que récupérer le pion immédiatement.",
+        "plan": "Vous attaquez le cavalier avec Te1, accueillez …d5 par d3, et redemandez pendant que leur roi est encore au centre.",
+        "watch": "…d5 soutient le cavalier. Si vous précipitez la récupération, les Noirs terminent leur développement et votre initiative s’évapore."
+      },
+      "na5-chase": {
+        "name": "…Ca5 : chasser le fou",
+        "you": "Ils gagnent un tempo sur votre fou mais garent le cavalier loin du centre. Votre meilleure punition est une action centrale, pas côté dame.",
+        "plan": "Vous gardez le fou avec Fc2, laissez …c5 venir, puis jouez d4. Votre large centre expose le cavalier absent en a5.",
+        "watch": "…c5 soutient leur expansion mais ne défend pas le centre. Ne perdez pas vos propres tempos à chasser b5 en premier."
+      },
+      "castled-shell": {
+        "name": "…O-O : la coque de la ligne principale",
+        "you": "Ils roquent dans la position Closed classique. Votre centre est prêt, et les deux camps se battent maintenant pour savoir quand la tension se brise.",
+        "plan": "Vous jouez d4, puis améliorez le cavalier avec Cd2–f1. Votre patience garde e5 sous pression et libère c2 pour le fou.",
+        "watch": "…Te8 renforce la colonne e. Ne forcez pas le centre avant que vos pièces ne s’améliorent ; l’étranglement espagnol récompense la préparation."
+      }
+    }
+  }
+}

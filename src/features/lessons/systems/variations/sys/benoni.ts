@@ -272,14 +272,14 @@ export const variations: SystemVariations = {
       line: 'd4 Nf6 c4 e6 Nf3 c5 dxc5 Bxc5 b4',
       name: l('b4: holding the pawn', 'b4: sosteniendo el peón'),
       you: l(
-        'White holds c5 with b4 and grabs queenside space. Your castling …O-O ignores the pawn and develops with tempo.',
-        'Las blancas sostienen c5 con b4 y ganan espacio de dama. Tu enroque …O-O ignora el peón y desarrolla con tempo.',
+        'White holds c5 with b4 and grabs queenside space. Your capture …cxb4 simply wins the pawn back at once.',
+        'Las blancas sostienen c5 con b4 y ganan espacio de dama. Tu captura …cxb4 simplemente recupera el peón enseguida.',
       ),
       plan: l(
-        'You castle …O-O, then …a6 and …b6 undermine b4: the pawn White grabbed becomes the target White defends.',
-        'Enrocas …O-O, luego …a6 y …b6 minan b4: el peón que las blancas tomaron se vuelve el objetivo que deben defender.',
+        'You capture …cxb4 at once, winning the pawn back — castling comes after the free material, not before it.',
+        'Capturas …cxb4 enseguida, recuperando el peón: el enroque viene después del material gratis, no antes.',
       ),
-      planArrows: 'e8g8',
+      planArrows: 'c5b4',
       watch: l(
         'b5 next walks into …a6! winning the pawn back: never chase the queenside with pawns you cannot hold.',
         'b5 a continuación entra en …a6! recuperando el peón: nunca persigas el flanco de dama con peones que no puedes sostener.',

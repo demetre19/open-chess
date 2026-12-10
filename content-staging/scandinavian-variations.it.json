@@ -1,0 +1,64 @@
+{
+  "variations": {
+    "scandinavian": {
+      "root": {
+        "you": "Scambi il pedone centrale alla prima mossa e non ti scusi mai. La tua donna ricattura, si sviluppa in fretta, e le tue strutture fanno il resto.",
+        "plan": "Ricatturi …Dxd5, indietreggi …Da5 contro Cc3 o inchiodi …Ag4 contro Cf3, poi costruisci il triangolo c6/e6 con …Cf6 e …Af5."
+      },
+      "exd5-trade": {
+        "name": "2.exd5: lo scambio accettato",
+        "you": "Il Bianco accetta lo scambio centrale e si aspetta un vantaggio di sviluppo gratuito. La tua ricattura di donna raccoglie lo scambio alle tue condizioni.",
+        "plan": "Ricatturi …Dxd5. La donna sembra esposta, ma ogni tempo che il Bianco spende a inseguirla sviluppa la tua struttura.",
+        "watch": "Non afferrare mai pedoni extra presto nella Scandinava: la sicurezza della donna e lo sviluppo rapido valgono più di materiale che non puoi tenere."
+      },
+      "nc3-qa5": {
+        "name": "3.Cc3: la donna indietreggia",
+        "you": "Il Bianco si sviluppa con tempo e attacca la tua donna. La tua ritirata …Da5 mantiene la tensione e guarda b4 e l’ala di donna.",
+        "plan": "Giochi …Da5, poi …Cf6 e …c6: il centro standard dove il tuo alfiere esce in f5 prima di …e6.",
+        "watch": "La donna in a5 sembra in un angolo ma è al sicuro: …c6 e …Dc7 la salvano sempre prima che le trappole bianche colpiscano."
+      },
+      "nf3-pin": {
+        "name": "3.Cf3: la risposta dell’inchiodatura",
+        "you": "Il Bianco si sviluppa tranquillamente invece di inseguire la tua donna. La tua inchiodatura …Ag4 chiede quanto vale il loro centro senza difensori.",
+        "plan": "Inchiodi …Ag4, sviluppi …Cc6, e dopo d4 Cf6 la tua donna raggiunge a5 con …e6 a seguire: pressione senza rischio.",
+        "watch": "h3 sembra fastidioso ma non guadagna nulla: …Axf3 scambia verso le tue strutture preferite con tempo."
+      },
+      "d4-gambit": {
+        "name": "3.d4: il tuo controgambetto",
+        "you": "Il Bianco costruisce subito il centro. La tua risposta …e5 gambetta un pedone per prendere l’iniziativa prima che il loro centro si stabilisca.",
+        "plan": "Offri …e5. Se dxe5, …Dxd1+ scambia le dame nella tua struttura di finale preferita con pezzi attivi.",
+        "watch": "Il pedone è compensazione reale che puoi dimostrare: …Ab4 inchioda Cc3 e …Cge7 sviluppa prima che il Bianco consolidi."
+      },
+      "standard-centre": {
+        "name": "4.Cf3: il centro standard",
+        "you": "Il Bianco completa lo sviluppo e chiede del tuo alfiere di case scure. Il tuo …c6 costruisce il triangolo e libera …Af5.",
+        "plan": "Giochi …c6, sviluppi …Af5 fuori dalla catena, e solo allora …e6: prima l’alfiere, poi il pedone, sempre in quest’ordine.",
+        "watch": "Giocare …e6 prima di …Af5 seppellisce il tuo alfiere dietro la catena: l’unico peccato strutturale che questo sistema non perdona mai."
+      },
+      "bc4-outside": {
+        "name": "6.Ac4: l’alfiere provocato",
+        "you": "Il Bianco sviluppa l’alfiere e guarda f7. Il tuo …Af5 si sviluppa fuori dalla catena di pedoni e chiede al loro alfiere cosa attacca.",
+        "plan": "Giochi …Af5. Dopo Ad2 e6 la tua struttura è completa: donna al sicuro in a5/c7, alfieri attivi, centro solido.",
+        "watch": "Cg5 sembra fastidioso ma non guadagna nulla contro …e6: il tuo re arrocca al sicuro mentre il loro cavallo vaga."
+      },
+      "queen-trade": {
+        "name": "dxe5: le dame escono",
+        "you": "Il Bianco accetta il tuo pedone di gambetto e scambia le dame subito dopo. Il tuo finale è la compensazione: alfieri, sviluppo e bersagli.",
+        "plan": "Scambi …Dxd1+, sviluppi …Cc6 e …Cge7, e arrochi nella posizione che il tuo pedone ti ha comprato.",
+        "watch": "Rxd1 sembra passivo ma è tutto il tuo punto: ogni pezzo bianco deve ancora guadagnarsi le sue case di sviluppo."
+      },
+      "bb4-pin": {
+        "name": "Cc3 Ab4: l’inchiodatura comprata",
+        "you": "Il Bianco difende il centro con Cc3 invece di prendere. La tua inchiodatura …Ab4 rende intoccabile il pedone e5 e miserabile il cavallo.",
+        "plan": "Inchiodi …Ab4 e indietreggi …Da5 dopo Ad2, mantenendo il pedone di gambetto e l’iniziativa gratis.",
+        "watch": "Conta le ricatture in b4 prima di afferrare: l’inchiodatura paga solo quando la tua donna fugge con tempo, non in un angolo."
+      },
+      "bc4-retreat": {
+        "name": "Ac4: l’alfiere si sviluppa",
+        "you": "Il Bianco sviluppa Ac4 invece di Cf3 e guarda f7. Il tuo …Af5 si sviluppa fuori dalla catena e chiede al loro alfiere cosa attacca.",
+        "plan": "Giochi …Af5. Dopo Ad2 e6 la tua struttura è completa: donna al sicuro, alfieri attivi, centro solido in c6/e6.",
+        "watch": "Cg5 sembra fastidioso ma non guadagna nulla contro …e6: il tuo re arrocca al sicuro mentre il loro cavallo vaga."
+      }
+    }
+  }
+}

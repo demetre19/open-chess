@@ -1,0 +1,100 @@
+{
+  "variations": {
+    "benoni": {
+      "root": {
+        "you": "Regali apposta il cuneo centrale al Bianco, pedone d5 compreso. La tua rottura …c5 e il fianchetto rendono quel pedone il tuo bersaglio.",
+        "plan": "Giochi …e6 e …c5, prendi …exd5 cxd5, poi costruisci …d6, …g6 e …Ag7 affinché la rottura b5 arrivi esattamente quando il Bianco si sente sicuro."
+      },
+      "c4-space": {
+        "name": "2.c4: l’invito Benoni",
+        "you": "Il Bianco conquista spazio di donna e pianifica il centro completo. Il tuo …e6 invita quel centro a esistere, poi lo attacca.",
+        "plan": "Giochi …e6. Dopo Cf3 c5 la lotta inizia alle tue condizioni: il centro del Bianco deve provarsi contro idee …cxd4.",
+        "watch": "Non temere mai il vantaggio di spazio: ogni pedone che il Bianco avanza al centro diventa un gancio per la tua futura rottura …b5."
+      },
+      "nf3-c5": {
+        "name": "3.Cf3: il colpo …c5",
+        "you": "Il Bianco completa l’impianto classico e si sente sicuro. Il tuo …c5 colpisce la base del loro centro prima che si stabilisca.",
+        "plan": "Rompi …c5 subito. Dopo d5 exd5 cxd5 il cuneo Benoni è tuo da attaccare con …d6, …g6 e …b5.",
+        "watch": "dxc5 è la linea Semi-Benoni: ricatturi …Axc5 e il centro resta teso invece di essere ceduto."
+      },
+      "d5-wedge": {
+        "name": "4.d5: il cuneo offerto",
+        "you": "Il Bianco spinge d5 e reclama il cuneo orgoglioso. Il tuo scambio …exd5 accetta la struttura venuta qui a combattere.",
+        "plan": "Catturi …exd5, poi cxd5 lascia il tuo pedone in d6 come carceriere del cuneo: ogni pedone bianco intorno è un bersaglio.",
+        "watch": "Dopo cxd5 il pedone d6 sembra passivo ma è tutto il sistema: fissa il centro del Bianco affinché …b5 possa far leva su di esso."
+      },
+      "nc3-fianchetto": {
+        "name": "6.Cc3: tempo di fianchetto",
+        "you": "Il Bianco si sviluppa e sostiene il cuneo. Il tuo fianchetto …g6 guarda tutto il centro da g7 mentre il re resta flessibile.",
+        "plan": "Fianchetti …g6 e arrochi …O-O via Ag7: l’alfiere in g7 più …b5 è l’intero motore Benoni in un’immagine.",
+        "watch": "Af4 sembra attivo ma entra nella tua imminente rottura …b5 con tempo: prima sviluppa …Ag7, poi rompi."
+      },
+      "e4-tension": {
+        "name": "6.e4: alzare la posta",
+        "you": "Il Bianco alza il centro con e4 invece di sviluppare il cavallo. La tua risposta …g6 mantiene la stessa ricetta Benoni contro di esso.",
+        "plan": "Giochi …g6, arrochi, e accogli il grande centro con …a6, …Tb8 e …b5: il cuneo si rompe dal fianco, non dal fronte.",
+        "watch": "e4-e5 sembra schiacciante ma lascia decisioni appese: …Ce5 atterra dopo Cc4 quando il centro si sovraestende."
+      },
+      "bf4-pressure": {
+        "name": "7.Af4: svilupparsi sotto pressione",
+        "you": "Il Bianco sviluppa l’alfiere e guarda la tua ala di donna. Il tuo …Ag7 completa la corazza e la rottura …b5 si avvicina.",
+        "plan": "Fianchetti …Ag7, arrochi, e prepari …a6-a4 più …Tb8: il cuneo è assediato prima che il Bianco finisca di svilupparsi.",
+        "watch": "e3 sembra solido ma non blocca nulla di importante: la tua leva di rottura …b5 arriva comunque dopo con piena forza."
+      },
+      "a5-break": {
+        "name": "a5: arriva la rottura",
+        "you": "Il Bianco sonda con a5 e sente il cuneo sicuro per sempre. La tua rottura …b5 è l’intero sistema che arriva in orario.",
+        "plan": "Rompi …b5. Dopo axb6 Txb6 la torre atterra sulla colonna aperta e i difensori del cuneo sono tutti bersagli.",
+        "watch": "bxa5 ricattura e perde la colonna a per nulla: la tua torre prende b6 con tempo e l’ala di donna collassa verso l’interno."
+      },
+      "dxc5-semi": {
+        "name": "4.dxc5: la Semi-Benoni",
+        "you": "Il Bianco rifiuta il cuneo e afferra c5 invece. La tua ricattura …Axc5 mantiene teso il centro e attivi i tuoi pezzi.",
+        "plan": "Ricatturi …Axc5, arrochi, e colpisci il centro con …d5 quando il cavallo bianco viene in c3: tensione, non spazio ceduto.",
+        "watch": "Il pedone in c5 è tuo da minare con …b6 dopo: la pazienza Semi-Benoni, non il fuoco Benoni, vince questa versione."
+      },
+      "bb2-fianchetto": {
+        "name": "Ab2: la lunga diagonale",
+        "you": "Il Bianco fianchetta contro il tuo centro e guarda g7. Il tuo …Ae6 sviluppa l’ultima figura e sfida l’intera struttura.",
+        "plan": "Giochi …Ae6, arrochi in spirito se non in mosse, e accogli il fianchetto con rotture …d4 una volta completato lo sviluppo.",
+        "watch": "cxd5 ti regala il centro: dopo …exd5 i tuoi pedoni avanzano e il loro alfiere in b2 guarda dalla diagonale sbagliata."
+      },
+      "bd3-alt": {
+        "name": "Ad3: l’alfiere tranquillo",
+        "you": "Il Bianco sviluppa Ad3 invece di Ae2 nella linea e4. Il tuo arrocco …O-O mantiene la stessa ricetta Benoni contro di esso.",
+        "plan": "Arrochi …O-O, poi …a6 e …Tb8 preparano …b5: il cuneo si rompe dal fianco indipendentemente dalla scelta dell’alfiere.",
+        "watch": "Ad3 sembra solido ma non sorveglia nulla a cui la tua rottura …b5 non risponda già."
+      },
+      "be2-main": {
+        "name": "Ae2: l’alfiere in attesa",
+        "you": "Il Bianco sviluppa Ae2 e aspetta. Il tuo arrocco …O-O è la risposta Benoni: completa la corazza, rompi dopo.",
+        "plan": "Arrochi …O-O, poi …Te8 e …a6: la rottura b5 è preparata mentre il centro del Bianco respira ancora la tua aria.",
+        "watch": "O-O subito dopo non cambia nulla di essenziale: la tua rottura …b5 arriva in orario contro qualsiasi indirizzo del re."
+      },
+      "oo-re8": {
+        "name": "O-O: arroccare verso la rottura",
+        "you": "Il Bianco arrocca corto e si sente finito. La tua salita di torre …Te8 si allinea dietro il cuneo per la rottura imminente.",
+        "plan": "Giochi …Te8, poi …a6 e …Tb8: ogni difensore del cuneo sarà sfidato prima che il Bianco possa consolidarsi.",
+        "watch": "d5 subito dopo da parte del Bianco entra negli scambi …cxd5 cxd5 che accogli volentieri: il cuneo è sempre stato il tuo bersaglio, non la loro arma."
+      },
+      "e5-wedge-b": {
+        "name": "e5: la spinta del cuneo",
+        "you": "Il Bianco spinge e5 e alza la tensione. Il tuo contr …c6 mina il cuneo esattamente come prescrive la teoria Benoni.",
+        "plan": "Giochi …c6. Dopo idee …Ce5 e …b5, i pedoni del cuneo cadono nell’ordine in cui i tuoi pezzi li attaccano.",
+        "watch": "dxe5 scambia il cuneo con il tuo centro: tieni i pedoni vicini a e5 e lascia che …c6 faccia la demolizione."
+      },
+      "semi-nc3": {
+        "name": "Cc3: la Semi si sviluppa",
+        "you": "Il Bianco sviluppa Cc3 nella Semi-Benoni e guarda il centro. Il tuo arrocco …O-O mantiene la tensione che il Bianco deve risolvere.",
+        "plan": "Arrochi …O-O, poi …d5 colpisce il centro nel momento in cui lo sviluppo lo permette: pazienza Semi, fuoco Benoni.",
+        "watch": "e3 sembra solido ma invita la tensione …d5 cxd5 che accogli volentieri: il centro resta tuo da rompere, non loro da mantenere."
+      },
+      "semi-b4": {
+        "name": "b4: tenere il pedone",
+        "you": "Il Bianco tiene c5 con b4 e conquista spazio di donna. Il tuo arrocco …O-O ignora il pedone e sviluppa con tempo.",
+        "plan": "Arrochi …O-O, poi …a6 e …b6 minano b4: il pedone afferrato dal Bianco diventa il bersaglio che il Bianco difende.",
+        "watch": "b5 subito dopo entra in …a6! recuperando il pedone: non inseguire mai l’ala di donna con pedoni che non puoi tenere."
+      }
+    }
+  }
+}

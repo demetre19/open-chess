@@ -1,0 +1,64 @@
+{
+  "variations": {
+    "scandinavian": {
+      "root": {
+        "you": "Wymieniasz centralnego pionka w pierwszym ruchu i nigdy się nie przepraszasz. Twój hetman odbija, rozwija się szybko, a resztę robią twoje struktury.",
+        "plan": "Odbijasz …Hxd5, cofasz …Ha5 przeciw Sc3 albo przypinasz …Gg4 przeciw Sf3, a potem budujesz trójkąt c6/e6 przez …Sf6 i …Gf5."
+      },
+      "exd5-trade": {
+        "name": "2.exd5: przyjęta wymiana",
+        "you": "Biali przyjmują wymianę centralną i spodziewają się darmowej przewagi w rozwoju. Twoje odbicie hetmanem pobiera wymianę pionków na twoich warunkach.",
+        "plan": "Odbijasz …Hxd5. Hetman wygląda na odsłoniętego, ale każde tempo, które biali zużywają, ścigając ją, rozwija twoją strukturę.",
+        "watch": "Nigdy nie chwytaj dodatkowych pionków wcześnie w Skandynawskiej: bezpieczeństwo hetmana i szybki rozwój są warte więcej niż materiał, którego nie możesz utrzymać."
+      },
+      "nc3-qa5": {
+        "name": "3.Sc3: hetman się cofa",
+        "you": "Biali rozwijają się z tempem i atakują twojego hetmana. Twój odwrót …Ha5 utrzymuje napięcie i patrzy na b4 oraz skrzydło hetmańskie.",
+        "plan": "Zagrywasz …Ha5, potem …Sf6 i …c6: standardowe centrum, w którym twój goniec wychodzi na f5 przed …e6.",
+        "watch": "Hetman na a5 wygląda na osaczonego, ale jest bezpieczny: …c6 i …Hc7 zawsze go ratują, zanim pułapki białych trafią."
+      },
+      "nf3-pin": {
+        "name": "3.Sf3: odpowiedź przypięciem",
+        "you": "Biali rozwijają się spokojnie zamiast ścigać twojego hetmana. Twoje przypięcie …Gg4 pyta, ile warte jest ich centrum bez obrońców.",
+        "plan": "Przypinasz …Gg4, rozwijasz …Sc6, a po d4 Sf6 twój hetman dociera na a5 z …e6 w następnym kroku — presja bez ryzyka.",
+        "watch": "h3 wygląda irytująco, ale nic nie zyskuje: …Gxf3 handlują ku twoim ulubionym strukturom z tempem."
+      },
+      "d4-gambit": {
+        "name": "3.d4: twój kontragambit",
+        "you": "Biali budują centrum od razu. Twoja odpowiedź …e5 poświęca pionka, by przejąć inicjatywę, nim ich centrum się ustabilizuje.",
+        "plan": "Oferujesz …e5. Jeśli dxe5, …Hxd1+ wymienia hetmany ku twojej ulubionej strukturze końcówkowej z aktywnymi figurami.",
+        "watch": "Pionek to prawdziwa kompensacja, którą możesz udowodnić: …Gb4 przypina Sc3, a …Sge7 rozwija się, zanim biali się skonsolidują."
+      },
+      "standard-centre": {
+        "name": "4.Sf3: standardowe centrum",
+        "you": "Biali kończą rozwój i pytają o twojego gońca ciemnopolowego. Twoje …c6 buduje trójkąt i zwalnia …Gf5.",
+        "plan": "Zagrywasz …c6, rozwijasz …Gf5 poza łańcuchem, i dopiero potem …e6 — najpierw goniec, potem pionek, zawsze w tej kolejności.",
+        "watch": "Zagranie …e6 przed …Gf5 grzebie twojego gońca za łańcuchem — to jedyny grzech strukturalny, którego ten system nigdy nie wybacza."
+      },
+      "bc4-outside": {
+        "name": "6.Gc4: sprowokowany goniec",
+        "you": "Biali rozwijają gońca i patrzą na f7. Twoje …Gf5 rozwija się poza łańcuchem pionków i pyta ich gońca, co atakuje.",
+        "plan": "Zagrywasz …Gf5. Po Gd2 e6 twoja struktura jest kompletna: hetman bezpieczny na a5/c7, gońce aktywne, centrum solidne.",
+        "watch": "Sg5 wygląda irytująco, ale nic nie zyskuje przeciw …e6: twój król roszuje bezpiecznie, podczas gdy ich skoczek wędruje."
+      },
+      "queen-trade": {
+        "name": "dxe5: hetmany schodzą",
+        "you": "Biali przyjmują twojego pionka gambitowego i wymieniają hetmany następnym ruchem. Twoja końcówka jest kompensacją: gońce, rozwój i cele.",
+        "plan": "Wymieniasz …Hxd1+, rozwijasz …Sc6 i …Sge7 oraz roszujesz ku pozycji, którą twój pionek ci kupił.",
+        "watch": "Rxd1 wygląda pasywnie, ale to cały twój sens: każda biała figura musi jeszcze zasłużyć na swoje pola rozwoju."
+      },
+      "bb4-pin": {
+        "name": "Sc3 Gb4: kupione przypięcie",
+        "you": "Biali bronią centrum przez Sc3 zamiast brać. Twoje przypięcie …Gb4 czyni pionka e5 nietykalnym i skoczka nieszczęśliwym.",
+        "plan": "Przypinasz …Gb4 i cofasz …Ha5 po Gd2, utrzymując pionka gambitowego i inicjatywę za darmo.",
+        "watch": "Policz odbicia na b4 przed chwytaniem: przypięcie opłaca się tylko, gdy twój hetman ucieka z tempem, a nie w kąt."
+      },
+      "bc4-retreat": {
+        "name": "Gc4: goniec się rozwija",
+        "you": "Biali rozwijają Gc4 zamiast Sf3 i patrzą na f7. Twoje …Gf5 rozwija się poza łańcuchem i pyta ich gońca, co atakuje.",
+        "plan": "Zagrywasz …Gf5. Po Gd2 e6 twoja struktura jest kompletna: hetman bezpieczny, gońce aktywne, centrum solidne na c6/e6.",
+        "watch": "Sg5 wygląda irytująco, ale nic nie zyskuje przeciw …e6: twój król roszuje bezpiecznie, podczas gdy ich skoczek wędruje."
+      }
+    }
+  }
+}

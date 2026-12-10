@@ -1,0 +1,64 @@
+{
+  "variations": {
+    "ruy-lopez": {
+      "root": {
+        "you": "Grasz Ruy Lopez, by naciskać e5 bez pośpiechu. Ich trzeci ruch wybiera, czy budujesz powoli, walczysz z gambitem, czy karzesz chciwość.",
+        "plan": "Rozwijasz się przez Sf3 i Gb5, roszujesz wcześnie, zachowujesz gońca, a potem przygotowujesz c3–d4. Twój skoczek często poprawia się przez Sd2–f1."
+      },
+      "classical": {
+        "name": "…Gc5: klasyczna kontrgra",
+        "you": "Kierują gońca na f2 i zapraszają do centralnej potyczki. Twoje solidne ustawienie hiszpańskie może wykorzystać tempo, które zużywają, przesuwając go ponownie.",
+        "plan": "Zagrywasz c3 i d4, nim ich goniec stanie się uciążliwy. Jeśli chwyci e4, roszujesz i otwierasz centrum przeciw ich luźnym figurom.",
+        "watch": "…Sf6 i …exd4 tworzą szybką presję na e4. Nie broń biernie; twoją odpowiedzią jest przestrzeń centralna i rozwój."
+      },
+      "morphy": {
+        "name": "…a6: pytanie Morphy'ego",
+        "you": "Zużywają tempo, każąc twojemu gońcowi zdecydować. Utrzymujesz przypięcie przy życiu i czynisz ich hetmańską ekspansję długoterminowym hakiem.",
+        "plan": "Cofasz Ga4, roszujesz, a potem chronisz gońca przez Gb3, jeśli zostanie wypędzony. Twoją główną dźwignią pozostaje c3, po którym następuje d4.",
+        "watch": "…b5 zyskuje przestrzeń, ale zostawia a6 i b5 jako haki. Nie wymieniaj na c6 tylko dlatego, że przypięcie wygląda kusząco."
+      },
+      "schliemann": {
+        "name": "…f5: gambit Schliemanna",
+        "you": "Oferują pionka za otwarte linie i rozluźniają schronienie swojego króla. Twój spokojny rozwój każe im udowodnić poświęcenie.",
+        "plan": "Zagrywasz Sc3, przyjmujesz przez exf5, gdy zostanie zaoferowane, centralizujesz skoczka na d4 i roszujesz, nim zaatakujesz wysuniętego pionka e.",
+        "watch": "…e4 wypędza twojego skoczka, ale się przeciąża. Jeśli ścigasz pionki przed bezpieczeństwem króla, ich aktywność staje się prawdziwa."
+      },
+      "nf6": {
+        "name": "…Sf6: presja na e4",
+        "you": "Rozwijają się i atakują twój pionek e, nim wybierzesz centrum. Możesz rokować jako pierwszy, bo e4 naprawdę nie wisi.",
+        "plan": "Roszujesz, a potem odpowiadasz na …Ge7 przez Te1 i budujesz c3–d4. Jeśli wezmą e4 wcześnie, twoja otwarta linia e staje się bronią.",
+        "watch": "…Sxe4 jest grywalne, nie błędem. Twój zysk tempa zależy od szybkiej presji centralnej, nie od odzyskiwania materiału."
+      },
+      "modern-steinitz": {
+        "name": "…d6: nowoczesny Steinitz",
+        "you": "Wzmacniają e5 i utrzymują zwartą pozycję, ale goniec na f8 pozostaje pasywny. Twój przełom centralny zyskuje siłę.",
+        "plan": "Zagrywasz d4, spotykasz …b5 przez Gb3 i używasz c3, by podważyć każdego pionka na d4. Twój rozwój liczy się bardziej niż odzyskiwanie materiału.",
+        "watch": "…Sxd4 może prowadzić do pomysłów Arki Noego po nieostrożnych zbiciach hetmanem. Trzymaj swojego hetmana z dala od drogi walca pionkowego."
+      },
+      "closed": {
+        "name": "…Ge7: zamknięta skorupa",
+        "you": "Wybierają solidną Obronę Zamkniętą i akceptują pasywnego gońca. Możesz wzmocnić e4, nim otworzysz centrum.",
+        "plan": "Zagrywasz Te1, zachowujesz gońca po …b5, a potem przygotowujesz c3 i d4. Twój ucisk jest cierpliwy, nie pośpiechem za pionkami.",
+        "watch": "…Sa5 może później ścigać twojego gońca. Zachowaj go przez Gc2 lub Gb3 i użyj zbłąkanego skoczka jako celu centralnego."
+      },
+      "open-spanish": {
+        "name": "…Sxe4: Hiszpańska otwarta",
+        "you": "Biorą e4, nim skończą rozwój. Twoja linia i centralne dźwignie liczą się bardziej niż natychmiastowe odzyskanie pionka.",
+        "plan": "Atakujesz skoczka przez Te1, spotykasz …d5 przez d3 i pytasz ponownie, podczas gdy ich król wciąż jest w centrum.",
+        "watch": "…d5 wspiera skoczka. Jeśli pospieszysz odzyskanie, czarne kończą rozwój, a twoja inicjatywa wyparowuje."
+      },
+      "na5-chase": {
+        "name": "…Sa5: ściganie gońca",
+        "you": "Zyskują tempo na twoim gońcu, ale parkują skoczka daleko od centrum. Twoją najlepszą karą jest działanie centralne, nie hetmańskie.",
+        "plan": "Zachowujesz gońca przez Gc2, pozwalasz nadejść …c5, a potem grasz d4. Twoje szerokie centrum obnaża brakującego skoczka na a5.",
+        "watch": "…c5 wspiera ich ekspansję, ale nie broni centrum. Nie marnuj własnych temp, ścigając najpierw b5."
+      },
+      "castled-shell": {
+        "name": "…O-O: skorupa linii głównej",
+        "you": "Roszują do klasycznej pozycji Zamkniętej. Twoje centrum jest gotowe, a obie strony walczą teraz o to, kiedy napięcie pęknie.",
+        "plan": "Zagrywasz d4, a potem poprawiasz skoczka przez Sd2–f1. Twoja cierpliwość utrzymuje e5 pod presją i zwalnia c2 dla gońca.",
+        "watch": "…Te8 wzmacnia linię e. Nie wymuszaj centrum, nim twoje figury się poprawią; hiszpański ucisk nagradza przygotowanie."
+      }
+    }
+  }
+}
