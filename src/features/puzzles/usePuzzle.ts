@@ -66,6 +66,9 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
   const [failed, setFailed] = useState(false)
   const [shown, setShown] = useState<ShownMove | null>(null)
+  const [tutorial, setTutorial] = useState<{ ply: number; total: number; san: string; startFen: string; startStep: number; failed: boolean } | null>(null)
+  const tutorialRef = useRef(tutorial)
+  tutorialRef.current = tutorial
   /** the line the state above belongs to; until the reset effect runs, a new line shows its start */
   const [owner, setOwner] = useState<PuzzleLine | null>(null)
   const chess = useRef(new Chess())
@@ -113,6 +116,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     setOwner(puzzle)
     setFailed(false)
     setShown(null)
+    setTutorial(null)
     setHighlights(undefined)
     setLastMove(puzzle.before ?? null)
     sync()
@@ -149,7 +153,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
 
   const onMove = useCallback(
     (from: string, to: string, promotion?: string) => {
-      if (!puzzle || (status !== 'playing' && status !== 'correct' && status !== 'wrong') || frozen.current) return
+      if (!puzzle || tutorialRef.current || (status !== 'playing' && status !== 'correct' && status !== 'wrong') || frozen.current) return
       const expected = puzzle.moves[step.current]
       const trial = new Chess(chess.current.fen())
       const m = playUci(trial, from + to + pickPromotion(from, to, promotion, expected, useSettings.getState().autoQueen))
@@ -285,7 +289,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
 
   /** Plays out the rest of the solution move by move. */
   const showSolution = useCallback(() => {
-    if (!puzzle) return
+    if (!puzzle || tutorialRef.current) return
     // drop pending replies, snap-backs and checks: the replay below plays everything from the real
     // position, an opponent reply still waiting after a correct move included
     clearTimers()
@@ -309,8 +313,61 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     )
   }, [puzzle, status, finish, lastPlayed])
 
-  const actions = { solverColor, onMove, hint, show, showSolution, undoFrozen, hintOrShow, reveal }
-  if (puzzle && owner !== puzzle) return { fen: puzzle.fen, lastMove: puzzle.before ?? null, status: 'loading' as PuzzleStatus, highlights: undefined, failed: false, shown: null, frozen: null, ...actions }
+  /**
+   * The step-by-step tutorial: the rest of the solution walked one ply at a time — the arrow
+   * draws each move (via `shown`), Next plays it. Exiting rewinds to the exact position and
+   * step the tutorial started from: watch first, then solve it yourself, for real this time.
+   * Unlike showSolution it never finishes the puzzle or marks a miss.
+   */
+  const startTutorial = useCallback(() => {
+    if (!puzzle || status !== 'playing' || frozen.current || tutorialRef.current) return
+    const startFen = chess.current.fen()
+    const startStep = step.current
+    const first = playUci(new Chess(startFen), puzzle.moves[startStep])
+    if (!first) return
+    clearTimers()
+    checkId.current++
+    setHighlights(undefined)
+    setShown({ from: first.from, to: first.to, san: first.san })
+    setTutorial({ ply: 0, total: puzzle.moves.length - startStep, san: first.san, startFen, startStep, failed })
+  }, [puzzle, status, failed])
+
+  const exitTutorial = useCallback(() => {
+    const t = tutorialRef.current
+    if (!t) return
+    setTutorial(null)
+    chess.current = new Chess(t.startFen)
+    step.current = t.startStep
+    setFailed(t.failed)
+    setShown(null)
+    setHighlights(undefined)
+    setFen(t.startFen)
+    setLastMove(lastPlayed())
+    setStatus('playing')
+  }, [lastPlayed])
+
+  const nextTutorialStep = useCallback(() => {
+    const t = tutorialRef.current
+    if (!t || !puzzle) return
+    const m = playUci(chess.current, puzzle.moves[t.startStep + t.ply])
+    if (!m) return exitTutorial()
+    playMoveSound(m)
+    setLastMove([m.from, m.to])
+    sync()
+    const ply = t.ply + 1
+    if (ply >= t.total) {
+      setTutorial({ ...t, ply, san: '' })
+      later(() => exitTutorial(), 1400)
+      return
+    }
+    const nx = playUci(new Chess(chess.current.fen()), puzzle.moves[t.startStep + ply])
+    if (!nx) return exitTutorial()
+    setShown({ from: nx.from, to: nx.to, san: nx.san })
+    setTutorial({ ...t, ply, san: nx.san })
+  }, [puzzle, exitTutorial])
+
+  const actions = { solverColor, onMove, hint, show, showSolution, undoFrozen, hintOrShow, reveal, tutorial, startTutorial, nextTutorialStep, exitTutorial }
+  if (puzzle && owner !== puzzle) return { fen: puzzle.fen, lastMove: puzzle.before ?? null, status: 'loading' as PuzzleStatus, highlights: undefined, failed: false, shown: null, frozen: null, ...actions, tutorial: null }
   return { fen, lastMove, status, highlights, failed, shown, frozen: frozen.current, ...actions }
 }
 

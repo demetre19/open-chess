@@ -1,8 +1,9 @@
 import type { ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowCounterClockwise, ArrowRight, Eye, Lightbulb, MagnifyingGlass } from '@phosphor-icons/react'
+import { ArrowCounterClockwise, ArrowRight, CaretRight, Eye, GraduationCap, Lightbulb, MagnifyingGlass } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
+import { uciArrow } from '../../board/shapes'
 import { puzzleStartFen, type Puzzle } from './puzzlesData'
 import type { PuzzleState } from './usePuzzle'
 
@@ -14,8 +15,9 @@ export function PuzzleBoard({ pz }: { pz: PuzzleState }) {
       fen={pz.fen}
       orientation={side}
       lastMove={pz.lastMove}
-      highlights={pz.highlights}
-      movable={pz.status === 'playing' || pz.status === 'correct' ? side : 'none'}
+      highlights={pz.tutorial && pz.shown ? new Map([[pz.shown.from, 'hint-from'], [pz.shown.to, 'hint-to']]) : pz.highlights}
+      shapes={pz.shown ? [uciArrow(pz.shown.from + pz.shown.to, 'green')] : undefined}
+      movable={pz.tutorial || !(pz.status === 'playing' || pz.status === 'correct') ? 'none' : side}
       onMove={pz.onMove}
     />
   )
@@ -48,10 +50,10 @@ export function HintButton({ onClick, disabled }: { onClick: () => void; disable
   )
 }
 
-export function SolutionButton({ pz }: { pz: PuzzleState }) {
+export function SolutionButton({ pz, disabled }: { pz: PuzzleState; disabled?: boolean }) {
   const { t } = useTranslation()
   return (
-    <button className="btn" onClick={pz.showSolution} disabled={pz.status === 'loading'}>
+    <button className="btn" onClick={pz.showSolution} disabled={pz.status === 'loading' || !!disabled}>
       <Eye size={20} weight="bold" /> {t('puzzles.solution')}
     </button>
   )
@@ -82,20 +84,52 @@ export function AnalyzeButton({ puzzle }: { puzzle: Puzzle | null }) {
  * it is over. Next is a CompactNext in the panel's header, where a phone shows it without scrolling.
  */
 export function PuzzleActions({ pz, onRetry, children }: { pz: PuzzleState; onRetry: () => void; children: ReactNode }) {
+  const { t } = useTranslation()
   const done = pz.status === 'solved' || pz.status === 'failed'
+  const tut = pz.tutorial
   return (
-    <ActionGrid>
-      {done ? (
-        <>
-          <RetryButton onClick={onRetry} />
-          {children}
-        </>
-      ) : (
-        <>
-          <HintButton onClick={pz.hint} disabled={pz.status !== 'playing'} />
-          <SolutionButton pz={pz} />
-        </>
+    <>
+      {tut && (
+        <div className="border-t border-line px-4 py-3" data-testid="tutorial-card">
+          <p className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wide text-accent">
+            <GraduationCap size={14} weight="bold" /> {t('puzzles.tutorial')}
+          </p>
+          {tut.ply < tut.total ? (
+            <>
+              <p className="mt-1 text-lg font-extrabold">{t('puzzles.tutorialStep', { current: tut.ply + 1, total: tut.total, san: tut.san })}</p>
+              <p className="mt-0.5 text-sm text-fg-2">{t('puzzles.tutorialWatch')}</p>
+            </>
+          ) : (
+            <p className="mt-1 text-lg font-extrabold">{t('puzzles.tutorialDone')}</p>
+          )}
+          <div className="mt-2 flex gap-2">
+            {tut.ply < tut.total && (
+              <button className="btn btn-primary min-h-11 flex-1" onClick={pz.nextTutorialStep} data-testid="tutorial-next">
+                {t('puzzles.tutorialNext')} <CaretRight size={18} weight="bold" />
+              </button>
+            )}
+            <button className="btn min-h-11" onClick={pz.exitTutorial} data-testid="tutorial-exit">
+              {t('puzzles.tutorialExit')}
+            </button>
+          </div>
+        </div>
       )}
-    </ActionGrid>
+      <ActionGrid>
+        {done ? (
+          <>
+            <RetryButton onClick={onRetry} />
+            {children}
+          </>
+        ) : (
+          <>
+            <HintButton onClick={pz.hint} disabled={pz.status !== 'playing' || !!tut} />
+            <SolutionButton pz={pz} disabled={!!tut} />
+            <button className="btn col-span-2" onClick={pz.startTutorial} disabled={pz.status !== 'playing' || !!tut} data-testid="tutorial-start">
+              <GraduationCap size={18} weight="bold" /> {t('puzzles.tutorial')}
+            </button>
+          </>
+        )}
+      </ActionGrid>
+    </>
   )
 }

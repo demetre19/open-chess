@@ -652,7 +652,7 @@ export default function LessonPlayer() {
             shapes={shapes}
             premoves
             movable={
-              finished || state !== 'playing'
+              finished || state !== 'playing' || pz.tutorial
                 ? 'none'
                 : step.kind === 'walk'
                   ? wk.phase === 'user'
@@ -908,11 +908,48 @@ export default function LessonPlayer() {
                     </div>
                   )}
                   {step.kind === 'puzzle' && state !== 'stepDone' && state !== 'frozen' && (
-                    <ShowMe
-                      shown={pz.shown}
-                      logic={step.why ? localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`) : null}
-                      onShow={state === 'playing' ? () => (penalty('hints'), pz.show()) : undefined}
-                    />
+                    <>
+                    {pz.tutorial ? (
+                      <div className="pop mt-2 rounded-xl border-2 border-accent/40 bg-accent/10 p-3" data-testid="tutorial-card">
+                        <p className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wide text-accent">
+                          <GraduationCap size={14} weight="bold" /> {t('puzzles.tutorial')}
+                        </p>
+                        {pz.tutorial.ply < pz.tutorial.total ? (
+                          <>
+                            <p className="mt-1 text-lg font-extrabold">{t('puzzles.tutorialStep', { current: pz.tutorial.ply + 1, total: pz.tutorial.total, san: pz.tutorial.san })}</p>
+                            {step.why && (
+                              <p className="mt-0.5 text-ui font-semibold leading-snug text-fg">
+                                <GlossaryText text={localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
+                              </p>
+                            )}
+                          </>
+                        ) : (
+                          <p className="mt-1 text-lg font-extrabold">{t('puzzles.tutorialDone')}</p>
+                        )}
+                        <div className="mt-2 flex gap-2">
+                          {pz.tutorial.ply < pz.tutorial.total && (
+                            <button className="btn btn-primary min-h-11 flex-1" onClick={() => pz.nextTutorialStep()} data-testid="tutorial-next">
+                              {t('puzzles.tutorialNext')} <CaretRight size={18} weight="bold" />
+                            </button>
+                          )}
+                          <button className="btn min-h-11" onClick={() => pz.exitTutorial()} data-testid="tutorial-exit">
+                            {t('puzzles.tutorialExit')}
+                          </button>
+                        </div>
+                      </div>
+                    ) : (
+                      <ShowMe
+                        shown={pz.shown}
+                        logic={step.why ? localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`) : null}
+                        onShow={state === 'playing' ? () => (penalty('hints'), pz.show()) : undefined}
+                      />
+                    )}
+                    {step.kind === 'puzzle' && state === 'playing' && !pz.tutorial && (
+                      <button className="btn mt-2 min-h-11 w-full justify-start gap-2 text-sm font-bold" onClick={() => pz.startTutorial()} data-testid="tutorial-start">
+                        <GraduationCap size={18} weight="bold" className="text-accent" /> {t('puzzles.tutorial')}
+                      </button>
+                    )}
+                    </>
                   )}
                   {state === 'stepDone' && (step.kind === 'quiz' || (step.kind === 'puzzle' && step.why)) && (
                     <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="lesson-why">
