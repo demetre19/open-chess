@@ -2,10 +2,11 @@ import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CheckCircle, CaretRight, Fire, Star, Trophy } from '@phosphor-icons/react'
+import { CheckCircle, CaretRight, Fire, LockIcon, Star, Trophy } from '@phosphor-icons/react'
 import { PageHeader, Panel } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
 import { SYSTEMS, type SystemInfo } from './systems'
+import { NodeCircle, PATH_ZIGZAG, PathDots, pathStates } from '../../ui/Path'
 import { EXAM_PASS, liveStreak, type Streak } from './practice'
 import { repairLessonCompletions } from './completion'
 import { LESSON_MISTAKES_PREFIX, MISS_PREFIX, hasDrill, partAvailable } from './systems/drill'
@@ -107,123 +108,209 @@ export default function Lessons() {
         <section className="mb-5" data-testid="systems">
           <h2 className="text-base font-extrabold">{t('lessons.systems.title')}</h2>
           <p className="mb-2 max-w-[70ch] text-sm text-fg-2">{t('lessons.systems.sub')}</p>
-          {FAMILIES.filter((fam) => SYSTEMS.some((s) => s.family === fam)).map((fam) => (
-            <div key={fam} className="mb-3">
-              <h3 className="mb-1.5 text-xs font-bold uppercase tracking-wide text-fg-3">{t(`lessons.systems.family.${fam}`)}</h3>
-              <div className="grid gap-3 sm:grid-cols-2">
-                {SYSTEMS.filter((s) => s.family === fam).map((sys) => {
-                  const levels = LESSONS.filter((l) => l.system === sys.id).sort((a, b) => a.level! - b.level!)
-                  const doneCount = levels.filter((l) => done.has(l.id)).length
-                  const nextLevel = levels.find((l) => !done.has(l.id)) ?? levels[0]
-                  const showcase = levels[0].steps[1]?.fen ?? levels[0].steps[0].fen
-                  return (
-                    <Panel key={sys.id} className="flex gap-3 p-3">
-                      <Link to={`/lessons/${nextLevel.id}`} className="pointer-events-auto w-24 shrink-0 sm:w-28" aria-hidden tabIndex={-1}>
-                        <div className="board-thumb pointer-events-none">
-                          <Board fen={showcase} orientation={sys.side} />
-                        </div>
-                      </Link>
-                      <div className="min-w-0 flex-1">
-                        <Link to={`/lessons/${nextLevel.id}`} className="block">
-                          <div className="text-base font-extrabold leading-tight">{localize(sys.name, lang, `systems.${sys.id}.name`)}</div>
-                          <div className="text-xs font-bold text-fg-3">
-                            {t(sys.side === 'w' ? 'lessons.systems.white' : 'lessons.systems.black')} · {t('lessons.systems.levels', { done: doneCount, total: levels.length })}
-                          </div>
-                          <p className="mt-1 text-sm leading-snug text-fg-2">{localize(sys.tagline, lang, `systems.${sys.id}.tagline`)}</p>
-                        </Link>
-                        <div className="mt-2 flex flex-wrap gap-1.5">
-                          {levels.map((l) => {
-                            const stars = starsOf.get(l.id) ?? 0
-                            return (
-                              <Link
-                                key={l.id}
-                                to={`/lessons/${l.id}`}
-                                title={localize(l.title, lang, `lessons.${l.id}.title`)}
-                                className={`flex min-h-9 items-center gap-1 rounded-ui px-2.5 text-xs font-bold transition-colors duration-150 ${done.has(l.id) ? 'bg-accent/15 text-accent' : l === nextLevel ? 'bg-accent text-white' : 'bg-panel-2 text-fg-2 hover:bg-raise'}`}
-                              >
-                                {t('lessons.level', { n: l.level })}
-                                {done.has(l.id) && stars > 0 && <span className="tabular">{'★'.repeat(stars)}</span>}
-                            {lessonMisses(l.id) > 0 && (
-                              <span className="tabular rounded-full bg-danger px-1.5 text-[11px] text-white" aria-label={t('lessons.fix.waiting', { count: lessonMisses(l.id) })}>
-                                {lessonMisses(l.id)}
+          {FAMILIES.filter((fam) => SYSTEMS.some((s) => s.family === fam)).map((fam) => {
+            const road = SYSTEMS.filter((s) => s.family === fam).map((sys) => {
+              const levels = LESSONS.filter((l) => l.system === sys.id).sort((a, b) => a.level! - b.level!)
+              return { sys, levels, doneCount: levels.filter((l) => done.has(l.id)).length }
+            })
+            const states = pathStates(road.map((r) => ({ passed: r.doneCount > 0, mastered: r.doneCount === r.levels.length && r.levels.length > 0 })))
+            return (
+              <div key={fam} className="mb-3">
+                <h3 className="mb-1.5 text-xs font-bold uppercase tracking-wide text-fg-3">{t(`lessons.systems.family.${fam}`)}</h3>
+                <ol className="grid gap-2 pb-2">
+                  {road.map((r, i) => {
+                    const { sys, levels, doneCount } = r
+                    const state = states[i]
+                    const locked = state === 'locked'
+                    const nextLevel = levels.find((l) => !done.has(l.id)) ?? levels[0]
+                    const showcase = levels[0].steps[1]?.fen ?? levels[0].steps[0].fen
+                    const name = localize(sys.name, lang, `systems.${sys.id}.name`)
+                    return (
+                      <li key={sys.id} className={`flex ${PATH_ZIGZAG[i % PATH_ZIGZAG.length]}`}>
+                        <div className={`flex w-full max-w-xl items-start gap-3 rounded-2xl p-2 pe-4 ${locked ? 'opacity-70' : ''}`}>
+                          <NodeCircle state={state}>
+                            {locked ? (
+                              <LockIcon size={20} weight="bold" className="text-fg-3" />
+                            ) : (
+                              <span className="pointer-events-none absolute inset-0 overflow-hidden rounded-full" aria-hidden>
+                                <Board fen={showcase} orientation={sys.side} />
                               </span>
                             )}
-                              </Link>
-                            )
-                          })}
-                        </div>
-                        {hasDrill(sys.id) && (
-                          // the practice half: the system's lines from move one, replaying every miss
-                          <div className="mt-1.5 flex flex-wrap items-center gap-1.5" data-testid={`drill-${sys.id}`}>
-                            <span className="text-xs font-bold text-fg-3">{t('lessons.drill.title')}</span>
-                            {(['1', '2', 'full'] as const)
-                              .filter((part) => partAvailable(sys.id, part))
-                              .map((part) => (
-                                <Link
-                                  key={part}
-                                  to={`/openings/trainer/${sys.side}?system=${sys.id}&part=${part}`}
-                                  className="flex min-h-9 items-center rounded-ui border border-line px-2.5 text-xs font-bold text-fg-2 transition-colors duration-150 hover:bg-raise"
-                                >
-                                  {t(`lessons.drill.chip.${part}`)}
+                            {state === 'mastered' && (
+                              <span className="absolute -bottom-1 -right-1 grid h-5 w-5 place-items-center rounded-full bg-panel">
+                                <CheckCircle size={18} weight="fill" className="text-accent" />
+                              </span>
+                            )}
+                          </NodeCircle>
+                          <div className="min-w-0 flex-1">
+                            {locked ? (
+                              <>
+                                <div className="text-base font-extrabold leading-tight text-fg-3">{name}</div>
+                                <div className="text-xs text-fg-3">{t('lessons.lockedHint')}</div>
+                              </>
+                            ) : (
+                              <>
+                                <Link to={`/lessons/${nextLevel.id}`} className="block">
+                                  <div className="text-base font-extrabold leading-tight">
+                                    {name}
+                                    {state === 'frontier' && (
+                                      <span className="ml-2 inline-block rounded-full bg-accent/15 px-2 py-0.5 text-xs font-bold whitespace-nowrap text-accent">
+                                        {t('endgames.startHere')}
+                                      </span>
+                                    )}
+                                  </div>
+                                  <div className="flex items-center gap-2 text-xs font-bold text-fg-3">
+                                    <span>
+                                      {t(sys.side === 'w' ? 'lessons.systems.white' : 'lessons.systems.black')} · {t('lessons.systems.levels', { done: doneCount, total: levels.length })}
+                                    </span>
+                                    <PathDots filled={doneCount} total={levels.length} label={t('lessons.systems.levels', { done: doneCount, total: levels.length })} />
+                                  </div>
+                                  <p className="mt-1 text-sm leading-snug text-fg-2">{localize(sys.tagline, lang, `systems.${sys.id}.tagline`)}</p>
                                 </Link>
-                              ))}
-                            {drillMisses(sys.id) > 0 && (
-                              <Link
-                                to={`/openings/trainer/${sys.side}?system=${sys.id}&part=mistakes`}
-                                className="flex min-h-9 items-center gap-1 rounded-ui border-2 border-danger/60 bg-danger/10 px-2.5 text-xs font-extrabold text-fg"
-                                data-testid={`drill-mistakes-${sys.id}`}
-                              >
-                                {t('lessons.drill.chip.mistakes', { count: drillMisses(sys.id) })}
-                              </Link>
+                                <div className="mt-2 flex flex-wrap gap-1.5">
+                                  {levels.map((l, li) => {
+                                    const stars = starsOf.get(l.id) ?? 0
+                                    if (levels.slice(0, li).some((prev) => !done.has(prev.id))) {
+                                      return (
+                                        <span
+                                          key={l.id}
+                                          aria-disabled
+                                          title={t('lessons.lockedHint')}
+                                          className="flex min-h-9 items-center gap-1 rounded-ui bg-panel-2 px-2.5 text-xs font-bold text-fg-3 opacity-70"
+                                        >
+                                          <LockIcon size={12} weight="bold" /> {t('lessons.level', { n: l.level })}
+                                        </span>
+                                      )
+                                    }
+                                    return (
+                                      <Link
+                                        key={l.id}
+                                        to={`/lessons/${l.id}`}
+                                        title={localize(l.title, lang, `lessons.${l.id}.title`)}
+                                        className={`flex min-h-9 items-center gap-1 rounded-ui px-2.5 text-xs font-bold transition-colors duration-150 ${done.has(l.id) ? 'bg-accent/15 text-accent' : l === nextLevel ? 'bg-accent text-white' : 'bg-panel-2 text-fg-2 hover:bg-raise'}`}
+                                      >
+                                        {t('lessons.level', { n: l.level })}
+                                        {done.has(l.id) && stars > 0 && <span className="tabular">{'★'.repeat(stars)}</span>}
+                                        {lessonMisses(l.id) > 0 && (
+                                          <span className="tabular rounded-full bg-danger px-1.5 text-[11px] text-white" aria-label={t('lessons.fix.waiting', { count: lessonMisses(l.id) })}>
+                                            {lessonMisses(l.id)}
+                                          </span>
+                                        )}
+                                      </Link>
+                                    )
+                                  })}
+                                </div>
+                                {hasDrill(sys.id) && (
+                                  <div className="mt-1.5 flex flex-wrap items-center gap-1.5" data-testid={`drill-${sys.id}`}>
+                                    <span className="text-xs font-bold text-fg-3">{t('lessons.drill.title')}</span>
+                                    {(['1', '2', 'full'] as const)
+                                      .filter((part) => partAvailable(sys.id, part))
+                                      .map((part) => (
+                                        <Link
+                                          key={part}
+                                          to={`/openings/trainer/${sys.side}?system=${sys.id}&part=${part}`}
+                                          className="flex min-h-9 items-center rounded-ui border border-line px-2.5 text-xs font-bold text-fg-2 transition-colors duration-150 hover:bg-raise"
+                                        >
+                                          {t(`lessons.drill.chip.${part}`)}
+                                        </Link>
+                                      ))}
+                                    {drillMisses(sys.id) > 0 && (
+                                      <Link
+                                        to={`/openings/trainer/${sys.side}?system=${sys.id}&part=mistakes`}
+                                        className="flex min-h-9 items-center gap-1 rounded-ui border-2 border-danger/60 bg-danger/10 px-2.5 text-xs font-extrabold text-fg"
+                                        data-testid={`drill-mistakes-${sys.id}`}
+                                      >
+                                        {t('lessons.drill.chip.mistakes', { count: drillMisses(sys.id) })}
+                                      </Link>
+                                    )}
+                                  </div>
+                                )}
+                                <Link
+                                  to={`/practice/exam/${sys.id}`}
+                                  className={`mt-1.5 inline-flex min-h-9 items-center gap-1 rounded-ui border px-2.5 text-xs font-extrabold ${(memo?.exams.get(sys.id) ?? 0) >= EXAM_PASS ? 'border-success-strong bg-success-strong/15 text-fg' : 'border-warn/60 bg-warn/10 text-fg'}`}
+                                  data-testid={`exam-${sys.id}`}
+                                >
+                                  <Trophy size={14} weight="fill" className="text-warn" /> {t('practice.exam')}
+                                  {memo?.exams.has(sys.id) && <span className="tabular font-bold text-fg-2">· {t('practice.best', { score: Math.round((memo.exams.get(sys.id) ?? 0) * 100) })}</span>}
+                                </Link>
+                              </>
                             )}
                           </div>
-                        )}
-                        <Link
-                          to={`/practice/exam/${sys.id}`}
-                          className={`mt-1.5 inline-flex min-h-9 items-center gap-1 rounded-ui border px-2.5 text-xs font-extrabold ${(memo?.exams.get(sys.id) ?? 0) >= EXAM_PASS ? 'border-success-strong bg-success-strong/15 text-fg' : 'border-warn/60 bg-warn/10 text-fg'}`}
-                          data-testid={`exam-${sys.id}`}
-                        >
-                          <Trophy size={14} weight="fill" className="text-warn" /> {t('practice.exam')}
-                          {memo?.exams.has(sys.id) && <span className="tabular font-bold text-fg-2">· {t('practice.best', { score: Math.round((memo.exams.get(sys.id) ?? 0) * 100) })}</span>}
-                        </Link>
-                      </div>
-                    </Panel>
-                  )
-                })}
+                        </div>
+                      </li>
+                    )
+                  })}
+                </ol>
               </div>
-            </div>
-          ))}
+            )
+          })}
         </section>
-        {CATEGORIES.filter((cat) => LESSONS.some((l) => l.category === cat)).map((cat) => (
-          <section key={cat} className="mb-5">
-            <h2 className="mb-2 text-base font-extrabold">{t(`lessons.category.${cat}`)}</h2>
-            <Panel className="divide-y divide-line overflow-hidden">
-              {LESSONS.filter((l) => l.category === cat).map((l) => (
-                <Link key={l.id} to={`/lessons/${l.id}`} className="flex items-center gap-3 px-4 py-3.5 transition-colors duration-150 hover:bg-raise">
-                  {done.has(l.id) ? (
-                    <CheckCircle size={24} weight="fill" className="shrink-0 text-accent" />
-                  ) : (
-                    <span className="h-6 w-6 shrink-0 rounded-full border-2 border-raise-2" />
-                  )}
-                  <div className="min-w-0 flex-1">
-                    <div className="font-bold">{localize(l.title, lang, `lessons.${l.id}.title`)}</div>
-                    <div className="truncate text-sm text-fg-3">{localize(l.intro, lang, `lessons.${l.id}.intro`)}</div>
-                  </div>
-                  {done.has(l.id) && (starsOf.get(l.id) ?? 0) > 0 ? (
+        {CATEGORIES.filter((cat) => LESSONS.some((l) => l.category === cat)).map((cat) => {
+          const road = LESSONS.filter((l) => l.category === cat)
+          const states = pathStates(road.map((l) => ({ passed: done.has(l.id), mastered: done.has(l.id) })))
+          return (
+            <section key={cat} className="mb-5">
+              <h2 className="mb-2 text-base font-extrabold">{t(`lessons.category.${cat}`)}</h2>
+              <ol className="grid gap-2 pb-2">
+                {road.map((l, i) => {
+                  const state = states[i]
+                  const locked = state === 'locked'
+                  const stars = starsOf.get(l.id) ?? 0
+                  const circle = (
+                    <NodeCircle state={state}>
+                      {state === 'mastered' ? (
+                        <CheckCircle size={24} weight="fill" className="text-accent" />
+                      ) : locked ? (
+                        <LockIcon size={20} weight="bold" className="text-fg-3" />
+                      ) : (
+                        <span className={`tabular text-lg font-extrabold ${state === 'frontier' ? 'text-accent' : 'text-fg-2'}`}>{i + 1}</span>
+                      )}
+                    </NodeCircle>
+                  )
+                  const meta = (
+                    <span className="grid min-w-0 flex-1">
+                      <span className={`font-bold leading-tight ${locked ? 'text-fg-3' : ''}`}>
+                        {localize(l.title, lang, `lessons.${l.id}.title`)}
+                        {state === 'frontier' && (
+                          <span className="ml-2 inline-block rounded-full bg-accent/15 px-2 py-0.5 text-xs font-bold whitespace-nowrap text-accent">{t('endgames.startHere')}</span>
+                        )}
+                      </span>
+                      <span className="truncate text-sm text-fg-3">{localize(l.intro, lang, `lessons.${l.id}.intro`)}</span>
+                      {locked && <span className="text-xs text-fg-3">{t('lessons.lockedHint')}</span>}
+                    </span>
+                  )
+                  const starsWidget = done.has(l.id) && stars > 0 ? (
                     <span className="flex shrink-0 items-center gap-0.5" aria-label={t('lessons.stars', { count: starsOf.get(l.id) })}>
-                      {[1, 2, 3].map((i) => (
-                        <Star key={i} size={14} weight={i <= (starsOf.get(l.id) ?? 0) ? 'fill' : 'bold'} className={i <= (starsOf.get(l.id) ?? 0) ? 'text-warn' : 'text-fg-3 opacity-40'} />
+                      {[1, 2, 3].map((s) => (
+                        <Star key={s} size={14} weight={s <= (starsOf.get(l.id) ?? 0) ? 'fill' : 'bold'} className={s <= (starsOf.get(l.id) ?? 0) ? 'text-warn' : 'text-fg-3 opacity-40'} />
                       ))}
                     </span>
-                  ) : (
+                  ) : locked ? null : (
                     <span className="tabular text-xs text-fg-3">{l.steps.length}</span>
-                  )}
-                  <CaretRight size={18} className="text-fg-3" />
-                </Link>
-              ))}
-            </Panel>
-          </section>
-        ))}
+                  )
+                  const cls = `flex w-full max-w-xl items-center gap-3 rounded-2xl p-2 pe-4 ${locked ? 'opacity-70' : 'transition-colors hover:bg-raise'}`
+                  return (
+                    <li key={l.id} className={`flex ${PATH_ZIGZAG[i % PATH_ZIGZAG.length]}`}>
+                      {locked ? (
+                        <div className={cls} aria-disabled title={t('lessons.lockedHint')}>
+                          {circle}
+                          {meta}
+                          {starsWidget}
+                        </div>
+                      ) : (
+                        <Link to={`/lessons/${l.id}`} className={cls}>
+                          {circle}
+                          {meta}
+                          {starsWidget}
+                        </Link>
+                      )}
+                    </li>
+                  )
+                })}
+              </ol>
+            </section>
+          )
+        })}
       </div>
     </div>
   )
