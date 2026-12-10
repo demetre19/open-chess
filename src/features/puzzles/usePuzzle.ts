@@ -366,7 +366,28 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     setTutorial({ ...t, ply, san: nx.san })
   }, [puzzle, exitTutorial])
 
-  const actions = { solverColor, onMove, hint, show, showSolution, undoFrozen, hintOrShow, reveal, tutorial, startTutorial, nextTutorialStep, exitTutorial }
+  /** one ply back inside the tutorial: the position is scratch state anyway, so replay from its start */
+  const prevTutorialStep = useCallback(() => {
+    const t = tutorialRef.current
+    if (!t || !puzzle || t.ply === 0) return
+    const target = t.ply - 1
+    const c = new Chess(t.startFen)
+    let last: [string, string] | null = null
+    for (let i = 0; i < target; i++) {
+      const m = playUci(c, puzzle.moves[t.startStep + i])
+      if (!m) return exitTutorial()
+      last = [m.from, m.to]
+    }
+    chess.current = c
+    sync()
+    setLastMove(last)
+    const nx = playUci(new Chess(c.fen()), puzzle.moves[t.startStep + target])
+    if (!nx) return exitTutorial()
+    setShown({ from: nx.from, to: nx.to, san: nx.san })
+    setTutorial({ ...t, ply: target, san: nx.san })
+  }, [puzzle, exitTutorial])
+
+  const actions = { solverColor, onMove, hint, show, showSolution, undoFrozen, hintOrShow, reveal, tutorial, startTutorial, nextTutorialStep, prevTutorialStep, exitTutorial }
   if (puzzle && owner !== puzzle) return { fen: puzzle.fen, lastMove: puzzle.before ?? null, status: 'loading' as PuzzleStatus, highlights: undefined, failed: false, shown: null, frozen: null, ...actions, tutorial: null }
   return { fen, lastMove, status, highlights, failed, shown, frozen: frozen.current, ...actions }
 }

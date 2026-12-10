@@ -495,7 +495,20 @@ export default function LessonPlayer() {
   }, [step, solver, syncStacks])
   const canUndo = !line && stacks.canUndo && (practiceState === 'playing' || practiceState === 'failed')
   const canRedo = !line && stacks.canRedo && practiceState === 'playing'
-  useUndoRedoInput(undo, redo)
+  // one swipe idiom everywhere: left goes backwards, right forwards. In a tutorial it steps
+  // the walkthrough ply by ply; in practice it takes back / replays moves; anywhere else it
+  // walks the lesson's steps — no hunting for the small buttons mid-flow.
+  const swipeBack = () => {
+    if (pz.tutorial) return pz.prevTutorialStep()
+    if (step?.kind === 'practice') return undo()
+    if (stepIdx > 0) goTo(stepIdx - 1)
+  }
+  const swipeFwd = () => {
+    if (pz.tutorial) return pz.nextTutorialStep()
+    if (step?.kind === 'practice') return redo()
+    skip()
+  }
+  useUndoRedoInput(swipeBack, swipeFwd)
 
   const onMove = (from: string, to: string, promotion?: string) => {
     if (!step || state !== 'playing') return

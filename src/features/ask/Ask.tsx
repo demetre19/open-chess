@@ -80,6 +80,14 @@ export function AskHost() {
   const lang = useSettings((s) => s.lang)
   const enabled = useSettings((s) => s.chatAssistant)
   const [open, setOpen] = useState(false)
+  const [pos, setPos] = useState(() => {
+    try {
+      const p = JSON.parse(localStorage.getItem('ask-pos') ?? 'null')
+      if (p && typeof p.x === 'number' && typeof p.y === 'number') return p
+    } catch { /* fresh install */ }
+    return { x: 10, y: 10 }
+  })
+  const btnRef = useRef<HTMLButtonElement>(null)
   const [msgs, setMsgs] = useState<Msg[]>([])
   const [input, setInput] = useState('')
   const logRef = useRef<HTMLDivElement>(null)
@@ -87,6 +95,52 @@ export function AskHost() {
   useEffect(() => {
     logRef.current?.scrollTo({ top: logRef.current.scrollHeight })
   }, [msgs, open])
+
+  useEffect(() => {
+    localStorage.setItem('ask-pos', JSON.stringify(pos))
+  }, [pos])
+
+  // drag-anywhere launcher: press and hold to move it, tap to open. Native listeners on
+  // window so the drag survives the pointer leaving the button mid-move.
+  useEffect(() => {
+    const btn = btnRef.current
+    if (!btn) return
+    const d = { active: false, px: 0, py: 0, x: 0, y: 0, moved: false }
+    const down = (e: PointerEvent) => {
+      d.active = true
+      d.moved = false
+      d.px = e.clientX
+      d.py = e.clientY
+      d.x = pos.x
+      d.y = pos.y
+    }
+    const move = (e: PointerEvent) => {
+      if (!d.active) return
+      const dx = d.px - e.clientX
+      const dy = d.py - e.clientY
+      if (!d.moved && Math.hypot(dx, dy) < 6) return
+      d.moved = true
+      const size = btn.offsetWidth
+      setPos({
+        x: Math.min(Math.max(0, d.x + dx), window.innerWidth - size),
+        y: Math.min(Math.max(0, d.y + dy), window.innerHeight - size),
+      })
+    }
+    const up = () => {
+      if (!d.active) return
+      d.active = false
+      if (!d.moved) setOpen(true)
+    }
+    btn.addEventListener('pointerdown', down)
+    window.addEventListener('pointermove', move)
+    window.addEventListener('pointerup', up)
+    return () => {
+      btn.removeEventListener('pointerdown', down)
+      window.removeEventListener('pointermove', move)
+      window.removeEventListener('pointerup', up)
+    }
+    // the drag snapshot reads pos at press time; re-binding per position is fine — no drag is in flight then
+  }, [pos])
 
   const answer = (question: string) => {
     const hits = matchQuestion(question, lang)
@@ -137,11 +191,12 @@ export function AskHost() {
     <>
       {!open && (
         <button
-          onClick={() => setOpen(true)}
           aria-label={t('ask.title')}
           title={t('ask.title')}
+          ref={btnRef}
           data-testid="ask-open"
-          className="fixed bottom-2.5 right-2.5 z-40 grid h-12 w-12 place-items-center rounded-full bg-accent text-white shadow-lg hover:brightness-110"
+          style={{ right: pos.x, bottom: pos.y, touchAction: 'none' }}
+          className="fixed z-40 grid h-12 w-12 cursor-grab place-items-center rounded-full bg-accent text-white shadow-lg hover:brightness-110 active:cursor-grabbing"
         >
           <ChatCircle size={26} weight="fill" />
         </button>
