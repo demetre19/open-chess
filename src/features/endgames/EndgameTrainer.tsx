@@ -9,6 +9,7 @@ import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
 import { ActionGrid, HintButton } from '../puzzles/PuzzleBoard'
+import { uciArrow } from '../../board/shapes'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
 import { PATTERN_BY_ID, userRole, type EndgamePattern } from './patterns'
 import { useEndgameDrill, type XpPop } from './useEndgameDrill'
@@ -79,6 +80,7 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
           orientation={drill.userColor}
           lastMove={drill.lastMove}
           highlights={withAids(drill.highlights, drill.fen)}
+          shapes={drill.hintArrow?.fen === drill.fen ? [uciArrow(drill.hintArrow.uci, 'green')] : undefined}
           movable={drill.phase === 'playing' ? drill.userColor : 'none'}
           onMove={drill.onMove}
         />

@@ -72,6 +72,8 @@ export interface EndgameDrill {
   canUndo: boolean
   canRedo: boolean
   hint: () => void
+  /** the escalated (second-press) hint arrow, valid only for its own position's FEN */
+  hintArrow: { uci: string; fen: string } | null
 }
 
 const freshScore = (): EndgameScore => ({ xp: 0, combo: 0, bestCombo: 0, successes: 0, failures: 0 })
@@ -95,6 +97,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
   const [fen, setFen] = useState('8/8/8/8/8/8/8/8 w - - 0 1')
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
+  const [hintArrow, setHintArrow] = useState<{ uci: string; fen: string } | null>(null)
   const [userColor, setUserColor] = useState<'w' | 'b'>('w')
   const [elo, setElo] = useState(pattern.baseElo)
   const [score, setScore] = useState<EndgameScore>(freshScore)
@@ -335,7 +338,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     // generateValidated returns the seed of the served position: every seed up to it was consumed
     seedUsed.current = pos.seed
     serveFen(pos.fen, mine)
-  }, [pattern, userColor, clearTimers, later, serveFen])
+  }, [pattern, userColor, clearTimers, serveFen])
   const prepareRef = useRef(prepare)
   prepareRef.current = prepare
 
@@ -467,26 +470,34 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     if (chess.current.turn() !== userColor && !chess.current.isGameOver()) void engineReply(round.current)
   }, [userColor, syncStacks, engineReply])
 
+  // first press marks the piece; the second press on the same position draws the whole move —
+  // green arrow plus the destination square — the same escalation lessons and puzzles use
   const hint = useCallback(() => {
     if (phaseRef.current !== 'playing') return
-    // a hint that arrives after the position moved on is stale
     const asked = chess.current.fen()
     const mine = round.current
+    const escalate = hintArrow?.fen === asked || (highlights?.size ?? 0) > 0
     void sharedEngine()
       .search(asked, { depth: 14 })
       .then((r) => {
-        if (r.bestmove && mine === round.current && chess.current.fen() === asked) {
-          setHighlights(new Map([[parseUci(r.bestmove).from, 'hint-from']]))
+        if (!r.bestmove || mine !== round.current || chess.current.fen() !== asked) return
+        const { from, to } = parseUci(r.bestmove)
+        if (escalate) {
+          setHintArrow({ uci: r.bestmove, fen: asked })
+          setHighlights(new Map([[from, 'hint-from'], [to, 'hint-to']]))
+        } else {
+          setHighlights(new Map([[from, 'hint-from']]))
         }
       })
       .catch(() => undefined)
-  }, [])
+  }, [hintArrow, highlights])
 
   return {
     phase,
     fen,
     lastMove,
     highlights,
+    hintArrow,
     userColor,
     elo,
     score,

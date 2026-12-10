@@ -220,6 +220,7 @@ export default function DrillTrainer() {
   )
   const [openingName, setOpeningName] = useState<string | null>(null)
   const [hintFor, setHintFor] = useState<string | null>(null)
+  const [hintArrowFor, setHintArrowFor] = useState<string | null>(null)
   const [lifetimeXp, setLifetimeXp] = useState(0)
   const sessionStartXp = useRef<number | null>(null)
   useEffect(() => {
@@ -261,9 +262,11 @@ export default function DrillTrainer() {
       own.push(uciArrow(drill.correctArrow, 'green'))
       if (drill.frozen) own.push(uciArrow(drill.frozen.wrong, 'red'))
     }
+    // second hint press: the armed move drawn whole — arrow to its destination square
+    if (hintArrowFor && drill.armed?.uci === hintArrowFor) own.push(uciArrow(hintArrowFor, 'green'))
     // an empty array, never undefined: chessground only wipes drawn shapes when it is told to
     return [...own, ...(vc?.shapes ?? [])]
-  }, [drill.correctArrow, drill.phase, drill.frozen, vc?.shapes])
+  }, [drill.correctArrow, drill.phase, drill.frozen, vc?.shapes, hintArrowFor, drill.armed?.uci])
 
   // a miss inside a variation brings its teaching back next time
   useEffect(() => {
@@ -331,7 +334,7 @@ export default function DrillTrainer() {
             fen={drill.fen}
             orientation={side}
             lastMove={drill.lastMove}
-            highlights={drill.highlights}
+            highlights={hintArrowFor && drill.armed?.uci === hintArrowFor ? new Map([...(drill.highlights ?? []), [drill.armed.uci.slice(0, 2), 'hint-from'], [drill.armed.uci.slice(2, 4), 'hint-to']]) : drill.highlights}
             shapes={shapes}
             movable={canMove ? side : 'none'}
             onMove={drill.onMove}
@@ -389,8 +392,8 @@ export default function DrillTrainer() {
               <div className="pop">
                 <div className="flex flex-wrap items-center gap-2">
                   <p className="text-lg font-bold">{t('openings.yourMove')}</p>
-                  {drill.armed && hintFor !== drill.armed.uci && (
-                    <button className="btn btn-ghost flex items-center gap-1 text-sm text-accent" onClick={() => setHintFor(drill.armed!.uci)}>
+                  {drill.armed && (
+                    <button className="btn btn-ghost flex items-center gap-1 text-sm text-accent" onClick={() => (hintFor === drill.armed!.uci ? setHintArrowFor(drill.armed!.uci) : setHintFor(drill.armed!.uci))}>
                       <Lightbulb size={16} weight="bold" /> {t('openings.drill.hint')}
                     </button>
                   )}
