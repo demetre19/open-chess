@@ -24359,6 +24359,60 @@
         "plan": "Roquez et terminez le développement. Pressez le centre avec vos pièces ; ne forcez pas une prise de pion que leur tour empêche désormais.",
         "watch": "Leur centre conserve de l'espace. La partie n'est pas gagnée : utilisez votre jeu de pièces plus sain avant qu'ils ne se coordonnent."
       }
+    },
+    "beat-caro-kann": {
+      "root": {
+        "you": "Vous jouez les deux cavaliers : pièces rapides, pression centrale, aucun lent débat de pions. Leur réponse décide si vous serrez l'étau ou punissez leur avidité.",
+        "plan": "Vous jouez e4, Cf3 et Cc3. Contre …dxe4, reprenez activement ; contre …d4, écartez-vous et minez ; contre …Fg4, restez solide."
+      },
+      "pin": {
+        "name": "…Fg4 : le clouage",
+        "you": "Ils clouent votre cavalier et espèrent que …Fxf3 endommage vos pions. Ne paniquez pas : le fou a quitté tôt le côté dame.",
+        "plan": "Vous jouez Fe2, en gardant h3 en réserve. Après …e6, d4 et e5 donnent à votre cavalier un fort avant-poste.",
+        "watch": "…Fxf3 est toujours leur menace. Reprenez calmement ; les pions doublés comptent moins que votre centre actif."
+      },
+      "push": {
+        "name": "…d4 : la conquête d'espace",
+        "you": "Ils chassent votre cavalier et prennent de l'espace, mais le pion devient une cible fixe. Vos pièces obtiennent des cases claires tout autour.",
+        "plan": "Vous reculez Ce2, puis vous utilisez c3 pour attaquer le pion avancé. Ne reprenez avec des pièces que si la tactique est sûre.",
+        "watch": "…c5 soutient le pion. Si vous relâchez trop tôt la tension, leur centre survit sans être contesté."
+      },
+      "capture": {
+        "name": "…dxe4 : la prise principale",
+        "you": "Ils prennent le pion que vous avez offert. Votre cavalier revient maintenant au centre avec tempo et atteint c5, d6 et f6.",
+        "plan": "Vous reprenez Cxe4. Contre …Ff5, jouez Cg3, puis h4 pose des questions au fou avant que vos pièces ne débordent le centre.",
+        "watch": "Leur prochain développement choisit la ligne : …Ff5 est solide, …Cd7 négligent et …Cf6 invite la tactique sur la colonne e."
+      },
+      "queen-guard": {
+        "name": "…Dd6 : défense lâche",
+        "you": "Ils défendent le pion avec la dame, mais elle est exposée et le cavalier en c6 est cloué. Vos pièces peuvent regagner le pion proprement.",
+        "plan": "Vous jouez Cexd4. Le cavalier cloué ne peut pas reprendre, le pion avancé tombe et votre avance de développement grandit.",
+        "watch": "Calculez d'abord le clouage. Si le cavalier de c6 défend vraiment encore d4, la même prise peut perdre une pièce."
+      },
+      "central-counter": {
+        "name": "…e5 : le contre lâche",
+        "you": "Ils contre-attaquent au centre mais laissent le pion e5 avec peu de défenseurs. Votre attaque peut punir le pion lâche et leur dame exposée.",
+        "plan": "Vous prenez Cxe5. S'ils reprennent, votre échec de dame ou les tactiques centrales exploitent le roi exposé et les pièces lâches.",
+        "watch": "C'est une tactique, pas un plan positionnel. Recalculez chaque fois que leur cavalier ou leur dame change les défenseurs de e5."
+      },
+      "bishop-outside": {
+        "name": "…Ff5 : le fou orgueilleux",
+        "you": "Ils développent le fou avant de l'enfermer — l'idéal de la Caro. Votre cavalier peut le harceler, car toutes les cases autour de lui sont lâches.",
+        "plan": "Vous jouez Cg3, puis h4 et Ce5. Ne chassez pas sans réfléchir : chaque coup de pion doit aussi gagner du temps sur le fou.",
+        "watch": "…h6 donne h7 au fou. Le fou y semble passif, mais ne donnez pas votre aile roi sans développement."
+      },
+      "nd7-trap": {
+        "name": "…Cd7 : le piège de mat",
+        "you": "Ils bloquent la défense de d6 par leur propre dame. Si le cavalier va ensuite à f6 sans précaution, vos pièces peuvent finir la partie aussitôt.",
+        "plan": "Vous jouez De2. Quand …Cgf6 bloque complètement la dame, Cd6 est mat ; sinon la pression garde leur roi mal à l'aise.",
+        "watch": "Le mat ne fonctionne que parce que e8, d8 et la ligne de la dame sont bloqués. N'apprenez pas le coup sans ses conditions."
+      },
+      "nf6-pressure": {
+        "name": "…Cf6 : attaquez le cavalier",
+        "you": "Ils se développent et attaquent votre cavalier central. L'échange semble naturel, mais votre dame peut utiliser la colonne e avant que leur roi soit en sécurité.",
+        "plan": "Vous jouez De2. Après …Cxe4 Dxe4, centralisez vite et surveillez les tactiques en e6, d6 et sur le roi non roqué.",
+        "watch": "Leur roi est encore au centre. Les coups tranquilles gâchent l'idée : développez-vous avec des menaces avant que la fenêtre ne se ferme."
+      }
     }
   }
 }
