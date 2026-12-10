@@ -3,7 +3,7 @@ import { teachingSquares } from '../lessons/visualAids'
 import { TurnBadge } from '../../board/TurnBadge'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Crown, Fire, Lightning, Lightbulb, ArrowCounterClockwise, ArrowLeft, ArrowUUpLeft, ArrowUUpRight, Repeat, GraduationCap, CaretRight } from '@phosphor-icons/react'
+import { Crown, Fire, Lightning, Lightbulb, ArrowCounterClockwise, ArrowLeft, ArrowUUpLeft, ArrowUUpRight, Repeat, GraduationCap, CaretRight, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
@@ -115,8 +115,20 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
                 </span>
               )}
             </div>
-            <div className="px-4 pt-3">
+            <div className="flex items-center px-4 pt-3">
               <TurnBadge fen={drill.fen} />
+              {drill.tutorial && (
+                <span className="pop ml-auto flex items-center gap-2.5">
+                  {tutUci && (
+                    <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-accent text-white shadow-sm transition-transform active:scale-95" onClick={drill.nextTutorialStep} data-testid="tutorial-next" aria-label={t('endgames.tutorialNext')}>
+                      <CaretRight size={22} weight="bold" />
+                    </button>
+                  )}
+                  <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-line bg-panel-2 text-fg transition-transform active:scale-95" onClick={drill.exitTutorial} data-testid="tutorial-exit" aria-label={t('endgames.tutorialExit')}>
+                    <X size={20} weight="bold" />
+                  </button>
+                </span>
+              )}
             </div>
 
             <div className="border-b border-line px-4 py-2.5 text-sm text-fg-3">
@@ -145,16 +157,6 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
                   ) : (
                     <p className="mt-1 text-lg font-extrabold">{t('endgames.tutorialDone')}</p>
                   )}
-                  <div className="mt-2 flex flex-col gap-2 lg:flex-row">
-                    {tutUci && (
-                      <button className="btn btn-primary min-h-11 flex-1" onClick={drill.nextTutorialStep} data-testid="tutorial-next">
-                        {t('endgames.tutorialNext')} <CaretRight size={18} weight="bold" />
-                      </button>
-                    )}
-                    <button className="btn min-h-11" onClick={drill.exitTutorial} data-testid="tutorial-exit">
-                      {t('endgames.tutorialExit')}
-                    </button>
-                  </div>
                 </div>
               )}
               {drill.phase === 'failed' && drill.failureWhy && (

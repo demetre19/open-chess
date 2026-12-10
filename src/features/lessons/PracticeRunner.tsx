@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import type { DrawShape } from '@lichess-org/chessground/draw'
-import { ArrowRight, Brain, CaretLeft, CheckCircle, Fire, Question, Repeat, Trophy } from '@phosphor-icons/react'
+import { ArrowRight, ArrowUUpLeft, Brain, CaretLeft, CheckCircle, Fire, MagnifyingGlass, Question, Repeat, Trophy } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
@@ -331,7 +331,36 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                     <Question size={16} weight="bold" /> {t('lessons.question')}
                   </span>
                 )}
-                {board.fen && !done && <TurnBadge fen={board.fen} className="mb-2" />}
+                {board.fen && !done && (
+                  <div className="mb-2 flex items-center">
+                    <TurnBadge fen={board.fen} />
+                    {pz.frozen && step.kind === 'puzzle' && (
+                      <span className="pop ml-auto flex items-center gap-2.5">
+                        <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-accent text-white shadow-sm transition-transform active:scale-95" onClick={() => pz.undoFrozen()} data-testid="frozen-undo" aria-label={t('lessons.frozen.undo')}>
+                          <ArrowUUpLeft size={20} weight="bold" />
+                        </button>
+                        <button
+                          className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-line bg-panel-2 text-fg transition-transform active:scale-95"
+                          onClick={() => {
+                            pz.undoFrozen()
+                            pz.show()
+                          }}
+                          data-testid="frozen-show"
+                          aria-label={t('practice.showMe')}
+                        >
+                          <MagnifyingGlass size={20} weight="bold" />
+                        </button>
+                      </span>
+                    )}
+                    {!pz.frozen && step.kind === 'puzzle' && kind !== 'exam' && pz.status === 'playing' && !pz.shown && (
+                      <span className="pop ml-auto flex items-center gap-2.5 lg:hidden">
+                        <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-line bg-panel-2 text-fg transition-transform active:scale-95" onClick={() => pz.show()} data-testid="show-me-top" aria-label={t('practice.showMe')}>
+                          <MagnifyingGlass size={20} weight="bold" />
+                        </button>
+                      </span>
+                    )}
+                  </div>
+                )}
                 <p className="text-lg font-bold">
                   <GlossaryText text={prompt} />
                 </p>
@@ -371,24 +400,9 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                           <GlossaryText text={why} />
                         </p>
                       )}
-                      <div className="mt-2 flex flex-col gap-2 lg:flex-row">
-                        <button className="btn btn-primary min-h-11 flex-1 font-bold" onClick={() => pz.undoFrozen()} data-testid="frozen-undo">
-                          {t('lessons.frozen.undo')}
-                        </button>
-                        <button
-                          className="btn min-h-11 flex-1 font-bold"
-                          onClick={() => {
-                            pz.undoFrozen()
-                            pz.show()
-                          }}
-                          data-testid="frozen-show"
-                        >
-                          {t('practice.showMe')}
-                        </button>
-                      </div>
                     </div>
                   )}
-                  {step.kind === 'puzzle' && !done && !pz.frozen && kind !== 'exam' && <ShowMe shown={pz.shown} logic={why} onShow={pz.status === 'playing' ? pz.show : undefined} />}
+                  {step.kind === 'puzzle' && !done && !pz.frozen && kind !== 'exam' && <ShowMe buttonClassName="max-lg:hidden" shown={pz.shown} logic={why} onShow={pz.status === 'playing' ? pz.show : undefined} />}
                   {done && <TrainerStatus size="sm" tone={wrong ? 'wrong' : 'right'} title={wrong ? t('practice.comesAgain') : t('lessons.quizRight')} />}
                   {done && why && (
                     <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5">

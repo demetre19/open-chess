@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
-import { ArrowRight, ArrowUUpLeft, ArrowUUpRight, CaretLeft, CaretRight, CheckCircle, FastForward, GraduationCap, Lightbulb, Question, Star, Trophy } from '@phosphor-icons/react'
+import { ArrowRight, ArrowUUpLeft, ArrowUUpRight, CaretLeft, CaretRight, CheckCircle, FastForward, GraduationCap, Lightbulb, MagnifyingGlass, Question, Star, Trophy, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, toast } from '../../ui/kit'
@@ -812,7 +812,54 @@ export default function LessonPlayer() {
                     </button>
                   </div>
                 )}
-                {step.kind !== 'concept' && state !== 'stepDone' && <TurnBadge fen={board.fen} className="mb-2" />}
+                {step.kind !== 'concept' && state !== 'stepDone' && (
+                  <div className="mb-2 flex items-center">
+                    <TurnBadge fen={board.fen} />
+                    {state === 'frozen' && step.kind === 'puzzle' && (
+                      <span className="pop ml-auto flex items-center gap-2.5">
+                        <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-accent text-white shadow-sm transition-transform active:scale-95" onClick={() => pz.undoFrozen()} data-testid="frozen-undo" aria-label={t('lessons.frozen.undo')}>
+                          <ArrowUUpLeft size={20} weight="bold" />
+                        </button>
+                        <button
+                          className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-line bg-panel-2 text-fg transition-transform active:scale-95"
+                          onClick={() => {
+                            pz.undoFrozen()
+                            penalty('hints')
+                            pz.show()
+                          }}
+                          data-testid="frozen-show"
+                          aria-label={t('practice.showMe')}
+                        >
+                          <MagnifyingGlass size={20} weight="bold" />
+                        </button>
+                      </span>
+                    )}
+                    {pz.tutorial && state !== 'frozen' && (
+                      <span className="pop ml-auto flex items-center gap-2.5">
+                        {pz.tutorial.ply < pz.tutorial.total && (
+                          <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-accent text-white shadow-sm transition-transform active:scale-95" onClick={() => pz.nextTutorialStep()} data-testid="tutorial-next" aria-label={t('puzzles.tutorialNext')}>
+                            <CaretRight size={22} weight="bold" />
+                          </button>
+                        )}
+                        <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-line bg-panel-2 text-fg transition-transform active:scale-95" onClick={() => pz.exitTutorial()} data-testid="tutorial-exit" aria-label={t('puzzles.tutorialExit')}>
+                          <X size={20} weight="bold" />
+                        </button>
+                      </span>
+                    )}
+                    {step.kind === 'puzzle' && state === 'playing' && !pz.tutorial && (
+                      <span className="pop ml-auto flex items-center gap-2.5 lg:hidden">
+                        {!pz.shown && (
+                          <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-line bg-panel-2 text-fg transition-transform active:scale-95" onClick={() => (penalty('hints'), pz.show())} data-testid="show-me-top" aria-label={t('practice.showMe')}>
+                            <MagnifyingGlass size={20} weight="bold" />
+                          </button>
+                        )}
+                        <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-line bg-panel-2 text-fg transition-transform active:scale-95" onClick={() => pz.startTutorial()} data-testid="tutorial-top" aria-label={t('puzzles.tutorial')}>
+                          <GraduationCap size={20} weight="bold" className="text-accent" />
+                        </button>
+                      </span>
+                    )}
+                  </div>
+                )}
                 <p className="text-lg font-bold">
                   <GlossaryText text={localize(step.text, lang, `lessons.${lesson.id}.steps.${keyIdx}`)} />
                 </p>
@@ -915,22 +962,6 @@ export default function LessonPlayer() {
                           <GlossaryText text={localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
                         </p>
                       ) : null}
-                      <div className="mt-2 flex flex-col gap-2 lg:flex-row">
-                        <button className="btn btn-primary min-h-11 flex-1 font-bold" onClick={() => pz.undoFrozen()} data-testid="frozen-undo">
-                          <ArrowUUpLeft size={18} weight="bold" /> {t('lessons.frozen.undo')}
-                        </button>
-                        <button
-                          className="btn min-h-11 flex-1 font-bold"
-                          onClick={() => {
-                            pz.undoFrozen()
-                            penalty('hints')
-                            pz.show()
-                          }}
-                          data-testid="frozen-show"
-                        >
-                          <Lightbulb size={18} weight="bold" /> {t('practice.showMe')}
-                        </button>
-                      </div>
                     </div>
                   )}
                   {step.kind === 'puzzle' && state !== 'stepDone' && state !== 'frozen' && (
@@ -952,26 +983,17 @@ export default function LessonPlayer() {
                         ) : (
                           <p className="mt-1 text-lg font-extrabold">{t('puzzles.tutorialDone')}</p>
                         )}
-                        <div className="mt-2 flex flex-col gap-2 lg:flex-row">
-                          {pz.tutorial.ply < pz.tutorial.total && (
-                            <button className="btn btn-primary min-h-11 flex-1" onClick={() => pz.nextTutorialStep()} data-testid="tutorial-next">
-                              {t('puzzles.tutorialNext')} <CaretRight size={18} weight="bold" />
-                            </button>
-                          )}
-                          <button className="btn min-h-11" onClick={() => pz.exitTutorial()} data-testid="tutorial-exit">
-                            {t('puzzles.tutorialExit')}
-                          </button>
-                        </div>
                       </div>
                     ) : (
                       <ShowMe
+                        buttonClassName="max-lg:hidden"
                         shown={pz.shown}
                         logic={step.why ? localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`) : null}
                         onShow={state === 'playing' ? () => (penalty('hints'), pz.show()) : undefined}
                       />
                     )}
                     {step.kind === 'puzzle' && state === 'playing' && !pz.tutorial && (
-                      <button className="btn mt-2 min-h-11 w-full justify-start gap-2 text-sm font-bold" onClick={() => pz.startTutorial()} data-testid="tutorial-start">
+                      <button className="btn mt-2 min-h-11 w-full justify-start gap-2 text-sm font-bold max-lg:hidden" onClick={() => pz.startTutorial()} data-testid="tutorial-start">
                         <GraduationCap size={18} weight="bold" className="text-accent" /> {t('puzzles.tutorial')}
                       </button>
                     )}

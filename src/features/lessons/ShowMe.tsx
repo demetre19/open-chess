@@ -24,11 +24,11 @@ export function MethodCard({ text }: { text: string }) {
 }
 
 /** "Show me" before a guess, or the revealed move with its logic after a miss. */
-export function ShowMe({ shown, logic, onShow }: { shown: ShownMove | null; logic: string | null; onShow?: () => void }) {
+export function ShowMe({ shown, logic, onShow, buttonClassName }: { shown: ShownMove | null; logic: string | null; onShow?: () => void; buttonClassName?: string }) {
   const { t } = useTranslation()
   if (!shown)
     return onShow ? (
-      <button className="btn mt-2 min-h-11 w-full justify-start gap-2 text-sm font-bold" onClick={onShow} data-testid="show-me">
+      <button className={`btn mt-2 min-h-11 w-full justify-start gap-2 text-sm font-bold ${buttonClassName ?? ''}`} onClick={onShow} data-testid="show-me">
         <Lightbulb size={18} weight="bold" className="text-warn" /> {t('practice.showMe')}
       </button>
     ) : null
