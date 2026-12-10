@@ -78,6 +78,7 @@ function AnswerCard({ id, onGlossary }: { id: string; onGlossary: () => void }) 
 export function AskHost() {
   const { t } = useTranslation()
   const lang = useSettings((s) => s.lang)
+  const enabled = useSettings((s) => s.chatAssistant)
   const [open, setOpen] = useState(false)
   const [msgs, setMsgs] = useState<Msg[]>([])
   const [input, setInput] = useState('')
@@ -130,6 +131,8 @@ export function AskHost() {
     </div>
   )
 
+  if (!enabled) return null
+
   return (
     <>
       {!open && (
@@ -138,7 +141,7 @@ export function AskHost() {
           aria-label={t('ask.title')}
           title={t('ask.title')}
           data-testid="ask-open"
-          className="fixed bottom-20 right-4 z-40 grid h-12 w-12 place-items-center rounded-full bg-accent text-white shadow-lg hover:brightness-110 lg:bottom-6 lg:right-6"
+          className="fixed bottom-2.5 right-2.5 z-40 grid h-12 w-12 place-items-center rounded-full bg-accent text-white shadow-lg hover:brightness-110"
         >
           <ChatCircle size={26} weight="fill" />
         </button>

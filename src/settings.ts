@@ -67,6 +67,8 @@ export interface Settings {
   playAs: 'any' | 'w' | 'b'
   /** opening sparring: bots steer the game into the user's repertoire lines */
   sparring: boolean
+  /** the Ask chat button: pre-written glossary answers as a teaching aid */
+  chatAssistant: boolean
   /** whose replies the openings drill imitates: masters, or lichess players of a rating band */
   opponentBand: 'masters' | '1200' | '1400' | '1600' | '1800' | '2000' | '2200' | '2500'
   set: (patch: Partial<Omit<Settings, 'set'>>) => void
@@ -106,6 +108,7 @@ export const useSettings = create<Settings>()(
       boardNotes: true,
       playAs: 'any',
       sparring: false,
+      chatAssistant: false,
       opponentBand: 'masters',
       set: (patch) => set(patch),
     }),
