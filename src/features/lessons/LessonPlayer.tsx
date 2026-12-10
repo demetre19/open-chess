@@ -915,7 +915,7 @@ export default function LessonPlayer() {
                           <GlossaryText text={localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
                         </p>
                       ) : null}
-                      <div className="mt-2 flex flex-col gap-2 sm:flex-row">
+                      <div className="mt-2 flex flex-col gap-2 lg:flex-row">
                         <button className="btn btn-primary min-h-11 flex-1 font-bold" onClick={() => pz.undoFrozen()} data-testid="frozen-undo">
                           <ArrowUUpLeft size={18} weight="bold" /> {t('lessons.frozen.undo')}
                         </button>
@@ -952,7 +952,7 @@ export default function LessonPlayer() {
                         ) : (
                           <p className="mt-1 text-lg font-extrabold">{t('puzzles.tutorialDone')}</p>
                         )}
-                        <div className="mt-2 flex flex-col gap-2 sm:flex-row">
+                        <div className="mt-2 flex flex-col gap-2 lg:flex-row">
                           {pz.tutorial.ply < pz.tutorial.total && (
                             <button className="btn btn-primary min-h-11 flex-1" onClick={() => pz.nextTutorialStep()} data-testid="tutorial-next">
                               {t('puzzles.tutorialNext')} <CaretRight size={18} weight="bold" />

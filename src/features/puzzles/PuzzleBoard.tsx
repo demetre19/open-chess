@@ -102,7 +102,7 @@ export function PuzzleActions({ pz, onRetry, children }: { pz: PuzzleState; onRe
           ) : (
             <p className="mt-1 text-lg font-extrabold">{t('puzzles.tutorialDone')}</p>
           )}
-          <div className="mt-2 flex gap-2">
+          <div className="mt-2 flex flex-col gap-2 lg:flex-row">
             {tut.ply < tut.total && (
               <button className="btn btn-primary min-h-11 flex-1" onClick={pz.nextTutorialStep} data-testid="tutorial-next">
                 {t('puzzles.tutorialNext')} <CaretRight size={18} weight="bold" />

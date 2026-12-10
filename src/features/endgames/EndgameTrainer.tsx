@@ -145,7 +145,7 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
                   ) : (
                     <p className="mt-1 text-lg font-extrabold">{t('endgames.tutorialDone')}</p>
                   )}
-                  <div className="mt-2 flex flex-col gap-2 sm:flex-row">
+                  <div className="mt-2 flex flex-col gap-2 lg:flex-row">
                     {tutUci && (
                       <button className="btn btn-primary min-h-11 flex-1" onClick={drill.nextTutorialStep} data-testid="tutorial-next">
                         {t('endgames.tutorialNext')} <CaretRight size={18} weight="bold" />

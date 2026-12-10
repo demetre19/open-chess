@@ -273,7 +273,7 @@ function ExampleSheet({ node, open, onClose, side, lang, system }: { node: Varia
         <p className="mt-3 text-center leading-snug text-fg">
           <GlossaryText text={caption} />
         </p>
-        <div className="mt-3 flex gap-2">
+        <div className="mt-3 flex flex-col gap-2 lg:flex-row">
           <button className="btn min-h-11 flex-1 font-bold" onClick={() => setPly(0)}>
             <ArrowBendUpLeft size={18} weight="bold" /> {t('variations.replay')}
           </button>

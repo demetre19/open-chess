@@ -371,7 +371,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                           <GlossaryText text={why} />
                         </p>
                       )}
-                      <div className="mt-2 flex gap-2">
+                      <div className="mt-2 flex flex-col gap-2 lg:flex-row">
                         <button className="btn btn-primary min-h-11 flex-1 font-bold" onClick={() => pz.undoFrozen()} data-testid="frozen-undo">
                           {t('lessons.frozen.undo')}
                         </button>
