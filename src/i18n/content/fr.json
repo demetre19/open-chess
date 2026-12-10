@@ -21167,11 +21167,13 @@
     },
     "qgd": {
       "term": "Gambit Dame refusé",
-      "what": "Les Noirs conservent d5 en répondant à 2 c4 par 2...e6, construisant un mur solide au centre.",
-      "why": "C'est la réponse la plus fiable au Gambit Dame : les Noirs acceptent un fou enfermé pour un centre inébranlable.",
-      "features": "Le fou clair noir est enfermé par ...e6, donc le plan est ...c5 ou ...b6/...Bb7 ; les Blancs attaquent avec cxd5 et l'attaque minoritaire à l'aile dame.",
+      "what": "Le répertoire des Noirs contre le Gambit Dame après 1.d4 d5 2.c4 e6 : les Noirs tiennent d5, libèrent le fou de f8 et choisissent la percée libératrice — Échange Carlsbad, clouage de Vienne, Semi-Tarrasch ...c5 ou fianchetto Tartakower.",
+      "why": "Vous obtenez une défense saine et durable si vous développez avant de percer : ...c6 et le roque empêchent cxd5, l’attaque minoritaire et e4 de gagner du matériel. La leçon est le moment : chaque percée libératrice ne fonctionne que lorsque vos fous et votre roi sont prêts à l’ouverture du centre.",
+      "features": "Reconnaissez le répertoire du Gambit Dame refusé aux pions noirs en d5/e6 face à Cc3/Fg5/e3/Fd3/Cf3, avec ...Cf6/...Fe7/...O-O/...Cbd7 et le roque avant tout coup de pion libérateur. Dans l’Échange (cxd5 exd5 ...c6), vous obtenez les pions Carlsbad c6/d5 contre c3/d4 : aucune percée ...e5 ni ...c5 n’existe, car vos pions e et c ont disparu ; centralisez donc avec ...Fe7/...Cbd7/...Te8, échangez quand on vous l’offre et répondez à Tb1/a3/b4-b5 par ...a5, ...Fd6 et ...Fg4 (via ...Cf8), frappant Cf3 avec tempo. Si les Blancs jouent Ff4 au lieu de Fg5, rien ne cloue f6 : frappez ...c5 aussitôt (dxc5 Cc6 se développe avec tempo). Dans la Vienne, face au précoce Cf3, clouez Cc3 avec ...Fb4, bloquez Da4+ avec ...Cc6 et prenez ...dxc4 avant tout ...c5 pour que d5 ne reste jamais isolé ; puis ...Fd7/...h6/...b5 s’étend à l’aile dame. Dans la Tartakower contre Fg5, développez ...Fe7 et roquez d’abord, demandez avec ...h6 (Fh4), puis seulement ...b6/...Fb7, en gardant le fou prêt derrière ses pions pour ...c5 ou ...dxc4 — et en nommant d’avance si ...c5 laisse des pions pendants en c5/d5 ou un d5 isolé. L’ordre des coups est le piège : précipiter ...Ff5 avant ...c6 permet Fxf6 et Db3 contre b7 et d5 à la fois, et précipiter ...Fb7 avant ...Fe7/...O-O permet e4! d’ouvrir le centre contre f7 (Ce5, Dg4, Fc4). Les contre-jeux blancs sont e4 avec f3 et l’attaque minoritaire b4-b5 contre c6.",
       "match": [
-        "gambit dame refusé"
+        "gambit dame refusé",
+        "qgd",
+        "gambit dame refusé par les noirs"
       ]
     },
     "qgd-orthodox": {
@@ -21447,12 +21449,14 @@
     },
     "grunfeld-defence": {
       "term": "Défense Grünfeld",
-      "what": "Les Noirs laissent les Blancs construire un grand centre avec 1 d4 Cf6 2 c4 g6 3 Cc3 d5, puis l'attaquent avec les pièces et ...c5.",
-      "why": "C'est une ligne principale hypermoderne : les Noirs cèdent de l'espace mais obtiennent la paire de fous et un rouleau de pions ; les Blancs doivent utiliser le centre avant qu'il ne soit sapé.",
-      "features": "Les ...Fg7 et ...c5 noirs attaquent d4 ; les pions blancs en c4, d4 et e4 sont forts mais peuvent devenir des cibles. Attention à ...Cxc3 et ...Da5+.",
+      "what": "Les Noirs invitent 1.d4 Cf6 2.c4 g6 3.Cc3 d5, laissent les Blancs construire des pions en c4/d4/e4, puis attaquent ce centre rigide avec ...c5, le fou de g7 et ...Cxc3 au lieu de le copier.",
+      "why": "Vous apprenez à gagner par une pression soutenue, pas par avidité : gardez la tension sur d4 avec ...Fg4/...Da5 au lieu de ...cxd4 qui libère les Blancs, et roquez avant l’ouverture du centre. Si vous précipitez ...e5 avant que ...Cc6 ne le défende, dxe5 gagne simplement un pion.",
+      "features": "Reconnaissez-la aux ...Cf6/...g6/...d5 noirs après c4/Cc3 blancs (...Fg7 suivra), et dans l’Échange à cxd5 Cxd5 e4 Cxc3 bxc3 : pions blancs c3/d4/e4 (souvent Fc4/Ce2/Fe3 en défense) contre le fou noir de g7, le pion c5 frappant d4 et ...Cc6 ajoutant un troisième attaquant. Plans noirs : ...Cxc3 avant l’expulsion du cavalier — reculer le perd face à e5, tandis que ...Cb6 n’est que le contre-punch face à Fc4 dans les lignes calmes avec Cf3, où le fou blanc doit dépenser un coup de plus — puis roquez vers la pression avec ...c5, ...Cc6, ...Fg4 clouant Ce2, ...Da5/...Dc7 frappant c3 et ...Tfd8 rejoignant le siège de d4. Contre l’anti-Grünfeld Fg5, contre-attaquez aussitôt par ...Ce4! (Cxe4 dxe4 enfonce un pion dans le camp blanc, puis ...c5 avant qu’ils ne se démêlent) au lieu de défendre passivement ; contre la dame en b3 du Système russe frappant d5 et b7, répondez ...dxc4! — leur dame reprend hors-jeu — roquez et réétendez-vous avec ...b6/...Fb7 ou ...c5. Pièges d’ordre : ...e5 prématuré avant l’appui de ...Cc6 ou ...c5 perd face à dxe5 sans reprise, mais une fois Cc6 garde e5, la percée est saine et d5 n’expulse le cavalier qu’en e7 (via f5) ; saisir ...cxd4 libère les pièces blanches et centralise leur reprise. Les Blancs contrent par la retenue e3/Cf3, Fc4 chassant ...Cb6 ou le long roque : vous frappez quand même d4 avant la consolidation, ou vous saisissez vous-même l’espace ...e5 si les Blancs restent tranquilles.",
       "match": [
         "défense grünfeld",
-        "défense grunfeld"
+        "défense grunfeld",
+        "grünfeld",
+        "grunfeld"
       ]
     },
     "grunfeld-exchange": {
@@ -21742,12 +21746,14 @@
     },
     "benoni-modern": {
       "term": "Benoni moderne",
-      "what": "Les Noirs répondent à 1 d4 Nf6 2 c4 c5 3 d5 e6, laissant aux Blancs un avantage d'espace pour attaquer avec ...b5 et la majorité à l'aile dame.",
-      "why": "C'est un combat asymétrique tranchant : les Blancs attaquent à l'aile roi, les Noirs à l'aile dame. Savoir quelle majorité de pions est la plus rapide décide la partie.",
-      "features": "...a6, ...b5 et ...Re8 des Noirs frappent à l'aile dame ; le plan e4, Bd3 et h3/g4 des Blancs attaque le roi. Surveillez le blocus ...Nbd7/...Ne5.",
+      "what": "Les Noirs répondent à 1.d4 Cf6 2.c4 e6, frappent ...c5, et après d5 exd5 cxd5 acceptent le coin blanc en d5 contre une majorité à l’aile dame, la retenue ...d6 et la pression du fianchetto depuis g7.",
+      "why": "Vous n’êtes pas à l’étroit par accident : vous vendez de l’espace contre une cible fixe. Vous apprenez à préparer ...b5 avec ...a6/...Tb8/...Ce5 avant la consolidation blanche, et à passer au jeu central Semi-Benoni si dxc5 libère la tension.",
+      "features": "Reconnaissez la Benoni moderne à ...e6/...c5, d5 exd5 cxd5 ...d6, puis ...g6/...Fg7/...O-O, le coin blanc en d5 (et e4 s’il est joué) face aux pions noirs a7/b7/c5. Plans noirs : ...a6 comme un ressort chargé, ...Tb8 chargeant le pion b derrière elle, ...Cbd7 en route vers e5 ou ...Ce8-c7 soutenant ...b5 et dégageant la diagonale de g7, et ...Te8 contre e4. Percez avec ...b5! à l’heure : même a4/a5 essayant de la geler crée un crochet en passant — axb6 Txb6 laisse la tour sur la colonne b ouverte, puis ...b4/...c4 suivent. Contre le large centre e4, ...Ce5! saute sur la case que votre pion e échangé a libérée, frappant Cc4 avant le contact de pions. L’ordre est discipline : roquez avant de toucher l’aile dame, laissez le fou du fianchetto presser d4/c3, et si les Blancs libèrent la tension par dxc5, changez de caractère (Semi-Benoni) — ...Fxc5, roque rapide, ...d5 frappant le centre, ...a6 assurance contre Cb5 — au lieu de vous accrocher à un coin qui n’existe plus. Pièges : Fxb5?? perd le fou face à ...axb5 car le pion en a6 garde secrètement la percée ; e5 prématuré avant développement perd un pion face à ...dxe5, et ...Cxd5! liquide alors (Dxd5 Dxd5 Cxd5 Fxe5) ; en Semi-Benoni, b4 avant de développer se heurte à ...Fxb4!. Les Blancs contrent par e4/Fd3/h3, le détour Cc3-c4 et la retenue a4-a5 : vous répondez en sapant les pions fixes avec les pièces d’abord, les pions ensuite.",
       "match": [
         "benoni moderne",
-        "moderne benoni"
+        "moderne benoni",
+        "benoni",
+        "défense benoni"
       ]
     },
     "benoni-czech": {
@@ -21903,13 +21909,13 @@
     },
     "trompowsky-attack": {
       "term": "Attaque Trompowsky",
-      "what": "Les Blancs jouent 2 Bg5 après 1 d4 Nf6, développant le fou et préparant à l'échanger contre le cavalier.",
-      "why": "C'est un système anti-Indienne pratique : les Blancs évitent la théorie des lignes principales et jouent e4, mais cèdent la paire de fous.",
-      "features": "Le fou blanc en g5 cloue/échange le cavalier f6 ; les Noirs jouent ...Ne4, ...d5 ou ...c5. Les plans e4 et c4 sont typiques.",
+      "what": "Les Blancs jouent 1.d4 Cf6 2.Fg5 aussitôt, interrogeant le cavalier de f6 avant le développement normal : les Noirs doivent l’expulser avec ...Ce4, bloquer avec ...d5/...e6, le chasser avec ...h6/...c5, ou permettre le dommage structurel de Fxf6.",
+      "why": "Vous évitez la théorie principale indienne et forcez les Noirs à payer chaque réponse — paire de fous ou pions f doublés, un tempo perdu avec ...Ce4/f3, ou un cavalier cloué. Vous acceptez aussi la facture : b2 pend face à ...c5/...Db6 et f3 bloque la case favorite de Cg1.",
+      "features": "Reconnaissez-la à d4 plus Fg5 au deuxième coup, avant Cf3/Cc3, le fou regardant f6 — et, une fois ...e6 libère e7, clouant ce cavalier contre la dame en d8. Contre ...Ce4 expulsant le fou, battez-vous en Ff4 (actif, surveillant e5, pouvant revenir en g5), puis f3 expulse le cavalier et e3 prépare e4 ; souvenez-vous que f3 coûte à Cg1 sa case, le cavalier passe donc souvent par e2 ou h3. Si les Noirs ignorent le clouage avec ...d5, échangez Fxf6 gxf6 : les pions f doublés et la couverture royale affaiblie sont la récompense durable de votre paire de fous ; jouez ensuite e3 solide et frappez c4! contre le point fixe d5 avant que ...c6 ne s’organise. Si ...g6 invite au fianchetto, Fxf6 exf6 endommage l’abri avant même ...Fg7. Si ...c5 pousse à la place, ...Db6 demande si b2 est défendu ou vendu pour le développement et un large centre. Subtilités d’ordre : après ...e6 le clouage est réel, donc e4! l’exploite aussitôt — un cavalier cloué capturant perd la dame face à Fxd8! Rxd8, tandis que ...Dxf6 évite les pions doublés au prix de l’espace central. Pièges : ...Cxc3!? semble doubler vos pions c, mais bxc3 ouvre la colonne b, renforce le centre et les Noirs ont dépensé trois coups de cavalier ; ...Dxc3+ reçoit Dd2! (bloque et attaque à la fois), et la gloutonnerie ...Dxa1 perd la dame face à Dd1! ; ...e5 prématuré après e3 perd un pion face à Fxe5 car Ff4 contrôle e5 ; roquer derrière les pions f doublés permet Dh5! de commencer l’attaque, avec ...dxc4 Fxc4 reprenant avec tempo en f7.",
       "match": [
-        "attaque Trompowsky",
-        "Trompowsky",
-        "Trompovsky"
+        "attaque trompowsky",
+        "trompowsky",
+        "trompovsky"
       ]
     },
     "trompowsky-pseudo": {
@@ -22159,13 +22165,14 @@
     },
     "kings-indian-attack": {
       "term": "Attaque est-indienne",
-      "what": "Les Blancs construisent une Est-indienne inversée avec Cf3, g3, Fg2, O-O et d3, puis jouent e4.",
-      "why": "C'est un système universel : les Blancs obtiennent un roi sûr et un plan clair e4, mais doivent éviter un jeu passif si les Noirs prennent de l'espace.",
-      "features": "Les pions blancs en d3/e4 et le fou en g2 ; ...c5 et ...b6 noirs. Les plans Cbd2/Te1 et e5 sont typiques.",
+      "what": "Un système de flanc blanc construit comme une coquille flexible — e4, d3, Cd2, Cf3, g3/Fg2 et roque — jouable contre les structures française, Pirc et bien d’autres Noirs avant que les Blancs ne choisissent e5, d4 ou une attaque à l’aile roi.",
+      "why": "Vous ne mémorisez pas un seul tunnel de coups : la même coquille répond à ...e6/...d5, ...dxe4 ou un ordre Pirc ...g6, puis vous choisissez le coup que la structure noire permet. Coquille d’abord, choix central ensuite, attaque enfin — toujours dans cet ordre.",
+      "features": "Reconnaissez l’Attaque est-indienne à la chaîne de pions d3/e4, aux cavaliers en d2/f3, au fou en g2, au roi roqué et aux pièces en route vers Te1/De2, Ff4 ou Ch4-f5. L’ordre des coups est la flexibilité même : d3 soutient e4 sans bloquer vos pièces, Cd2 protège e4, se place devant les dames et peut contourner par Cf1-h2-g4, tandis que g3/Fg2 garde le roi d’abord et espionne la grande diagonale. Choisissez le coup central selon la structure noire : contre un centre français ...e6/...d5, une fois ...c5/...Cc6 engagé le cavalier, jouez c3 puis e5! — un coin gagnant de l’espace avec tempo sur Cf6 et fixant le centre pour donner du temps à votre attaque de flanc (crochet h4, Ff4 visant le roi, Ch4-f5 regardant g7/h6/e7). Contre une coquille Pirc ...d6/...g6 gardant déjà e5, ne forcez pas e5 dans le mur : gardez la coquille, jouez c3 et frappez d4 — surtout si les Noirs dépensent un tempo en ...b5/...c5 — en reprenant cxd4 vers un large centre sain si échange il y a. Si les Noirs prennent ...dxe4, reprenez dxe4 calmement et gardez tous vos rêves d’attaque ; n’échangez jamais Cxe4 vers la passivité. Les pièges punissent l’avidité et l’impatience : les retraites type ...Fg6 laissent fou (Fd6) et cavalier (Cf6) précisément sur les cases que e5 fourche à la fois, sauvant une seule pièce ; un glouton Cxe4 est empoisonné — Ce5! crée des menaces, les fous s’échangent en b7, Df3 frappe f7 et le cavalier libre pendant que les Noirs abandonnent la tour en a8 ; et le modèle de Fischer montre la finale quand l’abri est surchargé : le coin e5 survit, Ff6, Dg5, puis Dxh7+! hxg6+ Th8 mat. Précipiter d4 avant la coquille marche dans les tactiques ...dxe4, et lancer le pion h avant que e5 ne fixe le centre permet aux Noirs d’interrompre avec des échanges ...d4/...dxe4 au lieu de courir contre vous au flanc.",
       "match": [
         "attaque est-indienne",
         "attaque est indienne",
-        "aei"
+        "aei",
+        "kia"
       ]
     },
     "nimzo-larsen-attack": {
@@ -22285,24 +22292,26 @@
     },
     "ruy-lopez": {
       "term": "Espagnole",
-      "what": "L'ouverture 1.e4 e5 où les Blancs développent le fou en b5 et font pression sur le cavalier qui défend e5.",
-      "why": "Elle pose une question aux Noirs dès le troisième coup et garde le centre blanc flexible, ce qui permet de presser longtemps sans affaiblir votre roi.",
-      "features": "On la reconnaît au Fb5 qui attaque le cavalier c6. Les Blancs construisent avec c3, d4 et O-O ; les Noirs choisissent ...a6 puis ...Cf6 ou ...d6. Le fou recule souvent en a4 ou b3, et la colonne a cache le piège de l'Arche de Noé, où ...c5 et ...c4 peuvent piéger le fou.",
+      "what": "Le système des Blancs 1.e4 e5 qui développe Cf3 et joue Fb5, clouant le cavalier c6 qui défend e5 au lieu de gagner le pion tout de suite. Le fou est préservé en a4/b3 pendant que vous roquez, placez Te1 derrière e4 et préparez le levier c3–d4.",
+      "why": "Il transforme une ouverture calme en long étranglement : vous gardez la sécurité du roi et la pression sur e5, donc vous pouvez améliorer votre position lentement pendant vingt coups au lieu de mémoriser des pièges.",
+      "features": "Reconnaissez-la au Fb5 clouant Cc6 contre e5, aux pions e4/c3/d4, au fou en a4 puis b3, à Cf3, Te1 et au petit roque ; les Noirs demandent souvent ...a6, répondue par Fa4 qui maintient le clouage. Vos plans : roquer avant d'ouvrir le centre, Te1 renforçant e4, c3 puis d4, Cd2–Cf1 améliorant le cavalier derrière la chaîne, et le développement des fous une fois les Noirs engagés. Ils contreattaquent par ...Cf6 attaquant e4 (roquez d'abord — ...Cxe4 est jouable, puis frappez d4 et utilisez Te1), la coquille fermée ...d6/...Fe7, la Classique ...Fc5 visant f2, le Schliemann ...f5, la Steinitz Moderne ...d6 ou les idées Marshall ...d5. L'ordre des coups est la discipline : retraite Fa4 après ...a6, préservez le fou en b3 après ...b5, et n'échangez pas en c6 simplement parce que le clouage tente. Pièges : l'Arche de Noé, où après ...d6, d4, ...b5, Fb3, ...Cxd4, ...c5 et ...c4 piègent le fou si la dame capture avec négligence ; les ruptures ...exd4 répondues par c3 sapant le pion ; et le Schliemann ...e4 surétendu si vous répondez exf5, Cc3, Cd4 et roquez calmement.",
       "match": [
         "ruy lopez",
         "ruy lópez",
-        "ouverture espagnole"
+        "ouverture espagnole",
+        "partie espagnole"
       ]
     },
     "berlin-defence": {
       "term": "Défense Berlin",
-      "what": "La ligne de la Ruy Lopez 3...Nf6, qui invite à un échange précoce en e5 et souvent à un échange de dames.",
-      "why": "Elle donne aux Noirs une structure solide et évite les lentes manœuvres de la Ruy fermée, ce qui convient aux joueurs qui préfèrent des plans clairs et des finales.",
-      "features": "Après 4.O-O Nxe4 5.d4 Nd6 6.Bxc6 dxc6 7.dxe5 Nf5 8.Qxd8+ Kxd8, le roi noir est en sécurité et la paire de fous compense les pions c doublés. Les Blancs essaient Rd1, h3 et une majorité à l'aile roi ; les Noirs visent ...Ke7, ...Be7 et ...Ne7.",
+      "what": "La réponse des Noirs à l'Espagnole par 3...Cf6, qui contre-attaque e4 au lieu de demander au fou avec ...a6. Après 4.O-O Cxe4 5.d4 Cd6 6.Fxc6 dxc6 7.dxe5 Cf5 8.Dxd8+ Rxd8, elle devient la finale du Mur de Berlin.",
+      "why": "Vous abandonnez le roque, mais gardez la paire de fous, un mur solide et peu de cibles pour l'adversaire ; vous évitez donc les lentes manœuvres de l'Espagnole fermée et obtenez un plan de finale clair.",
+      "features": "Reconnaissez-la à ...Cf6 au lieu de ...a6, ...Cxe4 après O-O, ...Cd6 retreatant avec tempo sur Fb5 (pas ...Cxd4 clouant votre cavalier contre votre roi), Fxc6 dxc6 acceptant les pions c doublés, ...Cf5 centralisant, et les dames échangées par Rxd8. Vos plans noirs dans le Mur : ...Fd7, marcher le roi par ...Re7/...Rc8, développer ...Fe7, contenir la majorité blanche à l'aile roi par ...h5/...b6, puis libérer la position par la rupture ...c5, ...a5-a4 et les échanges de tours. Les Blancs essaient Td1+ (Re8), h3, Cc3 et leur majorité plus saine. Contre la Berlin Ouverte 5.Te1 Cd6 6.Cxe5 Fe7 7.Ff1 Cxe5 8.Txe5 O-O, bloquez la colonne e par ...Fe7, roquez hors du clouage et frappez la tour libre par ...Ff6/d4. Contre 4.d4 immédiat, répondez ...Cxd4!? 5.Cxd4 c6 attaquant Fc4, puis ...exd4 et ...d5. Pièges : capturer tôt en e5 par dxe5 permet ...Cxb5 de gagner le fou avec tempo ; les lignes gourmandes avec De2 permettent ...Cg5 et ...Cd4 frappant dame et cavalier ; et craindre l'échange de dames dans le Mur est une erreur — le roi en d8/c8 est en sécurité quand les dames quittent l'échiquier.",
       "match": [
         "défense berlin",
         "berlin",
-        "variante berlin"
+        "variante berlin",
+        "mur de berlin"
       ]
     },
     "marshall-attack": {
@@ -22606,14 +22615,15 @@
       ]
     },
     "petrov-defence": {
-      "term": "Défense Petrov",
-      "what": "L'ouverture 1.e4 e5 2...Cf6, où les Noirs contre-attaquent e4 au lieu de défendre e5.",
-      "why": "Elle est solide et tend vers la nulle au plus haut niveau, adaptée aux joueurs qui veulent neutraliser l'initiative blanche sans défense passive.",
-      "features": "Après 3.Cxe5 d6 4.Cf3 Cxe4 5.d4 d5, les Noirs obtiennent une structure symétrique. Le léger avantage d'espace blanc est difficile à convertir ; évitez 3...Cxe4 qui perd sur 4.De2.",
+      "term": "Défense Petroff",
+      "what": "La ligne noire 1.e4 e5 2...Cf6 (la Petroff, aussi orthographiée Petrov), qui contre-attaque e4 au lieu de défendre e5. Après 3.Cxe5 d6 4.Cf3 Cxe4, le centre se dispute en symétrie et les Noirs visent une finale saine et solide.",
+      "why": "Vous interrogez d'abord le cavalier blanc par ...d6, vous échangez en c3 en laissant des pions c doublés comme atout à long terme, et vous neutralisez l'avantage du premier coup sans défense passive.",
+      "features": "Reconnaissez-la au miroir ...Cf6 et à ...d6 interrogeant le cavalier en e5 avant ...Cxe4 — l'ordre des coups est toute l'ouverture. La ligne principale moderne est 5.Cc3 Cxc3 6.dxc3 Fe7 7.Ff4 O-O 8.Dd2 Cd7 9.O-O-O Cc5 : échangez au lieu de reculer, roquez court, réacheminez le cavalier b8 par d7, et répondez à Ff4 par ...Cc5 frappant le camp blanc, ou au grand roque adverse par le contre-jeu ...c5 à l'aile dame. Contre 3.d4 jouez le choix de Dhopade 3...Cxe4! 4.dxe5 d5 ancrant le cavalier (jamais le passif ...exd4), puis après 5.Cbd2 Cxd2 6.Dxd2 c5! frappez la chaîne blanche avant sa consolidation ; si les Blancs serrent par c4, poussez ...d4. La classique 5.d4 d5 6.Fd3 Fd6 7.O-O O-O 8.c4 c6 garde un centre complet avec le soutien ...c6 et les choix ...Ca6/...Ff5. Contre 3.Cc3 ou 3.Fc4, répondez par le clouage ...Fb4!? ou par ...Cxe4/...Cxc3 dxc3 avec ...f6 et ...d5 rapides. Pièges : le prématuré 3...Cxe4 perd un tempo contre 4.De2 ; le Stafford 3...Cc6 est rejeté — répondez calmement 4.Cxc6 dxc6 5.d3 ; et prendre e4 après Fc4 sans préparer ...f6 laisse les Blancs ouvrir des lignes avant que votre cavalier soit en sécurité.",
       "match": [
+        "défense Petroff",
+        "Petroff",
         "défense Petrov",
-        "Petrov",
-        "défense Petroff"
+        "Petrov"
       ]
     },
     "petrov-classical": {
@@ -22988,13 +22998,14 @@
     },
     "smith-morra-gambit": {
       "term": "Gambit Smith-Morra",
-      "what": "Le gambit sicilien 2.d4 cxd4 3.c3, où les Blancs offrent un pion pour ouvrir les lignes.",
-      "why": "Les Blancs obtiennent un développement rapide et une attaque directe pour un pion ; c'est donc une arme pratique contre la sicilienne.",
-      "features": "Après 3...dxc3 4.Cxc3, les Blancs jouent Fc4, De2 et O-O-O ; les Noirs peuvent accepter ou refuser avec ...Cf6. Les colonnes c et d ouvertes sont la compensation des Blancs.",
+      "what": "Le gambit antisicilien des Blancs 1.e4 c5 2.d4 cxd4 3.c3 : si les Noirs acceptent par ...dxc3, les Blancs reprennent Cxc3, gagnant les colonnes c et d ouvertes, Fc4 visant f7 et une avance de développement pour un pion.",
+      "why": "Vous achetez du temps et attaquez avant le roque noir : placez Td1 face à d6, protégez e4 par De2 et pressez par Fe3 — le pion du gambit est le prix de l'initiative, pas un truc bon marché.",
+      "features": "Reconnaissez-le à 2.d4 cxd4 3.c3 dxc3 4.Cxc3, Cf3 couvrant e5, Fc4 sur la diagonale f7, le petit roque, De2 protégeant e4 et reliant les tours, puis Td1 regardant d6 et Fe3 ajoutant la pression. La ligne principale Classique est 5...Cc6 6.Cf3 d6 7.Fc4 e6 8.O-O Cf6 9.De2 Fe7 10.Td1 e5 11.Fe3 : les Noirs doivent jouer ...e5 pour arrêter votre rupture e5, mais laissent d6 en arrière et d5 faible pour vos cavaliers. La Défense Chicago répond ...e6, Fc4 a6, Cf3 b5, Fb3 d6, O-O Cc6, De2 Fe7, Td1 Ta7 Fe3 Td7 — les Noirs blindent d6 par la manœuvre de tour, alors testez-la par Ca4 attaquant b6 et c5 plutôt qu'un dispositif stéréotypé. La variante Sibérienne (...e6, Fc4 Cf6, O-O Dc7, Cb5 Db8) rencontre e5 a6 Cd6+ Fxd6 exd6, ouvrant la colonne e contre un roi encore au centre. Si les Noirs refusent par 3...d6, prenez 4.cxd4 Cf6 5.Cc3 g6 pour un petit avantage stable d'espace, et contre ...d5 transposez par exd5 Dxd5 cxd4 Cc6 attaquant la dame avec tempo. Pièges : e5 prématuré avant le développement permet ...e6 de bloquer votre fou ; roquer avec négligence perd e4 contre ...Cxe4 avec les idées de clouage et de fourchette ...d5 ; et rechasser le pion trop tôt gaspille l'avance — développez Fc4, roquez, De2, Td1 d'abord.",
       "match": [
         "gambit Smith-Morra",
         "gambit Morra",
-        "Smith-Morra"
+        "Smith-Morra",
+        "Morra"
       ]
     },
     "grand-prix-attack": {
@@ -23385,9 +23396,9 @@
     },
     "alekhine-defence": {
       "term": "Défense Alekhine",
-      "what": "L'ouverture 1...Cf6, où les Noirs invitent les Blancs à pousser e5 puis attaquent la chaîne de pions.",
-      "why": "C'est une défense provocatrice et déséquilibrée : les Noirs concèdent de l'espace mais obtiennent des pièces actives, donc elle convient aux joueurs qui aiment contre-attaquer.",
-      "features": "Après 2.e5 Cd5, les Noirs jouent ...d6 et ...Cb6 ; les Blancs jouent d4 et c4. Le pion e5 est une cible, et le cavalier noir en d5 est la pièce clé.",
+      "what": "La défense noire 1...Cf6 qui provoque 2.e5 Cd5 : les Blancs construisent un large centre avec d4 et c4, et les Noirs sapent le coin e5 par ...d6, ...c6/...g6 et la rupture libératrice ...c5.",
+      "why": "Vous concédez de l'espace contre des pièces actives et des lignes ouvertes : e5 devient une cible fixe à attaquer, et chaque pion avancé par les Blancs pour chasser votre cavalier laisse des trous sombres derrière.",
+      "features": "Reconnaissez-la à ...Cf6 défiant e4, au cavalier expulsé se centralisant en d5 (un poste fort, pas une retraite honteuse), aux pions blancs e5/d4/c4 et à la coquille Kengis des Noirs : ...g6, fianchetto ...Fg7, ...c6 soutenant d5, ...O-O, ...Fe6 défiant Fc4, puis ...Cd7, parfois ...Cxe5, et ...c5. La ligne principale est 4.Cf3 dxe5 5.Cxe5 g6 6.Fc4 c6 7.O-O Fg7 8.Te1 O-O 9.Fb3 Fe6. L'ordre compte : si les Blancs reprennent 5.dxe5, passez à ...Fg4! clouant Cf3, le cavalier défendant le pion faible e5, et après h3 Fxf3 Dxf3 jouez ...e6. S'ils provoquent par c4, échangez ...Cb6/...Cxc3 doublant les pions c, occupez le centre par ...d5, frappez ...c5 contre d4 et échangez les dames par ...Dxd1+ quand cela gagne proprement le pion e5 (Fxe5). Contre 3.Cc3 Cxc3 4.bxc3 d5 ou 4.dxc3 d5, étendez-vous par ...c5 et ...b5 à l'aile dame. Pièges : les lignes gourmandes avec Df3 (...g6, Df3, ...e6, c4, ...Cb4, Dxb7) laissent la dame errer ; chasser c5 dans la Poursuite (...Cb6, c5, Cd5) ne fait que ramener votre cavalier à son poste idéal pendant que la chaîne blanche s'étend trop ; et précipiter ...Cd7 pour chasser le roi avant le fianchetto perd la patience qui fait fonctionner la coquille.",
       "match": [
         "alekhine",
         "défense alekhine"
@@ -23425,9 +23436,9 @@
     },
     "scandinavian-defence": {
       "term": "Défense Scandinave",
-      "what": "L'ouverture 1...d5, où les Noirs contestent immédiatement e4.",
-      "why": "C'est une défense solide et facile à apprendre : les Noirs obtiennent un développement rapide et un plan clair, même si la sortie prématurée de la dame coûte du temps.",
-      "features": "Après 2.exd5 Dxd5, les Noirs jouent ...Cf6, ...c6 et ...Ff5 ou ...Fg4 ; les Blancs jouent Cc3 et d4. La dame est la pièce clé, et les Noirs doivent éviter de perdre du temps avec elle.",
+      "what": "La défense noire 1...d5 : après 2.exd5 Dxd5 et 3.Cc3 Da5, les Noirs acceptent une sortie précoce de la dame pour un développement rapide et ouvert, en général ...Cf6, ...c6, le fou hors de la chaîne, et seulement ensuite ...e6.",
+      "why": "Vous échangez le centre et terminez le développement avant la consolidation blanche : le marché est des lignes ouvertes et des pièces actives, mais seulement si vous ne capturez jamais goulûment des pions avec la dame.",
+      "features": "Reconnaissez-la à ...d5 défiant e4 immédiatement, Dxd5 reprenant au centre, Cc3 gagnant le tempo contre la dame et la retraite Da5 — active, pas à la maison — pour que la dame ne bloque plus vos pièces mineures. Vos plans noirs : ...Cf6 attaquant e4, ...c6 avant ...e6 contrôlant d5 et ouvrant la diagonale de retraite a5–c7, le fou hors de la chaîne par ...Ff5 ou le clouage ...Fg4 contre Cf3 (quand les Blancs retardent Cc3), puis ...e6, ...Cge7/...Cc6 et le roque. La ligne principale est 4.d4 Cf6 5.Cf3 c6 6.Fc4 Ff5 7.Fd2 e6 ; le centre Viking répond à Fc4 par ...Fg4, f3 Ff5, Ce2 e6, Fd2 Db6. Contre 3.d4, répondez par le gambit ...e5! : 4.dxe5 Dxd1+ 5.Rxd1 Cc6 6.Ff4 Cge7 échange les dames avec échec pour que les Blancs perdent le roque, tandis que 4.Cc3 Fb4 clouant laisse Fd2 briser le clouage avant Da5. Pièges : le gourmand ...Dxb2 après a3 ou après Fb3, Da3, Cb5 piège la dame dans le coin ; les retraites passives de dame qui évitent le développement perdent un autre tempo contre Fd2/Cd5 ; et jouer ...e6 avant de donner de l'air aux fous enterre le fou c8 — développement d'abord, structure ensuite.",
       "match": [
         "scandinave",
         "défense scandinave",
@@ -25052,7 +25063,7 @@
       "term": "Vaincre l'anglaise",
       "what": "La réponse noire à 1.c4 : la traiter comme une sicilienne inversée avec …e5, …Cf6, …d5 et …Cc6, en frappant d5 et c3.",
       "why": "Il vous donne un plan tout prêt contre une ouverture flexible : prenez le centre par …d5, clouez c3 par …Ab4 et punissez le jeu lent du fianchetto.",
-      "features": "On le reconnaît aux pions noirs e5/d5, au cavalier c6, au fou e7 ou b4, contre c4/g3/Ag2 blancs. Plans noirs : …d5 frappant le flanc, …Cb6 défiant le cavalier de d5, …Ab4 clouant c3, …e4 quand la tactique le permet, et …Ae7/…O-O. Plans blancs : Cc3/g3/Ag2, d4, l'expansion b4 et Cd5. Ordre : …e5 d'abord, puis …d5 avant que les Blancs ne consolident d4, et …Ab4 seulement quand le clouage fonctionne. Pièges : punir Dxd5 par Cxd5, …b5 contre une expansion aveugle, et les sauts de cavalier hasardeux.",
+      "features": "On le reconnaît aux pions noirs e5/d5, aux cavaliers f6/c6 et au fou e7 ou b4, contre c4, Cc3 et le fianchetto blanc g3/Fg2. Plans noirs : traiter 1.c4 comme une sicilienne inversée — frapper …d5 aussitôt, exploiter cxd5 par la reprise de cavalier …Cxd5/…Cf6 puis …Cb6 (jamais la dame, qui devient cible), …Fb4 clouant Cc3 dans les Quatre Cavaliers, et …e4 seulement quand il attaque Cf3 et gagne un tempo. Plans blancs : pression Cc3/g3/Fg2 sur d5 par la grande diagonale, centralisation d4, expansion b4 et sauts lâches Cd5. Ordre : …e5 d'abord, …d5 avant la consolidation de d4 par les blancs, le clouage …Fb4 avant …e4. Pièges : l'appât de la reprise par la dame (Dxd5 ? perd un tempo face à …Cb6) ; …e4 ! chassant Cf3 — après Cg5, …Cxd5 et si cxd5, …Dxg5 gagne une pièce ; les sauts précoces Cd5 sont lâches, donc …e4 attaque f3 pendant que le cavalier de d5 est isolé.",
       "match": [
         "vaincre l'anglaise",
         "anti-anglaise",
@@ -25063,7 +25074,7 @@
       "term": "Vaincre l'italienne",
       "what": "La réponse noire à l'italienne : répondre à Ac4 par …Cf6 et …Ac5, jouer …d6/…O-O et frapper le centre c3–d4 par …d5 ou …Cxe4.",
       "why": "Vous apprenez que le centre italien coûte du temps : contre-attaquez au centre, rendez du matériel si nécessaire, et ne défendez jamais passivement contre les astuces sur f7.",
-      "features": "On le reconnaît à …Cf6/…Ac5/…d6/…O-O contre Ac4/c3/d4. Plans noirs : …d5 contre un d4 précoce, …Cxe4 suivi de …d5, …Ca5/…c6 pour émousser le fou, et la ligne des Deux Cavaliers …Ca5/…c6. Plans blancs : le Pianissimo d3, c3/d4, le Foie Frit avec Cg5 et l'Evans b4. Ordre : …Cf6 avant …Ac5 dans les Deux Cavaliers, et …d6 soutient …O-O comme …d5. Pièges : le Traxler …Axf2+, …Cxd5 contre le Foie Frit, et …Dg5 contre le Shilling de Blackburne.",
+      "features": "On le reconnaît aux noirs …Cf6/…Fc5/…d6/…O-O contre les blancs Fc4/c3/d4 (ou d3). Plans noirs : répondre au centre par …d5 (après exd5, …Ca5 chassant le fou plutôt qu'une reprise routinière) ou …Cxe4 suivi de …d5 ; …Ca5/…c6 émousse Fc4 dans les Deux Cavaliers ; dans l'Evans, prendre b4 puis contre-attaquer au centre par …d5/…e5 plutôt que défendre passivement. Plans blancs : le Pianissimo d3/c3, le Foie Frit Cg5, la vitesse de l'Evans b4 et les pièges sur f7. Ordre : …Cf6 avant …Fc5 dans les Deux Cavaliers, …d6 soutient le roque et …d5, …Ca5 avant la consolidation blanche. Pièges : le Traxler …Fxf2+ ! — après Rxf2, …Cxe4+ regagne du matériel, le roi blanc au centre ; …Cxd5 contre le Foie Frit ; …Dg5 contre le Shilling de Blackburne ; une défense passive du pion Evans laisse le développement blanc parler.",
       "match": [
         "vaincre l'italienne",
         "anti-italienne",
@@ -25074,7 +25085,7 @@
       "term": "Vaincre la viennoise",
       "what": "La réponse noire à la viennoise : répondre à f4 par …d5, désamorcer Dh5 par …Cxe4/…Cd6, et rester actif contre les structures tranquilles.",
       "why": "Il vous apprend à répondre à l'agression par le contre-jeu central : le f4 de la viennoise affaiblit le roi, et …d5/…Cxe4 transforment ce coût en votre initiative.",
-      "features": "On le reconnaît à Cc3/f4 blancs, à la dame en f3 ou h5, contre …Cf6/…d5/…Ae7. Plans noirs : …d5 contre f4, …f5 et …Ae7 contre le gambit, …Cxe4/…Cd6 contre Dh5 (le Frankenstein–Dracula), et …d6/…O-O contre Cf3. Plans blancs : fxe5, d4, Dg3 et le filet de dame. Ordre : …d5 immédiatement contre f4, et …Cxe4 seulement quand …d5 suit. Pièges : …d5 fourchette après un Cxe4 imprudent, et …Dd4/…Dxf2+ dans la ligne de la copie.",
+      "features": "On le reconnaît aux blancs Cc3/f4 (ou Fc4), à la dame f3/h5 et à Cf3, contre …Cf6/…d5/…Fe7/…Cc6 noirs. Plans noirs : répondre à f4 par …d5 aussitôt (fxe5 …Cxe4, puis …f5 nourrissant le cavalier au lieu de reculer) ; contre Fc4 jouer …Cxe4 ! — si les blancs reprennent, …d5 fourche fou et cavalier regagnant la pièce avec un large centre ; contre Dh5 (Frankenstein–Dracula) reculer …Cd6 calmement frappant Fc4 et couvrant f7 ; contre Cf3/g3 calme jouer …Cc6/…Fb4 clouant Cc3, …d5 saisissant le centre avant le réveil de Fg2, et …O-O. Plans blancs : fxe5, d4, Dg3 et le filet de dame sur e5/f7. Ordre : …d5 immédiatement contre f4, …Cxe4 seulement quand …d5 suit aussitôt (ne jamais retarder la fourchette), …Cd6 avant de paniquer sur Dh5. Pièges : …exf4 est l'appât espéré — e5 repousse votre cavalier en arrière ; accepter le pion f laisse les blancs construire d4/e5 pendant que votre roi reste lâche ; Dxe5+ semble effrayante, mais …De7 fait coûter un tempo de développement au raid de dame blanc.",
       "match": [
         "vaincre la viennoise",
         "anti-viennoise",
@@ -25085,7 +25096,7 @@
       "term": "Vaincre la Caro-Kann",
       "what": "Le plan blanc contre la Caro-Kann : les Deux Cavaliers avec Cf3 et Cc3, Ae2 contre le clouage, d4 et e5, puis Cg5 frappant e6/f7 affaiblis.",
       "why": "Il montre comment punir une défense solide en refusant son scénario tranquille : gagnez de l'espace avec e5, échangez le bon fou noir et jouez contre le mur c6/d5.",
-      "features": "On le reconnaît à Cf3/Cc3 blancs, aux pions e4/d4/e5, au Ae2 et au Cg5, contre c6/d5/e6 noirs et le clouage …Ag4. Plans blancs : Ae2 évite d'affaiblir h3 et permet au cavalier de reprendre, d4 n'entre qu'avec soutien, e5 chasse Cf6 et lui retire f6/d6, et Cg5 vise e6/f7 ; si le roi noir reste au centre, la colonne e devient un filet de mat. Plans noirs : …dxe4 et …Cf6/…Cd7, …Axf3 pour abîmer les pions, …c5 contre d4 et …Ae7/…O-O. Ordre : Cf3 avant Cc3, Ae2 avant d4 si clouage, et e5 avant que les Noirs se libèrent par …c5. Pièges : l'étau …Axf3 noir et les filets Cg5/Cd6 blancs dès que la colonne e s'ouvre.",
+      "features": "On le reconnaît aux cavaliers blancs f3/c3, aux pions e4/d4/e5, à Fe2 et Cg5, contre le mur noir c6/d5, le clouage …Fg4 et …e6. Plans blancs : Cf3 puis Cc3 attaque d5 et prépare Cxe4 si les noirs prennent ; Fe2 répond à …Fg4 en se développant (h3 reste en réserve) et permet la reprise du cavalier en e2 ; d4 n'entre que soutenu, puis e5 chasse …Cf6 et lui retire f6/d6 ; Cg5 vise e6/f7, et contre …Ff5, h4–h5 poursuit le fou vers h7. Plans noirs : …dxe4, …Fxf3 pour endommager les pions, …c5 contre d4, …d4 dépassant Cc3, et …Fe7/…O-O complétant le mur. Ordre : les cavaliers avant d4, Fe2 avant d4 contre le clouage, e5 avant que …c5 ne libère les noirs. Pièges : la tenaille noire clouage-échange (…Fg4, …Fxf3, …dxe4 laisse des pions doublés) ; Cd6# blanc quand …Cf6 bloque la colonne e et que e7 est cloué par De2 ; Cxf7 forçant le roi dehors pour Dxe6+/Df7# ; et Da4 clouant Cc6, donc …e5 ne peut défendre le pion …d4.",
       "match": [
         "vaincre la caro-kann",
         "contre la caro-kann",
@@ -25096,7 +25107,7 @@
       "term": "Vaincre le Gambit de Dame",
       "what": "La réponse noire au Gambit de Dame : prendre c4 et le rendre à vos conditions, tenir d5 par …c6/…e6, puis frapper d4 par …c5 ou …dxc4.",
       "why": "Il enseigne à affronter une ouverture de pression par des plans concrets plutôt que par la défense passive, et à gérer l'attaque de minorité Carlsbad par …Ce4.",
-      "features": "On le reconnaît aux pions noirs d5/c6/e6, …dxc4 et …b5, …Ae7/…O-O, …Cbd7 et …Tc8, contre le Ag5 blanc et son pion c4. Plans noirs : …dxc4 quand Axc4 coûte un temps aux Blancs, …b5 gagnant de l'espace, …c5 contre d4 (le Tarrasch), …Ce4 contre l'attaque de minorité, et échanger les bonnes pièces. Plans blancs : l'attaque de minorité b4–b5, le e4 central et le pion d isolé. Ordre : …dxc4 après que le fou blanc s'est engagé, …c6 avant …e6 si le fou doit rester libre, et …Ce4 avant que b5 n'arrive. Pièges : la prise prématurée c5 blanche, la tentante capture en e4 et les clouages sur le cavalier f6.",
+      "features": "On le reconnaît aux pions noirs d5/c6/e6, à …Fe7/…Cbd7/…O-O et à la pression Tc1 sur c6, contre le clouage Fg5 blanc et son pion c4. Plans noirs : prendre c4 et le rendre à vos conditions — …dxc4 est le plus fort après Fd3, quand Fxc4 coûte encore un tempo aux blancs, suivi de …b5 gagnant de l'espace et chassant le fou ; tenir d5 par …c6/…e6, frapper d4 par …c5 (Tarrasch), échanger par le Lasker …Cxe7 en positions serrées, et répondre à l'attaque minoritaire Carlsbad par …Ce4. Plans blancs : l'attaque minoritaire b4–b5, le e4 central, le clouage Fg5 et le pion dame isolé après les échanges. Ordre : …e6/…c6 solidifient avant …dxc4 ; …dxc4 après l'engagement de Fd3 ; …Ce4 avant que b5 ne tombe ; roquer avant d'ouvrir le centre. Pièges : le pion b5 empoisonné — …cxb5 gagne une pièce car b5 est défendu par c6 et couvert par un mat du fond sur e1 ; les raids avides …Db6/…Dxb2 ; et la prise prématurée c5 des blancs perdant le centre.",
       "match": [
         "vaincre le gambit de dame",
         "contre le gambit de dame",
@@ -25107,7 +25118,7 @@
       "term": "Vaincre la Slave",
       "what": "La réponse blanche à la Slave : la Slave lente avec e3, cxd5, Db3 et Ab5+, qui fixe d5, échange le bon fou noir et rompt par e4.",
       "why": "Il montre comment attaquer une structure solide en fixant son pion faible et en utilisant la colonne c et la rupture e4, au lieu de laisser …b5–…c4 piéger votre fou.",
-      "features": "On le reconnaît aux pions blancs d4/c4/e3, Cf3/Cc3, Ab5+ ou Ac4 et Db3, contre d5/c6 noirs et Af5. Plans blancs : cxd5 pour fixer d5 comme cible, Db3 frappant b7 et d5, Ab5+ pour échanger le cavalier c6 ou forcer …Cc6, Ac2 reculant devant …c4, et e4 comme rupture libératrice. Plans noirs : …Af5 avant …e6, …dxc4 avec …b5–…c4 piégeant le fou, …e6/…Ae7/…O-O et …Cbd7. Ordre : e3 d'abord garde la Slave lente, cxd5 avant que les Noirs consolident, et Ac2 avant l'arrivée de …c4. Pièges : le piège à fou …b5–…c4, …Db6 échangeant les dames et les sauts …Ce4.",
+      "features": "On le reconnaît aux pions blancs d4/c4/e3, à Cf3/Cc3, Db3/Fb5+ ou Fc4, contre d5/c6 noirs et …Ff5. Plans blancs : la Slave lente — e3 d'abord, cxd5 fixe d5 comme cible, Db3 frappe b7/d5, Dxb6 échange les dames et les noirs reprennent avec le pion a, des pions b doublés devenant des cibles ; Fb5+ échange le cavalier c6 ou force …Cc6, Fc2 recule devant …b5–…c4, et e4/e5 est la percée centrale. Plans noirs : …Ff5 avant …e6, …dxc4 avec …b5–…c4 piégeant le fou, …e6/…Fe7/…O-O, la Schlechter …g6/…Fg7 et …Cbd7. Ordre : e3 garde la Slave lente, cxd5 avant la consolidation noire, Fc2 avant l'arrivée de …c4. Pièges : le piège à fou …b5–…c4 en b3 ; Dxd5 ?? perd la dame face à …Fxc2+/…Cc6 (Dxb6 est le vrai échange) ; et Ce5 plantant un cavalier contre un …Cc6 passif.",
       "match": [
         "vaincre la slave",
         "contre la slave",
@@ -25118,7 +25129,7 @@
       "term": "Vaincre la Française",
       "what": "La réponse blanche à la Française : le Tarrasch avec 3.Cd2, qui soutient e4, laisse c3 libre et évite le clouage …Ab4, puis échange en d5 pour attaquer le pion isolé.",
       "why": "Il montre comment faire payer un mur solide : évitez le clouage, laissez aux Noirs un pion d5 sans partenaire et contrôlez la case devant lui.",
-      "features": "On le reconnaît à Cd2/Cgf3 blancs, aux pions e4/d4, au Ab5 et au roque, contre e6/d5/c5 noirs. Plans blancs : exd5 pour fixer le pion d5 isolé, Ab5 pour presser, dxc5 et Cb3 pour bloquer la case devant lui, et le jeu sur la colonne e et la diagonale h7. Plans noirs : …Da5+ pour fourcher, …cxd4 pour ouvrir le centre, …Cge7/…Ad6 pour développer et …f6 contre e5. Ordre : Cd2 avant Cf3 évite …Ab4, exd5 seulement quand la reprise laisse un isolé, et c3 reste libre pour le pion. Pièges : la fourchette …Da5+ noire et les attaques blanches sur la colonne e et h7.",
+      "features": "On le reconnaît aux blancs Cd2/Cgf3, aux pions e4/d4, au Fb5 et au petit roque, contre e6/d5/c5 noirs. Plans blancs : 3.Cd2 soutient e4, garde c3 libre pour le pion et évite …Fb4 ; exd5 fixe le pion d5 isolé, Fb5 fait pression, dxc5 échange vers le pion dame isolé, Cb3 bloque la case devant l'isolé, et la colonne e plus la diagonale a8–h1 vers h7 ouvrent des routes d'attaque. Plans noirs : …cxd4 ouvrant le centre, la fourchette …Da5+, le développement …Cge7/…Fd6, …f6 contre e5, et …dxe4/…Cf6 échangeant vers la structure Rubinstein. Ordre : Cd2 avant Cf3 évite le clouage ; exd5 seulement quand la reprise laisse un isolé ; c3 reste libre. Pièges : la fourchette noire …Da5+ — après un Fg5 précoce, Fd2 …De5 frappe les deux cavaliers ; la géométrie blanche Cb5 sur la diagonale a4–e8 quand la dame noire reprend en f6.",
       "match": [
         "vaincre la française",
         "contre la française",
@@ -25129,7 +25140,7 @@
       "term": "Vaincre l'Est-indienne",
       "what": "La réponse blanche à l'Est-indienne : le verrou Classique avec d5 qui ferme le centre, Ce1–d3 qui réorganise, et un plan à l'aile dame avant la tempête noire.",
       "why": "Il enseigne à exploiter un avantage d'espace avec patience : fermez le centre, réorganisez la pire pièce et courez à l'aile dame au lieu de paniquer quand …f5 arrive.",
-      "features": "On le reconnaît aux pions blancs d5/e4/c4, Ae2/Ae3 et Ce1–d3, contre …e5/…f5, Ag7 et Ce7/Cd7 noirs. Plans blancs : d5 pour fermer le centre, Ce1–d3 pour défendre et libérer des pièces, l'expansion b4/c5 à l'aile dame, exf5 ou h3 contre la tempête, et Ae3 pour échanger le fou de cases noires. Plans noirs : …f5–f4 et …g5–g4, les réorganisations …Cf6/…Cd7 et …c5/…e6 pour ouvrir le centre contre le verrou. Ordre : d5 avant que les Noirs jouent …f5, Ce1 avant la tempête et Ae3 avant les astuces …Cg4. Pièges : …Cxe4/…Dh4+ contre Ah6, les sacrifices …g3 et la percée blanche à l'aile dame.",
+      "features": "On le reconnaît aux pions blancs e4/d4/c4/d5, aux fous e2/e3, au cavalier e1–d3 et au petit roque, contre …e5/…f5, Fg7 et …Cc6/…Cd7/…Ce7 noirs. Plans blancs : d5 ferme le centre avant la tempête ; Ce1–d3 libère les pièces et soutient e4/c4 ; l'expansion b4/c5 à l'aile dame rivalise avec …f5–f4/…g5–g4 des noirs ; exf5 ou h3/f3 répondent à une tempête prématurée, et Fe3 échange le fou de cases noires. Plans noirs : …f5/…f4, …g5/…g4, …c5/…e6 rouvrant contre le verrou, …Ca6/…Cg4 harcelant Fe3, et …Cf6 se regroupant. Ordre : d5 avant …f5, Ce1 avant la tempête, Fe3 avant …Cg4. Pièges : …Cxe4/…Dh4+ contre une défense lâche (Fh6) ; les sacrifices …g3 ; et la percée blanche à l'aile dame si les noirs ignorent c5.",
       "match": [
         "vaincre l'est-indienne",
         "contre l'est-indienne",
@@ -25140,7 +25151,7 @@
       "term": "Vaincre la Nimzo-indienne",
       "what": "La réponse blanche à la Nimzo : 4.Dc2 et a3, qui garde les pions sains, gagne la paire de fous et joue sur la colonne c et au centre.",
       "why": "Il montre comment refuser le marché de la Nimzo : si vos pions restent sains, les deux fous deviennent une arme à long terme et les pions de l'aile dame noirs des cibles.",
-      "features": "On le reconnaît à Dc2, a3 et Dxc3 blancs, Ae2/O-O et l'expansion b4/e4, contre …Axc3, …b6/…Ab7 et …d6/…Cbd7 noirs. Plans blancs : a3 pour forcer l'échange à vos conditions, Dxc3 pour reprendre, l'expansion b4 et e4, la pression sur la colonne c et Ch3/Ae2 contre …Ce4/…f5. Plans noirs : …c5/…Ca6, …Ce4–…f5 asphyxiant le fou, …d5 et …e5. Ordre : Dc2 avant a3, a3 seulement après …O-O, et b4 avant que les Noirs bloquent c5. Pièges : l'appât …c5–…Ca6, l'étau …Ce4–…f5 et les dégâts structurels …Axc3.",
+      "features": "On le reconnaît à la Dc2, a3/Dxc3, Fe2, Cf3 et l'expansion b4, contre …Fxc3, …b6/…Fb7, …d6/…Cbd7 noirs. Plans blancs : 4.Dc2 puis a3 force l'échange à vos conditions, Dxc3 garde les pions sains et gagne la paire de fous ; expansion b4 et e4, pression sur la colonne c, et Ch3/Fe2 contre …Ce4/…f5 étouffant le fou. Plans noirs : …c5 avec …Ca6 chassant c5, l'étau …Ce4–…f5, …d5 et …e5. Ordre : Dc2 avant a3, a3 après …O-O est le plus sûr, b4 avant que les noirs ne bloquent c5. Pièges : le filet blanc b4 ! piégeant …Ca6 (…Cxb4 cxb4 gagne une pièce) ; …Ce4/…f5 noir avec …Dh4 menaçant le mat en h2 si e3/Ch3 est négligé ; les dégâts structurels …Fxc3 si a3 arrive tard.",
       "match": [
         "vaincre la nimzo-indienne",
         "contre la nimzo-indienne",
@@ -25151,7 +25162,7 @@
       "term": "Vaincre la Sicilienne",
       "what": "La réponse blanche à la Sicilienne : 2.c3, qui soutient d4, répond à …cxd4 par cxd4 et évite la théorie de la Sicilienne ouverte.",
       "why": "Un seul coup vous donne un centre complet et sort les Noirs de leurs lignes préparées ; vous apprenez à reconnaître le pion dame isolé, la chaîne avec e5 et le mur style française.",
-      "features": "On le reconnaît aux pions blancs e4/d4, au pion c3 échangé, à Cf3/Cc3 et Ae2, contre …d5/…Cc6/…Ag4/…e6 noirs. Plans blancs : exd5 et d4 pour l'isolé, e5 contre …Cf6, Ac4/Ab3 contre …Cc6, et les pièges Da4+/Ab5+. Plans noirs : …d5, …Cf6 avec …Cd5, …e6, le piège à fou …c4 et la chasse à la dame …Da4+. Ordre : c3 au deuxième coup, d4 avant que les Noirs bloquent, et Cf3 avant e5. Pièges : le piège à fou …c4, …Da4+, et la fourchette Da4+, le piège matériel Ab5+ et le mat du cavalier errant blancs.",
+      "features": "On le reconnaît aux pions blancs e4/d4 (pion c échangé en d4), à Cf3/Cc3 et Fe2, contre …d5/…Cc6/…Fg4/…e6/…Da5 noirs. Plans blancs : 2.c3 soutient d4, donc …cxd4 est repris par cxd4 et vous gagnez un centre complet sans la théorie de la Sicilienne ouverte ; exd5/d4 crée l'isolé, e5 chasse …Cf6, Fc4/Fb3 contre …Cc6 et les pièges Fb5+. Plans noirs : …d5, …Cf6 avec …Cd5, …e6, le piège à fou …c4 et la chasse à la dame …Da5+. Ordre : c3 au deuxième coup, d4 avant le blocage noir, Cf3 avant e5. Pièges : le …c4 noir piégeant le fou et …Da4+ (Fe2 calme sauve le fou) ; la fourchette blanche Da4+ gagnant le cavalier e4, Fb5+ forçant …Dd7 Fxd7+ puis Cxf7+ fourchette roi-tour, et Dxf7# quand le cavalier noir erre de f6 en g6.",
       "match": [
         "vaincre la sicilienne",
         "contre la sicilienne",
@@ -25162,7 +25173,7 @@
       "term": "Vaincre la Hollandaise",
       "what": "La réponse blanche à la Hollandaise : g3 et Ag2 sur la grande diagonale, c4 et d5 pour verrouiller le centre, et le jeu à l'aile dame contre les cases noires affaiblies par …f5.",
       "why": "Il montre comment punir un système de flanc agressif : …f5 concède e5 et les cases noires, donc verrouillez d5, échangez les fous de cases noires et développez-vous à l'aile dame.",
-      "features": "On le reconnaît aux pions blancs d4/c4, au fianchetto Ag2, à Cf3/Cc3 et au verrou d5, contre …f5/…Cf6/…g6/…Ag7 ou …e6/…d5. Plans blancs : d5 verrouille e6/c6, l'expansion b3/a4/b4 à l'aile dame, Ag5/Ae3 pour échanger le fou de cases noires, dxe5 contre …e5 et b5 contre …Dh5/…g5. Plans noirs : la rupture …e5, …De8/…Cc6, l'attaque …Dh5 et …g5, et le …Ce4 du Stonewall. Ordre : g3 avant c4, d5 avant que les Noirs jouent …e5, et b3 pour garder le fou. Pièges : …Cxe4 quand e4 est faible, …g4 contre h3, et dxe5 qui gagne un pion quand …e5 est prématuré.",
+      "features": "On le reconnaît aux pions blancs d4/c4, au fianchetto Fg2, à Cf3/Cc3 et au verrou d5, contre …f5 avec …g6/…Fg7 ou …e6/…d5. Plans blancs : g3/Fg2 sur la grande diagonale punit les cases noires qu'affaiblit …f5 (surtout e5) ; d5 verrouille e6/c6 ; expansion ailière b3/a4/b4–b5, b5 frappant c6 pendant que la dame noire erre en h5 ; Fg5/Fe3 échangent les fous de cases noires ; dxe5 gagne du matériel contre un …e5 prématuré. Plans noirs : la percée …e5, le regroupement …De8/…Cc6, l'attaque …Dh5/…g5, le …Ce4 du Stonewall et …d6/…Cbd7 consolidant. Ordre : g3 avant c4, d5 avant …e5, b3/garder Fg2 avant les pièges …Dh5. Pièges : g4 blanc piège la dame en h5 après …Dh5 (b5 ouvre l'aile entre-temps) ; dxe5 ouvre la colonne d pendant que le roi noir est encore au centre ; …Ce4 noir quand e4 est lâche.",
       "match": [
         "vaincre la hollandaise",
         "contre la hollandaise"
@@ -25172,7 +25183,7 @@
       "term": "Vaincre la Pirc",
       "what": "La réponse blanche à la Pirc : la Pirc fianchetto avec g3, Ag2, Cge2, h3 et Ae3, un verrou souple qui garde le centre solide et la grande diagonale pour vous.",
       "why": "Il montre comment priver la Pirc de son contre-jeu : gardez un centre solide au lieu de vous étendre, verrouillez avec d5 et utilisez la grande diagonale et l'aile dame.",
-      "features": "On le reconnaît aux pions blancs e4/d4, au fianchetto Ag2, à Cge2, h3/Ae3 et au roque, contre …d6/…g6/…Ag7/…e5/…Cc6/…Te8 noirs. Plans blancs : h3 arrête …Ag4, Ae3 soutient d4 et prépare d5, Cxd4 après …exd4, le verrou d5 et le jeu à l'aile dame. Plans noirs : …e5 contre d4, …exd4 et la pression …Te8, …c6/…b5–…b4, …Ag4 échangeant le cavalier et …Cbd7. Ordre : g3 avant Cf3 pour garder la grande diagonale, Cge2 pour laisser f4/d4 flexibles, et h3 avant …Ag4. Pièges : l'appât …b5–…b4, …Ag4, et le verrou blanc e5/d5.",
+      "features": "On le reconnaît aux pions blancs e4/d4, au fianchetto Fg2, à Cge2, h3/Fe3 et au petit roque, contre …d6/…g6/…Fg7/…e5/…Cc6/…Te8 noirs. Plans blancs : garder le centre solide plutôt que s'étendre ; h3 arrête …Fg4 clouant Cge2 contre la dame (si …Fxe2, Dxe2 garde e4 défendu) ; Fe3 soutient d4 et garde d5 en réserve ; Cxd4 après …exd4 protège e4 ; e5 est la percée centrale punissant le jeu d'aile. Plans noirs : …e5 contre d4, pression …exd4/…Te8, expansion …c6/…b5–…b4, le clouage …Fg4 et …Cbd7. Ordre : g3 avant Cf3 garde la grande diagonale, Cge2 garde f4/d4 flexibles, h3 avant …Fg4, roquer avant de relâcher la tension. Pièges : …b5–…b4 chassant Cc3 — répondez e5 avant que …b4 ne tombe ; le clouage …Fg4 — répondez h3 puis e5 ; relâcher la tension tôt par d5 avant de mettre le roi en sécurité.",
       "match": [
         "vaincre la pirc",
         "contre la pirc"
@@ -25182,7 +25193,7 @@
       "term": "Vaincre le Stonewall",
       "what": "La réponse noire au Stonewall : frapper d4 par …c5, défier le Ad3 attaquant par …Ad6 et exploiter le trou e4 que les pions e3/f4 blancs laissent derrière eux.",
       "why": "Il montre comment désamorcer une structure d'attaque fixe : échangez le fou qui vise h7, fixez d4 comme cible et installez une pièce en e4 avant que l'attaque n'arrive.",
-      "features": "On le reconnaît aux pions blancs d4/e3/f4, au Ad3, à Cf3/Cd2, contre …d5/…e6/…c5/…Ad6/…b6 et le roque noirs. Plans noirs : …c5 contre d4, …cxd4 et …Axd3 pour retirer l'attaquant, …Ce4/…Cd7 vers e4, …b6/…Ab7 et …f5/…e5 au bon moment. Plans blancs : Ce5, Tf3–h3, Df3/Dh5, Axh7+ et g4. Ordre : …c5 avant que le mur blanc soit complet, …Ad6 avant …b6, et …Ce4 seulement si e4 est vraiment un trou. Pièges : le cadeau grec Axh7+ et la tempête g4 ; les tactiques …Cxe4 contre un centre faible.",
+      "features": "On le reconnaît aux pions blancs d4/e3/f4 (+c3), au Fd3 visant h7, à Cf3/Cd2 et au petit roque, contre …d5/…e6/…c5/…Fd6/…b6 noirs et leur roque. Plans noirs : frapper …c5 en d4 aussitôt (avant que les blancs ne complètent le mur), échanger en d4 par …cxd4 laissant un pion d4 isolé fixé comme cible ; …Fd6 (ou …Ff5 avant que …e6 n'enferme le fou) défie le Fd3 attaquant — si les blancs prennent, …Dxd3 et l'attaque perd son fer de lance ; …Ce4 occupe le trou que laissent e3/f4 (un cavalier là ne peut être chassé par un pion et frappe d2/f2/c5), …b6/…Fb7 lutte pour la grande diagonale, …f5/…e5 au bon moment seulement. Plans blancs : Ce5 étranglant e5, la montée Tf3–h3, Df3/Dh5, Fxh7+ et la tempête g4. Ordre : …c5 avant le mur complet, …Fd6/…Ff5 avant …e6, …b6 après l'échange de fous. Pièges : le cadeau grec Fxh7+ ne fonctionne que si le roi doit prendre — ici …Cxh7 (Cf6 garde h7) gagne simplement une pièce, et …Rxh7 marche sur Cg5+ ; la tempête g4 arrivant avant que …c5 ne tombe.",
       "match": [
         "vaincre le stonewall",
         "contre le stonewall"
@@ -25192,7 +25203,7 @@
       "term": "Vaincre la Catalane",
       "what": "La réponse noire à la Catalane : accepter c4, le rendre à vos conditions, échanger le puissant fou g2 par …Ac6 et rompre par …c5.",
       "why": "Il montre comment neutraliser un système de grande diagonale : retirez le fou qui donne sa pression à la Catalane, fixez d4 par …c5 et exploitez les trous que …a6/…b5 laissent à l'aile dame.",
-      "features": "On le reconnaît aux pions blancs d4/c4/g3, au Ag2 et à la Dc2, contre …d5/…e6/…dxc4/…a6/…Ad7/…Ac6 noirs. Plans noirs : …dxc4 pour ouvrir la diagonale et rendre le pion, …Ac6 échangeant le Ag2, …c5 contre d4, …b5/…Ab7 pour l'espace à l'aile dame et …Cd7/…Tc8. Plans blancs : Dxc4, e4, Td1, Ce5 et les trous laissés par a4. Ordre : …dxc4 seulement après …Ae7/O-O, …a6/…Ad7 pour préparer …Ac6, et …c5 avant que les Blancs jouent e4. Pièges : le sacrifice d'échange Ce5/Cxc6 et bxa6 blancs ; s'accrocher à c4 par …b5 est un appât à éviter.",
+      "features": "On le reconnaît aux pions blancs d4/c4/g3, au Fg2, à Cf3 et Dc2, contre …d5/…e6, …dxc4, …a6/…b5 et …Fc6 noirs. Plans noirs : accepter c4 avec …dxc4 seulement après que le fou blanc s'engage en g2 (Fxc4 coûte un tempo), roquer, défendre le pion avec …a6/…b5/…Fb7, puis échanger l'âme de la Catalane avec …Fc6 (Fxg2 retire le fou de la grande diagonale) ; si les blancs jouent a4 pour arrêter …b5, frappez …c5 contre d4 et utilisez les trous que a4 laisse en b4/b3. Plans blancs : Dxc4 récupérant le pion, e4 après Dc2/Cbd2/Td1, le sacrifice d'échange Ce5/Cxc6 et la pression sur b7/a8 une fois …a6/…b5 desserrés. Ordre : …dxc4 après Fg2, …a6/…Fd7 avant …Fc6, …c5 avant e4. Pièges : …Txb2 marche sur Ff3, piégeant la tour — jouez …Tb8 pour la pression ; Ce5/Cxc6 blanc ne gagne un pion que si les noirs tentent de le garder avec …Txb2 ; s'accrocher à c4 par un …b5 précoce avant …a6 laisse a4 miner la chaîne.",
       "match": [
         "vaincre la catalane",
         "contre la catalane"

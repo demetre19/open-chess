@@ -7,6 +7,9 @@ import { AppIcon } from './AppIcon'
 import { BoardScreenSkeleton, HubSkeleton, useDismiss } from './kit'
 import { ErrorBoundary } from './ErrorBoundary'
 import { AchievementHost } from '../features/achievements/AchievementHost'
+import { lazy } from 'react'
+
+const AskHost = lazy(() => import('../features/ask/Ask').then((m) => ({ default: m.AskHost })))
 import { useRouteChange } from './useRouteChange'
 import { NAV_ROUTES, navItemFor, skeletonFor, type NavItem } from './routes'
 
@@ -98,6 +101,9 @@ export function Layout() {
   return (
     <div className="flex h-full pt-[var(--inset-top)]">
       <AchievementHost />
+      <Suspense fallback={null}>
+        <AskHost />
+      </Suspense>
       <a
         href="#main"
         onClick={skipToMain}

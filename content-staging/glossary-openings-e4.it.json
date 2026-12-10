@@ -2,9 +2,9 @@
   "glossary": {
     "ruy-lopez": {
       "term": "Spagnola",
-      "what": "L'apertura 1.e4 e5 in cui il Bianco sviluppa l'alfiere in b5 e mette sotto pressione il cavallo che difende e5.",
-      "why": "Pone una domanda al Nero alla terza mossa e mantiene flessibile il centro del Bianco, così puoi pressare a lungo senza indebolire il tuo re.",
-      "features": "Riconoscila dall'Ab5 che colpisce il cavallo in c6. Il Bianco costruisce con c3, d4 e O-O; il Nero sceglie ...a6 e poi ...Cf6 o ...d6. L'alfiere spesso si ritira in a4 o b3, e la colonna a nasconde la trappola dell'Arca di Noè, dove ...c5 e ...c4 possono intrappolare l'alfiere.",
+      "what": "Il sistema del Bianco 1.e4 e5 che sviluppa Cf3 e gioca Ab5, inchiodando il cavallo c6 che difende e5 invece di vincere subito il pedone. L'alfiere viene preservato in a4/b3 mentre tu arochi, metti Te1 dietro e4 e prepari la leva c3–d4.",
+      "why": "Trasforma un'apertura tranquilla in una lunga stretta: mantieni la sicurezza del re e la pressione su e5, così puoi migliorare lentamente per venti mosse invece di memorizzare trappole.",
+      "features": "Riconoscila dall'Ab5 che inchioda Cc6 contro e5, dai pedoni e4/c3/d4, dall'alfiere in a4 poi b3, da Cf3, Te1 e dall'arrocco corto; il Nero chiede spesso ...a6, risposta Aa4 che mantiene l'inchiodatura. I tuoi piani: arocca prima di aprire il centro, Te1 rinforzando e4, c3 poi d4, Cd2–Cf1 migliorando il cavallo dietro la catena, e lo sviluppo degli alfieri una volta che il Nero si impegna. Il Nero contrattacca con ...Cf6 attaccando e4 (arocca prima — ...Cxe4 è giocabile, poi colpisci d4 e usa Te1), il guscio Chiuso ...d6/...Ae7, la Classica ...Ac5 mirando f2, la Schliemann ...f5, la Steinitz Moderna ...d6 o le idee Marshall ...d5. L'ordine delle mosse è la disciplina: ritirata Aa4 dopo ...a6, preserva l'alfiere in b3 dopo ...b5 e non scambiare in c6 solo perché l'inchiodatura ti tenta. Trappole: l'Arca di Noè, dove dopo ...d6, d4, ...b5, Ab3, ...Cxd4, ...c5 e ...c4 intrappolano l'alfiere se la donna cattura con negligenza; le rotture ...exd4 risposte con c3 che mina il pedone; e la Schliemann ...e4 troppo estesa se rispondi exf5, Cc3, Cd4 e arochi con calma.",
       "match": [
         "spagnola",
         "ruy lopez",
@@ -13,13 +13,14 @@
     },
     "berlin-defence": {
       "term": "Difesa Berlinese",
-      "what": "Linea della Spagnola 3...Nf6, che invita a uno scambio precoce in e5 e spesso alla cessione delle donne.",
-      "why": "Dà al Nero una struttura solida ed evita le lente manovre della Spagnola chiusa, quindi si adatta a chi preferisce piani chiari e finali.",
-      "features": "Dopo 4.O-O Nxe4 5.d4 Nd6 6.Bxc6 dxc6 7.dxe5 Nf5 8.Qxd8+ Kxd8, il re nero è al sicuro e la coppia degli alfieri compensa i pedoni c doppiati. Il Bianco prova Rd1, h3 e la maggioranza sull'ala di re; il Nero mira a ...Ke7, ...Be7 e ...Ne7.",
+      "what": "La risposta del Nero alla Spagnola con 3...Cf6, che contrattacca e4 invece di chiedere all'alfiere con ...a6. Dopo 4.O-O Cxe4 5.d4 Cd6 6.Axc6 dxc6 7.dxe5 Cf5 8.Dxd8+ Rxd8 diventa il finale del Muro di Berlino.",
+      "why": "Sacrifica l'arrocco, ma mantieni la coppia di alfieri, un muro solido e pochi bersagli per l'avversario; eviti così le lente manovre della Spagnola Chiusa e ottieni un piano di finale chiaro.",
+      "features": "Riconoscila da ...Cf6 invece di ...a6, ...Cxe4 dopo O-O, ...Cd6 che ritira con tempo su Ab5 (non ...Cxd4 inchiodando il tuo cavallo contro il tuo re), Axc6 dxc6 accettando pedoni c doppiati, ...Cf5 centralizzando, e donne scambiate con Rxd8. I tuoi piani nel Muro: ...Ad7, fai camminare il re via ...Re7/...Rc8, sviluppa ...Ae7, frena la maggioranza bianca di re con ...h5/...b6, poi libera la posizione con la rottura ...c5, ...a5-a4 e scambi di torri. Il Bianco prova Td1+ (Re8), h3, Cc3 e la maggioranza più sana. Contro la Berlinese Aperta 5.Te1 Cd6 6.Cxe5 Ae7 7.Af1 Cxe5 8.Txe5 O-O, blocchi la colonna e con ...Ae7, arochi fuori dall'inchiodatura e colpisci la torre libera con ...Af6/d4. Contro 4.d4 immediato, rispondi ...Cxd4!? 5.Cxd4 c6 attaccando Ac4, poi ...exd4 e ...d5. Trappole: catturare presto in e5 con dxe5 permette ...Cxb5 di vincere l'alfiere con tempo; le linee ingorde con De2 permettono ...Cg5 e ...Cd4 colpendo donna e cavallo; e temere lo scambio di donne nel Muro è un errore — il re in d8/c8 è al sicuro quando le donne lasciano la scacchiera.",
       "match": [
         "berlinese",
         "difesa berlinese",
-        "variante berlinese"
+        "variante berlinese",
+        "muro di berlino"
       ]
     },
     "marshall-attack": {
@@ -328,15 +329,15 @@
       ]
     },
     "petrov-defence": {
-      "term": "Difesa Petrov",
-      "what": "L'apertura 1.e4 e5 2...Nf6, in cui il Nero contrattacca e4 invece di difendere e5.",
-      "why": "È solida e tendente alla patta ad alto livello, quindi si adatta a chi vuole neutralizzare l'iniziativa bianca senza difesa passiva.",
-      "features": "Dopo 3.Nxe5 d6 4.Nf3 Nxe4 5.d4 d5, il Nero ottiene una struttura simmetrica. Il piccolo vantaggio di spazio del Bianco è difficile da convertire; evita 3...Nxe4 che perde per 4.Qe2.",
+      "term": "Difesa Petroff",
+      "what": "La linea del Nero 1.e4 e5 2...Cf6 (la Petroff, anche scritta Petrov), che contrattacca e4 invece di difendere e5. Dopo 3.Cxe5 d6 4.Cf3 Cxe4 il centro è conteso in simmetria e il Nero punta a un finale sano e solido.",
+      "why": "Interroghi prima il cavallo bianco con ...d6, scambi in c3 lasciando pedoni c doppiati come patrimonio a lungo termine e neutralizzi il vantaggio della prima mossa senza difesa passiva.",
+      "features": "Riconoscila dallo specchio ...Cf6 e da ...d6 che interroga il cavallo in e5 prima di ...Cxe4 — l'ordine delle mosse è tutta l'apertura. La linea principale moderna è 5.Cc3 Cxc3 6.dxc3 Ae7 7.Af4 O-O 8.Dd2 Cd7 9.O-O-O Cc5: scambia invece di ritirare, arocca corto, reindirizza il cavallo b8 via d7 e rispondi ad Af4 con ...Cc5 colpendo il campo bianco, o all'arrocco lungo avversario con il contrattacco ...c5 sul lato di donna. Contro 3.d4 gioca la scelta di Dhopade 3...Cxe4! 4.dxe5 d5 ancorando il cavallo (mai il passivo ...exd4), poi dopo 5.Cbd2 Cxd2 6.Dxd2 c5! colpisci la catena bianca prima che si consolidi; se il Bianco stringe con c4, spingi ...d4. La classica 5.d4 d5 6.Ad3 Ad6 7.O-O O-O 8.c4 c6 mantiene un centro pieno con supporto ...c6 e scelte ...Ca6/...Af5. Contro 3.Cc3 o 3.Ac4, rispondi con l'inchiodatura ...Ab4!? o con ...Cxe4/...Cxc3 dxc3 con rapidi ...f6 e ...d5. Trappole: l'immaturo 3...Cxe4 perde un tempo contro 4.De2; la Stafford 3...Cc6 viene respinta — rispondi con calma 4.Cxc6 dxc6 5.d3; e prendere e4 dopo Ac4 senza preparare ...f6 lascia al Bianco aprire linee prima che il tuo cavallo sia al sicuro.",
       "match": [
-        "difesa petrov",
-        "petrov",
         "difesa petroff",
-        "petroff"
+        "petroff",
+        "difesa petrov",
+        "petrov"
       ]
     },
     "petrov-classical": {
@@ -701,13 +702,14 @@
     },
     "smith-morra-gambit": {
       "term": "Gambetto Smith-Morra",
-      "what": "Il gambetto siciliano 2.d4 cxd4 3.c3, in cui il Bianco offre un pedone per aprire le linee.",
-      "why": "Il Bianco ottiene rapido sviluppo e un attacco diretto in cambio di un pedone, quindi è un'arma pratica contro la Siciliana.",
-      "features": "Dopo 3...dxc3 4.Cxc3, il Bianco gioca Ac4, De2 e 0-0-0; il Nero può accettare o rifiutare con ...Cf6. Le colonne c e d aperte sono il compenso del Bianco.",
+      "what": "Il gambetto antisiciliano del Bianco 1.e4 c5 2.d4 cxd4 3.c3: se il Nero accetta con ...dxc3, il Bianco riprende Cxc3, guadagnando le colonne c e d aperte, Ac4 mirando f7 e un vantaggio di sviluppo per un pedone.",
+      "why": "Compri tempo e attacchi prima che il Nero arochi: metti Td1 di fronte a d6, proteggi e4 con De2 e premi con Ae3 — il pedone del gambetto è il prezzo dell'iniziativa, non un trucco a buon mercato.",
+      "features": "Riconoscilo da 2.d4 cxd4 3.c3 dxc3 4.Cxc3, Cf3 che copre e5, Ac4 sulla diagonale f7, arrocco corto, De2 che protegge e4 e collega le torri, poi Td1 che guarda d6 e Ae3 che aggiunge pressione. La linea principale Classica è 5...Cc6 6.Cf3 d6 7.Ac4 e6 8.O-O Cf6 9.De2 Ae7 10.Td1 e5 11.Ae3: il Nero deve giocare ...e5 per fermare la tua rottura e5, ma lascia d6 arretrato e d5 debole per i tuoi cavalli. La Difesa Chicago risponde ...e6, Ac4 a6, Cf3 b5, Ab3 d6, O-O Cc6, De2 Ae7, Td1 Ta7 Ae3 Td7 — il Nero blinda d6 con la manovra di torre, quindi mettila alla prova con Ca4 attaccando b6 e c5 invece di uno schema stereotipato. La variante Siberiana (...e6, Ac4 Cf6, O-O Dc7, Cb5 Db8) incontra e5 a6 Cd6+ Axd6 exd6, aprendo la colonna e contro un re ancora al centro. Se il Nero rifiuta con 3...d6, prendi 4.cxd4 Cf6 5.Cc3 g6 per un piccolo vantaggio stabile di spazio, e contro ...d5 trasponi con exd5 Dxd5 cxd4 Cc6 attaccando la donna con tempo. Trappole: e5 immaturo prima dello sviluppo permette ...e6 di bloccare il tuo alfiere; aroccare con negligenza perde e4 contro ...Cxe4 con idee di inchiodatura e forchetta ...d5; e inseguire presto il pedone spreca il vantaggio — sviluppa prima Ac4, arocca, De2, Td1.",
       "match": [
         "Gambetto Smith-Morra",
         "Smith-Morra",
-        "gambetto Morra"
+        "gambetto Morra",
+        "Morra"
       ]
     },
     "grand-prix-attack": {
@@ -1117,9 +1119,9 @@
     },
     "alekhine-defence": {
       "term": "Difesa Alekhine",
-      "what": "L'apertura 1...Cf6, in cui il Nero invita il Bianco a spingere e5 e poi attacca la catena di pedoni.",
-      "why": "È una difesa provocatoria e sbilanciata: il Nero concede spazio ma ottiene pezzi attivi, quindi si adatta a chi ama contrattaccare.",
-      "features": "Dopo 2.e5 Cd5, il Nero gioca ...d6 e ...Cb6; il Bianco gioca d4 e c4. Il pedone e5 è un bersaglio, e il cavallo nero in d5 è il pezzo chiave.",
+      "what": "La difesa del Nero 1...Cf6 che provoca 2.e5 Cd5: il Bianco costruisce un centro ampio con d4 e c4, e il Nero mina il cuneo e5 con ...d6, ...c6/...g6 e la rottura liberatrice ...c5.",
+      "why": "Concedi spazio per pezzi attivi e linee aperte: e5 diventa un bersaglio fisso da attaccare, e ogni pedone speso dal Bianco per cacciare il tuo cavallo lascia buchi scuri dietro di sé.",
+      "features": "Riconoscila da ...Cf6 che sfida e4, dal cavallo scacciato che si centralizza in d5 (un posto forte, non una ritirata vergognosa), dai pedoni bianchi e5/d4/c4 e dal guscio Kengis del Nero: ...g6, fianchetto ...Ag7, ...c6 a sostegno di d5, ...O-O, ...Ae6 che sfida Ac4, poi ...Cd7, talvolta ...Cxe5, e ...c5. La linea principale è 4.Cf3 dxe5 5.Cxe5 g6 6.Ac4 c6 7.O-O Ag7 8.Te1 O-O 9.Ab3 Ae6. L'ordine conta: se il Bianco riprende 5.dxe5 passa a ...Ag4! inchiodando Cf3, il cavallo che difende il pedone sciolto e5, e dopo h3 Axf3 Dxf3 gioca ...e6. Se provoca con c4, scambia ...Cb6/...Cxc3 doppiando i pedoni c, occupa il centro con ...d5, colpisci ...c5 contro d4 e scambia le donne con ...Dxd1+ quando vince pulito il pedone e5 (Axe5). Contro 3.Cc3 Cxc3 4.bxc3 d5 o 4.dxc3 d5 espanditi con ...c5 e ...b5 sul lato di donna. Trappole: le linee ingorde con Df3 (...g6, Df3, ...e6, c4, ...Cb4, Dxb7) lasciano la donna vagare; inseguire c5 nella Variante dell'Inseguimento (...Cb6, c5, Cd5) riporta solo il tuo cavallo al suo posto ideale mentre la catena bianca si estende troppo; e affrettare ...Cd7 cacciando il re prima del fianchetto perde la pazienza che fa funzionare il guscio.",
       "match": [
         "difesa alekhine",
         "alekhine"
@@ -1160,9 +1162,9 @@
     },
     "scandinavian-defence": {
       "term": "Difesa Scandinava",
-      "what": "L'apertura 1...d5, in cui il Nero sfida subito e4.",
-      "why": "È una difesa solida e facile da imparare: il Nero ottiene un rapido sviluppo e un piano chiaro, anche se la mossa precoce della donna costa tempo.",
-      "features": "Dopo 2.exd5 Dxd5, il Nero gioca ...Cf6, ...c6 e ...Af5 o ...Ag4; il Bianco gioca Cc3 e d4. La donna è il pezzo chiave, e il Nero deve evitare di perdere tempo con essa.",
+      "what": "La difesa del Nero 1...d5: dopo 2.exd5 Dxd5 e 3.Cc3 Da5 il Nero accetta un'uscita anticipata della donna per uno sviluppo rapido e aperto, in genere ...Cf6, ...c6, l'alfiere fuori dalla catena, e solo dopo ...e6.",
+      "why": "Scambi il centro e completi lo sviluppo prima che il Bianco si consolidi: il patto sono linee aperte e pezzi attivi, ma solo se non catturi mai pedoni avidamente con la donna.",
+      "features": "Riconoscila da ...d5 che sfida e4 subito, Dxd5 che riprende al centro, Cc3 che guadagna il tempo sulla donna e la ritirata Da5 — attiva, non a casa — così la donna non blocca più i tuoi pezzi minori. I tuoi piani: ...Cf6 attaccando e4, ...c6 prima di ...e6 controllando d5 e aprendo la diagonale di ritirata a5–c7, alfiere fuori dalla catena con ...Af5 o l'inchiodatura ...Ag4 contro Cf3 (quando il Bianco ritarda Cc3), poi ...e6, ...Cge7/...Cc6 e arrocco. La linea principale è 4.d4 Cf6 5.Cf3 c6 6.Ac4 Af5 7.Ad2 e6; il centro Vichingo risponde ad Ac4 con ...Ag4, f3 Af5, Ce2 e6, Ad2 Db6. Contro 3.d4 rispondi con il gambetto ...e5!: 4.dxe5 Dxd1+ 5.Rxd1 Cc6 6.Af4 Cge7 scambia le donne con scacco affinché il Bianco perda l'arrocco, mentre 4.Cc3 Ab4 inchioda e Ad2 spezza l'inchiodatura prima di Da5. Trappole: l'ingordo ...Dxb2 dopo a3 o dopo Ab3, Da3, Cb5 intrappola la donna nell'angolo; le ritirate passive della donna che evitano lo sviluppo perdono un altro tempo contro Ad2/Cd5; e giocare ...e6 prima di dare aria agli alfieri seppellisce l'alfiere c8 — prima lo sviluppo, poi la struttura.",
       "match": [
         "scandinava",
         "difesa scandinava",

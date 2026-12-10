@@ -344,6 +344,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-english-system',
     topic: 'system',
+    system: 'beat-english',
     term: { en: 'Beat the English', es: 'Vencer a la Inglesa' },
     what: {
       en: 'Black’s answer to 1.c4: treat it as a reversed Sicilian with …e5, …Nf6, …d5 and …Nc6, hitting d5 and c3.',
@@ -354,8 +355,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Te da un plan ya hecho contra una apertura flexible: toma el centro con …d5, clava c3 con …Ab4 y castiga el juego lento del fianchetto.',
     },
     features: {
-      en: 'Recognise it by Black pawns e5/d5, knight c6, bishop e7 or b4, against White’s c4/g3/Bg2. Black’s plans: …d5 striking the flank, …Nb6 to challenge the d5 knight, …Bb4 pinning c3, …e4 when tactics allow, and …Be7/…O-O. White’s plans: Nc3/g3/Bg2, d4, b4 expansion, and Nd5. Move order: …e5 first, then …d5 before White consolidates d4, and …Bb4 only when the pin works. Traps: punishing Qxd5 with Nxd5, …b5 against blind expansion, and loose knight jumps.',
-      es: 'Reconócelo por los peones negros e5/d5, caballo c6, alfil e7 o b4, contra c4/g3/Ag2 blancos. Planes negros: …d5 golpeando el flanco, …Cb6 desafiando el caballo de d5, …Ab4 clavando c3, …e4 cuando la táctica lo permite y …Ae7/…O-O. Planes blancos: Cc3/g3/Ag2, d4, expansión b4 y Cd5. Orden: …e5 primero, luego …d5 antes de que las blancas consoliden d4, y …Ab4 solo cuando la clavada funciona. Trampas: castigar Dxd5 con Cxd5, …b5 contra una expansión ciega y saltos de caballo sueltos.',
+      en: "Recognise it by Black's pawns e5/d5, knights f6/c6 and bishop e7 or b4, against White's c4, Nc3 and fianchetto g3/Bg2. Black's plans: treat 1.c4 as a reversed Sicilian — strike …d5 at once, exploit cxd5 with the knight recapture …Nxd5/…Nf6 then …Nb6 (never the queen, which becomes a target), …Bb4 pinning Nc3 in the Four Knights, and …e4 only when it attacks Nf3 and wins time. White's plans: Nc3/g3/Bg2 long-diagonal pressure on d5, d4 centralisation, b4 expansion, and loose Nd5 jumps. Move order: …e5 first, …d5 before White consolidates d4, the …Bb4 pin before …e4. Traps: the queen-recapture bait (Qxd5? loses time to …Nb6); …e4! chasing Nf3 — after Ng5, …Nxd5 and if cxd5, …Qxg5 wins a piece; premature Nd5 jumps are loose, so …e4 attacks f3 while the d5 knight is stranded.",
+      es: "Reconócelo por los peones negros e5/d5, los caballos f6/c6 y el alfil e7 o b4, contra c4, Cc3 y el fianchetto g3/Ag2 blancos. Planes negros: trata 1.c4 como una siciliana invertida: golpea …d5 de inmediato, explota cxd5 con la recaptura de caballo …Cxd5/…Cf6 y luego …Cb6 (nunca la dama, que se vuelve objetivo), …Ab4 clavando Cc3 en los Cuatro Caballos y …e4 solo cuando ataca Cf3 y gana tiempo. Planes blancos: presión de Cc3/g3/Ag2 en la gran diagonal sobre d5, centralización d4, expansión b4 y saltos sueltos Cd5. Orden: …e5 primero, …d5 antes de que las blancas consoliden d4 y la clavada …Ab4 antes de …e4. Trampas: el cebo de la recaptura con dama (¿Dxd5? pierde tiempo ante …Cb6); …e4! persiguiendo a Cf3: tras Cg5, …Cxd5 y si cxd5, …Dxg5 gana una pieza; los saltos prematuros Cd5 son sueltos, así que …e4 ataca f3 mientras el caballo de d5 queda varado.",
     },
     match: { en: ['beat the english', 'anti-english', 'anti english'], es: ['vencer a los ingleses', 'vencer a la inglesa', 'anti-inglesa', 'contra la inglesa'] },
     setup: '1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nb6 6. Nf3 Nc6 7. O-O Be7',
@@ -364,6 +365,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-italian-system',
     topic: 'system',
+    system: 'beat-italian',
     term: { en: 'Beat the Italian', es: 'Vencer a la Italiana' },
     what: {
       en: 'Black’s answer to the Italian: meet Bc4 with …Nf6 and …Bc5, play …d6/…O-O, and hit the c3–d4 centre with …d5 or …Nxe4.',
@@ -374,8 +376,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Aprendes que el centro de la Italiana cuesta tiempo: contraataca en el centro, devuelve material cuando haga falta y nunca defiendas pasivamente contra los trucos de f7.',
     },
     features: {
-      en: 'Recognise it by Black’s …Nf6/…Bc5/…d6/…O-O against White’s Bc4/c3/d4. Black’s plans: …d5 against an early d4, …Nxe4 followed by …d5, …Na5/…c6 to blunt the bishop, and the Two Knights …Na5/…c6 line. White’s plans: the Pianissimo d3, c3/d4, the Fried Liver with Ng5, and the Evans b4. Move order: …Nf6 before …Bc5 in the Two Knights, and …d6 supports both …O-O and …d5. Traps: the Traxler …Bxf2+, …Nxd5 against the Fried Liver, and …Qg5 against the Blackburne Shilling.',
-      es: 'Reconócelo por …Cf6/…Ac5/…d6/…O-O negras contra Ac4/c3/d4 blancas. Planes negros: …d5 contra un d4 temprano, …Cxe4 seguido de …d5, …Ca5/…c6 para embotar el alfil y la línea de Dos Caballos …Ca5/…c6. Planes blancos: el Pianissimo con d3, c3/d4, el Hígado Frito con Cg5 y el Evans b4. Orden: …Cf6 antes de …Ac5 en los Dos Caballos, y …d6 apoya tanto …O-O como …d5. Trampas: el Traxler …Axf2+, …Cxd5 contra el Hígado Frito y …Dg5 contra el Chelín de Blackburne.',
+      en: "Recognise it by Black's …Nf6/…Bc5/…d6/…O-O against White's Bc4/c3/d4 (or d3). Black's plans: meet the centre with …d5 (after exd5, …Na5 chasing the bishop instead of a routine recapture) or …Nxe4 followed by …d5; …Na5/…c6 blunt Bc4 in the Two Knights; in the Evans take b4 then counterattack the centre with …d5/…e5 rather than defending passively. White's plans: the Pianissimo d3/c3, the Fried Liver Ng5, Evans b4 speed, and f7 tricks. Move order: …Nf6 before …Bc5 in the Two Knights, …d6 supports both …O-O and …d5, …Na5 before White consolidates. Traps: the Traxler …Bxf2+! — after Kxf2, …Nxe4+ wins material back with White's king central; …Nxd5 against the Fried Liver; …Qg5 against the Blackburne Shilling; passive defence of the Evans pawn letting White's development tell.",
+      es: "Reconócelo por …Cf6/…Ac5/…d6/…O-O negros contra Ac4/c3/d4 (o d3) blancos. Planes negros: responde al centro con …d5 (tras exd5, …Ca5 persiguiendo al alfil en vez de una recaptura rutinaria) o …Cxe4 seguido de …d5; …Ca5/…c6 embota Ac4 en Dos Caballos; en el Evans toma b4 y contraataca el centro con …d5/…e5 en vez de defender pasivamente. Planes blancos: el Pianissimo d3/c3, el Hígado Frito Cg5, la velocidad del Evans b4 y los trucos en f7. Orden: …Cf6 antes de …Ac5 en Dos Caballos, …d6 apoya el enroque y …d5, y …Ca5 antes de que las blancas consoliden. Trampas: el Traxler …Axf2+! — tras Rxf2, …Cxe4+ recupera material con el rey blanco en el centro; …Cxd5 contra el Hígado Frito; …Dg5 contra el Chelín de Blackburne; defender pasivamente el peón del Evans deja que el desarrollo blanco hable.",
     },
     match: { en: ['beat the italian', 'anti-italian', 'anti italian'], es: ['vencer al italiano', 'vencer a la italiana', 'anti-italiana', 'contra la italiana'] },
     setup: '1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. c3 d6 6. O-O O-O',
@@ -384,6 +386,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-vienna-system',
     topic: 'system',
+    system: 'beat-vienna',
     term: { en: 'Beat the Vienna', es: 'Vencer a la Vienesa' },
     what: {
       en: 'Black’s answer to the Vienna: meet f4 with …d5, defuse Qh5 with …Nxe4/…Nd6, and stay active against quiet set-ups.',
@@ -394,8 +397,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Te enseña a responder a la agresión con contrajuego central: el f4 de la Vienesa debilita al rey, y …d5/…Cxe4 convierten ese coste en tu iniciativa.',
     },
     features: {
-      en: 'Recognise it by White’s Nc3/f4, queen on f3 or h5, against Black’s …Nf6/…d5/…Be7. Black’s plans: …d5 against f4, …f5 and …Be7 against the gambit, …Nxe4/…Nd6 against Qh5 (the Frankenstein–Dracula), and …d6/…O-O against Nf3. White’s plans: fxe5, d4, Qg3, and the queen net. Move order: …d5 immediately against f4, and …Nxe4 only when …d5 follows. Traps: …d5 forking after a careless Nxe4, and …Qd4/…Qxf2+ in the copycat line.',
-      es: 'Reconócelo por Cc3/f4 blancos, dama en f3 o h5, contra …Cf6/…d5/…Ae7 negras. Planes negros: …d5 contra f4, …f5 y …Ae7 contra el gambito, …Cxe4/…Cd6 contra Dh5 (el Frankenstein–Drácula) y …d6/…O-O contra Cf3. Planes blancos: fxe5, d4, Dg3 y la red de dama. Orden: …d5 de inmediato contra f4, y …Cxe4 solo cuando sigue …d5. Trampas: …d5 horquillando tras un Cxe4 descuidado, y …Dd4/…Dxf2+ en la línea de la copia.',
+      en: "Recognise it by White's Nc3/f4 (or Bc4), queen f3/h5 and Nf3, against Black's …Nf6/…d5/…Be7/…Nc6. Black's plans: answer f4 with …d5 at once (fxe5 …Nxe4, then …f5 feeding the knight instead of retreating); against Bc4 play …Nxe4! — if White recaptures, …d5 forks bishop and knight winning the piece back with a broad centre; against Qh5 (Frankenstein–Dracula) retreat …Nd6 calmly hitting Bc4 and covering f7; against quiet Nf3/g3 play …Nc6/…Bb4 pinning Nc3, …d5 seizing the centre before Bg2 wakes, and …O-O. White's plans: fxe5, d4, Qg3, and the queen net on e5/f7. Move order: …d5 immediately against f4, …Nxe4 only when …d5 follows at once (never delay the fork), …Nd6 before panicking at Qh5. Traps: …exf4 is the bait they hope for — e5 kicks your knight backwards; accepting the f-pawn lets White build d4/e5 while your king stays loose; Qxe5+ looks scary but …Qe7 leaves White's queen raid costing development time.",
+      es: "Reconócelo por Cc3/f4 blancos (o Ac4), la dama f3/h5 y Cf3, contra …Cf6/…d5/…Ae7/…Cc6 negros. Planes negros: responde a f4 con …d5 de inmediato (fxe5 …Cxe4, y luego …f5 alimentando al caballo en vez de retirarlo); contra Ac4 juega …Cxe4!: si las blancas recapturan, …d5 hace horquilla a alfil y caballo recuperando la pieza con un centro amplio; contra Dh5 (Frankenstein–Drácula) retrocede …Cd6 con calma golpeando Ac4 y cubriendo f7; contra Cf3/g3 tranquilo juega …Cc6/…Ab4 clavando Cc3, …d5 tomando el centro antes de que Ag2 despierte y …O-O. Planes blancos: fxe5, d4, Dg3 y la red de dama sobre e5/f7. Orden: …d5 de inmediato contra f4, …Cxe4 solo cuando …d5 sigue al instante (nunca retrases la horquilla) y …Cd6 antes de entrar en pánico ante Dh5. Trampas: …exf4 es el cebo que esperan: e5 expulsa tu caballo hacia atrás; aceptar el peón f deja que las blancas construyan d4/e5 mientras tu rey queda suelto; Dxe5+ parece aterradora, pero …De7 deja que la incursión de dama cueste tiempo de desarrollo.",
     },
     match: { en: ['beat the vienna', 'anti-vienna', 'anti vienna'], es: ['vencer a viena', 'vencer a la vienesa', 'anti-vienesa', 'contra la vienesa'] },
     setup: '1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Qf3 f5 6. d4 Be7 7. Nge2 O-O',
@@ -404,6 +407,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-caro-kann-system',
     topic: 'system',
+    system: 'beat-caro-kann',
     term: { en: 'Beat the Caro-Kann', es: 'Contra la Caro-Kann' },
     what: {
       en: 'White’s plan against the Caro-Kann: the Two Knights with Nf3 and Nc3, Be2 against the pin, d4 and e5, then Ng5 hitting the weakened e6/f7.',
@@ -414,8 +418,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Muestra cómo castigar una defensa sólida negándose a su guion tranquilo: gana espacio con e5, cambia el alfil bueno negro y juega contra el muro c6/d5.',
     },
     features: {
-      en: 'Recognise it by White’s Nf3/Nc3, pawns e4/d4/e5, Be2 and Ng5, against Black’s c6/d5/e6 and the …Bg4 pin. White’s plans: Be2 avoids weakening h3 and lets the knight recapture, d4 joins only when supported, e5 kicks Nf6 and takes f6/d6 away, and Ng5 targets e6/f7; when Black’s king stays central, the e-file becomes a mating net. Black’s plans: …dxe4 and …Nf6/…Nd7, …Bxf3 to damage the pawns, …c5 against d4, and …Be7/…O-O. Move order: Nf3 before Nc3, Be2 before d4 when pinned, and e5 before Black frees with …c5. Traps: Black’s …Bxf3 pin-and-trade squeeze, and White’s Ng5/Nd6 nets once the e-file opens.',
-      es: 'Reconócelo por Cf3/Cc3 blancos, peones e4/d4/e5, Ae2 y Cg5, contra c6/d5/e6 negros y la clavada …Ag4. Planes blancos: Ae2 evita debilitar h3 y permite recapturar con el caballo, d4 entra solo con apoyo, e5 expulsa a Cf6 y le quita f6/d6, y Cg5 apunta a e6/f7; si el rey negro queda en el centro, la columna e se vuelve red de mate. Planes negros: …dxe4 y …Cf6/…Cd7, …Axf3 para dañar los peones, …c5 contra d4 y …Ae7/…O-O. Orden: Cf3 antes de Cc3, Ae2 antes de d4 si hay clavada, y e5 antes de que las negras se liberen con …c5. Trampas: la squeeze …Axf3 de las negras y las redes Cg5/Cd6 blancas cuando se abre la columna e.',
+      en: "Recognise it by White's knights f3/c3, pawns e4/d4/e5, Be2 and Ng5, against Black's c6/d5 wall, the …Bg4 pin and …e6. White's plans: Nf3 then Nc3 attacks d5 and prepares Nxe4 if Black takes; Be2 meets …Bg4 by developing (keeping h3 in reserve) and lets the knight recapture on e2; d4 joins only when supported, then e5 kicks …Nf6 and takes f6/d6 away; Ng5 targets e6/f7, and in the …Bf5 line h4–h5 chases the bishop toward h7. Black's plans: …dxe4, …Bxf3 to damage the pawns, …c5 against d4, …d4 pushing past Nc3, and …Be7/…O-O completing the wall. Move order: knights before d4, Be2 before d4 against the pin, e5 before …c5 frees Black. Traps: Black's pin-and-trade squeeze (…Bg4, …Bxf3, …dxe4 leaves doubled pawns); White's Nd6# when …Ngf6 blocks the e-file and e7 is pinned by Qe2; Nxf7 dragging the king out for Qxe6+/Qf7#; and Qa4 pinning Nc6 so …e5 cannot defend the …d4 pawn.",
+      es: "Reconócelo por los caballos blancos f3/c3, los peones e4/d4/e5, Ae2 y Cg5, contra el muro negro c6/d5, la clavada …Ag4 y …e6. Planes blancos: Cf3 y luego Cc3 ataca d5 y prepara Cxe4 si las negras toman; Ae2 responde a …Ag4 desarrollando (guarda h3) y deja recapturar con el caballo en e2; d4 entra solo con apoyo, y luego e5 expulsa a …Cf6 y le quita f6/d6; Cg5 apunta a e6/f7, y contra …Af5, h4–h5 persigue al alfil hacia h7. Planes negros: …dxe4, …Axf3 para dañar los peones, …c5 contra d4, …d4 pasando junto a Cc3 y …Ae7/…O-O completando el muro. Orden: caballos antes de d4, Ae2 antes de d4 contra la clavada y e5 antes de que …c5 libere a las negras. Trampas: la tenaza negra de clavada y cambio (…Ag4, …Axf3, …dxe4 deja peones doblados); Cd6# blanco cuando …Cf6 bloquea la columna e y e7 está clavado por De2; Cxf7 arrastrando al rey para Dxe6+/Df7#; y Da4 clavando a Cc6, así que …e5 no puede defender el peón …d4.",
     },
     match: { en: ['beat the caro-kann', 'beat the caro kann', 'anti-caro-kann', 'anti caro'], es: ['contra la caro-kann', 'vencer a la caro-kann', 'anti-caro-kann'] },
     setup: '1. e4 c6 2. Nf3 d5 3. Nc3 Bg4 4. Be2 e6 5. d4 Nf6 6. e5 Nfd7 7. Ng5 Bxe2 8. Nxe2 Be7',
@@ -424,6 +428,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-queens-gambit-system',
     topic: 'system',
+    system: 'beat-queens-gambit',
     term: { en: "Beat the Queen's Gambit", es: 'Vencer al Gambito de Dama' },
     what: {
       en: "Black’s answer to the Queen’s Gambit: take c4 and give it back on your terms, hold d5 with …c6/…e6, then hit d4 with …c5 or …dxc4.",
@@ -434,8 +439,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Enseña a enfrentar una apertura de presión con planes concretos en vez de defensa pasiva, y a manejar el ataque de minoría Carlsbad con …Ce4.',
     },
     features: {
-      en: 'Recognise it by Black pawns d5/c6/e6, …dxc4 and …b5, …Be7/…O-O, …Nbd7 and …Rc8, against White’s Bg5 pin and c4 pawn. Black’s plans: …dxc4 when Bxc4 costs White a tempo, …b5 gaining space, …c5 against d4 (the Tarrasch), …Ne4 against the minority attack, and trading the right pieces. White’s plans: the minority attack b4–b5, central e4, and the isolated d-pawn. Move order: …dxc4 after White’s bishop commits, …c6 before …e6 if the bishop must stay free, and …Ne4 before b5 lands. Traps: White’s premature c5 grab, the tempting e4 capture, and pins on the f6 knight.',
-      es: 'Reconócelo por los peones negros d5/c6/e6, …dxc4 y …b5, …Ae7/…O-O, …Cbd7 y …Tc8, contra el Ag5 blanco y su peón c4. Planes negros: …dxc4 cuando Axc4 cuesta un tiempo a las blancas, …b5 ganando espacio, …c5 contra d4 (el Tarrasch), …Ce4 contra el ataque de minoría y cambiar las piezas correctas. Planes blancos: el ataque de minoría b4–b5, el e4 central y el peón dama aislado. Orden: …dxc4 después de que el alfil blanco se comprometa, …c6 antes de …e6 si el alfil debe quedar libre, y …Ce4 antes de que llegue b5. Trampas: la toma prematura c5 blanca, la tentadora captura en e4 y las clavadas sobre el caballo de f6.',
+      en: "Recognise it by Black's pawns d5/c6/e6, …Be7/…Nbd7/…O-O and Rc1 pressure on c6, against White's Bg5 pin and c4 pawn. Black's plans: take c4 and give it back on your terms — …dxc4 is strongest after Bd3, when Bxc4 costs White another tempo, followed by …b5 gaining space and kicking the bishop; hold d5 with …c6/…e6, hit d4 with …c5 (Tarrasch), trade pieces with the Lasker …Nxe7 in cramped positions, and meet the Carlsbad minority attack with …Ne4. White's plans: the minority attack b4–b5, central e4, the Bg5 pin, and the isolated d-pawn after exchanges. Move order: …e6/…c6 solidify before …dxc4; …dxc4 after Bd3 commits; …Ne4 before b5 lands; castle before opening the centre. Traps: the poisoned b5 pawn — …cxb5 wins a piece because b5 is defended by c6 and backed by a back-rank mate on e1; greedy …Qb6/…Qxb2 raids; White's premature c5 grab losing the centre.",
+      es: "Reconócelo por los peones negros d5/c6/e6, …Ae7/…Cbd7/…O-O y la presión Tc1 sobre c6, contra la clavada Ag5 blanca y su peón c4. Planes negros: toma c4 y devuélvelo en tus términos: …dxc4 es más fuerte tras Ad3, cuando Axc4 cuesta a las blancas otro tiempo, seguido de …b5 ganando espacio y expulsando al alfil; sostén d5 con …c6/…e6, golpea d4 con …c5 (Tarrasch), cambia piezas con el Lasker …Cxe7 en posiciones cerradas y responde al ataque de minoría Carlsbad con …Ce4. Planes blancos: el ataque de minoría b4–b5, el e4 central, la clavada Ag5 y el peón dama aislado tras los cambios. Orden: …e6/…c6 solidifican antes de …dxc4; …dxc4 después de que Ad3 se comprometa; …Ce4 antes de que llegue b5; enrócate antes de abrir el centro. Trampas: el peón b5 envenenado: …cxb5 gana una pieza porque b5 está defendido por c6 y respaldado por un mate en la primera fila en e1; las incursiones codiciosas …Db6/…Dxb2; y que las blancas tomen c5 prematuramente perdiendo el centro.",
     },
     match: { en: ["beat the queen's gambit", 'beat the queens gambit', "anti-queen's gambit"], es: ['vencer al gambito de dama', 'contra el gambito de dama', 'anti-gambito de dama'] },
     setup: '1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 b5',
@@ -444,6 +449,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-slav-system',
     topic: 'system',
+    system: 'beat-slav',
     term: { en: 'Beat the Slav', es: 'Contra la Eslava' },
     what: {
       en: 'White’s answer to the Slav: the slow Slav with e3, cxd5, Qb3 and Bb5+, clamping d5 and trading Black’s good bishop before breaking with e4.',
@@ -454,8 +460,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Muestra cómo atacar una estructura sólida fijando su peón débil y usando la columna c y la ruptura e4, en vez de permitir que …b5–…c4 atrape tu alfil.',
     },
     features: {
-      en: 'Recognise it by White pawns d4/c4/e3, Nf3/Nc3, Bb5+ or Bc4 and Qb3, against Black’s d5/c6 and Bf5. White’s plans: cxd5 to fix d5 as a target, Qb3 hitting b7 and d5, Bb5+ to trade the c6 knight or force …Nc6, Bc2 stepping back from …c4, and e4 as the freeing break. Black’s plans: …Bf5 before …e6, …dxc4 with …b5–…c4 trapping the bishop, …e6/…Be7/…O-O, and …Nbd7. Move order: e3 first keeps the slow Slav, cxd5 before Black consolidates, and Bc2 before …c4 arrives. Traps: the …b5–…c4 bishop trap, …Qb6 trading queens, and …Ne4 jumps.',
-      es: 'Reconócelo por los peones blancos d4/c4/e3, Cf3/Cc3, Ab5+ o Ac4 y Db3, contra d5/c6 negros y Af5. Planes blancos: cxd5 para fijar d5 como objetivo, Db3 golpeando b7 y d5, Ab5+ para cambiar el caballo de c6 o forzar …Cc6, Ac2 retrocediendo ante …c4 y e4 como ruptura liberadora. Planes negros: …Af5 antes de …e6, …dxc4 con …b5–…c4 atrapando el alfil, …e6/…Ae7/…O-O y …Cbd7. Orden: e3 primero mantiene la Eslava lenta, cxd5 antes de que las negras consoliden y Ac2 antes de que llegue …c4. Trampas: la trampa de alfil …b5–…c4, …Db6 cambiando damas y los saltos …Ce4.',
+      en: "Recognise it by White's pawns d4/c4/e3, Nf3/Nc3, Qb3/Bb5+ or Bc4, against Black's d5/c6 and …Bf5. White's plans: the slow Slav — e3 first, cxd5 fixing d5 as a target, Qb3 hitting b7/d5, Qxb6 trading queens so Black recaptures with the a-pawn and doubled b-pawns become targets; Bb5+ trades the c6 knight or forces …Nc6, Bc2 steps back from …b5–…c4, and e4/e5 is the central break. Black's plans: …Bf5 before …e6, …dxc4 with …b5–…c4 trapping the bishop, …e6/…Be7/…O-O, the Schlechter …g6/…Bg7, and …Nbd7. Move order: e3 keeps the slow Slav, cxd5 before Black consolidates, Bc2 before …c4 arrives. Traps: the …b5–…c4 bishop trap on b3; Qxd5?? losing the queen to …Bxc2+/…Nc6 (Qxb6 is the real trade); Ne5 planting a knight against a passive …Nc6.",
+      es: "Reconócelo por los peones blancos d4/c4/e3, Cf3/Cc3, Db3/Ab5+ o Ac4, contra d5/c6 negros y …Af5. Planes blancos: la Eslava lenta: e3 primero, cxd5 fija d5 como objetivo, Db3 golpea b7/d5, Dxb6 cambia damas y las negras recapturan con el peón a, dejando peones b doblados como objetivos; Ab5+ cambia el caballo de c6 o fuerza …Cc6, Ac2 retrocede ante …b5–…c4 y e4/e5 es la ruptura central. Planes negros: …Af5 antes de …e6, …dxc4 con …b5–…c4 atrapando al alfil, …e6/…Ae7/…O-O, la Schlechter …g6/…Ag7 y …Cbd7. Orden: e3 mantiene la Eslava lenta, cxd5 antes de que las negras consoliden y Ac2 antes de que llegue …c4. Trampas: la trampa de alfil …b5–…c4 en b3; ¿Dxd5?? pierde la dama ante …Axc2+/…Cc6 (Dxb6 es el cambio real); y Ce5 planta un caballo contra un …Cc6 pasivo.",
     },
     match: { en: ['beat the slav', 'anti-slav'], es: ['contra la eslava', 'vencer a la eslava', 'anti-eslava'] },
     setup: '1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 5. cxd5 cxd5 6. Qb3 Qb6 7. Qxb6 axb6 8. Nc3 e6 9. Bb5+ Nc6',
@@ -464,6 +470,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-french-system',
     topic: 'system',
+    system: 'beat-french',
     term: { en: 'Beat the French', es: 'Contra la Francesa' },
     what: {
       en: 'White’s answer to the French: the Tarrasch with 3.Nd2, supporting e4, keeping c3 free and sidestepping the …Bb4 pin, then trading on d5 to attack the isolated pawn.',
@@ -474,8 +481,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Muestra cómo hacer pagar a un muro sólido: evita la clavada, deja a las negras con un peón d5 sin compañero y controla la casilla delante de él.',
     },
     features: {
-      en: 'Recognise it by White’s Nd2/Ngf3, pawns e4/d4, Bb5 and O-O, against Black’s e6/d5/c5. White’s plans: exd5 to fix the isolated d5 pawn, Bb5 to pressure, dxc5 and Nb3 to blockade the square in front of it, and play on the e-file and the h7 diagonal. Black’s plans: …Qa5+ to fork, …cxd4 to open the centre, …Nge7/…Bd6 to develop, and …f6 against e5. Move order: Nd2 before Nf3 avoids …Bb4, exd5 only when the recapture leaves an isolani, and c3 stays free for the pawn. Traps: Black’s …Qa5+ fork, and White’s e-file and h7 attacks.',
-      es: 'Reconócelo por Cd2/Cgf3 blancos, peones e4/d4, Ab5 y enroque, contra e6/d5/c5 negros. Planes blancos: exd5 para fijar el peón d5 aislado, Ab5 para presionar, dxc5 y Cb3 para bloquear la casilla delante de él, y juego por la columna e y la diagonal de h7. Planes negros: …Da5+ para hacer una horquilla, …cxd4 para abrir el centro, …Cge7/…Ad6 para desarrollar y …f6 contra e5. Orden: Cd2 antes de Cf3 evita …Ab4, exd5 solo cuando la recaptura deja un aislado, y c3 queda libre para el peón. Trampas: la horquilla …Da5+ negra y los ataques blancos por la columna e y h7.',
+      en: "Recognise it by White's Nd2/Ngf3, pawns e4/d4, Bb5 and short castling, against Black's e6/d5/c5. White's plans: 3.Nd2 supports e4, keeps c3 free for the pawn and sidesteps …Bb4; exd5 fixes the isolated d5 pawn, Bb5 pressures, dxc5 trades into the IQP, Nb3 blockades the square in front of the isolani, and the e-file plus the a8–h1 diagonal aimed at h7 give attacking routes. Black's plans: …cxd4 opening the centre, the …Qa5+ fork, …Nge7/…Bd6 development, …f6 against e5, and …dxe4/…Nf6 trading into the Rubinstein structure. Move order: Nd2 before Nf3 avoids the pin; exd5 only when the recapture leaves an isolani; c3 stays free. Traps: Black's …Qa5+ fork — after early Bg5, Bd2 …Qe5 hits both knights; White's Nb5 geometry on the a4–e8 diagonal once Black's queen recaptures on f6.",
+      es: "Reconócelo por Cd2/Cgf3 blancos, los peones e4/d4, Ab5 y el enroque corto, contra e6/d5/c5 negros. Planes blancos: 3.Cd2 apoya e4, deja libre c3 para el peón y evita …Ab4; exd5 fija el peón d5 aislado, Ab5 presiona, dxc5 cambia hacia el peón dama aislado, Cb3 bloquea la casilla delante del aislado y la columna e más la diagonal a8–h1 hacia h7 dan rutas de ataque. Planes negros: …cxd4 abriendo el centro, la horquilla …Da5+, el desarrollo …Cge7/…Ad6, …f6 contra e5 y …dxe4/…Cf6 cambiando hacia la estructura Rubinstein. Orden: Cd2 antes de Cf3 evita la clavada; exd5 solo cuando la recaptura deja un aislado; c3 queda libre. Trampas: la horquilla negra …Da5+ — tras un Bg5 temprano, Ad2 …De5 golpea a ambos caballos; la geometría blanca Cb5 en la diagonal a4–e8 cuando la dama negra recaptura en f6.",
     },
     match: { en: ['beat the french', 'anti-french'], es: ['contra la francesa', 'vencer a la francesa', 'anti-francesa'] },
     setup: '1. e4 e6 2. d4 d5 3. Nd2 c5 4. Ngf3 Nc6 5. exd5 exd5 6. Bb5 Bd6 7. dxc5 Bxc5 8. O-O Nge7 9. Nb3 Bd6',
@@ -484,6 +491,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-kings-indian-system',
     topic: 'system',
+    system: 'beat-kings-indian',
     term: { en: "Beat the King's Indian", es: 'Contra la India de Rey' },
     what: {
       en: 'White’s answer to the King’s Indian: the Classical clamp with d5 closing the centre, Ne1–d3 rerouting, and a queenside plan before Black’s kingside storm.',
@@ -494,8 +502,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Enseña a usar la ventaja de espacio con paciencia: cierra el centro, reubica la peor pieza y corre en el flanco de dama en vez de entrar en pánico cuando llega …f5.',
     },
     features: {
-      en: 'Recognise it by White’s pawns d5/e4/c4, Be2/Be3 and Ne1–d3, against Black’s …e5/…f5, Bg7 and Ne7/Nd7. White’s plans: d5 to close the centre, Ne1–d3 to defend and free pieces, b4/c5 queenside expansion, exf5 or h3 against the storm, and Be3 trading the dark-squared bishop. Black’s plans: …f5–f4 and …g5–g4, …Nf6/…Nd7 rerouting, and …c5/…e6 opening the centre against the clamp. Move order: d5 before Black plays …f5, Ne1 before the storm, and Be3 before …Ng4 tricks. Traps: …Nxe4/…Qh4+ against Bh6, …g3 sacrifices, and White’s queenside breakthrough.',
-      es: 'Reconócelo por los peones blancos d5/e4/c4, Ae2/Ae3 y Ce1–d3, contra …e5/…f5, Ag7 y Ce7/Cd7 negros. Planes blancos: d5 para cerrar el centro, Ce1–d3 para defender y liberar piezas, expansión b4/c5 en el flanco de dama, exf5 o h3 contra la tormenta, y Ae3 cambiando el alfil de casillas negras. Planes negros: …f5–f4 y …g5–g4, reordenación …Cf6/…Cd7 y …c5/…e6 abriendo el centro contra el candado. Orden: d5 antes de que las negras jueguen …f5, Ce1 antes de la tormenta y Ae3 antes de los trucos …Cg4. Trampas: …Cxe4/…Dh4+ contra Ah6, sacrificios …g3 y la ruptura blanca en el flanco de dama.',
+      en: "Recognise it by White's pawns e4/d4/c4/d5, Be2/Be3, Ne1–d3 and short castling, against Black's …e5/…f5, Bg7, …Nc6/…Nd7/…Ne7. White's plans: d5 closes the centre before the storm; Ne1–d3 frees the pieces and supports e4/c4; b4/c5 queenside expansion races Black's …f5–f4/…g5–g4; exf5 or h3/f3 answer a premature storm, and Be3 trades the dark-squared bishop. Black's plans: …f5/…f4, …g5/…g4, …c5/…e6 reopening against the clamp, …Na6/…Ng4 harassing Be3, and …Nf6 regrouping. Move order: d5 before …f5, Ne1 before the storm, Be3 before …Ng4. Traps: …Nxe4/…Qh4+ against loose defence (Bh6); …g3 sacrifices; White's queenside breakthrough if Black ignores c5.",
+      es: "Reconócelo por los peones blancos e4/d4/c4/d5, Ae2/Ae3, Ce1–d3 y el enroque corto, contra …e5/…f5, Ag7 y …Cc6/…Cd7/…Ce7 negros. Planes blancos: d5 cierra el centro antes de la tormenta; Ce1–d3 libera las piezas y apoya e4/c4; la expansión b4/c5 en el flanco de dama compite con …f5–f4/…g5–g4 negros; exf5 o h3/f3 responden a una tormenta prematura, y Ae3 cambia el alfil de casillas negras. Planes negros: …f5/…f4, …g5/…g4, …c5/…e6 reabriendo contra el candado, …Ca6/…Cg4 acosando Ae3 y …Cf6 reagrupándose. Orden: d5 antes de …f5, Ce1 antes de la tormenta y Ae3 antes de …Cg4. Trampas: …Cxe4/…Dh4+ contra una defensa suelta (Ah6); los sacrificios …g3; y la ruptura blanca en el flanco de dama si las negras ignoran c5.",
     },
     match: { en: ["beat the king's indian", 'beat the kings indian', "anti-king's indian"], es: ['contra la india de rey', 'vencer a la india de rey', 'anti-india de rey'] },
     setup: '1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. Be3 f5',
@@ -504,6 +512,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-nimzo-system',
     topic: 'system',
+    system: 'beat-nimzo',
     term: { en: 'Beat the Nimzo-Indian', es: 'Contra la Nimzoindia' },
     what: {
       en: 'White’s answer to the Nimzo: 4.Qc2 and a3, keeping the pawns healthy, winning the bishop pair, and playing on the c-file and in the centre.',
@@ -514,8 +523,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Muestra cómo rechazar el trato de la Nimzoindia: si tus peones siguen sanos, la pareja de alfiles se vuelve un arma a largo plazo y los peones del flanco de dama negro, objetivos.',
     },
     features: {
-      en: 'Recognise it by White’s Qc2, a3 and Qxc3, Be2/O-O, and b4/e4 expansion, against Black’s …Bxc3, …b6/…Bb7 and …d6/…Nbd7. White’s plans: a3 to force the trade on your terms, Qxc3 recapturing, b4 and e4 expansion, c-file pressure, and Nh3/Be2 against …Ne4/…f5. Black’s plans: …c5/…Na6, …Ne4–…f5 smothering the bishop, …d5, and …e5. Move order: Qc2 before a3, a3 only after …O-O, and b4 before Black blockades c5. Traps: the …c5–…Na6 pawn bait, the …Ne4–…f5 clamp, and …Bxc3 structural damage.',
-      es: 'Reconócelo por Dc2, a3 y Dxc3 blancas, Ae2/O-O y expansión b4/e4, contra …Axc3, …b6/…Ab7 y …d6/…Cbd7 negros. Planes blancos: a3 para forzar el cambio en tus términos, Dxc3 recapturando, expansión b4 y e4, presión en la columna c y Ch3/Ae2 contra …Ce4/…f5. Planes negros: …c5/…Ca6, …Ce4–…f5 asfixiando el alfil, …d5 y …e5. Orden: Dc2 antes de a3, a3 solo tras …O-O y b4 antes de que las negras bloqueen c5. Trampas: el cebo …c5–…Ca6, la abrazadera …Ce4–…f5 y el daño estructural …Axc3.',
+      en: "Recognise it by White's Qc2, a3/Qxc3, Be2, Nf3 and b4 expansion, against Black's …Bxc3, …b6/…Bb7, …d6/…Nbd7. White's plans: 4.Qc2 then a3 forces the trade on your terms, Qxc3 keeps the pawns healthy and wins the bishop pair; b4 and e4 expansion, c-file pressure, and Nh3/Be2 against …Ne4/…f5 smothering the bishop. Black's plans: …c5 with …Na6 hunting c5, …Ne4–…f5 clamp, …d5, and …e5. Move order: Qc2 before a3, a3 after …O-O is safest, b4 before Black blockades c5. Traps: White's b4! net trapping …Na6 (…Nxb4 cxb4 wins a piece); Black's …Ne4/…f5 with …Qh4 threatening mate on h2 if e3/Nh3 is neglected; …Bxc3 structural damage if a3 comes late.",
+      es: "Reconócelo por Dc2 blanca, a3/Dxc3, Ae2, Cf3 y la expansión b4, contra …Axc3, …b6/…Ab7 y …d6/…Cbd7 negros. Planes blancos: 4.Dc2 y luego a3 fuerzan el cambio en tus términos, Dxc3 mantiene sanos los peones y gana la pareja de alfiles; expansión b4 y e4, presión en la columna c y Ch3/Ae2 contra …Ce4/…f5 asfixiando al alfil. Planes negros: …c5 con …Ca6 cazando c5, la abrazadera …Ce4–…f5, …d5 y …e5. Orden: Dc2 antes de a3, a3 tras …O-O es lo más seguro y b4 antes de que las negras bloqueen c5. Trampas: la red blanca b4! atrapando a …Ca6 (…Cxb4 cxb4 gana una pieza); …Ce4/…f5 negra con …Dh4 amenazando mate en h2 si se descuidan e3/Ch3; y el daño estructural …Axc3 si a3 llega tarde.",
     },
     match: { en: ['beat the nimzo-indian', 'beat the nimzo indian', 'anti-nimzo-indian'], es: ['contra la nimzoindia', 'vencer a la nimzoindia', 'anti-nimzoindia'] },
     setup: '1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 O-O 5. a3 Bxc3+ 6. Qxc3 b6 7. Nf3 Bb7 8. e3 d6 9. Be2 Nbd7 10. O-O',
@@ -524,6 +533,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-sicilian-system',
     topic: 'system',
+    system: 'beat-sicilian',
     term: { en: 'Beat the Sicilian', es: 'Contra la Siciliana' },
     what: {
       en: 'White’s answer to the Sicilian: 2.c3, supporting d4, meeting …cxd4 with cxd4, and sidestepping the Open Sicilian’s theory.',
@@ -534,8 +544,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Una sola jugada te da un centro completo y saca a las negras de sus líneas preparadas; aprendes a reconocer el peón dama aislado, la cadena con e5 y el muro estilo francés.',
     },
     features: {
-      en: 'Recognise it by White’s pawns e4/d4, the c3 pawn exchanged, Nf3/Nc3 and Be2, against Black’s …d5/…Nc6/…Bg4/…e6. White’s plans: exd5 and d4 for the isolani, e5 against …Nf6, Bc4/Bb3 against …Nc6, and Qa4+/Bb5+ traps. Black’s plans: …d5, …Nf6 with …Nd5, …e6, the …c4 bishop trap, and the …Qa4+ queen hunt. Move order: c3 on move two, d4 before Black blockades, and Nf3 before e5. Traps: the …c4 bishop trap, …Qa4+, and White’s Qa4+ fork, Bb5+ material trap and wandering-knight mate.',
-      es: 'Reconócelo por los peones blancos e4/d4, el peón c3 cambiado, Cf3/Cc3 y Ae2, contra …d5/…Cc6/…Ag4/…e6 negros. Planes blancos: exd5 y d4 para el aislado, e5 contra …Cf6, Ac4/Ab3 contra …Cc6 y las trampas Da4+/Ab5+. Planes negros: …d5, …Cf6 con …Cd5, …e6, la trampa de alfil …c4 y la caza de dama …Da4+. Orden: c3 en la segunda jugada, d4 antes de que las negras bloqueen y Cf3 antes de e5. Trampas: la trampa de alfil …c4, …Da4+ y la horquilla Da4+, la trampa material Ab5+ y el mate del caballo errante blancos.',
+      en: "Recognise it by White's pawns e4/d4 (c-pawn exchanged on d4), Nf3/Nc3 and Be2, against Black's …d5/…Nc6/…Bg4/…e6/…Qa5. White's plans: 2.c3 supports d4 so …cxd4 is met by cxd4 and you gain a full centre without Open Sicilian theory; exd5/d4 creates the isolani, e5 kicks …Nf6, Bc4/Bb3 against …Nc6, and Bb5+ tricks. Black's plans: …d5, …Nf6 with …Nd5, …e6, the …c4 bishop trap, and the …Qa5+ queen hunt. Move order: c3 on move two, d4 before Black blockades, Nf3 before e5. Traps: Black's …c4 trapping the bishop and …Qa4+ (quiet Be2 saves the bishop); White's Qa4+ fork winning the e4 knight, Bb5+ forcing …Qd7 Bxd7+ then Nxf7+ king-and-rook fork, and Qxf7# when Black's knight wanders from f6 to g6.",
+      es: "Reconócelo por los peones blancos e4/d4 (el peón c cambiado en d4), Cf3/Cc3 y Ae2, contra …d5/…Cc6/…Ag4/…e6/…Da5 negros. Planes blancos: 2.c3 apoya d4, así que …cxd4 se responde con cxd4 y ganas un centro completo sin la teoría de la Siciliana Abierta; exd5/d4 crea el aislado, e5 expulsa a …Cf6, Ac4/Ab3 contra …Cc6 y los trucos Ab5+. Planes negros: …d5, …Cf6 con …Cd5, …e6, la trampa de alfil …c4 y la caza de dama …Da5+. Orden: c3 en la segunda jugada, d4 antes de que las negras bloqueen y Cf3 antes de e5. Trampas: el …c4 negro atrapando al alfil y …Da4+ (Ae2 tranquilo salva al alfil); la horquilla blanca Da4+ ganando el caballo de e4, Ab5+ forzando …Dd7 Axd7+ y luego Cxf7+ horquilla a rey y torre, y Dxf7# cuando el caballo negro vaga de f6 a g6.",
     },
     match: { en: ['beat the sicilian', 'sicilian antidote'], es: ['contra la siciliana', 'vencer a la siciliana'] },
     setup: '1. e4 c5 2. c3 d5 3. exd5 Qxd5 4. d4 Nc6 5. Nf3 Bg4 6. Be2 cxd4 7. cxd4 e6 8. Nc3 Qa5 9. O-O Nf6',
@@ -544,6 +554,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-dutch-system',
     topic: 'system',
+    system: 'beat-dutch',
     term: { en: 'Beat the Dutch', es: 'Contra la Holandesa' },
     what: {
       en: 'White’s answer to the Dutch: g3 and Bg2 on the long diagonal, c4 and d5 clamping the centre, and queenside play against the dark squares …f5 weakened.',
@@ -554,8 +565,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Muestra cómo castigar un sistema de flanco agresivo: …f5 concede e5 y las casillas negras, así que fija d5, cambia los alfiles de casillas negras y expande por el flanco de dama.',
     },
     features: {
-      en: 'Recognise it by White’s pawns d4/c4, fianchetto Bg2, Nf3/Nc3 and the d5 clamp, against …f5/…Nf6/…g6/…Bg7 or …e6/…d5. White’s plans: d5 clamps e6/c6, b3/a4/b4 queenside expansion, Bg5/Be3 trading the dark-squared bishop, dxe5 against …e5, and b5 against …Qh5/…g5. Black’s plans: the …e5 break, …Qe8/…Nc6, the …Qh5 and …g5 kingside attack, and the Stonewall …Ne4. Move order: g3 before c4, d5 before Black plays …e5, and b3 to keep the bishop. Traps: …Nxe4 when e4 is loose, …g4 against h3, and dxe5 winning a pawn when …e5 is premature.',
-      es: 'Reconócelo por los peones blancos d4/c4, el fianchetto Ag2, Cf3/Cc3 y el candado d5, contra …f5/…Cf6/…g6/…Ag7 o …e6/…d5. Planes blancos: d5 fija e6/c6, expansión b3/a4/b4 en el flanco de dama, Ag5/Ae3 cambiando el alfil de casillas negras, dxe5 contra …e5 y b5 contra …Dh5/…g5. Planes negros: la ruptura …e5, …De8/…Cc6, el ataque …Dh5 y …g5, y el …Ce4 del Stonewall. Orden: g3 antes de c4, d5 antes de que las negras jueguen …e5 y b3 para conservar el alfil. Trampas: …Cxe4 cuando e4 está suelto, …g4 contra h3, y dxe5 ganando un peón cuando …e5 es prematura.',
+      en: "Recognise it by White's pawns d4/c4, fianchetto Bg2, Nf3/Nc3 and the d5 clamp, against …f5 with …g6/…Bg7 or …e6/…d5. White's plans: g3/Bg2 on the long diagonal punishes the dark squares …f5 weakens (especially e5); d5 clamps e6/c6; b3/a4/b4–b5 queenside expansion, using b5 to hit c6 while Black's queen wanders to h5; Bg5/Be3 trading the dark-squared bishops; dxe5 winning material against a premature …e5. Black's plans: the …e5 break, …Qe8/…Nc6 regrouping, the …Qh5/…g5 kingside attack, the Stonewall …Ne4, and …d6/…Nbd7 solidifying. Move order: g3 before c4, d5 before …e5, b3/keep Bg2 before …Qh5 tricks. Traps: White's g4 trapping the queen on h5 after …Qh5 (b5 opens the queenside meanwhile); dxe5 opening the d-file while Black's king is still central; Black's …Nxe4 when e4 is loose.",
+      es: "Reconócelo por los peones blancos d4/c4, el fianchetto Ag2, Cf3/Cc3 y el candado d5, contra …f5 con …g6/…Ag7 o …e6/…d5. Planes blancos: g3/Ag2 en la gran diagonal castiga las casillas negras que …f5 debilita (sobre todo e5); d5 fija e6/c6; expansión b3/a4/b4–b5 en el flanco de dama, usando b5 contra c6 mientras la dama negra vaga a h5; Ag5/Ae3 cambia los alfiles de casillas negras; dxe5 gana material contra un …e5 prematuro. Planes negros: la ruptura …e5, la reagrupación …De8/…Cc6, el ataque …Dh5/…g5, el …Ce4 del Stonewall y …d6/…Cbd7 solidificando. Orden: g3 antes de c4, d5 antes de …e5 y b3/conservar Ag2 antes de los trucos …Dh5. Trampas: g4 blanco atrapa a la dama en h5 tras …Dh5 (b5 abre el flanco mientras tanto); dxe5 abre la columna d con el rey negro aún en el centro; …Ce4 negro cuando e4 está suelto.",
     },
     match: { en: ['beat the dutch', 'dutch antidote'], es: ['contra la holandesa', 'vencer a la holandesa'] },
     setup: '1. d4 f5 2. g3 Nf6 3. Bg2 g6 4. Nf3 Bg7 5. O-O O-O 6. c4 d6 7. Nc3 Nc6 8. d5 Na5 9. b3',
@@ -564,6 +575,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-pirc-system',
     topic: 'system',
+    system: 'beat-pirc',
     term: { en: 'Beat the Pirc', es: 'Contra la Pirc' },
     what: {
       en: 'White’s answer to the Pirc: the Fianchetto Pirc with g3, Bg2, Nge2, h3 and Be3, a flexible clamp that keeps the centre solid and the long diagonal yours.',
@@ -574,8 +586,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Muestra cómo negar a la Pirc su contrajuego: mantén el centro sólido en vez de extenderte, fija con d5 y usa la gran diagonal y el flanco de dama.',
     },
     features: {
-      en: 'Recognise it by White’s pawns e4/d4, fianchetto Bg2, Nge2, h3/Be3 and O-O, against Black’s …d6/…g6/…Bg7/…e5/…Nc6/…Re8. White’s plans: h3 stops …Bg4, Be3 supports d4 and prepares d5, Nxd4 after …exd4, the d5 clamp, and queenside play. Black’s plans: …e5 against d4, …exd4 and …Re8 pressure, …c6/…b5–…b4, …Bg4 trading the knight, and …Nbd7. Move order: g3 before Nf3 to keep the long diagonal, Nge2 so f4/d4 stay flexible, and h3 before …Bg4. Traps: the …b5–…b4 queenside bait, …Bg4, and White’s e5/d5 clamp.',
-      es: 'Reconócelo por los peones blancos e4/d4, el fianchetto Ag2, Cge2, h3/Ae3 y el enroque, contra …d6/…g6/…Ag7/…e5/…Cc6/…Te8 negros. Planes blancos: h3 detiene …Ag4, Ae3 apoya d4 y prepara d5, Cxd4 tras …exd4, el candado d5 y el juego en el flanco de dama. Planes negros: …e5 contra d4, …exd4 y la presión …Te8, …c6/…b5–…b4, …Ag4 cambiando el caballo y …Cbd7. Orden: g3 antes de Cf3 para conservar la gran diagonal, Cge2 para dejar f4/d4 flexibles y h3 antes de …Ag4. Trampas: el cebo …b5–…b4, …Ag4 y el candado blanco e5/d5.',
+      en: "Recognise it by White's pawns e4/d4, fianchetto Bg2, Nge2, h3/Be3 and short castling, against Black's …d6/…g6/…Bg7/…e5/…Nc6/…Re8. White's plans: keep the centre solid instead of overextending; h3 stops …Bg4 pinning Nge2 to the queen (if …Bxe2, Qxe2 keeps e4 defended); Be3 supports d4 and holds d5 in reserve; Nxd4 after …exd4 keeps e4 protected; e5 is the central break punishing flank play. Black's plans: …e5 against d4, …exd4/…Re8 pressure, …c6/…b5–…b4 queenside expansion, the …Bg4 pin, and …Nbd7. Move order: g3 before Nf3 keeps the long diagonal, Nge2 keeps f4/d4 flexible, h3 before …Bg4, castle before releasing tension. Traps: …b5–…b4 kicking Nc3 — answer e5 before …b4 lands; …Bg4 pin — answer h3 then e5; releasing the tension early with d5 before the king is safe.",
+      es: "Reconócelo por los peones blancos e4/d4, el fianchetto Ag2, Cge2, h3/Ae3 y el enroque corto, contra …d6/…g6/…Ag7/…e5/…Cc6/…Te8 negros. Planes blancos: mantén sólido el centro en vez de extenderte; h3 detiene …Ag4 clavando Cge2 contra la dama (si …Axe2, Dxe2 mantiene defendido e4); Ae3 apoya d4 y guarda d5 en reserva; Cxd4 tras …exd4 protege e4; e5 es la ruptura central que castiga el juego de flanco. Planes negros: …e5 contra d4, presión …exd4/…Te8, expansión …c6/…b5–…b4, la clavada …Ag4 y …Cbd7. Orden: g3 antes de Cf3 conserva la gran diagonal, Cge2 deja flexibles f4/d4, h3 antes de …Ag4 y enrócate antes de soltar la tensión. Trampas: …b5–…b4 expulsando a Cc3: responde e5 antes de que llegue …b4; la clavada …Ag4: responde h3 y luego e5; soltar la tensión temprano con d5 antes de poner a salvo al rey.",
     },
     match: { en: ['beat the pirc', 'pirc antidote'], es: ['contra la pirc', 'vencer a la pirc'] },
     setup: '1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. g3 Bg7 5. Bg2 O-O 6. Nge2 e5 7. O-O Nc6 8. h3 Re8 9. Be3 exd4 10. Nxd4',
@@ -584,6 +596,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-stonewall-system',
     topic: 'system',
+    system: 'beat-stonewall',
     term: { en: 'Beat the Stonewall', es: 'Contra la Stonewall' },
     what: {
       en: 'Black’s answer to the Stonewall: hit d4 with …c5, challenge the attacking Bd3 with …Bd6, and use the e4 hole White’s e3/f4 pawns leave behind.',
@@ -594,8 +607,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Muestra cómo desactivar una estructura de ataque fija: cambia el alfil que apunta a h7, fija d4 como objetivo y coloca una pieza en e4 antes de que llegue el ataque.',
     },
     features: {
-      en: 'Recognise it by White’s pawns d4/e3/f4, Bd3 and Nf3/Nd2, against Black’s …d5/…e6/…c5/…Bd6/…b6 and castling. Black’s plans: …c5 at d4, …cxd4 and …Bxd3 removing the attacker, …Ne4/…Nd7 heading for e4, …b6/…Bb7, and …f5/…e5 at the right moment. White’s plans: Ne5, Rf3–h3, Qf3/Qh5, Bxh7+ and g4. Move order: …c5 before White completes the wall, …Bd6 before …b6, and …Ne4 only when e4 is truly a hole. Traps: the Greek gift Bxh7+ and the g4 storm; …Nxe4 tactics against a loose centre.',
-      es: 'Reconócelo por los peones blancos d4/e3/f4, Ad3 y Cf3/Cd2, contra …d5/…e6/…c5/…Ad6/…b6 y el enroque negros. Planes negros: …c5 contra d4, …cxd4 y …Axd3 eliminando al atacante, …Ce4/…Cd7 hacia e4, …b6/…Ab7 y …f5/…e5 en el momento justo. Planes blancos: Ce5, Tf3–h3, Df3/Dh5, Axh7+ y g4. Orden: …c5 antes de que las blancas completen el muro, …Ad6 antes de …b6 y …Ce4 solo cuando e4 es realmente un hueco. Trampas: el regalo griego Axh7+ y la tormenta g4; las tácticas …Cxe4 contra un centro suelto.',
+      en: "Recognise it by White's pawns d4/e3/f4 (+c3), Bd3 aiming at h7, Nf3/Nd2 and short castling, against Black's …d5/…e6/…c5/…Bd6/…b6 and castling. Black's plans: strike …c5 at d4 at once (before White completes the wall), trade on d4 with …cxd4 leaving an isolated d4 pawn fixed as a target; …Bd6 (or …Bf5 before …e6 locks the bishop in) challenges the attacking Bd3 — if White takes, …Qxd3 and the attack loses its spearhead; …Ne4 occupies the hole e3/f4 leave behind (a knight there cannot be kicked by a pawn, and hits d2/f2/c5), …b6/…Bb7 fights for the long diagonal, …f5/…e5 only at the right moment. White's plans: Ne5 squeezing e5, the Rf3–h3 rook lift, Qf3/Qh5, Bxh7+ and the g4 storm. Move order: …c5 before the wall is complete, …Bd6/…Bf5 before …e6, …b6 after the bishop trade. Traps: the Greek gift Bxh7+ only works if the king must take — here …Nxh7 (Nf6 guards h7) simply wins a piece, and …Kxh7 walks into Ng5+; the g4 storm arriving before …c5 lands.",
+      es: "Reconócelo por los peones blancos d4/e3/f4 (+c3), Ad3 apuntando a h7, Cf3/Cd2 y el enroque corto, contra …d5/…e6/…c5/…Ad6/…b6 negros y su enroque. Planes negros: golpea …c5 en d4 de inmediato (antes de que las blancas completen el muro), cambia en d4 con …cxd4 dejando un peón d4 aislado fijado como objetivo; …Ad6 (o …Af5 antes de que …e6 encierre al alfil) desafía al atacante Ad3: si las blancas toman, …Dxd3 y el ataque pierde su punta de lanza; …Ce4 ocupa el hueco que dejan e3/f4 (un caballo ahí no puede ser expulsado por un peón y golpea d2/f2/c5), …b6/…Ab7 pelea por la gran diagonal y …f5/…e5 solo en el momento justo. Planes blancos: Ce5 apretando e5, la subida Tf3–h3, Df3/Dh5, Axh7+ y la tormenta g4. Orden: …c5 antes de completar el muro, …Ad6/…Af5 antes de …e6 y …b6 tras el cambio de alfiles. Trampas: el regalo griego Axh7+ solo funciona si el rey debe tomar: aquí …Cxh7 (Cf6 guarda h7) gana simplemente una pieza, y …Rxh7 entra en Cg5+; la tormenta g4 llegando antes de que …c5 aterrice.",
     },
     match: { en: ['beat the stonewall', 'stonewall antidote'], es: ['contra la stonewall', 'vencer a la stonewall'] },
     setup: '1. d4 d5 2. e3 Nf6 3. Bd3 e6 4. f4 c5 5. c3 Nc6 6. Nf3 Bd6 7. O-O O-O 8. Nbd2 b6',
@@ -604,6 +617,7 @@ export const SYSTEM_TERMS: Term[] = [
   {
     id: 'beat-catalan-system',
     topic: 'system',
+    system: 'beat-catalan',
     term: { en: 'Beat the Catalan', es: 'Contra la Catalana' },
     what: {
       en: 'Black’s answer to the Catalan: accept c4, give it back on your terms, trade the strong g2 bishop with …Bc6, and break with …c5.',
@@ -614,8 +628,8 @@ export const SYSTEM_TERMS: Term[] = [
       es: 'Muestra cómo neutralizar un sistema de gran diagonal: elimina el alfil que da su presión a la Catalana, fija d4 con …c5 y usa los huecos que …a6/…b5 dejan en el flanco de dama.',
     },
     features: {
-      en: 'Recognise it by White’s pawns d4/c4/g3, Bg2 and Qc2, against Black’s …d5/…e6/…dxc4/…a6/…Bd7/…Bc6. Black’s plans: …dxc4 to open the diagonal and return the pawn, …Bc6 trading Bg2, …c5 hitting d4, …b5/…Bb7 for queenside space, and …Nd7/…Rc8. White’s plans: Qxc4, e4, Rd1, Ne5, and the holes the a4 pawn leaves. Move order: …dxc4 only after …Be7/O-O, …a6/…Bd7 to prepare …Bc6, and …c5 before White plays e4. Traps: White’s Ne5/Nxc6 exchange sacrifice and bxa6; clinging to c4 with …b5 is a bait to avoid.',
-      es: 'Reconócelo por los peones blancos d4/c4/g3, Ag2 y Dc2, contra …d5/…e6/…dxc4/…a6/…Ad7/…Ac6 negros. Planes negros: …dxc4 para abrir la diagonal y devolver el peón, …Ac6 cambiando el Ag2, …c5 contra d4, …b5/…Ab7 para espacio en el flanco de dama y …Cd7/…Tc8. Planes blancos: Dxc4, e4, Td1, Ce5 y los huecos que deja el peón a4. Orden: …dxc4 solo tras …Ae7/O-O, …a6/…Ad7 para preparar …Ac6, y …c5 antes de que las blancas jueguen e4. Trampas: el sacrificio de cambio Ce5/Cxc6 y bxa6 blancos; aferrarse a c4 con …b5 es un cebo que hay que evitar.',
+      en: "Recognise it by White's pawns d4/c4/g3, Bg2, Nf3 and Qc2, against Black's …d5/…e6, …dxc4, …a6/…b5 and …Bc6. Black's plans: accept c4 with …dxc4 only after White's bishop commits to g2 (Bxc4 costs a tempo), castle, defend the pawn with …a6/…b5/…Bb7, then trade the Catalan's soul with …Bc6 (Bxg2 removes the long-diagonal bishop); if White plays a4 to stop …b5, strike …c5 hitting d4 and using the holes a4 leaves on b4/b3. White's plans: Qxc4 regaining the pawn, e4 after Qc2/Nbd2/Rd1, the Ne5/Nxc6 exchange sacrifice, and pressure on b7/a8 once …a6/…b5 loosen. Move order: …dxc4 after Bg2, …a6/…Bd7 before …Bc6, …c5 before e4. Traps: …Rxb2 walks into Bf3, trapping the rook — play …Rb8 for pressure instead; White's Ne5/Nxc6 wins a pawn only if Black tries to hold it with …Rxb2; clinging to c4 with early …b5 before …a6 lets a4 undermine the chain.",
+      es: "Reconócelo por los peones blancos d4/c4/g3, Ag2, Cf3 y Dc2, contra …d5/…e6, …dxc4, …a6/…b5 y …Ac6 negros. Planes negros: acepta c4 con …dxc4 solo después de que el alfil blanco se comprometa en g2 (Axc4 cuesta un tiempo), enrócate, defiende el peón con …a6/…b5/…Ab7 y cambia el alma de la Catalana con …Ac6 (Axg2 elimina el alfil de la gran diagonal); si las blancas juegan a4 para detener …b5, golpea con …c5 contra d4 y usa los huecos que a4 deja en b4/b3. Planes blancos: Dxc4 recuperando el peón, e4 tras Dc2/Cbd2/Td1, el sacrificio de cambio Ce5/Cxc6 y presión sobre b7/a8 cuando …a6/…b5 aflojan. Orden: …dxc4 tras Ag2, …a6/…Ad7 antes de …Ac6 y …c5 antes de e4. Trampas: …Txb2 entra en Af3, atrapando la torre: juega …Tb8 para presionar; Ce5/Cxc6 blanco solo gana un peón si las negras intentan sostenerlo con …Txb2; aferrarse a c4 con …b5 temprano, antes de …a6, permite que a4 socave la cadena.",
     },
     match: { en: ['beat the catalan', 'catalan antidote'], es: ['contra la catalana', 'vencer a la catalana'] },
     setup: '1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. g3 dxc4 5. Bg2 Be7 6. O-O O-O 7. Qc2 a6 8. a4 Bd7 9. Qxc4 Bc6',

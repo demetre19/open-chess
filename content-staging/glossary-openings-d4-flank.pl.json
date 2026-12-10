@@ -28,12 +28,14 @@
       ]
     },
     "qgd": {
-      "term": "Gambit Hetmański Odmówiony",
-      "what": "Czarne utrzymują d5, odpowiadając na 2 c4 przez 2...e6, budując solidny mur w centrum.",
-      "why": "To najbardziej niezawodna odpowiedź na gambit hetmański: czarne akceptują zamkniętego gońca dla skalistego centrum.",
-      "features": "Goniec białopolowy czarnych jest zamknięty przez ...e6, więc plan to ...c5 lub ...b6/...Bb7; białe atakują przez cxd5 i atak mniejszościowy na skrzydle hetmańskim.",
+      "term": "Odmówiony Gambit Hetmański",
+      "what": "Repertuar czarnych przeciw Gambitowi Hetmańskiemu po 1.d4 d5 2.c4 e6: czarne utrzymują d5, uwalniają gońca z f8 i wybierają wyzwalające przełamanie — wymianę Carlsbad, wiązanie wiedeńskie, Semi-Tarrasch ...c5 albo fianchetto Tartakowera.",
+      "why": "Jeśli jako czarne rozwijasz się przed przełamaniem, dostajesz zdrową, długoterminową obronę: ...c6 i roszada powstrzymują cxd5, atak mniejszościowy i e4 przed wygraniem materiału. Lekcja to timing — każde wyzwalające przełamanie działa tylko wtedy, gdy twoje gońce i twój król są gotowi na otwarcie centrum.",
+      "features": "Rozpoznaj repertuar Odmówionego Gambitu Hetmańskiego po czarnych pionach na d5/e6 przeciw Sc3/Gg5/e3/Gd3/Sf3, z ...Sf6/...Ge7/...O-O/...Sbd7 i roszadą przed jakimkolwiek wyzwalającym ruchem pionem. W wymianie (cxd5 exd5 ...c6) dostajesz carlsbadzkie piony c6/d5 przeciw c3/d4: nie istnieje żadne przełamanie ...e5 ani ...c5, bo twoje piony e i c zniknęły; centralizuj więc przez ...Ge7/...Sbd7/...We8, wymieniaj, gdy ci to oferują, i odpowiadaj na Wb1/a3/b4-b5 ...a5, ...Gd6 i ...Gg4 (przez ...Sf8), uderzając Sf3 z tempem. Jeśli białe zagrają Gf4 zamiast Gg5, nic nie wiąże f6: uderz od razu ...c5 (dxc5 Sc6 rozwija się z tempem). W wariancie wiedeńskim odpowiadasz na wczesne Sf3 ...Gb4 wiążąc Sc3, blokujesz Ha4+ ...Sc6 i bierzesz ...dxc4 przed jakimkolwiek ...c5, by d5 nigdy nie został odizolowany; potem ...Gd7/...h6/...b5 rozwija się na skrzydle hetmańskim. W Tartakowerze przeciw Gg5 najpierw rozwijasz ...Ge7 i roszujesz, pytasz ...h6 (Gh4), a dopiero potem grasz ...b6/...Gb7, trzymając gońca gotowego za własnymi pionami na ...c5 albo ...dxc4 — i z góry nazywając, czy ...c5 zostawia wiszące piony na c5/d5, czy odizolowane d5. Kolejność ruchów jest pułapką: pochopne ...Gf5 przed ...c6 pozwala Gxf6 i Hb3 uderzyć jednocześnie w b7 i d5, a pochopne ...Gb7 przed ...Ge7/...O-O pozwala e4! otworzyć centrum przeciw f7 (Se5, Hg4, Gc4). Kontrami białych są e4 z f3 i atak mniejszościowy b4-b5 przeciw c6.",
       "match": [
-        "gambit hetmański odmówiony"
+        "gambit hetmański odmówiony",
+        "odmówiony gambit hetmański",
+        "qgd"
       ]
     },
     "qgd-orthodox": {
@@ -307,12 +309,14 @@
     },
     "grunfeld-defence": {
       "term": "Obrona Grünfelda",
-      "what": "Czarne pozwalają białym zbudować duże centrum przez 1 d4 Sf6 2 c4 g6 3 Sc3 d5, a następnie atakują je figurami i ...c5.",
-      "why": "To hipernowoczesna linia główna: czarne oddają przestrzeń, ale dostają parę gońców i walec pionków; białe muszą wykorzystać centrum, zanim zostanie podważone.",
-      "features": "Czarne ...Gg7 i ...c5 uderzają w d4; białe pionki na c4, d4 i e4 są silne, ale mogą stać się celami. Uważaj na ...Sxc3 i ...Ha5+.",
+      "what": "Czarne zapraszają 1.d4 Sf6 2.c4 g6 3.Sc3 d5, pozwalają białym zbudować piony na c4/d4/e4, a potem atakują to sztywne centrum ...c5, gońcem z g7 i ...Sxc3 zamiast je powielać.",
+      "why": "Uczysz się wygrywać przez trwałą presję, nie przez chciwość: utrzymuj napięcie na d4 ...Gg4/...Ha5 zamiast ...cxd4, które uwalnia białe, i roszuj, zanim centrum się otworzy. Jeśli pochopnie zagrasz ...e5, zanim ...Sc6 je broni, dxe5 po prostu wygra pion.",
+      "features": "Rozpoznaj ją po ...Sf6/...g6/...d5 czarnych po c4/Sc3 białych (potem ...Gg7) oraz w wymianie cxd5 Sxd5 e4 Sxc3 bxc3: białe piony c3/d4/e4 (często Gc4/Se2/Ge3 broniące) przeciw czarnemu gońcowi na g7, pionowi c5 uderzającemu w d4 i ...Sc6 dodającemu trzeciego atakującego. Plany czarnych: ...Sxc3, zanim skoczek zostanie wypędzony — odwrót przegrywa go do e5, natomiast ...Sb6 jest tylko kontruderzeniem przeciw Gc4 w spokojniejszych liniach z Sf3, gdzie ich goniec musi zużyć jeszcze jeden ruch — potem roszuj do presji ...c5, ...Sc6, ...Gg4 wiążącym Se2, ...Ha5/...Hc7 uderzającym w c3 i ...Wfd8 dołączającym do oblężenia d4. Przeciw anty-Grünfeldowi Gg5 kontratakuj od razu ...Se4! (Sxe4 dxe4 klinuje pion w obozie białych, potem ...c5, zanim się rozplączą) zamiast biernie się bronić; przeciw hetmanowi na b3 w systemie rosyjskim uderzającemu w d5 i b7 odpowiedz ...dxc4! — ich hetman odzyskuje z boku — roszuj i rozwiń się na nowo ...b6/...Gb7 albo ...c5. Pułapki kolejności: przedwczesne ...e5 przed wsparciem ...Sc6 albo ...c5 przegrywa do dxe5 bez odzyskania, ale gdy Sc6 strzeże e5, przełamanie jest zdrowe, a d5 tylko wypędza skoczka na e7 (przez f5); łapanie ...cxd4 uwalnia białe figury i centralizuje ich odzyskanie. Białe kontrują powściągliwością e3/Sf3, Gc4 wypędzającym ...Sb6 albo długą roszadą — ty nadal uderzasz w d4 przed konsolidacją albo sam zajmujesz przestrzeń ...e5, gdy białe grają spokojnie.",
       "match": [
         "obrona grünfelda",
-        "obrona grunfeld"
+        "obrona grunfeld",
+        "grünfeld",
+        "grunfeld"
       ]
     },
     "grunfeld-exchange": {
@@ -602,12 +606,14 @@
     },
     "benoni-modern": {
       "term": "Nowoczesna benoni",
-      "what": "Czarne odpowiadają na 1 d4 Nf6 2 c4 c5 3 d5 e6, pozwalając białym na przewagę przestrzenną i atak przez ...b5 oraz przewagę pionową na skrzydle hetmańskim.",
-      "why": "To ostra asymetryczna walka: Białe atakują na skrzydle królewskim, Czarne na hetmańskim. Wiedza, czyja przewaga pionowa jest szybsza, decyduje o partii.",
-      "features": "...a6, ...b5 i ...Re8 czarnych uderzają na skrzydle hetmańskim; plan białych e4, Bd3 i h3/g4 atakuje króla. Uważaj na blokadę ...Nbd7/...Ne5.",
+      "what": "Czarne odpowiadają na 1.d4 Sf6 2.c4 e6, uderzają ...c5, a po d5 exd5 cxd5 przyjmują biały klin na d5 w zamian za przewagę na skrzydle hetmańskim, powściąganie ...d6 i presję fianchetto z g7.",
+      "why": "Nie jesteś ciasny przypadkiem — sprzedajesz przestrzeń za stały cel. Uczysz się przygotować ...b5 przez ...a6/...Wb8/...Se5, zanim białe się skonsolidują, i przejść do centralnego Semi-Benoni, jeśli dxc5 zwolni napięcie.",
+      "features": "Rozpoznaj nowoczesną benoni po ...e6/...c5, d5 exd5 cxd5 ...d6, potem ...g6/...Gg7/...O-O, z białym klinem na d5 (i e4, jeśli zagrane) naprzeciw czarnych pionów a7/b7/c5. Plany czarnych: ...a6 jako napięta sprężyna, ...Wb8 ładująca pion b za nią, ...Sbd7 zmierzający do e5 albo ...Se8-c7 wspierający ...b5 i otwierający przekątną g7 oraz ...We8 przeciw e4. Przełam ...b5! w terminie: nawet a4/a5 próbujące je zamrozić tworzą hak en passant — axb6 Wxb6 ląduje wieżą na otwartej linii b, potem następują ...b4/...c4. Przeciw szerokiemu centrum e4 ...Se5! skacze na pole zwolnione przez wymieniony pion e, uderzając Sc4 przed kontaktem pionów. Kolejność jest dyscypliną: roszuj przed dotknięciem skrzydła hetmańskiego, pozwól gońcowi fianchetto naciskać d4/c3, a jeśli białe zwolnią napięcie dxc5, zmień charakter (Semi-Benoni) — ...Gxc5, szybka roszada, ...d5 uderzające w centrum, ...a6 jako ubezpieczenie przeciw Sb5 — zamiast trzymać się klina, który już nie istnieje. Pułapki: Gxb5?? przegrywa gońca do ...axb5, bo pion na a6 potajemnie strzeże przełamania; przedwczesne e5 przed rozwojem przegrywa pion do ...dxe5, a ...Sxd5! likwiduje (Hxd5 Hxd5 Sxd5 Gxe5); w Semi-Benoni b4 przed rozwojem wpada w ...Gxb4!. Białe kontrują e4/Gd3/h3, obejściem Sc3-c4 i powściąganiem a4-a5 — odpowiadasz, podważając stałe piony najpierw figurami, potem pionami.",
       "match": [
         "nowoczesna benoni",
-        "benoni nowoczesna"
+        "benoni nowoczesna",
+        "benoni",
+        "obrona benoni"
       ]
     },
     "benoni-czech": {
@@ -763,9 +769,9 @@
     },
     "trompowsky-attack": {
       "term": "Atak Trompowsky'ego",
-      "what": "Białe grają 2 Bg5 po 1 d4 Nf6, rozwijając gońca i przygotowując jego wymianę za skoczka.",
-      "why": "To praktyczny system antyindyjski: białe unikają teorii głównych linii i grają e4, ale oddają parę gońców.",
-      "features": "Biały goniec na g5 wiąże/wymienia skoczka f6; czarne grają ...Ne4, ...d5 lub ...c5. Plany e4 i c4 są typowe.",
+      "what": "Białe grają od razu 1.d4 Sf6 2.Gg5, kwestionując skoczka z f6 przed normalnym rozwojem: czarne muszą go wypędzić ...Se4, zablokować ...d5/...e6, ścigać ...h6/...c5 albo pozwolić na strukturalne uszkodzenie Gxf6.",
+      "why": "Odchodzisz od głównej teorii indyjskiej i zmuszasz czarne do płacenia za każdą odpowiedź — para gońców albo podwójne piony f, tempo stracone przez ...Se4/f3 albo związany skoczek. Przyjmujesz też rachunek: b2 wisi do ...c5/...Hb6, a f3 blokuje ulubione pole Sg1.",
+      "features": "Rozpoznaj go po d4 plus Gg5 w drugim ruchu, przed Sf3/Sc3, z gońcem patrzącym na f6 — a gdy ...e6 opróżni e7, wiążącym tego skoczka z hetmanem na d8. Przeciw ...Se4 wypędzającemu gońca cofnij się Gf4 (aktywnie, patrząc na e5, zdolny wrócić na g5), potem f3 wypędza skoczka, a e3 przygotowuje e4; pamiętaj, że f3 kosztuje Sg1 jego pole, więc skoczek często obchodzi przez e2 albo h3. Jeśli czarne zignorują wiązanie ...d5, wymień Gxf6 gxf6: podwójne piony f i osłabiona osłona króla są trwałą nagrodą za twoją parę gońców; potem graj solidnie e3 i uderzaj c4! przeciw stałemu punktowi d5, zanim ...c6 się zorganizuje. Jeśli ...g6 zaprasza do fianchetto, Gxf6 exf6 uszkadza schronienie, zanim w ogóle ...Gg7. Jeśli zamiast tego ...c5 pcha, ...Hb6 pyta, czy b2 jest bronione, czy sprzedane za rozwój i szerokie centrum. Subtelności kolejności: po ...e6 wiązanie jest prawdziwe, więc e4! wykorzystuje je od razu — związany skoczek biorący traci hetmana do Gxd8! Wxd8, natomiast ...Hxf6 unika podwójnych pionów kosztem przestrzeni centralnej. Pułapki: ...Sxc3!? wygląda, jakby podwajał twoje piony c, ale bxc3 otwiera linię b, wzmacnia centrum, a czarne zużyły trzy ruchy skoczkiem; ...Hxc3+ spotyka Hd2! (blokuje i atakuje naraz), a chciwość ...Hxa1 traci hetmana do Hd1!; przedwczesne ...e5 po e3 przegrywa pion do Gxe5, bo Gf4 kontroluje e5; roszada za podwójnymi pionami f pozwala Dh5! rozpocząć atak, z ...dxc4 Gxc4 odzyskiem z tempem na f7.",
       "match": [
         "atak Trompowsky'ego",
         "Trompowsky",
@@ -1020,9 +1026,9 @@
     },
     "kings-indian-attack": {
       "term": "Atak królewsko-indyjski",
-      "what": "Białe budują odwróconą Obronę królewsko-indyjską z Sf3, g3, Gg2, O-O i d3, a następnie grają e4.",
-      "why": "To uniwersalny system: Białe mają bezpiecznego króla i jasny plan e4, ale muszą unikać pasywnej gry, jeśli Czarne zdobędą przestrzeń.",
-      "features": "Piony białych na d3/e4 i goniec na g2; ...c5 i ...b6 czarnych. Typowe są plany Sbd2/Wh1 i e5.",
+      "what": "Biały system skrzydłowy zbudowany jako elastyczna skorupa — e4, d3, Sd2, Sf3, g3/Gg2 i roszada — grywalny przeciw francuskim, Pirc i wielu innym ustawieniom czarnych, zanim białe wybiorą e5, d4 albo atak na skrzydle królewskim.",
+      "why": "Nie memorizujesz jednego tunelu ruchów: ta sama skorupa spotyka ...e6/...d5, ...dxe4 albo kolejność Pirc ...g6, a potem wybierasz uderzenie, na które pozwala struktura czarnych. Skorupa najpierw, wybór centralny drugi, atak trzeci — zawsze w tej kolejności.",
+      "features": "Rozpoznaj Atak królewsko-indyjski po łańcuchu pionów d3/e4, skoczkach na d2/f3, gońcu na g2, zroszadowanym królu i figurach zmierzających do We1/He2, Gf4 albo Sh4-f5. Kolejność ruchów to sama elastyczność: d3 wspiera e4, nie blokując twoich figur, Sd2 chroni e4, staje przed hetmanami i może obchodzić Sf1-h2-g4, natomiast g3/Gg2 najpierw strzeże króla i szpieguje długą przekątną. Wybierz centralne uderzenie według ustawienia czarnych: przeciw francuskiemu centrum ...e6/...d5, gdy ...c5/...Sc6 zobowiąże skoczka, graj c3, potem e5! — klin zyskujący przestrzeń z tempem na Sf6 i ustalający centrum, by twój atak skrzydłowy dostał czas (hak h4, Gf4 celujący w króla, Sh4-f5 patrzący na g7/h6/e7). Przeciw skorupie Pirc ...d6/...g6 już strzegącej e5 nie wciskaj e5 w mur: zachowaj skorupę, graj c3 i uderz d4 — zwłaszcza jeśli czarne zużyją tempo na ekspansję ...b5/...c5 — odzyskując cxd4 do szerokiego, zdrowego centrum po wymianie. Jeśli czarne wezmą ...dxe4, odzyskaj dxe4 spokojnie i zachowaj każde marzenie o ataku; nigdy nie wymieniaj Sxe4 w pasywność. Pułapki karzą chciwość i niecierpliwość: odwroty typu ...Gg6 zostawiają gońca (Gd6) i skoczka (Sf6) dokładnie na polach, które e5 widłami atakuje naraz, ratując tylko jedną figurę; chciwe Sxe4 jest zatrute — Se5! tworzy groźby, gońce schodzą na b7, Hf3 uderza w f7 i luźnego skoczka, podczas gdy czarne porzucają wieżę na a8; a model Fischera pokazuje finał, gdy schronienie jest przeciążone: klin e5 przetrwał, Gf6, Hg5, potem Hxh7+! hxg6+ Wh8 mat. Pochopne d4 przed skorupą wchodzi w taktyki ...dxe4, a rzucenie piona h, zanim e5 ustali centrum, pozwala czarnym przerwać wymianami ...d4/...dxe4 zamiast ścigać się z tobą na skrzydle.",
       "match": [
         "atak królewsko-indyjski",
         "atak królewsko indyjski",
