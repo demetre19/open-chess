@@ -693,21 +693,21 @@ export default function LessonPlayer() {
       }
       side={
         <Panel className="overflow-hidden">
-          <div className="border-b border-line p-4">
+          <div className="border-b border-line px-4 pt-3 pb-2 sm:p-4">
             <div className="flex items-start gap-2">
-              <Link to="/lessons" className="btn btn-ghost -ml-2 min-h-11 shrink-0 px-2" aria-label={t('lessons.toList')} title={t('lessons.toList')} data-testid="lesson-back">
+              <Link to="/lessons" className="btn btn-ghost -ml-2 min-h-10 shrink-0 px-2 sm:min-h-11" aria-label={t('lessons.toList')} title={t('lessons.toList')} data-testid="lesson-back">
                 <CaretLeft size={22} weight="bold" />
               </Link>
               <GraduationCap size={22} weight="fill" className="mt-1 shrink-0 text-[#3d8fd1]" />
               <h1 className="min-w-0 flex-1 text-lg font-extrabold leading-tight">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
             </div>
-            <div className="mt-1 flex items-center gap-2 pl-[68px]">
+            <div className="flex items-start gap-2 pl-[68px] lg:items-center">
               <span className="tabular text-sm text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
               <span className="ml-auto flex items-center gap-2">
                 {/* hint lives up here, next to the step you are stuck on — no scrolling for help */}
                 {(step.kind === 'puzzle' || step.kind === 'practice') && !finished && (
                   <button
-                    className="btn btn-ghost min-h-11 shrink-0 px-2"
+                    className="btn btn-ghost min-h-9 shrink-0 px-2 sm:min-h-11"
                     onClick={hint}
                     disabled={state !== 'playing'}
                     aria-label={t('puzzles.hint')}
