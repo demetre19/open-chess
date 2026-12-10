@@ -16073,6 +16073,215 @@
           "Les Noirs ne peuvent pas capturer parce que le pion c5 est cloué au roi"
         ]
       }
+    },
+    "kings-indian-attack-setup": {
+      "title": "Construisez l’Attaque Indienne du Roi",
+      "intro": "Ne mémorisez pas un tunnel de coups. Construisez la coque KIA souple à la main, puis répétez-la quand les Noirs frappent avec ...c5, échangent en e4, ou choisissent un ordre Pirc.",
+      "steps": [
+        "Voici la coque KIA contre une structure française : chaîne de pions d3-e4, cavaliers en d2 et f3, fou en g2, roi roqué. Depuis ici, les Blancs choisissent e5 contre le centre français ou c3-d4 quand les Noirs contrôlent e5. Construisez-la maintenant vous-même.",
+        "Jouez toute la coque KIA contre l’ordre français : suivez les flèches et les raisons.",
+        "Maintenant de mémoire. Même coque, même patience, sans flèches.",
+        "Les Noirs ont joué ...c5 et ...Cc6. Pourquoi e5 est-il maintenant le bon coup central ?",
+        "Dans l’ordre Pirc, les Noirs ont ...d6 et ...c5. Pourquoi gardez-vous la coque au lieu de forcer e5 ?",
+        "Les Noirs utilisent le contre-coup ...c5. Suivez la ligne guidée à travers c3 et le coup e5.",
+        "Répétez la branche ...c5 de mémoire : d’abord la coque, c3, puis e5 quand le cavalier s’engage.",
+        "Les Noirs relâchent le centre avec ...dxe4. De mémoire : recapturez, gardez la coque, et restez souple.",
+        "Les Noirs choisissent l’ordre Pirc. De mémoire : même coque, puis c3 parce que e5 est contrôlé.",
+        "Vous avez reconstruit la même coque à travers trois histoires différentes. La constante est d3, Cd2, Cgf3, g3, Fg2 et le roque. La décision vient ensuite : e5 quand il gagne du tempo, c3-d4 quand les Noirs contrôlent e5."
+      ],
+      "why": {
+        "3": "e5 n’est pas une conquête d’espace aléatoire. Il arrive pendant que le cavalier est encore en f6, force un recul, et ferme le centre pour que la construction côté roi commence sans contre-jeu central.",
+        "4": "Le KIA est un arbre de décision, pas un chant. Contre ...e6 et ...d5 vous frappez souvent e5 ; contre une coque Pirc ...d6, le levier souple devient c3 suivi de d4."
+      },
+      "options": {
+        "3": [
+          "Il gagne de l’espace avec tempo sur le cavalier f6 et fixe la cible côté roi",
+          "Il gagne un pion immédiatement parce que les Noirs ne peuvent jamais capturer en e5",
+          "Il empêche ...d4 pour toujours, donc les Noirs n’ont aucun contre-jeu central"
+        ],
+        "4": [
+          "Parce que les Noirs contrôlent e5 ; terminez d’abord le développement, puis utilisez c3 et d4 comme coup souple",
+          "Parce que e5 est illégal dans toute structure Pirc, où que soient les pièces",
+          "Parce que le KIA ne doit jamais attaquer le centre une fois que les Noirs ont fianchetté"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "e4 revendique le centre, mais le KIA ne se presse pas de le défendre conventionnellement. Vous invitez les Noirs à construire une cible.",
+          "2": "d3 soutient e4 sans bloquer vos pièces. Le centre reste souple : e5 et d4 sont tous deux encore possibles.",
+          "4": "Cd2 protège e4 et garde le cavalier prêt pour la future route d’attaque f1-h2-g4.",
+          "6": "Cgf3 développe l’autre cavalier et renforce à la fois e5 et d4 avant d’engager le centre.",
+          "8": "g3 commence la coque. Le fou gardera votre roi depuis g2 au lieu de combattre maintenant pour une case tape-à-l’œil.",
+          "10": "Fg2 complète le fianchetto. Le fou est d’abord un défenseur et ensuite un espion central.",
+          "12": "Roquez avant de choisir le coup central. L’attaque KIA ne commence que lorsque votre propre roi est en sécurité."
+        },
+        "2": {
+          "0": "e4 revendique le centre, mais le KIA ne se presse pas de le défendre conventionnellement. Vous invitez les Noirs à construire une cible.",
+          "2": "d3 soutient e4 sans bloquer vos pièces. Le centre reste souple : e5 et d4 sont tous deux encore possibles.",
+          "4": "Cd2 protège e4 et garde le cavalier prêt pour la future route d’attaque f1-h2-g4.",
+          "6": "Cgf3 développe l’autre cavalier et renforce à la fois e5 et d4 avant d’engager le centre.",
+          "8": "g3 commence la coque. Le fou gardera votre roi depuis g2 au lieu de combattre maintenant pour une case tape-à-l’œil.",
+          "10": "Fg2 complète le fianchetto. Le fou est d’abord un défenseur et ensuite un espion central.",
+          "12": "Roquez avant de choisir le coup central. L’attaque KIA ne commence que lorsque votre propre roi est en sécurité."
+        },
+        "5": {
+          "0": "e4 revendique le centre, mais le KIA ne se presse pas de le défendre conventionnellement. Vous invitez les Noirs à construire une cible.",
+          "2": "d3 soutient e4 sans bloquer vos pièces. Le centre reste souple : e5 et d4 sont tous deux encore possibles.",
+          "4": "Cd2 protège e4 et garde le cavalier prêt pour la future route d’attaque f1-h2-g4.",
+          "6": "Cgf3 développe l’autre cavalier et renforce à la fois e5 et d4 avant d’engager le centre.",
+          "8": "g3 commence la coque. Le fou gardera votre roi depuis g2 au lieu de combattre maintenant pour une case tape-à-l’œil.",
+          "10": "Fg2 complète le fianchetto. Le fou est d’abord un défenseur et ensuite un espion central.",
+          "12": "Roquez avant de choisir le coup central. L’attaque KIA ne commence que lorsque votre propre roi est en sécurité.",
+          "14": "c3 garde la tension et prépare d4. Ne relâchez pas le centre simplement parce que les Noirs l’ont défié.",
+          "16": "e5 est le coup une fois le cavalier engagé en c6 : vous gagnez de l’espace avec tempo et figez la cible côté roi."
+        },
+        "6": {
+          "0": "e4 revendique le centre, mais le KIA ne se presse pas de le défendre conventionnellement. Vous invitez les Noirs à construire une cible.",
+          "2": "d3 soutient e4 sans bloquer vos pièces. Le centre reste souple : e5 et d4 sont tous deux encore possibles.",
+          "4": "Cd2 protège e4 et garde le cavalier prêt pour la future route d’attaque f1-h2-g4.",
+          "6": "Cgf3 développe l’autre cavalier et renforce à la fois e5 et d4 avant d’engager le centre.",
+          "8": "g3 commence la coque. Le fou gardera votre roi depuis g2 au lieu de combattre maintenant pour une case tape-à-l’œil.",
+          "10": "Fg2 complète le fianchetto. Le fou est d’abord un défenseur et ensuite un espion central.",
+          "12": "Roquez avant de choisir le coup central. L’attaque KIA ne commence que lorsque votre propre roi est en sécurité.",
+          "14": "c3 garde la tension et prépare d4. Ne relâchez pas le centre simplement parce que les Noirs l’ont défié.",
+          "16": "e5 est le coup une fois le cavalier engagé en c6 : vous gagnez de l’espace avec tempo et figez la cible côté roi."
+        },
+        "7": {
+          "0": "e4 revendique le centre en premier.",
+          "2": "d3 soutient e4 sans fermer la position.",
+          "4": "Cd2 protège e4 et se tient devant les dames, donc un échange en e4 ne force pas un échange de dames.",
+          "6": "dxe4 recapture vers le centre. Les Noirs ont relâché la tension, donc continuez à développer et choisissez le prochain coup plus tard.",
+          "8": "Cgf3 développe et protège encore le pion central. La coque ne disparaît pas parce que le pion d a bougé.",
+          "10": "g3 garde le même plan. La souplesse est le point : vous n’êtes pas marié à une seule structure de pions centrale.",
+          "12": "Fg2 complète le fianchetto et surveille les cases sombres centrales.",
+          "14": "Roquez d’abord. Avec le centre simplifié, la sécurité du roi et l’activité des pièces comptent encore plus.",
+          "16": "c3 garde les cavaliers noirs hors de d4 et b4 tout en préservant un plan e5 ou Te1 ultérieur."
+        },
+        "8": {
+          "0": "e4 revendique le centre en premier.",
+          "2": "d3 choisit la coque souple au lieu d’un combat théorique Pirc.",
+          "4": "Cd2 soutient e4 et garde le même ordre KIA malgré le fianchetto des Noirs.",
+          "6": "Cgf3 développe et surveille e5. Le ...d6 des Noirs contrôle maintenant cette case, donc restez souple.",
+          "8": "g3 reflète la coque côté roi des Noirs. Vous construisez des pièces, vous ne réagissez pas à des ombres.",
+          "10": "Fg2 complète le fianchetto. Le duel de regards sur la longue diagonale est normal dans cette branche.",
+          "12": "Roquez avant de toucher le centre. L’ordre Pirc ne change pas cette règle.",
+          "14": "c3 émousse le fou de g7 et prépare d4. Parce que ...d6 garde e5, le coup central change de direction."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Les Noirs choisissent la coque française et préparent ...d5, mais acceptent un fou de cases claires légèrement passif.",
+          "3": "Les Noirs revendiquent le centre et attaquent e4 ; c’est exactement la cible fixe que votre structure souple voulait.",
+          "5": "Les Noirs développent et renouvellent la pression sur e4, mais le cavalier deviendra une cible de tempo quand e5 atterrira.",
+          "7": "Les Noirs passent à un fianchetto côté roi, gardant la position compacte mais dépensant un autre coup de pion.",
+          "9": "Les Noirs complètent la longue diagonale et surveillent le centre ; votre fou en g2 reflète cette coque défensive.",
+          "11": "Les Noirs sécurisent le roi avant le contre-jeu. Maintenant, la question est comment ils frapperont votre centre."
+        },
+        "2": {
+          "1": "Les Noirs choisissent la coque française et préparent ...d5, mais acceptent un fou de cases claires légèrement passif.",
+          "3": "Les Noirs revendiquent le centre et attaquent e4 ; c’est exactement la cible fixe que votre structure souple voulait.",
+          "5": "Les Noirs développent et renouvellent la pression sur e4, mais le cavalier deviendra une cible de tempo quand e5 atterrira.",
+          "7": "Les Noirs passent à un fianchetto côté roi, gardant la position compacte mais dépensant un autre coup de pion.",
+          "9": "Les Noirs complètent la longue diagonale et surveillent le centre ; votre fou en g2 reflète cette coque défensive.",
+          "11": "Les Noirs sécurisent le roi avant le contre-jeu. Maintenant, la question est comment ils frapperont votre centre."
+        },
+        "5": {
+          "1": "Les Noirs choisissent la coque française et préparent ...d5, mais acceptent un fou de cases claires légèrement passif.",
+          "3": "Les Noirs revendiquent le centre et attaquent e4 ; c’est exactement la cible fixe que votre structure souple voulait.",
+          "5": "Les Noirs développent et renouvellent la pression sur e4, mais le cavalier deviendra une cible de tempo quand e5 atterrira.",
+          "7": "Les Noirs passent à un fianchetto côté roi, gardant la position compacte mais dépensant un autre coup de pion.",
+          "9": "Les Noirs complètent la longue diagonale et surveillent le centre ; votre fou en g2 reflète cette coque défensive.",
+          "11": "Les Noirs sécurisent le roi avant le contre-jeu. Maintenant, la question est comment ils frapperont votre centre.",
+          "13": "Les Noirs attaquent votre centre avec ...c5, le contre-coup standard. Une défense passive donnerait l’initiative.",
+          "15": "Les Noirs développent et pressent encore votre centre, mais engagent le cavalier tôt ; cela donne à e5 son tempo."
+        },
+        "6": {
+          "1": "Les Noirs choisissent la coque française et préparent ...d5, mais acceptent un fou de cases claires légèrement passif.",
+          "3": "Les Noirs revendiquent le centre et attaquent e4 ; c’est exactement la cible fixe que votre structure souple voulait.",
+          "5": "Les Noirs développent et renouvellent la pression sur e4, mais le cavalier deviendra une cible de tempo quand e5 atterrira.",
+          "7": "Les Noirs passent à un fianchetto côté roi, gardant la position compacte mais dépensant un autre coup de pion.",
+          "9": "Les Noirs complètent la longue diagonale et surveillent le centre ; votre fou en g2 reflète cette coque défensive.",
+          "11": "Les Noirs sécurisent le roi avant le contre-jeu. Maintenant, la question est comment ils frapperont votre centre.",
+          "13": "Les Noirs attaquent votre centre avec ...c5, le contre-coup standard. Une défense passive donnerait l’initiative.",
+          "15": "Les Noirs développent et pressent encore votre centre, mais engagent le cavalier tôt ; cela donne à e5 son tempo."
+        },
+        "7": {
+          "1": "Les Noirs choisissent la structure française et préparent le défi central.",
+          "3": "Les Noirs revendiquent d5 et attaquent e4, vous invitant dans un centre fixe.",
+          "5": "Les Noirs échangent en e4 pour retirer l’étau e5 avant qu’il n’existe ; recapturez calmement et gardez la coque.",
+          "7": "Les Noirs développent et attaquent encore le pion, mais ont cédé l’avantage d’espace central.",
+          "9": "Les Noirs développent le fou tranquillement et préparent le roque, acceptant une position centrale moins active.",
+          "11": "Les Noirs roquent avant le contre-jeu à la dame. Votre avantage de développement est petit mais réel.",
+          "13": "Les Noirs commencent l’espace à la dame avec ...c5 et contrôlent d4, donc c3 est la réponse disciplinée.",
+          "15": "Les Noirs développent vers le centre. Votre prochain choix est la patience : Te1, De2 et seulement ensuite une rupture de pion."
+        },
+        "8": {
+          "1": "Les Noirs choisissent aussitôt la coque Pirc, concédant le centre pour du contre-jeu.",
+          "3": "Les Noirs complètent vite le fianchetto et visent votre centre.",
+          "5": "Les Noirs soutiennent un futur ...e5 et gardent e5 sous contrôle, rendant votre avance favorite plus dure.",
+          "7": "Les Noirs développent et empêchent une expansion centrale immédiate ; continuez la coque plutôt que de forcer les choses.",
+          "9": "Les Noirs roquent avant de choisir une rupture centrale. Votre roi doit aussi atteindre la sécurité.",
+          "11": "Les Noirs attaquent le centre depuis le flanc et préparent le jeu à la dame ; c3 est la réponse souple.",
+          "13": "Les Noirs développent et augmentent la pression sur les cases centrales. Ne frappez pas e5 dans un mur préparé."
+        }
+      }
+    },
+    "kings-indian-attack-1": {
+      "title": "Choisissez le coup KIA",
+      "intro": "La coque n’est que le début. Apprenez quand fermer avec e5, quand frapper avec d4, et comment les cavaliers et le pion h construisent l’attaque côté roi derrière le coin.",
+      "steps": [
+        "Contre le centre français, e5 est le coup naturel. Il attaque le cavalier f6, fixe les pions centraux noirs, et vous dit quel côté de l’échiquier vous possédez : le côté roi.",
+        "Une fois le coin fixé, les pièces se déplacent selon un motif répété : Te1 dégage f1, Cd2-f1-h2-g4 rejoint l’attaque, Af4 pointe le roi, et le pion h ramollit l’abri.",
+        "Pourquoi fermer le centre avec e5 avant de lancer le pion h ?",
+        "Le centre est fixe et les Noirs font la course à la dame. Lancez la machine d’attaque.",
+        "Dans la structure Pirc, ...d6 garde déjà e5, donc le coup souple est d4. Quand les Noirs dépensent un coup à s’étendre avec ...b5, frappez le centre avant que le rouleau à la dame ne se connecte.",
+        "Les Noirs viennent de s’étendre avec ...b5. Pourquoi d4 est-il le coup KIA ici ?",
+        "L’autre route d’attaque est directe : Cf3-h4-f5. Elle est la plus forte quand les Noirs ont engagé ...e5 ou ne peuvent pas facilement chasser le cavalier. Un cavalier en f5 change chaque calcul tactique autour du roi.",
+        "Les Noirs ont roqué et le centre est stable. Améliorez le cavalier par la route d’attaque directe."
+      ],
+      "why": {
+        "2": "Les attaques de flanc ont besoin d’un centre stable. Si le centre est ouvert, ...d4, ...dxe4 ou des échanges de pièces centraux interrompent l’attaque ; après e5, les Noirs doivent plutôt faire la course à la dame.",
+        "3": "h4 ! commence le crochet contre le roi roqué, pendant que Af4 se développe en visant le côté roi. Vous n’avez pas besoin d’arrêter chaque pas à la dame ; votre attaque doit arriver en premier.",
+        "5": "La coque a préparé c3 exactement pour des moments comme celui-ci. d4 conteste le centre pendant que les Noirs investissent du temps à la dame ; après un échange là-bas, cxd4 peut garder un centre large et sain.",
+        "7": "Ch4 et Cf5 repositionnent le cavalier près du roi noir. Depuis f5 il vise g7, h6 et e7, et même quand il peut être capturé, le défenseur doit calculer soigneusement chaque sacrifice."
+      },
+      "options": {
+        "2": [
+          "Un centre fixe arrête le contre-jeu central des Noirs et donne du temps à l’attaque de flanc",
+          "Le pion h ne peut pas légalement bouger tant que le pion e est encore en e4",
+          "e5 piège définitivement les deux cavaliers noirs à la dame"
+        ],
+        "5": [
+          "Il utilise le soutien préparé de c3 pour défier le centre avant que les Noirs ne se coordonnent",
+          "Il gagne immédiatement le pion c5 parce que les Noirs ne peuvent pas recapturer en d4",
+          "Il empêche ...e5 pour toujours, laissant les Noirs sans aucune rupture centrale"
+        ]
+      }
+    },
+    "kings-indian-attack-2": {
+      "title": "Pièges KIA : le coin riposte",
+      "intro": "Le KIA punit les joueurs qui saisissent des pions centraux ou dorment pendant le coin. Apprenez la fourchette e5, le pion empoisonné e4, et la finale d’attaque que Fischer a rendue célèbre.",
+      "steps": [
+        "Les Noirs viennent de reculer le fou en g6 après l’échange en e4. Les pièces semblent en sécurité, mais le fou en d6 et le cavalier en f6 se tiennent exactement sur les deux cases qu’un pion en e5 attaque.",
+        "Pourquoi le calme ...Fg6 des Noirs est-il en fait une erreur d’ordre de coups ?",
+        "Utilisez le centre somnolent comme une arme. Fourchez les deux pièces mineures.",
+        "Les Noirs viennent de saisir le pion e4 avec le cavalier. Réfutez la cupidité avant que la position ne se simplifie.",
+        "L’attaque modèle de Fischer : le coin e5 a survécu à chaque tentative de le retirer, le fou a atteint f6, la dame est venue en g5, et le pion h est à un pas d’ouvrir le roi. Le pion à la dame des Noirs semble effrayant, mais il est tardif.",
+        "Les Noirs ont arrêté le mat immédiat en g7, mais l’abri du roi est surchargé. Terminez comme Fischer."
+      ],
+      "why": {
+        "1": "Le centre KIA peut sembler somnolent, mais e4-e5 peut devenir une double attaque en un coup. Les Noirs devaient respecter le coin avant de préserver négligemment le fou.",
+        "2": "e5 ! attaque d6 et f6 en même temps. Les Noirs ne peuvent sauver qu’une pièce, donc la coque KIA tranquille gagne soudainement du matériel.",
+        "3": "Ce5 ! crée des menaces avant que le cavalier ne puisse reculer. Après l’échange des fous en b7, Df3 frappe f7 et le cavalier lâche ; la défense noire abandonne la tour a8. Le pion e4 était empoisonné.",
+        "5": "Dxh7+ ! traîne le roi au grand air. Après hxg6+ la tour rejoint avec un effet décisif, et Th8 est mat. Le sacrifice fonctionne parce que chaque pièce KIA visait déjà le roi."
+      },
+      "options": {
+        "1": [
+          "Il laisse le fou et le cavalier sur les deux cases fourchées par e5",
+          "Il bloque le pion g, donc les Noirs ne peuvent jamais roquer côté roi",
+          "Il offre aux Blancs un échange de dames gratuit en d8 avant le développement"
+        ]
+      }
     }
   },
   "bots": {
@@ -16737,6 +16946,10 @@
     "grunfeld": {
       "name": "La Défense Grünfeld",
       "tagline": "Donnez le centre aux Blancs, puis démantelez-le avec …c5 et le fou de g7"
+    },
+    "kings-indian-attack": {
+      "name": "Attaque Indienne du Roi",
+      "tagline": "Construisez la coque, choisissez e5 ou d4, attaquez le roi"
     }
   },
   "glossary": {
