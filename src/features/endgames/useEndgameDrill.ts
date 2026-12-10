@@ -3,7 +3,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Chess } from 'chess.js'
 import { fenTurn, parseUci, playUci } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
-import { sharedEngine } from '../../engine/engine'
+import { sharedEngine, type SearchOptions, type SearchResult } from '../../engine/engine'
 import { SETUP_DELAY } from '../puzzles/usePuzzle'
 import { xpAdd, levelOf } from '../xp'
 import { toast } from '../../ui/kit'
@@ -11,7 +11,8 @@ import i18n from 'i18next'
 import { eloForRow, gradeEndgame, loadEndgameRow, sessionColor } from './schedule'
 import { recordAttempt } from '../openings/accuracy'
 import { epd } from '../../chess/util'
-import { engineValidate, generateValidated } from './validate'
+import { dealPosition, engineValidate, withinMs } from './validate'
+import { generatePosition } from './generate'
 import { analyzeEndgameFailure, type FailureWhy, type TryMove } from './failureWhy'
 import type { EndgamePattern } from './patterns'
 import { unlock } from '../achievements/achievements'
@@ -123,7 +124,8 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
   /** a re-dealt failed position: success repairs but does not re-grade the card or grow the combo */
   const repair = useRef(false)
   const seedUsed = useRef(0)
-  const validationFails = useRef(0)
+  /** set once the engine times out or throws: deals and replies stop waiting on it */
+  const engineDead = useRef(false)
   const scoreRef = useRef(score)
   scoreRef.current = score
   const phaseRef = useRef(phase)
@@ -212,18 +214,38 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     [pattern.id, userColor],
   )
 
+
+  /** Search with a bound: a hung/dead engine resolves null instead of freezing the card, and once
+   * known dead every later search short-circuits so play continues engine-free. */
+  const engineSearch = useCallback(
+    async (fen: string, opts: SearchOptions, ms: number): Promise<SearchResult | null> => {
+      if (engineDead.current) return null
+      const r = await withinMs(sharedEngine().search(fen, opts), ms)
+      if (r === null) engineDead.current = true
+      return r
+    },
+    [],
+  )
+
+  /** A legal move at random — the engine's stand-in once it is known dead. */
+  const randomUci = useCallback((): string | null => {
+    const moves = chess.current.moves({ verbose: true })
+    const m = moves[Math.floor(Math.random() * moves.length)]
+    return m ? m.from + m.to + (m.promotion ?? '') : null
+  }, [])
   /** The engine (attacker in hold goals, defender otherwise) answers the user's move. */
   const engineReply = useCallback(
     async (mine: number) => {
       setPhase('thinking')
       try {
-        const r = await sharedEngine().search(chess.current.fen(), { movetime: 350, elo })
+        const r = await engineSearch(chess.current.fen(), { movetime: 350, elo }, 4000)
         if (mine !== round.current) return
-        if (!r.bestmove) {
+        const bestmove = r?.bestmove ?? randomUci()
+        if (!bestmove) {
           setPhase('playing')
           return
         }
-        const m = playUci(chess.current, r.bestmove)
+        const m = playUci(chess.current, bestmove)
         if (m) {
           playMoveSound(m)
           setLastMove([m.from, m.to])
@@ -242,9 +264,9 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
         if (userMoves.current >= MOVE_CAP) return fail(mine, ms)
         // a held position rarely ends by itself: after holding long enough, ask the engine if it still sees a win
         if (pattern.goal === 'hold' && pattern.hold && userMoves.current >= pattern.hold) {
-          const check = await sharedEngine().search(chess.current.fen(), { depth: 16 })
+          const check = await engineSearch(chess.current.fen(), { depth: 16 }, 8000)
           if (mine !== round.current) return
-          const scoreLine = check.lines[0]?.score
+          const scoreLine = check?.lines[0]?.score
           const sign = userColor === 'w' ? -1 : 1
           const attackerWins =
             scoreLine && (scoreLine.mate !== undefined ? scoreLine.mate * sign > 0 : (scoreLine.cp ?? 0) * sign > HOLD_MARGIN)
@@ -259,7 +281,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
         if (mine === round.current) fail(mine, performance.now() - shownAt.current)
       }
     },
-    [elo, fail, pattern, succeed, userColor, syncStacks],
+    [elo, fail, pattern, succeed, userColor, syncStacks, engineSearch, randomUci],
   )
 
   /** Puts a position on the board and starts the try — shared by fresh deals and same-position redos. */
@@ -302,20 +324,13 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     const row = await loadEndgameRow(pattern.id, userColor)
     if (mine !== round.current) return
     setElo(eloForRow(pattern, row))
-    // a crashed engine must not strand the session in the loading state: the shared engine
-    // self-heals on the next call, so a short pause and a fresh deal recover it
-    const pos = await generateValidated(pattern, row.seed, userColor, engineValidate).catch(() => null)
-    if (!pos) {
-      // a permanently broken engine (wasm never loads) gives up after a few fresh deals instead of looping
-      validationFails.current++
-      if (validationFails.current < 3) {
-        later(() => {
-          if (round.current === mine) void prepareRef.current?.()
-        }, 800)
-      }
-      return
-    }
-    validationFails.current = 0
+    // dealPosition bounds the wait and falls back to a raw generated position: a hung engine
+    // (wasm never answering on a squeezed phone) must never strand the card in 'preparing'.
+    // Once the engine is known dead, deals skip validation entirely and serve raw positions.
+    const pos = engineDead.current
+      ? { ...generatePosition(pattern, row.seed + 5, userColor), attempts: 0, valid: false }
+      : await dealPosition(pattern, row.seed, userColor, engineValidate)
+    if (pos.attempts === 0) engineDead.current = true
     if (mine !== round.current) return
     // generateValidated returns the seed of the served position: every seed up to it was consumed
     seedUsed.current = pos.seed

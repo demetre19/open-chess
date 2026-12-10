@@ -54,3 +54,37 @@ export async function generateValidated(
   }
   return { ...last!, attempts: maxAttempts, valid: false }
 }
+
+/** Resolves null when `p` has not settled within `ms` — a hung engine must not hang its caller. */
+export function withinMs<T>(p: Promise<T>, ms: number): Promise<T | null> {
+  const { promise, resolve } = Promise.withResolvers<T | null>()
+  const t = setTimeout(() => resolve(null), ms)
+  p.then(
+    (v) => {
+      clearTimeout(t)
+      resolve(v)
+    },
+    () => {
+      clearTimeout(t)
+      resolve(null)
+    },
+  )
+  return promise
+}
+
+/**
+ * The deal prepare() waits on: validated when the engine answers in time; when it hangs or
+ * throws (wasm OOM on a squeezed phone), a raw generated position is served instead —
+ * attempts 0 marks the fallback so the caller can stop waiting on the dead engine.
+ */
+export async function dealPosition(
+  pattern: EndgamePattern,
+  seed: number,
+  userColor: 'w' | 'b',
+  validate: ValidateFn,
+  timeoutMs = 10_000,
+): Promise<ValidatedPosition> {
+  const pos = await withinMs(generateValidated(pattern, seed, userColor, validate), timeoutMs)
+  if (pos) return pos
+  return { ...generatePosition(pattern, seed + 5, userColor), attempts: 0, valid: false }
+}
