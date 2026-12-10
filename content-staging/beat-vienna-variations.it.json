@@ -1,0 +1,46 @@
+{
+  "variations": {
+    "beat-vienna": {
+      "root": {
+        "you": "Rispondi alla Vienna con controgioco, senza paura: colpisci f4 con ...d5, cattura in e4 contro Ac4 e supera in sviluppo le linee lente.",
+        "plan": "Le tue risposte: ...d5 contro f4 e g3, ...Cxe4 contro Ac4, ...Cc6 contro Cf3. Il tuo centro e la sicurezza del re vengono prima."
+      },
+      "bc4": {
+        "name": "Ac4: la falsa italiana",
+        "you": "Copiano la forma italiana, ma Cc3 blocca il loro pedone c e f2 è tenero. Il tuo cavallo può metterli subito alla prova.",
+        "plan": "Catturi ...Cxe4: se ricatturano, ...d5 forca alfiere e cavallo; se Dh5, ritirati ...Cd6 guadagnando tempo.",
+        "watch": "Dh5 è il loro tentativo di trappola, colpendo e5 e mirando a f7. Stai calmo: il tuo cavallo in ritirata copre tutto."
+      },
+      "nf3": {
+        "name": "Cf3: i tre cavalli tranquilli",
+        "you": "Si sviluppano con calma e possono trasporre in strutture italiane tranquille. Il tuo sviluppo è facile e simmetrico.",
+        "plan": "Giochi ...Cc6, poi ...Ab4 inchioda il loro cavallo e arrochi in fretta. Controlla d4 prima di loro.",
+        "watch": "Ac4 trasporisce nella famiglia italiana. La tua inchiodatura sul cavallo c3 impedisce al loro centro di espandersi."
+      },
+      "f4": {
+        "name": "f4: il Gambetto di Vienna",
+        "you": "Offrono il pedone f come esca: prenderlo lascia e5 cacciare indietro il tuo cavallo. Tu contrattacchi invece nel centro.",
+        "plan": "Colpisci ...d5 prima che arrivi e5. Dopo fxe5 il tuo cavallo prende e4, e ...f5 lo nutre invece di ritirarlo.",
+        "watch": "...exf4 è la trappola che sperano: e5 caccia indietro il tuo cavallo e il loro centro ingrassa sul tuo tempo."
+      },
+      "g3": {
+        "name": "g3: il fianchetto lento",
+        "you": "Scelgono un fianchetto lento, mirando al centro da lontano. Puoi prendere quel centro prima che il loro alfiere si svegli.",
+        "plan": "Giochi ...d5 subito. Dopo exd5 ...Cxd5, cambi in c3 e sviluppi attivamente con ...Ac5.",
+        "watch": "Il loro alfiere in g2 premerà poi sul tuo lato di donna. Tieni il centro fluido così non diventa mai un bersaglio fisso."
+      },
+      "nxe4-recapture": {
+        "name": "Cxe4: abboccano all'esca",
+        "you": "Hanno ricatturato il tuo cavallo, ma la tua forca centrale ora riprende tutto. Il tuo investimento di pezzo era temporaneo.",
+        "plan": "Giochi ...d5, forcando il loro alfiere e cavallo. Riguadagni il pezzo con un centro ampio e sano.",
+        "watch": "Non ritardare la forca: ogni tempo regalato lascia fuggire il loro cavallo e il tuo sacrificio diventa reale."
+      },
+      "qh5": {
+        "name": "Dh5: il test di panico",
+        "you": "Attaccano il tuo pedone e5 e mirano a f7, sperando che tu vada nel panico. La tua ritirata calma colpisce il loro alfiere e copre tutto.",
+        "plan": "Ti ritiri ...Cd6 guadagnando tempo, attaccando l'alfiere c4 mentre copri f7. Poi sviluppa in fretta e arrocca.",
+        "watch": "Dxe5+ fa paura, ma dopo ...De7 la loro uscita precoce di donna costa loro solo tempo di sviluppo."
+      }
+    }
+  }
+}

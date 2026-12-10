@@ -1,0 +1,40 @@
+{
+  "variations": {
+    "beat-dutch": {
+      "root": {
+        "you": "Vous affrontez …f5 : ils prennent de l'espace côté roi mais affaiblissent e5, e6 et la grande diagonale. Votre fianchetto tranquille transforme leur agression en cibles.",
+        "plan": "Vous jouez d4, g3, Fg2 et Cf3. Ensuite votre blocage avec c4, votre expansion côté dame ou une prise en e5 punit la structure choisie."
+      },
+      "flexible-d6": {
+        "name": "…d6 : centre flexible",
+        "you": "Ils soutiennent …e5 sans s'engager dans une structure. Votre développement calme peut répondre à la rupture précoce avant que leur roi soit en sécurité.",
+        "plan": "Vous jouez Cf3. Si …e5 arrive, vous le prenez ; sinon votre blocage avec c4 et d5 maintient la grande diagonale active.",
+        "watch": "…e5 semble actif mais laisse le pion lâche. Comptez les défenseurs avant de prendre ; la colonne d ouverte peut exposer leur dame."
+      },
+      "e6-shell": {
+        "name": "…e6 : la structure flexible",
+        "you": "Ils émoussent votre diagonale tout en gardant …d5 et …Fe7 disponibles. Votre développement peut attendre que leur structure se révèle.",
+        "plan": "Vous jouez Cf3, roquez et continuez avec c4. Quand ils choisissent …d5 ou …Fe7, votre plan devient le blocage par a4 ou l'expansion côté dame.",
+        "watch": "Ne présumez pas encore du Stonewall. …Fe7 est la Classique, où …De8 et …Dh5 peuvent lancer une attaque directe contre votre roi."
+      },
+      "leningrad-g6": {
+        "name": "…g6 : la Leningrad",
+        "you": "Ils font fianchetto et visent …e5. Votre fou en g2 reflète le leur tandis que les cases noires autour de e5 restent vulnérables.",
+        "plan": "Vous jouez Cf3, roquez et continuez avec c4. Après …d6 et …Cc6, votre blocage avec d5 repousse leur cavalier et fixe le centre.",
+        "watch": "…e5 est toute leur idée. Avant que votre blocage avec d5 ne soit en place, gardez assez de pression sur d6 pour que leur rupture ne soit jamais gratuite."
+      },
+      "classical-be7": {
+        "name": "…Fe7 : la Classique",
+        "you": "Ils développent calmement et gardent …d6 flexible. Votre roi doit roquer avant que leur dame n'arrive en h5 et que l'aile roi ne devienne dangereuse.",
+        "plan": "Vous roquez, puis jouez c4, Cc3 et b4. Votre expansion côté dame arrive avant que leur attaque …De8–h5 ne puisse frapper.",
+        "watch": "…De8 et …Dh5 arrivent. Si vous courez après l'espace trop tôt, leur attaque frappe pendant que vos pièces du côté dame dorment."
+      },
+      "stonewall-d5": {
+        "name": "…d5 : le Stonewall",
+        "you": "Ils fixent le centre et construisent un mur sur les cases claires. Vos cibles sont la case noire e5 et leur mauvais fou de c8.",
+        "plan": "Vous roquez, puis utilisez c4, Cc3 et Dc2 pour presser d5. Quand ils consolident, votre blocage par a4 arrête …b5 et gagne de l'espace.",
+        "watch": "…Fd6 vise h2. Ne laissez jamais …Ce4 et la sortie de leur dame se combiner pendant que vos pièces se contentent d'admirer le mur."
+      }
+    }
+  }
+}

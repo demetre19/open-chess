@@ -1,0 +1,40 @@
+{
+  "variations": {
+    "beat-nimzo": {
+      "root": {
+        "you": "Vous affrontez la Nimzo avec 4.Dc2 : vous gardez vos pions sains, gagnez la paire de fous et rendez leur échange déséquilibré.",
+        "plan": "Vous jouez d4, c4, Cc3 et Dc2. Quand a3 force …Fxc3+, reprenez avec votre dame, développez et utilisez b4 ou e4."
+      },
+      "castle": {
+        "name": "…O-O : la sécurité d'abord",
+        "you": "Ils roquent avant d'engager leur centre. Votre structure est encore intacte, et le fou en b4 doit bientôt répondre à votre question.",
+        "plan": "Vous jouez a3. Quand ils prennent en c3, reprenez avec votre dame et développez calmement : pions sains et paire de fous.",
+        "watch": "Leur idée est …Fxc3+ suivi d'une pression sur c4. Votre reprise avec la dame garde la structure propre et la colonne c utile."
+      },
+      "c5-break": {
+        "name": "…c5 : le défi immédiat",
+        "you": "Ils frappent d4 avant de roquer et vous invitent à relâcher le centre. Votre dame est déjà placée pour la colonne d ouverte.",
+        "plan": "Vous prenez dxc5. Après a3 et Dxc3, utilisez b4 pour conserver le pion et harceler le cavalier qui vient en a6.",
+        "watch": "…Ca6 attaque c5 et prépare …Cxc5. Si vous défendez passivement, le pion de plus disparaît ; b4 en fait un vrai atout."
+      },
+      "d5-centre": {
+        "name": "…d5 : la conquête du centre",
+        "you": "Ils revendiquent le centre et défient c4 aussitôt. Votre échange ouvre des lignes et donne à votre fou un clouage avant qu'ils soient prêts.",
+        "plan": "Vous prenez cxd5. Après …exd5, jouez Fg5, répondez à …h6 par Fh4, puis e3 et Fe2 complètent un développement solide.",
+        "watch": "Le clouage en f6 est votre levier. N'échangez pas le fou contre le cavalier sauf si cela gagne quelque chose de concret."
+      },
+      "ne4-jump": {
+        "name": "…Ce4 : le cavalier bondit",
+        "you": "Ils plantent le cavalier en e4 et attaquent votre dame, comptant sur …f5 pour le rendre permanent. Votre dame doit bouger avec intention.",
+        "plan": "Vous reculez Dc2. Ensuite e3 stoppe …Cxg3, tandis que Ch3-f4 conteste le cavalier avant qu'il ne devienne une base d'attaque.",
+        "watch": "…f5 soutient le cavalier et prépare une accumulation côté roi. Ne le laissez pas installé ; Cf4 est votre riposte clé."
+      },
+      "b6-diagonal": {
+        "name": "…b6 : la grande diagonale",
+        "you": "Ils préparent …Fb7 et visent votre centre de loin. Vos pions sains font de la paire de fous un atout à long terme.",
+        "plan": "Vous développez Cf3, e3 et Fe2, puis vous roquez. Une fois en sécurité, prenez de l'espace avec b4 ou préparez e4 contre leur centre passif.",
+        "watch": "…Fb7 vise e4, tandis que …d6 le contient. Votre percée e4 doit être préparée, pas précipitée vers un coup tactique."
+      }
+    }
+  }
+}

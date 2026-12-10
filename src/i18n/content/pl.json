@@ -24400,6 +24400,582 @@
         "plan": "Grasz He2. Po …Sxe4 Hxe4 szybko centralizuj i uważaj na taktyki na e6, d6 i nie-roszadowanego króla.",
         "watch": "Ich król wciąż jest w centrum. Ciche posunięcia marnują sens: rozwijaj się z groźbami, zanim okno się zamknie."
       }
+    },
+    "beat-catalan": {
+      "root": {
+        "you": "Grasz czarnymi przeciw Katalońskiej: przyjmij c4, oddaj je na swoich warunkach, a potem zwalczaj gońca g2 i piona d4.",
+        "plan": "Grasz …Sf6, …e6, …d5 i …dxc4; potem rozwijasz się przez …Ge7 i …O-O, zanim wybierzesz …Gc6 albo …c5."
+      },
+      "nf3-first": {
+        "name": "Sf3: najpierw rozwój",
+        "you": "Oni rozwijają się przed zaoferowaniem c4. Twoje centrum nie jest kwestionowane, więc możesz zająć d5 i wejść do Katalońskiej na swoich warunkach.",
+        "plan": "Grasz …d5, potem …e6, …Ge7 i …O-O. Gdy pojawi się c4, twoje …dxc4 przyjmuje piona dopiero po zabezpieczeniu króla.",
+        "watch": "Ich kolejność posunięć może przejść wszędzie. Obserwuj, kiedy pojawia się c4: twoja odpowiedź to nadal …dxc4, nie bierna obrona."
+      },
+      "c4-offer": {
+        "name": "c4: katalońska oferta",
+        "you": "Oferują piona c4 jako test pozycyjny. Twoja odpowiedź otwiera gońca i utrzymuje elastyczne centrum przed jego przyjęciem.",
+        "plan": "Grasz …e6, potem …d5 i …dxc4. Twój goniec przychodzi na e7, twój król się roszuje, a wielka przekątna staje się twoim celem.",
+        "watch": "Mogą teraz wybrać Sf3 albo g3. Obie drogi celują w d5, więc nie opóźniaj zajęcia centrum."
+      },
+      "qc2-patient": {
+        "name": "Hc2: cierpliwe odzyskanie",
+        "you": "Przygotowują a4 i Hxc4 bez pośpiechu. Twój pion nie może pozostać bezpieczny, więc używasz go, by zyskać tempo i przestrzeń.",
+        "plan": "Grasz …a6, potem na a4 odpowiadasz …Gd7. Po Hxc4 twoje …Gc6 rzuca wyzwanie gońcowi i przygotowuje wyzwalające przełamanie …c5.",
+        "watch": "Ich a4 podkopuje …b5, zanim się zacznie. Twój pion to pożyczka: oddaj go dopiero, gdy twoje figury zyskają aktywność."
+      },
+      "ne5-jump": {
+        "name": "Se5: centralny skok",
+        "you": "Skaczą na e5 i celują w c6, zanim twoje skrzydło hetmańskie się rozwinie. Twoje wyzwanie musi być natychmiastowe, inaczej skoczek dominuje.",
+        "plan": "Grasz …Sc6. Po Sxc6 bxc6 i Gxc6 twoja wieża wchodzi na b8 z presją otwartej linii przeciw b2.",
+        "watch": "Ich zdobycie piona otwiera twoją linię b. Nie zamieniaj presji w chciwość zbyt wczesnym …Wxb2."
+      },
+      "qa4-recapture": {
+        "name": "Ha4: odzyskanie hetmanem",
+        "you": "Atakują c4 hetmanem i przyspieszają jego odzyskanie. Twoje tempo znaczy więcej niż pion: przygotuj odpędzenie hetmana.",
+        "plan": "Grasz …a6. Po Hxc4 twoje …b5 zdobywa przestrzeń z tempem, a …Gb7 przejmuje wielką przekątną.",
+        "watch": "Hetman stoi odsłonięty na c4. Nie trzymaj się kurczowo dodatkowego piona; wydawaj posunięcia na tempo i aktywność."
+      },
+      "a4-restraint": {
+        "name": "a4: posunięcie powściągające",
+        "you": "Wydają posunięcie na zatrzymanie …b5 i zostawiają za sobą luki. Twoja odpowiedź zmienia cel: uderz w d4, zanim ich przestrzeń się ustabilizuje.",
+        "plan": "Grasz …c5. Po dxc5 twój goniec odbija aktywnie na c5, a presja na d4 zastępuje ekspansję na skrzydle hetmańskim.",
+        "watch": "Ich pion a4 osłabia b4 i b3. Twoje figury mogą później użyć tych pól, ale tylko jeśli centrum najpierw się otworzy."
+      },
+      "nf3-main": {
+        "name": "Sf3: główna kolejność",
+        "you": "Rozwijają się przed fianchettem i zostawiają wielką przekątną zamkniętą przez jedno posunięcie. Twoje zajęcie centrum może być bezpośrednie.",
+        "plan": "Grasz …d5. Po g3 twoje …dxc4 przyjmuje ofertę i zmusza ich figury do poświęcenia czasu na odzyskanie piona.",
+        "watch": "Ich skoczek na f3 wspiera e5 i kontroluje d4. Twoje późniejsze przełamanie …c5 jest ważniejsze niż utrzymanie dodatkowego piona."
+      },
+      "g3-early": {
+        "name": "g3: szybkie fianchetto",
+        "you": "Robią fianchetto przed rozwojem skoczka, więc goniec g2 pojawia się szybko. Twoje centrum musi od razu stać się konkretne.",
+        "plan": "Grasz …d5, potem odpowiadasz na Gg2 przez …dxc4. Twój goniec używa drogi d7–c6–d5, by zakwestionować wielką przekątną.",
+        "watch": "Ich Ha4+ odzyskuje c4 z tempem. Twoje spokojne …Gd7 blokuje szacha i rozpoczyna wymianę gońców, której chcesz."
+      }
+    },
+    "beat-dutch": {
+      "root": {
+        "you": "Stawiasz czoła …f5: zdobywają przestrzeń na skrzydle królewskim, ale osłabiają e5, e6 i długą przekątną. Twoje spokojne fianchetto zamienia ich agresję w cele.",
+        "plan": "Grasz d4, g3, Gg2 i Sf3. Potem twój zacisk c4, ekspansja na skrzydle hetmańskim albo bicie na e5 karze wybraną przez nich strukturę."
+      },
+      "flexible-d6": {
+        "name": "…d6: elastyczne centrum",
+        "you": "Wspierają …e5 bez zobowiązywania się do struktury. Twój spokojny rozwój może odpowiedzieć na wczesne przełamanie, zanim ich król będzie bezpieczny.",
+        "plan": "Grasz Sf3. Jeśli pojawi się …e5, bijesz; w przeciwnym razie twój zacisk c4 i d5 utrzymuje długą przekątną aktywną.",
+        "watch": "…e5 wygląda aktywnie, ale zostawia piona luźnego. Policz obrońców przed biciem; otwarta linia d może odsłonić ich hetmana."
+      },
+      "e6-shell": {
+        "name": "…e6: elastyczna struktura",
+        "you": "Tłumią twoją przekątną, zachowując …d5 i …Ge7. Twój rozwój może poczekać, aż ich struktura się ujawni.",
+        "plan": "Grasz Sf3, roszujesz i kontynuujesz c4. Gdy wybiorą …d5 albo …Ge7, twój plan staje się zaciskiem a4 albo ekspansją na skrzydle hetmańskim.",
+        "watch": "Nie zakładaj jeszcze Stonewalla. …Ge7 to klasyka, w której …He8 i …Hh5 mogą rozpocząć bezpośredni atak na twojego króla."
+      },
+      "leningrad-g6": {
+        "name": "…g6: Leningrad",
+        "you": "Fianchettują i celują w …e5. Twój goniec na g2 odbija ich gońca, a ciemne pola wokół e5 pozostają wrażliwe.",
+        "plan": "Grasz Sf3, roszujesz i kontynuujesz c4. Po …d6 i …Sc6 twój zacisk d5 odpycha ich skoczka i unieruchamia centrum.",
+        "watch": "…e5 jest całą ich ideą. Zanim twój zacisk d5 zadziała, utrzymuj dość presji na d6, by ich przełamanie nigdy nie było darmowe."
+      },
+      "classical-be7": {
+        "name": "…Ge7: klasyka",
+        "you": "Rozwijają się spokojnie i utrzymują …d6 elastycznym. Twój król powinien zroszować, zanim ich hetman dotrze na h5 i skrzydło królewskie stanie się niebezpieczne.",
+        "plan": "Roszujesz, potem grasz c4, Sc3 i b4. Twoja ekspansja na skrzydle hetmańskim nadchodzi zanim ich atak …He8–Hh5 może uderzyć.",
+        "watch": "…He8 i …Hh5 nadchodzą. Jeśli zbyt wcześnie zaczniesz gonić przestrzeń, ich atak uderzy, gdy twoje figury na skrzydle hetmańskim śpią."
+      },
+      "stonewall-d5": {
+        "name": "…d5: Stonewall",
+        "you": "Unieruchamiają centrum i budują mur na jasnych polach. Twoje cele to ciemne pole e5 i ich zły goniec na c8.",
+        "plan": "Roszujesz, potem używasz c4, Sc3 i Hc2, by naciskać d5. Gdy się umocnią, twój zacisk a4 zatrzymuje …b5 i zdobywa przestrzeń.",
+        "watch": "…Gd6 patrzy na h2. Nigdy nie pozwól połączyć się …Se4 z wyjściem ich hetmana, gdy twoje figury tylko podziwiają mur."
+      }
+    },
+    "beat-english": {
+      "root": {
+        "you": "Odpowiadasz na 1.c4 przez …e5 i traktujesz angielską jak odwróconą sycylijską: twoje centrum i rozwój są ważniejsze niż kopiowanie gry na skrzydle.",
+        "plan": "Uderzasz …d5, gdy jest dostępne, odpowiadasz na Sf3 przez …Sc6 i …Gb4, a …e4 używasz tylko wtedy, gdy zyskuje tempo."
+      },
+      "nc3": {
+        "name": "Sc3: odwrócona sycylijska",
+        "you": "Kontrolują d5 i e4, ukrywając swoje centralne piony. Twoja odpowiedź to nadal bezpośredni rozwój, a nie bierna kopia.",
+        "plan": "Grasz …Sf6, potem odpowiadasz na ich ustawienie przez …d5 albo szpilkę czterech skoczków. Hetman zostaje w domu, a twoje figury są aktywne.",
+        "watch": "Sd5 może wyglądać groźnie, gdy twój skoczek dojdzie na f6. Często jednak wisi; zanim się cofniesz, policz …e4."
+      },
+      "early-fianchetto": {
+        "name": "g3: natychmiastowe fianchetto",
+        "you": "Robią fianchetto przed rozwojem, więc twoje centrum może zdobyć przestrzeń, zanim długa przekątna stanie się groźna.",
+        "plan": "Uderzasz …d5 natychmiast. Jeśli zbiją, odbij skoczkiem po …Sf6, nie hetmanem.",
+        "watch": "cxd5 zaprasza do bicia hetmanem. Nie łap przynęty: …Sf6 atakuje piona, a twój hetman zostaje w domu."
+      },
+      "nf3": {
+        "name": "Sf3: bezpośredni rozwój",
+        "you": "Rozwijają się bezpośrednio i pilnują e4. Twój skoczek nadal może uzupełnić układ czterech skoczków i zapytać, jakie zobowiązanie centralne wybiorą.",
+        "plan": "Grasz …Sc6. Przeciw g3 użyj …Gb4 i zrób roszadę; jeśli ich skoczek skoczy na d5, odpowiedz taktyką …e4.",
+        "watch": "Sd5 to skok do zapamiętania. Nie bój się go: twój pion e może atakować f3, gdy skoczek na d5 jest odsłonięty."
+      },
+      "d3": {
+        "name": "d3: małe centrum",
+        "you": "Utrzymują małe centrum i czekają, ale c4 nadal daje ci skrzydłowego piona do wymiany na centralną przestrzeń.",
+        "plan": "Mimo to uderzasz …d5. Po cxd5 odbij skoczkiem, utrzymaj go aktywnie przez …Sb6, a potem rozwiń …Sc6.",
+        "watch": "Powolne d3 nie jest nieszkodliwe: g3 i Gg2 nadal naciskają d5. Twoje figury muszą pozostać aktywne zamiast wymieniać wszystko."
+      },
+      "carls-fianchetto": {
+        "name": "g3: fianchetto Carls-Bremen",
+        "you": "Łączą Sc3 z fianchetto i oczekują, że długa przekątna ograniczy twoje centrum. Nadal możesz wymusić wymianę pionów.",
+        "plan": "Grasz …d5. Po cxd5 odbij skoczkiem, użyj …Sb6, by pozostał aktywny, a potem rozwiń …Sc6 i …Ge7.",
+        "watch": "Goniec na g2 będzie naciskał twojego skoczka na d5. Nie trzymaj się pola kurczowo; cofnięcie na b6 zachowuje płynność pozycji."
+      },
+      "premature-nd5": {
+        "name": "Sd5: przedwczesny skok",
+        "you": "Skaczą zanim wesprą skoczka. Twój pion e może najpierw przepędzić skoczka z f3, czyniąc oba ich skoczki celami.",
+        "plan": "Popychasz …e4. Po Sg5 zagraj …Sxd5; jeśli nastąpi cxd5, twój hetman zbije porzuconego skoczka na g5.",
+        "watch": "Ta sztuczka działa, bo oba skoczki wiszą. Policz sekwencję przed braniem materiału; kolejność ma znaczenie."
+      },
+      "four-knights-fianchetto": {
+        "name": "g3: fianchetto czterech skoczków",
+        "you": "Wybierają fianchetto po wyprowadzeniu obu skoczków. Twoja szpilka gońcem jest sednem: c3 staje się mniej użyteczne, zanim centrum się otworzy.",
+        "plan": "Grasz …Gb4, robisz roszadę, a potem popychasz …e4 tylko wtedy, gdy atakuje f3. Po Sg5 wymień na c3 we właściwym momencie.",
+        "watch": "Jeśli przyspieszysz …e4 bez szpilki, pion może stać się celem. Presja na c3 nadaje twojemu pchnięciu siłę."
+      }
+    },
+    "beat-french": {
+      "root": {
+        "you": "Odpowiadasz na Francuską Tarraschem: twój skoczek wspiera e4, twój pion c zostaje wolny, a ich wiązanie …Gb4 nigdy nie następuje.",
+        "plan": "Grasz e4, d4 i Sd2. Przeciw …c5 wymieniasz na d5 i naciskasz izolowanego piona; przeciw …Sf6 pchasz e5; przeciw …dxe4 odbijasz."
+      },
+      "nf6": {
+        "name": "…Sf6: łańcuch",
+        "you": "Rozwijają się i atakują twojego piona e4, zapraszając cię do awansu. Zgódź się: zdobycz przestrzeni dusi całe ich skrzydło królewskie.",
+        "plan": "Pchasz e5, a potem budujesz za łańcuchem przez Gd3, c3 i Se2. Gdy przyjdzie …f6, otwórz linię e dla swoich figur.",
+        "watch": "…c5 uderza w podstawę twojego łańcucha. Wspieraj d4 przez c3 i odpowiadaj na …cxd4 przez cxd4, utrzymując centrum w całości."
+      },
+      "c5": {
+        "name": "…c5: natychmiastowe przełamanie",
+        "you": "Uderzają w podstawę twojego centrum, zanim ono w ogóle powstanie. Bez paniki: twoje skoczki rozwijają się i je podtrzymują.",
+        "plan": "Grasz Sgf3, wspierając d4. Gdy dodadzą presji, wymieniasz na d5, a ich izolowany pion staje się twoim celem.",
+        "watch": "…cxd4 i …Sc6 oba sondują d4. Cały twój plan spoczywa na tym pionie, więc nigdy nie pozwól mu zapaść ani zamarznąć."
+      },
+      "dxe4": {
+        "name": "…dxe4: wymiana centralna",
+        "you": "Wymieniają centrum i uwalniają twojego skoczka z tempem. Ich pozycja zostaje solidna, ale bierna; twoja zdobywa dobre pola.",
+        "plan": "Odbijasz Sxe4, potem Sf3 i Gd3. Gdy …Sgf6 rzuci wyzwanie twojemu skoczkowi, wymień na f6 i utrzymaj presję na linii e.",
+        "watch": "Ich mur jest nietknięty, więc wolne ruchy pozwalają im wyrównać. Rozwijaj się z groźbami, zanim się rozplączą i zroszą."
+      },
+      "nc6": {
+        "name": "…Sc6: Euwe-Keres",
+        "you": "Dodają drugiego atakującego do twojego d4 i wyzywają cię do zwolnienia napięcia. Wymiana na d5 jest dokładnie tym, czego chcesz.",
+        "plan": "Grasz exd5. Po …exd5 twój goniec ląduje na b5, a ich izolowany pion d5 staje się celem całej twojej armii.",
+        "watch": "Sztuczki porządku ruchów jak …Gb4+ czy …Hxd5 niczego ważnego nie zmieniają: wymień, potem naciskaj piona na d5."
+      },
+      "cxd4": {
+        "name": "…cxd4: wczesna wymiana",
+        "you": "Otwierają linię c i mają nadzieję, że twoje odbicie zostawi luźne d4. Tymczasem twój skoczek staje się skałą w centrum.",
+        "plan": "Odbijasz Sxd4. Jeśli zabiorą …dxe4, odbij swoim skoczkiem i wymień na f6, zanim ich hetman znajdzie dom.",
+        "watch": "Widły …Ha5+ pojawiają się, gdy tylko zasniesz. Gdy ich hetman odbija na f6, twój skoczek skacze na b5."
+      }
+    },
+    "beat-italian": {
+      "root": {
+        "you": "Odpowiadasz na 1.e4 przez …e5 i zmierzasz do obrony dwóch skoczków: szybkie figury, presja w centrum. Następny ruch białych wybiera walkę.",
+        "plan": "Rozwijasz …Sc6, …Sf6 i …Gc5. Przeciw Sg5 uderzasz …d5; przeciw c3 atakujesz e4; przeciw d4 otwierasz centrum."
+      },
+      "bishops-opening": {
+        "name": "Gc4: goniec przed skoczkiem",
+        "you": "Białe celują w f7, zanim zdecydują się na Sf3. Twoje lustrzane …Gc5 jest bezpieczne, bo ich goniec zadeklarował się wcześnie.",
+        "plan": "Odpowiadasz …Gc5, celując w f2. Po Sf3 i …Sc6 dochodzisz do tej samej włoskiej walki z aktywnymi figurami.",
+        "watch": "Niezależne próby to gambit Evansa b4 i centrum c3-d4; powolne ustawienie po prostu daje ci łatwy rozwój."
+      },
+      "kings-knight": {
+        "name": "Sf3: najpierw skoczek",
+        "you": "Białe atakują e5 i przygotowują Gc4. Twoje …Sc6 broni pionka ruchem rozwojowym i zaprasza do Włoskiej.",
+        "plan": "Grasz …Sc6, a gdy pojawia się Gc4, wybierasz …Sf6: obronę dwóch skoczków, przecinając powolne plany Giuoco.",
+        "watch": "Białe wciąż mogą wybrać ciche d3 albo ostre Sg5; twoja odpowiedź pozostaje centralna, nigdy pasywna."
+      },
+      "evans": {
+        "name": "b4: gambit Evansa",
+        "you": "Oferują skrzydłowego pionka, by odciągnąć twojego gońca i kupić c3-d4 z tempem. Przyjęcie zmusza ich do udowodnienia.",
+        "plan": "Bierzesz na b4, po c3 cofasz …Ga5, potem uderzasz e4 przez …Sf6, oddając pionka za swobodny rozwój.",
+        "watch": "Ich przewaga w rozwoju jest realna: nie trzymaj się pionka, kontratakuj e4, zanim białe zrobią roszadę."
+      },
+      "classical": {
+        "name": "c3: klasyczne centrum",
+        "you": "Białe przygotowują d4 i godzą się na zablokowanego skoczka hetmańskiego. Możesz zaatakować e4 z tempem, zanim ich centrum będzie bezpieczne.",
+        "plan": "Grasz …Sf6, na d4 odpowiadasz …exd4, potem …Gb4+ i …Sxe4, gdy ich król wciąż stoi w centrum.",
+        "watch": "Po cxd4 ich centrum wygląda silnie, ale twoje figury uderzają w nie przed roszadą: szybkość liczy się bardziej niż pionek."
+      },
+      "knight-attack": {
+        "name": "Sg5: atak na f7",
+        "you": "Atakują f7 i liczą, że wpadniesz we Fried Liver. Twoje centralne uderzenie …d5 odpowiada na przemoc przestrzenią.",
+        "plan": "Grasz …d5, a po exd5 wybierasz …Sa5: oddajesz pionka za aktywność zamiast wejść w ich pułapkę.",
+        "watch": "Nigdy nie odbijaj …Sxd5: po Sxf7 twój król zostaje wyciągnięty. Wariant …Sa5 zachowuje inicjatywę po twojej stronie."
+      },
+      "quiet-d3": {
+        "name": "d3: cicha Włoska",
+        "you": "Białe utrzymują centrum zwarte i szykują powolne d4. Twój goniec zostaje poza łańcuchem pionków i celuje w f2.",
+        "plan": "Grasz …Gc5, potem …d6 umacniając e5, i roszujesz, zanim otworzysz centrum na własnych warunkach.",
+        "watch": "Ich ciche ruchy kryją c3 i d4 na później; jeśli będziesz pasywnie kopiować, twoja pozycja powoli zacznie się dusić."
+      },
+      "open-d4": {
+        "name": "d4: natychmiastowe uderzenie",
+        "you": "Białe uderzają przed roszadą. Otwierasz centrum, gdy ich król jest w środku: szybki rozwój wygrywa z chciwością.",
+        "plan": "Bierzesz …exd4, na kopniaka e5 odpowiadasz …d5 uderzając w gońca, a potem osadzasz skoczka na e4.",
+        "watch": "Po e5 twój skoczek wygląda na atakowanego, ale …d5 kontratakuje ich gońca; uległe cofnięcie oddaje centrum."
+      }
+    },
+    "beat-kings-indian": {
+      "root": {
+        "you": "Grasz przeciw obronie królewsko-indyjskiej: oddają centrum, uderzają w nie …e5 i szturmują twojego króla. Twoja przestrzeń jest bezpieczna dopiero po zamknięciu centrum.",
+        "plan": "Budujesz przez d4, c4, Sc3 i e4. Gdy wiążą się z …e5 lub …c5, zamykasz d5; potem twój skoczek się przegrupowuje i zaczyna się twój wyścig na stronie hetmańskiej."
+      },
+      "flexible-knight": {
+        "name": "…Sa6: elastyczny skoczek",
+        "you": "Zostawiają wolnego piona c i przygotowują …c5 albo …Sc5. Twoje ustawienie się nie zmienia, bo ten elastyczny skoczek nie tworzy jeszcze groźby.",
+        "plan": "Roszujesz, potem rozwijasz Ge3. Jeśli nastąpi …Sg4, Gg5 przypina skoczka, a Gc1 spokojnie utrzymuje twojego gońca aktywnym.",
+        "watch": "…Sg4 wygląda aktywnie, ale odsłania skoczka. Uważaj na …f6 i …f5: exf5 albo h3 może zamienić szturm w cel."
+      },
+      "patient-knight": {
+        "name": "…Sbd7: cierpliwy skoczek",
+        "you": "Wspierają …e5, zachowując …c6 i …b5. Twoje kleszcze nadal działają, ale ich kontrgra na stronie hetmańskiej może rozwijać się szybciej.",
+        "plan": "Roszujesz, rozwijasz Ge3 i zamykasz d5, gdy pojawi się …c6. Twoja przestrzeń czyni wtedy ich skoczka biernym, a ich przełamanie spóźnionym.",
+        "watch": "…c6 przygotowuje …b5 i …Hc7. Jeśli się zawahasz, twoje centrum d4 staje się celem zamiast być kleszczami."
+      },
+      "benoni-challenge": {
+        "name": "…c5: wyzwanie Benoniego",
+        "you": "Atakują d4 przed …e5, celując w kontrgrę Benoniego. Twoja przestrzeń może stać się trwała, jeśli pchniesz naprzód zamiast wymieniać.",
+        "plan": "Grasz od razu d5, roszujesz i odpowiadasz na …exd5 przez exd5. Twój klin przestrzeni ściska ich figury, a rozwój pozostaje płynny.",
+        "watch": "…e6 od razu podkopuje klin. Nie wymieniaj go: twój plan zależy od utrzymania wysuniętego piona, który ich krępuje."
+      },
+      "central-counterpunch": {
+        "name": "…e5: kontratak",
+        "you": "Uderzają w twoje centrum, zanim skończysz rozwój. Zamknięcie go we właściwym momencie zostawia gońca z g7 patrzącego w mur.",
+        "plan": "Najpierw roszujesz. Po …Sc6 zamykasz d5, przegrupowujesz skoczka przez e1 na d3 i zaczynasz wyścig na stronie hetmańskiej.",
+        "watch": "…f5 to ich szturm. Nie panikuj: twoje posunięcie f3 go spowalnia, a b4, a4 i c5 otwierają stronę, którą kontrolujesz."
+      }
+    },
+    "beat-nimzo": {
+      "root": {
+        "you": "Przeciw Nimzo-Indian odpowiadasz 4.Hc2: utrzymujesz zdrowe piony, zdobywasz parę gońców i sprawiasz, że ich wymiana wygląda jednostronnie.",
+        "plan": "Grasz d4, c4, Sc3 i Hc2. Gdy a3 zmusi …Gxc3+, odbijasz swoim hetmanem, rozwijasz się i używasz b4 albo e4."
+      },
+      "castle": {
+        "name": "…O-O: najpierw bezpieczeństwo",
+        "you": "Roszują, zanim zdecydują centrum. Twoja struktura jest wciąż nietknięta, a goniec na b4 musi wkrótce odpowiedzieć na twoje pytanie.",
+        "plan": "Grasz a3. Gdy biją na c3, odbijasz swoim hetmanem i rozwijasz się spokojnie: zdrowe piony plus para gońców.",
+        "watch": "Ich idea to …Gxc3+ z późniejszą presją na c4. Twoje odbicie hetmanem utrzymuje strukturę czystą, a linię c użyteczną."
+      },
+      "c5-break": {
+        "name": "…c5: natychmiastowe wyzwanie",
+        "you": "Uderzają w d4 przed roszadą i zapraszają cię do rozluźnienia centrum. Twój hetman jest już ustawiony pod otwartą linię d.",
+        "plan": "Bijesz dxc5. Po a3 i Hxc3 używasz b4, by utrzymać piona i nękać skoczka, który przyjdzie na a6.",
+        "watch": "…Sa6 atakuje c5 i przygotowuje …Sxc5. Jeśli obronisz się pasywnie, dodatkowy pion zniknie; b4 czyni go prawdziwym atutem."
+      },
+      "d5-centre": {
+        "name": "…d5: zdobycie centrum",
+        "you": "Zajmują centrum i od razu rzucają wyzwanie c4. Twoja wymiana otwiera linie i daje twojemu gońcowi szpilkę, zanim oni będą gotowi.",
+        "plan": "Bijesz cxd5. Po …exd5 grasz Gg5, na …h6 odpowiadasz Gh4, a potem e3 i Ge2 kończą solidny rozwój.",
+        "watch": "Szpilka na f6 jest twoją dźwignią. Nie wymieniaj gońca za skoczka, chyba że zyskuje to coś konkretnego."
+      },
+      "ne4-jump": {
+        "name": "…Se4: skoczek wskakuje",
+        "you": "Osadzają skoczka na e4 i atakują twojego hetmana, licząc że …f5 uczyni go trwałym. Twój hetman musi ruszyć z zamiarem.",
+        "plan": "Cofasz Hc2. Potem e3 zatrzymuje …Sxg3, a Sh3-f4 kontestuje skoczka, zanim stanie się bazą ataku.",
+        "watch": "…f5 wspiera skoczka i przygotowuje koncentrację na stronie królewskiej. Nie pozwól mu siedzieć bez oporu; Sf4 to twoja kluczowa kontra."
+      },
+      "b6-diagonal": {
+        "name": "…b6: długa przekątna",
+        "you": "Przygotowują …Gb7 i celują w twoje centrum z daleka. Twoje zdrowe piony czynią parę gońców długoterminowym atutem.",
+        "plan": "Rozwijasz Sf3, e3 i Ge2, potem roszujesz. Gdy będziesz bezpieczny, rozszerz się b4 albo przygotuj e4 przeciw ich pasywnemu centrum.",
+        "watch": "…Gb7 patrzy na e4, a …d6 je ogranicza. Twoje przełamanie e4 trzeba przygotować, a nie spieszyć się do taktycznego ciosu."
+      }
+    },
+    "beat-pirc": {
+      "root": {
+        "you": "Przeciw obronie Pirca używasz klamry fianchettowej: najpierw zajmujesz centrum, potem używasz g3, Gg2 i elastycznych skoczków, zanim oni skontatakują.",
+        "plan": "Grasz e4, d4, Sc3, g3, Gg2 i Sge2. Roszujesz we właściwym momencie, używasz h3 przeciw …Gg4 i odpowiadasz e5 na grę skrzydłową."
+      },
+      "bg4-pin": {
+        "name": "…Gg4: przedwczesne wiązanie",
+        "you": "Wiążą twojego skoczka e2 z hetmanem, ale goniec opuścił skrzydło hetmańskie. Możesz od razu zmusić go do ujawnienia zamiaru.",
+        "plan": "Grasz h3. Jeśli wezmą na e2, odbierasz hetmanem; twoje centrum pozostaje nienaruszone, a e5 wciąż jest twoim centralnym przełamaniem.",
+        "watch": "Goniec wiąże twojego skoczka z hetmanem wzdłuż g4–e2. Nigdy nie ignoruj bicia na e2 ani niespodziewanego centralnego uderzenia."
+      },
+      "c6-buildup": {
+        "name": "…c6: budowa na skrzydle hetmańskim",
+        "you": "Wybierają elastyczne budowanie na skrzydle hetmańskim: nadchodzą …b5 i …Hc7, a ich centralne przełamanie czeka. Twoje centrum jest nietknięte.",
+        "plan": "Roszujesz. Jeśli nastąpi …b5, uderzasz e5, zanim …b4 przepędzi twojego skoczka; nie dryfuj, gdy skrzydłowy pion idzie naprzód.",
+        "watch": "…b4 uderzy twojego skoczka c3 i podkopie e4. Sygnał ostrzegawczy to otwarte centrum plus pchnięcie piona na skrzydle."
+      },
+      "e5-counterpunch": {
+        "name": "…e5: kontratak",
+        "you": "Od razu kontratakują twoje szerokie centrum. Możesz spokojnie roszować, bo centralne napięcie nigdzie nie ucieknie.",
+        "plan": "Najpierw roszujesz. Potem h3 i Ge3 wspierają twoją klamrę; jeśli wymienią na d4, odbierasz skoczkiem.",
+        "watch": "…exd4 otwiera linię e i kwestionuje twoje centrum. Nie zwalniaj napięcia, zanim twój król będzie bezpieczny."
+      },
+      "nbd7-flexible": {
+        "name": "…Sbd7: elastyczne wsparcie",
+        "you": "Wspierają e5 bez blokowania piona c, zachowując …c5 albo …c6. Twoje elastyczne figury nadal ściskają d5.",
+        "plan": "Grasz h3, zatrzymujesz …Gg4 i przygotowujesz Ge3. Utrzymaj centralne napięcie, aż twoje figury celują w d5.",
+        "watch": "Ich skoczek może skoczyć na c5 lub f8. Jeśli …exd4 przyjdzie najpierw, twoje odebranie skoczkiem musi bronić e4."
+      },
+      "nc6-pressure": {
+        "name": "…Sc6: presja na d4",
+        "you": "Naciskają d4 bezpośrednio i zmuszają cię do ujawnienia centrum. Twoja klamra działa, bo h3 i Ge3 przychodzą przed ustępstwami.",
+        "plan": "Grasz h3, potem Ge3. Gdy przyjdą …We8 i …exd4, odbierasz skoczkiem i zatrzymujesz d5 w rezerwie.",
+        "watch": "…exd4 może przyjść z presją na e4. Policz obrońców, zanim zwolnisz centrum albo pchniesz d5."
+      }
+    },
+    "beat-queens-gambit": {
+      "root": {
+        "you": "Odpowiadasz na Gambit Hetmana …e6 i …Sf6: solidne centrum, szybka roszada, a potem …c5 lub …dxc4 uderzające w d4. Ich ustawienie wybiera twoje antidotum.",
+        "plan": "Grasz …d5, …e6, …Sf6 i …Ge7. Na wymianę odpowiadaj pomysłami z …Se4; w cichych wariantach bierz na c4 dopiero, gdy ich goniec się ruszy."
+      },
+      "nc3": {
+        "name": "Sc3: wariant główny",
+        "you": "Wspierają c4 i celują w twojego piona d5. Twoje centrum pozostaje solidne: rozwijaj się, zrób roszadę, a potem wybierz między …dxc4 a przełomem …c5.",
+        "plan": "Grasz …Sf6, …Ge7 i …O-O. Gdy ich goniec wyląduje na d3, twoje …dxc4 kosztuje tempo, a …b5 uwalnia twoją grę.",
+        "watch": "Ich Gg5 wkrótce przypnie twojego skoczka. Twoje …Ge7 zdejmuje szpilkę spokojnie, więc nie pal tempa na …h6, zanim będzie potrzebne."
+      },
+      "nf3": {
+        "name": "Sf3: spokojny skoczek",
+        "you": "Rozwijają się bez angażowania gońców ani skoczka strony hetmańskiej. Twój plan się nie zmienia: te same pola, ten sam przełom na d4.",
+        "plan": "Grasz …Sf6, …Ge7 i …O-O. Jeśli ich Gg5 cię przypnie, twoje …h6 i …Se4 wymienią figury i rozładują presję.",
+        "watch": "Ich Sc3 zwykle przechodzi w znane warianty. Nie dryfuj: twój przełom …c5 musi spaść, zanim ich centrum się zorganizuje."
+      },
+      "exchange": {
+        "name": "cxd5: wymiana",
+        "you": "Wymieniają na d5 i celują w strukturę Carlsbad. Twoje odbicie zachowuje dumnego centralnego piona i otwarte linie dla twoich figur.",
+        "plan": "Odbijasz …exd5, potem …c6, …Sf6, …Ge7 i …O-O. Gdy ich piony zaczną atak mniejszościowy, twoje …Se4 spotyka go wcześnie.",
+        "watch": "Ich plan to Wb1 i b4-b5 przeciw twojemu pionowi c6. Twoje …Se4 musi przyjść, zanim ich piony ruszą, a nie po."
+      },
+      "bg5": {
+        "name": "Gg5: szpilka",
+        "you": "Przypinają twojego skoczka i liczą na twoją panikę. Twoje …Ge7 zdejmuje szpilkę od razu i utrzymuje przy życiu twoje pomysły …c5 i …dxc4.",
+        "plan": "Grasz …Ge7, …O-O, …Sbd7 i …c6. Gdy ich goniec zwiąże się z d3, twoje …dxc4 i …b5 zyskują tempo i przestrzeń.",
+        "watch": "Ich presja na przypiętego skoczka jest realna, ale powolna. Najpierw roszada: twój król musi być bezpieczny, zanim centrum się otworzy."
+      },
+      "e3": {
+        "name": "e3: spokojne ustawienie",
+        "you": "Wybierają powolne ustawienie i pomijają Gg5. Twój rozwój się nie zmienia, a ich pasywność kupuje ci czas na zorganizowanie się.",
+        "plan": "Grasz …Ge7, …O-O, …Sbd7 i …c6. Bez szpilki do strachu twoje …dxc4 i …c5 decydują, kiedy centrum się otworzy.",
+        "watch": "Ich Gd3 czeka na twoje …dxc4. Bierz dopiero, gdy goniec się ruszył, inaczej oddajesz im rozwój za darmo."
+      },
+      "b5-grab": {
+        "name": "Gxb5: chciwy chwyt",
+        "you": "Wzięli twojego piona b5, ale nigdy nie był darmowy: twój pion c6 go broni. Ich goniec jest po prostu stracony za nic.",
+        "plan": "Odbijasz …cxb5 i wygrywasz całą figurę. Potem twój centralny przełom …c5 wykorzystuje dodatkową figurę.",
+        "watch": "Ich chwyt zawodzi tylko dlatego, że c6 wciąż broni b5. Nigdy wcześnie nie ruszaj swojego piona c, inaczej przynęta …b5 traci zęby."
+      },
+      "e4-grab": {
+        "name": "Gxe4: pośpieszne bicie",
+        "you": "Wzięli twojego skoczka od razu, ale puste pole f6 pozwala twojemu gońcowi dotrzeć na g5. Ich bicie wcale nie jest darmowe.",
+        "plan": "Najpierw grasz …Gxg5. Gdy ich skoczek odbije, twoje …Hxg5 wygrywa go, a ich ciemne pola zostają nagie.",
+        "watch": "Ich punkt polega na tym, że …dxe4 pozwala ich skoczkowi z c3 odbić na e4. Twoje wtrącenie musi przyjść najpierw, inaczej trick się nie uda."
+      }
+    },
+    "beat-sicilian": {
+      "root": {
+        "you": "Na Sycylijkę odpowiadasz c3: pełne centrum, prosty rozwój i bez wyścigu teorii otwartej Sycylijki.",
+        "plan": "Grasz e4 i c3, potem budujesz d4. Jeśli wymienią, cxd4 utrzymuje twoje centrum; jeśli uderzą, twoje figury zyskują czas."
+      },
+      "nc6-centre": {
+        "name": "…Sc6: klubowa odpowiedź",
+        "you": "Rozwijają się i kontrolują d4, ale nie angażują żadnego pionu centralnego. Twoje pełne centrum nadal powstaje, jeśli je wspierasz.",
+        "plan": "Grasz d4. Po …cxd4 cxd4 odpowiadasz na …d5 przez e5; potem Sc3, Sf3 i Sh4 badają słabo bronionego gońca.",
+        "watch": "…Gf5 jest figurą do wypytywania, gdy e5 zamrozi centrum. Sh4 atakuje go; nie pozwól mu spokojnie stać."
+      },
+      "nf6-kick": {
+        "name": "…Sf6: atak na pion",
+        "you": "Atakują e4, zanim twoje centrum powstanie. Pchnięcie e5 zdobywa przestrzeń i czyni ich zaawansowanego skoczka twoim celem.",
+        "plan": "Grasz e5. Po …Sd5 buduj przez d4 i Sf3; Gc4 pyta skoczka, zanim zdąży się zadomowić.",
+        "watch": "…d5 uderza w twojego zaawansowanego pionu. Bicie w przelocie często utrzymuje twoją przewagę, ale dopiero po policzeniu odpowiedzi."
+      },
+      "d5-strike": {
+        "name": "…d5: główne uderzenie",
+        "you": "Uderzają, zanim twoje centrum powstanie. Po wymianie ich hetman odbija wcześnie i staje się celem twoich figur.",
+        "plan": "Bijesz exd5, potem grasz d4 i Sf3. Rozwijaj się z tempem: Sc3 uderzy w hetmana na d5.",
+        "watch": "Ich hetman wygląda na aktywnego na d5, ale każdy atak na niego to darmowy rozwój twoich figur."
+      },
+      "d6-patience": {
+        "name": "…d6: cierpliwy mur",
+        "you": "Zamykają pozycję i czekają. Ta cierpliwość kryje pułapkę: wzięcie skoczkiem na e4 może przegrać z twoim szachem hetmanem.",
+        "plan": "Grasz d4. Po …Sf6 dxc5 otwiera centrum; jeśli …Sxe4 zabierze, Ha4+ odzyskuje skoczka.",
+        "watch": "Pion e4 jest przynętą, póki przekątna a4–e8 jest otwarta. Policz zasłonięcia, zanim pozwolisz ich skoczkowi go zabrać."
+      },
+      "e6-wall": {
+        "name": "…e6: mur francuski",
+        "you": "Budują mur francuski i przygotowują …d5. Cena jest jasna: ich goniec z c8 zostaje zamknięty za twoim łańcuchem.",
+        "plan": "Grasz d4. Gdy przyjdzie …d5, e5 mrozi łańcuch; a3 i b4 ściskają skrzydło hetmańskie, zanim się uwolnią.",
+        "watch": "…Hb6 uderza w d4 i b2, gdy centrum się zamknie. Najpierw zabezpiecz centrum; nie gonitwuj hetmana."
+      },
+      "barmen-nc6": {
+        "name": "…Sc6: presja na d4",
+        "you": "Rozwijają się i uderzają w d4, gdy ich hetman stoi odsłonięty. Twoje zwykłe ruchy rozwojowe mogą atakować obie słabości.",
+        "plan": "Grasz Sf3 i Ge2. Jeśli …cxd4, odbij pionem c; potem Sc3 przepędza hetmana z tempem.",
+        "watch": "…Gg4 wiąże twojego skoczka przed …cxd4. Stań solidnie: rozwój i odsłonięty hetman znaczą więcej niż wiązanie."
+      },
+      "barmen-e6": {
+        "name": "…e6: solidny mur",
+        "you": "Wybierają solidny mur i mniej odsłaniają hetmana. Twój cel przesuwa się na gońca z c8 i ścisk przestrzeni.",
+        "plan": "Grasz Sf3 i Gd3. Jeśli …c4 atakuje gońca, cofnij go na e2 i rozwijaj dalej; nigdy nie spiesz się z szachem hetmanem.",
+        "watch": "…c4 atakuje twojego gońca i mrozi skrzydło hetmańskie. Ha4+ wygląda sprytnie, ale …b5 zmienia to w pułapkę."
+      },
+      "c4-bait": {
+        "name": "…c4: przynęta na gońca",
+        "you": "Zyskują przestrzeń i atakują twojego gońca, licząc że złapiesz szacha na a4. Aktywny ruch jest przynętą, nie tempem.",
+        "plan": "Grasz Ge2. Ratuj gońca, utrzymaj centrum nietknięte i rozwiń Sbd2, zanim dotkniesz pionów skrzydła hetmańskiego.",
+        "watch": "Ha4+? spotyka …b5: zasłona atakuje twojego hetmana, a pion z c4 i tak zje twojego gońca następnym ruchem."
+      },
+      "nxe4-greed": {
+        "name": "…Sxe4: przynęta darmowego pionu",
+        "you": "Biorą piona e, ale skoczek na e4 i ich król stoją na tej samej przekątnej. Twój szach atakuje oba naraz.",
+        "plan": "Grasz Ha4+. Po wymuszonej zasłonie Hxe4 zabiera skoczka i rozbija ich centrum.",
+        "watch": "Pułapka zależy od otwartej przekątnej a4–e8. Jeśli figury mogą zasłonić i uratować skoczka, policz jeszcze raz."
+      },
+      "queen-bait": {
+        "name": "…Gxd1: przynęta na hetmana",
+        "you": "Biorą twojego hetmana na d1, ale ich król jest goły, a każda twoja odpowiedź jest szachem. Twoje figury odzyskują materiał.",
+        "plan": "Grasz Gb5+. Po …Hd7 Gxd7+ Kd8, Sxf7+ widełkuje króla i wieżę, zanim odbijesz na d1.",
+        "watch": "To działa, bo każdy ruch jest szachem. Jeśli łańcuch szachów pęknie, ich dodatkowy hetman zacznie się liczyć."
+      },
+      "wandering-knight": {
+        "name": "…Sg6: wędrujący skoczek",
+        "you": "Oddalają skoczka z f6, gdy twój hetman i goniec celują w f7. Ich królowi nie zostaje żadne pole ucieczki.",
+        "plan": "Grasz Hxf7 mat. Goniec z c4 pilnuje f7, więc ich król nie może wziąć twojego hetmana.",
+        "watch": "Cios istnieje tylko dlatego, że skoczek opuścił f6. Bez tego sygnału ten sam ruch hetmanem jest po prostu prezentem."
+      }
+    },
+    "beat-slav": {
+      "root": {
+        "you": "Wychodzisz przeciw słowiańskiej z e3: solidny rozwój i mało teorii. Ich odpowiedź decyduje, czy wymienisz na d5, odbijesz na c4 czy przełamiesz przez e4.",
+        "plan": "Grasz d4, c4, Sf3 i e3. Wymieniaj, gdy goniec wyjdzie, odbijaj czysto po …dxc4 i przygotowuj e4 przeciw powolnym ustawieniom."
+      },
+      "bishop-outside": {
+        "name": "…Gf5: wczesny goniec",
+        "you": "Wypuszczają gońca, zanim zamkną go przez …e6, ale b7 i d5 robią się luźne. Twoja wymiana na d5 otwiera linię c i zaczyna presję.",
+        "plan": "Bijesz cxd5, potem używasz Hb3 przeciw b7 i d5. Jeśli hetmany się wymienią, twoja wieża i skoczek korzystają z linii c oraz pola e5.",
+        "watch": "…Hb6 rzuca wyzwanie twojemu hetmanowi i patrzy na b2. Wymieniaj na b6, gdy zostawia im zdwojone piony b, a nie dlatego, że wydaje się automatyczne."
+      },
+      "open-capture": {
+        "name": "…dxc4: otwarta słowiańska",
+        "you": "Biorą, zanim będziesz gotowy, i dają twojemu gońcowi darmowy rozwój. W zamian musisz udowodnić, że dodatkowa przestrzeń w centrum ma znaczenie.",
+        "plan": "Odbijasz Gxc4, roszujesz, potem używasz He2, Wd1 i Sc3, by wesprzeć e4. Przełamanie nadchodzi, zanim ich piony na stronie hetmańskiej się ustabilizują.",
+        "watch": "…c5 i …b5 zdobywają przestrzeń, atakując twoje figury. Trzymaj gońca na przekątnej a2–g8 i odpowiadaj na ekspansję skrzydła w centrum."
+      },
+      "solid-triangle": {
+        "name": "…e6: solidny trójkąt",
+        "you": "Trzymają wszystko zwarte i akceptują zablokowanego jasnego gońca. Twoją nagrodą jest czas: rozwijaj się naturalnie i przygotuj e4, zanim …c5 wyrówna.",
+        "plan": "Grasz Sc3, potem Gd3. Jeśli biją na c4, odbij gońcem i uderz e4, gdy pojawią się …b5 oraz …Gb7.",
+        "watch": "…dxc4, a potem …b5, to ich idea uwolnienia. Nie goń za pionem; twoje przełamanie centralne jest warte więcej niż utrzymanie c4."
+      },
+      "fianchetto": {
+        "name": "…g6: fianchetto",
+        "you": "Kierują gońca na d4, ale tracą tempo, zanim dotkną centrum. Twój rozwój pozostaje elastyczny przeciw …Gf5 i …dxc4.",
+        "plan": "Grasz Sc3 i Ge2, roszujesz, potem wybierasz cxd5, gdy pojawi się ich goniec. Hb3 używa otwartej linii c przeciw b7 i d5.",
+        "watch": "…Gg7 i …O-O zabezpieczają ich króla, więc spokojna presja wygrywa z bezpośrednią agresją. Uważaj na moment, gdy …cxd5 otwiera linię c."
+      },
+      "open-bb7": {
+        "name": "…Gb7: długa przekątna",
+        "you": "Kończą ekspansję na stronie hetmańskiej i celują w e4. Twój rozwój jest szybszy, więc przełamanie centralne liczy się bardziej niż ich dodatkowa przestrzeń.",
+        "plan": "Grasz Sc3, potem przełamujesz przez e4. Jeśli …b4 przegania skoczka, e5 uderza ich skoczka i otwiera przekątną w stronę ich króla.",
+        "watch": "…b4 to nie tylko kopniak: atakuje twojego skoczka, broniąc ich centrum. Odpowiadaj przez e5 i wciąż licz otwartą przekątną."
+      },
+      "c4-kick": {
+        "name": "…c4: pułapka na gońca",
+        "you": "Próbują uwięzić twojego gońca i zamrozić stronę hetmańską. Widziałeś to wcześniej, bo …b5 było sygnałem alarmowym: wystarczy spokój.",
+        "plan": "Cofasz Gc2 i utrzymujesz gońca żywego na b1–h7. Potem gra centralna z Sc3 i e4 czyni ich szeroką stronę hetmańską celem.",
+        "watch": "Łańcuch pionów wygląda imponująco, ale nie gryzie centralnych figur. Nie panikuj ani nie wymieniaj ślepo; twoje przełamanie centralne jest odpowiedzią."
+      }
+    },
+    "beat-stonewall": {
+      "root": {
+        "you": "Odpowiadasz na Stonewall przez …d5, …Sf6 i wczesne …c5: uderz w d4, zanim mur powstanie, a potem zajmij lukę e4, którą zostawia.",
+        "plan": "Grasz …d5, …Sf6, …e6 i …c5. Rzuć wyzwanie ich atakującemu gońcowi przez …Gd6 lub …Gf5, a potem postaw skoczka na e4."
+      },
+      "bd3": {
+        "name": "Gd3: stanowisko ataku",
+        "you": "Ustawiają gońca tam, skąd celuje w twoje h7. Twoje centrum nie jest kwestionowane, więc twój kontratak …c5 uderza pełną siłą.",
+        "plan": "Grasz …e6 i …c5 w dowolnej kolejności. Gdy ich mur powstanie po f4, twój goniec rzuca wyzwanie ich gońcowi z d6.",
+        "watch": "Nadchodzi ich f4, a z nim Se5 i burza na skrzydle królewskim. Twój kontratak musi już być w ruchu."
+      },
+      "wall-first": {
+        "name": "f4: najpierw mur",
+        "you": "Budują mur, zanim wyprowadzą choć jedną figurę. Twoje uderzenie w d4 przychodzi teraz, gdy ich centrum nie ma wsparcia.",
+        "plan": "Grasz …c5 i …Sc6, a potem wymieniasz na d4, gdy cxd4 zostawi ich pionka izolowanym. …Gf5 wymienia ich najlepszego gońca.",
+        "watch": "Czekaj zbyt długo, a …e5 stanie się niemożliwe: twoje figury zostaną zduszone za ich murem."
+      },
+      "nd2": {
+        "name": "Sd2: solidnie przed murem",
+        "you": "Wzmacniają d4 przed posunięciem f4. Twój plan się nie zmienia: to samo …c5 uderza w pionka, którego starają się chronić.",
+        "plan": "Grasz …c5 i …Sc6, potem …Gd6 i …b6. Wymień ich atakującego gońca i skieruj swoje figury na e4.",
+        "watch": "Ich skoczek zmierza na f3 i e5, gdy padnie f4. Wolne ruchy pozwalają ich atakowi rosnąć za darmo."
+      },
+      "f4": {
+        "name": "f4: mur stoi",
+        "you": "Mur jest kompletny: kontrolują e5 i przygotowują Se5. Twoje …c5 musi paść teraz — gdy ich atak ruszy, będzie za późno.",
+        "plan": "Grasz …c5 natychmiast. Na c3 odpowiadasz …Sc6; na Sf3 wybierasz …b6 i …Gb7 — tak czy inaczej twoja presja uderza w d4.",
+        "watch": "Ich plan to Se5, Wf3–h3 albo burza z g4. Twoje wymiany i przełamania w centrum odsuwają figury, zanim się zacznie."
+      },
+      "nf3": {
+        "name": "Sf3: elastyczny skoczek",
+        "you": "Rozwijają się i trzymają c3 w zapasie. Twój problematyczny goniec znajduje swoją drogę: długa przekątna, gdzie walczy z ich Gd3.",
+        "plan": "Grasz …b6, …Gb7, …Ge7 i …O-O. Twój goniec na b7 i pionek c5 ściskają d4 z obu stron.",
+        "watch": "Ich c3 wciąż nadchodzi. Nie wymieniaj na d4 zbyt wcześnie — wymieniaj tylko, gdy zostawi to trwały cel."
+      },
+      "c3": {
+        "name": "c3: zacementowany mur",
+        "you": "Cementują d4 drugim pionkiem. Twoje …Sc6 napiera na to samo pole, a każda wymiana tam zostawia go izolowanym.",
+        "plan": "Grasz …Sc6, …Gd6 i …O-O, potem …b6. Przygotuj …cxd4 w chwili, gdy zostawi ich pionka d4 stałym celem.",
+        "watch": "Ich sztuczka Gxh7+ czyha, gdy obie strony zrobią roszadę. Twój skoczek musi zostać blisko f6, pilnując h7."
+      },
+      "greek-gift": {
+        "name": "Gxh7+: grecki dar",
+        "you": "Poświęcają gońca na h7, ale twój skoczek z f6 pilnuje tego pola. Zbij go skoczkiem, a goniec po prostu przepada.",
+        "plan": "Grasz …Sxh7. Twój król nigdy nie wychodzi, ich atak się skończył, a twoja dodatkowa figura rozstrzyga partię.",
+        "watch": "Bij tylko skoczkiem. …Kxh7 wchodzi w Sg5+ i prawdziwy grecki dar — twój król musi zostać w domu."
+      }
+    },
+    "beat-vienna": {
+      "root": {
+        "you": "Odpowiadasz na Wiedeńską kontrgrą, bez strachu: uderz f4 przez ...d5, bij na e4 przeciw Gc4 i wyprzedź w rozwoju wolne linie.",
+        "plan": "Twoje odpowiedzi: ...d5 przeciw f4 i g3, ...Sxe4 przeciw Gc4, ...Sc6 przeciw Sf3. Twoje centrum i bezpieczeństwo króla najpierw."
+      },
+      "bc4": {
+        "name": "Gc4: fałszywa włoszka",
+        "you": "Kopiują włoski kształt, ale Sc3 blokuje ich piona c, a f2 jest wrażliwe. Twój skoczek może ich od razu sprawdzić.",
+        "plan": "Bierzesz ...Sxe4: jeśli zbiją, ...d5 daje widły na gońca i skoczka; jeśli Hh5, wycofaj ...Sd6 z zyskiem tempa.",
+        "watch": "Hh5 to ich próba pułapki, uderzająca w e5 i celująca w f7. Zachowaj spokój: wycofujący się skoczek wszystko kryje."
+      },
+      "nf3": {
+        "name": "Sf3: spokojne trzy skoczki",
+        "you": "Rozwijają się spokojnie i mogą przejść do cichych struktur włoskich. Twój rozwój jest łatwy i symetryczny.",
+        "plan": "Grasz ...Sc6, potem ...Gb4 szpila ich skoczka i szybko roszujesz. Kontroluj d4 zanim oni to zrobią.",
+        "watch": "Gc4 przechodzi do rodziny włoskiej. Twoja szpilka na skoczka c3 nie pozwala ich centrum się rozszerzyć."
+      },
+      "f4": {
+        "name": "f4: Gambit wiedeński",
+        "you": "Oferują piona f jako przynętę: wzięcie go pozwala e5 odpędzić twojego skoczka. Ty kontrujesz w centrum.",
+        "plan": "Uderzasz ...d5 zanim spadnie e5. Po fxe5 twój skoczek bierze e4, a ...f5 karmi go zamiast wycofywać.",
+        "watch": "...exf4 to pułapka, na którą liczą: e5 odpędza twojego skoczka, a ich centrum tyje na twoim czasie."
+      },
+      "g3": {
+        "name": "g3: powolne fianchetto",
+        "you": "Wybierają powolne fianchetto, celując w centrum z daleka. Możesz zająć centrum zanim ich goniec się obudzi.",
+        "plan": "Grasz ...d5 od razu. Po exd5 ...Sxd5 wymieniasz na c3 i rozwijasz się aktywnie przez ...Gc5.",
+        "watch": "Ich goniec na g2 później naciśnie twoją stronę hetmańską. Utrzymuj centrum płynne, by nigdy nie stało się stałym celem."
+      },
+      "nxe4-recapture": {
+        "name": "Sxe4: łapią przynętę",
+        "you": "Zbili twojego skoczka, ale twoje widły w centrum teraz wszystko odzyskują. Ofiara figury była tylko tymczasowa.",
+        "plan": "Grasz ...d5, dając widły na gońca i skoczka. Odzyskujesz figurę z szerokim, zdrowym centrum.",
+        "watch": "Nie odkładaj wideł: każde podarowane tempo pozwala ich skoczkowi uciec i twoja ofiara staje się prawdziwa."
+      },
+      "qh5": {
+        "name": "Hh5: test paniki",
+        "you": "Atakują twojego piona e5 i celują w f7, licząc na panikę. Twoje spokojne wycofanie bije ich gońca i wszystko kryje.",
+        "plan": "Wycofujesz ...Sd6 z zyskiem tempa, atakując gońca c4 i kryjąc f7. Potem szybko rozwijaj się i roszuj.",
+        "watch": "Hxe5+ wygląda groźnie, ale po ...He7 ich wczesny wypad hetmanem kosztuje ich tylko czas rozwoju."
+      }
     }
   }
 }

@@ -1,0 +1,40 @@
+{
+  "variations": {
+    "beat-french": {
+      "root": {
+        "you": "Vous répondez à la Française par le Tarrasch : votre cavalier soutient e4, votre pion c reste libre et leur clouage …Fb4 n'arrive jamais.",
+        "plan": "Vous jouez e4, d4 et Cd2. Contre …c5, échangez en d5 et pressez le pion isolé ; contre …Cf6, poussez e5 ; contre …dxe4, reprenez."
+      },
+      "nf6": {
+        "name": "…Cf6 : la chaîne",
+        "you": "Ils se développent et attaquent votre pion e4, vous invitant à avancer. Acceptez : la prise d'espace comprime tout leur côté roi.",
+        "plan": "Vous poussez e5, puis construisez derrière la chaîne avec Fd3, c3 et Ce2. Quand …f6 arrive, ouvrez la colonne e pour vos pièces.",
+        "watch": "…c5 frappe la base de votre chaîne. Soutenez d4 avec c3 et répondez à …cxd4 par cxd4, en gardant le centre entier."
+      },
+      "c5": {
+        "name": "…c5 : la rupture immédiate",
+        "you": "Ils frappent la base de votre centre avant même qu'il soit fini. Pas de panique : vos cavaliers se développent et le maintiennent.",
+        "plan": "Vous jouez Cgf3, soutenant d4. Quand ils ajoutent de la pression, vous échangez en d5 et leur pion isolé devient votre cible.",
+        "watch": "…cxd4 et …Cc6 sondent tous deux d4. Tout votre plan repose sur ce pion, alors ne le laissez jamais tomber ni se figer."
+      },
+      "dxe4": {
+        "name": "…dxe4 : l'échange central",
+        "you": "Ils échangent le centre et libèrent votre cavalier avec tempo. Leur position reste solide mais passive ; la vôtre gagne les bonnes cases.",
+        "plan": "Vous reprenez Cxe4, puis Cf3 et Fd3. Quand …Cgf6 défie votre cavalier, échangez en f6 et gardez la pression sur la colonne e.",
+        "watch": "Leur mur est intact, donc les coups lents les laissent égaliser. Développez-vous avec des menaces avant qu'ils ne se dénouent et ne roquent."
+      },
+      "nc6": {
+        "name": "…Cc6 : la Euwe-Keres",
+        "you": "Ils ajoutent un second attaquant à votre d4 et vous défient de relâcher la tension. Échanger en d5 est exactement ce que vous voulez.",
+        "plan": "Vous jouez exd5. Après …exd5 votre fou atterrit en b5, et leur pion d5 isolé devient la cible de toute votre armée.",
+        "watch": "Les jeux d'ordre de coups comme …Fb4+ ou …Dxd5 ne changent rien d'important : échangez, puis pressez le pion en d5."
+      },
+      "cxd4": {
+        "name": "…cxd4 : l'échange précoce",
+        "you": "Ils ouvrent la colonne c et espèrent que votre reprise laisse d4 lâche. Au contraire, votre cavalier devient un roc au centre.",
+        "plan": "Vous reprenez Cxd4. S'ils prennent …dxe4, reprenez avec votre cavalier et échangez en f6 avant que leur dame ne trouve un foyer.",
+        "watch": "La fourchette …Da5+ apparaît dès que vous dormez. Quand leur dame reprend en f6, votre cavalier saute en b5."
+      }
+    }
+  }
+}

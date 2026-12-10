@@ -1,0 +1,46 @@
+{
+  "variations": {
+    "beat-vienna": {
+      "root": {
+        "you": "Vous répondez à la Viennoise par le contre-jeu, sans crainte : frappez f4 avec ...d5, prenez en e4 contre Fc4 et surpassez les lignes lentes en développement.",
+        "plan": "Vos réponses : ...d5 contre f4 et g3, ...Cxe4 contre Fc4, ...Cc6 contre Cf3. Votre centre et la sécurité de votre roi d'abord."
+      },
+      "bc4": {
+        "name": "Fc4 : la fausse italienne",
+        "you": "Ils copient la forme italienne, mais Cc3 bloque leur pion c et f2 est tendre. Votre cavalier peut les tester aussitôt.",
+        "plan": "Vous prenez ...Cxe4 : s'ils reprennent, ...d5 fourche fou et cavalier ; si Dh5, reculez ...Cd6 en gagnant un temps.",
+        "watch": "Dh5 est leur tentative de piège, visant e5 et f7. Restez calme : votre cavalier en retraite couvre tout."
+      },
+      "nf3": {
+        "name": "Cf3 : les trois cavaliers tranquilles",
+        "you": "Ils se développent calmement et peuvent transposer vers des structures italiennes tranquilles. Votre développement est facile et symétrique.",
+        "plan": "Vous jouez ...Cc6, puis ...Fb4 cloue leur cavalier et vous roquez vite. Contrôlez d4 avant eux.",
+        "watch": "Fc4 transpose vers la famille italienne. Votre clouage du cavalier c3 empêche leur centre de s'étendre."
+      },
+      "f4": {
+        "name": "f4 : le Gambit viennois",
+        "you": "Ils offrent le pion f comme appât : le prendre laisse e5 chasser votre cavalier en arrière. Vous contre-attaquez au centre.",
+        "plan": "Vous frappez ...d5 avant qu'e5 n'arrive. Après fxe5 votre cavalier prend e4, et ...f5 le nourrit au lieu de reculer.",
+        "watch": "...exf4 est le piège qu'ils espèrent : e5 chasse votre cavalier en arrière et leur centre engraisse sur votre temps."
+      },
+      "g3": {
+        "name": "g3 : le fianchetto lent",
+        "you": "Ils choisissent un fianchetto lent, visant le centre de loin. Vous pouvez saisir ce centre avant que leur fou ne s'éveille.",
+        "plan": "Vous jouez ...d5 aussitôt. Après exd5 ...Cxd5, vous échangez en c3 et vous développez activement avec ...Fc5.",
+        "watch": "Leur fou en g2 pressera plus tard votre aile dame. Gardez votre centre fluide pour qu'il ne devienne jamais une cible fixe."
+      },
+      "nxe4-recapture": {
+        "name": "Cxe4 : ils mordent à l'appât",
+        "you": "Ils ont repris votre cavalier, mais votre fourche centrale regagne tout maintenant. Votre investissement de pièce était temporaire.",
+        "plan": "Vous jouez ...d5, fourchant leur fou et leur cavalier. Vous regagnez la pièce avec un centre large et sain.",
+        "watch": "Ne retardez pas la fourche : chaque tempo offert laisse leur cavalier s'échapper et votre sacrifice devient réel."
+      },
+      "qh5": {
+        "name": "Dh5 : le test de panique",
+        "you": "Ils attaquent votre pion e5 et visent f7, espérant vous affoler. Votre retraite calme frappe leur fou et couvre tout.",
+        "plan": "Vous reculez ...Cd6 en gagnant un temps, attaquant le fou de c4 tout en couvrant f7. Puis développez vite et roquez.",
+        "watch": "Dxe5+ impressionne, mais après ...De7 leur sortie de dame précoce ne fait que leur coûter du temps de développement."
+      }
+    }
+  }
+}

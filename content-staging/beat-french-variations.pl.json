@@ -1,0 +1,40 @@
+{
+  "variations": {
+    "beat-french": {
+      "root": {
+        "you": "Odpowiadasz na Francuską Tarraschem: twój skoczek wspiera e4, twój pion c zostaje wolny, a ich wiązanie …Gb4 nigdy nie następuje.",
+        "plan": "Grasz e4, d4 i Sd2. Przeciw …c5 wymieniasz na d5 i naciskasz izolowanego piona; przeciw …Sf6 pchasz e5; przeciw …dxe4 odbijasz."
+      },
+      "nf6": {
+        "name": "…Sf6: łańcuch",
+        "you": "Rozwijają się i atakują twojego piona e4, zapraszając cię do awansu. Zgódź się: zdobycz przestrzeni dusi całe ich skrzydło królewskie.",
+        "plan": "Pchasz e5, a potem budujesz za łańcuchem przez Gd3, c3 i Se2. Gdy przyjdzie …f6, otwórz linię e dla swoich figur.",
+        "watch": "…c5 uderza w podstawę twojego łańcucha. Wspieraj d4 przez c3 i odpowiadaj na …cxd4 przez cxd4, utrzymując centrum w całości."
+      },
+      "c5": {
+        "name": "…c5: natychmiastowe przełamanie",
+        "you": "Uderzają w podstawę twojego centrum, zanim ono w ogóle powstanie. Bez paniki: twoje skoczki rozwijają się i je podtrzymują.",
+        "plan": "Grasz Sgf3, wspierając d4. Gdy dodadzą presji, wymieniasz na d5, a ich izolowany pion staje się twoim celem.",
+        "watch": "…cxd4 i …Sc6 oba sondują d4. Cały twój plan spoczywa na tym pionie, więc nigdy nie pozwól mu zapaść ani zamarznąć."
+      },
+      "dxe4": {
+        "name": "…dxe4: wymiana centralna",
+        "you": "Wymieniają centrum i uwalniają twojego skoczka z tempem. Ich pozycja zostaje solidna, ale bierna; twoja zdobywa dobre pola.",
+        "plan": "Odbijasz Sxe4, potem Sf3 i Gd3. Gdy …Sgf6 rzuci wyzwanie twojemu skoczkowi, wymień na f6 i utrzymaj presję na linii e.",
+        "watch": "Ich mur jest nietknięty, więc wolne ruchy pozwalają im wyrównać. Rozwijaj się z groźbami, zanim się rozplączą i zroszą."
+      },
+      "nc6": {
+        "name": "…Sc6: Euwe-Keres",
+        "you": "Dodają drugiego atakującego do twojego d4 i wyzywają cię do zwolnienia napięcia. Wymiana na d5 jest dokładnie tym, czego chcesz.",
+        "plan": "Grasz exd5. Po …exd5 twój goniec ląduje na b5, a ich izolowany pion d5 staje się celem całej twojej armii.",
+        "watch": "Sztuczki porządku ruchów jak …Gb4+ czy …Hxd5 niczego ważnego nie zmieniają: wymień, potem naciskaj piona na d5."
+      },
+      "cxd4": {
+        "name": "…cxd4: wczesna wymiana",
+        "you": "Otwierają linię c i mają nadzieję, że twoje odbicie zostawi luźne d4. Tymczasem twój skoczek staje się skałą w centrum.",
+        "plan": "Odbijasz Sxd4. Jeśli zabiorą …dxe4, odbij swoim skoczkiem i wymień na f6, zanim ich hetman znajdzie dom.",
+        "watch": "Widły …Ha5+ pojawiają się, gdy tylko zasniesz. Gdy ich hetman odbija na f6, twój skoczek skacze na b5."
+      }
+    }
+  }
+}

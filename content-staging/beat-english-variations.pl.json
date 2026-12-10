@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-english": {
+      "root": {
+        "you": "Odpowiadasz na 1.c4 przez …e5 i traktujesz angielską jak odwróconą sycylijską: twoje centrum i rozwój są ważniejsze niż kopiowanie gry na skrzydle.",
+        "plan": "Uderzasz …d5, gdy jest dostępne, odpowiadasz na Sf3 przez …Sc6 i …Gb4, a …e4 używasz tylko wtedy, gdy zyskuje tempo."
+      },
+      "nc3": {
+        "name": "Sc3: odwrócona sycylijska",
+        "you": "Kontrolują d5 i e4, ukrywając swoje centralne piony. Twoja odpowiedź to nadal bezpośredni rozwój, a nie bierna kopia.",
+        "plan": "Grasz …Sf6, potem odpowiadasz na ich ustawienie przez …d5 albo szpilkę czterech skoczków. Hetman zostaje w domu, a twoje figury są aktywne.",
+        "watch": "Sd5 może wyglądać groźnie, gdy twój skoczek dojdzie na f6. Często jednak wisi; zanim się cofniesz, policz …e4."
+      },
+      "early-fianchetto": {
+        "name": "g3: natychmiastowe fianchetto",
+        "you": "Robią fianchetto przed rozwojem, więc twoje centrum może zdobyć przestrzeń, zanim długa przekątna stanie się groźna.",
+        "plan": "Uderzasz …d5 natychmiast. Jeśli zbiją, odbij skoczkiem po …Sf6, nie hetmanem.",
+        "watch": "cxd5 zaprasza do bicia hetmanem. Nie łap przynęty: …Sf6 atakuje piona, a twój hetman zostaje w domu."
+      },
+      "nf3": {
+        "name": "Sf3: bezpośredni rozwój",
+        "you": "Rozwijają się bezpośrednio i pilnują e4. Twój skoczek nadal może uzupełnić układ czterech skoczków i zapytać, jakie zobowiązanie centralne wybiorą.",
+        "plan": "Grasz …Sc6. Przeciw g3 użyj …Gb4 i zrób roszadę; jeśli ich skoczek skoczy na d5, odpowiedz taktyką …e4.",
+        "watch": "Sd5 to skok do zapamiętania. Nie bój się go: twój pion e może atakować f3, gdy skoczek na d5 jest odsłonięty."
+      },
+      "d3": {
+        "name": "d3: małe centrum",
+        "you": "Utrzymują małe centrum i czekają, ale c4 nadal daje ci skrzydłowego piona do wymiany na centralną przestrzeń.",
+        "plan": "Mimo to uderzasz …d5. Po cxd5 odbij skoczkiem, utrzymaj go aktywnie przez …Sb6, a potem rozwiń …Sc6.",
+        "watch": "Powolne d3 nie jest nieszkodliwe: g3 i Gg2 nadal naciskają d5. Twoje figury muszą pozostać aktywne zamiast wymieniać wszystko."
+      },
+      "carls-fianchetto": {
+        "name": "g3: fianchetto Carls-Bremen",
+        "you": "Łączą Sc3 z fianchetto i oczekują, że długa przekątna ograniczy twoje centrum. Nadal możesz wymusić wymianę pionów.",
+        "plan": "Grasz …d5. Po cxd5 odbij skoczkiem, użyj …Sb6, by pozostał aktywny, a potem rozwiń …Sc6 i …Ge7.",
+        "watch": "Goniec na g2 będzie naciskał twojego skoczka na d5. Nie trzymaj się pola kurczowo; cofnięcie na b6 zachowuje płynność pozycji."
+      },
+      "premature-nd5": {
+        "name": "Sd5: przedwczesny skok",
+        "you": "Skaczą zanim wesprą skoczka. Twój pion e może najpierw przepędzić skoczka z f3, czyniąc oba ich skoczki celami.",
+        "plan": "Popychasz …e4. Po Sg5 zagraj …Sxd5; jeśli nastąpi cxd5, twój hetman zbije porzuconego skoczka na g5.",
+        "watch": "Ta sztuczka działa, bo oba skoczki wiszą. Policz sekwencję przed braniem materiału; kolejność ma znaczenie."
+      },
+      "four-knights-fianchetto": {
+        "name": "g3: fianchetto czterech skoczków",
+        "you": "Wybierają fianchetto po wyprowadzeniu obu skoczków. Twoja szpilka gońcem jest sednem: c3 staje się mniej użyteczne, zanim centrum się otworzy.",
+        "plan": "Grasz …Gb4, robisz roszadę, a potem popychasz …e4 tylko wtedy, gdy atakuje f3. Po Sg5 wymień na c3 we właściwym momencie.",
+        "watch": "Jeśli przyspieszysz …e4 bez szpilki, pion może stać się celem. Presja na c3 nadaje twojemu pchnięciu siłę."
+      }
+    }
+  }
+}

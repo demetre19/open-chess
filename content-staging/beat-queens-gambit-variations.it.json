@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-queens-gambit": {
+      "root": {
+        "you": "Rispondi al Gambetto di Donna con …e6 e …Cf6: centro solido, arrocco rapido, poi …c5 o …dxc4 colpendo d4. La loro disposizione sceglie il tuo antidoto.",
+        "plan": "Giochi …d5, …e6, …Cf6 e …Ae7. Contro il cambio usa idee di …Ce4; nelle linee tranquille prendi in c4 dopo che il loro alfiere si è mosso."
+      },
+      "nc3": {
+        "name": "Cc3: la linea principale",
+        "you": "Sostengono c4 e puntano al tuo pedone d5. Il tuo centro resta solido: sviluppa, arrocca, poi scegli tra …dxc4 e la spinta …c5.",
+        "plan": "Giochi …Cf6, …Ae7 e …O-O. Quando il loro alfiere arriva in d3, il tuo …dxc4 costa un tempo e …b5 libera il tuo gioco.",
+        "watch": "Il loro Ag5 inchioda il tuo cavallo subito dopo. Il tuo …Ae7 la rompe con calma, quindi non bruciare un tempo in …h6 prima che serva."
+      },
+      "nf3": {
+        "name": "Cf3: il cavallo tranquillo",
+        "you": "Sviluppano senza impegnare né gli alfieri né il cavallo di donna. Il tuo piano non cambia: stesse case, stessa spinta su d4.",
+        "plan": "Giochi …Cf6, …Ae7 e …O-O. Se il loro Ag5 ti inchioda, il tuo …h6 e …Ce4 scambiano pezzi e allentano la pressione.",
+        "watch": "Il loro Cc3 spesso rientra in linee conosciute. Non vagare: la tua spinta …c5 deve arrivare prima che il loro centro si organizzi."
+      },
+      "exchange": {
+        "name": "cxd5: il cambio",
+        "you": "Cambiano in d5 e puntano alla struttura di Carlsbad. La tua ricattura mantiene un fiero pedone centrale e linee aperte per i tuoi pezzi.",
+        "plan": "Ricatturi …exd5, poi …c6, …Cf6, …Ae7 e …O-O. Quando i loro pedoni iniziano l'attacco di minoranza, il tuo …Ce4 lo affronta presto.",
+        "watch": "Il loro piano è Tb1 e b4-b5 contro il tuo pedone c6. Il tuo …Ce4 deve arrivare prima che i loro pedoni avanzino, non dopo."
+      },
+      "bg5": {
+        "name": "Ag5: l'inchiodatura",
+        "you": "Inchiodano il tuo cavallo e sperano nel tuo panico. Il tuo …Ae7 rompe subito l'inchiodatura e mantiene vive le tue idee di …c5 e …dxc4.",
+        "plan": "Giochi …Ae7, …O-O, …Cbd7 e …c6. Quando il loro alfiere si impegna in d3, il tuo …dxc4 e …b5 guadagnano tempo e spazio.",
+        "watch": "La loro pressione sul cavallo inchiodato è reale ma lenta. Arrocca prima: il tuo re deve essere al sicuro prima che il centro si apra."
+      },
+      "e3": {
+        "name": "e3: la disposizione tranquilla",
+        "you": "Scelgono una disposizione lenta e saltano Ag5. Il tuo sviluppo non cambia, e la loro passività ti regala tempo per organizzarti.",
+        "plan": "Giochi …Ae7, …O-O, …Cbd7 e …c6. Senza inchiodature da temere, il tuo …dxc4 e …c5 decidono quando il centro si apre.",
+        "watch": "Il loro Ad3 aspetta il tuo …dxc4. Prendi solo dopo che l'alfiere si è mosso, o gli regali sviluppo gratis."
+      },
+      "b5-grab": {
+        "name": "Axb5: la presa avida",
+        "you": "Hanno preso il tuo pedone b5, ma non era mai gratuito: il tuo pedone c6 lo difende. Il loro alfiere è semplicemente perso per nulla.",
+        "plan": "Ricatturi …cxb5 e vinci un pezzo intero. Dopo, la tua spinta centrale …c5 sfrutta il pezzo in più.",
+        "watch": "La loro presa fallisce solo perché c6 difende ancora b5. Non muovere mai presto il tuo pedone c, o l'esca …b5 perde i denti."
+      },
+      "e4-grab": {
+        "name": "Axe4: la presa frettolosa",
+        "you": "Hanno preso subito il tuo cavallo, ma la casa f6 vuota lascia il tuo alfiere raggiungere g5. La loro presa non è affatto gratuita.",
+        "plan": "Giochi prima …Axg5. Quando il loro cavallo ricattura, il tuo …Dxg5 lo vince e le loro case scure restano nude.",
+        "watch": "Il loro punto è che …dxe4 lascia al loro cavallo di c3 ricatturare in e4. Il tuo intermezzo deve venire prima o il trucco fallisce."
+      }
+    }
+  }
+}

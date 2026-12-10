@@ -1,0 +1,58 @@
+{
+  "variations": {
+    "beat-catalan": {
+      "root": {
+        "you": "Grasz czarnymi przeciw Katalońskiej: przyjmij c4, oddaj je na swoich warunkach, a potem zwalczaj gońca g2 i piona d4.",
+        "plan": "Grasz …Sf6, …e6, …d5 i …dxc4; potem rozwijasz się przez …Ge7 i …O-O, zanim wybierzesz …Gc6 albo …c5."
+      },
+      "nf3-first": {
+        "name": "Sf3: najpierw rozwój",
+        "you": "Oni rozwijają się przed zaoferowaniem c4. Twoje centrum nie jest kwestionowane, więc możesz zająć d5 i wejść do Katalońskiej na swoich warunkach.",
+        "plan": "Grasz …d5, potem …e6, …Ge7 i …O-O. Gdy pojawi się c4, twoje …dxc4 przyjmuje piona dopiero po zabezpieczeniu króla.",
+        "watch": "Ich kolejność posunięć może przejść wszędzie. Obserwuj, kiedy pojawia się c4: twoja odpowiedź to nadal …dxc4, nie bierna obrona."
+      },
+      "c4-offer": {
+        "name": "c4: katalońska oferta",
+        "you": "Oferują piona c4 jako test pozycyjny. Twoja odpowiedź otwiera gońca i utrzymuje elastyczne centrum przed jego przyjęciem.",
+        "plan": "Grasz …e6, potem …d5 i …dxc4. Twój goniec przychodzi na e7, twój król się roszuje, a wielka przekątna staje się twoim celem.",
+        "watch": "Mogą teraz wybrać Sf3 albo g3. Obie drogi celują w d5, więc nie opóźniaj zajęcia centrum."
+      },
+      "qc2-patient": {
+        "name": "Hc2: cierpliwe odzyskanie",
+        "you": "Przygotowują a4 i Hxc4 bez pośpiechu. Twój pion nie może pozostać bezpieczny, więc używasz go, by zyskać tempo i przestrzeń.",
+        "plan": "Grasz …a6, potem na a4 odpowiadasz …Gd7. Po Hxc4 twoje …Gc6 rzuca wyzwanie gońcowi i przygotowuje wyzwalające przełamanie …c5.",
+        "watch": "Ich a4 podkopuje …b5, zanim się zacznie. Twój pion to pożyczka: oddaj go dopiero, gdy twoje figury zyskają aktywność."
+      },
+      "ne5-jump": {
+        "name": "Se5: centralny skok",
+        "you": "Skaczą na e5 i celują w c6, zanim twoje skrzydło hetmańskie się rozwinie. Twoje wyzwanie musi być natychmiastowe, inaczej skoczek dominuje.",
+        "plan": "Grasz …Sc6. Po Sxc6 bxc6 i Gxc6 twoja wieża wchodzi na b8 z presją otwartej linii przeciw b2.",
+        "watch": "Ich zdobycie piona otwiera twoją linię b. Nie zamieniaj presji w chciwość zbyt wczesnym …Wxb2."
+      },
+      "qa4-recapture": {
+        "name": "Ha4: odzyskanie hetmanem",
+        "you": "Atakują c4 hetmanem i przyspieszają jego odzyskanie. Twoje tempo znaczy więcej niż pion: przygotuj odpędzenie hetmana.",
+        "plan": "Grasz …a6. Po Hxc4 twoje …b5 zdobywa przestrzeń z tempem, a …Gb7 przejmuje wielką przekątną.",
+        "watch": "Hetman stoi odsłonięty na c4. Nie trzymaj się kurczowo dodatkowego piona; wydawaj posunięcia na tempo i aktywność."
+      },
+      "a4-restraint": {
+        "name": "a4: posunięcie powściągające",
+        "you": "Wydają posunięcie na zatrzymanie …b5 i zostawiają za sobą luki. Twoja odpowiedź zmienia cel: uderz w d4, zanim ich przestrzeń się ustabilizuje.",
+        "plan": "Grasz …c5. Po dxc5 twój goniec odbija aktywnie na c5, a presja na d4 zastępuje ekspansję na skrzydle hetmańskim.",
+        "watch": "Ich pion a4 osłabia b4 i b3. Twoje figury mogą później użyć tych pól, ale tylko jeśli centrum najpierw się otworzy."
+      },
+      "nf3-main": {
+        "name": "Sf3: główna kolejność",
+        "you": "Rozwijają się przed fianchettem i zostawiają wielką przekątną zamkniętą przez jedno posunięcie. Twoje zajęcie centrum może być bezpośrednie.",
+        "plan": "Grasz …d5. Po g3 twoje …dxc4 przyjmuje ofertę i zmusza ich figury do poświęcenia czasu na odzyskanie piona.",
+        "watch": "Ich skoczek na f3 wspiera e5 i kontroluje d4. Twoje późniejsze przełamanie …c5 jest ważniejsze niż utrzymanie dodatkowego piona."
+      },
+      "g3-early": {
+        "name": "g3: szybkie fianchetto",
+        "you": "Robią fianchetto przed rozwojem skoczka, więc goniec g2 pojawia się szybko. Twoje centrum musi od razu stać się konkretne.",
+        "plan": "Grasz …d5, potem odpowiadasz na Gg2 przez …dxc4. Twój goniec używa drogi d7–c6–d5, by zakwestionować wielką przekątną.",
+        "watch": "Ich Ha4+ odzyskuje c4 z tempem. Twoje spokojne …Gd7 blokuje szacha i rozpoczyna wymianę gońców, której chcesz."
+      }
+    }
+  }
+}

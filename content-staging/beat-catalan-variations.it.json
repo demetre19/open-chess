@@ -1,0 +1,58 @@
+{
+  "variations": {
+    "beat-catalan": {
+      "root": {
+        "you": "Affronti la catalana con il nero: accetta c4, restituiscilo alle tue condizioni, poi combatti l'alfiere in g2 e il pedone d4.",
+        "plan": "Giochi …Cf6, …e6, …d5 e …dxc4; poi sviluppi con …Ae7 e …O-O prima di scegliere …Ac6 o …c5."
+      },
+      "nf3-first": {
+        "name": "Cf3: prima lo sviluppo",
+        "you": "Sviluppano prima di offrire c4. Il tuo centro non è contestato, quindi puoi occupare d5 e raggiungere la catalana alle tue condizioni.",
+        "plan": "Giochi …d5, poi …e6, …Ae7 e …O-O. Quando arriva c4, il tuo …dxc4 accetta il pedone solo dopo aver messo al sicuro il re.",
+        "watch": "Il loro ordine di mosse può trasporre ovunque. Osserva quando appare c4: la tua risposta resta …dxc4, non una difesa passiva."
+      },
+      "c4-offer": {
+        "name": "c4: l'offerta catalana",
+        "you": "Offrono il pedone c4 come test posizionale. La tua risposta libera l'alfiere e mantiene flessibile il centro prima di accettarlo.",
+        "plan": "Giochi …e6, poi …d5 e …dxc4. Il tuo alfiere arriva in e7, il tuo re arrocca e la grande diagonale diventa il tuo bersaglio.",
+        "watch": "Possono scegliere Cf3 o g3 alla mossa successiva. Entrambe le strade mirano a d5, quindi non ritardare la tua rivendicazione centrale."
+      },
+      "qc2-patient": {
+        "name": "Dc2: recupero paziente",
+        "you": "Preparano a4 e Dxc4 senza fretta. Il tuo pedone non può restare al sicuro, quindi lo usi per guadagnare tempo e spazio.",
+        "plan": "Giochi …a6, poi rispondi ad a4 con …Ad7. Dopo Dxc4, il tuo …Ac6 sfida l'alfiere e prepara la rottura liberatrice …c5.",
+        "watch": "La loro a4 mina …b5 prima ancora che inizi. Il tuo pedone è un prestito: restituiscilo solo quando i tuoi pezzi guadagnano attività."
+      },
+      "ne5-jump": {
+        "name": "Ce5: il salto centrale",
+        "you": "Saltano in e5 e puntano su c6 prima che il tuo lato di donna si sviluppi. La tua sfida deve essere immediata, o il cavallo domina.",
+        "plan": "Giochi …Cc6. Dopo Cxc6 bxc6 e Axc6, la tua torre arriva in b8 con pressione sulla colonna aperta contro b2.",
+        "watch": "La loro presa del pedone apre la tua colonna b. Non trasformare la pressione in avidità con un …Txb2 prematuro."
+      },
+      "qa4-recapture": {
+        "name": "Da4: la ricattura di donna",
+        "you": "Attaccano c4 con la donna e accelerano il suo recupero. Il tuo tempo conta più del pedone: prepara a cacciare la donna.",
+        "plan": "Giochi …a6. Dopo Dxc4, il tuo …b5 guadagna spazio con tempo e …Ab7 conquista la grande diagonale.",
+        "watch": "La donna resta esposta in c4. Non aggrapparti al tuo pedone in più; usa le tue mosse per guadagnare tempo e attività."
+      },
+      "a4-restraint": {
+        "name": "a4: la mossa di contenimento",
+        "you": "Spendono una mossa per impedire …b5 e lasciano buchi alle spalle. La tua risposta cambia bersaglio: colpisci d4 prima che il loro spazio si consolidi.",
+        "plan": "Giochi …c5. Dopo dxc5, il tuo alfiere ricattura attivamente in c5 e la pressione contro d4 sostituisce l'espansione sul lato di donna.",
+        "watch": "Il loro pedone a4 indebolisce b4 e b3. I tuoi pezzi possono usare quelle case più tardi, ma solo se prima si apre il centro."
+      },
+      "nf3-main": {
+        "name": "Cf3: l'ordine principale",
+        "you": "Sviluppano prima del fianchetto e lasciano la grande diagonale chiusa per una mossa. La tua rivendicazione centrale può essere diretta.",
+        "plan": "Giochi …d5. Dopo g3, il tuo …dxc4 accetta l'offerta e costringe i loro pezzi a spendere tempo per recuperare il pedone.",
+        "watch": "Il loro cavallo in f3 sostiene e5 e controlla d4. La tua successiva rottura …c5 conta più di conservare il pedone in più."
+      },
+      "g3-early": {
+        "name": "g3: il fianchetto rapido",
+        "you": "Fanno il fianchetto prima di sviluppare il cavallo, così l'alfiere in g2 appare in fretta. Il tuo centro deve diventare concreto subito.",
+        "plan": "Giochi …d5, poi rispondi ad Ag2 con …dxc4. Il tuo alfiere usa d7–c6–d5 per contestare la grande diagonale.",
+        "watch": "La loro Da4+ recupera c4 con tempo. La tua calma …Ad7 blocca lo scacco e avvia il cambio di alfieri che desideri."
+      }
+    }
+  }
+}

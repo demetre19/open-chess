@@ -475,6 +475,7 @@ export default function DrillTrainer() {
             <div className="border-t border-line p-4">
               <p className="mb-3 text-sm text-fg-2">{t('openings.drill.empty')}</p>
               <Link to="/openings" className="btn btn-primary w-full">
+                {t('openings.drill.openExplorer')}
               </Link>
             </div>
           )}

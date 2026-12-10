@@ -1,7 +1,7 @@
 import { Link, Outlet, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { DotsThreeOutline } from '@phosphor-icons/react'
-import { Suspense, useEffect, useRef, useState, type MouseEvent } from 'react'
+import { DotsThreeOutline, SidebarSimple } from '@phosphor-icons/react'
+import { Suspense, useEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from 'react'
 import { Logo } from './Logo'
 import { AppIcon } from './AppIcon'
 import { BoardScreenSkeleton, HubSkeleton, useDismiss } from './kit'
@@ -46,6 +46,44 @@ export function Layout() {
   const more = useMoreSheet(location.pathname)
   const inMore = mobileMore.some((i) => i.to === current)
 
+  // Desktop rail: resizable (drag its right edge, or focus it and use arrow keys) and hideable.
+  // Width bounds keep the brand wordmark fully visible at the minimum.
+  const RAIL_MIN = 216
+  const RAIL_MAX = 360
+  const clampRail = (w: number) => Math.min(RAIL_MAX, Math.max(RAIL_MIN, Math.round(w)))
+  const [railW, setRailW] = useState(() => {
+    const saved = Number(localStorage.getItem('oa-rail-width'))
+    return saved >= RAIL_MIN && saved <= RAIL_MAX ? saved : 224
+  })
+  const [railHidden, setRailHidden] = useState(() => localStorage.getItem('oa-rail-hidden') === '1')
+  const [railDragging, setRailDragging] = useState(false)
+  const railDrag = useRef<{ x: number; w: number } | null>(null)
+  const saveRail = (w: number, hidden: boolean) => {
+    localStorage.setItem('oa-rail-width', String(w))
+    localStorage.setItem('oa-rail-hidden', hidden ? '1' : '0')
+  }
+  const onRailDown = (e: PointerEvent<HTMLDivElement>) => {
+    railDrag.current = { x: e.clientX, w: railW }
+    setRailDragging(true)
+    e.currentTarget.setPointerCapture(e.pointerId)
+  }
+  const onRailMove = (e: PointerEvent<HTMLDivElement>) => {
+    if (!railDrag.current) return
+    setRailW(clampRail(railDrag.current.w + e.clientX - railDrag.current.x))
+  }
+  const onRailUp = () => {
+    railDrag.current = null
+    setRailDragging(false)
+    saveRail(railW, railHidden)
+  }
+  const onRailKey = (e: KeyboardEvent<HTMLDivElement>) => {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight' && e.key !== 'Home' && e.key !== 'End') return
+    e.preventDefault()
+    const next = e.key === 'Home' ? RAIL_MIN : e.key === 'End' ? RAIL_MAX : clampRail(railW + (e.key === 'ArrowRight' ? 16 : -16))
+    setRailW(next)
+    saveRail(next, railHidden)
+  }
+
   // the skip link moves focus to the page's heading (or to <main>) without touching the hash route
   const skipToMain = (e: MouseEvent) => {
     e.preventDefault()
@@ -68,21 +106,65 @@ export function Layout() {
         {t('nav.skip')}
       </a>
 
-      {/* Desktop rail */}
-      <nav className="hidden w-[168px] shrink-0 flex-col overflow-y-auto bg-rail py-3 lg:flex" aria-label={t('nav.main')}>
-        <Link to="/" className="mb-2 flex items-center gap-2 px-3 py-2">
-          <Logo size={30} />
-          <span className="whitespace-nowrap text-lg font-extrabold">Learn Chess Free</span>
-        </Link>
-        {railTop.map((i) => (
-          <RailLink key={i.to} item={i} current={i.to === current} />
-        ))}
-        <div className="mt-auto pt-3">
-          {railBottom.map((i) => (
-            <RailLink key={i.to} item={i} current={i.to === current} />
-          ))}
+      {/* Desktop rail: resizable and hideable; the reopen tab appears at the left edge while hidden */}
+      {!railHidden ? (
+        <div className="relative hidden shrink-0 lg:block" style={{ width: railW }}>
+          <nav className="flex h-full w-full flex-col overflow-y-auto bg-rail py-3" aria-label={t('nav.main')}>
+            <Link to="/" className="mb-2 flex items-center gap-2 px-3 py-2">
+              <Logo size={30} />
+              <span className="whitespace-nowrap text-lg font-extrabold">Learn Chess Free</span>
+            </Link>
+            {railTop.map((i) => (
+              <RailLink key={i.to} item={i} current={i.to === current} />
+            ))}
+            <div className="mt-auto pt-3">
+              <button
+                type="button"
+                className="nav-bar-mark rail-item mx-2 flex h-10 w-[calc(100%-16px)] items-center gap-3 rounded-ui px-3 text-left text-ui font-semibold text-fg-2 hover:bg-raise/60 hover:text-fg"
+                onClick={() => {
+                  setRailHidden(true)
+                  saveRail(railW, true)
+                }}
+                aria-label={t('nav.hideSidebar')}
+              >
+                <SidebarSimple size={22} />
+                <span className="min-w-0 truncate">{t('nav.hideSidebar')}</span>
+              </button>
+              {railBottom.map((i) => (
+                <RailLink key={i.to} item={i} current={i.to === current} />
+              ))}
+            </div>
+          </nav>
+          <div
+            role="separator"
+            aria-orientation="vertical"
+            aria-label={t('nav.resizeSidebar')}
+            aria-valuemin={RAIL_MIN}
+            aria-valuemax={RAIL_MAX}
+            aria-valuenow={railW}
+            tabIndex={0}
+            onPointerDown={onRailDown}
+            onPointerMove={onRailMove}
+            onPointerUp={onRailUp}
+            onPointerCancel={onRailUp}
+            onKeyDown={onRailKey}
+            className={`absolute inset-y-0 right-0 w-2 cursor-col-resize touch-none outline-none hover:bg-accent/40 focus-visible:bg-accent/60 ${railDragging ? 'bg-accent/60' : ''}`}
+          />
         </div>
-      </nav>
+      ) : (
+        <button
+          type="button"
+          className="fixed left-3 top-[calc(var(--inset-top)+12px)] z-(--z-nav) hidden h-10 w-10 items-center justify-center rounded-full bg-rail text-fg-2 shadow-lg lg:flex"
+          onClick={() => {
+            setRailHidden(false)
+            saveRail(railW, false)
+          }}
+          aria-label={t('nav.showSidebar')}
+          title={t('nav.showSidebar')}
+        >
+          <SidebarSimple size={20} />
+        </button>
+      )}
 
       <main ref={main} id="main" tabIndex={-1} className="app-main min-w-0 flex-1 overflow-y-auto">
         <ErrorBoundary resetKey={location.pathname}>

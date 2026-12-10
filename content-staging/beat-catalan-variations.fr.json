@@ -1,0 +1,58 @@
+{
+  "variations": {
+    "beat-catalan": {
+      "root": {
+        "you": "Vous affrontez la Catalane avec les noirs : acceptez c4, rendez-le selon vos conditions, puis combattez le fou de g2 et le pion d4.",
+        "plan": "Vous jouez …Cf6, …e6, …d5 et …dxc4 ; puis vous développez avec …Fe7 et …O-O avant de choisir …Fc6 ou …c5."
+      },
+      "nf3-first": {
+        "name": "Cf3 : le développement d'abord",
+        "you": "Ils développent avant d'offrir c4. Votre centre n'est pas contesté : vous pouvez occuper d5 et atteindre la Catalane à vos conditions.",
+        "plan": "Vous jouez …d5, puis …e6, …Fe7 et …O-O. Quand c4 arrive, votre …dxc4 accepte le pion seulement une fois votre roi en sécurité.",
+        "watch": "Leur ordre de coups peut transposer partout. Surveillez l'arrivée de c4 : votre réponse reste …dxc4, pas une défense passive."
+      },
+      "c4-offer": {
+        "name": "c4 : l'offre catalane",
+        "you": "Ils offrent le pion c4 comme un test positionnel. Votre réponse dégage le fou et garde le centre flexible avant de l'accepter.",
+        "plan": "Vous jouez …e6, puis …d5 et …dxc4. Votre fou vient en e7, votre roi roque, et la grande diagonale devient votre cible.",
+        "watch": "Ils peuvent choisir Cf3 ou g3 ensuite. Les deux routes visent d5, donc ne retardez pas votre revendication centrale."
+      },
+      "qc2-patient": {
+        "name": "Dc2 : reprise patiente",
+        "you": "Ils préparent a4 et Dxc4 sans se presser. Votre pion ne peut pas rester en sécurité, donc vous l'utilisez pour gagner du temps et de l'espace.",
+        "plan": "Vous jouez …a6, puis répondez à a4 par …Fd7. Après Dxc4, votre …Fc6 défie le fou et prépare la percée libératrice …c5.",
+        "watch": "Leur a4 mine …b5 avant son départ. Votre pion est un prêt : ne le rendez que lorsque vos pièces gagnent de l'activité."
+      },
+      "ne5-jump": {
+        "name": "Ce5 : le saut central",
+        "you": "Ils sautent en e5 et visent c6 avant que votre aile dame ne se développe. Votre défi doit être immédiat, sinon le cavalier domine.",
+        "plan": "Vous jouez …Cc6. Après Cxc6 bxc6 et Fxc6, votre tour vient en b8 avec une pression de colonne ouverte contre b2.",
+        "watch": "Leur prise de pion ouvre votre colonne b. Ne transformez pas la pression en avidité avec un …Txb2 précoce."
+      },
+      "qa4-recapture": {
+        "name": "Da4 : la reprise par la dame",
+        "you": "Ils attaquent c4 avec la dame et accélèrent sa récupération. Votre tempo compte plus que le pion : préparez-vous à chasser la dame.",
+        "plan": "Vous jouez …a6. Après Dxc4, votre …b5 gagne de l'espace avec tempo et …Fb7 s'empare de la grande diagonale.",
+        "watch": "La dame est exposée en c4. Ne vous accrochez pas à votre pion de plus ; employez vos coups à gagner du temps et de l'activité."
+      },
+      "a4-restraint": {
+        "name": "a4 : le coup de retenue",
+        "you": "Ils dépensent un coup pour empêcher …b5 et laissent des trous derrière eux. Votre réponse change de cible : frappez d4 avant que leur espace ne s'installe.",
+        "plan": "Vous jouez …c5. Après dxc5, votre fou reprend activement en c5 et la pression contre d4 remplace l'expansion à l'aile dame.",
+        "watch": "Leur pion a4 affaiblit b4 et b3. Vos pièces peuvent utiliser ces cases plus tard, mais seulement si le centre s'ouvre d'abord."
+      },
+      "nf3-main": {
+        "name": "Cf3 : l'ordre principal",
+        "you": "Ils développent avant le fianchetto et laissent la grande diagonale fermée pour un coup. Votre revendication centrale peut être directe.",
+        "plan": "Vous jouez …d5. Après g3, votre …dxc4 accepte l'offre et force leurs pièces à passer du temps à récupérer le pion.",
+        "watch": "Leur cavalier en f3 soutient e5 et contrôle d4. Votre future percée …c5 compte plus que conserver le pion de plus."
+      },
+      "g3-early": {
+        "name": "g3 : le fianchetto rapide",
+        "you": "Ils fianchettent avant de développer le cavalier, donc le fou de g2 apparaît vite. Votre centre doit devenir concret aussitôt.",
+        "plan": "Vous jouez …d5, puis répondez à Fg2 par …dxc4. Votre fou emprunte d7–c6–d5 pour contester la grande diagonale.",
+        "watch": "Leur Da4+ reprend c4 avec tempo. Votre calme …Fd7 bloque l'échec et lance l'échange de fous que vous voulez."
+      }
+    }
+  }
+}

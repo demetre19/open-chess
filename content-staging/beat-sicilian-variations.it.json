@@ -1,0 +1,76 @@
+{
+  "variations": {
+    "beat-sicilian": {
+      "root": {
+        "you": "Rispondi alla Siciliana con c3: centro completo, sviluppo semplice e nessuna corsa teorica della Siciliana aperta.",
+        "plan": "Giochi e4 e c3, poi costruisci d4. Se cambiano, cxd4 mantiene il tuo centro; se colpiscono, i tuoi pezzi guadagnano tempo."
+      },
+      "nc6-centre": {
+        "name": "…Cc6: la risposta da circolo",
+        "you": "Sviluppano e controllano d4, ma non impegnano alcun pedone centrale. Il tuo centro completo arriva se lo sostieni.",
+        "plan": "Giochi d4. Dopo …cxd4 cxd4, rispondi a …d5 con e5; poi Cc3, Cf3 e Ch4 interrogano l'alfiere poco difeso.",
+        "watch": "…Af5 è il pezzo da interrogare quando e5 fissa il centro. Ch4 lo attacca; non lasciarlo tranquillo."
+      },
+      "nf6-kick": {
+        "name": "…Cf6: attaccare il pedone",
+        "you": "Attaccano e4 prima che esista il tuo centro. La spinta e5 guadagna spazio e trasforma il loro cavallo avanzato nel tuo bersaglio.",
+        "plan": "Giochi e5. Dopo …Cd5, costruisci con d4 e Cf3; Ac4 interroga il cavallo prima che possa stabilirsi.",
+        "watch": "…d5 colpisce il tuo pedone avanzato. La presa en passant spesso mantiene il tuo vantaggio, ma solo dopo aver calcolato la risposta."
+      },
+      "d5-strike": {
+        "name": "…d5: il colpo principale",
+        "you": "Colpiscono prima che esista il tuo centro. Dopo il cambio la loro donna riprende presto e diventa un bersaglio per i tuoi pezzi.",
+        "plan": "Prendi exd5, poi giochi d4 e Cf3. Sviluppa guadagnando tempo: Cc3 colpirà la donna in d5.",
+        "watch": "La loro donna sembra attiva in d5, ma ogni attacco contro di lei è sviluppo gratuito per i tuoi pezzi."
+      },
+      "d6-patience": {
+        "name": "…d6: il muro paziente",
+        "you": "Tengono chiusa la posizione e aspettano. La loro pazienza nasconde una trappola: la presa del cavallo su e4 può perdere contro il tuo scacco di donna.",
+        "plan": "Giochi d4. Dopo …Cf6, dxc5 apre il centro; se …Cxe4 prende, Da4+ riconquista il cavallo.",
+        "watch": "Il pedone e4 è un'esca mentre la diagonale a4–e8 è aperta. Conta i blocchi prima di lasciare che il loro cavallo lo prenda."
+      },
+      "e6-wall": {
+        "name": "…e6: il muro francese",
+        "you": "Costruiscono un muro francese e preparano …d5. Il prezzo è chiaro: il loro alfiere di c8 resta chiuso dietro la tua catena.",
+        "plan": "Giochi d4. Quando arriva …d5, e5 fissa la catena; a3 e b4 stringono l'ala di donna prima che sfuggano.",
+        "watch": "…Db6 colpisce d4 e b2 quando il centro si chiude. Metti prima in sicurezza il centro; non inseguire la donna."
+      },
+      "barmen-nc6": {
+        "name": "…Cc6: pressione su d4",
+        "you": "Sviluppano e colpiscono d4 mentre la loro donna è esposta. Le tue normali mosse di sviluppo possono attaccare entrambe le debolezze.",
+        "plan": "Giochi Cf3 e Ae2. Se …cxd4, riprendi con il pedone c; poi Cc3 caccia la donna guadagnando tempo.",
+        "watch": "…Ag4 inchioda il tuo cavallo prima di …cxd4. Resta solido: sviluppo e donna esposta contano più dell'inchiodatura."
+      },
+      "barmen-e6": {
+        "name": "…e6: il muro solido",
+        "you": "Scelgono un muro solido ed espongono meno la donna. Il tuo bersaglio passa all'alfiere di c8 e alla morsa di spazio.",
+        "plan": "Giochi Cf3 e Ad3. Se …c4 attacca l'alfiere, ritiralo in e2 e continua a sviluppare; non affrettare mai lo scacco di donna.",
+        "watch": "…c4 attacca il tuo alfiere e fissa l'ala di donna. Da4+ sembra astuto, ma …b5 lo trasforma in una trappola."
+      },
+      "c4-bait": {
+        "name": "…c4: l'esca dell'alfiere",
+        "you": "Guadagnano spazio e attaccano il tuo alfiere, sperando che tu prenda lo scacco in a4. La mossa attiva è un'esca, non un tempo.",
+        "plan": "Giochi Ae2. Salva l'alfiere, mantieni intatto il tuo centro e sviluppa Cbd2 prima di toccare i pedoni dell'ala di donna.",
+        "watch": "Da4+? incontra …b5: il blocco attacca la tua donna, e il pedone c4 mangerà comunque il tuo alfiere dopo."
+      },
+      "nxe4-greed": {
+        "name": "…Cxe4: l'esca del pedone gratis",
+        "you": "Prendono il pedone e, ma il cavallo in e4 e il loro re condividono una diagonale. Il tuo scacco attacca entrambi insieme.",
+        "plan": "Giochi Da4+. Dopo il blocco forzato, Dxe4 prende il cavallo e lascia il loro centro spezzato.",
+        "watch": "La trappola dipende dalla diagonale aperta a4–e8. Se i pezzi possono bloccare e salvare il cavallo, ricalcola."
+      },
+      "queen-bait": {
+        "name": "…Axd1: l'esca della donna",
+        "you": "Prendono la tua donna in d1, ma il loro re è nudo e ogni risposta è scacco. I tuoi pezzi recuperano il materiale.",
+        "plan": "Giochi Ab5+. Dopo …Dd7 Axd7+ Rd8, Cxf7+ dà forchetta a re e torre prima che tu riprenda in d1.",
+        "watch": "Funziona perché ogni mossa è scacco. Se la catena di scacchi si spezza, la loro donna in più conterà."
+      },
+      "wandering-knight": {
+        "name": "…Cg6: il cavallo vagante",
+        "you": "Allontanano il cavallo da f6 mentre la tua donna e il tuo alfiere puntano f7. Il loro re non ha più case di fuga.",
+        "plan": "Giochi Dxf7 matto. L'alfiere in c4 difende f7, quindi il loro re non può prendere la tua donna.",
+        "watch": "Il colpo esiste solo perché il cavallo ha lasciato f6. Senza quel segnale, la stessa mossa di donna è solo un regalo."
+      }
+    }
+  }
+}

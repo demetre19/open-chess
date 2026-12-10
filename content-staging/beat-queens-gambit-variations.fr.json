@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-queens-gambit": {
+      "root": {
+        "you": "Vous répondez au Gambit Dame par …e6 et …Cf6 : centre solide, roque rapide, puis …c5 ou …dxc4 frappant d4. Leur disposition choisit votre antidote.",
+        "plan": "Vous jouez …d5, …e6, …Cf6 et …Fe7. Contre l'échange, des idées de …Ce4 ; dans les lignes calmes, prenez en c4 une fois leur fou déplacé."
+      },
+      "nc3": {
+        "name": "Cc3 : la ligne principale",
+        "you": "Ils soutiennent c4 et visent votre pion d5. Votre centre reste solide : développez-vous, roquez, puis choisissez entre …dxc4 et la poussée …c5.",
+        "plan": "Vous jouez …Cf6, …Fe7 et …O-O. Quand leur fou atterrit en d3, votre …dxc4 coûte un tempo et …b5 libère votre jeu.",
+        "watch": "Leur Fg5 cloue votre cavalier ensuite. Votre …Fe7 le rompt calmement, alors ne brûlez pas un tempo sur …h6 avant d'en avoir besoin."
+      },
+      "nf3": {
+        "name": "Cf3 : le cavalier calme",
+        "you": "Ils développent sans engager ni fou ni cavalier côté dame. Votre plan ne change pas : mêmes cases, même poussée sur d4.",
+        "plan": "Vous jouez …Cf6, …Fe7 et …O-O. Si leur Fg5 vous cloue, votre …h6 et …Ce4 échangent des pièces et relâchent la pression.",
+        "watch": "Leur Cc3 transpose généralement vers des lignes connues. Ne dérivez pas : votre poussée …c5 doit arriver avant que leur centre ne s'organise."
+      },
+      "exchange": {
+        "name": "cxd5 : l'échange",
+        "you": "Ils échangent en d5 et visent la structure de Carlsbad. Votre reprise garde un fier pion central et des lignes ouvertes pour vos pièces.",
+        "plan": "Vous reprenez …exd5, puis …c6, …Cf6, …Fe7 et …O-O. Quand leurs pions lancent l'attaque de minorités, votre …Ce4 la reçoit tôt.",
+        "watch": "Leur plan est Tb1 et b4-b5 contre votre pion c6. Votre …Ce4 doit venir avant que leurs pions ne roulent, pas après."
+      },
+      "bg5": {
+        "name": "Fg5 : le clouage",
+        "you": "Ils clouent votre cavalier et espèrent vous affoler. Votre …Fe7 rompt le clouage aussitôt et garde vos idées de …c5 et …dxc4 vivantes.",
+        "plan": "Vous jouez …Fe7, …O-O, …Cbd7 et …c6. Une fois leur fou engagé en d3, votre …dxc4 et …b5 gagnent temps et espace.",
+        "watch": "Leur pression sur le cavalier cloué est réelle mais lente. Roquez d'abord : votre roi doit être en sécurité avant l'ouverture du centre."
+      },
+      "e3": {
+        "name": "e3 : la disposition calme",
+        "you": "Ils choisissent une disposition lente et renoncent à Fg5. Votre développement ne change pas, et leur passivité vous offre du temps pour vous organiser.",
+        "plan": "Vous jouez …Fe7, …O-O, …Cbd7 et …c6. Sans clouage à craindre, votre …dxc4 et …c5 décident quand le centre s'ouvre.",
+        "watch": "Leur Fd3 attend votre …dxc4. Ne prenez qu'une fois le fou déplacé, sinon vous leur offrez le développement gratuitement."
+      },
+      "b5-grab": {
+        "name": "Fxb5 : la prise avide",
+        "you": "Ils ont pris votre pion b5, mais il n'était jamais gratuit : votre pion c6 le défend. Leur fou est simplement perdu pour rien.",
+        "plan": "Vous reprenez …cxb5 et gagnez une pièce entière. Ensuite, votre poussée centrale …c5 exploite la pièce en plus.",
+        "watch": "Leur prise échoue seulement parce que c6 défend encore b5. Ne bougez jamais votre pion c tôt, sinon l'appât …b5 perd ses crocs."
+      },
+      "e4-grab": {
+        "name": "Fxe4 : la prise hâtive",
+        "you": "Ils ont pris votre cavalier aussitôt, mais la case f6 vide laisse votre fou atteindre g5. Leur prise n'est pas du tout gratuite.",
+        "plan": "Vous jouez …Fxg5 d'abord. Quand leur cavalier reprend, votre …Dxg5 le gagne et leurs cases noires restent nues.",
+        "watch": "Leur idée est que …dxe4 laisse leur cavalier de c3 reprendre en e4. Votre intermède doit venir d'abord, sinon le tour échoue."
+      }
+    }
+  }
+}

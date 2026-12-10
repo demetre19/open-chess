@@ -1,0 +1,34 @@
+{
+  "variations": {
+    "beat-kings-indian": {
+      "root": {
+        "you": "Vous affrontez la défense est-indienne : ils concèdent le centre, le frappent par …e5 et prennent d'assaut votre roi. Votre espace n'est sûr qu'une fois le centre fermé.",
+        "plan": "Vous construisez avec d4, c4, Cc3 et e4. Quand ils s'engagent par …e5 ou …c5, fermez avec d5 ; puis votre cavalier se redéploie et votre course sur l'aile dame commence."
+      },
+      "flexible-knight": {
+        "name": "…Ca6 : le cavalier flexible",
+        "you": "Ils gardent le pion c libre et préparent …c5 ou …Cc5. Votre schéma ne change pas, car ce cavalier flexible ne crée encore aucune menace.",
+        "plan": "Vous roquez, puis développez Fe3. Si …Cg4 suit, Fg5 cloue le cavalier et Fc1 garde calmement votre fou actif.",
+        "watch": "…Cg4 semble actif mais expose le cavalier. Surveillez …f6 et …f5 : exf5 ou h3 peuvent transformer la tempête en cible."
+      },
+      "patient-knight": {
+        "name": "…Cbd7 : le cavalier patient",
+        "you": "Ils soutiennent …e5 tout en gardant …c6 et …b5 disponibles. Votre verrou fonctionne encore, mais leur contre-jeu sur l'aile dame peut se développer plus vite.",
+        "plan": "Vous roquez, développez Fe3 et fermez avec d5 quand …c6 apparaît. Votre espace laisse alors leur cavalier passif et leur rupture tardive.",
+        "watch": "…c6 prépare …b5 et …Dc7. Si vous hésitez quand il apparaît, votre centre d4 devient la cible au lieu d'un verrou."
+      },
+      "benoni-challenge": {
+        "name": "…c5 : le défi Benoni",
+        "you": "Ils attaquent d4 avant de jouer …e5, en visant le contre-jeu Benoni. Votre espace peut devenir permanent si vous avancez au lieu d'échanger.",
+        "plan": "Vous jouez d5 aussitôt, roquez et répondez à …exd5 par exd5. Votre pion avancé comprime leurs pièces et votre développement reste fluide.",
+        "watch": "…e6 sape le pion avancé aussitôt. Ne l'échangez pas : votre plan dépend du maintien de ce pion qui les comprime."
+      },
+      "central-counterpunch": {
+        "name": "…e5 : le contre-coup",
+        "you": "Ils frappent votre centre avant que vous puissiez finir le développement. Le fermer au bon moment laisse le fou de g7 face à un mur.",
+        "plan": "Vous roquez d'abord. Après …Cc6, vous fermez avec d5, redéployez votre cavalier par e1 vers d3 et lancez la course sur l'aile dame.",
+        "watch": "…f5 est leur tempête. Ne paniquez pas : votre ressource f3 la ralentit, tandis que b4, a4 et c5 ouvrent le côté que vous possédez."
+      }
+    }
+  }
+}

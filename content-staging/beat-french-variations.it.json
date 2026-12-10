@@ -1,0 +1,40 @@
+{
+  "variations": {
+    "beat-french": {
+      "root": {
+        "you": "Rispondi alla Francese con il Tarrasch: il tuo cavallo sostiene e4, il tuo pedone c resta libero e la loro inchiodatura …Ab4 non avviene mai.",
+        "plan": "Giochi e4, d4 e Cd2. Contro …c5 cambi in d5 e pressi il pedone isolato; contro …Cf6 spingi e5; contro …dxe4 riprendi."
+      },
+      "nf6": {
+        "name": "…Cf6: la catena",
+        "you": "Si sviluppano e attaccano il tuo pedone e4, invitandoti ad avanzare. Accetta: il guadagno di spazio soffoca tutto il loro lato di re.",
+        "plan": "Spingi e5, poi costruisci dietro la catena con Ad3, c3 e Ce2. Quando arriva …f6, apri la colonna e per i tuoi pezzi.",
+        "watch": "…c5 colpisce la base della tua catena. Sostieni d4 con c3 e rispondi a …cxd4 con cxd4, tenendo il centro intero."
+      },
+      "c5": {
+        "name": "…c5: la rottura immediata",
+        "you": "Colpiscono la base del tuo centro prima ancora che sia finito. Niente panico: i tuoi cavalli si sviluppano e lo reggono.",
+        "plan": "Giochi Cgf3, sostenendo d4. Quando aggiungono pressione cambi in d5, e il loro pedone isolato diventa il tuo bersaglio.",
+        "watch": "…cxd4 e …Cc6 sondano entrambi d4. Tutto il tuo piano poggia su quel pedone, quindi non lasciarlo mai cadere né congelare."
+      },
+      "dxe4": {
+        "name": "…dxe4: il cambio centrale",
+        "you": "Cambiano il centro e liberano il tuo cavallo con tempo. La loro posizione resta solida ma passiva; la tua prende le case buone.",
+        "plan": "Riprendi Cxe4, poi Cf3 e Ad3. Quando …Cgf6 sfida il tuo cavallo, cambia in f6 e mantieni la pressione sulla colonna e.",
+        "watch": "Il loro muro è intatto, quindi le mosse lente li fanno pareggiare. Sviluppati con minacce prima che si sbroglino e arrocchino."
+      },
+      "nc6": {
+        "name": "…Cc6: la Euwe-Keres",
+        "you": "Aggiungono un secondo attaccante al tuo d4 e ti sfidano a rilasciare la tensione. Cambiare in d5 è esattamente ciò che vuoi.",
+        "plan": "Giochi exd5. Dopo …exd5 il tuo alfiere atterra in b5, e il loro pedone d5 isolato diventa il bersaglio di tutta la tua armata.",
+        "watch": "I trucchi di ordine delle mosse come …Ab4+ o …Dxd5 non cambiano nulla di importante: cambia, poi pressa il pedone in d5."
+      },
+      "cxd4": {
+        "name": "…cxd4: il cambio precoce",
+        "you": "Aprono la colonna c e sperano che la tua ripresa lasci d4 lento. Invece il tuo cavallo diventa una roccia nel centro.",
+        "plan": "Riprendi Cxd4. Se prendono …dxe4, riprendi con il tuo cavallo e cambia in f6 prima che la loro donna trovi casa.",
+        "watch": "La forchetta …Da5+ appare appena dormi. Quando la loro donna riprende in f6, il tuo cavallo salta in b5."
+      }
+    }
+  }
+}

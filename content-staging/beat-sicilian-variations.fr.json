@@ -1,0 +1,76 @@
+{
+  "variations": {
+    "beat-sicilian": {
+      "root": {
+        "you": "Vous répondez à la Sicilienne par c3 : un centre complet, un développement simple et aucune course théorique de la Sicilienne ouverte.",
+        "plan": "Vous jouez e4 et c3, puis vous construisez d4. S'ils échangent, cxd4 garde votre centre ; s'ils frappent, vos pièces gagnent du temps."
+      },
+      "nc6-centre": {
+        "name": "…Cc6 : la réponse de club",
+        "you": "Ils développent et contrôlent d4, mais n'engagent aucun pion central. Votre centre complet arrive si vous le soutenez.",
+        "plan": "Vous jouez d4. Après …cxd4 cxd4, répondez à …d5 par e5 ; puis Cc3, Cf3 et Ch4 interrogent le fou lâche.",
+        "watch": "…Ff5 est la pièce à questionner quand e5 fixe le centre. Ch4 l'attaque ; ne le laissez pas tranquille."
+      },
+      "nf6-kick": {
+        "name": "…Cf6 : attaquer le pion",
+        "you": "Ils attaquent e4 avant que votre centre n'existe. La chasse e5 gagne de l'espace et fait de leur cavalier avancé votre cible.",
+        "plan": "Vous jouez e5. Après …Cd5, construisez avec d4 et Cf3 ; Fc4 interroge le cavalier avant qu'il ne s'installe.",
+        "watch": "…d5 frappe votre pion avancé. Prendre en passant garde souvent votre avance, mais seulement après avoir calculé la réponse."
+      },
+      "d5-strike": {
+        "name": "…d5 : la frappe principale",
+        "you": "Ils frappent avant que votre centre n'existe. Après l'échange, leur dame reprend tôt et devient une cible pour vos pièces.",
+        "plan": "Vous prenez exd5, puis jouez d4 et Cf3. Développez avec tempo : Cc3 frappera la dame en d5.",
+        "watch": "Leur dame semble active en d5, mais chaque attaque contre elle est un développement gratuit pour vos pièces."
+      },
+      "d6-patience": {
+        "name": "…d6 : le mur patient",
+        "you": "Ils gardent la position fermée et attendent. Leur patience cache un piège : la prise du cavalier sur e4 peut perdre contre votre échec de dame.",
+        "plan": "Vous jouez d4. Après …Cf6, dxc5 ouvre le centre ; si …Cxe4 prend, Da4+ regagne le cavalier.",
+        "watch": "Le pion e4 est un appât tant que la diagonale a4–e8 est ouverte. Comptez les blocages avant de laisser leur cavalier le prendre."
+      },
+      "e6-wall": {
+        "name": "…e6 : le mur français",
+        "you": "Ils construisent un mur français et préparent …d5. Le prix est clair : leur fou de c8 reste enfermé derrière votre chaîne.",
+        "plan": "Vous jouez d4. Quand …d5 arrive, e5 fixe la chaîne ; a3 et b4 serrent l'aile dame avant qu'ils ne s'échappent.",
+        "watch": "…Db6 frappe d4 et b2 quand le centre se ferme. Sécurisez d'abord le centre ; ne poursuivez pas la dame."
+      },
+      "barmen-nc6": {
+        "name": "…Cc6 : pression sur d4",
+        "you": "Ils développent et frappent d4 pendant que leur dame est exposée. Vos coups de développement normaux peuvent attaquer les deux faiblesses.",
+        "plan": "Vous jouez Cf3 et Fe2. Si …cxd4, reprenez du pion c ; puis Cc3 chasse la dame avec tempo.",
+        "watch": "…Fg4 cloue votre cavalier avant …cxd4. Restez solide : le développement et la dame exposée comptent plus que le clouage."
+      },
+      "barmen-e6": {
+        "name": "…e6 : le mur solide",
+        "you": "Ils choisissent un mur solide et exposent moins leur dame. Votre cible passe au fou de c8 et à l'étau d'espace.",
+        "plan": "Vous jouez Cf3 et Fd3. Si …c4 attaque le fou, reculez en e2 et continuez à développer ; ne précipitez jamais l'échec de dame.",
+        "watch": "…c4 attaque votre fou et fixe l'aile dame. Da4+ semble malin, mais …b5 le transforme en piège."
+      },
+      "c4-bait": {
+        "name": "…c4 : l'appât du fou",
+        "you": "Ils gagnent de l'espace et attaquent votre fou, espérant que vous saisissiez l'échec en a4. Le coup actif est un appât, pas un tempo.",
+        "plan": "Vous jouez Fe2. Sauvez le fou, gardez votre centre intact et développez Cbd2 avant de toucher les pions de l'aile dame.",
+        "watch": "Da4+? rencontre …b5 : le blocage attaque votre dame, et le pion c4 mangera encore votre fou ensuite."
+      },
+      "nxe4-greed": {
+        "name": "…Cxe4 : l'appât du pion gratuit",
+        "you": "Ils prennent le pion e, mais le cavalier en e4 et leur roi partagent une diagonale. Votre échec attaque les deux à la fois.",
+        "plan": "Vous jouez Da4+. Après le blocage forcé, Dxe4 prend le cavalier et laisse leur centre brisé.",
+        "watch": "Le piège dépend de la diagonale ouverte a4–e8. Si des pièces peuvent bloquer tout en sauvant le cavalier, recalculez."
+      },
+      "queen-bait": {
+        "name": "…Fxd1 : l'appât de la dame",
+        "you": "Ils prennent votre dame en d1, mais leur roi est nu et chaque réponse est un échec. Vos pièces regagnent le matériel.",
+        "plan": "Vous jouez Fb5+. Après …Dd7 Fxd7+ Rd8, Cxf7+ fourche roi et tour avant que vous repreniez en d1.",
+        "watch": "Cela marche parce que chaque coup est un échec. Si la chaîne d'échecs se brise, leur dame supplémentaire comptera."
+      },
+      "wandering-knight": {
+        "name": "…Cg6 : le cavalier errant",
+        "you": "Ils éloignent le cavalier de f6 pendant que votre dame et votre fou visent f7. Leur roi n'a plus aucune case de fuite.",
+        "plan": "Vous jouez Dxf7 mat. Le fou en c4 défend f7, donc leur roi ne peut pas prendre votre dame.",
+        "watch": "Le coup n'existe que parce que le cavalier a quitté f6. Sans ce déclencheur, le même coup de dame n'est qu'un cadeau."
+      }
+    }
+  }
+}

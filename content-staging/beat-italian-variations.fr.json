@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-italian": {
+      "root": {
+        "you": "Vous répondez à 1.e4 par …e5 et visez les Deux Cavaliers : pièces rapides, pression centrale. Le prochain coup des blancs choisit la bataille.",
+        "plan": "Vous développez …Cc6, …Cf6 et …Fc5. Contre Cg5 vous frappez …d5 ; contre c3 vous attaquez e4 ; contre d4 vous ouvrez le centre."
+      },
+      "bishops-opening": {
+        "name": "Fc4 : le fou avant le cavalier",
+        "you": "Les blancs visent f7 avant de décider de Cf3. Votre miroir …Fc5 est sûr car leur fou s'est engagé tôt.",
+        "plan": "Vous répondez …Fc5, en visant f2. Après Cf3 et …Cc6, vous retrouvez la même lutte italienne avec des pièces actives.",
+        "watch": "Les essais indépendants sont le Evans b4 et le centre c3-d4 ; une mise en place lente vous offre un développement facile."
+      },
+      "kings-knight": {
+        "name": "Cf3 : le cavalier d'abord",
+        "you": "Les blancs attaquent e5 et préparent Fc4. Votre …Cc6 défend le pion en développant et invite l'Italienne.",
+        "plan": "Vous jouez …Cc6 et, quand Fc4 apparaît, choisissez …Cf6 : les Deux Cavaliers, coupant les lents plans Giuoco.",
+        "watch": "Les blancs peuvent encore choisir le tranquille d3 ou le tranchant Cg5 ; votre réponse reste centrale, jamais passive."
+      },
+      "evans": {
+        "name": "b4 : le gambit Evans",
+        "you": "Ils offrent un pion d'aile pour dévier votre fou et acheter c3-d4 avec tempo. Accepter les oblige à le prouver.",
+        "plan": "Vous prenez en b4, revenez …Fa5 après c3, puis frappez e4 par …Cf6, rendant le pion pour un développement libre.",
+        "watch": "Leur avance de développement est réelle : ne vous accrochez pas au pion, contre-attaquez e4 avant que les blancs ne roquent."
+      },
+      "classical": {
+        "name": "c3 : le centre classique",
+        "you": "Les blancs chargent d4 et acceptent un cavalier dame bloqué. Vous pouvez attaquer e4 avec tempo avant que leur centre soit sûr.",
+        "plan": "Vous jouez …Cf6, répondez à d4 par …exd4, puis …Fb4+ et …Cxe4 pendant que leur roi est encore au centre.",
+        "watch": "Après cxd4 leur centre semble fort, mais vos pièces le frappent avant le roque : la vitesse compte plus que le pion."
+      },
+      "knight-attack": {
+        "name": "Cg5 : l'attaque sur f7",
+        "you": "Ils attaquent f7 et espèrent vous voir tomber dans le Fried Liver. Votre frappe centrale …d5 répond à la violence par l'espace.",
+        "plan": "Vous jouez …d5 et, après exd5, choisissez …Ca5 : vous donnez un pion pour l'activité plutôt que d'entrer dans leur piège.",
+        "watch": "Ne reprenez jamais …Cxd5 : après Cxf7 votre roi est traîné dehors. La ligne …Ca5 garde l'initiative pour vous."
+      },
+      "quiet-d3": {
+        "name": "d3 : l'Italienne tranquille",
+        "you": "Les blancs gardent le centre compact et préparent un lent d4. Votre fou reste hors de la chaîne de pions et vise f2.",
+        "plan": "Vous jouez …Fc5, puis …d6 en verrouillant e5, et vous roquez avant d'ouvrir le centre à vos conditions.",
+        "watch": "Leurs coups tranquilles cachent c3 et d4 pour plus tard ; si vous copiez passivement, votre position manque peu à peu d'air."
+      },
+      "open-d4": {
+        "name": "d4 : la frappe immédiate",
+        "you": "Les blancs frappent avant de roquer. Vous ouvrez le centre pendant que leur roi s'y trouve : le développement rapide bat l'avidité.",
+        "plan": "Vous prenez …exd4, répondez au coup de pied e5 par …d5 en frappant le fou, puis plantez votre cavalier en e4.",
+        "watch": "Après e5 votre cavalier semble attaqué, mais …d5 contre-attaque leur fou ; reculer humblement livre le centre."
+      }
+    }
+  }
+}

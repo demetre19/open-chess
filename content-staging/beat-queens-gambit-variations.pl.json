@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-queens-gambit": {
+      "root": {
+        "you": "Odpowiadasz na Gambit Hetmana …e6 i …Sf6: solidne centrum, szybka roszada, a potem …c5 lub …dxc4 uderzające w d4. Ich ustawienie wybiera twoje antidotum.",
+        "plan": "Grasz …d5, …e6, …Sf6 i …Ge7. Na wymianę odpowiadaj pomysłami z …Se4; w cichych wariantach bierz na c4 dopiero, gdy ich goniec się ruszy."
+      },
+      "nc3": {
+        "name": "Sc3: wariant główny",
+        "you": "Wspierają c4 i celują w twojego piona d5. Twoje centrum pozostaje solidne: rozwijaj się, zrób roszadę, a potem wybierz między …dxc4 a przełomem …c5.",
+        "plan": "Grasz …Sf6, …Ge7 i …O-O. Gdy ich goniec wyląduje na d3, twoje …dxc4 kosztuje tempo, a …b5 uwalnia twoją grę.",
+        "watch": "Ich Gg5 wkrótce przypnie twojego skoczka. Twoje …Ge7 zdejmuje szpilkę spokojnie, więc nie pal tempa na …h6, zanim będzie potrzebne."
+      },
+      "nf3": {
+        "name": "Sf3: spokojny skoczek",
+        "you": "Rozwijają się bez angażowania gońców ani skoczka strony hetmańskiej. Twój plan się nie zmienia: te same pola, ten sam przełom na d4.",
+        "plan": "Grasz …Sf6, …Ge7 i …O-O. Jeśli ich Gg5 cię przypnie, twoje …h6 i …Se4 wymienią figury i rozładują presję.",
+        "watch": "Ich Sc3 zwykle przechodzi w znane warianty. Nie dryfuj: twój przełom …c5 musi spaść, zanim ich centrum się zorganizuje."
+      },
+      "exchange": {
+        "name": "cxd5: wymiana",
+        "you": "Wymieniają na d5 i celują w strukturę Carlsbad. Twoje odbicie zachowuje dumnego centralnego piona i otwarte linie dla twoich figur.",
+        "plan": "Odbijasz …exd5, potem …c6, …Sf6, …Ge7 i …O-O. Gdy ich piony zaczną atak mniejszościowy, twoje …Se4 spotyka go wcześnie.",
+        "watch": "Ich plan to Wb1 i b4-b5 przeciw twojemu pionowi c6. Twoje …Se4 musi przyjść, zanim ich piony ruszą, a nie po."
+      },
+      "bg5": {
+        "name": "Gg5: szpilka",
+        "you": "Przypinają twojego skoczka i liczą na twoją panikę. Twoje …Ge7 zdejmuje szpilkę od razu i utrzymuje przy życiu twoje pomysły …c5 i …dxc4.",
+        "plan": "Grasz …Ge7, …O-O, …Sbd7 i …c6. Gdy ich goniec zwiąże się z d3, twoje …dxc4 i …b5 zyskują tempo i przestrzeń.",
+        "watch": "Ich presja na przypiętego skoczka jest realna, ale powolna. Najpierw roszada: twój król musi być bezpieczny, zanim centrum się otworzy."
+      },
+      "e3": {
+        "name": "e3: spokojne ustawienie",
+        "you": "Wybierają powolne ustawienie i pomijają Gg5. Twój rozwój się nie zmienia, a ich pasywność kupuje ci czas na zorganizowanie się.",
+        "plan": "Grasz …Ge7, …O-O, …Sbd7 i …c6. Bez szpilki do strachu twoje …dxc4 i …c5 decydują, kiedy centrum się otworzy.",
+        "watch": "Ich Gd3 czeka na twoje …dxc4. Bierz dopiero, gdy goniec się ruszył, inaczej oddajesz im rozwój za darmo."
+      },
+      "b5-grab": {
+        "name": "Gxb5: chciwy chwyt",
+        "you": "Wzięli twojego piona b5, ale nigdy nie był darmowy: twój pion c6 go broni. Ich goniec jest po prostu stracony za nic.",
+        "plan": "Odbijasz …cxb5 i wygrywasz całą figurę. Potem twój centralny przełom …c5 wykorzystuje dodatkową figurę.",
+        "watch": "Ich chwyt zawodzi tylko dlatego, że c6 wciąż broni b5. Nigdy wcześnie nie ruszaj swojego piona c, inaczej przynęta …b5 traci zęby."
+      },
+      "e4-grab": {
+        "name": "Gxe4: pośpieszne bicie",
+        "you": "Wzięli twojego skoczka od razu, ale puste pole f6 pozwala twojemu gońcowi dotrzeć na g5. Ich bicie wcale nie jest darmowe.",
+        "plan": "Najpierw grasz …Gxg5. Gdy ich skoczek odbije, twoje …Hxg5 wygrywa go, a ich ciemne pola zostają nagie.",
+        "watch": "Ich punkt polega na tym, że …dxe4 pozwala ich skoczkowi z c3 odbić na e4. Twoje wtrącenie musi przyjść najpierw, inaczej trick się nie uda."
+      }
+    }
+  }
+}

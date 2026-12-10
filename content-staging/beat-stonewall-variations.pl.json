@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-stonewall": {
+      "root": {
+        "you": "Odpowiadasz na Stonewall przez …d5, …Sf6 i wczesne …c5: uderz w d4, zanim mur powstanie, a potem zajmij lukę e4, którą zostawia.",
+        "plan": "Grasz …d5, …Sf6, …e6 i …c5. Rzuć wyzwanie ich atakującemu gońcowi przez …Gd6 lub …Gf5, a potem postaw skoczka na e4."
+      },
+      "bd3": {
+        "name": "Gd3: stanowisko ataku",
+        "you": "Ustawiają gońca tam, skąd celuje w twoje h7. Twoje centrum nie jest kwestionowane, więc twój kontratak …c5 uderza pełną siłą.",
+        "plan": "Grasz …e6 i …c5 w dowolnej kolejności. Gdy ich mur powstanie po f4, twój goniec rzuca wyzwanie ich gońcowi z d6.",
+        "watch": "Nadchodzi ich f4, a z nim Se5 i burza na skrzydle królewskim. Twój kontratak musi już być w ruchu."
+      },
+      "wall-first": {
+        "name": "f4: najpierw mur",
+        "you": "Budują mur, zanim wyprowadzą choć jedną figurę. Twoje uderzenie w d4 przychodzi teraz, gdy ich centrum nie ma wsparcia.",
+        "plan": "Grasz …c5 i …Sc6, a potem wymieniasz na d4, gdy cxd4 zostawi ich pionka izolowanym. …Gf5 wymienia ich najlepszego gońca.",
+        "watch": "Czekaj zbyt długo, a …e5 stanie się niemożliwe: twoje figury zostaną zduszone za ich murem."
+      },
+      "nd2": {
+        "name": "Sd2: solidnie przed murem",
+        "you": "Wzmacniają d4 przed posunięciem f4. Twój plan się nie zmienia: to samo …c5 uderza w pionka, którego starają się chronić.",
+        "plan": "Grasz …c5 i …Sc6, potem …Gd6 i …b6. Wymień ich atakującego gońca i skieruj swoje figury na e4.",
+        "watch": "Ich skoczek zmierza na f3 i e5, gdy padnie f4. Wolne ruchy pozwalają ich atakowi rosnąć za darmo."
+      },
+      "f4": {
+        "name": "f4: mur stoi",
+        "you": "Mur jest kompletny: kontrolują e5 i przygotowują Se5. Twoje …c5 musi paść teraz — gdy ich atak ruszy, będzie za późno.",
+        "plan": "Grasz …c5 natychmiast. Na c3 odpowiadasz …Sc6; na Sf3 wybierasz …b6 i …Gb7 — tak czy inaczej twoja presja uderza w d4.",
+        "watch": "Ich plan to Se5, Wf3–h3 albo burza z g4. Twoje wymiany i przełamania w centrum odsuwają figury, zanim się zacznie."
+      },
+      "nf3": {
+        "name": "Sf3: elastyczny skoczek",
+        "you": "Rozwijają się i trzymają c3 w zapasie. Twój problematyczny goniec znajduje swoją drogę: długa przekątna, gdzie walczy z ich Gd3.",
+        "plan": "Grasz …b6, …Gb7, …Ge7 i …O-O. Twój goniec na b7 i pionek c5 ściskają d4 z obu stron.",
+        "watch": "Ich c3 wciąż nadchodzi. Nie wymieniaj na d4 zbyt wcześnie — wymieniaj tylko, gdy zostawi to trwały cel."
+      },
+      "c3": {
+        "name": "c3: zacementowany mur",
+        "you": "Cementują d4 drugim pionkiem. Twoje …Sc6 napiera na to samo pole, a każda wymiana tam zostawia go izolowanym.",
+        "plan": "Grasz …Sc6, …Gd6 i …O-O, potem …b6. Przygotuj …cxd4 w chwili, gdy zostawi ich pionka d4 stałym celem.",
+        "watch": "Ich sztuczka Gxh7+ czyha, gdy obie strony zrobią roszadę. Twój skoczek musi zostać blisko f6, pilnując h7."
+      },
+      "greek-gift": {
+        "name": "Gxh7+: grecki dar",
+        "you": "Poświęcają gońca na h7, ale twój skoczek z f6 pilnuje tego pola. Zbij go skoczkiem, a goniec po prostu przepada.",
+        "plan": "Grasz …Sxh7. Twój król nigdy nie wychodzi, ich atak się skończył, a twoja dodatkowa figura rozstrzyga partię.",
+        "watch": "Bij tylko skoczkiem. …Kxh7 wchodzi w Sg5+ i prawdziwy grecki dar — twój król musi zostać w domu."
+      }
+    }
+  }
+}

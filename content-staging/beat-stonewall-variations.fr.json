@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-stonewall": {
+      "root": {
+        "you": "Vous répondez à la Stonewall avec …d5, …Cf6 et un …c5 précoce : frappez d4 avant que le mur ne soit achevé, puis réclamez le trou de e4 qu'il laisse.",
+        "plan": "Vous jouez …d5, …Cf6, …e6 et …c5. Défiez leur fou attaquant avec …Fd6 ou …Ff5, puis installez un cavalier en e4."
+      },
+      "bd3": {
+        "name": "Fd3 : le poste d'attaque",
+        "you": "Ils placent le fou là où il vise votre h7. Votre centre n'est pas contesté, donc votre contrecoup …c5 frappe de toute sa force.",
+        "plan": "Vous jouez …e6 et …c5 dans n'importe quel ordre. Quand leur mur se dresse avec f4, votre fou défie le leur depuis d6.",
+        "watch": "Leur f4 arrive, et avec lui Ce5 et la tempête sur l'aile roi. Votre contre-jeu doit déjà être en marche."
+      },
+      "wall-first": {
+        "name": "f4 : le mur d'abord",
+        "you": "Ils construisent le mur avant de développer une seule pièce. Votre frappe sur d4 vient maintenant, alors que leur centre n'a aucun soutien.",
+        "plan": "Vous jouez …c5 et …Cc6, puis vous échangez en d4 quand cxd4 laisse leur pion isolé. …Ff5 échange leur meilleur fou.",
+        "watch": "Attendez trop longtemps et …e5 devient impossible : vos pièces sont étouffées derrière leur mur."
+      },
+      "nd2": {
+        "name": "Cd2 : solide avant le mur",
+        "you": "Ils renforcent d4 avant de pousser f4. Votre plan ne change pas : le même …c5 frappe le pion qu'ils s'efforcent de protéger.",
+        "plan": "Vous jouez …c5 et …Cc6, puis …Fd6 et …b6. Échangez leur fou attaquant et visez e4 avec vos pièces.",
+        "watch": "Leur cavalier file vers f3 et e5 quand f4 tombe. Les coups lents laissent leur attaque se construire gratuitement."
+      },
+      "f4": {
+        "name": "f4 : le mur est dressé",
+        "you": "Le mur est complet : ils contrôlent e5 et préparent Ce5. Votre …c5 doit tomber maintenant : une fois leur attaque lancée, il sera trop tard.",
+        "plan": "Vous jouez …c5 immédiatement. Contre c3, répondez …Cc6 ; contre Cf3, choisissez …b6 et …Fb7 : dans les deux cas, vous pressez d4.",
+        "watch": "Leur plan est Ce5, Tf3–h3 ou la tempête g4. Vos échanges et ruptures centrales écartent les pièces avant le début."
+      },
+      "nf3": {
+        "name": "Cf3 : le cavalier flexible",
+        "you": "Ils développent et gardent c3 en réserve. Votre fou problématique trouve sa route : la grande diagonale, où il combat leur Fd3.",
+        "plan": "Vous jouez …b6, …Fb7, …Fe7 et …O-O. Votre fou en b7 et le pion c5 pressent d4 des deux côtés.",
+        "watch": "Leur c3 arrive toujours. N'échangez pas en d4 trop tôt : n'échangez que lorsque cela laisse une cible durable."
+      },
+      "c3": {
+        "name": "c3 : le mur cimenté",
+        "you": "Ils cimentent d4 avec un second pion. Votre …Cc6 s'empile sur la même case et chaque échange là-bas le laisse isolé.",
+        "plan": "Vous jouez …Cc6, …Fd6 et …O-O, puis …b6. Préparez …cxd4 au moment où cela laisse leur pion d4 comme cible fixe.",
+        "watch": "Leur astuce Fxh7+ guette quand les deux camps roquent. Votre cavalier doit rester près de f6 pour garder h7."
+      },
+      "greek-gift": {
+        "name": "Fxh7+ : le sacrifice grec",
+        "you": "Ils sacrifient le fou en h7, mais votre cavalier de f6 garde la case. Prenez-le avec le cavalier et le fou est tout simplement perdu.",
+        "plan": "Vous jouez …Cxh7. Votre roi ne sort jamais, leur attaque est finie et votre pièce de plus décide la partie.",
+        "watch": "Ne prenez qu'avec le cavalier. …Rxh7 court vers Cg5+ et le vrai sacrifice grec : votre roi doit rester à la maison."
+      }
+    }
+  }
+}

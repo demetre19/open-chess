@@ -1,0 +1,46 @@
+{
+  "variations": {
+    "beat-vienna": {
+      "root": {
+        "you": "Odpowiadasz na Wiedeńską kontrgrą, bez strachu: uderz f4 przez ...d5, bij na e4 przeciw Gc4 i wyprzedź w rozwoju wolne linie.",
+        "plan": "Twoje odpowiedzi: ...d5 przeciw f4 i g3, ...Sxe4 przeciw Gc4, ...Sc6 przeciw Sf3. Twoje centrum i bezpieczeństwo króla najpierw."
+      },
+      "bc4": {
+        "name": "Gc4: fałszywa włoszka",
+        "you": "Kopiują włoski kształt, ale Sc3 blokuje ich piona c, a f2 jest wrażliwe. Twój skoczek może ich od razu sprawdzić.",
+        "plan": "Bierzesz ...Sxe4: jeśli zbiją, ...d5 daje widły na gońca i skoczka; jeśli Hh5, wycofaj ...Sd6 z zyskiem tempa.",
+        "watch": "Hh5 to ich próba pułapki, uderzająca w e5 i celująca w f7. Zachowaj spokój: wycofujący się skoczek wszystko kryje."
+      },
+      "nf3": {
+        "name": "Sf3: spokojne trzy skoczki",
+        "you": "Rozwijają się spokojnie i mogą przejść do cichych struktur włoskich. Twój rozwój jest łatwy i symetryczny.",
+        "plan": "Grasz ...Sc6, potem ...Gb4 szpila ich skoczka i szybko roszujesz. Kontroluj d4 zanim oni to zrobią.",
+        "watch": "Gc4 przechodzi do rodziny włoskiej. Twoja szpilka na skoczka c3 nie pozwala ich centrum się rozszerzyć."
+      },
+      "f4": {
+        "name": "f4: Gambit wiedeński",
+        "you": "Oferują piona f jako przynętę: wzięcie go pozwala e5 odpędzić twojego skoczka. Ty kontrujesz w centrum.",
+        "plan": "Uderzasz ...d5 zanim spadnie e5. Po fxe5 twój skoczek bierze e4, a ...f5 karmi go zamiast wycofywać.",
+        "watch": "...exf4 to pułapka, na którą liczą: e5 odpędza twojego skoczka, a ich centrum tyje na twoim czasie."
+      },
+      "g3": {
+        "name": "g3: powolne fianchetto",
+        "you": "Wybierają powolne fianchetto, celując w centrum z daleka. Możesz zająć centrum zanim ich goniec się obudzi.",
+        "plan": "Grasz ...d5 od razu. Po exd5 ...Sxd5 wymieniasz na c3 i rozwijasz się aktywnie przez ...Gc5.",
+        "watch": "Ich goniec na g2 później naciśnie twoją stronę hetmańską. Utrzymuj centrum płynne, by nigdy nie stało się stałym celem."
+      },
+      "nxe4-recapture": {
+        "name": "Sxe4: łapią przynętę",
+        "you": "Zbili twojego skoczka, ale twoje widły w centrum teraz wszystko odzyskują. Ofiara figury była tylko tymczasowa.",
+        "plan": "Grasz ...d5, dając widły na gońca i skoczka. Odzyskujesz figurę z szerokim, zdrowym centrum.",
+        "watch": "Nie odkładaj wideł: każde podarowane tempo pozwala ich skoczkowi uciec i twoja ofiara staje się prawdziwa."
+      },
+      "qh5": {
+        "name": "Hh5: test paniki",
+        "you": "Atakują twojego piona e5 i celują w f7, licząc na panikę. Twoje spokojne wycofanie bije ich gońca i wszystko kryje.",
+        "plan": "Wycofujesz ...Sd6 z zyskiem tempa, atakując gońca c4 i kryjąc f7. Potem szybko rozwijaj się i roszuj.",
+        "watch": "Hxe5+ wygląda groźnie, ale po ...He7 ich wczesny wypad hetmanem kosztuje ich tylko czas rozwoju."
+      }
+    }
+  }
+}

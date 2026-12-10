@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-english": {
+      "root": {
+        "you": "Vous répondez à 1.c4 par …e5 et traitez l'Anglaise comme une Sicilienne inversée : votre centre et votre développement passent avant l'imitation du jeu d'aile.",
+        "plan": "Vous frappez …d5 quand c'est permis, répondez à Cf3 par …Cc6 et …Fb4, et n'utilisez …e4 que lorsqu'il gagne un temps."
+      },
+      "nc3": {
+        "name": "Cc3 : la Sicilienne inversée",
+        "you": "Ils contrôlent d5 et e4 tout en cachant leurs pions centraux. Votre réponse reste le développement direct, pas une copie passive.",
+        "plan": "Vous jouez …Cf6, puis répondez à leur dispositif par …d5 ou le clouage des quatre cavaliers. Gardez votre dame à la maison et vos pièces actives.",
+        "watch": "Cd5 peut sembler menaçant quand votre cavalier arrive en f6. Il est souvent en prise ; calculez …e4 avant de reculer."
+      },
+      "early-fianchetto": {
+        "name": "g3 : le fianchetto immédiat",
+        "you": "Ils font fianchetto avant de se développer, donc votre centre peut prendre de l'espace avant que la grande diagonale ne devienne puissante.",
+        "plan": "Vous frappez …d5 immédiatement. S'ils capturent, reprenez avec votre cavalier après …Cf6, pas avec votre dame.",
+        "watch": "cxd5 invite à reprendre avec la dame. Ne mordez pas à l'appât : …Cf6 attaque le pion pendant que votre dame reste à la maison."
+      },
+      "nf3": {
+        "name": "Cf3 : développement direct",
+        "you": "Ils se développent directement et gardent e4. Votre cavalier peut encore compléter les quatre cavaliers et leur demander quel engagement central ils choisiront.",
+        "plan": "Vous jouez …Cc6. Contre g3, utilisez …Fb4 et roquez ; si leur cavalier saute en d5, répondez par la tactique …e4.",
+        "watch": "Cd5 est le saut à retenir. Ne le craignez pas : votre pion e peut attaquer f3 pendant que le cavalier en d5 est exposé."
+      },
+      "d3": {
+        "name": "d3 : le petit centre",
+        "you": "Ils gardent un petit centre et attendent, mais c4 vous donne encore un pion d'aile à échanger contre de l'espace central.",
+        "plan": "Vous frappez …d5 quand même. Après cxd5, reprenez avec votre cavalier, gardez-le actif par …Cb6, puis développez …Cc6.",
+        "watch": "Un d3 lent n'est pas inoffensif : g3 et Fg2 pressent encore d5. Vos pièces doivent rester actives plutôt que tout échanger."
+      },
+      "carls-fianchetto": {
+        "name": "g3 : le fianchetto Carls-Bremen",
+        "you": "Ils combinent Cc3 avec le fianchetto et espèrent que la grande diagonale freinera votre centre. Vous pouvez encore forcer l'échange de pions.",
+        "plan": "Vous jouez …d5. Après cxd5, reprenez avec votre cavalier, utilisez …Cb6 pour le garder actif, puis développez …Cc6 et …Fe7.",
+        "watch": "Le fou en g2 pressera votre cavalier en d5. Ne vous accrochez pas à la case ; reculer en b6 garde votre position fluide."
+      },
+      "premature-nd5": {
+        "name": "Cd5 : le saut prématuré",
+        "you": "Ils sautent avant de soutenir le cavalier. Votre pion e peut chasser d'abord le cavalier de f3, faisant de leurs deux cavaliers des cibles.",
+        "plan": "Vous poussez …e4. Après Cg5, jouez …Cxd5 ; si cxd5 suit, votre dame capture le cavalier abandonné en g5.",
+        "watch": "Le tour fonctionne parce que les deux cavaliers sont en prise. Calculez la séquence avant de prendre du matériel ; l'ordre compte."
+      },
+      "four-knights-fianchetto": {
+        "name": "g3 : le fianchetto des quatre cavaliers",
+        "you": "Ils choisissent le fianchetto après avoir sorti les deux cavaliers. Votre clouage de fou est la clé : c3 devient moins utile avant l'ouverture du centre.",
+        "plan": "Vous jouez …Fb4, roquez, puis poussez …e4 seulement quand il attaque f3. Après Cg5, échangez en c3 au bon moment.",
+        "watch": "Si vous précipitez …e4 sans le clouage, le pion peut devenir une cible. La pression sur c3 donne des dents à votre poussée."
+      }
+    }
+  }
+}

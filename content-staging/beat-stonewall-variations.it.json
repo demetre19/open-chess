@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-stonewall": {
+      "root": {
+        "you": "Rispondi alla Stonewall con …d5, …Cf6 e un …c5 precoce: colpisci d4 prima che il muro sia completo, poi rivendica il buco di e4 che lascia.",
+        "plan": "Giochi …d5, …Cf6, …e6 e …c5. Sfida il loro alfiere attaccante con …Ad6 o …Af5, poi pianta un cavallo in e4."
+      },
+      "bd3": {
+        "name": "Ad3: il posto d'attacco",
+        "you": "Piazzano l'alfiere dove punta al tuo h7. Il tuo centro non è contestato, quindi il tuo contraccolpo …c5 arriva con tutta la sua forza.",
+        "plan": "Giochi …e6 e …c5 in qualsiasi ordine. Quando il loro muro si alza con f4, il tuo alfiere sfida il loro da d6.",
+        "watch": "Il loro f4 sta arrivando, e con esso Ce5 e la tempesta sul lato di re. Il tuo controgioco deve essere già in moto."
+      },
+      "wall-first": {
+        "name": "f4: prima il muro",
+        "you": "Costruiscono il muro prima di sviluppare un solo pezzo. Il tuo colpo su d4 arriva ora, mentre il loro centro non ha sostegno.",
+        "plan": "Giochi …c5 e …Cc6, poi cambi in d4 quando cxd4 lascia il loro pedone isolato. …Af5 cambia il loro miglior alfiere.",
+        "watch": "Aspetta troppo e …e5 diventa impossibile: i tuoi pezzi restano soffocati dietro il loro muro."
+      },
+      "nd2": {
+        "name": "Cd2: solido prima del muro",
+        "you": "Rinforzano d4 prima di spingere f4. Il tuo piano non cambia: lo stesso …c5 colpisce il pedone che lavorano per proteggere.",
+        "plan": "Giochi …c5 e …Cc6, poi …Ad6 e …b6. Cambia il loro alfiere attaccante e punta i tuoi pezzi su e4.",
+        "watch": "Il loro cavallo corre verso f3 ed e5 quando cade f4. Mosse lente lasciano costruire il loro attacco gratis."
+      },
+      "f4": {
+        "name": "f4: il muro è in piedi",
+        "you": "Il muro è completo: controllano e5 e preparano Ce5. Il tuo …c5 deve arrivare ora: quando parte il loro attacco è troppo tardi.",
+        "plan": "Giochi …c5 subito. Contro c3 rispondi …Cc6; contro Cf3 scegli …b6 e …Ab7: in entrambi i casi premi su d4.",
+        "watch": "Il loro piano è Ce5, Tf3–h3 o la tempesta di g4. I tuoi cambi e le rotture centrali portano via i pezzi prima che inizi."
+      },
+      "nf3": {
+        "name": "Cf3: il cavallo flessibile",
+        "you": "Sviluppano e tengono c3 in riserva. Il tuo alfiere problematico trova la sua strada: la grande diagonale, dove combatte il loro Ad3.",
+        "plan": "Giochi …b6, …Ab7, …Ae7 e …O-O. Il tuo alfiere in b7 e il pedone c5 premono d4 da entrambi i lati.",
+        "watch": "Il loro c3 sta ancora arrivando. Non cambiare in d4 troppo presto: cambia solo quando lascia un bersaglio duraturo."
+      },
+      "c3": {
+        "name": "c3: il muro cementato",
+        "you": "Cementano d4 con un secondo pedone. Il tuo …Cc6 si ammassa sulla stessa casa e ogni cambio lì lo lascia isolato.",
+        "plan": "Giochi …Cc6, …Ad6 e …O-O, poi …b6. Prepara …cxd4 nel momento in cui lascia il loro pedone d4 come bersaglio fisso.",
+        "watch": "Il loro trucco Axh7+ è in agguato quando entrambi arroccano. Il tuo cavallo deve restare vicino a f6 a guardia di h7."
+      },
+      "greek-gift": {
+        "name": "Axh7+: il regalo greco",
+        "you": "Sacrificano l'alfiere in h7, ma il tuo cavallo di f6 difende la casa. Prendilo con il cavallo e l'alfiere è semplicemente perso.",
+        "plan": "Giochi …Cxh7. Il tuo re non esce mai, il loro attacco è finito e il tuo pezzo in più decide la partita.",
+        "watch": "Prendi solo con il cavallo. …Rxh7 va incontro a Cg5+ e al vero regalo greco: il tuo re deve restare a casa."
+      }
+    }
+  }
+}

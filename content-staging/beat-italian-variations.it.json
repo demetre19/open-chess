@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "beat-italian": {
+      "root": {
+        "you": "Rispondi a 1.e4 con …e5 e miri ai Due Cavalli: pezzi rapidi, pressione centrale. La prossima mossa del bianco sceglie la lotta.",
+        "plan": "Sviluppi …Cc6, …Cf6 e …Ac5. Contro Cg5 colpisci …d5; contro c3 attacchi e4; contro d4 apri il centro."
+      },
+      "bishops-opening": {
+        "name": "Ac4: l'alfiere prima del cavallo",
+        "you": "Il bianco punta a f7 prima di decidere Cf3. Il tuo specchio …Ac5 è sicuro perché il loro alfiere si è impegnato presto.",
+        "plan": "Rispondi …Ac5, mirando a f2. Dopo Cf3 e …Cc6 raggiungi la stessa lotta italiana con i pezzi attivi.",
+        "watch": "I tentativi indipendenti sono il gambito Evans b4 e il centro c3-d4; uno schieramento lento ti regala sviluppo facile."
+      },
+      "kings-knight": {
+        "name": "Cf3: prima il cavallo",
+        "you": "Il bianco attacca e5 e prepara Ac4. Il tuo …Cc6 difende il pedone sviluppando e invita l'Italiana.",
+        "plan": "Giochi …Cc6 e, quando appare Ac4, scegli …Cf6: i Due Cavalli, tagliando i lenti piani Giuoco del bianco.",
+        "watch": "Il bianco può ancora scegliere il tranquillo d3 o il tagliente Cg5; la tua risposta resta centrale, mai passiva."
+      },
+      "evans": {
+        "name": "b4: il gambito Evans",
+        "you": "Offrono un pedone d'ala per deviare il tuo alfiere e comprare c3-d4 con tempo. Accettare li costringe a dimostrarlo.",
+        "plan": "Prendi in b4, torni …Aa5 dopo c3, poi colpisci e4 con …Cf6, restituendo il pedone per uno sviluppo libero.",
+        "watch": "Il loro vantaggio di sviluppo è reale: non aggrapparti al pedone, contrattacca e4 prima che il bianco arrochi."
+      },
+      "classical": {
+        "name": "c3: il centro classico",
+        "you": "Il bianco carica d4 e accetta un cavallo donna bloccato. Puoi attaccare e4 con tempo prima che il loro centro sia sicuro.",
+        "plan": "Giochi …Cf6, rispondi a d4 con …exd4, poi …Ab4+ e …Cxe4 mentre il loro re è ancora al centro.",
+        "watch": "Dopo cxd4 il loro centro sembra forte, ma i tuoi pezzi lo colpiscono prima dell'arrocco: la velocità conta più del pedone."
+      },
+      "knight-attack": {
+        "name": "Cg5: l'attacco su f7",
+        "you": "Attaccano f7 e sperano che tu cada nel Fegatello. Il tuo colpo centrale …d5 risponde alla violenza con lo spazio.",
+        "plan": "Giochi …d5 e dopo exd5 scegli …Ca5: dai un pedone per l'attività invece di entrare nella loro trappola.",
+        "watch": "Non riprendere mai …Cxd5: dopo Cxf7 il tuo re viene trascinato fuori. La linea …Ca5 mantiene tua l'iniziativa."
+      },
+      "quiet-d3": {
+        "name": "d3: l'Italiana tranquilla",
+        "you": "Il bianco tiene il centro compatto e prepara un lento d4. Il tuo alfiere resta fuori dalla catena di pedoni e mira a f2.",
+        "plan": "Giochi …Ac5, poi …d6 blindando e5, e arrochi prima di aprire il centro alle tue condizioni.",
+        "watch": "Le loro mosse tranquille nascondono c3 e d4 per dopo; se copi passivamente, la tua posizione resta lentamente senza aria."
+      },
+      "open-d4": {
+        "name": "d4: il colpo immediato",
+        "you": "Il bianco colpisce prima di arrocare. Apri il centro mentre il loro re è dentro: lo sviluppo rapido batte l'avidità.",
+        "plan": "Catturi …exd4, rispondi al calcio e5 con …d5 colpendo l'alfiere, poi pianti il tuo cavallo in e4.",
+        "watch": "Dopo e5 il tuo cavallo sembra attaccato, ma …d5 contrattacca il loro alfiere; ritirarsi umilmente consegna il centro."
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "variations": {
+    "beat-sicilian": {
+      "root": {
+        "you": "Na Sycylijkę odpowiadasz c3: pełne centrum, prosty rozwój i bez wyścigu teorii otwartej Sycylijki.",
+        "plan": "Grasz e4 i c3, potem budujesz d4. Jeśli wymienią, cxd4 utrzymuje twoje centrum; jeśli uderzą, twoje figury zyskują czas."
+      },
+      "nc6-centre": {
+        "name": "…Sc6: klubowa odpowiedź",
+        "you": "Rozwijają się i kontrolują d4, ale nie angażują żadnego pionu centralnego. Twoje pełne centrum nadal powstaje, jeśli je wspierasz.",
+        "plan": "Grasz d4. Po …cxd4 cxd4 odpowiadasz na …d5 przez e5; potem Sc3, Sf3 i Sh4 badają słabo bronionego gońca.",
+        "watch": "…Gf5 jest figurą do wypytywania, gdy e5 zamrozi centrum. Sh4 atakuje go; nie pozwól mu spokojnie stać."
+      },
+      "nf6-kick": {
+        "name": "…Sf6: atak na pion",
+        "you": "Atakują e4, zanim twoje centrum powstanie. Pchnięcie e5 zdobywa przestrzeń i czyni ich zaawansowanego skoczka twoim celem.",
+        "plan": "Grasz e5. Po …Sd5 buduj przez d4 i Sf3; Gc4 pyta skoczka, zanim zdąży się zadomowić.",
+        "watch": "…d5 uderza w twojego zaawansowanego pionu. Bicie w przelocie często utrzymuje twoją przewagę, ale dopiero po policzeniu odpowiedzi."
+      },
+      "d5-strike": {
+        "name": "…d5: główne uderzenie",
+        "you": "Uderzają, zanim twoje centrum powstanie. Po wymianie ich hetman odbija wcześnie i staje się celem twoich figur.",
+        "plan": "Bijesz exd5, potem grasz d4 i Sf3. Rozwijaj się z tempem: Sc3 uderzy w hetmana na d5.",
+        "watch": "Ich hetman wygląda na aktywnego na d5, ale każdy atak na niego to darmowy rozwój twoich figur."
+      },
+      "d6-patience": {
+        "name": "…d6: cierpliwy mur",
+        "you": "Zamykają pozycję i czekają. Ta cierpliwość kryje pułapkę: wzięcie skoczkiem na e4 może przegrać z twoim szachem hetmanem.",
+        "plan": "Grasz d4. Po …Sf6 dxc5 otwiera centrum; jeśli …Sxe4 zabierze, Ha4+ odzyskuje skoczka.",
+        "watch": "Pion e4 jest przynętą, póki przekątna a4–e8 jest otwarta. Policz zasłonięcia, zanim pozwolisz ich skoczkowi go zabrać."
+      },
+      "e6-wall": {
+        "name": "…e6: mur francuski",
+        "you": "Budują mur francuski i przygotowują …d5. Cena jest jasna: ich goniec z c8 zostaje zamknięty za twoim łańcuchem.",
+        "plan": "Grasz d4. Gdy przyjdzie …d5, e5 mrozi łańcuch; a3 i b4 ściskają skrzydło hetmańskie, zanim się uwolnią.",
+        "watch": "…Hb6 uderza w d4 i b2, gdy centrum się zamknie. Najpierw zabezpiecz centrum; nie gonitwuj hetmana."
+      },
+      "barmen-nc6": {
+        "name": "…Sc6: presja na d4",
+        "you": "Rozwijają się i uderzają w d4, gdy ich hetman stoi odsłonięty. Twoje zwykłe ruchy rozwojowe mogą atakować obie słabości.",
+        "plan": "Grasz Sf3 i Ge2. Jeśli …cxd4, odbij pionem c; potem Sc3 przepędza hetmana z tempem.",
+        "watch": "…Gg4 wiąże twojego skoczka przed …cxd4. Stań solidnie: rozwój i odsłonięty hetman znaczą więcej niż wiązanie."
+      },
+      "barmen-e6": {
+        "name": "…e6: solidny mur",
+        "you": "Wybierają solidny mur i mniej odsłaniają hetmana. Twój cel przesuwa się na gońca z c8 i ścisk przestrzeni.",
+        "plan": "Grasz Sf3 i Gd3. Jeśli …c4 atakuje gońca, cofnij go na e2 i rozwijaj dalej; nigdy nie spiesz się z szachem hetmanem.",
+        "watch": "…c4 atakuje twojego gońca i mrozi skrzydło hetmańskie. Ha4+ wygląda sprytnie, ale …b5 zmienia to w pułapkę."
+      },
+      "c4-bait": {
+        "name": "…c4: przynęta na gońca",
+        "you": "Zyskują przestrzeń i atakują twojego gońca, licząc że złapiesz szacha na a4. Aktywny ruch jest przynętą, nie tempem.",
+        "plan": "Grasz Ge2. Ratuj gońca, utrzymaj centrum nietknięte i rozwiń Sbd2, zanim dotkniesz pionów skrzydła hetmańskiego.",
+        "watch": "Ha4+? spotyka …b5: zasłona atakuje twojego hetmana, a pion z c4 i tak zje twojego gońca następnym ruchem."
+      },
+      "nxe4-greed": {
+        "name": "…Sxe4: przynęta darmowego pionu",
+        "you": "Biorą piona e, ale skoczek na e4 i ich król stoją na tej samej przekątnej. Twój szach atakuje oba naraz.",
+        "plan": "Grasz Ha4+. Po wymuszonej zasłonie Hxe4 zabiera skoczka i rozbija ich centrum.",
+        "watch": "Pułapka zależy od otwartej przekątnej a4–e8. Jeśli figury mogą zasłonić i uratować skoczka, policz jeszcze raz."
+      },
+      "queen-bait": {
+        "name": "…Gxd1: przynęta na hetmana",
+        "you": "Biorą twojego hetmana na d1, ale ich król jest goły, a każda twoja odpowiedź jest szachem. Twoje figury odzyskują materiał.",
+        "plan": "Grasz Gb5+. Po …Hd7 Gxd7+ Kd8, Sxf7+ widełkuje króla i wieżę, zanim odbijesz na d1.",
+        "watch": "To działa, bo każdy ruch jest szachem. Jeśli łańcuch szachów pęknie, ich dodatkowy hetman zacznie się liczyć."
+      },
+      "wandering-knight": {
+        "name": "…Sg6: wędrujący skoczek",
+        "you": "Oddalają skoczka z f6, gdy twój hetman i goniec celują w f7. Ich królowi nie zostaje żadne pole ucieczki.",
+        "plan": "Grasz Hxf7 mat. Goniec z c4 pilnuje f7, więc ich król nie może wziąć twojego hetmana.",
+        "watch": "Cios istnieje tylko dlatego, że skoczek opuścił f6. Bez tego sygnału ten sam ruch hetmanem jest po prostu prezentem."
+      }
+    }
+  }
+}
