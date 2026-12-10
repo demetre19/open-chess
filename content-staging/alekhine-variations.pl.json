@@ -1,0 +1,106 @@
+{
+  "variations": {
+    "alekhine": {
+      "root": {
+        "you": "Nie boisz się klina e5 — sam go zaprosiłeś. Twój skoczek cofa się na d5, a twoja centralna kontrgra decyduje o partii środkowej.",
+        "plan": "Podważasz klin przez …d6 i …dxe5, a potem walczysz o centrum przez …g6, …c6 i pomysły …c5. Ich przestrzeń to pożyczka z odsetkami."
+      },
+      "e5-wedge": {
+        "name": "2.e5: klin, którego chciałeś",
+        "you": "Biali pchają e5 i zajmują przestrzeń, ale pionek nie ma jeszcze obrońców. Twój skoczek cofa się z trującym zyskiem tempa.",
+        "plan": "Cofasz …Sd5, atakujesz pionka i wyzywasz białych, by bronili klina, który twoje figury będą podważać ruch po ruchu.",
+        "watch": "Pionek wygląda mocno, ale każdy obrońca e5 kosztuje białych tempo, które wydasz na kontrgrę."
+      },
+      "d4-main": {
+        "name": "3.d4: klasyczne wyzwanie",
+        "you": "Biali budują pełne centrum przez d4. Twoja odpowiedź kwestionuje te same pola: najpierw …d6, potem wymianę pionków.",
+        "plan": "Zagrywasz …d6, wspierasz atak na e5, a po dxe5 twoje figury wlewają się do centrum, które biali opuścili.",
+        "watch": "Jeśli biali bronią e5 w nieskończoność, wygrywasz wojnę o tempo; wymiana …dxe5 zawsze towarzyszy rozwojowi."
+      },
+      "nc3-capture": {
+        "name": "3.Sc3: broń go albo strać",
+        "you": "Biali bronią skoczka klina zamiast budować centrum. Po prostu bierzesz obrońcę i zajmujesz wszystko.",
+        "plan": "Zbijasz …Sxc3, niszczysz strukturę pionków i odpowiadasz d5 następnym ruchem — centrum staje się twoje, nie ich.",
+        "watch": "Oba odbicia stają wobec …d5. Ich zdwojone pionki są celami; twoje to taran przeciw ich słabemu centrum."
+      },
+      "c4-chase": {
+        "name": "3.c4: ściganie twojego skoczka",
+        "you": "Biali ścigają twojego skoczka i zdobywają przestrzeń hetmańską. Cofasz się i pozwalasz, by ich własny pionek stał się następnym celem.",
+        "plan": "Cofasz …Sb6, zapraszasz c5, a potem uderzasz w nadciągnięty łańcuch przez …b6 i presję …Gb7 na słabości.",
+        "watch": "Pionek na c5 wygląda dumnie, ale się ugina: …b6 go podważa, a goniec na b7 obserwuje całą przekątną."
+      },
+      "nf3-exchange": {
+        "name": "4.Sf3: test wymiany",
+        "you": "Biali rozwijają się i pytają, jak bierzesz na e5. Twoja wymiana …dxe5 otwiera centrum dla twoich gońców, nie dla ich.",
+        "plan": "Zbijasz …dxe5. Jeśli Sxe5, następuje skorupa Kengisa …g6; jeśli dxe5, twój goniec przypina i uderza w słabego pionka.",
+        "watch": "Ty decydujesz, które odbicie ukarać: zły wybór wchodzi w twoje przygotowane struktury …g6 lub …Gg4."
+      },
+      "kengis": {
+        "name": "5.Sxe5: spotkaj Kengisa",
+        "you": "Biali odbijają skoczkiem i utrzymują wysunięcie. Twój fianchetto …g6 to nowoczesna odpowiedź Burgessa: skoczek jest celem, nie trofeum.",
+        "plan": "Zagrywasz …g6, ustawiasz gońca za nim i kwestionujesz skoczka przez …Sd7 oraz przełomy …c5 na własnych warunkach.",
+        "watch": "Nigdy nie chwytaj zbyt wcześnie sztuczkami …Sxe5: najpierw …c6 utrzymuje skoczka w ryzach, a centrum jest twoje do przełamania."
+      },
+      "dxe5-pin": {
+        "name": "5.dxe5: odbicie pionkiem",
+        "you": "Biali odbijają pionkiem i utrzymują ucisk na twoją pozycję. Twoje przypięcie …Gg4 sprawia, że ten pionek jest słaby, nie dumny.",
+        "plan": "Przypinasz …Gg4, wymieniasz na f3 i grasz …e6: pionek e5 traci obrońców szybciej, niż ty tracisz przestrzeń.",
+        "watch": "Nie graj tu automatycznego …g6 — Burgess ostrzega, że 6.Gc4 c6 7.Sc3 sprawia, iż wersja z przypięciem jest właściwą kolejnością."
+      },
+      "bc4-kengis": {
+        "name": "6.Gc4: atak na skorupę",
+        "you": "Biali rozwijają gońca i patrzą na twojego skoczka oraz f7. Twoje solidne …c6 pokrywa d5 i przygotowuje przełom centralny.",
+        "plan": "Zagrywasz …c6, roszujesz za fianchettem i spotykasz Te1 przez …O-O oraz …Ge6 — skorupa Kengisa utrzymuje wszystko.",
+        "watch": "Ich goniec wygląda aktywnie, ale niczego realnego nie atakuje; twój późniejszy przełom …c5 sprawi, że cofnie się ze stratą tempa."
+      },
+      "bxc3-centre": {
+        "name": "4.bxc3: chwytaj centrum",
+        "you": "Biali otwierają plik b, ale osłabiają c3 i centrum. Twoje …d5 zajmuje wszystko, co biali właśnie poluzowali.",
+        "plan": "Zagrywasz …d5 i …c5, uderzając w d4, nim się ustabilizuje. Ich zdwojone pionki stają się celami, twoje murem.",
+        "watch": "Plik c wygląda dla nich otwarty, ale twoje przełomy centralne przychodzą pierwsze: …c5 trafia, nim przybędą ich wieże."
+      },
+      "dxc3-centre": {
+        "name": "4.dxc3: otwarta strona hetmańska",
+        "you": "Biali odbijają ku centrum i otwierają linie, ale twoje …d5 przyjmuje wyzwanie, zanim ich figury się skoordynują.",
+        "plan": "Zagrywasz …d5 i …c6, a potem ekspandujesz hetmańsko przez …b5 i …c5, podczas gdy ich król wciąż decyduje, gdzie zamieszkać.",
+        "watch": "Ich Hf3 wygląda agresywnie, ale traci tempo; twoja większość hetmańska przybywa szybciej niż ich pomysły królewskie."
+      },
+      "chase-bc4": {
+        "name": "Gc4: pościg trwa",
+        "you": "Biali rozwijają gońca i dalej ścigają twojego skoczka. Twoje …e6 wspiera skoczka na d5 i przygotowuje przełomy …f6.",
+        "plan": "Zagrywasz …e6. Skoczek pozostaje elastyczny na d5, a taktyki …Sxc3 nadchodzą w momencie, gdy biali zaangażują Sc3.",
+        "watch": "c5 wygląda mocno, ale ugina się pod …b6: twój goniec na b7 będzie obserwował całą osłabioną stronę hetmańską."
+      },
+      "chase-nc3": {
+        "name": "Sc3: pościg się angażuje",
+        "you": "Biali angażują Sc3 w pościgu zamiast rozwijać Gc4. Twoje …e6 trzyma każde centralne zbicie gotowe do gry.",
+        "plan": "Zagrywasz …e6, a potem …Sxc3, gdy nadejdzie d4: zdwojone pionki są celami, a …b6 następnie podważa c5.",
+        "watch": "d4 wygląda na sens pościgu, ale …Sxc3 bxc3 pozostawia ich centrum twoim stałym celem."
+      },
+      "nc3-alt": {
+        "name": "4.Sc3: zbij obrońcę",
+        "you": "Biali bronią klina przez Sc3 zamiast Sf3. Twoja synteza …Sxc3 bxc3 dxe5! wygrywa wyścig o centrum od razu.",
+        "plan": "Zbijasz …Sxc3 i uderzasz …dxe5: zdwojone pionki zostają w tyle, podczas gdy twoje figury lądują w centrum jako pierwsze.",
+        "watch": "Żadna książka nie omawia 4.Sc3 dogłębnie: spójny pomysł …Sxc3 dxe5 jest tu bezpieczną odpowiedzią repertuarową."
+      },
+      "c4-kengis": {
+        "name": "6.c4: przyciskanie Kengisa",
+        "you": "Biali przyciskają przez c4 zamiast rozwijać Gc4. Twój odwrót …Sb6 zaprasza nadciągnięcie i patrzy na c4.",
+        "plan": "Zagrywasz …Sb6. Po Ge3 Gg7 Sc3 c5! centrum przełamuje się w terminie, a sąsiedzi dxe5 padają po kolei.",
+        "watch": "c4-c5 wygląda miażdżąco, ale ugina się pod …b6: łańcuch pionków zbudowany przez białych staje się twoim celem dźwigni."
+      },
+      "nd2-kengis": {
+        "name": "Sd2: spokojne wyzwanie",
+        "you": "Biali kwestionują skoczka cicho przez Sd2 zamiast Te1. Twoja roszada …O-O najpierw kończy skorupę Kengisa.",
+        "plan": "Roszujesz …O-O, a potem …Sd7 i …c5 kwestionują e5 według twojego harmonogramu — skoczek cofa się dokładnie wtedy, gdy ty wybierzesz.",
+        "watch": "Sf3 następnym ruchem wygląda naturalnie, ale wchodzi w presję …c5 dxe5: twój przełom centralny przybywa, zanim ich figury się skoordynują."
+      },
+      "re1-kengis": {
+        "name": "Te1: podniesienie wieży",
+        "you": "Biali podnoszą wieżę na e1 i wprost pytają o e5. Twoja roszada …O-O utrzymuje skorupę i bitwę o tempo po twojej stronie.",
+        "plan": "Roszujesz …O-O. Po Gb3 Ge6 struktura Kengisa stoi kompletna: skoczek zakwestionowany, przełom centralny przygotowany.",
+        "watch": "Te1 wygląda groźnie, ale atakuje pionka bronionego pomysłami …g6: roszada najpierw całkowicie ignoruje wpatrywanie się."
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "variations": {
+    "alekhine": {
+      "root": {
+        "you": "Vous ne craignez pas le pion e5 en coin : vous l’avez invité. Votre cavalier recule en d5 et votre contre-jeu au centre décide du milieu de partie.",
+        "plan": "Vous sapeez le coin avec …d6 et …dxe5, puis vous combattez le centre avec …g6, …c6 et des idées de …c5. Leur espace est un prêt assorti d’intérêts."
+      },
+      "e5-wedge": {
+        "name": "2.e5 : le coin que vous vouliez",
+        "you": "Les Blancs poussent e5 et revendiquent de l’espace, mais le pion n’a pas encore de défenseurs. Votre cavalier recule avec un poison plein de tempo.",
+        "plan": "Vous reculez …Cd5, attaquez le pion et osez les Blancs à défendre un coin que vos pièces saperont coup après coup.",
+        "watch": "Le pion semble fort, mais chaque défenseur de e5 coûte aux Blancs un tempo que vous dépenserez en contre-jeu."
+      },
+      "d4-main": {
+        "name": "3.d4 : le défi classique",
+        "you": "Les Blancs construisent le centre complet avec d4. Votre réponse revendique les mêmes cases : d’abord …d6, puis l’échange de pions.",
+        "plan": "Vous jouez …d6, soutenez l’attaque contre e5, et après dxe5 vos pièces se déversent dans le centre abandonné par les Blancs.",
+        "watch": "Si les Blancs défendent e5 pour toujours, vous gagnez la guerre des tempos ; l’échange …dxe5 s’accompagne toujours du développement."
+      },
+      "nc3-capture": {
+        "name": "3.Cc3 : défendez-le ou perdez-le",
+        "you": "Les Blancs défendent le cavalier du coin au lieu de construire le centre. Vous prenez simplement le défenseur et occupez tout.",
+        "plan": "Vous capturez …Cxc3, détruisez la structure de pions et répondez d5 ensuite : le centre devient le vôtre, pas le leur.",
+        "watch": "Les deux recaptures affrontent …d5. Leurs pions doublés sont des cibles ; les vôtres sont un bélier contre leur centre faible."
+      },
+      "c4-chase": {
+        "name": "3.c4 : à la poursuite de votre cavalier",
+        "you": "Les Blancs chassent votre cavalier et gagnent de l’espace à la dame. Vous reculez et laissez leur propre pion devenir la prochaine cible.",
+        "plan": "Vous reculez …Cb6, invitez c5, puis frappez la chaîne surétendue avec …b6 et la pression …Fb7 sur les faiblesses.",
+        "watch": "Le pion en c5 semble fier mais plie : …b6 le sape et le fou en b7 surveille toute la diagonale."
+      },
+      "nf3-exchange": {
+        "name": "4.Cf3 : le test de l’échange",
+        "you": "Les Blancs développent et demandent comment vous prenez en e5. Votre échange …dxe5 ouvre le centre pour vos fous, pas pour les leurs.",
+        "plan": "Vous capturez …dxe5. Si Cxe5, suit la coque Kengis …g6 ; si dxe5, votre fou cloue et frappe le pion faible.",
+        "watch": "Vous décidez quelle recapture punir : le mauvais choix entre dans vos structures préparées …g6 ou …Fg4."
+      },
+      "kengis": {
+        "name": "5.Cxe5 : rencontrez le Kengis",
+        "you": "Les Blancs recapturent avec le cavalier en gardant l’avant-poste. Votre fianchetto …g6 est la réponse moderne de Burgess : le cavalier est une cible, pas un trophée.",
+        "plan": "Vous jouez …g6, fianchettez le fou derrière, et défiez le cavalier avec …Cd7 et des ruptures …c5 à votre rythme.",
+        "watch": "Ne saisissez jamais trop tôt avec des tours de …Cxe5 : …c6 d’abord garde le cavalier honnête et le centre à votre portée."
+      },
+      "dxe5-pin": {
+        "name": "5.dxe5 : la recapture de pion",
+        "you": "Les Blancs recapturent avec le pion et gardent une emprise sur votre position. Votre clouage …Fg4 rend ce pion faible, pas fier.",
+        "plan": "Vous clouez …Fg4, échangez en f3 et jouez …e6 : le pion e5 perd des défenseurs plus vite que vous ne perdez de l’espace.",
+        "watch": "Ne jouez pas l’automatique …g6 ici : Burgess avertit que 6.Ac4 c6 7.Cc3 fait de la version avec clouage le bon ordre."
+      },
+      "bc4-kengis": {
+        "name": "6.Ac4 : attaquer la coque",
+        "you": "Les Blancs développent le fou et visent votre cavalier et f7. Votre solide …c6 couvre d5 et prépare la rupture centrale.",
+        "plan": "Vous jouez …c6, roquez derrière le fianchetto, et accueillez Te1 par …O-O et …Fe6 : la coque Kengis tient tout.",
+        "watch": "Leur fou semble actif mais n’attaque rien de réel ; votre rupture …c5 plus tard le fera reculer avec perte de tempo."
+      },
+      "bxc3-centre": {
+        "name": "4.bxc3 : prenez le centre",
+        "you": "Les Blancs ouvrent la colonne b mais affaiblissent c3 et le centre. Votre …d5 revendique tout ce que les Blancs viennent de relâcher.",
+        "plan": "Vous jouez …d5 et …c5, frappant d4 avant qu’il ne s’établisse. Leurs pions doublés deviennent des cibles, les vôtres un mur.",
+        "watch": "La colonne c semble ouverte pour eux, mais vos ruptures centrales arrivent en premier : …c5 frappe avant l’arrivée de leurs tours."
+      },
+      "dxc3-centre": {
+        "name": "4.dxc3 : flanc dame ouvert",
+        "you": "Les Blancs recapturent vers le centre et ouvrent des lignes, mais votre …d5 relève le défi avant que leurs pièces ne se coordonnent.",
+        "plan": "Vous jouez …d5 et …c6, puis vous vous étendez à la dame avec …b5 et …c5 pendant que leur roi décide encore où vivre.",
+        "watch": "Leur Df3 semble agressif mais perd du temps ; votre majorité à la dame arrive plus vite que leurs idées côté roi."
+      },
+      "chase-bc4": {
+        "name": "Ac4 : la poursuite continue",
+        "you": "Les Blancs développent le fou et continuent de chasser votre cavalier. Votre …e6 soutient le cavalier en d5 et prépare des ruptures …f6.",
+        "plan": "Vous jouez …e6. Le cavalier reste souple en d5, et les tactiques …Cxc3 arrivent dès que les Blancs engagent Cc3.",
+        "watch": "c5 semble fort mais plie à …b6 : votre fou en b7 surveillera tout le flanc dame affaibli."
+      },
+      "chase-nc3": {
+        "name": "Cc3 : la poursuite se décide",
+        "you": "Les Blancs engagent Cc3 dans la poursuite au lieu de développer Ac4. Votre …e6 garde chaque capture centrale prête à jouer.",
+        "plan": "Vous jouez …e6, puis …Cxc3 dès que d4 viendra : les pions doublés sont des cibles, et …b6 sape c5 ensuite.",
+        "watch": "d4 semble être le but de la poursuite, mais …Cxc3 bxc3 laisse leur centre comme votre cible permanente."
+      },
+      "nc3-alt": {
+        "name": "4.Cc3 : capturez le défenseur",
+        "you": "Les Blancs défendent le coin avec Cc3 au lieu de Cf3. Votre synthèse …Cxc3 bxc3 dxe5! gagne la course au centre immédiatement.",
+        "plan": "Vous capturez …Cxc3 et frappez …dxe5 : les pions doublés restent en arrière pendant que vos pièces arrivent au centre les premières.",
+        "watch": "Aucun livre ne couvre 4.Cc3 en profondeur : l’idée cohérente …Cxc3 dxe5 est la réponse sûre de répertoire ici."
+      },
+      "c4-kengis": {
+        "name": "6.c4 : presser le Kengis",
+        "you": "Les Blancs pressent avec c4 au lieu de développer Ac4. Votre retraite …Cb6 invite la surréaction et vise c4.",
+        "plan": "Vous jouez …Cb6. Après Ae3 Fg7 Cc3 c5 ! le centre se rompt selon le calendrier et les voisins de dxe5 tombent dans l’ordre.",
+        "watch": "c4-c5 semble écrasant mais plie à …b6 : la chaîne de pions des Blancs devient votre cible de levier."
+      },
+      "nd2-kengis": {
+        "name": "Cd2 : le défi tranquille",
+        "you": "Les Blancs défient le cavalier tranquillement avec Cd2 au lieu de Te1. Votre roque …O-O complète d’abord la coque Kengis.",
+        "plan": "Vous roquez …O-O, puis …Cd7 et …c5 défient e5 selon votre horaire : le cavalier recule exactement quand vous le choisissez.",
+        "watch": "Cf3 ensuite semble naturel mais entre dans la pression …c5 dxe5 : votre rupture centrale arrive avant la coordination de leurs pièces."
+      },
+      "re1-kengis": {
+        "name": "Te1 : la montée de la tour",
+        "you": "Les Blancs montent la tour en e1 et demandent directement à propos de e5. Votre roque …O-O garde la coque et la bataille des tempos pour vous.",
+        "plan": "Vous roquez …O-O. Après Ab3 Fe6 la structure Kengis est complète : cavalier défié, rupture centrale préparée.",
+        "watch": "Te1 semble menaçant mais attaque un pion défendu par des idées …g6 : roquer d’abord ignore le regard complètement."
+      }
+    }
+  }
+}

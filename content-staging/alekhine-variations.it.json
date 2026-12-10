@@ -1,0 +1,106 @@
+{
+  "variations": {
+    "alekhine": {
+      "root": {
+        "you": "Non temi il cuneo e5: lo hai invitato tu. Il tuo cavallo torna in d5 e il tuo controgioco centrale decide il mediogioco.",
+        "plan": "Spezzi il cuneo con …d6 e …dxe5, poi combatti per il centro con …g6, …c6 e idee di …c5. Il loro spazio è un prestito con interessi in scadenza."
+      },
+      "e5-wedge": {
+        "name": "2.e5: il cuneo che volevi",
+        "you": "Il Bianco spinge e5 e reclama spazio, ma il pedone non ha ancora difensori. Il tuo cavallo indietreggia con veleno che guadagna tempo.",
+        "plan": "Indietreggi …Cd5, attacchi il pedone e sfidi il Bianco a difendere un cuneo che i tuoi pezzi mineranno mossa dopo mossa.",
+        "watch": "Il pedone sembra forte, ma ogni difensore di e5 costa al Bianco un tempo che spenderai in controgioco."
+      },
+      "d4-main": {
+        "name": "3.d4: la sfida classica",
+        "you": "Il Bianco costruisce il centro completo con d4. La tua risposta rivendica le stesse case: prima …d6, poi lo scambio di pedoni.",
+        "plan": "Giochi …d6, sostieni l’attacco a e5, e dopo dxe5 i tuoi pezzi si riversano nel centro che il Bianco ha lasciato libero.",
+        "watch": "Se il Bianco difende e5 per sempre vinci la guerra dei tempi; lo scambio …dxe5 arriva sempre con sviluppo."
+      },
+      "nc3-capture": {
+        "name": "3.Cc3: difendilo o perdilo",
+        "you": "Il Bianco difende il cavallo del cuneo invece di costruire il centro. Tu semplicemente prendi il difensore e occupi tutto.",
+        "plan": "Catturi …Cxc3, rompi la struttura pedonale e rispondi d5 subito dopo: il centro diventa tuo, non loro.",
+        "watch": "Entrambe le ricatture affrontano …d5. I loro pedoni doppiati sono bersagli; i tuoi sono un ariete contro il loro centro debole."
+      },
+      "c4-chase": {
+        "name": "3.c4: l’inseguimento del cavallo",
+        "you": "Il Bianco insegue il tuo cavallo e conquista spazio di donna. Indietreggi e lasci che il loro stesso pedone diventi il prossimo bersaglio.",
+        "plan": "Indietreggi …Cb6, inviti c5, poi colpisci la catena sovraestesa con …b6 e la pressione …Ab7 sulle debolezze.",
+        "watch": "Il pedone in c5 sembra orgoglioso ma si piega: …b6 lo mina e l’alfiere in b7 sorveglia tutta la diagonale."
+      },
+      "nf3-exchange": {
+        "name": "4.Cf3: la prova dello scambio",
+        "you": "Il Bianco si sviluppa e chiede come prendi su e5. Il tuo scambio …dxe5 apre il centro per i tuoi alfieri, non per i loro.",
+        "plan": "Catturi …dxe5. Se Cxe5, segue la corazza Kengis …g6; se dxe5, il tuo alfiere inchioda e colpisce il pedone debole.",
+        "watch": "Decidi tu quale ricattura punire: la scelta sbagliata entra nelle tue strutture preparate …g6 o …Ag4."
+      },
+      "kengis": {
+        "name": "5.Cxe5: incontra il Kengis",
+        "you": "Il Bianco ricattura con il cavallo e mantiene l’avamposto. Il tuo fianchetto …g6 è la risposta moderna di Burgess: il cavallo è un bersaglio, non un trofeo.",
+        "plan": "Giochi …g6, fianchetti l’alfiere dietro di esso, e sfidi il cavallo con …Cd7 e rotture …c5 alle tue condizioni.",
+        "watch": "Non arraffare mai troppo presto con trucchi …Cxe5: prima …c6 tiene onesto il cavallo e il centro alla tua portata."
+      },
+      "dxe5-pin": {
+        "name": "5.dxe5: la ricattura di pedone",
+        "you": "Il Bianco ricattura con il pedone e mantiene una morsa sulla tua posizione. La tua inchiodatura …Ag4 rende quel pedone debole, non orgoglioso.",
+        "plan": "Inchiodi …Ag4, scambi su f3 e giochi …e6: il pedone e5 perde difensori più in fretta di quanto tu perda spazio.",
+        "watch": "Non giocare l’automatico …g6 qui: Burgess avverte che 6.Ac4 c6 7.Cc3 rende la versione con inchiodatura l’ordine corretto."
+      },
+      "bc4-kengis": {
+        "name": "6.Ac4: attaccare la corazza",
+        "you": "Il Bianco sviluppa l’alfiere e guarda il tuo cavallo e f7. Il tuo solido …c6 copre d5 e prepara la rottura centrale.",
+        "plan": "Giochi …c6, arrochi dietro al fianchetto, e accogli Te1 con …O-O e …Ae6: la corazza Kengis tiene tutto.",
+        "watch": "Il loro alfiere sembra attivo ma non attacca nulla di reale; la tua rottura …c5 dopo lo farà ritirare perdendo tempo."
+      },
+      "bxc3-centre": {
+        "name": "4.bxc3: afferra il centro",
+        "you": "Il Bianco apre la colonna b ma indebolisce c3 e il centro. Il tuo …d5 reclama tutto ciò che il Bianco ha appena allentato.",
+        "plan": "Giochi …d5 e …c5, colpendo d4 prima che si stabilisca. I loro pedoni doppiati diventano bersagli, i tuoi un muro.",
+        "watch": "La colonna c sembra aperta per loro, ma le tue rotture centrali arrivano prima: …c5 colpisce prima che arrivino le loro torri."
+      },
+      "dxc3-centre": {
+        "name": "4.dxc3: ala di donna aperta",
+        "you": "Il Bianco ricattura verso il centro e apre le linee, ma il tuo …d5 accoglie la sfida prima che i loro pezzi si coordinino.",
+        "plan": "Giochi …d5 e …c6, poi ti espandi di donna con …b5 e …c5 mentre il loro re decide ancora dove vivere.",
+        "watch": "La loro Df3 sembra aggressiva ma perde tempo; la tua maggioranza di donna arriva prima delle loro idee di re."
+      },
+      "chase-bc4": {
+        "name": "Ac4: l’inseguimento continua",
+        "you": "Il Bianco sviluppa l’alfiere e continua a inseguire il tuo cavallo. Il tuo …e6 sostiene il cavallo in d5 e prepara rotture …f6.",
+        "plan": "Giochi …e6. Il cavallo resta flessibile in d5, e le tattiche …Cxc3 arrivano nel momento in cui il Bianco impegna Cc3.",
+        "watch": "c5 sembra forte ma si piega a …b6: il tuo alfiere in b7 sorveglierà tutta l’ala di donna indebolita."
+      },
+      "chase-nc3": {
+        "name": "Cc3: l’inseguimento si impegna",
+        "you": "Il Bianco impegna Cc3 nell’inseguimento invece di sviluppare Ac4. Il tuo …e6 tiene pronta ogni cattura centrale da giocare.",
+        "plan": "Giochi …e6, poi …Cxc3 quando arriva d4: i pedoni doppiati sono bersagli, e …b6 mina c5 subito dopo.",
+        "watch": "d4 sembra il punto dell’inseguimento, ma …Cxc3 bxc3 lascia il loro centro come tuo bersaglio permanente."
+      },
+      "nc3-alt": {
+        "name": "4.Cc3: cattura il difensore",
+        "you": "Il Bianco difende il cuneo con Cc3 invece di Cf3. La tua sintesi …Cxc3 bxc3 dxe5! vince subito la corsa per il centro.",
+        "plan": "Catturi …Cxc3 e colpisci …dxe5: i pedoni doppiati restano indietro mentre i tuoi pezzi atterrano al centro per primi.",
+        "watch": "Nessun libro copre 4.Cc3 a fondo: l’idea coerente …Cxc3 dxe5 è la risposta sicura di repertorio qui."
+      },
+      "c4-kengis": {
+        "name": "6.c4: stringere il Kengis",
+        "you": "Il Bianco stringe con c4 invece di sviluppare Ac4. La tua ritirata …Cb6 invita la sovraestensione e guarda c4.",
+        "plan": "Giochi …Cb6. Dopo Ae3 Ag7 Cc3 c5! il centro si rompe in orario e i vicini di dxe5 cadono in ordine.",
+        "watch": "c4-c5 sembra schiacciante ma si piega a …b6: la catena di pedoni del Bianco diventa il tuo bersaglio di leva."
+      },
+      "nd2-kengis": {
+        "name": "Cd2: la sfida silenziosa",
+        "you": "Il Bianco sfida il cavallo in silenzio con Cd2 invece di Te1. Il tuo arrocco …O-O completa prima la corazza Kengis.",
+        "plan": "Arrochi …O-O, poi …Cd7 e …c5 sfidano e5 secondo il tuo programma: il cavallo indietreggia esattamente quando scegli tu.",
+        "watch": "Cf3 subito dopo sembra naturale ma entra nella pressione …c5 dxe5: la tua rottura centrale arriva prima che i loro pezzi si coordinino."
+      },
+      "re1-kengis": {
+        "name": "Te1: la salita della torre",
+        "you": "Il Bianco sale con la torre in e1 e chiede di e5 direttamente. Il tuo arrocco …O-O mantiene la corazza e la battaglia dei tempi è tua.",
+        "plan": "Arrochi …O-O. Dopo Ab3 Ae6 la struttura Kengis è completa: cavallo sfidato, rottura centrale preparata.",
+        "watch": "Te1 sembra minacciosa ma attacca un pedone difeso da idee …g6: arroccare prima ignora completamente lo sguardo."
+      }
+    }
+  }
+}

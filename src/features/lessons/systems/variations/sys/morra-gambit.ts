@@ -237,8 +237,8 @@ export const variations: SystemVariations = {
       line: 'e4 c5 d4 cxd4 c3 dxc3 Nxc3 e6 Bc4 a6 Nf3 b5 Bb3 d6 O-O Nc6 Qe2 Ra7',
       name: l('…Ra7: the rook-first Chicago', '…Ta7: el Chicago con torre primero'),
       you: l(
-        'They start the rook lift before completing development. Their king is stuck, and the a6–b5 chain is already loose.',
-        'Inician la maniobra de torre antes de completar el desarrollo. Su rey queda atascado y la cadena a6–b5 está floja.',
+        'You spot their rook lift starting before development finishes. Their king is stuck, and the a6-b5 chain is already loose.',
+        'Ves que su torre empieza a subir antes de completar el desarrollo. Su rey está atascado y la cadena a6-b5 ya está floja.',
       ),
       plan: l(
         'You play Be3 and centralise. Be ready for Na4 or Nb5 sacrifices that open the a4–e8 diagonal before castling.',
