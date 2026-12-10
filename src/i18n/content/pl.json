@@ -15689,6 +15689,200 @@
         "7": "Gxd8! wykorzystuje przypięcie. Po …Rxd8 czarny król stracił schronienie, a Sd2 atakuje wysuniętego skoczka, nim zdąży uciec. Tymczasowe chwycenie pionka przez czarne staje się katastrofą bezpieczeństwa króla i rozwoju.",
         "9": "Gd2! rozwija się, uderzając hetmana. Po jej odwrocie f4 wspiera centrum i przygotowuje e4. Masz pionka mniej, ale jesteś do przodu w czasie, przestrzeni i celach — dokładnie układ Trompowskiego."
       }
+    },
+    "berlin-setup": {
+      "title": "Buduj Mur Berliński",
+      "intro": "Zagraj Berlin ręcznie: kontratakuj e4, zaakceptuj końcówkę bez hetmanów i naucz się dwóch ważnych odgałęzień antykońcówkowych, których białe używają, by jej uniknąć.",
+      "steps": [
+        "To jest końcówka Muru Berlińskiego: bez hetmanów, zdwojone pionki c, król, który nie może roszować — oraz para gońców i bardzo mało celów. Białe mają zdrowszą większość; czarne mają figury. Teraz zbuduj to sam.",
+        "Zagraj Mur Berliński przeciw głównej linii 5.d4 — podążaj za strzałkami i powodami.",
+        "Teraz z pamięci. Ten sam kontratak, ta sama końcówka bez hetmanów, bez strzałek.",
+        "Białe właśnie zagrały 5.d4. Dlaczego …Sd6 jest ruchem berlińskim?",
+        "Białe właśnie zajęły centrum przez d4 w Berlinie Otwartym. Dlaczego …Gf6 pasuje do pozycji?",
+        "Białe wybierają 5.Te1, by uniknąć końcówki. Podążaj za strzałkami do tabiji Otwartego Berlina.",
+        "Otwarty Berlin z pamięci: cofnij się, zablokuj linię, wymień się, roszuj, uderz w wieżę.",
+        "Białe grają 4.d4 natychmiast. Z pamięci: bierz skoczkiem, uderz gońca przez …c6, a potem odbuduj centrum.",
+        "Zbudowałeś Berlin na trzy sposoby. Przeciw 5.d4 wchodzisz w Mur; przeciw 5.Te1 rozwijasz się i roszujesz, nim uderzysz w wieżę; przeciw 4.d4 taktyczna sekwencja …Sxd4 i …c6 trzyma białe w ryzach."
+      ],
+      "why": {
+        "3": "…Sd6! atakuje Gb5, wychodząc z niebezpieczeństwa. Zbijanie natomiast na d4 pozwala Te1 z paskudnym przypięciem: skoczek jest przywiązany do króla, a białe wygrywają bitwę centralną.",
+        "4": "Wieża na e5 jest aktywna, ale luźna. …Gf6! od razu ją kwestionuje, więc białe muszą zużyć tempo na jej przesunięcie, podczas gdy czarne już roszowały i rozwinęły każdą figurę królewską."
+      },
+      "options": {
+        "3": [
+          "Ratuje skoczka z tempem na gońcu i unika przypięcia na linii e",
+          "Przygotowuje roszadę hetmańską, zanim centrum się otworzy",
+          "Wygrywa pionka d4, bo białe nie mogą go ponownie obronić"
+        ],
+        "4": [
+          "Atakuje odsłoniętą wieżę, dopełniając harmonijny rozwój czarnych",
+          "Od razu wygrywa pionka d4, bo białe nie mają jak go obronić",
+          "Przygotowuje ukrycie gońca na g7 i oddanie centrum"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Spotkaj e4 w centrum. Berlin zaczyna się od klasycznej symetrii, nie od pasywnej obrony.",
+          "3": "Rozwijaj i broń e5. Skoczek daje też białym cel Ruy Lopeza na c6.",
+          "5": "Kontratakuj e4 od razu. To jest Berlin: kwestionujesz centrum białych zamiast zużywać ruch na …a6.",
+          "7": "Bierz pionka. Białe roszowały, więc przypięcie na linii e jest opanowywalne, a centrum musi się wykazać.",
+          "9": "Cofnij się na d6 z tempem na gońcu. Nie zbijaj na d4 i nie przypinaj własnego skoczka do króla.",
+          "11": "Odbijaj ku centrum. Akceptujesz zdwojone pionki c i zachowujesz parę gońców jako długoterminową kompensację.",
+          "13": "Centralizuj skoczka na f5. Kontroluje kluczowe pola i trzyma pionka e5 białych pod obserwacją.",
+          "15": "Odbijaj królem. Utrata roszady jest tu bezpieczna, bo hetmany właśnie opuściły planszę.",
+          "17": "Rozwijaj gońca i przygotuj trasę króla. Końcówka to konkurs manewrowy, nie wyścig do mata."
+        },
+        "2": {
+          "1": "Spotkaj e4 w centrum. Berlin zaczyna się od klasycznej symetrii, nie od pasywnej obrony.",
+          "3": "Rozwijaj i broń e5. Skoczek daje też białym cel Ruy Lopeza na c6.",
+          "5": "Kontratakuj e4 od razu. To jest Berlin: kwestionujesz centrum białych zamiast zużywać ruch na …a6.",
+          "7": "Bierz pionka. Białe roszowały, więc przypięcie na linii e jest opanowywalne, a centrum musi się wykazać.",
+          "9": "Cofnij się na d6 z tempem na gońcu. Nie zbijaj na d4 i nie przypinaj własnego skoczka do króla.",
+          "11": "Odbijaj ku centrum. Akceptujesz zdwojone pionki c i zachowujesz parę gońców jako długoterminową kompensację.",
+          "13": "Centralizuj skoczka na f5. Kontroluje kluczowe pola i trzyma pionka e5 białych pod obserwacją.",
+          "15": "Odbijaj królem. Utrata roszady jest tu bezpieczna, bo hetmany właśnie opuściły planszę.",
+          "17": "Rozwijaj gońca i przygotuj trasę króla. Końcówka to konkurs manewrowy, nie wyścig do mata."
+        },
+        "5": {
+          "1": "Najpierw zajmij centrum. Berlin wciąż zaczyna się od klasycznego rozwoju.",
+          "3": "Broń e5, rozwijając hetmańskiego skoczka.",
+          "5": "Atakuj e4, nim białe zdążą wygodnie je chronić.",
+          "7": "Przyjmij pionka. Otwarty Berlin każe białym udowodnić, że linia e liczy się bardziej niż centrum.",
+          "9": "Cofnij odsłoniętego skoczka. Atakuje gońca i trzyma twojego króla z dala od trwałych przypięć.",
+          "11": "Zablokuj linię e i dokończ królewską skorupę. Bezpieczeństwo jest przed odzyskiwaniem materiału.",
+          "13": "Zbij skoczka, gdy zostanie zaoferowany. Upraszczasz, podczas gdy biała wieża zajmuje otwartą linię.",
+          "15": "Roszuj z przypięcia. Król opuszcza linię, nim białe zdążą zbudować na niej presję.",
+          "17": "Atakuj wieżę przez …Gf6. Czarne są w pełni rozwinięte i nie muszą już bronić się biernie."
+        },
+        "6": {
+          "1": "Najpierw zajmij centrum. Berlin wciąż zaczyna się od klasycznego rozwoju.",
+          "3": "Broń e5, rozwijając hetmańskiego skoczka.",
+          "5": "Atakuj e4, nim białe zdążą wygodnie je chronić.",
+          "7": "Przyjmij pionka. Otwarty Berlin każe białym udowodnić, że linia e liczy się bardziej niż centrum.",
+          "9": "Cofnij odsłoniętego skoczka. Atakuje gońca i trzyma twojego króla z dala od trwałych przypięć.",
+          "11": "Zablokuj linię e i dokończ królewską skorupę. Bezpieczeństwo jest przed odzyskiwaniem materiału.",
+          "13": "Zbij skoczka, gdy zostanie zaoferowany. Upraszczasz, podczas gdy biała wieża zajmuje otwartą linię.",
+          "15": "Roszuj z przypięcia. Król opuszcza linię, nim białe zdążą zbudować na niej presję.",
+          "17": "Atakuj wieżę przez …Gf6. Czarne są w pełni rozwinięte i nie muszą już bronić się biernie."
+        },
+        "7": {
+          "1": "Spotkaj e4 symetrycznie. Odgałęzienie z natychmiastowym d4 wciąż zaczyna się od klasycznego centrum.",
+          "3": "Rozwijaj i broń e5, nim białe przyspieszą walkę centralną.",
+          "5": "Atakuj e4. Nawet gdy białe wybiorą natychmiastowe d4, berliński skoczek jest twoim kontratakiem.",
+          "7": "Zbij skoczkiem pionka d4. Ten taktyczny kontratak to zalecana przez Roiza odpowiedź.",
+          "9": "Zagraj …c6 przed odbiciem. Goniec zostaje zaatakowany jako pierwszy, więc białe nie mogą po prostu zachować dodatkowej figury.",
+          "11": "Teraz odbij na d4. Materiał jest równy, a twoja centralna masa pionków staje się nowym pytaniem.",
+          "13": "Odpowiedz przez …d5. Pionek atakuje gońca i nie pozwala białym skonsolidować centrum.",
+          "15": "Odbij pionkiem c i zachowaj dwa połączone pionki centralne.",
+          "17": "Rozwijaj gońca, by król mógł wreszcie opuścić centrum.",
+          "19": "Roszuj. Twoje centralne pionki są szerokie, ale król musi być bezpieczny, nim pójdą dalej."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Białe zajmują centrum i otwierają linie hetmanowi i gońcowi; twoja odpowiedź musi od razu dzielić centrum.",
+          "2": "Białe rozwijają się i atakują e5, więc twój skoczek broni pionka, rozwijając się.",
+          "4": "Goniec Ruy Lopeza naciska c6 i pośrednio e5; Berlin ignoruje zagrożenie i kontratakuje e4.",
+          "6": "Białe roszują i zostawiają e4 en prise, zapraszając do Otwartego Berlina zamiast bronić biernie.",
+          "8": "Białe wyzywają skoczka i otwierają centrum; …Sd6 trzyma figurę bezpiecznie, bez wpadania w przypięcie na linii e.",
+          "10": "Białe wymieniają gońca za skoczka, by uszkodzić twoją strukturę hetmańską; w zamian otrzymujesz parę gońców.",
+          "12": "Białe odzyskują centralnego pionka i ustalają zajmujący przestrzeń klin na e5.",
+          "14": "Białe wymuszają wymianę hetmanów. Punkt jest strukturalny: twój król traci roszadę, nie życie.",
+          "16": "Białe rozwijają się ku centrum i przygotowują presję wieży; twój goniec wreszcie opuszcza swoje pole startowe."
+        },
+        "2": {
+          "0": "Białe zajmują centrum i otwierają linie hetmanowi i gońcowi; twoja odpowiedź musi od razu dzielić centrum.",
+          "2": "Białe rozwijają się i atakują e5, więc twój skoczek broni pionka, rozwijając się.",
+          "4": "Goniec Ruy Lopeza naciska c6 i pośrednio e5; Berlin ignoruje zagrożenie i kontratakuje e4.",
+          "6": "Białe roszują i zostawiają e4 en prise, zapraszając do Otwartego Berlina zamiast bronić biernie.",
+          "8": "Białe wyzywają skoczka i otwierają centrum; …Sd6 trzyma figurę bezpiecznie, bez wpadania w przypięcie na linii e.",
+          "10": "Białe wymieniają gońca za skoczka, by uszkodzić twoją strukturę hetmańską; w zamian otrzymujesz parę gońców.",
+          "12": "Białe odzyskują centralnego pionka i ustalają zajmujący przestrzeń klin na e5.",
+          "14": "Białe wymuszają wymianę hetmanów. Punkt jest strukturalny: twój król traci roszadę, nie życie.",
+          "16": "Białe rozwijają się ku centrum i przygotowują presję wieży; twój goniec wreszcie opuszcza swoje pole startowe."
+        },
+        "5": {
+          "0": "Białe zajmują przestrzeń centralną; twoja odpowiedź musi ją od razu zakwestionować.",
+          "2": "Białe atakują e5 i rozwijają królewskiego skoczka.",
+          "4": "Białe używają przypięcia Ruy Lopeza, ale twój skoczek wciąż atakuje e4.",
+          "6": "Białe roszują i zapraszają do zbicia na e4.",
+          "8": "Białe wybierają Te1, by uniknąć końcówki i wywrzeć natychmiastową presję na odsłoniętego skoczka.",
+          "10": "Białe wygrywają pionka e5 i otwierają linię przeciw twojemu królowi; …Ge7 blokuje taktykę.",
+          "12": "Białe zachowują gońca, cofając go do domu i oddając czas, by utrzymać figurę.",
+          "14": "Białe odbijają wieżą i centralizują ją, ale wieża może stać się celem.",
+          "16": "Białe zajmują centrum przez d4; twój goniec od razu używa nowego celu na e5."
+        },
+        "6": {
+          "0": "Białe zajmują przestrzeń centralną; twoja odpowiedź musi ją od razu zakwestionować.",
+          "2": "Białe atakują e5 i rozwijają królewskiego skoczka.",
+          "4": "Białe używają przypięcia Ruy Lopeza, ale twój skoczek wciąż atakuje e4.",
+          "6": "Białe roszują i zapraszają do zbicia na e4.",
+          "8": "Białe wybierają Te1, by uniknąć końcówki i wywrzeć natychmiastową presję na odsłoniętego skoczka.",
+          "10": "Białe wygrywają pionka e5 i otwierają linię przeciw twojemu królowi; …Ge7 blokuje taktykę.",
+          "12": "Białe zachowują gońca, cofając go do domu i oddając czas, by utrzymać figurę.",
+          "14": "Białe odbijają wieżą i centralizują ją, ale wieża może stać się celem.",
+          "16": "Białe zajmują centrum przez d4; twój goniec od razu używa nowego celu na e5."
+        },
+        "7": {
+          "0": "Białe zajmują centrum i pytają, jak odpowiesz.",
+          "2": "Białe rozwijają się, atakując e5.",
+          "4": "Białe przypinają obrońcę e5 gońcem Ruy Lopeza.",
+          "6": "Białe grają d4 natychmiast, mając nadzieję, że otwarcie stanie się ćwiczeniem w chwytaniu pionków.",
+          "8": "Białe zbijają twojego skoczka i spodziewają się zostać figurę do przodu; …c6 atakuje gońca, nim ucieknie.",
+          "10": "Białe ratują gońca aktywnie, ale muszą uważać na skoczka na d4 i napięcie centralne.",
+          "12": "Białe roszują, nim rozwiążą centrum; twój kontratak …d5 przybywa natychmiast.",
+          "14": "Białe wymieniają się na d5, by zmniejszyć masę centralną.",
+          "16": "Białe cofają gońca i zachowują go, oddając ci szerokie centrum.",
+          "18": "Białe używają linii e, nim zroszujesz; dokończ rozwój bez paniki."
+        }
+      }
+    },
+    "berlin-1": {
+      "title": "Utrzymaj końcówkę berlińską",
+      "intro": "Mur nie jest sztuczką. To struktura końcówkowa: zrozum parę gońców, trasy króla, powściągliwość królewską i wyzwalający przełom …c5.",
+      "steps": [
+        "Atuty białych są widoczne: klin e5, zdrowa większość królewska i twój niezroszowany król. Atuty czarnych są cichsze, ale prawdziwe: dwaj gońce, żadna słabość pionkowa do natychmiastowego ataku białych oraz c6 kontrolujące b5 i d5.",
+        "Dlaczego ta końcówka jest utrzymywalna mimo zdwojonych pionków c i utraty praw do roszady?",
+        "Wariant 9.Sc3 Gd7 to lekcja rozwoju. …Gd7 nie jest pasywne: zwalnia c8 dla króla lub gońca, pośrednio chroni c6 i trzyma oba gońce elastycznymi przed ich zaangażowaniem.",
+        "Po 9.Td1+ król wybiera e8. Wygląda na odsłoniętego, ale nie ma hetmanów, a linia e nie jest jeszcze decydująca. Z e8 król może później dotrzeć na d7, podczas gdy goniec f8 i wieża h8 stają się łatwiejsze do koordynacji.",
+        "Białe właśnie dały szacha przez Td1. Wybierz spokojny ruch króla.",
+        "Wariant 9.h3 Ge7 przygotowuje inną walkę. Białe chcą g4 lub wolnego ucisku królewskiego; czarne najpierw kończą rozwój przez …Ge7, a potem powstrzymują większość, nim zacznie się toczyć.",
+        "Białe są gotowe rozszerzyć się przez g4. Powstrzymaj teraz większość królewską.",
+        "Zdwojone pionki c nie są martwym drewnem. Gdy pozycja będzie stabilna, przedni pionek może ruszyć przez …c5, kwestionując centrum białych, zwalniając c6 i zmieniając „słabość” w łamacza przestrzeni.",
+        "Pozycja jest stabilna, a białe nie mają natychmiastowej taktyki. Użyj ukrytego przełomu w zdwojonych pionkach."
+      ],
+      "why": {
+        "1": "Uszkodzenie jest prawdziwe, ale statyczne. Białe nie mogą atakować obu pionków c naraz, podczas gdy gońce pokrywają długie przekątne, a czarny król jest blisko centrum. Najpierw utrzymaj; później struktura może nawet stać się bronią.",
+        "4": "…Re8! jest sednem wariantu: król schodzi z drogi, nie oddając centrum. Paniczne ruchy lub pasywna obrona tylko pomagają białym połączyć presję wieży z Sc3 i Gf4.",
+        "6": "…h5! to ruch strukturalny, nie odruch osłabiający. Utrudnia g4, ustala kontrolę ciemnych pól i daje czarnym czas na koordynację gońców, nim burza pionków w ogóle powstanie.",
+        "8": "…c5! dlatego pionek c6 ma znaczenie. Atakuje centrum z pola, które strzegło też d5 i b5; jeśli białe je zignorują, czarne zyskują przestrzeń, a gońce się budzą."
+      },
+      "options": {
+        "1": [
+          "Para gońców i brak natychmiastowych celów rekompensują uszkodzenie strukturalne",
+          "Czarne już wygrywają, bo białe nie mają większości hetmańskiej",
+          "Król na d8 jest bezpieczny, bo królowie nigdy nie mogą być aktywni w końcówkach"
+        ]
+      }
+    },
+    "berlin-2": {
+      "title": "Pułapki berlińskie i taktyczne refutacje",
+      "intro": "Berlin jest solidny, nie bezzębny. Te motywy Roiza karzą chciwość kolejności ruchów białych: przedwczesne dxe5, wypad hetmana He2 oraz wieżę, która pnie się zbyt daleko w stronę hetmańską.",
+      "steps": [
+        "Po 6.dxe5 Sxb5 7.a4 d6 8.Te1? Białe myślą, że linia e i pionek e5 to atuty. W rzeczywistości oba skoczki są gotowe: jeden skacze na d4, a jeśli zostanie zbity, drugi ląduje na e5.",
+        "Wykorzystaj przedwczesne Te1. Wygraj pionka e5 czysto.",
+        "5.He2 białych atakuje skoczka, broniąc e4. Odpowiedź berlińska jest nieintuicyjna: nie broń biernie — cofnij się przez …Sg5!? i zaproś białe do chwytania e5.",
+        "Użyj berlińskiego kontrataku. Cofnij skoczka, a potem uderz hetmana białych po Sxe5.",
+        "Białe próbowały kopnąć skoczka d4 przez c3. Znajdź pole, które ignoruje groźbę i inwazjuje obóz.",
+        "Wieża białych dotarła na a7 w końcówce Muru, ale aktywność to nie bezpieczeństwo. Król czarnych może kroczyć ku stronie hetmańskiej, podczas gdy goniec na b7 kontroluje pole a8.",
+        "Zepchnij wieżę a7 do narożnika. Przybliż króla, a potem wyzywaj wieżę wzdłuż linii a."
+      ],
+      "why": {
+        "1": "…Sbd4! atakuje skoczka na f3. Jeśli białe wymienią, …Sxe5 usuwa wysuniętego pionka drugim skoczkiem. Czarne nie tylko odzyskują materiał — centrum znika, a figury stają się aktywne.",
+        "3": "…Sg5!? utrzymuje figurę aktywną. Po Sxe5 …Sd4! atakuje hetmana i zmusza białe do zużycia kolejnego tempa; czarne odzyskują pionka z rozwojem i wpływem centralnym.",
+        "4": "…Sc2! to punkt taktyczny. Skoczka nie może ścigać pionek, nad którym właśnie przeskoczył, atakuje wieżę a1 i pozostawia hetmana i gońca białych źle skoordynowanych. Aktywność liczy się bardziej niż odwrót.",
+        "6": "…Rd7! najpierw poprawia króla i pokrywa siódmą linię. Po neutralnym ruchu, takim jak Sc3, …Ta8! wykorzystuje ochronę gońca nad a8: wieża białych musi się wymienić albo zostać przykutą w rogu na brzegu."
+      }
     }
   },
   "bots": {
@@ -16345,6 +16539,10 @@
     "trompowsky": {
       "name": "Atak Trompowskiego",
       "tagline": "Kwestionuj f6, uszkadzaj strukturę, potem buduj przez f3 i e4"
+    },
+    "berlin": {
+      "name": "Obrona Berlińska",
+      "tagline": "Oddaj roszadę, zachowaj gońców, trzymaj mur"
     }
   },
   "glossary": {
