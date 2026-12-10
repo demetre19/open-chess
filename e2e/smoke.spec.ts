@@ -98,7 +98,7 @@ test('bots with a playing style answer, below and above the engine limiter', asy
   }
 })
 
-test('a league game is rated, without help, and lands in the history', async ({ page }) => {
+test('a league game is rated, without engine help, and lands in the history', async ({ page }) => {
   await page.goto('/#/league')
   await page.getByRole('button', { name: /Club level/ }).click()
   await expect(page.getByTestId('league-rating')).toContainText('1400')
@@ -108,7 +108,8 @@ test('a league game is rated, without help, and lands in the history', async ({ 
   await page.goto('/#/play/bot/league-77-800?color=w&tc=5%2B0')
   await expect(page.locator('cg-board')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Hint' })).toHaveCount(0)
-  await expect(page.getByRole('button', { name: 'Undo' })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: 'Undo' })).toBeVisible()
+  await expect(page.getByTestId('undo-stars')).toBeVisible()
   const moves = page.locator('.tabular button:visible')
   await move(page, 'e2', 'e4')
   await expect(moves).toHaveCount(2, { timeout: 20_000 })
@@ -154,7 +155,7 @@ test('every page renders without errors', { tag: '@mobile' }, async ({ page }) =
     await page.goto(`/#${r}`)
     await expect(page.locator('main')).toBeVisible()
     if (h1) await expect(page.locator('main h1').first(), r).toHaveText(h1)
-    await expect(page).toHaveTitle(/Open Chess/)
+    await expect(page).toHaveTitle(/Learn Chess Free/)
   }
   expect(errors).toEqual([])
 })
@@ -174,7 +175,7 @@ test('navigating names the tab and focuses the new heading', { tag: '@mobile' },
   await page.locator('nav a:visible', { hasText: /^Puzzles$/ }).click()
   await expect(page.locator('main h1')).toHaveText('Puzzles')
   await expect(page.locator('main h1')).toBeFocused()
-  await expect(page).toHaveTitle('Puzzles · Open Chess')
+  await expect(page).toHaveTitle('Puzzles · Learn Chess Free')
 })
 
 test('the league, the challenges and the variants are reached from the navigation', { tag: '@mobile' }, async ({ page }) => {

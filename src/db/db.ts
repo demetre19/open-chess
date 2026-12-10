@@ -52,7 +52,10 @@ export interface GameRow extends SyncRow {
 export interface PuzzleAttemptRow extends SyncRow {
   puzzleId: string
   rating: number
+  /** finished without a mistake or help — the result ratings and mastery use */
   solved: boolean
+  /** the whole line was played to its end, even if mistakes or help meant it was not clean */
+  completed?: boolean
   mode: 'rated' | 'rush' | 'daily' | 'theme' | 'mistakes'
   /** the theme trained, for mode 'theme' */
   theme?: string

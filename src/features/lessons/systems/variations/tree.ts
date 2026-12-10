@@ -101,6 +101,7 @@ export function locate(system: string, fens: string[]): VariationSpot | null {
  * (say Queen's Gambit and Catalan before g3) names nobody — the coach waits for the next move.
  */
 export function pickSystem(fens: string[], color: 'w' | 'b'): string | null {
+  if (!fens.length) return null
   let best: string | null = null
   let bestScore = 0
   let tie = false

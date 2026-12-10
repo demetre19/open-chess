@@ -1,0 +1,106 @@
+{
+  "variations": {
+    "pirc": {
+      "root": {
+        "you": "Pozwalasz im zająć centrum, a potem je atakujesz. Elastyczność jest sednem: to ich struktura pionowa wybiera twój kontratak.",
+        "plan": "Grasz …d6, …Sf6, …g6 i …Gg7. Przeciw spokojnym układom najpierw robisz roszadę; przeciw wielkim centrom uderzasz …e5 albo …c5."
+      },
+      "d4": {
+        "name": "d4: bez centrum piona królewskiego",
+        "you": "Wybierają partię piona hetmańskiego, więc właściwa bitwa Pirca się nie zaczyna. Zachowujesz tę samą elastyczną skorupę i bezpośrednio kwestionujesz centrum.",
+        "plan": "Grasz …d6, a potem …e5. Bez piona na e4 twój kontratak przychodzi w centrum, a nie przeciw wielkiemu łańcuchowi pionów.",
+        "watch": "c4 nadal zdobywa przestrzeń. Nie dryfuj: rozwijaj się i użyj centralnego piona, zanim ich figury się skoordynują."
+      },
+      "e4": {
+        "name": "e4: przyjmują wyzwanie",
+        "you": "Zajmują centrum, które zaoferowałeś. Teraz pozostajesz elastyczny: każde kolejne posunięcie piona daje twojej kontrgrze wyraźniejszy cel.",
+        "plan": "Grasz …d6, potem …Sf6 i …g6. Nie atakuj, zanim d4 i Sc3 nie pokażą, jaką strukturę Pirca wybierają.",
+        "watch": "d4 i Sc3 budują szerokie centrum. To oczekiwane: zaprosiłeś je, żeby je podkopać."
+      },
+      "attack150": {
+        "name": "Ge3: atak 150",
+        "you": "Celują gońcem w h6 i przygotowują Hd2. To układ atakujący, więc opóźniasz roszadę i zachowujesz elastycznego króla.",
+        "plan": "Grasz …c6 i …b5. Najpierw się rozszerz, dokończ …Gg7 i roszuj dopiero wtedy, gdy ich plan ataku jest pod kontrolą.",
+        "watch": "Hd2 i Gh6 chcą usunąć twojego obronnego gońca. Nie roszuj wprost w tę wymianę bez kontrataku."
+      },
+      "bh6": {
+        "name": "Gh6: zapominają o e4",
+        "you": "Ich atak wygląda groźnie, ale ruch gońcem zostawia e4 luźne. Możesz zdobyć piona, bo nic ważnego go nie broni.",
+        "plan": "Najpierw grasz …b4, przepędzając skoczka, potem …Sxe4. Nie bierz, zanim nie usuniesz ich obrońcy.",
+        "watch": "Po zdobyciu piona nadal jesteś niedorozwinięty. Dokończ …Gg7 i zroszuj; nie zamieniaj jednego piona w ryzykowną przygodę."
+      },
+      "f3-wall": {
+        "name": "f3: solidny mur 150",
+        "you": "Wzmacniają e4 zamiast się spieszyć. Twoje zdobycie piona znika, ale ich czarne pola i wolny rozwój dają ci czas na dokończenie skorupy.",
+        "plan": "Kończysz …Gg7, potem roszujesz i wybierasz …e5 albo …c5. Nie atakuj, zanim twój król nie będzie bezpieczny przed Hd2 i Ge3.",
+        "watch": "Ich hetman i goniec nadal celują w h6. Zachowaj obronnego gońca, chyba że możesz go wymienić na swoich warunkach."
+      },
+      "slow": {
+        "name": "g3 lub h3: powolne ograniczanie",
+        "you": "Tracą czas na ograniczanie cię zamiast atakowania. To daje twojemu fianchetto wolne życie: możesz bez obaw dokończyć rozwój.",
+        "plan": "Grasz …Gg7, roszujesz, potem wybierasz …e5. Przeciw ich ograniczeniu normalne centralne przełamanie jest silniejsze niż naśladownictwo.",
+        "watch": "Powolne nie znaczy nieszkodliwe. Jeśli później zagrają Sf3 i Ge3, twój kontratak nadal wymaga przygotowania."
+      },
+      "classical": {
+        "name": "Sf3: klasyczny Pirc",
+        "you": "Rozwijają się naturalnie i bronią d4. To mniej agresywne niż f4, ale solidne: dokończ fianchetto i zroszuj przed uderzeniem.",
+        "plan": "Grasz …Gg7 i roszujesz. Potem …Gg4, …Sc6 i …e5 naciskają ich centrum z kilku kierunków.",
+        "watch": "Ich układ jest spokojny, bo czeka na twój błąd. Nie graj …e5 przed roszadą przy centralnym napięciu."
+      },
+      "quiet-classical": {
+        "name": "Ge2: spokojny wariant klasyczny",
+        "you": "Wybierają bezpieczny rozwój i szybką roszadę. Możesz najpierw odzwierciedlić to bezpieczeństwo, a potem używać figur zamiast przedwczesnych pionów.",
+        "plan": "Roszujesz, potem grasz …Gg4 i …Sc6. Jeśli centrum się otworzy, twój król jest już bezpieczny, a figury aktywne.",
+        "watch": "Ge2 czyni d4 zależne od figur. Wiązania i presja znaczą tu więcej niż bezpośredni szturm pionów."
+      },
+      "classical-be3": {
+        "name": "Ge3: aktywny rozwój klasyczny",
+        "you": "Wspierają przyszłe Hd2, zachowując klasyczne centrum. Nie czekaj: twoje centralne uderzenie przychodzi, gdy tylko król jest bezpieczny.",
+        "plan": "Roszujesz, a potem grasz …e5. Jeśli wymienią, zaakceptuj środkową grę bez hetmanów: twoja struktura nie ma słabości.",
+        "watch": "dxe5 może uprościć. Nie bój się wymiany hetmanów; ich przewaga przestrzeni znika razem z nią."
+      },
+      "austrian": {
+        "name": "f4: atak austriacki",
+        "you": "Zajmują maksimum przestrzeni i przygotowują e5. To najostrzejszy test: twój kontratak musi uderzyć łańcuch, zanim stanie się trwały.",
+        "plan": "Grasz …Gg7, a potem …c5. Atakuj d4 już teraz, zanim e5 i f5 zamienią ich przestrzeń w bezpośredni atak.",
+        "watch": "e5 zawsze wisi w powietrzu. Jeśli nadejdzie, zanim będziesz gotowy, wycofaj się i później zaatakuj wysuniętego piona."
+      },
+      "austrian-e5": {
+        "name": "e5: wcześnie przepędzają skoczka",
+        "you": "Zyskują przestrzeń, ale utrwalają własnego piona jako cel. Wycofanie skoczka nie jest pasywne: zachowuje wszystkie figury do kontrataku.",
+        "plan": "Grasz …Sfd7, potem …c5. Atakuj podstawę na d4 i czoło na e5; nie wymieniaj figur tylko dlatego, że się wycofałeś.",
+        "watch": "Sf3 wspiera centrum. Gdy się pojawi, twoje …c5 staje się pilne, a nie opcjonalne."
+      },
+      "austrian-nf3": {
+        "name": "Sf3: główna linia austriacka",
+        "you": "Wspierają e5 i czynią d4 zależne od figur. Twoja odpowiedź to natychmiastowa presja: …c5, zanim ich maszyna atakująca będzie kompletna.",
+        "plan": "Grasz …c5. Ich odpowiedź decyduje o taktyce: przygotuj się na Gb5+, d5, dxc5 lub e5, ale nigdy nie przestawaj atakować podstawy.",
+        "watch": "To najostrzejsza część Pirca. Jedno automatyczne posunięcie może przegrać, więc najpierw przelicz ich wymuszone odpowiedzi."
+      },
+      "austrian-tension": {
+        "name": "Gb5+, d5 lub e5: wymuszone odpowiedzi",
+        "you": "Próbują siłą ukarać twoje przełamanie. Bez paniki: rozwijaj się, roszuj albo wycofuj zależnie od dokładnego ruchu, potem znów uderz łańcuch.",
+        "plan": "Na Gb5+ grasz …Gd7; na d5 roszujesz i używasz …b5; na e5 wycofujesz się …Sfd7 i atakujesz d4.",
+        "watch": "Te linie są taktyczne. Nie ucz się jednej odpowiedzi na wszystkie trzy: różnica między nimi to cała partia."
+      },
+      "dxc5": {
+        "name": "dxc5: zwalniają napięcie",
+        "you": "Zyskują tymczasowego piona, ale otwierają linie do własnego centrum. Atakuj c5 natychmiast i każ im udowodnić, że pion jest realny.",
+        "plan": "Grasz …Ha5, potem …Hxc5. Po …Gg4 i …Sc6 twoje figury roią się w centrum, podczas gdy ich dodatkowy pion kosztuje czas.",
+        "watch": "Mogą wymienić twojego gońca przez h3. Zanim zbijesz, wiedz, czy na f3 zbija hetman czy wieża."
+      },
+      "qxf3": {
+        "name": "Hxf3: hetman wchodzi źle",
+        "you": "Ich zbicie hetmanem wygląda naturalnie, ale po twojej roszadzie zostawia e4 podatne. Możesz ukarać luźne centrum bezpośrednim uderzeniem piona.",
+        "plan": "Najpierw roszuj, potem na e5 odpowiadaj …dxe5 i zdobywaj wysuniętego piona. Nie spiesz się, zanim twój król będzie bezpieczny.",
+        "watch": "To taktyczny zasób, nie ogólna zasada. Jeśli poprawnie zbiją wieżą, to samo zdobycie piona może się nie udać."
+      },
+      "rxf3": {
+        "name": "Wxf3: ostrożne zbicie",
+        "you": "Wybierają bezpieczniejsze zbicie, więc tania taktyka znika. Twoja nagroda jest pozycyjna: ich figury są pasywne.",
+        "plan": "Roszujesz i kończysz rozwój. Naciskaj centrum figurami; nie wymuszaj zdobycia piona, któremu ich wieża już zapobiega.",
+        "watch": "Ich centrum nadal ma przestrzeń. Partia nie jest wygrana: użyj zdrowszej gry figur, zanim się skoordynują."
+      }
+    }
+  }
+}

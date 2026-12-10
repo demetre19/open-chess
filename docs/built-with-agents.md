@@ -1,4 +1,4 @@
-# How Open Chess is built with coding agents
+# How Learn Chess Free is built with coding agents
 
 Most of the code in this repository was written by coding agents, directed by one person. This page describes the method: what an agent is given before it writes, what checks its work without taking its word for it, and what stays a human decision.
 

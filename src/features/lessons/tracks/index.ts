@@ -1,7 +1,10 @@
 import type { Lesson } from '../lessonData'
 import { CHECKMATE_PATTERNS } from './checkmate-patterns'
 import { ENDGAME_LESSONS } from './endgames'
+import { ENDGAME_STRUCTURES } from './endgame-structures'
+import { ENDGAME_THEORY } from './endgame-theory'
 import { MIDDLEGAME_IMBALANCES } from './middlegame-imbalances'
+import { MIDDLEGAME_PRACTICAL } from './middlegame-practical'
 import { STRATEGY_LESSONS } from './strategy'
 import { TACTICS_LESSONS } from './tactics'
 import { TRAPS_CLASSICS } from './traps-classics'
@@ -14,4 +17,4 @@ import { TRAPS_OPEN } from './traps-open'
  * (imbalances, structures, plans), tactics (patterns and how to calculate them) and endgames.
  * Each track is one file exporting Lesson[] in the flat categories; register it here.
  */
-export const TRACK_LESSONS: Lesson[] = [...CHECKMATE_PATTERNS, ...ENDGAME_LESSONS, ...MIDDLEGAME_IMBALANCES, ...STRATEGY_LESSONS, ...TACTICS_LESSONS, ...TRAPS_CLASSICS, ...TRAPS_D4, ...TRAPS_DEFENCES, ...TRAPS_OPEN]
+export const TRACK_LESSONS: Lesson[] = [...CHECKMATE_PATTERNS, ...ENDGAME_LESSONS, ...ENDGAME_STRUCTURES, ...ENDGAME_THEORY, ...MIDDLEGAME_IMBALANCES, ...MIDDLEGAME_PRACTICAL, ...STRATEGY_LESSONS, ...TACTICS_LESSONS, ...TRAPS_CLASSICS, ...TRAPS_D4, ...TRAPS_DEFENCES, ...TRAPS_OPEN]

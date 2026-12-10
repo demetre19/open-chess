@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -6,6 +7,7 @@ import { PageHeader, Panel } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
 import { SYSTEMS, type SystemInfo } from './systems'
 import { EXAM_PASS, liveStreak, type Streak } from './practice'
+import { repairLessonCompletions } from './completion'
 import { LESSON_MISTAKES_PREFIX, MISS_PREFIX, hasDrill, partAvailable } from './systems/drill'
 
 const FAMILIES: SystemInfo['family'][] = ['white-d4', 'white-e4', 'white-flank', 'vs-e4', 'vs-d4', 'beat']
@@ -17,6 +19,11 @@ import { fenTurn } from '../../chess/util'
 
 export default function Lessons() {
   const { t } = useTranslation()
+  // rows written before closing recaps stopped being a completion gate are repaired here, where
+  // the lesson data is already loaded; liveQuery repaints the check marks as the repair lands
+  useEffect(() => {
+    void repairLessonCompletions()
+  }, [])
   const lang = useSettings((s) => s.lang)
   const progress = useLiveQuery(() => db.lessonProgress.filter((p) => !p.deleted).toArray(), [])
   const done = new Set(progress?.filter((p) => p.completed).map((p) => p.lessonId))

@@ -1,6 +1,6 @@
 # Security policy
 
-Open Chess runs on your own device and has no server of its own. The optional Supabase sync talks to an instance you host yourself.
+Learn Chess Free runs on your own device and has no server of its own. The optional Supabase sync talks to an instance you host yourself.
 
 ## Reporting a vulnerability
 

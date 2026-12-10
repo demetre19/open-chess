@@ -43,6 +43,7 @@ import { sparringCandidates, pickSparring } from '../openings/sparring'
 import { bookMoves } from '../openings/bookCache'
 import { epd } from '../../chess/util'
 import { useAssist } from './useAssist'
+import { useAnalysis } from '../analysis/useAnalysis'
 import { AssistToggles } from './AssistToggles'
 import type { DrawShape } from '@lichess-org/chessground/draw'
 import { localize } from '../../i18n/content'
@@ -341,7 +342,10 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   // learning games always grade the user's moves in the background — "why is this move bad?" needs
   // the grade even with feedback off; what is SHOWN still follows the feedback setting
   const gradeAssist = useMemo(() => ({ ...assist, feedback: assist.feedback || !rated }), [assist, rated])
-  const help = useAssist({ assist: gradeAssist, fen: game.fen, moves: game.moves, ply: game.ply, rate: userColor, userTurn, paused: thinking })
+  // the engine panel is continuous maximum-strength analysis, not the quick move-feedback search
+  const deep = useAnalysis(game.fen, assist.engine, 3)
+  const deepLines = useMemo(() => ({ fen: game.fen, lines: deep.lines, depth: deep.depth, done: deep.done }), [game.fen, deep.lines, deep.depth, deep.done])
+  const help = useAssist({ assist: gradeAssist, fen: game.fen, moves: game.moves, ply: game.ply, rate: userColor, userTurn, external: deepLines, paused: thinking })
 
   // the clock re-renders this screen every 100ms: keep the board's props stable so its memo holds
   // (help.lines is a new empty array on every render while the position is unevaluated)

@@ -101,8 +101,8 @@ export default defineConfig({
       manifest: {
         // a stable identity, so a future change of start_url doesn't install a second app
         id: './',
-        name: 'Open Chess',
-        short_name: 'Open Chess',
+        name: 'Learn Chess Free',
+        short_name: 'Learn Chess Free',
         description: 'Entrena ajedrez gratis: bots, revisión de partidas, puzzles, aperturas y lecciones.',
         theme_color: '#262421',
         background_color: '#302e2b',

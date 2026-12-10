@@ -93,6 +93,10 @@ describe('shouldSpeak', () => {
 })
 
 describe('pickSystem', () => {
+  it('stays silent before the first position exists', () => {
+    expect(pickSystem([], 'w')).toBeNull()
+  })
+
   it('recognizes the London from White’s own moves', () => {
     expect(pickSystem(fensOf('d4 d5 Bf4 Nf6'), 'w')).toBe('london')
   })

@@ -38,9 +38,9 @@ Long, focused sessions; frequent context switches between playing a bot and imme
 
 ## Brand Commitments
 
-Name: Open Chess. No other assets exist yet.
+Name: Learn Chess Free. No other assets exist yet.
 
-Standing preference: the category standard, played straight. Players should feel at home coming from any mainstream chess app (familiar layout, dark chrome, green/cream board, icon sidebar, standard move-quality vocabulary) with Lichess-level analysis clarity. Open Chess keeps its own identity: never copy another product's logos, trademarks, feature names, icons or distinctive trade dress (for example, the move-quality badges use our own shapes, glyphs and colours), and never describe the app as a clone of another product. Competitors are named only for factual compatibility (game import).
+Standing preference: the category standard, played straight. Players should feel at home coming from any mainstream chess app (familiar layout, dark chrome, green/cream board, icon sidebar, standard move-quality vocabulary) with Lichess-level analysis clarity. Learn Chess Free keeps its own identity: never copy another product's logos, trademarks, feature names, icons or distinctive trade dress (for example, the move-quality badges use our own shapes, glyphs and colours), and never describe the app as a clone of another product. Competitors are named only for factual compatibility (game import).
 
 ## Evidence on Hand
 

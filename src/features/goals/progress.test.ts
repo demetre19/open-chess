@@ -34,6 +34,15 @@ describe('daily goals', () => {
     expect(p.today.met).toBe(2)
   })
 
+  it('count a puzzle played out after a mistake, but not one abandoned or only shown', () => {
+    const p = goalProgress([
+      attempt('messy', at(0), { solved: false, completed: true }),
+      attempt('abandoned', at(0), { solved: false, completed: false }),
+      attempt('shown', at(0), { solved: false }),
+    ], [], [], now)
+    expect(p.today.counts.puzzles).toBe(1)
+  })
+
   it('count a finished bot game, and nothing deleted, unfinished, of another kind or still to come', () => {
     const games = [game('deleted', at(0), { deleted: true }), game('unfinished', at(0), { result: '*' }), game('local', at(0), { source: 'local' }), game('future', at(1)), game('real')]
     const p = goalProgress([attempt('deleted', at(0), { deleted: true }), attempt('future', at(1)), attempt('undated', NaN)], games, [], now)

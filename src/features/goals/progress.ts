@@ -76,7 +76,8 @@ export function goalProgress(attempts: readonly PuzzleAttemptRow[], games: reado
     totals[goal].add(id)
   }
   for (const a of attempts) {
-    if (a.deleted || !a.solved || !a.puzzleId || !valid(a.date)) continue
+    // goals reward a puzzle played out to the end; ratings and mastery still use only clean solves
+    if (a.deleted || (!a.solved && !a.completed) || !a.puzzleId || !valid(a.date)) continue
     add(a.date, 'puzzles', a.puzzleId)
     if (a.mode === 'mistakes') add(a.date, 'mistakes', a.puzzleId)
   }

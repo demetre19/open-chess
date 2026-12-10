@@ -83,7 +83,7 @@ touched, conventional-commit PR — per upstream `AGENTS.md` rules, which this f
 - [ ] Dev environment on the MacBook per workspace rule (dev servers never on the Mini):
       clone via bundle/ssh path, `npm install`, green `lint` + `test` + `typecheck`.
 - [ ] GitHub Pages deploy enabled on the fork so `main` publishes a personal instance.
-- [ ] Decide fork display name (default: keep "Open Chess"; GPL-3.0 retained either way).
+- [x] Decide fork display name: **Learn Chess Free**; GPL-3.0 and original attribution retained.
 - Acceptance: `npm run dev` reachable through the MacBook tunnel; CI green on the fork.
 
 ### Phase 1 — Openings depth

@@ -30,6 +30,7 @@ import { useWalk } from './useWalk'
 import { useVariationCoach, VariationCoach } from './VariationCoach'
 import { kvGet, kvSet } from '../../db/db'
 import { lessonItems, markMissed } from './practice'
+import { completionStepCount } from './completion'
 import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
 import { BoardNote } from '../../board/BoardNote'
 import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
@@ -234,7 +235,8 @@ export default function LessonPlayer() {
   const solvedSteps = useRef(new Set<number>())
   const saveStep = () => {
     solvedSteps.current.add(stepIdx)
-    void saveProgress(stepIdx + 1, stepIdx === lesson!.steps.length - 1)
+    const done = stepIdx + 1 >= completionStepCount(lesson!)
+    void saveProgress(done ? lesson!.steps.length : stepIdx + 1, done)
   }
 
   // where the learner is, saved on every step change: leaving, reloading or switching screens

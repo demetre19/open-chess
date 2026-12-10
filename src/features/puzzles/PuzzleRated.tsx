@@ -71,13 +71,13 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
   }
 
   const pz = usePuzzle(puzzle, {
-    onDone: async (solved) => {
+    onDone: async (solved, completed = solved) => {
       if (!puzzle || recorded.current === puzzle.id) return
       recorded.current = puzzle.id
       // the daily puzzle counts once: coming back to it later is practice
       if (daily && (await triedIn(puzzle.id, 'daily'))) return
       const before = rating ?? 0
-      const after = await recordAttempt(puzzle, solved, daily ? 'daily' : theme ? 'theme' : 'rated', !daily, daily ? undefined : theme)
+      const after = await recordAttempt(puzzle, solved, daily ? 'daily' : theme ? 'theme' : 'rated', !daily, daily ? undefined : theme, completed)
       if (after !== undefined) {
         setDelta(after - before)
         setRating(after)

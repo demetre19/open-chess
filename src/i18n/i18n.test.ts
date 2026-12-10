@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it } from 'vitest'
 import es from './es.json'
 import en from './en.json'
 import fr from './fr.json'
@@ -15,7 +15,7 @@ import contentPl from './content/pl.json'
 import { createInstance } from 'i18next'
 import { polishPlurals } from './polishPlurals'
 import { detectLang } from '../settings'
-import { localize, localizeList } from './content'
+import { ensureContentLang, localize, localizeList } from './content'
 import { contentKeys, leaves } from './contentKeys'
 import { LESSONS } from '../features/lessons/lessonData'
 import { POOLS } from '../features/play/botChat'
@@ -52,6 +52,9 @@ describe('UI translations', () => {
 })
 
 describe('content translations', () => {
+  beforeAll(async () => {
+    await Promise.all((['fr', 'it', 'zh', 'ja', 'pl'] as const).map(ensureContentLang))
+  })
   const expected = contentKeys()
 
   for (const [lang, json] of Object.entries({ fr: contentFr, it: contentIt, zh: contentZh, ja: contentJa, pl: contentPl })) {

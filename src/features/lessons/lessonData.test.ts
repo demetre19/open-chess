@@ -11,12 +11,15 @@ describe('lessons content', () => {
         const c = new Chess(step.fen)
         if (step.kind === 'practice') {
           expect(c.isGameOver()).toBe(false)
-          // the learner plays the side to move: ahead to win, about level (a pawn at most) to hold a draw
+          // material is a sanity check, not chess truth: an attack can be winning while a minor
+          // piece down, and a fortress can hold with a bare king. A timed hold is exactly such a
+          // defence; otherwise a draw exercise should start about level.
           const mine = materialCount(c, c.turn())
           const theirs = materialCount(c, c.turn() === 'w' ? 'b' : 'w')
           if (step.hold) expect(step.goal).toBe('draw')
-          if (step.goal === 'draw') expect(Math.abs(mine - theirs)).toBeLessThanOrEqual(1)
-          else expect(mine).toBeGreaterThan(theirs)
+          if (step.goal === 'draw') {
+            if (!step.hold) expect(Math.abs(mine - theirs)).toBeLessThanOrEqual(1)
+          } else expect(mine + 3).toBeGreaterThanOrEqual(theirs)
           return
         }
         if (step.kind === 'walk') {

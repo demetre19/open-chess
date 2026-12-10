@@ -178,18 +178,6 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   const nextRef = useRef(next)
   nextRef.current = next
 
-  if ((kind === 'lesson' && !lesson) || (kind === 'exam' && !system))
-    return (
-      <NotFound
-        title={t('lessons.notFound')}
-        action={
-          <Link to="/lessons" className="btn btn-primary">
-            {t('nav.learn')}
-          </Link>
-        }
-      />
-    )
-
   const title =
     kind === 'lesson' && lesson
       ? `${t('practice.round')} · ${localize(lesson.title, lang, `lessons.${lesson.id}.title`)}`
@@ -217,6 +205,18 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
     for (const [sq, cls] of aids) out.set(sq, out.get(sq) ? `${out.get(sq)} ${cls}` : cls)
     return out
   }, [board.highlights, board.fen])
+
+  if ((kind === 'lesson' && !lesson) || (kind === 'exam' && !system))
+    return (
+      <NotFound
+        title={t('lessons.notFound')}
+        action={
+          <Link to="/lessons" className="btn btn-primary">
+            {t('nav.learn')}
+          </Link>
+        }
+      />
+    )
 
   const textKey = item ? `lessons.${item.lessonId}` : ''
   const prompt = !step || !item

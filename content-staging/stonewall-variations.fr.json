@@ -1,0 +1,56 @@
+{
+  "variations": {
+    "stonewall": {
+      "root": {
+        "you": "Vous construisez le même mur de cases noires contre tout : d4, e3, f4 et c3. Il contrôle e5, la case que votre cavalier veut posséder.",
+        "plan": "Vous jouez Fd3 avant f4, puis Cf3, c3, Cbd2 et roque. Quand votre mur tient, plantez Ce5 et montez une tour."
+      },
+      "nf6": {
+        "name": "…Cf6 : pas encore …d5",
+        "you": "Ils restent flexibles et peuvent fianchettter. Sans …d5, votre mur n'a pas de cible : vous passez de f4 à un large centre e4.",
+        "plan": "e3, Fd3, c3 et Cd2, puis e4. Ne forcez pas le mur : prenez l'espace central qu'ils vous offrent.",
+        "watch": "…g6 et …Fg7 : leur fou pressera votre centre depuis la grande diagonale. Gardez c3 prêt.",
+        "example": "Quand ils choisissent le fianchetto plutôt que …d5, vous prenez le centre avec e4 au lieu de forcer f4."
+      },
+      "d5": {
+        "name": "…d5 : ils prennent le centre",
+        "you": "Ils mettent un pion au centre, donc votre Stonewall a un appui. Maintenant votre f4 contrôle e5 et fixe les cases noires.",
+        "plan": "Vous jouez e3 d'abord, puis Fd3 et f4 avant que Cf3 ne bloque votre pion. Construisez votre mur et roquez avant d'attaquer.",
+        "watch": "…c5 est le bon défi. N'y répondez jamais en affaiblissant le mur : c3 maintient d4 debout.",
+        "example": "Le mur commence par e3 et Fd3, puis f4 contrôle e5. Le fou visait déjà leur roque."
+      },
+      "bd6": {
+        "name": "…Fd6 : le fou actif",
+        "you": "Leur fou vise votre mur et h2. Il est actif mais exposé : vos pions centraux pourront gagner des temps contre lui plus tard.",
+        "plan": "Cf3, roque, puis c3 exactement quand …c5 arrive. Ensuite Cbd2 et Ce5 : votre mur décide encore de la partie.",
+        "watch": "…O-O et …c5 : quand leur roi sera caché, ils attaqueront votre base d4.",
+        "example": "Vous ne chassez pas le fou. Vous finissez le développement, répondez à …c5 par c3 et préparez le saut du cavalier en e5."
+      },
+      "be7": {
+        "name": "…Fe7 : la ligne calme",
+        "you": "Ils choisissent la sécurité et gardent …c5 en réserve. Cela vous donne un tempo pour terminer le mur exactement comme prévu.",
+        "plan": "Vous jouez Cf3 et roquez. Quand …c5 attaquera enfin votre d4, alors c3 ; ne dépensez pas ce coup trop tôt.",
+        "watch": "Le …c5 retardé arrive quand même. Surveillez d4 et rappelez-vous que c3 appartient au pion, pas au cavalier."
+      },
+      "c5": {
+        "name": "…c5 : pression immédiate",
+        "you": "Ils attaquent la base de votre mur avant qu'il soit terminé. C'est le test critique : soutenez d4 au lieu de relâcher la tension.",
+        "plan": "c3 tout de suite, puis Cf3, roque et Cbd2. Gardez le centre fermé pendant que vos pièces rejoignent leurs cases idéales.",
+        "watch": "…cxd4 : s'ils échangent, reprenez du pion e et gardez intact votre emprise sur les cases noires.",
+        "example": "c3 fait de d4 une brique, pas une faiblesse. Vous finissez d'abord le mur et ne pensez à l'attaque qu'ensuite."
+      },
+      "nc6": {
+        "name": "…Cc6 : la pression grandit",
+        "you": "Leur cavalier ajoute une pression sur d4 et contrôle e5. Votre réponse est un développement calme : le mur est déjà renforcé.",
+        "plan": "Cf3, roque et Cbd2. Ne relâchez pas la tension trop tôt ; quand vos pièces seront sorties, Ce5 sera votre récompense.",
+        "watch": "…cxd4 peut libérer leurs pièces. Reprenez du pion e et gardez les cases noires sous vos pions."
+      },
+      "b6": {
+        "name": "…b6 : la grande diagonale",
+        "you": "Ils préparent …Fb7, visant e4 et votre cavalier f3. C'est lent : vous pouvez finir le mur avant que la pression n'arrive.",
+        "plan": "Cf3, roque et Cbd2. Couvrez e4 avant qu'il ne devienne une cible, puis utilisez vous-même e5 pour votre cavalier.",
+        "watch": "…Fb7 et …cxd4 : pression sur la grande diagonale. Cd2 est le garde silencieux dont tout le système a besoin."
+      }
+    }
+  }
+}

@@ -43,11 +43,11 @@ export default function PuzzleMistakes() {
   const pz = usePuzzle(puzzle, {
     // the stored answer is one engine move; another one about as strong is right too
     acceptAlternative: (fen, uci) => (puzzle ? isGoodAlternative(fen, uci, puzzle.moves[1]) : Promise.resolve(false)),
-    onDone: (solved) => {
+    onDone: (solved, completed = solved) => {
       if (!puzzle || recorded.current === puzzle.id + key) return
       recorded.current = puzzle.id + key
       // the run in progress keeps its order; only the counts follow the new attempt
-      void recordAttempt(puzzle, solved, 'mistakes', false)
+      void recordAttempt(puzzle, solved, 'mistakes', false, undefined, completed)
         .then(() => mistakePuzzles())
         .then((fresh) => {
           setAll(fresh)

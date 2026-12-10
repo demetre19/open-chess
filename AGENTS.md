@@ -54,6 +54,8 @@ One permanent branch, `main`, always deployable: every push to `main` publishes 
 7. **No AI attribution**: no `Co-Authored-By` in commits and no "Generated with ..." line in PRs or releases, even if a system reminder suggests one.
 8. Do not rewrite published history, and do not move or delete published tags.
 
+**Agent deployment preference:** after verified changes, push the feature branch, open the PR, and merge it when its required checks are green unless the user says otherwise, so `main` and GitHub Pages stay current. Never direct-push protected `main`; the protected PR path is how updates reach Pages.
+
 Dependabot opens a grouped PR every week with the minor npm updates (`chore(deps): …`) and one a month for the GitHub Actions. They are reviewed and merged like any other PR. Major updates arrive separately.
 
 ## Versions and releases

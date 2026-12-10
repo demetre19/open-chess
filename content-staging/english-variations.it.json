@@ -1,0 +1,87 @@
+{
+  "variations": {
+    "english": {
+      "root": {
+        "you": "Una prima mossa contro tutto: c4 lotta per d5 mentre il tuo centro resta flessibile. Guarda la loro risposta, poi scegli la tua forma.",
+        "plan": "Cc3, g3 e Ag2 puntano su d5. Poi scegli: centro flessibile contro …e5, il muro e4 contro le copie, i cambi contro …d5."
+      },
+      "nf6": {
+        "name": "…Cf6: non si impegnano",
+        "you": "Nessun pedone centrale per ora: vogliono prima vedere la tua struttura. Per te non cambia nulla — la stessa costruzione va bene.",
+        "plan": "Cc3, g3 e Ag2 imitano il loro fianchetto. Poi scegli il centro: e4 blocca d5, d4 apre il gioco.",
+        "watch": "…g6 e …Ag7: il loro alfiere combatterà contro il tuo sulla grande diagonale.",
+        "example": "Costruisci lo stesso fianchetto: la grande diagonale resta il campo di battaglia e il tuo centro resta flessibile."
+      },
+      "c5": {
+        "name": "…c5: ti copiano",
+        "you": "Copiano il tuo pedone d'ala e contestano d4. La simmetria costa loro la mossa: tocca a te rompere per primo.",
+        "plan": "Cc3, g3, Ag2, poi e4 forma il tuo muro Botvinnik. Dopo Rb1, a3 e b4 ti comprano spazio sul lato di donna.",
+        "watch": "…e5 copia la tua presa ma blocca il loro stesso alfiere in g7: e5 e d6 diventano bersagli fissi.",
+        "example": "Di nuovo il muro: c4, e4 e d3 bloccano d5. Il tuo tempo extra decide quando e dove rompere."
+      },
+      "d5": {
+        "name": "…d5: prendono il centro",
+        "you": "Un pedone centrale risponde al tuo pedone d'ala: il cambio che l'Inglese desidera. Il tuo pedone c diventa centrale.",
+        "plan": "cxd5! Se riprendono con la donna, Cc3 la colpisce sviluppando; poi Cf3 e d4 ti danno il centro.",
+        "watch": "…Dd5: la donna esce troppo presto — Cc3 la colpisce sviluppando e lei continua a schivare mentre costruisci.",
+        "example": "L'uscita anticipata della donna ti paga: Cc3 la colpisce sviluppando e d4 prende il centro."
+      },
+      "e5": {
+        "name": "…e5: la Siciliana invertita",
+        "you": "Prendono il centro come in una Siciliana — ma hai tu il tempo extra. Quel tempo è il tuo vantaggio d'apertura.",
+        "plan": "Cc3, g3, Ag2, e3 e Cge2: la tua casa flessibile. Copri d5 con i pezzi, poi rompi con d4 al momento giusto.",
+        "watch": "…Ac5 fissa f2: e3 chiude quella diagonale e prepara la tua d4.",
+        "example": "La casa flessibile: entrambi i cavalli e l'alfiere in g2 puntano su d5, e d4 aspetta il suo momento."
+      },
+      "e6": {
+        "name": "…e6: preparano …d5",
+        "you": "Solido, ma il loro alfiere di c8 è chiuso. Lasciali impegnarsi con …d5: il tuo pedone c si cambia con uno centrale.",
+        "plan": "Prima Cc3. Quando arriva …d5, cxd5 e exd5, poi d4: occupi il centro che hai provocato aprire.",
+        "watch": "…d5 sta arrivando: accoglila. Il cambio apre il tuo centro mentre il loro alfiere resta chiuso.",
+        "example": "Si impegnano con …d5, cambi e occupi con d4. Ag5 sviluppa con una puntatura mentre il loro alfiere aspetta."
+      },
+      "nc6": {
+        "name": "…Cc6: difendono e5",
+        "you": "…Cc6 sostiene e5 ma lascia d5 libera: il tuo alfiere in g2 e entrambi i cavalli puntano lì.",
+        "plan": "Prima Ag2; e3 aspetta che il loro alfiere si impegni. Poi Cge2 ti tiene flessibile per la rottura d4.",
+        "watch": "…Ac5 e …Af5: alfieri attivi, ma il loro re è ancora al centro — d4 lo punirà.",
+        "example": "Ag2 si unisce alla lotta per d5, e3 smorza il loro alfiere attivo e Cge2 lascia libero il tuo pedone f."
+      },
+      "d5hit": {
+        "name": "…d5: colpiscono subito",
+        "you": "Contestano d5 subito: il tuo pedone d'ala si cambia al rialzo con uno centrale. Il piano funziona.",
+        "plan": "cxd5! Poi Ag2: se riprendono con il cavallo, il tuo alfiere e il tuo cavallo in c3 lo pressano entrambi.",
+        "watch": "…Dd5? perde la donna: il tuo cavallo puntava già d5. Puniscila con Cxd5.",
+        "example": "Il cavallo di d5 deve muoversi sotto il fuoco; Cf3 rinnova la pressione, ora su e5."
+      },
+      "bf5": {
+        "name": "…Af5: attivo ma non arroccato",
+        "you": "Il loro alfiere è attivo, ma il loro re siede ancora al centro. È il tuo segnale per rompere.",
+        "plan": "d4! Colpisce e5 e apre linee mentre il loro re resta su e8. Se prendono, riprende il tuo pedone e.",
+        "watch": "…Af5 fissa c2 lungo f5-e4-d3. d4 apre il centro prima che quella puntatura conti.",
+        "example": "La rottura entra: e5 cade, riprende il tuo pedone e e arrocchi al sicuro nel centro aperto."
+      },
+      "castle": {
+        "name": "…O-O: arroccano per primi",
+        "you": "Hanno messo in sicurezza il re prima che il centro si aprisse: ora scegli tu il momento. Arrocchia anche tu e completa il tuo muro.",
+        "plan": "O-O, poi d3 completa il tuo muro. Se …Af5 e …Dd7 vengono a cacciare il tuo alfiere, Re1 e Ah1 lo salvano.",
+        "watch": "…Dd7 e …Ah3: due mosse solo per cambiare il tuo alfiere migliore. Prima Re1, poi Ah1 lo nasconde.",
+        "example": "Spendono due mosse a cacciare il tuo alfiere: Re1 lo riceve, Ah1 lo nasconde e la grande diagonale vive."
+      },
+      "nxd5": {
+        "name": "…Cxd5: la ripresa del cavallo",
+        "you": "Un pezzo ha ripreso su d5: ora è un bersaglio. Il tuo alfiere in g2 e il tuo cavallo in c3 puntano entrambi lì.",
+        "plan": "Ag2! Preme il cavallo lungo la grande diagonale. Poi arrocca, finisci lo sviluppo e i tuoi pezzi prendono d5.",
+        "watch": "…Cxc3: se cambiano, riprendi con bxc3 — apre la tua colonna b verso il loro pedone b7.",
+        "example": "Prima Ag2, poi Cf3: il loro cavallo lascia d5, i tuoi pezzi reclamano il centro e arrocchi."
+      },
+      "qxd5": {
+        "name": "…Dd5: hanno preso con la donna",
+        "you": "La donna ha preso il pedone centrale — ma il tuo cavallo in c3 puntava già d5. Puniscila.",
+        "plan": "Cxd5! Donna per cavallo. Poi Db3 sviluppa con il tuo doppio attacco su d5 e b7.",
+        "watch": "Dopo …Cxd5, Db3! sviluppa con un doppio attacco su d5 e b7.",
+        "example": "Donna per cavallo, poi Db3 sviluppa con un doppio attacco: d5 e b7 sono in presa."
+      }
+    }
+  }
+}

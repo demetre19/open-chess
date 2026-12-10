@@ -1,4 +1,4 @@
-# Training design — the reference implementations and how Open Chess mirrors them
+# Training design — the reference implementations and how Learn Chess Free mirrors them
 
 This file is the durable memory of what the user asked for and why, with the exact mechanics of the
 two reference apps. Read this first after any context reset. It is product truth, not implementation
@@ -59,10 +59,10 @@ Dr. Wolf's method — a coach present during the activity, not a grader after it
 - **Warmth without judgement**: the coach never scolds, always explains. Praise names what was done
   right ("you developed with tempo") so it reinforces the concept, not the ego.
 
-Every training surface in Open Chess should be measured against this: does the user learn WHY at
+Every training surface in Learn Chess Free should be measured against this: does the user learn WHY at
 the moment of decision? If a surface only grades, it is unfinished.
 
-## How Open Chess implements the loop today (merged, verified)
+## How Learn Chess Free implements the loop today (merged, verified)
 
 - **Lessons teach**: interactive puzzle steps with scripted replies walk the technique end to end
   before any engine practice. Teaching text explains the why. Every position/move in KQ-vs-K is
