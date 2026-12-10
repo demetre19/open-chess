@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { CaretRight, Crown, LockIcon } from '@phosphor-icons/react'
 import { PageHeader, Panel } from '../../ui/kit'
+import { NodeCircle, Road, PATH_ZIGZAG } from '../../ui/Path'
 import { db, type EndgameRow } from '../../db/db'
 import { PATTERNS, type EndgamePattern } from './patterns'
 import { buildPath, pathKey, type PathNode } from './path'
@@ -54,7 +55,7 @@ export default function Endgames() {
 
         {rows && (
           <section aria-label={t('endgames.path')}>
-            <h2 className="mb-4 text-base font-extrabold">{t('endgames.path')}</h2>
+            <h2 className="mx-auto mb-4 max-w-2xl text-base font-extrabold">{t('endgames.path')}</h2>
             <EndgamePath rows={rows} />
           </section>
         )}
@@ -84,8 +85,6 @@ function PatternRow({ pattern, sides }: { pattern: EndgamePattern; sides: (Endga
   )
 }
 
-/** Zigzag offsets of the snake: the eye walks down the road instead of scanning a shelf. */
-const ZIGZAG = ['justify-start pl-2', 'justify-center', 'justify-end pr-2', 'justify-center'] as const
 
 /**
  * The endgame path: every technique a node on one ordered road. Mastery fills the belt pips;
@@ -95,13 +94,13 @@ const ZIGZAG = ['justify-start pl-2', 'justify-center', 'justify-end pr-2', 'jus
 function EndgamePath({ rows }: { rows: EndgameRow[] }) {
   const nodes = useMemo(() => buildPath(pathKey(rows)), [rows])
   return (
-    <ol className="grid gap-2 pb-4">
+    <Road lit={nodes.map((n) => n.state !== 'locked')} className="mx-auto grid max-w-2xl gap-2 pb-4">
       {nodes.map((node, i) => (
-        <li key={node.pattern.id} className={`flex ${ZIGZAG[i % ZIGZAG.length]}`}>
+        <li key={node.pattern.id} className={`relative flex ${PATH_ZIGZAG[i % PATH_ZIGZAG.length]}`}>
           <PathNodeCard node={node} />
         </li>
       ))}
-    </ol>
+    </Road>
   )
 }
 
@@ -113,23 +112,13 @@ function PathNodeCard({ node }: { node: PathNode }) {
   const name = t(`endgames.patterns.${pattern.id}.name`)
 
   const circle = (
-    <span
-      className={`relative grid h-14 w-14 shrink-0 place-items-center rounded-full border-2 transition-all ${
-        state === 'mastered'
-          ? 'border-accent bg-accent/15'
-          : state === 'frontier'
-            ? 'pop border-accent bg-panel shadow-[0_0_0_4px] shadow-accent/20'
-            : locked
-              ? 'border-line bg-panel-2'
-              : 'border-line-strong bg-panel'
-      }`}
-    >
+    <NodeCircle state={state}>
       {locked ? (
         <LockIcon size={20} weight="bold" className="text-fg-3" />
       ) : (
         <PieceIcon piece={piece} color={pattern.goal === 'hold' ? 'b' : 'w'} size={34} />
       )}
-    </span>
+    </NodeCircle>
   )
 
   const meta = (
@@ -146,7 +135,7 @@ function PathNodeCard({ node }: { node: PathNode }) {
     </span>
   )
 
-  const cls = `flex items-center gap-3 rounded-2xl p-2 pe-4 ${locked ? 'opacity-70' : 'transition-colors hover:bg-raise'}`
+  const cls = `flex w-full max-w-xl items-center gap-3 rounded-2xl border border-line bg-panel p-2 pe-4 ${locked ? 'opacity-70' : 'transition-colors hover:bg-raise'}`
   if (locked) {
     return (
       <div className={cls} aria-disabled title={t('endgames.lockedHint')}>

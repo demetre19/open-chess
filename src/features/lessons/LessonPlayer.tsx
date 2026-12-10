@@ -16,7 +16,7 @@ import { db, put, type LessonProgressRow } from '../../db/db'
 import { localize, localizeList } from '../../i18n/content'
 import { usePuzzle, type PuzzleStatus } from '../puzzles/usePuzzle'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
-import { ActionGrid, CompactNext, HintButton, RetryButton } from '../puzzles/PuzzleBoard'
+import { ActionGrid, CompactNext, RetryButton } from '../puzzles/PuzzleBoard'
 import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
 import { analyzeEndgameFailure, type FailureWhy, type TryMove } from '../endgames/failureWhy'
 import { unlock } from '../achievements/achievements'
@@ -687,6 +687,19 @@ export default function LessonPlayer() {
             <GraduationCap size={22} weight="fill" className="shrink-0 text-[#3d8fd1]" />
             <h1 className="min-w-0 flex-1 text-lg font-extrabold leading-tight">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
             <span className="tabular text-sm text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
+            {/* hint lives up here, next to the step you are stuck on — no scrolling for help */}
+            {(step.kind === 'puzzle' || step.kind === 'practice') && !finished && (
+              <button
+                className="btn btn-ghost -mr-1 min-h-11 shrink-0 px-2"
+                onClick={hint}
+                disabled={state !== 'playing'}
+                aria-label={t('puzzles.hint')}
+                title={t('puzzles.hint')}
+                data-testid="lesson-hint"
+              >
+                <Lightbulb size={22} weight="bold" className="text-warn" />
+              </button>
+            )}
             {/* a finished step's Next sits here, under the board on a phone: no scrolling to move on */}
             {!finished && state === 'stepDone' ? (
               <CompactNext onClick={next} testId="lesson-next" />
@@ -994,7 +1007,6 @@ export default function LessonPlayer() {
                     </button>
                   </>
                 )}
-                <HintButton onClick={hint} disabled={state !== 'playing'} />
                 <RetryButton onClick={() => setAttempt((a) => a + 1)}>{t('common.retry')}</RetryButton>
               </>
             </ActionGrid>

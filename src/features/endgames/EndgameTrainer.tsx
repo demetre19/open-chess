@@ -3,12 +3,12 @@ import { teachingSquares } from '../lessons/visualAids'
 import { TurnBadge } from '../../board/TurnBadge'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Crown, Fire, Lightning, ArrowCounterClockwise, ArrowLeft, ArrowUUpLeft, ArrowUUpRight, Repeat, GraduationCap, CaretRight } from '@phosphor-icons/react'
+import { Crown, Fire, Lightning, Lightbulb, ArrowCounterClockwise, ArrowLeft, ArrowUUpLeft, ArrowUUpRight, Repeat, GraduationCap, CaretRight } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
-import { ActionGrid, HintButton } from '../puzzles/PuzzleBoard'
+import { ActionGrid } from '../puzzles/PuzzleBoard'
 import { uciArrow } from '../../board/shapes'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
 import { PATTERN_BY_ID, userRole, type EndgamePattern } from './patterns'
@@ -94,6 +94,17 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
               <Crown size={22} weight="fill" className="text-[#b07f3e]" />
               <h1 className="min-w-0 flex-1 truncate text-lg font-extrabold">{t(`endgames.patterns.${pattern.id}.name`)}</h1>
               <span className="ml-auto"><LevelChip refreshKey={drill.score.xp} /></span>
+              {/* hint sits in the header, one tap from the board — not buried in the action grid */}
+              <button
+                className="btn btn-ghost -mr-1 min-h-11 shrink-0 px-2"
+                onClick={drill.hint}
+                disabled={drill.phase !== 'playing' || !!drill.tutorial}
+                aria-label={t('puzzles.hint')}
+                title={t('puzzles.hint')}
+                data-testid="endgame-hint"
+              >
+                <Lightbulb size={22} weight="bold" className="text-warn" />
+              </button>
               <span className="tabular flex items-center gap-1 text-sm font-bold text-accent">
                 <Lightning size={16} weight="fill" /> {drill.score.xp} XP
                 <XpPops pops={drill.pops} />
@@ -177,7 +188,6 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
                   </button>
                 </>
               )}
-              <HintButton onClick={drill.hint} disabled={drill.phase !== 'playing' || !!drill.tutorial} />
               <button className="btn" onClick={drill.retry} disabled={!!drill.tutorial}>
                 <ArrowCounterClockwise size={20} weight="bold" /> {t('endgames.session.retryFresh')}
               </button>

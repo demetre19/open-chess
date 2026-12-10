@@ -6,7 +6,7 @@ import { CheckCircle, CaretRight, Fire, LockIcon, Star, Trophy } from '@phosphor
 import { PageHeader, Panel } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
 import { SYSTEMS, type SystemInfo } from './systems'
-import { NodeCircle, PATH_ZIGZAG, PathDots, pathStates } from '../../ui/Path'
+import { NodeCircle, Road, PATH_ZIGZAG, PathDots, pathStates } from '../../ui/Path'
 import { EXAM_PASS, liveStreak, type Streak } from './practice'
 import { repairLessonCompletions } from './completion'
 import { LESSON_MISTAKES_PREFIX, MISS_PREFIX, hasDrill, partAvailable } from './systems/drill'
@@ -115,9 +115,9 @@ export default function Lessons() {
             })
             const states = pathStates(road.map((r) => ({ passed: r.doneCount > 0, mastered: r.doneCount === r.levels.length && r.levels.length > 0 })))
             return (
-              <div key={fam} className="mb-3">
+              <div key={fam} className="mx-auto mb-3 max-w-2xl">
                 <h3 className="mb-1.5 text-xs font-bold uppercase tracking-wide text-fg-3">{t(`lessons.systems.family.${fam}`)}</h3>
-                <ol className="grid gap-2 pb-2">
+                <Road lit={road.map((r) => r.doneCount > 0)} className="grid gap-2 pb-2">
                   {road.map((r, i) => {
                     const { sys, levels, doneCount } = r
                     const state = states[i]
@@ -126,8 +126,8 @@ export default function Lessons() {
                     const showcase = levels[0].steps[1]?.fen ?? levels[0].steps[0].fen
                     const name = localize(sys.name, lang, `systems.${sys.id}.name`)
                     return (
-                      <li key={sys.id} className={`flex ${PATH_ZIGZAG[i % PATH_ZIGZAG.length]}`}>
-                        <div className={`flex w-full max-w-xl items-start gap-3 rounded-2xl p-2 pe-4 ${locked ? 'opacity-70' : ''}`}>
+                      <li key={sys.id} className={`relative flex ${PATH_ZIGZAG[i % PATH_ZIGZAG.length]}`}>
+                        <div className={`flex w-full max-w-xl items-start gap-3 rounded-2xl border border-line bg-panel p-2 pe-4 ${locked ? 'opacity-70' : ''}`}>
                           <NodeCircle state={state}>
                             {locked ? (
                               <LockIcon size={20} weight="bold" className="text-fg-3" />
@@ -240,7 +240,7 @@ export default function Lessons() {
                       </li>
                     )
                   })}
-                </ol>
+                </Road>
               </div>
             )
           })}
@@ -250,8 +250,8 @@ export default function Lessons() {
           const states = pathStates(road.map((l) => ({ passed: done.has(l.id), mastered: done.has(l.id) })))
           return (
             <section key={cat} className="mb-5">
-              <h2 className="mb-2 text-base font-extrabold">{t(`lessons.category.${cat}`)}</h2>
-              <ol className="grid gap-2 pb-2">
+              <h2 className="mx-auto mb-2 max-w-2xl text-base font-extrabold">{t(`lessons.category.${cat}`)}</h2>
+              <Road lit={road.map((l) => done.has(l.id))} className="mx-auto grid max-w-2xl gap-2 pb-2">
                 {road.map((l, i) => {
                   const state = states[i]
                   const locked = state === 'locked'
@@ -288,9 +288,9 @@ export default function Lessons() {
                   ) : locked ? null : (
                     <span className="tabular text-xs text-fg-3">{l.steps.length}</span>
                   )
-                  const cls = `flex w-full max-w-xl items-center gap-3 rounded-2xl p-2 pe-4 ${locked ? 'opacity-70' : 'transition-colors hover:bg-raise'}`
+                  const cls = `flex w-full max-w-xl items-center gap-3 rounded-2xl border border-line bg-panel p-2 pe-4 ${locked ? 'opacity-70' : 'transition-colors hover:bg-raise'}`
                   return (
-                    <li key={l.id} className={`flex ${PATH_ZIGZAG[i % PATH_ZIGZAG.length]}`}>
+                    <li key={l.id} className={`relative flex ${PATH_ZIGZAG[i % PATH_ZIGZAG.length]}`}>
                       {locked ? (
                         <div className={cls} aria-disabled title={t('lessons.lockedHint')}>
                           {circle}
@@ -307,7 +307,7 @@ export default function Lessons() {
                     </li>
                   )
                 })}
-              </ol>
+              </Road>
             </section>
           )
         })}
