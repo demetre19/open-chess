@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "queens-gambit-declined": {
+      "root": {
+        "you": "Bronisz gambitu hetmańskiego odrzuconego Czarnymi: zajmujesz d5, pochłaniasz cxd5 albo odpowiadasz na Sf3 przez …Gb4 i uwalniasz swoje gońce …c5 w porę.",
+        "plan": "Grasz …e6, potem wybierasz przełamanie: …exd5 i …c6, …dxc4 przed …c5 albo …Gb7 dopiero po …b6 i roszadzie."
+      },
+      "exchange": {
+        "name": "cxd5: wymiana, centrum Carlsbad",
+        "you": "Przeciwnik wymienia cxd5, zostawiając ci c6/d5 przeciw c3/d4. Twoje centrum jest solidne; ich centrum to cel do podważenia.",
+        "plan": "Odbijasz …exd5, potem …c6 wspiera d5. Centralizuj figury, wymieniaj i na b4-b5 odpowiadaj …a5, …Gd6, …Gg4.",
+        "watch": "Uważaj na atak mniejszości: Wb1, potem b4-b5. Twoje …a5 zyskuje przestrzeń, zanim ich pionki ruszą.",
+        "example": "Twoja książkowa wymiana: …exd5, najpierw …c6, potem …Ge7, …Sbd7 i roszada — twoja tabija Carlsbad."
+      },
+      "harrwitz": {
+        "name": "Gf4: Harrwitz, …c5 wolne",
+        "you": "Przeciwnik czeka z Gf4 zamiast przypinać. Nic nie zatrzymuje twojego wyzwalającego przełamania, inaczej niż w liniach z Gg5.",
+        "plan": "Uderzasz …c5 od razu, w c4 i d4. Rozwijaj potem …Ge7 i …Sc6, z uwolnionym centrum.",
+        "watch": "Uważaj na dxc5: odpowiadasz …Sc6, rozwijając się z tempem, bez izolowanego pionka.",
+        "example": "Twoje darmowe przełamanie Semi-Tarrascha: …c5 od razu, …Sc6 rozwija się po dxc5."
+      },
+      "modern": {
+        "name": "Gg5: przypięcie, Tartakower",
+        "you": "Przeciwnik przypina Sf6 przez Gg5 i liczy, że …b6/…Gb7 przyjdą luźno. Twój spokojny rozwój odmawia tanich taktyk.",
+        "plan": "Grasz …Ge7 i …O-O, potem …h6 pyta gońca. Rozwijaj …b6/…Gb7 dopiero, gdy twój król jest bezpieczny.",
+        "watch": "Uważaj na kolejność: …h6 Gh4, potem …b6. Pośpiech z …Gb7 sprawia, że e4! rozwala twoje centrum przed roszadą.",
+        "example": "Twoja kolejność Tartakowera: najpierw rozwój i roszada, pytanie przez …h6, potem …b6 i …Gb7."
+      },
+      "vienna": {
+        "name": "Sf3: wiedeńskie przypięcie …Gb4",
+        "you": "Przeciwnik rozwija Sf3 przed Gg5, pozwalając ci przypiąć Sc3. Twój goniec zakłóca ich płynny rozwój strony królewskiej.",
+        "plan": "Grasz …Gb4, na Ha4+ odpowiadasz …Sc6 i bierzesz …dxc4 przed …c5 — nigdy nie zostawiając pionka d5 odizolowanym.",
+        "watch": "Uważaj na Ha4+: blokujesz …Sc6. Po Gg5 …dxc4 e4 nagrodą jest przestrzeń hetmańska, a nie odizolowany pionek.",
+        "example": "Twoja książkowa wiedeńska: przypięcie …Gb4, blok …Sc6, …dxc4 przed …c5, potem …Gd7 i …h6."
+      },
+      "trap-bf5": {
+        "name": "…Gf5? pośpiech — Hb3!",
+        "you": "Twój pośpieszny …Gf5 przed …c6 pozwolił Hb3 uderzyć w b7 i d5 naraz. Twój goniec wyszedł, zanim istniało wsparcie.",
+        "plan": "Grasz teraz …c6, by wesprzeć d5, a po Hxb7 odpowiadasz …Hb6, odzyskując materiał wzdłuż kolumny.",
+        "watch": "Uważaj na Hb3 bijące b7 i d5 razem. Jeden obrońca na dwa pola nigdy nie wystarczy — najpierw wsparcie.",
+        "example": "Twoje ograniczenie szkód: …c6 wspiera d5, a …Hb6 odzyskuje wymianę hetmanów."
+      },
+      "trap-bb7": {
+        "name": "…Gb7? przedwczesne — e4!",
+        "you": "Twoje pośpieszne …b6/…Gb7 przed …Ge7 i roszadą pozwala e4! otworzyć centrum przeciw f7, a twój goniec jest odcięty.",
+        "plan": "Bierzesz teraz …dxe4 — odmowa przegrywa centrum — potem …Gd6 i …Kf8 wytrzymują taktyki najlepiej, jak potrafisz.",
+        "watch": "Uważaj na Hg4 i Gc4 bijące f7. Twój król nigdy nie roszował, więc każda otwarta kolumna boli bardziej.",
+        "example": "Twoja wymuszona obrona po e4!: …dxe4, …Gd6 spotyka Se5, a …Kf8 schodzi z centralnych kolumn."
+      }
+    }
+  }
+}

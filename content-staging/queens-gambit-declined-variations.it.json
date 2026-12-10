@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "queens-gambit-declined": {
+      "root": {
+        "you": "Difendi il gambetto di donna declinato con il Nero: occupa d5, assorbi cxd5 o rispondi a Cf3 con …Ab4, e libera i tuoi alfieri con …c5 al momento giusto.",
+        "plan": "Giochi …e6, poi scegli la tua rottura: …exd5 e …c6, …dxc4 prima di …c5, o …Ab7 solo dopo …b6 e l'arrocco."
+      },
+      "exchange": {
+        "name": "cxd5: cambio, centro Carlsbad",
+        "you": "Il tuo avversario gioca cxd5 e ti lascia c6/d5 contro c3/d4. Il tuo centro è solido; il suo è un bersaglio da minare.",
+        "plan": "Ricatturi …exd5, poi …c6 sostiene d5. Centralizza, scambia pezzi e rispondi a b4-b5 con …a5, …Ad6, …Ag4.",
+        "watch": "Attento all'attacco di minoranza: Tb1 poi b4-b5. Il tuo …a5 guadagna spazio prima che avanzino i loro pedoni.",
+        "example": "Il tuo cambio da libro: …exd5, prima …c6, poi …Ae7, …Cbd7 e arrocco — la tua tabiya Carlsbad."
+      },
+      "harrwitz": {
+        "name": "Af4: Harrwitz, …c5 libera",
+        "you": "Il tuo avversario aspetta con Af4 invece di inchiodare. Nulla ferma la tua rottura liberatoria, a differenza delle linee con Ag5.",
+        "plan": "Colpisci …c5 subito, contro c4 e d4. Sviluppa poi …Ae7 e …Cc6, con il centro liberato.",
+        "watch": "Attento a dxc5: rispondi …Cc6, sviluppando con tempo, senza lasciarti un pedone isolato.",
+        "example": "La tua rottura Semi-Tarrasch gratuita: …c5 subito, …Cc6 si sviluppa dopo dxc5."
+      },
+      "modern": {
+        "name": "Ag5: l'inchiodatura, Tartakower",
+        "you": "Il tuo avversario inchioda Cf6 con Ag5 e spera in …b6/…Ab7 lenti. Il tuo sviluppo calmo nega tattiche a buon mercato.",
+        "plan": "Giochi …Ae7 e …O-O, poi …h6 interroga l'alfiere. Sviluppa …b6/…Ab7 solo con il re al sicuro.",
+        "watch": "Attento all'ordine: …h6 Ah4, poi …b6. Affrettare …Ab7 e e4! travolge il tuo centro prima dell'arrocco.",
+        "example": "Il tuo ordine Tartakower: sviluppa e arrocca prima, interroga con …h6, poi …b6 e …Ab7."
+      },
+      "vienna": {
+        "name": "Cf3: inchiodatura Vienna …Ab4",
+        "you": "Il tuo avversario sviluppa Cf3 prima di Ag5 e ti lascia inchiodare Cc3. Il tuo alfiere disturba il loro schieramento di re.",
+        "plan": "Giochi …Ab4, rispondi a Da4+ con …Cc6 e prendi …dxc4 prima di …c5 — senza mai lasciare isolato il pedone d5.",
+        "watch": "Attento a Da4+: blocchi con …Cc6. Dopo Ag5 …dxc4 e4, il premio è lo spazio di donna, non un pedone isolato.",
+        "example": "La tua Vienna da libro: inchiodatura …Ab4, blocco …Cc6, …dxc4 prima di …c5, poi …Ad7 e …h6."
+      },
+      "trap-bf5": {
+        "name": "…Af5? affrettato — Db3!",
+        "you": "Il tuo …Af5 affrettato, prima di …c6, ha lasciato che Db3 colpisse b7 e d5. Il tuo alfiere è uscito prima del sostegno.",
+        "plan": "Giochi …c6 ora per sostenere d5, e dopo Dxb7 rispondi …Db6, recuperando materiale sulla colonna.",
+        "watch": "Attento a Db3 che colpisce b7 e d5 insieme. Un solo difensore per entrambe le case non basta mai: sostieni prima.",
+        "example": "Controllo dei danni: …c6 sostiene d5 e …Db6 recupera lo scambio di donne."
+      },
+      "trap-bb7": {
+        "name": "…Ab7? prematuro — e4!",
+        "you": "Il tuo …b6/…Ab7 affrettato, prima di …Ae7 e dell'arrocco, permette e4! che apre il centro contro f7, con il tuo alfiere chiuso fuori.",
+        "plan": "Prendi …dxe4 ora — rifiutare perde il centro — poi …Ad6 e …Rf8 resistono alle tattiche come puoi.",
+        "watch": "Attento a Dg4 e Ac4 contro f7. Il tuo re non ha mai arroccato, ogni colonna aperta fa più male.",
+        "example": "La tua difesa forzata dopo e4!: …dxe4, …Ad6 accoglie Ce5 e …Rf8 lascia le colonne centrali."
+      }
+    }
+  }
+}

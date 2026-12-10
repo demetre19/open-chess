@@ -1,0 +1,52 @@
+{
+  "variations": {
+    "queens-gambit-declined": {
+      "root": {
+        "you": "Vous défendez le gambit dame décliné avec les Noirs : prenez d5, absorbez cxd5 ou répondez à Cf3 par …Fb4, et libérez vos fous par …c5 au bon moment.",
+        "plan": "Vous jouez …e6, puis choisissez votre rupture : …exd5 et …c6, …dxc4 avant …c5, ou …Fb7 seulement après …b6 et le roque."
+      },
+      "exchange": {
+        "name": "cxd5 : l'échange, centre Carlsbad",
+        "you": "Votre adversaire joue cxd5 et vous laisse c6/d5 contre c3/d4. Votre centre est solide ; le sien est une cible à miner.",
+        "plan": "Vous reprenez …exd5, puis …c6 soutient d5. Centralisez, échangez des pièces, et répondez à b4-b5 par …a5, …Fd6, …Fg4.",
+        "watch": "Surveillez l'attaque de minorité : Tb1 puis b4-b5. Votre …a5 gagne de l'espace avant que leurs pions ne roulent.",
+        "example": "Votre échange de livre : …exd5, …c6 d'abord, puis …Fe7, …Cbd7 et le roque — votre tabiya Carlsbad."
+      },
+      "harrwitz": {
+        "name": "Ff4 : Harrwitz, …c5 libre",
+        "you": "Votre adversaire attend avec Ff4 au lieu de clouer. Rien n'arrête votre rupture libératrice, contrairement aux lignes Fg5.",
+        "plan": "Vous frappez …c5 aussitôt, contre c4 et d4. Développez ensuite …Fe7 et …Cc6, votre centre libéré.",
+        "watch": "Surveillez dxc5 : vous répondez …Cc6, en vous développant avec tempo, sans pion isolé.",
+        "example": "Votre rupture Semi-Tarrasch gratuite : …c5 aussitôt, …Cc6 se développe après dxc5."
+      },
+      "modern": {
+        "name": "Fg5 : le clouage, Tartakower",
+        "you": "Votre adversaire cloue Cf6 avec Fg5 et espère des …b6/…Fb7 lâches. Votre développement calme refuse les tactiques bon marché.",
+        "plan": "Vous jouez …Fe7 et …O-O, puis …h6 interroge le fou. Ne développez …b6/…Fb7 qu'avec le roi en sécurité.",
+        "watch": "Surveillez l'ordre : …h6 Fh4, puis …b6. Précipitez …Fb7 et e4! écrase votre centre avant le roque.",
+        "example": "Votre ordre Tartakower : développez et roquez d'abord, interrogez par …h6, puis …b6 et …Fb7."
+      },
+      "vienna": {
+        "name": "Cf3 : le clouage de Vienne …Fb4",
+        "you": "Votre adversaire développe Cf3 avant Fg5 et vous laisse clouer Cc3. Votre fou perturbe leur installation côté roi.",
+        "plan": "Vous jouez …Fb4, répondez à Da4+ par …Cc6, et prenez …dxc4 avant …c5 — sans jamais laisser d5 isolé.",
+        "watch": "Surveillez Da4+ : vous bloquez …Cc6. Après Fg5 …dxc4 e4, le prix est l'espace côté dame, pas un pion isolé.",
+        "example": "Votre Vienne de livre : clouage …Fb4, blocage …Cc6, …dxc4 avant …c5, puis …Fd7 et …h6."
+      },
+      "trap-bf5": {
+        "name": "…Ff5? précipité — Db3 !",
+        "you": "Votre …Ff5 précipité, avant …c6, a laissé Db3 frapper b7 et d5. Votre fou est sorti avant d'avoir son soutien.",
+        "plan": "Vous jouez …c6 maintenant pour soutenir d5, et après Dxb7 vous répondez …Db6, récupérant du matériel.",
+        "watch": "Surveillez Db3 frappant b7 et d5 ensemble. Un seul défenseur pour les deux cases ne suffit jamais : soutenez d'abord.",
+        "example": "Vos dégâts limités : …c6 soutient d5, et …Db6 reprend l'échange de dames."
+      },
+      "trap-bb7": {
+        "name": "…Fb7? prématuré — e4 !",
+        "you": "Votre …b6/…Fb7 précipité, avant …Fe7 et le roque, permet e4! qui ouvre le centre contre f7, votre fou enfermé.",
+        "plan": "Vous prenez …dxe4 maintenant — refuser perd le centre — puis …Fd6 et …Rf8 endurent les tactiques au mieux.",
+        "watch": "Surveillez Dg4 et Fc4 contre f7. Votre roi n'a jamais roqué, chaque colonne ouverte fait plus mal.",
+        "example": "Votre défense forcée après e4! : …dxe4, …Fd6 accueille Ce5, et …Rf8 quitte les colonnes centrales."
+      }
+    }
+  }
+}

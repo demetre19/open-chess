@@ -82,6 +82,43 @@ export const variations: SystemVariations = {
       },
     },
     {
+      id: 'dxc4-grab',
+      line: 'd4 d5 Bf4 Bf5 c4 dxc4',
+      name: l('…dxc4: the pawn grab', '…dxc4: el robo del peón'),
+      you: l(
+        'They take your c4 pawn and try to keep it. Greed costs them time: your centre rolls while their bishop babysits a pawn.',
+        'Toman tu peón de c4 e intentan conservarlo. La codicia les cuesta tiempo: tu centro rueda mientras su alfil cuida un peón.',
+      ),
+      plan: l(
+        'You play Nc3, then e4 with a big free centre. When …b5 defends the pawn, a4 breaks their chain open.',
+        'Juegas Cc3 y luego e4 con un centro grande y libre. Cuando …b5 defiende el peón, a4 rompe su cadena.',
+      ),
+      planArrows: 'b1c3 e2e4',
+      watch: l(
+        '…b5 is the only way to keep the pawn — and the moment it lands, your a4 wins the queenside open.',
+        '…b5 es la única forma de conservar el peón, y en cuanto cae, tu a4 abre el flanco de dama.',
+      ),
+      watchArrows: 'b7b5 a2a4',
+    },
+    {
+      id: 'bf5-e6',
+      line: 'd4 d5 Bf4 Bf5 c4 e6',
+      name: l('…e6: the solid copycat', '…e6: la copia sólida'),
+      you: l(
+        'They copy your bishop and solidify with …e6. Copying is passive: their bishop is out but their position lacks a plan.',
+        'Copian tu alfil y se afianzan con …e6. Copiar es pasivo: su alfil salió, pero su posición no tiene plan.',
+      ),
+      plan: l(
+        'You play Qb3, hitting b7 and d5 at once. Their bishop on f5 cannot defend both, and the copy falls behind.',
+        'Juegas Db3, golpeando b7 y d5 a la vez. Su alfil de f5 no puede defender ambos y la copia se queda atrás.',
+      ),
+      planArrows: 'd1b3',
+      watch: l(
+        '…b6 defends b7 but leaves c6 unprotected. Your knight comes to c3 with pressure on the whole queenside.',
+        '…b6 defiende b7 pero deja c6 desprotegido. Tu caballo viene a c3 con presión en todo el flanco de dama.',
+      ),
+    },
+    {
       id: 'quiet',
       line: 'd4 d5 Bf4 Nf6',
       name: l('…Nf6: the quiet main line', '…Cf6: la línea principal tranquila'),

@@ -6,7 +6,7 @@ import { after, lastMoveOf, arrows, l, marks, uci } from './build'
 // Scandinavian chapter (printed pp. 7-65, Games 1-12): the 2.exd5 3.Nf3!? repertoire,
 // the long-castling main line (survey pp. 7-11, Games 1-3), the 2...Nf6 branch
 // (Game 10, pp. 51-55), the short-castling scheme (Part 2, Games 8 notes, pp. 44-46),
-// and traps S-T1 (p. 10), S-T2 (Game 12, pp. 62-63) and S-T3 (Game 11, p. 57).
+// and traps S-T1 (p. 10), the Game 12 …g5 overextension punished by 11.Bg3! (pp. 62-63) and S-T3 (Game 11, p. 57).
 // All teaching text is original.
 
 export const BEAT_SCANDINAVIAN_INFO: SystemInfo = {
@@ -42,9 +42,9 @@ const T1_PREFIX_LINE =
 const T1_PREFIX = after(T1_PREFIX_LINE)
 const T1_PREFIX_LAST = lastMoveOf(T1_PREFIX_LINE)
 const T2_LINE =
-  'e4 d5 exd5 Nf6 Nf3 Nxd5 d4 Bf5 Bd3 e6 c4 Nf6 Nc3 Nc6 Be2 Bd6 a4 O-O Bd3 b5 O-O b4 d5'
+  'e4 d5 exd5 Nf6 Nf3 Nxd5 d4 Bf5 Bd3 Bxd3 Qxd3 e6 O-O Nc6 c4 Nb6 Nc3 Be7 Bf4 g5 Bg3'
 const T2_PREFIX_LINE =
-  'e4 d5 exd5 Nf6 Nf3 Nxd5 d4 Bf5 Bd3 e6 c4 Nf6 Nc3 Nc6 Be2 Bd6 a4 O-O Bd3 b5 O-O b4'
+  'e4 d5 exd5 Nf6 Nf3 Nxd5 d4 Bf5 Bd3 Bxd3 Qxd3 e6 O-O Nc6 c4 Nb6 Nc3 Be7 Bf4 g5'
 const T2 = after(T2_LINE)
 const T2_LAST = lastMoveOf(T2_LINE)
 const T2_PREFIX = after(T2_PREFIX_LINE)
@@ -147,33 +147,6 @@ const B3_THEIR = {
   3: MAIN_THEIR[3],
   5: l('…e5?! is the early sortie; you punish it with Nc3!, hitting the queen.', '…e5?! es la salida temprana; la castigas con Cc3!, golpeando a la dama.'),
   7: l('…Qe6 retreats; your Bb5+ check follows at once.', '…De6 se retira; tu jaque Ab5+ sigue de inmediato.'),
-}
-const T2_NOTES = {
-  0: MAIN_NOTES[0],
-  2: MAIN_NOTES[2],
-  4: MAIN_NOTES[4],
-  6: l('You build d4 while …Bf5 is still flexible; your c4 thrust comes next.', 'Construyes d4 mientras …Af5 sigue flexible; tu empuje c4 llega después.'),
-  8: l('You develop Bd3 aiming at …Bf5 ideas, keeping c4 ready.', 'Desarrollas Ad3 apuntando a las ideas …Af5, manteniendo listo c4.'),
-  10: l('You gain space with c4; the knight retreats are coming.', 'Ganas espacio con c4; las retiradas del caballo vienen después.'),
-  12: MAIN_NOTES[20],
-  14: l('You play Be2, retreating Bd3 one square to support the centre before castling ideas.', 'Juegas Ae2, retrocediendo Ad3 una casilla para apoyar el centro antes de enrocar.'),
-  16: l('You gain queenside space with a4, preparing a5 and b5 questions.', 'Ganas espacio de dama con a4, preparando preguntas con a5 y b5.'),
-  18: l('You return Bd3, your bishop eyeing h7 again before the …b5–…b4 push overextends.', 'Vuelves Ad3, con tu alfil mirando h7 otra vez antes de que el empuje …b5–…b4 se sobreextienda.'),
-  20: l('You castle short calmly; your a4 pawn already questions the …b5 pawn.', 'Enrocas corto con calma; tu peón a4 ya cuestiona el peón …b5.'),
-  22: l('You punish …b4?! with d5! — your wedge hits the Nc6/Nf6 coordination and opens lines against the overextended pawn.', 'Castigas …b4?! con d5!: tu cuña golpea la coordinación Cc6/Cf6 y abre líneas contra el peón sobreextendido.'),
-}
-const T2_THEIR = {
-  1: MAIN_THEIR[1],
-  3: B1_THEIR[3],
-  5: B1_THEIR[5],
-  7: l('…Bf5 develops actively instead of …Bg4 or …g6.', '…Af5 desarrolla activamente en vez de …Ag4 o …g6.'),
-  9: l('…e6 supports …Nf6 ideas and frees the c8-bishop.', '…e6 apoya las ideas …Cf6 y libera el alfil de c8.'),
-  11: l('…Nf6 retreats toward its flexible squares after your c4.', '…Cf6 se retira a sus casillas flexibles tras tu c4.'),
-  13: l('…Nc6 develops and covers d4 and e5.', '…Cc6 desarrolla y cubre d4 y e5.'),
-  15: l('…Bd6 supports the centre and eyes h2.', '…Ad6 apoya el centro y mira h2.'),
-  17: l('…O-O castles; your a4 space gain is already in.', '…O-O enroca; tu ganancia de espacio a4 ya está hecha.'),
-  19: l('…b5 challenges your a4 pawn and prepares …b4.', '…b5 desafía tu peón a4 y prepara …b4.'),
-  21: l('…b4?! overextends at once; your d5! wedge punishes it (Greet’s “massacre”).', '…b4?! se sobreextiende de inmediato; tu cuña d5! lo castiga (la “masacre” de Greet).'),
 }
 const T3_NOTES = {
   0: MAIN_NOTES[0],
@@ -344,8 +317,8 @@ export const BEAT_SCANDINAVIAN: Lesson[] = [
     side: 'w',
     title: l('Scandinavian traps: never grab, always wedge', 'Trampas escandinavas: nunca agarres, siempre la cuña'),
     intro: l(
-      'Three baits decide these games: grabbing e5 loses by force, an overextended …b4 walks into d5, and …b6?? drops Ne5 on the g4-bishop. Learn the wedge replies and your own greed warning.',
-      'Tres cebos deciden estas partidas: agarrar e5 pierde por fuerza, un …b4 sobreextendido cae en d5 y …b6?? deja Ce5 sobre el alfil de g4. Aprende las respuestas con cuña y la advertencia contra tu propia codicia.',
+      'Three baits decide these games: grabbing e5 loses by force, an overextended …g5 walks into Topalov’s Bg3!, and …b6?? drops Ne5 on the g4-bishop. Learn the wedge replies and your own greed warning.',
+      'Tres cebos deciden estas partidas: agarrar e5 pierde por fuerza, un …g5 sobreextendido cae ante Ag3! de Topalov y …b6?? deja Ce5 sobre el alfil de g4. Aprende las respuestas con cuña y la advertencia contra tu propia codicia.',
     ),
     steps: [
       {
@@ -377,42 +350,42 @@ export const BEAT_SCANDINAVIAN: Lesson[] = [
         fen: T2,
         before: T2_LAST,
         text: l(
-          'Your d5 wedge is in and the …b4 pawn is already overextended. The centre opens against Nc6 and Nf6 coordination, and your bishops get their diagonals back.',
-          'Tu cuña d5 ya está puesta y el peón …b4 ya está sobreextendido. El centro se abre contra la coordinación Cc6/Cf6 y tus alfiles recuperan sus diagonales.',
+          'Your bishop has slipped to g3 and the …g5 pawn is already overextended. Topalov’s point: …g4 meets Ne5!, and grabbing the d4 pawn with …Qxd4 allows c5! with a powerful initiative for the pawn.',
+          'Tu alfil se escapó a g3 y el peón …g5 ya está sobreextendido. La idea de Topalov: …g4 recibe Ce5! y agarrar el peón d4 con …Dxd4 permite c5! con una iniciativa potente por el peón.',
         ),
-        arrows: [...arrows('plan', 'd5d6'), ...arrows('threat', 'd5e6')],
-        marks: [...marks('key', 'd5'), ...marks('weak', 'b4')],
+        arrows: [...arrows('plan', 'f3e5'), ...arrows('threat', 'g5g4')],
+        marks: [...marks('key', 'g3'), ...marks('weak', 'g5')],
       },
       {
         kind: 'quiz',
         fen: T2_PREFIX,
         before: T2_PREFIX_LAST,
-        text: l('Black has just overextended with …b4?!. How do you punish it?', 'Las negras acaban de sobreextender con …b4?!. ¿Cómo lo castigas?'),
+        text: l('Black has just overextended with …g5?. How do you punish it?', 'Las negras acaban de sobreextender con …g5?. ¿Cómo lo castigas?'),
         options: [
-          l('d5! — wedge the centre before the pawn settles', '¡d5!: fija la cuña en el centro antes de que el peón se asiente'),
-          l('axb4 — accept the offered pawn and trade', 'axb4: acepta el peón ofrecido y cambia'),
-          l('a5 — push past and ignore the centre', 'a5: avanza y deja el centro en paz'),
+          l('Bg3! — slip away and sacrifice a pawn for the initiative', '¡Ag3!: escápate y sacrifica un peón por la iniciativa'),
+          l('Bxc7 — grab the pawn before the bishop is trapped', 'Axc7: agarra el peón antes de que el alfil quede atrapado'),
+          l('Bd2 — retreat and keep everything solid', 'Ad2: retrocede y mantén todo sólido'),
         ],
         answer: 0,
         why: l(
-          'd5! is the punishment (Greet’s Game 12 “massacre”): your wedge hits the knight coordination, opens lines, and leaves …b4 hanging in the air. Taking the pawn lets the centre breathe again.',
-          '¡d5! es el castigo (la “masacre” de la partida 12 de Greet): tu cuña golpea la coordinación de caballos, abre líneas y deja …b4 colgando en el aire. Tomar el peón deja respirar al centro.',
+          'Bg3! is Topalov’s judgement (Game 12): …g4 12.Ne5! and after …Qxd4, 13.c5!? throws another pawn into the fire with a huge initiative. Bxc7?? loses the bishop to …Qxc7.',
+          '¡Ag3! es el juicio de Topalov (partida 12): …g4 12.Ce5! y tras …Dxd4, 13.c5!? echa otro peón al fuego con una iniciativa enorme. Axc7?? pierde el alfil ante …Dxc7.',
         ),
-        arrows: arrows('plan', 'd4d5'),
-        marks: marks('key', 'd5'),
+        arrows: arrows('plan', 'f4g3'),
+        marks: marks('key', 'g3'),
       },
       {
         kind: 'puzzle',
         fen: T2_PREFIX,
         before: T2_PREFIX_LAST,
-        text: l('Black has just played …b4. Find the wedge that punishes the overextension.', 'Las negras acaban de jugar …b4. Encuentra la cuña que castiga la sobreextensión.'),
-        moves: uci(T2_PREFIX, 'd5'),
+        text: l('Black has just played …g5. Find the bishop move that punishes the overextension.', 'Las negras acaban de jugar …g5. Encuentra la jugada de alfil que castiga la sobreextensión.'),
+        moves: uci(T2_PREFIX, 'Bg3'),
         why: l(
-          'd5! wedges the centre at once. Black’s …b4 pawn has no defender to call on, the knights lose their coordination squares, and your a4 space gain suddenly talks to the whole queenside.',
-          '¡d5! fija la cuña en el centro de inmediato. El peón …b4 negro no tiene defensor al que llamar, los caballos pierden sus casillas de coordinación y tu espacio a4 de pronto habla con todo el flanco de dama.',
+          'Bg3! slips out and offers a pawn for a powerful initiative: …g4 12.Ne5! frees your pieces, and …Qxd4 meets 13.c5!? (Greet’s main-game line, Topalov–Kamsky 2006). …g5? was too ambitious — your bishop was never trapped.',
+          '¡Ag3! se escapa y ofrece un peón por una iniciativa potente: …g4 12.Ce5! libera tus piezas y …Dxd4 recibe 13.c5!? (la línea principal de Greet, Topalov–Kamsky 2006). …g5? fue demasiado ambicioso: tu alfil nunca estuvo atrapado.',
         ),
-        arrows: arrows('plan', 'd4d5'),
-        marks: marks('key', 'd5'),
+        arrows: arrows('plan', 'f4g3'),
+        marks: marks('key', 'g3'),
       },
       {
         kind: 'concept',
@@ -456,17 +429,17 @@ export const BEAT_SCANDINAVIAN: Lesson[] = [
         arrows: [...arrows('plan', 'f3e5'), ...arrows('threat', 'e5g4 b3b5')],
         marks: [...marks('key', 'e5'), ...marks('weak', 'g4')],
       },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: T2_LINE, notes: T2_NOTES, theirNotes: T2_THEIR, text: l('Replay the …Bf5 line from memory, ending with the d5! wedge against …b4.', 'Repite de memoria la línea …Af5, terminando con la cuña d5! contra …b4.') },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: B1_LINE, notes: B1_NOTES, theirNotes: B1_THEIR, text: l('Replay the 2...Nf6 branch from memory: c4! chases the knight, c5! wedges, Bc4 develops actively.', 'Repite de memoria la rama 2...Cf6: c4! persigue al caballo, c5! fija la cuña y Ac4 desarrolla activamente.') },
       { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: T3_LINE, notes: T3_NOTES, theirNotes: T3_THEIR, text: l('Replay the …Bg4 line from memory, ending with Ne5! against …b6.', 'Repite de memoria la línea …Ag4, terminando con Ce5! contra …b6.') },
       {
         kind: 'concept',
         fen: T3,
         before: T3_LAST,
         text: l(
-          'Three baits, three answers: against …e5 play d5 (never Nxe5??), against …b4 play d5! at once, against …b6?? play Ne5!. Your wedge and your knight punish every overextension — quietly.',
-          'Tres cebos, tres respuestas: contra …e5 juega d5 (nunca Cxe5??), contra …b4 juega d5! de inmediato y contra …b6?? juega Ce5!. Tu cuña y tu caballo castigan cada sobreextensión, en silencio.',
+          'Three baits, three answers: against …e5 play d5 (never Nxe5??), against …g5? play Bg3! at once, against …b6?? play Ne5!. Your wedge and your knight punish every overextension — quietly.',
+          'Tres cebos, tres respuestas: contra …e5 juega d5 (nunca Cxe5??), contra …g5? juega Ag3! de inmediato y contra …b6?? juega Ce5!. Tu cuña y tu caballo castigan cada sobreextensión, en silencio.',
         ),
-        marks: [...marks('key', 'd5'), ...marks('key', 'e5')],
+        marks: [...marks('key', 'd5'), ...marks('key', 'g3'), ...marks('key', 'e5')],
       },
     ],
   },

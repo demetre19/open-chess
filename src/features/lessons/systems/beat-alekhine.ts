@@ -25,9 +25,9 @@ const START_LAST = lastMoveOf('')
 const MAIN_LINE = 'e4 Nf6 e5 Nd5 d4 d6 Nf3 dxe5 Nxe5 c6 Be2 Bf5 O-O Nd7 Nf3 e6 c4 N5f6 Nc3 Bd6'
 const KENGIS_LINE = 'e4 Nf6 e5 Nd5 d4 d6 Nf3 dxe5 Nxe5 g6 Bc4 c6 O-O Bg7 Re1 O-O Bb3 Nd7 Nf3 N7f6 c4 Nc7'
 const ND7_LINE = 'e4 Nf6 e5 Nd5 d4 d6 Nf3 dxe5 Nxe5 Nd7 Nf3 e6 c4 N5f6 Nc3 c5 Be2 Be7 O-O O-O'
-const BG4_LINE = 'e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O Be3 d5 cxd5 Bxf3 gxf3 Nc8 f4'
+const BG4_LINE = 'e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O Be3 d5 c5 Bxf3 gxf3 Nc8 f4'
 const EMMS_LINE = 'e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 c6 c4 Nb6 Ng5 Bxe2 Qxe2 h6 Nf3 dxe5 dxe5 e6 O-O Qd7 Nc3 Qc7 Bf4'
-const AT1_LINE = 'e4 Nf6 e5 Nd5 d4 d6 Nf3 Nb6 a4 a5 Nc3 dxe5 Nxe5 Nbd7 Bf4 c6 Bd3 Nf6 Nf3 g6 d5'
+const AT1_LINE = 'e4 Nf6 e5 Nd5 d4 d6 Nf3 Nb6 a4 a5 Nc3 dxe5 Nxe5 N8d7 Bf4 c6 Bd3 Nf6 Nf3 g6 d5'
 const MAIN = after(MAIN_LINE)
 const MAIN_LAST = lastMoveOf(MAIN_LINE)
 const BG4 = after(BG4_LINE)
@@ -40,14 +40,14 @@ const H3_QUIZ = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2')
 const H3_QUIZ_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2')
 const D5_PUZZLE = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 dxe5 Nxe5 Nd7 Nf3 e6 c4 N5f6 Nc3 c5')
 const D5_PUZZLE_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 dxe5 Nxe5 Nd7 Nf3 e6 c4 N5f6 Nc3 c5')
-const AT1_PUZZLE = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 Nb6 a4 a5 Nc3 dxe5 Nxe5 Nbd7 Bf4 c6 Bd3 Nf6 Nf3 g6')
-const AT1_PUZZLE_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 Nb6 a4 a5 Nc3 dxe5 Nxe5 Nbd7 Bf4 c6 Bd3 Nf6 Nf3 g6')
-const AT2_PUZZLE = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 dxe5 Nxe5 Bxe2 Qxe2 Nd7')
-const AT2_PUZZLE_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 dxe5 Nxe5 Bxe2 Qxe2 Nd7')
-const GXF3_PUZZLE = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O Be3 d5 cxd5 Bxf3')
-const GXF3_PUZZLE_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O Be3 d5 cxd5 Bxf3')
-const NXC4_PUZZLE = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O a3 d5 Bd3 c6 Rfe1 Nxc4')
-const NXC4_PUZZLE_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O a3 d5 Bd3 c6 Rfe1 Nxc4')
+const AT1_PUZZLE = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 Nb6 a4 a5 Nc3 dxe5 Nxe5 N8d7 Bf4 c6 Bd3 Nf6 Nf3 g6 d5 cxd5')
+const AT1_PUZZLE_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 Nb6 a4 a5 Nc3 dxe5 Nxe5 N8d7 Bf4 c6 Bd3 Nf6 Nf3 g6 d5 cxd5')
+const AT2_PUZZLE = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 dxe5 Nxe5 Bxe2 Qxe2 Nd7 Nxf7 Kxf7')
+const AT2_PUZZLE_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 dxe5 Nxe5 Bxe2 Qxe2 Nd7 Nxf7 Kxf7')
+const GXF3_PUZZLE = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O Be3 d5 c5 Bxf3')
+const GXF3_PUZZLE_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O Be3 d5 c5 Bxf3')
+const NXC4_PUZZLE = after('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O Be3 d5 c5 Bxf3 gxf3 Nc4')
+const NXC4_PUZZLE_LAST = lastMoveOf('e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 Be2 e6 O-O Be7 c4 Nb6 Nc3 O-O Be3 d5 c5 Bxf3 gxf3 Nc4')
 
 const MAIN_NOTES = {
   0: l('e4 claims the centre and invites the Alekhine bait.', 'e4 ocupa el centro e invita al cebo de la Alekhine.'),
@@ -99,30 +99,6 @@ const KENGIS_THEIR_NOTES = {
   19: l('…N7f6 regroups toward the kingside.', '…C7f6 reagrupa hacia el flanco de rey.'),
   21: l('…Nc7 retreats the d5 knight to a passive square.', '…Cc7 retrocede el caballo de d5 a una casilla pasiva.'),
 }
-const ND7_NOTES = {
-  0: MAIN_NOTES[0],
-  2: MAIN_NOTES[2],
-  4: MAIN_NOTES[4],
-  6: MAIN_NOTES[6],
-  8: MAIN_NOTES[8],
-  10: l('Nf3 is the simple, pragmatic answer — retreat and keep every advantage.', 'Cf3 es la respuesta simple y pragmática: retrocede y conserva toda la ventaja.'),
-  12: l('c4 gains space and harasses the knight.', 'c4 gana espacio y hostiga al caballo.'),
-  14: l('Nc3 supports the centre before Black breaks.', 'Cc3 apoya el centro antes de la ruptura negra.'),
-  16: l('Be2 finishes development behind the centre.', 'Ae2 completa el desarrollo tras el centro.'),
-  18: l('O-O puts your king safe with the edge intact.', 'O-O pone tu rey a salvo con la ventaja intacta.'),
-}
-const ND7_THEIR_NOTES = {
-  1: MAIN_THEIR_NOTES[1],
-  3: MAIN_THEIR_NOTES[3],
-  5: MAIN_THEIR_NOTES[5],
-  7: MAIN_THEIR_NOTES[7],
-  9: l('…Nd7 attacks e5 at once and invites knight trades.', '…Cd7 ataca e5 al instante e invita a cambios de caballos.'),
-  11: l('…e6 supports d5 and frees the bishop.', '…e6 apoya d5 y libera al alfil.'),
-  13: l('…N5f6 regroups toward the centre.', '…C5f6 reagrupa hacia el centro.'),
-  15: l('…c5 is the freeing break you have to meet calmly.', '…c5 es la ruptura liberadora que debes enfrentar con calma.'),
-  17: l('…Be7 develops toward your centre.', '…Ae7 desarrolla hacia tu centro.'),
-  19: l('…O-O: Black castles with the centre still yours.', '…O-O: las negras enrocan con el centro aún tuyo.'),
-}
 const BG4_NOTES = {
   0: MAIN_NOTES[0],
   2: MAIN_NOTES[2],
@@ -133,7 +109,7 @@ const BG4_NOTES = {
   12: l('c4 gains space and attacks the d5 knight.', 'c4 gana espacio y ataca al caballo de d5.'),
   14: l('Nc3 supports the centre and prepares Be3.', 'Cc3 apoya el centro y prepara Ae3.'),
   16: l('Be3 takes the long diagonal and prepares f4.', 'Ae3 ocupa la gran diagonal y prepara f4.'),
-  18: l('cxd5 accepts the central tension on your terms.', 'cxd5 acepta la tensión central en tus términos.'),
+  18: l('c5! ignores the d5 pawn and wedges into Black’s camp — …Bxf3 and gxf3 follow.', 'c5! ignora el peón de d5 y se clava en el campamento negro: siguen …Axf3 y gxf3.'),
   20: l('gxf3 is the recapture that fixes Black’s structure: the g-file opens for you.', 'gxf3 es la recaptura que fija la estructura negra: la columna g se abre para ti.'),
   22: l('f4 fixes Black’s pawn and seals your kingside space.', 'f4 fija el peón negro y sella tu espacio en el flanco de rey.'),
 }
@@ -179,31 +155,6 @@ const EMMS_THEIR_NOTES = {
   21: l('…Qd7 regroups the queen to cover the centre.', '…Dd7 reagrupa la dama para cubrir el centro.'),
   23: l('…Qc7 supports …e6 and prepares queenside play.', '…Dc7 apoya …e6 y prepara juego en la dama.'),
 }
-const AT1_NOTES = {
-  0: MAIN_NOTES[0],
-  2: MAIN_NOTES[2],
-  4: MAIN_NOTES[4],
-  6: MAIN_NOTES[6],
-  8: l('a4 gains queenside space and fixes the knight’s retreat.', 'a4 gana espacio en la dama y fija la retirada del caballo.'),
-  10: l('Nc3 develops with tempo ideas against the centre.', 'Cc3 desarrolla con ideas de tempo contra el centro.'),
-  12: l('Nxe5 keeps the knight central after …dxe5.', 'Cxe5 mantiene central al caballo tras …dxe5.'),
-  14: l('Bf4 develops to the active square before Black frees up.', 'Af4 desarrolla a la casilla activa antes de que las negras se liberen.'),
-  16: l('Bd3 eyes h7 and supports the coming d5 wedge.', 'Ad3 mira h7 y apoya la cuña d5 que viene.'),
-  18: l('Nf3 refuses trades and keeps every attacking piece on the board.', 'Cf3 rechaza cambios y mantiene en pie todas tus piezas de ataque.'),
-  20: l('d5!! is the wrecking ball: your pawn turns the …c6/…g6 shell into rubble.', '¡d5!! es la bola de demolición: tu peón convierte la coraza …c6/…g6 en escombros.'),
-}
-const AT1_THEIR_NOTES = {
-  1: MAIN_THEIR_NOTES[1],
-  3: MAIN_THEIR_NOTES[3],
-  5: MAIN_THEIR_NOTES[5],
-  7: l('…Nb6 retreats and eyes your a4 pawn.', '…Cb6 retrocede y mira tu peón de a4.'),
-  9: l('…a5 stops a5 and fixes the queenside tension.', '…a5 detiene a5 y fija la tensión en la dama.'),
-  11: l('…dxe5?! frees the centre a move too early.', '…dxe5?! libera el centro una jugada demasiado pronto.'),
-  13: l('…N8d7 attacks your e5 knight.', '…C8d7 ataca tu caballo de e5.'),
-  15: l('…c6 supports d5 and prepares …b5.', '…c6 apoya d5 y prepara …b5.'),
-  17: l('…Nf6 regroups toward the centre.', '…Cf6 reagrupa hacia el centro.'),
-  19: l('…g6?! weakens f6 and the dark squares around the king.', '…g6?! debilita f6 y las casillas oscuras junto al rey.'),
-}
 
 const BEAT_ALEKHINE_SETUP: Lesson = {
   id: 'beat-alekhine-setup',
@@ -236,9 +187,9 @@ const BEAT_ALEKHINE_SETUP: Lesson = {
       before: NF3_QUIZ_LAST,
       text: l('Black has just played …Nd7, attacking your e5 knight. Why is 8.Nf3! the thematic move?', 'Las negras acaban de jugar …Cd7, atacando tu caballo de e5. ¿Por qué 8.Cf3! es la jugada temática?'),
       options: [
-        l('It trades the knight on d7 and opens the centre for your bishops', 'Cambia el caballo en d7 y abre el centro para tus alfiles'),
-        l('It keeps the squeeze: no freeing exchange, and c4/Nc3 follow with the space edge intact', 'Mantiene la presión: sin cambio liberador, y siguen c4/Cc3 con la ventaja de espacio intacta'),
-        l('It wins the d7 knight next move, since Black cannot defend it after …e6', 'Gana el caballo de d7 en la siguiente jugada, porque las negras no pueden defenderlo tras …e6'),
+        l('It trades the strong e5 knight on d7, opening the centre for your bishops to enjoy', 'Cambia tu fuerte caballo de e5 en d7, abriendo el centro para que disfruten tus alfiles'),
+        l('It keeps the squeeze intact: no freeing exchange, and c4/Nc3 follow with your space edge', 'Mantiene intacta la presión: sin cambio liberador, y siguen c4/Cc3 con tu ventaja de espacio'),
+        l('It wins the d7 knight next move for free, since Black cannot defend it after …e6', 'Gana el caballo de d7 en la siguiente jugada, porque las negras no pueden defenderlo tras …e6'),
       ],
       answer: 1,
       why: l(
@@ -255,8 +206,8 @@ const BEAT_ALEKHINE_SETUP: Lesson = {
       text: l('After …dxe5, why do you recapture with 5.Nxe5 instead of 5.dxe5?', 'Tras …dxe5, ¿por qué recapturas con 5.Cxe5 en vez de 5.dxe5?'),
       options: [
         l('Nxe5 keeps the knight active on e5 and preserves the d4 tension against Black’s centre', 'Cxe5 mantiene activo al caballo en e5 y conserva la tensión de d4 contra el centro negro'),
-        l('It wins the e5 pawn for good, because Black cannot recapture anything back', 'Gana el peón de e5 para siempre, porque las negras no pueden recapturar nada'),
-        l('It prepares O-O-O and a mating attack before Black can castle short', 'Prepara O-O-O y un ataque de mate antes de que las negras enroquen corto'),
+        l('It wins the e5 pawn for good, since Black is left with nothing useful to recapture with', 'Gana el peón de e5 para siempre, porque a las negras no les queda nada útil con qué recapturar'),
+        l('It prepares long castling and a mating attack long before Black can castle to safety', 'Prepara el enroque largo y un ataque de mate mucho antes de que las negras puedan enrocar a salvo'),
       ],
       answer: 0,
       why: l(
@@ -299,15 +250,25 @@ export const BEAT_ALEKHINE: Lesson[] = [
         fen: BG4,
         before: lastMoveOf(BG4_LINE),
         text: l(
-          'Four branches, one method. Against …g6 you play Bc4 and Bb3; against …Nd7 you simply retreat Nf3; against …Bg4 you break with Be2 and meet …d5 with cxd5; against Emms you strike with c4 and Ng5. Learn the first move of each reply and the branch is yours.',
-          'Cuatro ramas, un método. Contra …g6 juegas Ac4 y Ab3; contra …Cd7 simplemente retrocedes Cf3; contra …Ag4 rompes con Ae2 y respondes a …d5 con cxd5; contra Emms golpeas con c4 y Cg5. Aprende la primera jugada de cada respuesta y la rama es tuya.',
+          'Four branches, one method. Against …g6 you play Bc4 and Bb3; against …Nd7 you simply retreat Nf3; against …Bg4 you break with Be2 and meet …d5 with the wedge c5! followed by gxf3; against Emms you strike with c4 and Ng5. Learn the first move of each reply and the branch is yours.',
+          'Cuatro ramas, un método. Contra …g6 juegas Ac4 y Ab3; contra …Cd7 simplemente retrocedes Cf3; contra …Ag4 rompes con Ae2 y respondes a …d5 con la cuña c5! seguida de gxf3; contra Emms golpeas con c4 y Cg5. Aprende la primera jugada de cada respuesta y la rama es tuya.',
         ),
-        arrows: [...arrows('plan', 'c2c4 d4d5'), ...arrows('route', 'f3g5')],
+        arrows: [...arrows('plan', 'c2c4 c4c5'), ...arrows('route', 'f3g5')],
         marks: [marks('key', 'd5')[0], marks('key', 'c4')[0]],
       },
       { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: KENGIS_LINE, notes: KENGIS_NOTES, theirNotes: KENGIS_THEIR_NOTES, text: l('Black goes for the Kengis …g6. Follow the arrows: Bc4, castle, Re1, then Bb3 and the c4 clamp.', 'Las negras van por la …g6 de Kengis. Sigue las flechas: Ac4, enroque, Te1 y luego Ab3 y el candado c4.') },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: ND7_LINE, notes: ND7_NOTES, theirNotes: ND7_THEIR_NOTES, text: l('Black provokes with 5…Nd7?!. From memory: retreat 6.Nf3! and keep every advantage.', 'Las negras provocan con 5…Cd7?!. De memoria: retrocede 6.Cf3! y conserva toda la ventaja.') },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: BG4_LINE, notes: BG4_NOTES, theirNotes: BG4_THEIR_NOTES, text: l('Black pins with 4…Bg4. From memory: Be2, castle, c4, Be3 — and meet …d5 with cxd5.', 'Las negras clavan con 4…Ag4. De memoria: Ae2, enroque, c4, Ae3, y responde a …d5 con cxd5.') },
+      {
+        kind: 'concept',
+        fen: after(ND7_LINE),
+        before: lastMoveOf(ND7_LINE),
+        text: l(
+          'Black provokes with 5…Nd7?!. Greet’s pragmatic answer is the simple retreat 6.Nf3! — keep the squeeze, then c4, Nc3, Be2 and short castling. The flamboyant 6.Nxf7!? is set aside as unfathomably complicated, with a forced draw available if you want it: no trade, no drama, just the space edge.',
+          'Las negras provocan con 5…Cd7?!. La respuesta pragmática de Greet es la simple retirada 6.Cf3!: mantén la presión y sigue con c4, Cc3, Ae2 y enroque corto. El espectacular 6.Cxf7!? se aparta por insondablemente complicado, con tablas forzadas disponibles si las quieres: sin cambios ni drama, solo la ventaja de espacio.',
+        ),
+        arrows: [...arrows('route', 'e5f3'), ...arrows('plan', 'c2c4')],
+        marks: [marks('key', 'f3')[0], marks('key', 'c4')[0]],
+      },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: BG4_LINE, notes: BG4_NOTES, theirNotes: BG4_THEIR_NOTES, text: l('Black pins with 4…Bg4. From memory: Be2, castle, c4, Be3 — and meet …d5 with 10.c5! and gxf3.', 'Las negras clavan con 4…Ag4. De memoria: Ae2, enroque, c4, Ae3, y responde a …d5 con 10.c5! y gxf3.') },
       { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: EMMS_LINE, notes: EMMS_NOTES, theirNotes: EMMS_THEIR_NOTES, text: l('The Emms system with 5…c6. From memory: c4 at once, then 7.Ng5! hitting f7.', 'El sistema Emms con 5…c6. De memoria: c4 al instante y luego 7.Cg5! golpeando f7.') },
       {
         kind: 'quiz',
@@ -315,9 +276,9 @@ export const BEAT_ALEKHINE: Lesson[] = [
         before: H3_QUIZ_LAST,
         text: l('Black has just pinned with …Bg4. Why is the automatic h3 the wrong first reaction?', 'Las negras acaban de clavar con …Ag4. ¿Por qué h3 automático es la reacción incorrecta?'),
         options: [
-          l('h3 wins the bishop at once, since g4 has no retreat square', 'h3 gana el alfil al instante, porque g4 no tiene casilla de retirada'),
-          l('Keep the pawn on h2: later h3, supported by Qh3 ideas, kicks the bishop when it matters — h3 now only spends a tempo', 'Mantén el peón en h2: más tarde h3, apoyado por ideas con Dh3, expulsa al alfil cuando importa; h3 ahora solo gasta un tempo'),
-          l('h3 prevents …Bxf3 forever, so the pin can never become a trade', 'h3 impide …Bxf3 para siempre, así que la clavada nunca puede volverse un cambio'),
+          l('Playing h3 wins the bishop at once, since the g4 bishop has no safe retreat square nearby', 'Jugar h3 gana el alfil al instante, porque el alfil de g4 no tiene casilla segura de retirada cerca'),
+          l('Keep the pawn on h2 for now: a later h3, backed by Qh3 ideas, kicks the bishop when it counts', 'Mantén el peón en h2 por ahora: un h3 posterior, apoyado por ideas con Dh3, expulsa al alfil cuando importa'),
+          l('Playing h3 prevents …Bxf3 forever, so the pin on your knight can never become a trade again', 'Jugar h3 impide …Bxf3 para siempre, así que la clavada sobre tu caballo nunca podrá volverse un cambio'),
         ],
         answer: 1,
         why: l(
@@ -345,8 +306,8 @@ export const BEAT_ALEKHINE: Lesson[] = [
         fen: EMMS,
         before: lastMoveOf(EMMS_LINE),
         text: l(
-          'Notice the pattern across all four branches: you never rush the freeing trade Black offers. Bc4–Bb3, Nf3, cxd5 and Ng5 are all refusals — and each refusal leaves Black’s pieces more passive than yours.',
-          'Observa el patrón en las cuatro ramas: nunca te apuras con el cambio liberador que ofrecen las negras. Ac4–Ab3, Cf3, cxd5 y Cg5 son rechazos, y cada rechazo deja a las piezas negras más pasivas que las tuyas.',
+          'Notice the pattern across all four branches: you never rush the freeing trade Black offers. Bc4–Bb3, Nf3, c5/gxf3 and Ng5 are all refusals — and each refusal leaves Black’s pieces more passive than yours.',
+          'Observa el patrón en las cuatro ramas: nunca te apuras con el cambio liberador que ofrecen las negras. Ac4–Ab3, Cf3, c5/gxf3 y Cg5 son rechazos, y cada rechazo deja a las piezas negras más pasivas que las tuyas.',
         ),
         marks: [marks('key', 'c4')[0], marks('key', 'd5')[0]],
         arrows: arrows('plan', 'f3g5 d4d5'),
@@ -370,8 +331,8 @@ export const BEAT_ALEKHINE: Lesson[] = [
         fen: after(AT1_LINE),
         before: lastMoveOf(AT1_LINE),
         text: l(
-          'Black’s …dxe5?!, …c6 and …g6?! look like a solid shell — until 11.d5!! turns your pawn into a wrecking ball. The king that walked into …g6 meets the wedge head-on.',
-          'El …dxe5?!, …c6 y …g6?! negros parecen una coraza sólida… hasta que 11.d5!! convierte tu peón en una bola de demolición. El rey que entró en …g6 recibe la cuña de frente.',
+          'Black’s …dxe5?!, …c6 and …g6?! look like a solid shell — until 11.d5!! turns your pawn into a wrecking ball, and the greedy …cxd5? grab is crushed by Nb5!. The king that walked into …g6 meets the wedge head-on.',
+          'El …dxe5?!, …c6 y …g6?! negros parecen una coraza sólida… hasta que 11.d5!! convierte tu peón en una bola de demolición, y la codiciosa captura …cxd5? es aplastada por Cb5!. El rey que entró en …g6 recibe la cuña de frente.',
         ),
         arrows: [...arrows('plan', 'd4d5'), ...arrows('threat', 'd5c6')],
         marks: [marks('key', 'd5')[0], marks('weak', 'g6')[0]],
@@ -380,38 +341,48 @@ export const BEAT_ALEKHINE: Lesson[] = [
         kind: 'puzzle',
         fen: AT1_PUZZLE,
         before: AT1_PUZZLE_LAST,
-        text: l('Black has just weakened the kingside with …g6?!. Find the move that demolishes the shell.', 'Las negras acaban de debilitar el flanco de rey con …g6?!. Encuentra la jugada que demuele la coraza.'),
-        moves: uci(AT1_PUZZLE, 'd5'),
+        text: l('Black has just grabbed the wedge pawn with …cxd5?. Find the move that crushes the grab.', 'Las negras acaban de agarrar el peón cuña con …cxd5?. Encuentra la jugada que aplasta la captura.'),
+        moves: uci(AT1_PUZZLE, 'Nb5'),
         why: l(
-          '11.d5!! — this lowly pawn morphs into a wrecking ball. …cxd5 opens every line against the exposed king, and greedy …Qxd4-type grabs fail to O-O-O tempos. The …c6/…g6 shell was never a shelter.',
-          '¡11.d5!!: este humilde peón se convierte en una bola de demolición. …cxd5 abre todas las líneas contra el rey expuesto, y las capturas codiciosas tipo …Qxd4 fallan ante tempos con O-O-O. La coraza …c6/…g6 nunca fue un refugio.',
+          'Nb5! — the knight attacks a7 and threatens Nc7+ forking king and rook, while Black’s pawn on d5 and the open c-file leave the king stranded in the centre. The greedy …cxd5? recapture collapses on the spot.',
+          '¡Cb5!: el caballo ataca a7 y amenaza Cc7+ con horquilla a rey y torre, mientras el peón negro de d5 y la columna c abierta dejan al rey atrapado en el centro. La recaptura codiciosa …cxd5? se derrumba al instante.',
         ),
-        arrows: [...arrows('plan', 'd4d5'), ...arrows('threat', 'd5e6')],
-        marks: [marks('key', 'd5')[0], marks('weak', 'f6')[0]],
+        arrows: [...arrows('plan', 'c3b5'), ...arrows('threat', 'b5c7 b5a7')],
+        marks: [marks('key', 'b5')[0], marks('weak', 'd5')[0]],
       },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: AT1_LINE, notes: AT1_NOTES, theirNotes: AT1_THEIR_NOTES, text: l('Play the whole …Nb6 trap again, from a4 to the d5 wrecking ball. From memory.', 'Juega otra vez toda la trampa con …Cb6, desde a4 hasta la bola de demolición d5. De memoria.') },
+      {
+        kind: 'concept',
+        fen: after(AT1_LINE),
+        before: lastMoveOf(AT1_LINE),
+        text: l(
+          'The whole trap in one walk-through: 5.a4! fixes the knight, 6.Nc3!? develops with tempo, and after …dxe5?! 7.Nxe5 your knight stays central. Then 8.Bf4! and 9.Bd3 build the barrage, 10.Nf3! refuses trades, and 11.d5!! is the wedge Greet calls a wrecking ball.',
+          'Toda la trampa en un recorrido: 5.a4! fija el caballo, 6.Cc3!? desarrolla con tempo y, tras …dxe5?!, 7.Cxe5 mantiene central a tu caballo. Luego 8.Af4! y 9.Ad3 construyen el bombardeo, 10.Cf3! rechaza cambios y 11.d5!! es la cuña que Greet llama bola de demolición.',
+        ),
+        arrows: [...arrows('plan', 'd4d5'), ...arrows('route', 'e5f3')],
+        marks: [marks('key', 'd5')[0], marks('weak', 'g6')[0]],
+      },
       {
         kind: 'puzzle',
         fen: AT2_PUZZLE,
         before: AT2_PUZZLE_LAST,
-        text: l('Black broke early with …dxe5?! in the …Bg4 line. Find the strike on f7.', 'Las negras rompieron pronto con …dxe5?! en la línea …Ag4. Encuentra el golpe en f7.'),
-        moves: uci(AT2_PUZZLE, 'Nxf7'),
+        text: l('Black has just grabbed the knight on f7 with …Kxf7. Continue the hunt.', 'Las negras acaban de agarrar el caballo en f7 con …Cxf7. Continúa la caza.'),
+        moves: uci(AT2_PUZZLE, 'Qh5+'),
         why: l(
-          '8.Nxf7! — after …Kxf7 your king hunt wins by force: the e-file and the open centre leave the black king with nowhere to hide. This early-break version of the sacrifice is the one that wins on the spot.',
-          '¡8.Cxf7!: tras …Kxf7 tu caza del rey gana por la fuerza: la columna e y el centro abierto dejan al rey negro sin dónde esconderse. Esta versión del sacrificio con ruptura temprana es la que gana al instante.',
+          '8.Nxf7! was the strike — this early-break version (both light-squared bishops gone) leads to a winning position by force. After …Kxf7, Qh5+! drives the king further into the open centre with no shelter in sight.',
+          '¡8.Cxf7! fue el golpe: esta versión con ruptura temprana (ambos alfiles de casillas claras desaparecidos) lleva a una posición ganadora por la fuerza. Tras …Cxf7, ¡Dh5+! empuja al rey más al centro abierto, sin refugio a la vista.',
         ),
-        arrows: [...arrows('threat', 'e5f7'), ...arrows('key', 'e1e5')],
-        marks: [marks('weak', 'f7')[0], marks('key', 'e5')[0]],
+        arrows: [...arrows('key', 'e2h5'), ...arrows('threat', 'h5f7')],
+        marks: [marks('weak', 'f7')[0], marks('key', 'h5')[0]],
       },
       {
         kind: 'quiz',
         fen: GXF3_PUZZLE,
         before: GXF3_PUZZLE_LAST,
-        text: l('Black has just traded …Bxf3 after …d5?!. Why is gxf3 the correct recapture?', 'Las negras acaban de cambiar …Bxf3 tras …d5?!. ¿Por qué gxf3 es la recaptura correcta?'),
+        text: l('After 10.c5! Black has just traded …Bxf3. Why is gxf3 the correct recapture?', 'Tras 10.c5! las negras acaban de cambiar …Axf3. ¿Por qué gxf3 es la recaptura correcta?'),
         options: [
-          l('Bxf3 keeps the bishop pair and closes the g-file for good', 'Bxf3 conserva la pareja de alfiles y cierra la columna g para siempre'),
-          l('gxf3 opens the g-file toward Black’s king, keeps both bishops, and forces the …Nc8 retreat', 'gxf3 abre la columna g hacia el rey negro, conserva ambos alfiles y fuerza la retirada …Cc8'),
-          l('gxf3 wins the d5 pawn next move, since Black cannot defend it', 'gxf3 gana el peón de d5 en la siguiente jugada, porque las negras no pueden defenderlo'),
+          l('Bxf3 — the natural bishop recapture, keeping your pawn structure perfectly intact and tidy', 'Axf3: la recaptura natural con el alfil, que mantiene tu estructura de peones perfectamente intacta y limpia'),
+          l('gxf3 — the pawn recapture that opens your g-file and keeps both of your bishops alive', 'gxf3: la recaptura con el peón que abre tu columna g y mantiene vivos a ambos alfiles'),
+          l('h3 — sidestep the recapture altogether, keeping the tension and winning d5 next move', 'h3: elude por completo la recaptura, mantén la tensión y gana d5 en la siguiente jugada'),
         ],
         answer: 1,
         why: l(
@@ -439,11 +410,11 @@ export const BEAT_ALEKHINE: Lesson[] = [
         kind: 'puzzle',
         fen: NXC4_PUZZLE,
         before: NXC4_PUZZLE_LAST,
-        text: l('Black just grabbed your c4 pawn with …Nxc4. Refute the grab and win the pawn back.', 'Las negras acaban de agarrar tu peón de c4 con …Cxc4. Refuta la captura y gana el peón de vuelta.'),
+        text: l('Black has just stepped into the centre with …Nc4?!. Refute it and win the pawn back.', 'Las negras acaban de entrar al centro con …Cc4?!. Refútalo y recupera el peón.'),
         moves: uci(NXC4_PUZZLE, 'Bxc4 dxc4 Qa4'),
         why: l(
-          'Bxc4 dxc4 Qa4 just wins a pawn: the queen attacks the c4 pawn along the fourth rank, and Black has no defender ready. Pawn grabs on c4 are bait — take, take, and collect.',
-          'Bxc4 dxc4 Da4 simplemente gana un peón: la dama ataca el peón de c4 por la cuarta fila y las negras no tienen defensor listo. Las capturas en c4 son cebo: toma, toma y cobra.',
+          'Bxc4! dxc4 Qa4 just wins a pawn: your e2-bishop recaptures, the d5 pawn recaptures back, and Qa4 attacks the c4 pawn along the fourth rank with no defender ready. Knight raids on c4 are bait — take, take, and collect.',
+          '¡Bxc4! dxc4 Da4 simplemente gana un peón: tu alfil de e2 recaptura, el peón de d5 recaptura de vuelta y Da4 ataca el peón de c4 por la cuarta fila, sin defensor listo. Las incursiones de caballo en c4 son cebo: toma, toma y cobra.',
         ),
         arrows: [...arrows('key', 'd1a4'), ...arrows('plan', 'e2c4')],
         marks: [marks('weak', 'c4')[0], marks('key', 'a4')[0]],

@@ -1,0 +1,106 @@
+{
+  "variations": {
+    "beat-alekhine": {
+      "root": {
+        "you": "Insegui il loro cavallo con e5, costruisci d4 e tieni il tuo grande centro. La loro via di fuga decide se stringi, incastri o colpisci.",
+        "plan": "Giochi Cf3, ricatturi Cxe5 e arrochi. Rifiuta i cambi liberatori: ripiega Cf3, incastra con c5 o Cg5, e punisci le prese di pedone."
+      },
+      "pin": {
+        "name": "…Ag4: l'inchiodaggio",
+        "you": "Inchiodano il tuo Cf3 e mirano …Axf3, sperando che il tuo centro si allenti. Il tuo spazio vale più dell'inchiodaggio: domini già il territorio.",
+        "plan": "Giochi Ae2, rompi l'inchiodaggio e colleghi le torri. Tieni h3 per dopo, quando inseguire l'alfiere guadagnerà un tempo.",
+        "watch": "…Axf3 può cambiare il loro alfiere, ma la tua ricattura tiene il centro. Non sprecare h3 troppo presto."
+      },
+      "schmid": {
+        "name": "…Cb6: variante Schmid",
+        "you": "Ritirano il cavallo in b6, sperando che il tuo cambio li liberi. Tieni il cuneo al suo posto e fissa il cavallo sul bordo.",
+        "plan": "Giochi a4! fissando il cavallo, poi Cc3. Dopo …a5 e …dxe5 ricatturi Cxe5 e mantieni la tensione in d4.",
+        "watch": "…a5 impedisce ad a4 di funzionare due volte, e …dxe5 invita a ricatturare col cavallo. Evita cambi diretti che diano loro aria."
+      },
+      "capture": {
+        "name": "…dxe5: cattura principale",
+        "you": "Prendono il tuo pedone e5 e aprono la colonna d per sé. La tua ricattura col cavallo tiene il centro teso invece di liberarli.",
+        "plan": "Ricatturi Cxe5, non dxe5. Il tuo cavallo resta forte in e5 e il tuo pedone d4 preme ancora il loro centro.",
+        "watch": "…c6 e …g6 sono le loro difese principali. Contro …c6 sviluppi Ae2; contro …g6 Ac4 mira f7."
+      },
+      "main-c6": {
+        "name": "…c6: la corazza solida",
+        "you": "Sostengono …Cb6 e …d5 con c6, tenendo il centro chiuso per ora. Il tuo vantaggio di spazio resta, ma sviluppa con pazienza.",
+        "plan": "Giochi Ae2 e O-O. Dopo …Af5 e …Cd7 ripieghi Cf3 invece di cambiare il tuo forte cavallo in e5.",
+        "watch": "…Cd7 attacca il tuo cavallo in e5 e offre cambi. La tua ritirata Cf3 li rifiuta e mantiene la stretta."
+      },
+      "nd7-retreat": {
+        "name": "…Cd7: ritirati, non cambiare",
+        "you": "Attaccano il tuo cavallo in e5 e sperano che cambi liberando i loro pezzi. Il tuo cavallo sembra ripiegare, ma il tuo centro resta incastrato.",
+        "plan": "Ripieghi Cf3!, poi c4 e Cc3. Nessun cambio liberatorio, nessun dramma: il tuo vantaggio di spazio resta dalla loro parte della scacchiera.",
+        "watch": "…Cxe5 libererebbe i loro alfieri imprigionati. Continua a rifiutare finché c4 e Cc3 rendono comodo il tuo vantaggio."
+      },
+      "kengis": {
+        "name": "…g6: fianchetto Kengis",
+        "you": "Fianchettano contro il tuo centro mentre il tuo cavallo è in e5. I tuoi alfieri possono puntare f7 prima che il loro re si sistemi.",
+        "plan": "Giochi Ac4, poi O-O e Te1. Dopo …c6 e …Ag7, Ab3 tiene il tuo alfiere al sicuro e centrale.",
+        "watch": "…c6 sostiene d5 e può guadagnare spazio con …b5. Il tuo Ab3 e c4 tengono passivo il loro cavallo."
+      },
+      "emms": {
+        "name": "…c6 Emms: spazio prima",
+        "you": "Costruiscono la corazza Emms con …c6, sostenendo …Cb6 e una rottura …d5. Il tuo centro è forte: guadagna spazio prima che lo sfidino.",
+        "plan": "Giochi c4 subito! Non permettere prima idee …dxe5. Dopo …Cb6 il tuo Cg5 colpisce f7 e costringe il loro alfiere a dichiararsi.",
+        "watch": "…Cb6 mira il tuo pedone c4. Cg5 è la tua risposta: tiene ogni tempo dalla tua parte."
+      },
+      "emms-ng5": {
+        "name": "…Cb6: colpisci con Cg5",
+        "you": "Ripiegano in b6 e mirano il tuo pedone c4. Ignori il segnale e colpisci la debole f7 prima che il loro alfiere trovi copertura.",
+        "plan": "Giochi Cg5!, attaccando f7. Dopo …Axe2 Dxe2 la tua donna ricattura con attività e i tuoi pezzi restano coordinati.",
+        "watch": "…h6 caccia il tuo cavallo e …dxe5 libera il loro centro. Dopo Cf3 e dxe5 i tuoi alfieri si aprono con tempo."
+      },
+      "early-break": {
+        "name": "…dxe5: la rottura precoce",
+        "you": "Rompono subito e cambieranno gli alfieri dopo la tua ricattura. Il centro si apre, ma il tuo vantaggio di attività ti dà tattiche esatte.",
+        "plan": "Ricatturi Cxe5. Dopo …Axe2 Dxe2 sorveglia f7: un …Cd7 distratto lascia il tuo cavallo colpire lì.",
+        "watch": "…Axe2 ti toglie un alfiere, ma apre linee per la tua donna. Calcola Cxf7 solo quando il loro cavallo va in d7."
+      },
+      "solid-e6": {
+        "name": "…e6: la preparazione solida",
+        "you": "Sostengono d5 e preparano …Ae7, mirando a un centro normale. Il tuo spazio ti lascia sviluppare e arroccare prima di ogni rottura.",
+        "plan": "Giochi O-O, poi c4 e Cc3. Il tuo Ae3 segue, pronto ad accogliere …d5 con il cuneo c5.",
+        "watch": "…d5 è la loro rottura liberatoria. La tua risposta non è catturare: è c5!, il cuneo oltre il pedone."
+      },
+      "d5-break": {
+        "name": "…d5?!: la rottura errata",
+        "you": "Rompono con …d5?! e offrono cambi di pedoni per liberare i loro pezzi. Il tuo pedone c può ignorare d5 e incastrarsi in profondità nel loro campo.",
+        "plan": "Spingi c5! oltre il pedone d5. Dopo …Axf3 la tua ricattura col pedone g, non con l'alfiere, è il punto della linea.",
+        "watch": "…Axf3 pressa forzatamente il tuo cavallo. Ricatturare col pedone tiene entrambi gli alfieri e apre la tua colonna g."
+      },
+      "gxf3": {
+        "name": "…Axf3: ricattura col pedone",
+        "you": "Cambiano in f3 sperando che la tua ricattura con l'alfiere li lasci respirare. La tua ricattura col pedone apre la colonna g e fissa la loro struttura.",
+        "plan": "Ricatturi gxf3!, mai Axf3. Poi f4 sigilla il tuo spazio sul lato di re mentre il loro cavallo b6 ripiega passivo.",
+        "watch": "…Cc8 ripiega passivo dopo la ricattura col pedone. …Cc4 sembra audace, ma il tuo alfiere riconquista quel pedone."
+      },
+      "nc8": {
+        "name": "…Cc8: ritirata passiva",
+        "you": "Ritirano il cavallo b6 in c8, accettando la passività dopo gxf3. I tuoi alfieri restano una coppia e il tuo centro domina.",
+        "plan": "Giochi f4, fissando la loro struttura e sigillando il tuo spazio sul lato di re. La tua colonna g e i tuoi alfieri mantengono la pressione senza fretta.",
+        "watch": "Il loro cavallo in c8 blocca lo sviluppo. Il tuo vantaggio cresce migliorando i pezzi, non aprendo il centro per loro."
+      },
+      "nc4-raid": {
+        "name": "…Cc4?!: l'incursione sul pedone",
+        "you": "Si lanciano nel tuo centro con …Cc4?!, afferrando il tuo spazio. Il cavallo è esca: il tuo alfiere e la tua donna vincono il pedone pulitamente.",
+        "plan": "Giochi Axc4! dxc4 Da4. La quarta traversa attacca il loro nuovo pedone c4 prima che arrivi un difensore a salvarlo.",
+        "watch": "Calcola prima l'ordine delle ricatture. Se esiti, il loro cavallo fugge; prendere due volte vince un pedone."
+      },
+      "wedge-grab": {
+        "name": "…cxd5: afferra il cuneo",
+        "you": "Afferrano il tuo pedone-cuneo d5 con …cxd5?, incrinando il loro stesso rifugio. Il tuo cavallo atterra in b5 con forchette e la colonna c aperta.",
+        "plan": "Schiacci con Cb5!. Attacca a7 e minaccia Cc7+, forchetta a re e torre, mentre il loro re resta bloccato al centro.",
+        "watch": "Il loro pedone in d5 blocca la fuga del loro re. La tua minaccia di forchetta Cc7+ fa crollare la presa all'istante."
+      },
+      "king-grab": {
+        "name": "…Rxf7: afferra in f7",
+        "you": "Afferrano il tuo cavallo in f7 col re, entrando nel centro aperto. I tuoi scacchi di donna spingono quel re lontano da ogni rifugio.",
+        "plan": "Cacci con Dh5+!. Il re non ha case sicure vicine, e i tuoi pezzi invadono le diagonali aperte prima di sognare l'arrocco.",
+        "watch": "Questo colpo funziona perché sono spariti entrambi gli alfieri di case chiare. Scacco prima; poi calcola la caccia."
+      }
+    }
+  }
+}

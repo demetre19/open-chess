@@ -17729,6 +17729,882 @@
           "10": "Białe roszują i ustawiają pomysły Te1 i Sh4-f4, ale ty już się konsolidujesz."
         }
       }
+    },
+    "queens-gambit-declined-setup": {
+      "title": "Wymiana: połknij centrum, odpowiedz mniejszości",
+      "intro": "Wymieniasz c4 za d5, a potem cierpliwie bronisz bliźniaczych pionów Carlsbad. Twój przeciwnik ma dodatkowy centralny pion — ty masz centralizację, wymiany i jedną czystą odpowiedź na atak mniejszości.",
+      "steps": [
+        "Oto twoja tabija Carlsbad: piony na c6/d5 przeciw c3/d4. Zauważ, czego nie masz — w czystej Wymianie nie istnieje przełamanie …e5 ani …c5, ponieważ twoje piony e i c zniknęły. Twoją bronią są centralizacja, wymiany i czekanie. Jedynymi prawdziwymi przełamaniami przeciwnika są e4 z f3 oraz atak mniejszości b4-b5 przeciwko c6.",
+        "Zagraj tabiję Wymiany własnymi rękami. Najpierw …c6, potem centralizuj i roszuj.",
+        "Teraz z pamięci. Ta sama para Carlsbad, ta sama cierpliwość — bez strzałek.",
+        "W tej czystej strukturze Wymiany, dlaczego nie masz przełamania …e5 ani …c5?",
+        "Tabija z Game 7 prowadzi przez Qc2 i …Nf8. Podążaj za lekarstwem: …a5, …Bd6, a potem …Bg4 z tempem.",
+        "Antidotum na mniejszość z pamięci. …a5 zyskuje przestrzeń, …Bd6 centralizuje, …Bg4 uderza z tempem.",
+        "Twój przeciwnik wybrał Bf4 zamiast Bg5. Co to zmienia dla twojego przełamania …c5?",
+        "Twoja recepta na Wymianę to cierpliwość z jednym żądłem: centralizuj wszystko, wymieniaj się, gdy ktoś ci to oferuje, i spotykaj Rab1/a3/b4 ruchem …a5, …Bd6 i …Bg4. Nigdy nie marnuj tempa na …f5, zanim twoje bierki wyjdą — i nigdy nie sięgaj po …Bf5 przed …c6. Zobaczysz dlaczego w lekcji o pułapkach."
+      ],
+      "why": {
+        "3": "Po cxd5 exd5 twój pion e i pion c zniknęły w wymianie. Nie możesz przełamać pionami, których nie masz, więc centralizujesz, wymieniasz bierki i wykorzystujesz dziury takie jak g4 — cierpliwość jest przełamaniem.",
+        "6": "Jedno pole gońca zmienia wszystko. Przy Bg5 przypięcie zakazuje wyzwalającego przełamania; przy Bf4 nic nie zatrzymuje …c5, dxc5 Bxc5, a twój goniec ląduje w centrum za darmo."
+      },
+      "options": {
+        "3": [
+          "Ponieważ twoje piony e i c zniknęły — piony do przełamania już nie istnieją",
+          "Ponieważ …c5 jest nielegalne, dopóki twój goniec siedzi na e7",
+          "Ponieważ musisz roszować na hetmańskie skrzydło, zanim jakiekolwiek przełamanie pionem będzie dozwolone"
+        ],
+        "6": [
+          "…c5 jest teraz wolne — nic nie przypina z g5, więc uderzasz od razu",
+          "…c5 pozostaje zablokowane, dopóki przeciwnik nie pozwoli ci najpierw zagrać …e5",
+          "…c5 traci bierkę, ponieważ goniec z f4 pokrywa zarówno c7, jak i d6"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Najpierw zajmij d5. Ten pion jest kotwicą całej twojej struktury Carlsbad.",
+          "3": "Zagraj …e6, aby otworzyć twój goniec z f8 i utrwalić centrum, które właśnie przejąłeś.",
+          "5": "Rozwiń …Nf6. Przygotowujesz wymianę na d5 z odbiciem w stronę centrum w następnym kroku.",
+          "7": "Odbij w stronę centrum ruchem …exd5. Twoje piony na c6 i d5 teraz stają naprzeciw c3 i d4.",
+          "9": "Zagraj …c6 przed wszystkim innym. Wspiera d5 i na razie usuwa każdą myśl o …Bf5.",
+          "11": "Rozwiń gońca na e7. Wspiera twoje plany …c5 i trzyma twojego króla w bezpieczeństwie.",
+          "13": "Przenieś skoczka z hetmańskiego skrzydła na d7, patrząc na centrum i zwalniając pole twojego gońca z c8.",
+          "15": "Teraz roszuj. Twój król jest bezpieczny, zanim centrum otworzy się bardziej.",
+          "17": "Postaw swoją wieżę na e8. Centralizuj każdą bierkę i wymieniaj się, kiedy możesz — ta cierpliwość to tutaj twoja strategia."
+        },
+        "2": {
+          "1": "Najpierw zajmij d5. Ten pion jest kotwicą całej twojej struktury Carlsbad.",
+          "3": "Zagraj …e6, aby otworzyć twój goniec z f8 i utrwalić centrum, które właśnie przejąłeś.",
+          "5": "Rozwiń …Nf6. Przygotowujesz wymianę na d5 z odbiciem w stronę centrum w następnym kroku.",
+          "7": "Odbij w stronę centrum ruchem …exd5. Twoje piony na c6 i d5 teraz stają naprzeciw c3 i d4.",
+          "9": "Zagraj …c6 przed wszystkim innym. Wspiera d5 i na razie usuwa każdą myśl o …Bf5.",
+          "11": "Rozwiń gońca na e7. Wspiera twoje plany …c5 i trzyma twojego króla w bezpieczeństwie.",
+          "13": "Przenieś skoczka z hetmańskiego skrzydła na d7, patrząc na centrum i zwalniając pole twojego gońca z c8.",
+          "15": "Teraz roszuj. Twój król jest bezpieczny, zanim centrum otworzy się bardziej.",
+          "17": "Postaw swoją wieżę na e8. Centralizuj każdą bierkę i wymieniaj się, kiedy możesz — ta cierpliwość to tutaj twoja strategia."
+        },
+        "4": {
+          "1": "Najpierw zajmij d5. Ten pion jest kotwicą całej twojej struktury Carlsbad.",
+          "3": "Zagraj …e6, aby otworzyć twój goniec z f8 i utrwalić centrum, które właśnie przejąłeś.",
+          "5": "Rozwiń …Nf6. Przygotowujesz wymianę na d5 z odbiciem w stronę centrum w następnym kroku.",
+          "7": "Odbij w stronę centrum ruchem …exd5. Twoje piony na c6 i d5 teraz stają naprzeciw c3 i d4.",
+          "9": "Zagraj …c6 przed wszystkim innym. Wspiera d5 i na razie usuwa każdą myśl o …Bf5.",
+          "11": "Najpierw przenieś skoczka z hetmańskiego skrzydła na d7, patrząc na centrum i zwalniając przekątną twojego gońca z c8.",
+          "13": "Rozwiń gońca na e7. Wspiera twoje centrum i trzyma twojego króla w bezpieczeństwie.",
+          "15": "Teraz roszuj, zanim piony mniejszości przeciwnika zaczną się toczyć.",
+          "17": "Postaw swoją wieżę na e8. Centralizuj każdą bierkę i wymieniaj się, kiedy możesz.",
+          "19": "Cofnij się …Nf8, ruchem tabiji z Game 7. Twój skoczek zwalnia d7 dla trasy jasnopolowego gońca na g4.",
+          "21": "Spotkaj Rab1 ruchem …a5. Zyskujesz przestrzeń na hetmańskim skrzydle i przygotowujesz kontrę …b5 przeciwko b4.",
+          "23": "Centralizuj ruchem …Bd6. Twój goniec patrzy na centrum i wspiera twoją kontrę na hetmańskim skrzydle.",
+          "25": "Wykorzystaj dziurę na g4: …Bg4! Twój goniec uderza skoczka z f3 z tempem — po Nd2 twoje bierki są w pełni aktywne."
+        },
+        "5": {
+          "1": "Najpierw zajmij d5. Ten pion jest kotwicą całej twojej struktury Carlsbad.",
+          "3": "Zagraj …e6, aby otworzyć twój goniec z f8 i utrwalić centrum, które właśnie przejąłeś.",
+          "5": "Rozwiń …Nf6. Przygotowujesz wymianę na d5 z odbiciem w stronę centrum w następnym kroku.",
+          "7": "Odbij w stronę centrum ruchem …exd5. Twoje piony na c6 i d5 teraz stają naprzeciw c3 i d4.",
+          "9": "Zagraj …c6 przed wszystkim innym. Wspiera d5 i na razie usuwa każdą myśl o …Bf5.",
+          "11": "Najpierw przenieś skoczka z hetmańskiego skrzydła na d7, patrząc na centrum i zwalniając przekątną twojego gońca z c8.",
+          "13": "Rozwiń gońca na e7. Wspiera twoje centrum i trzyma twojego króla w bezpieczeństwie.",
+          "15": "Teraz roszuj, zanim piony mniejszości przeciwnika zaczną się toczyć.",
+          "17": "Postaw swoją wieżę na e8. Centralizuj każdą bierkę i wymieniaj się, kiedy możesz.",
+          "19": "Cofnij się …Nf8, ruchem tabiji z Game 7. Twój skoczek zwalnia d7 dla trasy jasnopolowego gońca na g4.",
+          "21": "Spotkaj Rab1 ruchem …a5. Zyskujesz przestrzeń na hetmańskim skrzydle i przygotowujesz kontrę …b5 przeciwko b4.",
+          "23": "Centralizuj ruchem …Bd6. Twój goniec patrzy na centrum i wspiera twoją kontrę na hetmańskim skrzydle.",
+          "25": "Wykorzystaj dziurę na g4: …Bg4! Twój goniec uderza skoczka z f3 z tempem — po Nd2 twoje bierki są w pełni aktywne."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Twój przeciwnik zajmuje d4 i oferuje pion z c4, aby odciągnąć twój pion z d5.",
+          "2": "Twój przeciwnik awansuje c4, ustalając twój pion z d5 jako pierwszy cel.",
+          "4": "Twój przeciwnik rozwija Nc3, wspierając d5 i patrząc na twoje centralne piony.",
+          "6": "Twój przeciwnik wymienia się na d5, oddając pion z c za twój centralny pion.",
+          "8": "Twój przeciwnik przypina twojego skoczka ruchem Bg5. To przypięcie samo w sobie nigdy nie łamie d5.",
+          "10": "Twój przeciwnik wspiera d4 ruchem e3, trzymając pomysł e4 w rezerwie.",
+          "12": "Twój przeciwnik rozwija Bd3, celując w twoje królewskie skrzydło i pilnując d4.",
+          "14": "Twój przeciwnik kończy rozwój ruchem Nf3, nadal trzymając dodatkowy centralny pion.",
+          "16": "Twój przeciwnik roszuje. Odtąd jedynymi prawdziwymi przełamaniami są e4 z f3 oraz atak mniejszości."
+        },
+        "2": {
+          "0": "Twój przeciwnik zajmuje d4 i oferuje pion z c4, aby odciągnąć twój pion z d5.",
+          "2": "Twój przeciwnik awansuje c4, ustalając twój pion z d5 jako pierwszy cel.",
+          "4": "Twój przeciwnik rozwija Nc3, wspierając d5 i patrząc na twoje centralne piony.",
+          "6": "Twój przeciwnik wymienia się na d5, oddając pion z c za twój centralny pion.",
+          "8": "Twój przeciwnik przypina twojego skoczka ruchem Bg5. To przypięcie samo w sobie nigdy nie łamie d5.",
+          "10": "Twój przeciwnik wspiera d4 ruchem e3, trzymając pomysł e4 w rezerwie.",
+          "12": "Twój przeciwnik rozwija Bd3, celując w twoje królewskie skrzydło i pilnując d4.",
+          "14": "Twój przeciwnik kończy rozwój ruchem Nf3, nadal trzymając dodatkowy centralny pion.",
+          "16": "Twój przeciwnik roszuje. Odtąd jedynymi prawdziwymi przełamaniami są e4 z f3 oraz atak mniejszości."
+        },
+        "4": {
+          "0": "Twój przeciwnik zajmuje d4 i oferuje pion z c4, aby odciągnąć twój pion z d5.",
+          "2": "Twój przeciwnik awansuje c4, ustalając twój pion z d5 jako pierwszy cel.",
+          "4": "Twój przeciwnik rozwija Nc3, wspierając d5 i patrząc na twoje centralne piony.",
+          "6": "Twój przeciwnik wymienia się na d5, oddając pion z c za twój centralny pion.",
+          "8": "Twój przeciwnik przypina twojego skoczka ruchem Bg5. To przypięcie samo w sobie nigdy nie łamie d5.",
+          "10": "Twój przeciwnik wspiera d4 ruchem e3, trzymając pomysł e4 w rezerwie.",
+          "12": "Twój przeciwnik rozwija Bd3, celując w twoje królewskie skrzydło i pilnując d4.",
+          "14": "Twój przeciwnik gra Qc2, zatrzymując …Bf5 i po cichu przygotowując strukturę mniejszości.",
+          "16": "Twój przeciwnik kończy rozwój ruchem Nf3, nadal trzymając dodatkowy centralny pion.",
+          "18": "Twój przeciwnik roszuje. Odtąd tylko e4 i atak mniejszości są prawdziwymi przełamaniami.",
+          "20": "Twój przeciwnik zaczyna atak mniejszości: Rab1 chroni b4, aby piony mogły się toczyć.",
+          "22": "Twój przeciwnik gra a3, przygotowując b4 bez wcześniejszego wieszania piona.",
+          "24": "Twój przeciwnik gra Rfe1, utrzymując pomysł e4 przy życiu, podczas gdy b4 jest przygotowywane."
+        },
+        "5": {
+          "0": "Twój przeciwnik zajmuje d4 i oferuje pion z c4, aby odciągnąć twój pion z d5.",
+          "2": "Twój przeciwnik awansuje c4, ustalając twój pion z d5 jako pierwszy cel.",
+          "4": "Twój przeciwnik rozwija Nc3, wspierając d5 i patrząc na twoje centralne piony.",
+          "6": "Twój przeciwnik wymienia się na d5, oddając pion z c za twój centralny pion.",
+          "8": "Twój przeciwnik przypina twojego skoczka ruchem Bg5. To przypięcie samo w sobie nigdy nie łamie d5.",
+          "10": "Twój przeciwnik wspiera d4 ruchem e3, trzymając pomysł e4 w rezerwie.",
+          "12": "Twój przeciwnik rozwija Bd3, celując w twoje królewskie skrzydło i pilnując d4.",
+          "14": "Twój przeciwnik gra Qc2, zatrzymując …Bf5 i po cichu przygotowując strukturę mniejszości.",
+          "16": "Twój przeciwnik kończy rozwój ruchem Nf3, nadal trzymając dodatkowy centralny pion.",
+          "18": "Twój przeciwnik roszuje. Odtąd tylko e4 i atak mniejszości są prawdziwymi przełamaniami.",
+          "20": "Twój przeciwnik zaczyna atak mniejszości: Rab1 chroni b4, aby piony mogły się toczyć.",
+          "22": "Twój przeciwnik gra a3, przygotowując b4 bez wcześniejszego wieszania piona.",
+          "24": "Twój przeciwnik gra Rfe1, utrzymując pomysł e4 przy życiu, podczas gdy b4 jest przygotowywane."
+        }
+      }
+    },
+    "queens-gambit-declined-plans": {
+      "title": "Uwolnij swoje gońce: bicie w Wiedniu, przełamanie Semi-Tarrasch, Tartakower",
+      "intro": "Trzy drogi wyjścia z bierności. Bij c4 przed …c5 w Wiedniu, uderz …c5 natychmiast w Semi-Tarrasch albo najpierw fianchettuj, a potem rozszerz się …c5 w Tartakowerze. Moment bicia to cała lekcja.",
+      "steps": [
+        "Oto książkowy Wiedeń (linie z Game 10–12 Rizzitano): …Bb4 przypina Nc3, Qa4+ spotyka się z …Nc6, a ty bierzesz …dxc4 przed jakimkolwiek …c5 — więc żadnego izolowanego piona na d5. …Bd7 rozwija jasnopolowego gońca, a …h6 pyta Bg5, dokąd idzie; potem nadchodzi rozszerzenie …b5.",
+        "Zagraj książkowy Wiedeń własnymi rękami: przypięcie …Bb4, blokada …Nc6, …dxc4 przed …c5, potem …Bd7 i …h6.",
+        "Wiedeń z pamięci. Najpierw przypnij, bij c4 przed …c5, rozwijaj …Bd7, pytaj ruchem …h6.",
+        "Wiedeń o smaku Ragozina, do 9.Qc2 — nie przedłużaj go z pamięci poza zweryfikowaną tabiję. Zagrałeś …dxc4 przed …c5, potem …c5, a …Qa5 łamie przypięcie na g5, naciskając Nc3. Odtąd twój plan w prozie jest prosty: rozszerzaj się …c4 i …b5 na hetmańskim skrzydle, podczas gdy przeciwnik kończy roszadę.",
+        "Ta pozycja to Semi-Tarrasch: …c5, gdy tylko pojawi się Nf3, a skoczek odbija na d5. Da się to grać — ale angażuje to twoje centrum, zanim wiesz, gdzie stoją gońce. Twój repertuar odpowiada na Nf3 wiedeńskim przypięciem …Bb4 i trzyma …c5 w rezerwie. Zapamiętaj różnicę: …c5 teraz to system; …c5 później to broń.",
+        "Gdy przełamanie naprawdę ląduje, skoczek odbija na d5 — nigdy pion. Izolowany pion na d5 to cena, którą czarne płacą w właściwym Tarraschu, a cała twoja kolejność ruchów istnieje po to, by jej nie płacić. Potem …Bb4+ sprawdza ich koordynację, zanim zrobisz roszadę: przełamanie najpierw uwalnia twoje bierki, a pytania zadaje później.",
+        "Twoja tabija Tartakowera: …h6 zapytało gońca, …b6 otworzyło przekątną, …Bb7 strzeże centrum za pionami. Teraz twój goniec czeka, aż …c5 lub …dxc4 rozmontuje centrum. Jeśli rozszerzysz się …c5, a przeciwnik odpowie dxc5, zostajesz z wyborem między wiszącymi pionami na c5/d5 a wywołaniem …dxc4, aby zamiast tego dojść do izolowanego piona na d5. Nazwij wybór, zanim pchniesz.",
+        "Zbuduj Tartakowera własnymi rękami: najpierw rozwiń wszystko, potem …h6, …b6, …Bb7.",
+        "Tartakower z pamięci. …Be7 i …O-O przed …b6 — kolejność to tu wszystko.",
+        "Dlaczego bijesz c4 przed …c5 w Wiedniu, ale rozszerzasz się …c5 dopiero po fianchette tutaj?"
+      ],
+      "why": {
+        "9": "Czas to cały system. W Wiedniu dxc4 przed …c5 zapobiega izolowanemu pionowi na d5 i kupuje rozszerzenie b5. W Tartakowerze najpierw kończysz rozwój i roszadę, więc …c5 ląduje z twoimi gońcami gotowymi skorzystać z otwartego centrum."
+      },
+      "options": {
+        "9": [
+          "Bicie najpierw unika izolowanego piona na d5; rozszerz się …c5 po …Bb7.",
+          "Obie kolejności są identyczne — pole bicia nigdy nie ma znaczenia w Gambicie Hetmańskim",
+          "…dxc4 jako pierwsze działa tylko wtedy, gdy przeciwnik już roszował na królewskie skrzydło."
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Zajmij d5. W Wiedniu wkrótce go wymienisz — w swoim czasie, nie w jego.",
+          "3": "Zagraj …e6, otwierając twojemu gońcowi z f8 jego trasę na b4.",
+          "5": "Najpierw rozwiń …Nf6. Czekasz na Nf3, zanim przypniesz ruchem …Bb4.",
+          "7": "Przypnij skoczka ruchem …Bb4 — charakterystycznym ruchem Ragozina/Wiednia. Twój goniec zakłóca płynny rozwój białych.",
+          "9": "Zablokuj szach ruchem …Nc6, rozwijając się z tempem i strzegąc swoich centralnych pionów.",
+          "11": "Weź na c4 teraz, przed jakimkolwiek …c5. Bicie najpierw unika izolowanego piona na d5 po cxd5.",
+          "13": "Rozwiń …Bd7, książkowy ruch Wiednia. Twój jasnopolowy goniec przygotowuje rozszerzenie …b5 i strzeże centrum.",
+          "15": "Zapytaj gońca, dokąd chce iść, ruchem …h6. Po Bd2 twój plan to rozszerzyć się …b5 z tempem."
+        },
+        "2": {
+          "1": "Zajmij d5. W Wiedniu wkrótce go wymienisz — w swoim czasie, nie w jego.",
+          "3": "Zagraj …e6, otwierając twojemu gońcowi z f8 jego trasę na b4.",
+          "5": "Najpierw rozwiń …Nf6. Czekasz na Nf3, zanim przypniesz ruchem …Bb4.",
+          "7": "Przypnij skoczka ruchem …Bb4 — charakterystycznym ruchem Ragozina/Wiednia. Twój goniec zakłóca płynny rozwój białych.",
+          "9": "Zablokuj szach ruchem …Nc6, rozwijając się z tempem i strzegąc swoich centralnych pionów.",
+          "11": "Weź na c4 teraz, przed jakimkolwiek …c5. Bicie najpierw unika izolowanego piona na d5 po cxd5.",
+          "13": "Rozwiń …Bd7, książkowy ruch Wiednia. Twój jasnopolowy goniec przygotowuje rozszerzenie …b5 i strzeże centrum.",
+          "15": "Zapytaj gońca, dokąd chce iść, ruchem …h6. Po Bd2 twój plan to rozszerzyć się …b5 z tempem."
+        },
+        "7": {
+          "1": "Zajmij d5. W Tartakowerze trzymasz tego piona jako strażnika, podczas gdy twoi gońce wychodzą.",
+          "3": "Zagraj …e6, uwalniając gońca z f8. Rozwój jest tu przed każdym fianchettem.",
+          "5": "Rozwiń …Nf6. Wszystkie twoje królewskie bierki wychodzą, zanim dotkniesz hetmańskiego skrzydła.",
+          "7": "Rozwiń …Be7, patrząc później na h4 i trzymając gotowe pole ucieczki twojego króla.",
+          "9": "Zagraj …O-O lub zrób roszadę. Twój król jest bezpieczny, zanim zadasz pytania centrum.",
+          "11": "Zadaj gońcowi pytanie ruchem …h6. Jeśli cofniesie się na h4, twoje …b6 zyskuje kolejne tempo wolności.",
+          "13": "Przygotuj fianchette ruchem …b6. Twój goniec z c8 ma teraz swoją przekątną.",
+          "15": "Fianchettuj …Bb7. Twój goniec pozostaje strażnikiem jasnych pól za pionami, aż …c5 lub …dxc4 rozmontuje centrum."
+        },
+        "8": {
+          "1": "Zajmij d5. W Tartakowerze trzymasz tego piona jako strażnika, podczas gdy twoi gońce wychodzą.",
+          "3": "Zagraj …e6, uwalniając gońca z f8. Rozwój jest tu przed każdym fianchettem.",
+          "5": "Rozwiń …Nf6. Wszystkie twoje królewskie bierki wychodzą, zanim dotkniesz hetmańskiego skrzydła.",
+          "7": "Rozwiń …Be7, patrząc później na h4 i trzymając gotowe pole ucieczki twojego króla.",
+          "9": "Zagraj …O-O lub zrób roszadę. Twój król jest bezpieczny, zanim zadasz pytania centrum.",
+          "11": "Zadaj gońcowi pytanie ruchem …h6. Jeśli cofniesie się na h4, twoje …b6 zyskuje kolejne tempo wolności.",
+          "13": "Przygotuj fianchette ruchem …b6. Twój goniec z c8 ma teraz swoją przekątną.",
+          "15": "Fianchettuj …Bb7. Twój goniec pozostaje strażnikiem jasnych pól za pionami, aż …c5 lub …dxc4 rozmontuje centrum."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Twój przeciwnik zajmuje d4 i oferuje c4, aby rozmontować twoje centrum.",
+          "2": "Twój przeciwnik awansuje c4, zapraszając do bicia przed …c5.",
+          "4": "Twój przeciwnik rozwija Nc3, naciskając d5 — dokładnie tego skoczka przypinasz następnie.",
+          "6": "Twój przeciwnik rozwija Nf3, ruch, który pozwala ci przypiąć ruchem …Bb4.",
+          "8": "Twój przeciwnik daje szacha ruchem Qa4+, próbując wymusić …Nc6 i spowolnić twoje przełamanie …c5.",
+          "10": "Twój przeciwnik przypina twojego skoczka ruchem Bg5, mając nadzieję, że …dxc4 nigdy nie wyjdzie czysto.",
+          "12": "Twój przeciwnik przejmuje centrum ruchem e4 — przestrzeń, którą Wiedeń oddaje ci na hetmańskim skrzydle.",
+          "14": "Twój przeciwnik broni piona z c4 ruchem Qc2, patrząc na twoje rozszerzenie na hetmańskim skrzydle."
+        },
+        "2": {
+          "0": "Twój przeciwnik zajmuje d4 i oferuje c4, aby rozmontować twoje centrum.",
+          "2": "Twój przeciwnik awansuje c4, zapraszając do bicia przed …c5.",
+          "4": "Twój przeciwnik rozwija Nc3, naciskając d5 — dokładnie tego skoczka przypinasz następnie.",
+          "6": "Twój przeciwnik rozwija Nf3, ruch, który pozwala ci przypiąć ruchem …Bb4.",
+          "8": "Twój przeciwnik daje szacha ruchem Qa4+, próbując wymusić …Nc6 i spowolnić twoje przełamanie …c5.",
+          "10": "Twój przeciwnik przypina twojego skoczka ruchem Bg5, mając nadzieję, że …dxc4 nigdy nie wyjdzie czysto.",
+          "12": "Twój przeciwnik przejmuje centrum ruchem e4 — przestrzeń, którą Wiedeń oddaje ci na hetmańskim skrzydle.",
+          "14": "Twój przeciwnik broni piona z c4 ruchem Qc2, patrząc na twoje rozszerzenie na hetmańskim skrzydle."
+        },
+        "7": {
+          "0": "Twój przeciwnik zajmuje d4 i oferuje c4, aby trzymać cię zajętym w centrum.",
+          "2": "Twój przeciwnik awansuje c4, ustalając d5 jako pion, który musisz bronić.",
+          "4": "Twój przeciwnik rozwija Nc3, naciskając d5, zanim skończysz rozwój.",
+          "6": "Twój przeciwnik przypina twojego skoczka ruchem Bg5. Odpowiadasz spokojnym rozwojem, a nie pośpiesznym fianchettem.",
+          "8": "Twój przeciwnik wspiera d4 ruchem e3, trzymając na razie centrum zamknięte.",
+          "10": "Twój przeciwnik rozwija Nf3. Teraz pytasz gońca z g5, dokąd chce pójść.",
+          "12": "Twój przeciwnik cofa Bh4. Goniec pilnuje e7, ale już niczego nie przypina.",
+          "14": "Twój przeciwnik rozwija Bd3, celując w twoje królewskie skrzydło, podczas gdy kończysz fianchetto."
+        },
+        "8": {
+          "0": "Twój przeciwnik zajmuje d4 i oferuje c4, aby trzymać cię zajętym w centrum.",
+          "2": "Twój przeciwnik awansuje c4, ustalając d5 jako pion, który musisz bronić.",
+          "4": "Twój przeciwnik rozwija Nc3, naciskając d5, zanim skończysz rozwój.",
+          "6": "Twój przeciwnik przypina twojego skoczka ruchem Bg5. Odpowiadasz spokojnym rozwojem, a nie pośpiesznym fianchettem.",
+          "8": "Twój przeciwnik wspiera d4 ruchem e3, trzymając na razie centrum zamknięte.",
+          "10": "Twój przeciwnik rozwija Nf3. Teraz pytasz gońca z g5, dokąd chce pójść.",
+          "12": "Twój przeciwnik cofa Bh4. Goniec pilnuje e7, ale już niczego nie przypina.",
+          "14": "Twój przeciwnik rozwija Bd3, celując w twoje królewskie skrzydło, podczas gdy kończysz fianchetto."
+        }
+      }
+    },
+    "queens-gambit-declined-traps": {
+      "title": "Pułapki, w które wpadasz: wczesne …Bf5 i przedwczesne …Bb7",
+      "intro": "Te dwa prezenty możesz odrzucić. Jeden pośpiech gońca traci piona na b7 i d5; drugi zamyka twojego własnego gońca, zanim centrum się otworzy. Naucz się kar teraz, abyś nigdy ich nie płacił.",
+      "steps": [
+        "Pogoniłeś …Bf5 zbyt wcześnie, przed …c6. Po Bxf6 przeciwnik ląduje z Qb3, uderzając b7 w dół otwartej linii b i d5 przez opróżnione pole c4 — nie możesz obronić obu. Morał jest prosty: zawsze graj najpierw …c6.",
+        "Twój ruch zamiast fatalnego …Bf5. Wybierz bezpieczne lekarstwo i spokojnie spotkaj Qc2.",
+        "Pogoniłeś …b6 i …Bb7 przed …Be7 i roszadą, a przeciwnik natychmiast odpowiada e4! Centrum otwiera się przeciw f7, podczas gdy twój goniec z b7 patrzy na własny łańcuch pionów — zamknięty poza przekątną a2-g8, dla której fianchettowałeś. Najpierw rozwiń królewskie skrzydło.",
+        "Kara biegnie do 12...Qxe5 i twoja pozycja jest już zepsuta: król przeciągnięty na f8, piony rozproszone, a twój goniec z b7 wciąż niczego nie wypatruje. Sekwencja do zapamiętania to ostrzeżenie — e4, Ne5, Qg4, Bc4 — wszystko, ponieważ fianchettowałeś przed rozwojem.",
+        "Twój ruch zamiast pośpiesznego …Bb7. Najpierw rozwiń królewskie skrzydło, a roszuj potem.",
+        "Przed …Bf5 ani …Bb7, co jest pierwsze w twoim rozwoju Gambitu Hetmańskiego?"
+      ],
+      "why": {
+        "1": "Najpierw …c6! Twój pion teraz wspiera d5, więc pomysły …Bf5 mogą poczekać. Po Qc2 — broni anty-…Bf5 — …Bd6 centralizuje twojego gońca i trzyma Carlsbad mocno. Odmowa pośpiechu to cała uniknięta pułapka.",
+        "4": "Najpierw …Be7! Twój królewski goniec się rozwija, roszada przychodzi potem i dopiero wtedy …b6/…Bb7 cokolwiek znaczy. Po cxd5 exd5 twoje centrum czysto odbija i żadna zasadzka e4! nie przeciągnie twojego króla na f8.",
+        "5": "Obie pułapki to ten sam błąd w różnych ubraniach: pośpiech gońca, zanim jego wsparcie istnieje. …c6 wspiera d5 przed …Bf5; …Be7 i roszada wspierają …b6/…Bb7. Najpierw rozwój, nigdy pośpiech."
+      },
+      "options": {
+        "5": [
+          "Najpierw …c6 w Wymianie; …Be7/O-O przed …b6 w Tartakowerze",
+          "…Bf5 od razu, ponieważ Qc2 dziś nigdy naprawdę nie jest grane przeciwko tobie",
+          "…Bb7 od razu, ponieważ długa przekątna broni się sama bez wsparcia"
+        ]
+      }
+    },
+    "beat-scandinavian-setup": {
+      "title": "Spotkaj Skandynawską z Nf3",
+      "intro": "Wymieniasz się na d5, a potem rozwijasz się cicho 3.Nf3!? zamiast tradycyjnego 3.Nc3. Podążaj za główną linią Greet z długą roszadą: Be2, d4, Be3, c4, Bd2, klin na d5, Nc3 — cicha trucizna, potem przestrzeń.",
+      "steps": [
+        "To twoja pozycja modelowa: masz klin na d5, zrosowałeś krótko i Nc3 jest w grze. Potem rozszerzasz się a3 i b4 na skrzydle hetmańskim. Teraz zbuduj ją ruch po ruchu.",
+        "Dlaczego Nf3, a nie Nc3? Z Nc3 twój skoczek od razu rzuca wyzwanie hetmanowi i gra staje się ostra (linie …Qa5); z Nf3 rozwijasz się cicho, patrząc na e5 i d4, trzymasz pole c3 na później i zmuszasz czarne do wydawania czasu na udowadnianie idei …Bg4. Greet nazywa 3.Nf3 opcją o niskiej obsłudze przeciwko ostrym głównym liniom 3.Nc3.",
+        "Zagraj główną linię z długą roszadą. Podążaj za powodami: Be3 zaprasza …e5, Bd2 blokuje szach, d5 wbija klin, Nc3 rozszerza.",
+        "Teraz z pamięci. Ta sama cicha trucizna, ten sam klin na d5.",
+        "Właśnie zagrałeś 11.Nc3. Jaki jest twój plan?",
+        "Jeśli przeciwnik spróbuje wczesnego wypadu 3...e5?!, ukarz go: Nc3! uderza w hetmana, zanim się wycofa.",
+        "Wczesny wypad …e5?! z pamięci: Nc3!, potem Bb5+.",
+        "Twoja mapa trasy w jednym zdaniu: exd5, Nf3, Be2 i d4, długa roszada przeciwnika, Be3 zapraszające …e5, c4 i Bd2, klin na d5, potem Nc3 i ekspansja na skrzydle hetmańskim. Najpierw cisza, potem przestrzeń."
+      ],
+      "why": {
+        "4": "Najpierw Nc3, potem a3 i b4: twoje najobiecniejsze ustawienie. Pośpiech z a3 przed Nc3 pozwala na czas kontratakowi …Bxd2+ i …f5 (Greet, partia 3), więc najpierw rozwijaj skoczka, a potem się rozszerzaj."
+      },
+      "options": {
+        "4": [
+          "a3, a potem b4, rozszerzając się na skrzydle hetmańskim, gdy będziesz gotowy",
+          "od razu h4–h5, ścigając burzę pionów przeciwko królowi, który rosował długo",
+          "Chwycić centralnego piona wycieczką skoczka, zanim …Qc5 się ustabilizuje"
+        ]
+      },
+      "notes": {
+        "2": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Rozwijasz się cicho Nf3!?, prosty wybór Greet zamiast Nc3. Twój skoczek patrzy na e5 i d4 i może później jeszcze dojść do c3.",
+          "6": "Rozwijasz Be2 w stronę roszady i strzeżesz f3 na wypadek …Bg4.",
+          "8": "Budujesz d4, teraz gdy kolumna d jest gotowa; d4 przygotowuje Be3 i późniejszy klin na d5.",
+          "10": "Rozwijasz Be3 i zapraszasz …e5, planując odpowiedzieć na przełamanie d5 i zdobyć przestrzeń.",
+          "12": "Zdobywasz przestrzeń c4, uderzasz w hetmana na a5 i wspierasz nadchodzący klin na d5.",
+          "14": "Blokujesz szach Qa5+ przez Bd2 i rozwijasz się w stronę skrzydła hetmańskiego.",
+          "16": "Odpowiadasz na …e5 klinem na d5 — najpierw przestrzeń, nigdy grabież pionów. Twój pion ciasno trzyma Nc6 i zajmuje centrum.",
+          "18": "Odbijasz Bxf3 gońcem i zachowujesz nienaruszoną większość na skrzydle hetmańskim.",
+          "20": "Teraz wprowadzasz Nc3, swoje najobiecniejsze pole, i przygotowujesz a3, a potem b4 na skrzydle hetmańskim.",
+          "22": "Przestawiasz gońca z f3 na e2, wspierając swoją ekspansję na skrzydle hetmańskim.",
+          "24": "Rosujesz krótko, z ustalonym centrum i gotowym planem na skrzydle hetmańskim."
+        },
+        "3": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Rozwijasz się cicho Nf3!?, prosty wybór Greet zamiast Nc3. Twój skoczek patrzy na e5 i d4 i może później jeszcze dojść do c3.",
+          "6": "Rozwijasz Be2 w stronę roszady i strzeżesz f3 na wypadek …Bg4.",
+          "8": "Budujesz d4, teraz gdy kolumna d jest gotowa; d4 przygotowuje Be3 i późniejszy klin na d5.",
+          "10": "Rozwijasz Be3 i zapraszasz …e5, planując odpowiedzieć na przełamanie d5 i zdobyć przestrzeń.",
+          "12": "Zdobywasz przestrzeń c4, uderzasz w hetmana na a5 i wspierasz nadchodzący klin na d5.",
+          "14": "Blokujesz szach Qa5+ przez Bd2 i rozwijasz się w stronę skrzydła hetmańskiego.",
+          "16": "Odpowiadasz na …e5 klinem na d5 — najpierw przestrzeń, nigdy grabież pionów. Twój pion ciasno trzyma Nc6 i zajmuje centrum.",
+          "18": "Odbijasz Bxf3 gońcem i zachowujesz nienaruszoną większość na skrzydle hetmańskim.",
+          "20": "Teraz wprowadzasz Nc3, swoje najobiecniejsze pole, i przygotowujesz a3, a potem b4 na skrzydle hetmańskim.",
+          "22": "Przestawiasz gońca z f3 na e2, wspierając swoją ekspansję na skrzydle hetmańskim.",
+          "24": "Rosujesz krótko, z ustalonym centrum i gotowym planem na skrzydle hetmańskim."
+        },
+        "5": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Rozwijasz się cicho Nf3!?, prosty wybór Greet zamiast Nc3. Twój skoczek patrzy na e5 i d4 i może później jeszcze dojść do c3.",
+          "6": "Uderzasz w hetmana Nc3!, zanim się wycofa; …e5?! wydało tempo.",
+          "8": "Grasz Bb5+!? z szachem, psując wczesny wypad; potem twój rozwój płynie naturalnie."
+        },
+        "6": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Rozwijasz się cicho Nf3!?, prosty wybór Greet zamiast Nc3. Twój skoczek patrzy na e5 i d4 i może później jeszcze dojść do c3.",
+          "6": "Uderzasz w hetmana Nc3!, zanim się wycofa; …e5?! wydało tempo.",
+          "8": "Grasz Bb5+!? z szachem, psując wczesny wypad; potem twój rozwój płynie naturalnie."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Qxd5 odbija i wyprowadza hetmana na otwartą grę, zanim zdążysz go zaatakować z tempem.",
+          "5": "…Bg4 przypina twojego Nf3 i pyta, jak zamierzasz odpowiedzieć.",
+          "7": "…Nc6 rozwija się i pokrywa d4 oraz e5 ze skrzydła hetmańskiego.",
+          "9": "…O-O-O odsuwa króla od twojego centrum i uwalnia wieżę z d8 na kolumnę e na później.",
+          "11": "…e5 to centralny kontratak, do którego zaprosiłeś Be3.",
+          "13": "…Qa5+ szachuje po przekątnej i kupuje czas, zanim twoje centrum ruszy.",
+          "15": "…Bb4 rozwija się z ideami przeciwko c3 i d2 po twoim zablokowaniu.",
+          "17": "…Bxf3 usuwa twojego skoczka z g4; ty odbijasz gońcem, nie otwierając kolumny g.",
+          "19": "…Nd4 ląduje skoczkiem w twoim centrum i patrzy na c2, e2 i f3.",
+          "21": "…Qc5 utrzymuje nacisk na c4; …Qa6 to inny popularny odwrót.",
+          "23": "…Nf6 rozwija się elastycznie i pokrywa d5 oraz e4.",
+          "25": "…Re8 wspiera idee …e5 z wieży, która rosowała długo."
+        },
+        "3": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Qxd5 odbija i wyprowadza hetmana na otwartą grę, zanim zdążysz go zaatakować z tempem.",
+          "5": "…Bg4 przypina twojego Nf3 i pyta, jak zamierzasz odpowiedzieć.",
+          "7": "…Nc6 rozwija się i pokrywa d4 oraz e5 ze skrzydła hetmańskiego.",
+          "9": "…O-O-O odsuwa króla od twojego centrum i uwalnia wieżę z d8 na kolumnę e na później.",
+          "11": "…e5 to centralny kontratak, do którego zaprosiłeś Be3.",
+          "13": "…Qa5+ szachuje po przekątnej i kupuje czas, zanim twoje centrum ruszy.",
+          "15": "…Bb4 rozwija się z ideami przeciwko c3 i d2 po twoim zablokowaniu.",
+          "17": "…Bxf3 usuwa twojego skoczka z g4; ty odbijasz gońcem, nie otwierając kolumny g.",
+          "19": "…Nd4 ląduje skoczkiem w twoim centrum i patrzy na c2, e2 i f3.",
+          "21": "…Qc5 utrzymuje nacisk na c4; …Qa6 to inny popularny odwrót.",
+          "23": "…Nf6 rozwija się elastycznie i pokrywa d5 oraz e4.",
+          "25": "…Re8 wspiera idee …e5 z wieży, która rosowała długo."
+        },
+        "5": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Qxd5 odbija i wyprowadza hetmana na otwartą grę, zanim zdążysz go zaatakować z tempem.",
+          "5": "…e5?! to wczesny wypad; karzesz go Nc3!, uderzając w hetmana.",
+          "7": "…Qe6 się wycofuje; twój szach Bb5+ następuje od razu."
+        },
+        "6": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Qxd5 odbija i wyprowadza hetmana na otwartą grę, zanim zdążysz go zaatakować z tempem.",
+          "5": "…e5?! to wczesny wypad; karzesz go Nc3!, uderzając w hetmana.",
+          "7": "…Qe6 się wycofuje; twój szach Bb5+ następuje od razu."
+        }
+      }
+    },
+    "beat-scandinavian-plans": {
+      "title": "Przestrzeń na skrzydle hetmańskim: a3, b4 i klin na d5",
+      "intro": "Twoje plany są na skrzydle hetmańskim: a3 i b4 przeciwko …Qc5 lub …Qa6, klin na d5 przeciwko …e5 oraz dwa schematy przestrzenne przeciwko 2...Nf6 i krótkiej roszadzie. Naucz się ekspansji, nie tylko ruchów.",
+      "steps": [
+        "Twój klin już jest w grze: pion na d5 ciasno trzyma Nc6 i zajmuje centrum. Potem zagraj a3 i b4; przeciwko …Qa6 (najpopularniejszy odwrót) ta sama ekspansja na skrzydle hetmańskim działa, tylko wolniej.",
+        "Odbuduj główną linię od pierwszego ruchu, kończąc na ustawieniu Nc3 na skrzydle hetmańskim.",
+        "Przeciwko 2...Nf6 twoja gra przestrzenna to c4, c5 i Bc4: goń skoczka, zanim dokończysz rozwój, wbij klin c5, a potem rozwijaj Bc4 na aktywne pole zamiast Be2. Obaj królowie roszują krótko, a terytorium jest twoje.",
+        "Zagraj gałąź 2...Nf6: c4! goni skoczka, c5! wbija klin, Bc4 rozwija się aktywnie.",
+        "Gałąź 2...Nf6 z pamięci: c4, c5, Bc4.",
+        "Przeciwko krótkiej roszadzie twój typowy schemat jest kompletny: Be2, O-O, c4, Nc3, Be3, Qd2. Potem następuje Rfd1 (wieża na d1, e1 strzeżona) i a3, naciskając na …c6, podczas gdy …Nd5 nic nie wyrównuje.",
+        "Zagraj schemat krótkiej roszady: Be2, O-O, c4, Nc3, Bce3, Qd2.",
+        "Schemat krótkiej roszady z pamięci: Be3 i Qd2 w grze, potem Rfd1.",
+        "Przeciwnik właśnie zagrał …e5. Jak odpowiadasz na przełamanie?"
+      ],
+      "why": {
+        "8": "d5 za każdym razem. Klin zdobywa przestrzeń i ciasno trzyma Nc6, a twój pion c4 go wspiera. Nxe5?? to błąd, który przestudiujesz w lekcji pułapek: …Bxe2, Nxc6, …Re8+! zmusza cię do przegranej."
+      },
+      "options": {
+        "8": [
+          "d5 — wbij klin w centrum i zdobądź przestrzeń",
+          "Nxe5 — chwyć pion, zanim ucieknie",
+          "Nxc6 — wymień skoczka i zadowól się spokojem"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Rozwijasz się cicho Nf3!?, prosty wybór Greet zamiast Nc3. Twój skoczek patrzy na e5 i d4 i może później jeszcze dojść do c3.",
+          "6": "Rozwijasz Be2 w stronę roszady i strzeżesz f3 na wypadek …Bg4.",
+          "8": "Budujesz d4, teraz gdy kolumna d jest gotowa; d4 przygotowuje Be3 i późniejszy klin na d5.",
+          "10": "Rozwijasz Be3 i zapraszasz …e5, planując odpowiedzieć na przełamanie d5 i zdobyć przestrzeń.",
+          "12": "Zdobywasz przestrzeń c4, uderzasz w hetmana na a5 i wspierasz nadchodzący klin na d5.",
+          "14": "Blokujesz szach Qa5+ przez Bd2 i rozwijasz się w stronę skrzydła hetmańskiego.",
+          "16": "Odpowiadasz na …e5 klinem na d5 — najpierw przestrzeń, nigdy grabież pionów. Twój pion ciasno trzyma Nc6 i zajmuje centrum.",
+          "18": "Odbijasz Bxf3 gońcem i zachowujesz nienaruszoną większość na skrzydle hetmańskim.",
+          "20": "Teraz wprowadzasz Nc3, swoje najobiecniejsze pole, i przygotowujesz a3, a potem b4 na skrzydle hetmańskim.",
+          "22": "Przestawiasz gońca z f3 na e2, wspierając swoją ekspansję na skrzydle hetmańskim.",
+          "24": "Rosujesz krótko, z ustalonym centrum i gotowym planem na skrzydle hetmańskim."
+        },
+        "3": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Znowu rozwijasz Nf3; przeciwko 2...Nf6 gonisz odbicie skoczka przez c4, zanim zaangażujesz swoje gońce.",
+          "6": "Budujesz d4, póki długa przekątna jest jeszcze otwarta; twoje pchnięcie c4 nastąpi później.",
+          "8": "Od razu grasz c4!, goniąc Nb6, zanim rozwiniesz swoje figury skrzydła królewskiego.",
+          "10": "Dodajesz Nc3, wspierając d5 i c4 i przygotowując zdobywające przestrzeń c5.",
+          "12": "Zdobywasz więcej przestrzeni na skrzydle hetmańskim c5!; twój klin pionowy ciasno trzyma skoczka z b6.",
+          "14": "Rozwijasz Bc4 na aktywne pole zamiast Be2, preferencja Greet; twój goniec patrzy na f7 i d5.",
+          "16": "Odbijasz bxc3 i zachowujesz większość na skrzydle hetmańskim; twoje piony c5 i d4 to twój atut.",
+          "18": "Rosujesz krótko, z zabezpieczoną grą przestrzenną."
+        },
+        "4": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Znowu rozwijasz Nf3; przeciwko 2...Nf6 gonisz odbicie skoczka przez c4, zanim zaangażujesz swoje gońce.",
+          "6": "Budujesz d4, póki długa przekątna jest jeszcze otwarta; twoje pchnięcie c4 nastąpi później.",
+          "8": "Od razu grasz c4!, goniąc Nb6, zanim rozwiniesz swoje figury skrzydła królewskiego.",
+          "10": "Dodajesz Nc3, wspierając d5 i c4 i przygotowując zdobywające przestrzeń c5.",
+          "12": "Zdobywasz więcej przestrzeni na skrzydle hetmańskim c5!; twój klin pionowy ciasno trzyma skoczka z b6.",
+          "14": "Rozwijasz Bc4 na aktywne pole zamiast Be2, preferencja Greet; twój goniec patrzy na f7 i d5.",
+          "16": "Odbijasz bxc3 i zachowujesz większość na skrzydle hetmańskim; twoje piony c5 i d4 to twój atut.",
+          "18": "Rosujesz krótko, z zabezpieczoną grą przestrzenną."
+        },
+        "6": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Znowu wybierasz Nf3!?; tutaj …Nf6 pojawia się przed …Bg4.",
+          "6": "Budujesz d4 i przygotowujesz c4 przeciwko solidnej próbie …c6.",
+          "8": "Rozwijasz Be2 w stronę krótkiej roszady; twój schemat to Be2, O-O, c4 — w tej kolejności.",
+          "10": "Wcześnie roszujesz krótko; struktura …c6 daje ci czas.",
+          "12": "Zdobywasz przestrzeń na skrzydle hetmańskim c4 i przygotowujesz Nc3 i Be3.",
+          "14": "Wprowadzasz Nc3 i przygotowujesz potem Bce3; pion c6 jest utrwalony.",
+          "16": "Rozwijasz Bce3 gońcem z c1, kończąc swój schemat; następuje Qd2.",
+          "18": "Grasz Qd2 za gońcem, łącząc swoje wieże w stronę d1 i e1, zgodnie z intencją schematu Greet.",
+          "20": "Odbijasz Bxf3 gońcem z e2 i trzymasz drugiego gońca na e3."
+        },
+        "7": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Znowu wybierasz Nf3!?; tutaj …Nf6 pojawia się przed …Bg4.",
+          "6": "Budujesz d4 i przygotowujesz c4 przeciwko solidnej próbie …c6.",
+          "8": "Rozwijasz Be2 w stronę krótkiej roszady; twój schemat to Be2, O-O, c4 — w tej kolejności.",
+          "10": "Wcześnie roszujesz krótko; struktura …c6 daje ci czas.",
+          "12": "Zdobywasz przestrzeń na skrzydle hetmańskim c4 i przygotowujesz Nc3 i Be3.",
+          "14": "Wprowadzasz Nc3 i przygotowujesz potem Bce3; pion c6 jest utrwalony.",
+          "16": "Rozwijasz Bce3 gońcem z c1, kończąc swój schemat; następuje Qd2.",
+          "18": "Grasz Qd2 za gońcem, łącząc swoje wieże w stronę d1 i e1, zgodnie z intencją schematu Greet.",
+          "20": "Odbijasz Bxf3 gońcem z e2 i trzymasz drugiego gońca na e3."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Qxd5 odbija i wyprowadza hetmana na otwartą grę, zanim zdążysz go zaatakować z tempem.",
+          "5": "…Bg4 przypina twojego Nf3 i pyta, jak zamierzasz odpowiedzieć.",
+          "7": "…Nc6 rozwija się i pokrywa d4 oraz e5 ze skrzydła hetmańskiego.",
+          "9": "…O-O-O odsuwa króla od twojego centrum i uwalnia wieżę z d8 na kolumnę e na później.",
+          "11": "…e5 to centralny kontratak, do którego zaprosiłeś Be3.",
+          "13": "…Qa5+ szachuje po przekątnej i kupuje czas, zanim twoje centrum ruszy.",
+          "15": "…Bb4 rozwija się z ideami przeciwko c3 i d2 po twoim zablokowaniu.",
+          "17": "…Bxf3 usuwa twojego skoczka z g4; ty odbijasz gońcem, nie otwierając kolumny g.",
+          "19": "…Nd4 ląduje skoczkiem w twoim centrum i patrzy na c2, e2 i f3.",
+          "21": "…Qc5 utrzymuje nacisk na c4; …Qa6 to inny popularny odwrót.",
+          "23": "…Nf6 rozwija się elastycznie i pokrywa d5 oraz e4.",
+          "25": "…Re8 wspiera idee …e5 z wieży, która rosowała długo."
+        },
+        "3": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Nf6 następnie odbija na d5 zamiast wyprowadzać hetmana.",
+          "5": "…Nxd5 łapie pion; twój pościg c4 zaczyna się od razu.",
+          "7": "…g6 robi fianchetto i utrzymuje otwartą długą przekątną dla twojego tempa c4.",
+          "9": "Twoje c4 spycha skoczka na b6, biernego, ale wciąż pokrywającego d5.",
+          "11": "…Bg7 kończy fianchetto.",
+          "13": "…Nd5 wraca do centrum, ale twój klin c5 już zdobył przestrzeń.",
+          "15": "…Nxc3 wymienia skoczki i otwiera twoją kolumnę b.",
+          "17": "…O-O roszuje krótko; obaj królowie są bezpieczni, a przestrzeń jest twoja."
+        },
+        "4": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Nf6 następnie odbija na d5 zamiast wyprowadzać hetmana.",
+          "5": "…Nxd5 łapie pion; twój pościg c4 zaczyna się od razu.",
+          "7": "…g6 robi fianchetto i utrzymuje otwartą długą przekątną dla twojego tempa c4.",
+          "9": "Twoje c4 spycha skoczka na b6, biernego, ale wciąż pokrywającego d5.",
+          "11": "…Bg7 kończy fianchetto.",
+          "13": "…Nd5 wraca do centrum, ale twój klin c5 już zdobył przestrzeń.",
+          "15": "…Nxc3 wymienia skoczki i otwiera twoją kolumnę b.",
+          "17": "…O-O roszuje krótko; obaj królowie są bezpieczni, a przestrzeń jest twoja."
+        },
+        "6": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Qxd5 odbija i wyprowadza hetmana na otwartą grę, zanim zdążysz go zaatakować z tempem.",
+          "5": "…Nf6 rozwija się zamiast …Bg4 i przygotowuje …Bg4 później.",
+          "7": "…c6 to najsolidniejsza próba, wspierająca d5.",
+          "9": "…Bg4 przypina twojego Nf3 i pyta, jak zamierzasz odpowiedzieć.",
+          "11": "…e6 solidnie wspiera d5 i uwalnia ideę roszady z Be7.",
+          "13": "…Qd6 utrzymuje hetmana aktywnym i patrzy na h2 oraz d4.",
+          "15": "…Be7 przygotowuje krótką roszadę.",
+          "17": "…O-O roszuje od strony króla; twój schemat Be3/Qd2 jest pierwszy kompletny.",
+          "19": "…Bxf3 wymienia gońca z g4 za twojego skoczka; ty odbijasz Be2xf3.",
+          "21": "…Nd5 zajmuje centrum i uderza w Nc3 oraz Be3, ale następuje twój plan Rfd1 i a3."
+        },
+        "7": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Qxd5 odbija i wyprowadza hetmana na otwartą grę, zanim zdążysz go zaatakować z tempem.",
+          "5": "…Nf6 rozwija się zamiast …Bg4 i przygotowuje …Bg4 później.",
+          "7": "…c6 to najsolidniejsza próba, wspierająca d5.",
+          "9": "…Bg4 przypina twojego Nf3 i pyta, jak zamierzasz odpowiedzieć.",
+          "11": "…e6 solidnie wspiera d5 i uwalnia ideę roszady z Be7.",
+          "13": "…Qd6 utrzymuje hetmana aktywnym i patrzy na h2 oraz d4.",
+          "15": "…Be7 przygotowuje krótką roszadę.",
+          "17": "…O-O roszuje od strony króla; twój schemat Be3/Qd2 jest pierwszy kompletny.",
+          "19": "…Bxf3 wymienia gońca z g4 za twojego skoczka; ty odbijasz Be2xf3.",
+          "21": "…Nd5 zajmuje centrum i uderza w Nc3 oraz Be3, ale następuje twój plan Rfd1 i a3."
+        }
+      }
+    },
+    "beat-scandinavian-traps": {
+      "title": "Pułapki skandynawskie: nigdy nie chwytaj, zawsze klin",
+      "intro": "Trzy przynęty decydują o tych partiach: schwytanie e5 przegrywa z musu, za bardzo wysunięte …g5 wpada w Bg3! Topalova, a …b6?? sprowadza Ne5 na gońca z g4. Naucz się odpowiedzi klinem i własnego ostrzeżenia przed chciwością.",
+      "steps": [
+        "Odpowiedz na …e5 przez d5, nigdy chwytaniem. Twój klin ciasno trzyma Nc6 i zachowuje centrum dla ciebie; twoja własna chciwość to tu pułapka do uniknięcia.",
+        "Czarne właśnie zagrały …Bb4. Znajdź ruch, który wbija klin w centrum — i unikaj chwytania.",
+        "Twój goniec wsunął się na g3, a pion …g5 jest już za bardzo wysunięty. Punkt Topalova: …g4 spotyka Ne5!, a schwytanie pionu d4 przez …Qxd4 pozwala na c5! z potężną inicjatywą za pion.",
+        "Czarne właśnie za bardzo się wysunęły …g5?. Jak je karzesz?",
+        "Czarne właśnie zagrały …g5. Znajdź ruch gońca, który karze za bardzo wysunięcie.",
+        "Twój skoczek wylądował na e5, atakując Bg4 i grożąc Qb5. Pion …b6 osłabił a6 i c6 na darmo — Ne5! wygrywa figurę z musu w partii 11 Greet.",
+        "Czarne właśnie osłabiły skrzydło hetmańskie …b6??. Która figura to karze?",
+        "Czarne właśnie zagrały …b6. Znajdź ruch skoczka, który wygrywa figurę z musu.",
+        "Odtwórz z pamięci gałąź 2...Nf6: c4! goni skoczka, c5! wbija klin, Bc4 rozwija się aktywnie.",
+        "Odtwórz z pamięci linię …Bg4, kończąc Ne5! przeciwko …b6.",
+        "Trzy przynęty, trzy odpowiedzi: przeciwko …e5 graj d5 (nigdy Nxe5??), przeciwko …g5? graj Bg3! od razu, przeciwko …b6?? graj Ne5!. Twój klin i twój skoczek karzą każde za bardzo wysunięcie — cicho."
+      ],
+      "why": {
+        "1": "d5! zdobywa przestrzeń i ciasno trzyma Nc6. Kuszące 9.Nxe5?? przegrywa z musu po …Bxe2, 10.Nxc6 …Re8+! (wieża z d8, po …O-O-O): śmiertelna linia przegranej Greet. Zawsze najpierw twój klin.",
+        "3": "Bg3! to osąd Topalova (partia 12): …g4 12.Ne5!, a po …Qxd4 ruch 13.c5!? wrzuca kolejny pion do ognia z ogromną inicjatywą. Bxc7?? traci gońca po …Qxc7.",
+        "4": "Bg3! wymyka się i oferuje pion za potężną inicjatywę: …g4 12.Ne5! uwalnia twoje figury, a …Qxd4 spotyka 13.c5!? (główna linia Greet, Topalov–Kamsky 2006). …g5? było zbyt ambitne — twój goniec nigdy nie był uwięziony.",
+        "6": "Ne5! skoczkiem — twój hetman na b3 nie może dojść do e5 (twój pion c4 blokuje przekątną). Skoczek uderza w Bg4 i grozi Qb5, a ponieważ …b6 rozluźniło a6/c6, czarne tracą figurę z musu.",
+        "7": "Ne5! atakuje Bg4 i grozi Qb5 przeciwko rozluźnionemu skrzydłu hetmańskiemu. Odwrót gońca traci materiał; zignorowanie zagrożenia traci go najazdem hetmana. …b6?? był błędem — twój skoczek zbiera."
+      },
+      "options": {
+        "3": [
+          "Bg3! — wymknij się i poświęć pion za inicjatywę",
+          "Bxc7 — chwyć pion, zanim goniec zostanie uwięziony",
+          "Bd2 — cofnij się i trzymaj wszystko solidnie"
+        ],
+        "6": [
+          "Ne5 (skoczek) — atakuje Bg4 i grozi Qb5",
+          "Qe5 (hetman) — centralizuje z tą samą ideą",
+          "Qxb6 — od razu chwyć słabego piona"
+        ]
+      },
+      "notes": {
+        "8": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Znowu rozwijasz Nf3; przeciwko 2...Nf6 gonisz odbicie skoczka przez c4, zanim zaangażujesz swoje gońce.",
+          "6": "Budujesz d4, póki długa przekątna jest jeszcze otwarta; twoje pchnięcie c4 nastąpi później.",
+          "8": "Od razu grasz c4!, goniąc Nb6, zanim rozwiniesz swoje figury skrzydła królewskiego.",
+          "10": "Dodajesz Nc3, wspierając d5 i c4 i przygotowując zdobywające przestrzeń c5.",
+          "12": "Zdobywasz więcej przestrzeni na skrzydle hetmańskim c5!; twój klin pionowy ciasno trzyma skoczka z b6.",
+          "14": "Rozwijasz Bc4 na aktywne pole zamiast Be2, preferencja Greet; twój goniec patrzy na f7 i d5.",
+          "16": "Odbijasz bxc3 i zachowujesz większość na skrzydle hetmańskim; twoje piony c5 i d4 to twój atut.",
+          "18": "Rosujesz krótko, z zabezpieczoną grą przestrzenną."
+        },
+        "9": {
+          "0": "Zajmujesz centrum i zapraszasz 1...d5.",
+          "2": "Wymieniasz się na d5 i zachowujesz prostą strukturę, bez centrum pionów do bronienia.",
+          "4": "Znowu rozwijasz Nf3; przeciwko 2...Nf6 gonisz odbicie skoczka przez c4, zanim zaangażujesz swoje gońce.",
+          "6": "Budujesz d4, póki długa przekątna jest jeszcze otwarta; twoje pchnięcie c4 nastąpi później.",
+          "8": "Od razu grasz c4!, goniąc Nb6, zanim rozwiniesz swoje figury skrzydła królewskiego.",
+          "10": "Zdobywasz więcej przestrzeni na skrzydle hetmańskim c5!; twój klin pionowy ciasno trzyma skoczka z b6.",
+          "12": "Grasz Qb3, patrząc na b7 i f7 i przygotowując idee Ne5 przeciwko …Bg4.",
+          "14": "Karzesz …b6?? przez Ne5! — twój skoczek atakuje Bg4 i grozi Qb5."
+        }
+      },
+      "theirNotes": {
+        "8": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Nf6 następnie odbija na d5 zamiast wyprowadzać hetmana.",
+          "5": "…Nxd5 łapie pion; twój pościg c4 zaczyna się od razu.",
+          "7": "…g6 robi fianchetto i utrzymuje otwartą długą przekątną dla twojego tempa c4.",
+          "9": "Twoje c4 spycha skoczka na b6, biernego, ale wciąż pokrywającego d5.",
+          "11": "…Bg7 kończy fianchetto.",
+          "13": "…Nd5 wraca do centrum, ale twój klin c5 już zdobył przestrzeń.",
+          "15": "…Nxc3 wymienia skoczki i otwiera twoją kolumnę b.",
+          "17": "…O-O roszuje krótko; obaj królowie są bezpieczni, a przestrzeń jest twoja."
+        },
+        "9": {
+          "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
+          "3": "…Nf6 następnie odbija na d5 zamiast wyprowadzać hetmana.",
+          "5": "…Nxd5 łapie pion; twój pościg c4 zaczyna się od razu.",
+          "7": "…Bg4 przypina twojego Nf3 i pyta, jak zamierzasz odpowiedzieć.",
+          "9": "Twoje c4 spycha skoczka na b6, biernego, ale wciąż pokrywającego d5.",
+          "11": "…Nd5 wraca do centrum, ale twój klin c5 już zdobył przestrzeń.",
+          "13": "…b6?? osłabia a6 i c6 i sprowadza na ciebie karę Ne5; Greet nazywa to wymuszoną utratą figury."
+        }
+      }
+    },
+    "beat-alekhine-setup": {
+      "title": "Najpierw przestrzeń przeciw Alechinowi",
+      "intro": "Alechin sprzedaje ci przynętę w kształcie piona. Twoją odpowiedzią jest 2.e5, 3.d4 i 4.Nf3: weź przestrzeń, trzymaj napięcie i nigdy nie wymieniaj się w stronę wyzwalających wymian, których chcą czarne.",
+      "steps": [
+        "Oto twoje ściskanie: wielkie centrum, skoczek przepędzony i tematyczny odwrót 8.Nf3!. Zachowałeś każdy pion, odrzuciłeś wyzwalające wymiany, a dodatkowe tempo czarnych nic nie kupiło. Zbuduj je teraz sam.",
+        "Zagraj główną linię: 2.e5, 3.d4, 4.Nf3, potem 5.Nxe5. Podążaj za strzałkami i czytaj, dlaczego każdy ruch się gra.",
+        "Teraz z pamięci. To samo ściskanie, bez strzałek — skończ na 8.Nf3 i zacisku c4.",
+        "Czarne właśnie zagrały …Nd7, atakując twojego skoczka na e5. Dlaczego 8.Nf3! jest ruchem tematycznym?",
+        "Po …dxe5 dlaczego odzyskujesz przez 5.Nxe5 zamiast 5.dxe5?",
+        "Twój przepis przeciw każdej gałęzi Alechina: 2.e5, 3.d4, 4.Nf3, na …dxe5 odpowiadasz Nxe5, robisz roszadę i cofając Nf3 zamiast wymieniać. Skoczek, który „stracił” e5, często wygrywa partię z f3."
+      ],
+      "why": {
+        "3": "8.Nf3! po prostu się cofa. Odrzucasz wymiany, które wyzwoliłyby ścieśnione figury czarnych, trzymasz klin przestrzeni e5/d4 i podążasz z c4 oraz Nc3. Skoczek na e5 był silny, bo tam zostawał — cofnij go, a ściskanie zostaje.",
+        "4": "5.Nxe5 trzyma skoczka na silnym polu e5 i zostawia twój pion d4 naciskający centrum. 5.dxe5 rozluźnia to napięcie i pozwala czarnym swobodnie się rozwijać przez …Nd7 i …c5. Trzymaj napięcie pionów — najpierw przestrzeń, nigdy wymiany."
+      },
+      "options": {
+        "3": [
+          "Wymienia silnego skoczka z e5 na d7, otwierając centrum dla twoich gońców",
+          "Trzyma ściskanie nienaruszone: żadnej wyzwalającej wymiany, a c4/Nc3 podążają z twoją przewagą przestrzeni",
+          "Wygrywa skoczka na d7 w następnym ruchu za darmo, bo czarne nie mogą go obronić po …e6"
+        ],
+        "4": [
+          "Nxe5 trzyma skoczka aktywnie na e5 i zachowuje napięcie d4 przeciw czarnemu centrum",
+          "Wygrywa piona na e5 na dobre, bo czarnym nie zostaje nic użytecznego do odzyskania",
+          "Przygotowuje długą roszadę i atak matowy na długo przed tym, jak czarne zdążą bezpiecznie zrobić roszadę"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
+          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
+          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
+          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
+          "8": "Nxe5 odzyskuje pion skoczkiem — trzymaj napięcie, nie wymieniaj się w stronę wolności czarnych.",
+          "10": "Be2 trzyma twojego gońca użytecznie za centrum i przygotowuje roszadę.",
+          "12": "O-O zabezpiecza twojego króla, zanim zacznie się ściskanie.",
+          "14": "Nf3 to tematyczny odwrót: utrzymujesz ściskanie zamiast wymieniać skoczka z e5.",
+          "16": "c4 zdobywa przestrzeń i niepokoi skoczka na d5.",
+          "18": "Nc3 wspiera centrum i przygotowuje potem nacisk e5–e6."
+        },
+        "2": {
+          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
+          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
+          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
+          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
+          "8": "Nxe5 odzyskuje pion skoczkiem — trzymaj napięcie, nie wymieniaj się w stronę wolności czarnych.",
+          "10": "Be2 trzyma twojego gońca użytecznie za centrum i przygotowuje roszadę.",
+          "12": "O-O zabezpiecza twojego króla, zanim zacznie się ściskanie.",
+          "14": "Nf3 to tematyczny odwrót: utrzymujesz ściskanie zamiast wymieniać skoczka z e5.",
+          "16": "c4 zdobywa przestrzeń i niepokoi skoczka na d5.",
+          "18": "Nc3 wspiera centrum i przygotowuje potem nacisk e5–e6."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
+          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
+          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
+          "7": "…dxe5 otwiera kolumnę d i uwalnia zasoby czarnych.",
+          "9": "…c6 wspiera …Nb6/…d5 i na razie trzyma centrum zamknięte.",
+          "11": "…Bf5 rozwija gońca poza łańcuch pionów.",
+          "13": "…Nd7 atakuje twojego skoczka na e5 i patrzy na wymiany …Nxe5.",
+          "15": "…e6 wspiera d5 i przygotowuje wyzwalające przełomy.",
+          "17": "…N5f6 przegrupowuje skoczka w stronę centrum.",
+          "19": "…Bd6 stawia gońca na aktywnej przekątnej w stronę h2."
+        },
+        "2": {
+          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
+          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
+          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
+          "7": "…dxe5 otwiera kolumnę d i uwalnia zasoby czarnych.",
+          "9": "…c6 wspiera …Nb6/…d5 i na razie trzyma centrum zamknięte.",
+          "11": "…Bf5 rozwija gońca poza łańcuch pionów.",
+          "13": "…Nd7 atakuje twojego skoczka na e5 i patrzy na wymiany …Nxe5.",
+          "15": "…e6 wspiera d5 i przygotowuje wyzwalające przełomy.",
+          "17": "…N5f6 przegrupowuje skoczka w stronę centrum.",
+          "19": "…Bd6 stawia gońca na aktywnej przekątnej w stronę h2."
+        }
+      }
+    },
+    "beat-alekhine-plans": {
+      "title": "Gałęzie Alechina: Kengis, Nd7, Bg4 i Emms",
+      "intro": "Czarne próbują czterech ucieczek z twojego ściskania: …g6 przeciw centrum, …Nd7 prowokujące wymiany, …Bg4 przypinające oraz system Emms z …c6. Twoja odpowiedź jest zawsze ta sama — przestrzeń, żadnych wymian i właściwy centralny przełom.",
+      "steps": [
+        "Cztery gałęzie, jedna metoda. Przeciw …g6 grasz Bc4 i Bb3; przeciw …Nd7 po prostu cofasz się Nf3; przeciw …Bg4 przełamujesz Be2 i na …d5 odpowiadasz klinem c5! z następującym gxf3; przeciw Emms uderzasz c4 i Ng5. Naucz się pierwszego ruchu każdej odpowiedzi, a gałąź jest twoja.",
+        "Czarne idą w …g6 Kengisa. Podążaj za strzałkami: Bc4, roszada, Re1, potem Bb3 i zacisk c4.",
+        "Czarne prowokują przez 5…Nd7?!. Pragmatyczna odpowiedź Greeta to prosty odwrót 6.Nf3! — trzymaj ściskanie, potem c4, Nc3, Be2 i krótka roszada. Efektowne 6.Nxf7!? odłożono jako niepojętnie skomplikowane, z wymuszonym remisem do dyspozycji, jeśli chcesz: żadnych wymian, żadnego dramatu, tylko przewaga przestrzeni.",
+        "Czarne przypinają przez 4…Bg4. Z pamięci: Be2, roszada, c4, Be3 — i na …d5 odpowiedz 10.c5! oraz gxf3.",
+        "System Emms z 5…c6. Z pamięci: c4 od razu, potem 7.Ng5! uderzające w f7.",
+        "Czarne właśnie przypięły przez …Bg4. Dlaczego automatyczne h3 jest złą pierwszą reakcją?",
+        "Czarne właśnie przełamały przez …c5 w gałęzi …Nd7. Znajdź centralny klin, który trzyma ściskanie.",
+        "Zauważ wzór we wszystkich czterech gałęziach: nigdy nie spieszysz się do wyzwalającej wymiany oferowanej przez czarne. Bc4–Bb3, Nf3, c5/gxf3 i Ng5 to odmowy — a każda odmowa zostawia figury czarnych bierniejsze niż twoje."
+      ],
+      "why": {
+        "5": "Zrywanie przypięcia przez Be2 rozwija figurę. Automatyczne h3 zużywa twojego piona h za wcześnie: trzymaj go na h2, a potem będziesz mógł zagrać h3 — wsparte ideami Qh3 przeciw zrobionemu roszadę królowi — gdy kopnięcie gońca rzeczywiście coś zyska.",
+        "6": "d5! wklinowuje się w przełom i ustala centrum: twój pion siedzi na d5, czarny przełom …c5 jest zużyty, a twoje skoczki pójdą potem na d4/e4. Przyjąłeś napięcie na swoich warunkach — dokładnie to, czego gałąź …Nd7 próbuje uniknąć."
+      },
+      "options": {
+        "5": [
+          "Zagrane h3 od razu wygrywa gońca, bo goniec na g4 nie ma w pobliżu bezpiecznego pola odwrotu",
+          "Na razie trzymaj piona na h2: późniejsze h3, wsparte ideami Qh3, kopnie gońca, gdy to ma znaczenie",
+          "Zagrane h3 na zawsze zapobiega …Bxf3, więc przypięcie na twoim skoczku nigdy więcej nie może stać się wymianą"
+        ]
+      },
+      "notes": {
+        "1": {
+          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
+          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
+          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
+          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
+          "8": "Nxe5 odzyskuje pion skoczkiem — trzymaj napięcie, nie wymieniaj się w stronę wolności czarnych.",
+          "10": "Bc4 rozwija się na aktywne pole i patrzy na f7 — twoja przestrzeń zyskuje cel.",
+          "12": "O-O: król bezpieczny, centrum nienaruszone.",
+          "14": "Re1 wspiera e5 i przygotowuje centralny zacisk.",
+          "16": "Bb3 cofa się z odsłoniętego pola c4 i trzyma gońca centralnie.",
+          "18": "Nf3 odrzuca wyzwalające wymiany skoczków i utrzymuje przewagę przestrzeni.",
+          "20": "c4 zdobywa przestrzeń po stronie hetmańskiej i trzyma skoczka na d5 w bierności."
+        },
+        "3": {
+          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
+          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
+          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
+          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
+          "8": "Be2 spokojnie zrywa przypięcie i łączy twoje figury.",
+          "10": "O-O zabezpiecza twojego króla przed czarnym przełomem w centrum.",
+          "12": "c4 zdobywa przestrzeń i atakuje skoczka na d5.",
+          "14": "Nc3 wspiera centrum i przygotowuje Be3.",
+          "16": "Be3 zajmuje długą przekątną i przygotowuje f4.",
+          "18": "c5! ignoruje piona na d5 i wklinowuje się w obóz czarnych — podążają …Bxf3 i gxf3.",
+          "20": "gxf3 to odzyskanie, które ustala strukturę czarnych: kolumna g otwiera się dla ciebie.",
+          "22": "f4 ustala czarnego piona i pieczętuje twoją przestrzeń po stronie królewskiej."
+        },
+        "4": {
+          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
+          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
+          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
+          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
+          "8": "Be2 zrywa przypięcie, zanim nadejdzie czarny przełom.",
+          "10": "c4 od razu zdobywa przestrzeń — nie pozwól najpierw na idee …dxe5.",
+          "12": "Ng5 uderza w f7 i zmusza czarne do ogłoszenia przyszłości gońca.",
+          "14": "Qxe2 odzyskuje hetmanem i trzyma wszystkie twoje figury aktywne.",
+          "16": "Nf3 wraca z tempem i utrzymuje przewagę przestrzeni.",
+          "18": "dxe5 odzyskuje w stronę centrum i otwiera linie dla twoich gońców.",
+          "20": "O-O kończy rozwój z przewagą po stronie hetmańskiej.",
+          "22": "Nc3 wspiera centrum i przygotowuje potem Be3/f4.",
+          "24": "Bf4 stawia gońca na aktywnym polu w stronę czarnego króla."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
+          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
+          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
+          "7": "…dxe5 otwiera kolumnę d i uwalnia zasoby czarnych.",
+          "9": "…g6 przygotowuje fianchetto przeciw twojemu centrum.",
+          "11": "…c6 wspiera d5 i przygotowuje przestrzeń przez …b5.",
+          "13": "…Bg7 stawia gońca na długiej przekątnej.",
+          "15": "…O-O: czarne robią roszadę, zanim twoje centrum ruszy.",
+          "17": "…Nd7 atakuje e5 i patrzy na f6.",
+          "19": "…N7f6 przegrupowuje się w stronę strony królewskiej.",
+          "21": "…Nc7 cofa skoczka z d5 na bierne pole."
+        },
+        "3": {
+          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
+          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
+          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
+          "7": "…Bg4 przypina twojego skoczka i patrzy na centrum — Be2 na to odpowiada.",
+          "9": "…e6 wspiera d5 i przygotowuje …Be7.",
+          "11": "…Be7 rozwija się w stronę centrum.",
+          "13": "…Nb6 cofa skoczka i patrzy na c4.",
+          "15": "…O-O: czarne robią roszadę przed centralnym przełomem.",
+          "17": "…d5?! to popularny przełom — i tu znaczny błąd.",
+          "19": "…Bxf3 wymienia gońca przed twoim odzyskaniem pionem.",
+          "21": "…Nc8 cofa skoczka z b6 w bierność."
+        },
+        "4": {
+          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
+          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
+          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
+          "7": "…Bg4 przypina skoczka — Be2 to spokojna odpowiedź.",
+          "9": "…c6 wspiera …Nb6 i przełom na d5.",
+          "11": "…Nb6 cofa się i patrzy na twojego piona na c4.",
+          "13": "…Bxe2 przyjmuje wymianę wymuszoną przez twoje Ng5.",
+          "15": "…h6 goni skoczka z g5.",
+          "17": "…dxe5 na chwilę uwalnia czarne centrum.",
+          "19": "…e6 wspiera d5 i uwalnia gońca.",
+          "21": "…Qd7 przegrupowuje hetmana, by krył centrum.",
+          "23": "…Qc7 wspiera …e6 i przygotowuje grę po stronie hetmańskiej."
+        }
+      }
+    },
+    "beat-alekhine-traps": {
+      "title": "Pułapki Alechina: klin d5 i uderzenie Nf7",
+      "intro": "Ulubione przynęty gracza Alechina to wczesne …dxe5, skorupa …c6/…g6 i chciwe wzięcia pionów na c4. Każda przynęta ma zapisane obalenie — naucz się karzącego ruchu, a pułapka stanie się twoja.",
+      "steps": [
+        "Czarne …dxe5?!, …c6 i …g6?! wyglądają na solidną skorupę — aż 11.d5!! zamienia twój pion w kulę wyburzeniową, a zachłanne wzięcie …cxd5? miażdży Nb5!. Król, który wszedł w …g6, spotyka klin czołowo.",
+        "Czarne właśnie złapały piona klina przez …cxd5?. Znajdź ruch, który miażdży to wzięcie.",
+        "Cała pułapka w jednym przebiegu: 5.a4! ustala skoczka, 6.Nc3!? rozwija się z tempem, a po …dxe5?! 7.Nxe5 twój skoczek zostaje centralnie. Potem 8.Bf4! i 9.Bd3 budują ostrzał, 10.Nf3! odrzuca wymiany, a 11.d5!! to klin, który Greet nazywa kulą wyburzeniową.",
+        "Czarne właśnie złapały skoczka na f7 przez …Kxf7. Kontynuuj polowanie.",
+        "Po 10.c5! czarne właśnie wymieniły …Bxf3. Dlaczego gxf3 jest poprawnym odzyskaniem?",
+        "Ukarać …d5?! w sposób gxf3: pion, nie goniec.",
+        "Odtwórz linię …Bg4 aż po pułapkę gxf3, kończąc na …Nc8 i f4. Z pamięci.",
+        "Czarne właśnie weszły do centrum przez …Nc4?!. Obal to i odzyskaj piona.",
+        "Trzy przynęty, trzy zapisane odpowiedzi: d5!! przeciw skorupie …c6/…g6, Nxf7 przeciw wczesnemu …dxe5, gxf3 przeciw …d5?! i Qa4 przeciw każdemu wzięciu …Nxc4. Alechin chce cię zachłannego — bądź dokładny zamiast tego."
+      ],
+      "why": {
+        "1": "Nb5! — skoczek atakuje a7 i grozi Nc7+ widłami na króla i wieżę, podczas gdy czarny pion na d5 i otwarta kolumna c zostawiają króla uwięzionego w centrum. Zachłanne odzyskanie …cxd5? rozpada się na miejscu.",
+        "3": "8.Nxf7! był tym uderzeniem — ta wersja z wczesnym przełomem (oba gońce jasnopolowe zniknęły) prowadzi siłą do wygranej pozycji. Po …Kxf7 Qh5+! napędza króla dalej w otwarte centrum bez schronienia w zasięgu wzroku.",
+        "4": "gxf3! to sens całej pułapki: odzyskanie pionem otwiera kolumnę g, twoi gońce zostają przy życiu, a skoczek z b6 musi cofnąć się na c8 w bierność. Bxf3 wygląda naturalnie i pozwala czarnym odetchnąć — nigdy nie odzyskuj tu gońcem.",
+        "5": "gxf3! otwiera kolumnę g i ustala strukturę czarnych: …Nc8 jest bierne, a f4 pieczętuje stronę królewską. Popularny przełom …d5?! stał się znaczącym błędem, bo czarne najpierw wymieniły złą figurę.",
+        "7": "Bxc4! dxc4 Qa4 po prostu wygrywa piona: twój goniec z e2 odzyskuje, pion z d5 odzyskuje z powrotem, a Qa4 atakuje piona na c4 wzdłuż czwartej linii bez gotowego obrońcy. Rajdy skoczka na c4 to przynęty — bierz, bierz i inkasuj."
+      },
+      "options": {
+        "4": [
+          "Bxf3 — naturalne odzyskanie gońcem, trzymające twoją strukturę pionów w pełni nienaruszoną i schludną",
+          "gxf3 — odzyskanie pionem, które otwiera twoją kolumnę g i trzyma obu twoich gońców przy życiu",
+          "h3 — całkowicie uniknij odzyskania, trzymaj napięcie i wygraj d5 w następnym ruchu"
+        ]
+      },
+      "notes": {
+        "6": {
+          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
+          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
+          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
+          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
+          "8": "Be2 spokojnie zrywa przypięcie i łączy twoje figury.",
+          "10": "O-O zabezpiecza twojego króla przed czarnym przełomem w centrum.",
+          "12": "c4 zdobywa przestrzeń i atakuje skoczka na d5.",
+          "14": "Nc3 wspiera centrum i przygotowuje Be3.",
+          "16": "Be3 zajmuje długą przekątną i przygotowuje f4.",
+          "18": "c5! ignoruje piona na d5 i wklinowuje się w obóz czarnych — podążają …Bxf3 i gxf3.",
+          "20": "gxf3 to odzyskanie, które ustala strukturę czarnych: kolumna g otwiera się dla ciebie.",
+          "22": "f4 ustala czarnego piona i pieczętuje twoją przestrzeń po stronie królewskiej."
+        }
+      },
+      "theirNotes": {
+        "6": {
+          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
+          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
+          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
+          "7": "…Bg4 przypina twojego skoczka i patrzy na centrum — Be2 na to odpowiada.",
+          "9": "…e6 wspiera d5 i przygotowuje …Be7.",
+          "11": "…Be7 rozwija się w stronę centrum.",
+          "13": "…Nb6 cofa skoczka i patrzy na c4.",
+          "15": "…O-O: czarne robią roszadę przed centralnym przełomem.",
+          "17": "…d5?! to popularny przełom — i tu znaczny błąd.",
+          "19": "…Bxf3 wymienia gońca przed twoim odzyskaniem pionem.",
+          "21": "…Nc8 cofa skoczka z b6 w bierność."
+        }
+      }
     }
   },
   "bots": {
@@ -18421,6 +19297,18 @@
     "petroff": {
       "name": "Petrow",
       "tagline": "Kontratakuj e4, najpierw kwestionuj skoczka, wygraj końcówkę"
+    },
+    "queens-gambit-declined": {
+      "name": "Gambit Hetmański Odmówiony — głębokie wody",
+      "tagline": "Odpowiedzi na mniejszość, bicie w Wiedniu, przełamanie …c5"
+    },
+    "beat-scandinavian": {
+      "name": "Pokonaj Skandynawską",
+      "tagline": "3.Nf3, cicha trucizna — przestrzeń, potem klin na d5"
+    },
+    "beat-alekhine": {
+      "name": "Pokonać Alechina",
+      "tagline": "Najpierw przestrzeń, żadnych wymian — ściskanie z odwrotem Nf3"
     }
   },
   "glossary": {
@@ -25328,6 +26216,18 @@
         "name": "…cxd4: zwalniają centrum",
         "you": "Wymieniają na d4. Odbij swoim pionem e: nowy pion d4 nadal podtrzymuje twojego skoczka na e5.",
         "plan": "exd4, roszada, potem f4 lub Hf3: twój skoczek na e5 zostaje zakotwiczony, a twoje figury zbierają się na skrzydle królewskim."
+      },
+      "dxc4-grab": {
+        "name": "…dxc4: kradzież pionka",
+        "you": "Biorą twojego pionka c4 i próbują go utrzymać. Chciwość kosztuje ich czas: twoje centrum toczy się, gdy ich goniec pilnuje pionka.",
+        "plan": "Grasz Sc3, potem e4 z wielkim, wolnym centrum. Gdy …b5 broni pionka, a4 rozbija ich łańcuch.",
+        "watch": "…b5 to jedyny sposób utrzymania pionka — a gdy padnie, twoje a4 otwiera skrzydło hetmanowe."
+      },
+      "bf5-e6": {
+        "name": "…e6: solidna kopia",
+        "you": "Kopiują twojego gońca i umacniają się przez …e6. Kopiowanie jest bierne: ich goniec wyszedł, ale ich pozycja nie ma planu.",
+        "plan": "Grasz Hb3, uderzając jednocześnie w b7 i d5. Ich goniec na f5 nie obroni obu i kopia zostaje w tyle.",
+        "watch": "…b6 broni b7, ale zostawia c6 bez osłony. Twój skoczek przychodzi na c3 z presją na całe skrzydło hetmanowe."
       }
     },
     "caro-kann": {
@@ -27946,6 +28846,258 @@
         "you": "Czarne ścigają twojego gońca przez …h6 zamiast handlować. Twoja wymiana Gxf6 przyjmuje wyzwanie i utrzymuje centrum dla ciebie.",
         "plan": "Handlujesz Gxf6 od razu. Po …exf6 centrum jest twoje, a ich strona królewska zrujnowana: odwrót na h4 tylko traci czas.",
         "watch": "Odwroty na h4 tracą czas, podczas gdy …g5 nadchodzi za darmo: handluj na f6 i spraw, by każdy pionek …h6 stał się słabością, którą odwiedzisz później."
+      }
+    },
+    "beat-alekhine": {
+      "root": {
+        "you": "Gonisz ich skoczka pionkiem e5, budujesz d4 i trzymasz swoje wielkie centrum. Ich droga ucieczki decyduje, czy ściskasz, klinujesz, czy uderzasz.",
+        "plan": "Grasz Sf3, odbijasz Sxe5 i roszujesz. Odmawiaj wymian wyzwalających: cofaj Sf3, klinuj c5 lub Sg5 i karz chciwe bicia pionów."
+      },
+      "pin": {
+        "name": "…Gg4: szpilka",
+        "you": "Przypinają twojego Sf3 i patrzą na …Gxf3, mając nadzieję, że twoje centrum się rozluźni. Twoja przestrzeń jest warta więcej niż szpilka — już prowadzisz terytorialnie.",
+        "plan": "Grasz Ge2, rozbijasz szpilkę i łączysz wieże. Zachowaj h3 na później, gdy gonienie gońca naprawdę zyska tempo.",
+        "watch": "…Gxf3 może wymienić ich gońca, ale twoje odbicie trzyma twoje centrum. Nie marnuj h3 zbyt wcześnie."
+      },
+      "schmid": {
+        "name": "…Sb6: wariant Schmid",
+        "you": "Cofają skoczka na b6, mając nadzieję, że twoja wymiana ich wyzwoli. Ty trzymasz klin w miejscu i unieruchamiasz skoczka na skraju.",
+        "plan": "Grasz a4! unieruchamiając skoczka, potem Sc3. Po …a5 i …dxe5 odbijasz Sxe5 i trzymasz napięcie na d4.",
+        "watch": "…a5 powstrzymuje a4 przed ponownym działaniem, a …dxe5 zaprasza do odbicia skoczkiem. Unikaj bezpośrednich wymian, które dadzą im oddech."
+      },
+      "capture": {
+        "name": "…dxe5: główne bicie",
+        "you": "Biorą twój pion e5 i otwierają dla siebie linię d. Twoje odbicie skoczkiem trzyma centrum w napięciu zamiast ich wyzwalać.",
+        "plan": "Odbijasz Sxe5, nie dxe5. Twój skoczek zostaje mocny na e5, a twój pion d4 nadal naciska na ich centrum.",
+        "watch": "…c6 i …g6 to ich główne obrony. Przeciw …c6 rozwijasz Ge2; przeciw …g6 Gc4 patrzy na f7."
+      },
+      "main-c6": {
+        "name": "…c6: solidna skorupa",
+        "you": "Wspierają …Sb6 i …d5 pionkiem c6, na razie trzymając centrum zamknięte. Twoja przewaga przestrzeni zostaje, ale rozwijaj się cierpliwie.",
+        "plan": "Grasz Ge2 i O-O. Po …Gf5 i …Sd7 cofasz Sf3 zamiast wymieniać swojego mocnego skoczka z e5.",
+        "watch": "…Sd7 atakuje twojego skoczka z e5 i oferuje wymiany. Twoje cofnięcie Sf3 je odrzuca i trzyma ścisk."
+      },
+      "nd7-retreat": {
+        "name": "…Sd7: cofnij się, nie wymieniaj",
+        "you": "Atakują twojego skoczka z e5 i mają nadzieję, że wymienisz się w ich wyzwolone figury. Twój skoczek wygląda na odparty, lecz twoje centrum nadal klinuje.",
+        "plan": "Cofasz Sf3!, potem c4 i Sc3. Bez wyzwalającej wymiany, bez dramatu — twoja przewaga przestrzeni po prostu zostaje po ich stronie planszy.",
+        "watch": "…Sxe5 wyzwoliłoby ich skrępowane gońce. Odmawiaj dalej, aż c4 i Sc3 uczynią twoją przewagę wygodną."
+      },
+      "kengis": {
+        "name": "…g6: fianchetto Kengisa",
+        "you": "Fianchettują przeciw twojemu centrum, gdy twój skoczek siedzi na e5. Twoje gońce mogą celować w f7, nim ich król się usadowi.",
+        "plan": "Grasz Gc4, potem O-O i We1. Po …c6 i …Gg7 Gb3 trzyma twojego gońca bezpiecznie i centralnie.",
+        "watch": "…c6 wspiera d5 i może zyskać przestrzeń przez …b5. Twój Gb3 i c4 trzymają ich skoczka biernie."
+      },
+      "emms": {
+        "name": "…c6 Emms: najpierw przestrzeń",
+        "you": "Budują skorupę Emms pionkiem …c6, wspierając …Sb6 i przełamanie …d5. Twoje centrum jest mocne, więc bierz przestrzeń, nim je zakwestionują.",
+        "plan": "Grasz c4 od razu! Nie pozwalaj najpierw na pomysły …dxe5. Po …Sb6 twój Sg5 uderza w f7 i zmusza ich gońca do zadeklarowania się.",
+        "watch": "…Sb6 patrzy na twój pion c4. Sg5 jest twoją odpowiedzią — trzyma każde tempo po twojej stronie."
+      },
+      "emms-ng5": {
+        "name": "…Sb6: uderz Sg5",
+        "you": "Cofają się na b6 i patrzą na twój pion c4. Ignorujesz podpowiedź i uderzasz w miękkie f7, zanim ich goniec znajdzie osłonę.",
+        "plan": "Grasz Sg5!, atakując f7. Po …Gxe2 Hxe2 twój hetman odbija aktywnie, a twoje figury zostają skoordynowane.",
+        "watch": "…h6 goni twojego skoczka i …dxe5 wyzwala ich centrum. Po Sf3 i dxe5 twoje gońce otwarte zyskują tempo."
+      },
+      "early-break": {
+        "name": "…dxe5: wczesne przełamanie",
+        "you": "Przełamują od razu i po twoim odbiciu wymienią gońce. Centrum się otwiera, ale twoja przewaga aktywności daje ci dokładną taktykę.",
+        "plan": "Odbijasz Sxe5. Po …Gxe2 Hxe2 uważaj na f7: niedbałe …Sd7 pozwala twojemu skoczkowi tam uderzyć.",
+        "watch": "…Gxe2 zabiera ci gońca, ale otwiera linie dla twojego hetmana. Obliczaj Sxf7 tylko, gdy ich skoczek wędruje na d7."
+      },
+      "solid-e6": {
+        "name": "…e6: solidna budowa",
+        "you": "Wspierają d5 i przygotowują …Ge7, celując w normalne centrum. Twoja przewaga przestrzeni pozwala ci rozwinąć się i roszować przed każdym przełamaniem.",
+        "plan": "Grasz O-O, potem c4 i Sc3. Twój Ge3 następuje, gotów powitać …d5 klinem c5.",
+        "watch": "…d5 to ich wyzwalające przełamanie. Twoją odpowiedzią nie jest bicie — jest c5!, klin za pionem."
+      },
+      "d5-break": {
+        "name": "…d5?!: błędne przełamanie",
+        "you": "Przełamują przez …d5?! i oferują wymiany pionów, by wyzwolić swoje figury. Twój pion c może zignorować d5 i zaklinować się głęboko w ich obozie.",
+        "plan": "Pchasz c5! obok piona d5. Po …Gxf3 twoje odbicie pionkiem g, nie gońcem, jest punktem tej linii.",
+        "watch": "…Gxf3 to wymuszona presja na twojego skoczka. Odbicie pionem trzyma oba gońce i otwiera twoją linię g."
+      },
+      "gxf3": {
+        "name": "…Gxf3: odbij pionem",
+        "you": "Wymieniają na f3, mając nadzieję, że twoje odbicie gońcem da im oddech. Twoje odbicie pionem otwiera linię g i ustala ich strukturę.",
+        "plan": "Odbijasz gxf3!, nigdy Gxf3. Potem f4 pieczętuje twoją przestrzeń po stronie królewskiej, gdy ich skoczek z b6 cofa się biernie.",
+        "watch": "…Sc8 cofa się biernie po odbiciu pionem. …Sc4 wygląda odważnie, ale twój goniec odzyskuje tego piona."
+      },
+      "nc8": {
+        "name": "…Sc8: bierne cofnięcie",
+        "you": "Cofają skoczka z b6 na c8, przyjmując bierność po gxf3. Twoje gońce zostają parą, a twoje centrum dominuje.",
+        "plan": "Grasz f4, ustalając ich strukturę i pieczętując swoją przestrzeń po stronie królewskiej. Twoja linia g i gońce trzymają presję bez pośpiechu.",
+        "watch": "Ich skoczek na c8 blokuje rozwój. Twoja przewaga rośnie przez poprawę figur, nie przez otwieranie centrum dla nich."
+      },
+      "nc4-raid": {
+        "name": "…Sc4?!: wypad na piona",
+        "you": "Skaczą w twoje centrum przez …Sc4?!, chwytają twoją przestrzeń. Skoczek jest przynętą: twój goniec i hetman wygrywają piona czysto.",
+        "plan": "Grasz Gxc4! dxc4 Ha4. Czwarta linia atakuje ich nowego piona c4, nim obrońca zdąży go uratować.",
+        "watch": "Najpierw oblicz kolejność odbić. Jeśli zawahasz się, ich skoczek ucieknie; bicie dwukrotne wygrywa piona."
+      },
+      "wedge-grab": {
+        "name": "…cxd5: chwyć klin",
+        "you": "Chwytają twój pion klinowy d5 przez …cxd5?, pękają własną osłonę. Twój skoczek ląduje na b5 z widłami i otwartą linią c.",
+        "plan": "Miażdżysz Sb5!. Atakuje a7 i grozi Sc7+, widły na króla i wieżę, gdy ich król zostaje uwięziony w centrum.",
+        "watch": "Ich pion na d5 blokuje ucieczkę króla. Twoja groźba wideł Sc7+ sprawia, że chwyt zawala się od razu."
+      },
+      "king-grab": {
+        "name": "…Kxf7: chwyt na f7",
+        "you": "Chwytają twojego skoczka na f7 królem, wchodząc w otwarte centrum. Twoje szachy hetmanem pędzą tego króla dalej od osłony.",
+        "plan": "Polujesz Hh5+!. Król nie ma w pobliżu bezpiecznego pola, a twoje figury zalewają otwarte przekątne, nim powstaną marzenia o roszadzie.",
+        "watch": "To uderzenie działa, bo zniknęły oba gońce pól jasnych. Najpierw szach; dopiero potem obliczaj polowanie."
+      }
+    },
+    "beat-scandinavian": {
+      "root": {
+        "you": "Wymieniasz na d5, a potem spokojnie rozwijasz Sf3!? — najpierw cicha trucizna, potem twoja przestrzeń hetmańska i klin d5.",
+        "plan": "Podążasz za Ge2, d4, Ge3 i c4, wbijasz klin d5, potem Sc3 i a3-b4. Na …Sf6 odpowiadasz c4, c5, Gc4."
+      },
+      "queen-out": {
+        "name": "…Hxd5: hetman odbija",
+        "you": "Wyprowadzają hetmana, zanim twoje ruchy z tempem go trafią. Zyskujesz rozwijając, a nie ścigając go od razu.",
+        "plan": "Grasz Sf3!?, zostawiając Sc3 na później. Twój skoczek patrzy na e5 i d4, a ostre linie …Ha5 zostają twoim wyborem.",
+        "watch": "Ściganie go od razu Sc3 zaostrza grę liniami …Ha5. Ciche Sf3 to twój prosty wybór."
+      },
+      "knight-recap": {
+        "name": "…Sf6: skoczek odbija",
+        "you": "Wysyłają skoczka w stronę d5 zamiast hetmana. Twoje centrum zostaje proste, a c4 będzie ścigać odbicie.",
+        "plan": "Rozwijasz ponownie Sf3. Potem d4 i c4 ścigają …Sxd5, zanim twoje gońce się zaangażują.",
+        "watch": "…Sxd5 bierze pion dalej. Odpowiedz d4, potem od razu c4 — nie rozwijaj się najpierw powoli."
+      },
+      "knight-grabs": {
+        "name": "…Sxd5: skoczek bierze",
+        "you": "Biorą na d5 skoczkiem. Nie straciłeś czasu: twój pościg d4 i c4 zaczyna się od razu.",
+        "plan": "Grasz od razu d4, trzymając otwartą długą przekątną. Twoje następne c4 spycha …Sb6 z powrotem.",
+        "watch": "Po c4 …Sb6 nadal kryje d5. Twój klin c5 idzie dalej; nie śpiesz się z rozwojem gońców."
+      },
+      "bg4-pin-nf6": {
+        "name": "…Gg4: szpilka, najpierw pościg",
+        "you": "Przypinają twojego Sf3, zanim zrobisz roszadę. Rozwijanie teraz skrzydła królewskiego marnuje pościg za skoczkiem.",
+        "plan": "Grasz od razu c4!, spychając …Sb6 przed gońcami. Twój klin c5 idzie dalej, potem Hb3 patrzy na b7.",
+        "watch": "…Gxf3 to ich pomysł, ale twoja przestrzeń c5 liczy się bardziej. Odpowiadaj na szpilkę pościgiem, nie roszadą."
+      },
+      "g6-fianchetto": {
+        "name": "…g6: fianchetto, tempo c4",
+        "you": "Fianchettują i trzymają długą przekątną dla …Gg7. Twoje tempo c4 nadal spycha ich skoczka z powrotem.",
+        "plan": "Grasz od razu c4!, ścigając …Sb6 przed rozwojem. Twój Sc3 i klin c5 idą dalej.",
+        "watch": "…Gg7 kończy fianchetto, ale nie zatrzymuje twojego zysku przestrzeni c5. Uważaj później na idee …Sd5."
+      },
+      "nb6-driven": {
+        "name": "…Sb6: cofnięty",
+        "you": "Cofają się na b6, nadal kryjąc d5. Twój zysk przestrzeni kosztował ich czas i pasywne pole.",
+        "plan": "Grasz c5!, wbijając klin przeciw skoczkowi. Twój Hb3 patrzy potem na b7 i f7.",
+        "watch": "…Sd5 wraca do centrum po c5. Twój hetman na b3 szykuje Se5, jeśli …b6 wszystko rozluźni."
+      },
+      "b6-trap": {
+        "name": "…b6??: Se5! wygrywa",
+        "you": "Osłabiają a6 i c6 za nic. Twój skoczek może wymusić zdobycz: goniec na g4 jest celem.",
+        "plan": "Grasz od razu Se5!, atakując …Gg4 i grożąc Hb5. Nie bierz najpierw …b6 hetmanem.",
+        "watch": "Odwrót …Gg4 traci materiał; ignorowanie Hb5 też. …b6?? było przegrywającym poluzowaniem."
+      },
+      "g6-nb6": {
+        "name": "…Sb6: cofnięty",
+        "you": "Cofają się na b6 po twoim c4. Twój marsz skoczka na c3 wspiera d5 i nadchodzący klin c5.",
+        "plan": "Grasz Sc3, wspierając c5. Twój klin zyskuje potem przestrzeń hetmańską, zanim …Gg7 się usadowi.",
+        "watch": "…Gg7 kończy fianchetto. Twoja c5 nadal ogranicza …Sb6 i zdobywa terytorium hetmańskie."
+      },
+      "g6-nd5": {
+        "name": "…Sd5: centrum, Gc4!",
+        "you": "Wracają do centrum, ale twój klin c5 już zyskał przestrzeń. Twój goniec może teraz rozwinąć się aktywnie.",
+        "plan": "Grasz Gc4 na aktywne pole, patrząc na f7 i d5. Twój goniec bije wolną drogę Ge2.",
+        "watch": "…Sxc3 wymienia skoczki i otwiera twoją linię b. Odbij bxc3 i trzymaj większość c5/d4."
+      },
+      "nxc3-exchange": {
+        "name": "…Sxc3: otwórz swoją linię b",
+        "you": "Wymieniają skoczki, by otworzyć twoją linię b. Twoja większość hetmańska jest nienaruszona, z c5 i d4 jako atutem.",
+        "plan": "Odbijasz bxc3, trzymając większość. Potem rób krótką roszadę, mając zabezpieczoną grę przestrzeni.",
+        "watch": "…O-O jest dla nich bezpieczne, ale twoje terytorium się liczy. Nie niszcz klina, ścigając ich skoczka."
+      },
+      "e5-sortie": {
+        "name": "…e5?!: wczesny wypad",
+        "you": "Tracą tempo na wczesne pchnięcie w centrum. Twój skoczek może trafić ich hetmana, zanim się wycofa.",
+        "plan": "Grasz od razu Sc3!, trafiając hetmana. Po jego odwrocie twój Gb5+ psuje wypad.",
+        "watch": "…He6 wycofuje się teraz. Twój Gb5+ następuje od razu — rozwijaj się z tempem, bez brania piona."
+      },
+      "qe6-retreat": {
+        "name": "…He6: hetman się wycofuje",
+        "you": "Wycofują hetmana po twoim tempie Sc3. Twoja przewaga rozwoju rośnie, a ich figury zostają ściśnięte.",
+        "plan": "Grasz Gb5+ z szachem, psując wczesny wypad. Twoje figury płyną potem naturalnie.",
+        "watch": "…c6 blokuje gońca, a …Sc6 go kryje. Rozwijaj się dalej; twoja przewaga to rozwój, nie pion."
+      },
+      "long-castle": {
+        "name": "…O-O-O: długa roszada",
+        "you": "Rokiują długo, z dala od twojego centrum. Twój Ge3 zaprasza …e5, a twój klin d5 zdobędzie przestrzeń.",
+        "plan": "Grasz Ge3, zapraszając …e5. Potem c4 i d5 wbijają klin w centrum — najpierw przestrzeń, nigdy chciwość.",
+        "watch": "…Ha5+ kupuje czas szachami. Blokuj Gd2, potem wbij d5 — twój plan przeżywa ich wypad."
+      },
+      "wedge-never-grab": {
+        "name": "…Gb4: klin, nigdy chciwość",
+        "you": "Rozwijają …Gb4 po twoim bloku. Twoje kuszące Sxe5 jest tu prawdziwą pułapką — odmów jej.",
+        "plan": "Grasz d5! zawsze, wbijając klin w centrum i ograniczając …Sc6. Twój pion c4 wspiera klin.",
+        "watch": "Sxe5?? przegrywa wymuszenie do …Gxe2, Sxc6, …We8+! Najpierw przestrzeń, nigdy chwytanie piona."
+      },
+      "short-scheme": {
+        "name": "…c6: schemat krótkiej roszady",
+        "you": "Wzmacniają d5 przez …c6. Twój schemat jest gotowy: Ge2, krótka roszada, potem c4 w tej kolejności.",
+        "plan": "Grasz Ge2 w stronę krótkiej roszady. Twoje c4, Sc3, Ge3 i Hd2 idą w kolejności Greet.",
+        "watch": "…Gg4 przypina Sf3 później; odbij Gxf3 swoim gońcem e2. …Sd5 trafia Sc3/Ge3, ale następny jest Wfd1."
+      },
+      "topalov-g5": {
+        "name": "…g5?: Gg3! wymyka się",
+        "you": "Przesuwają się za daleko …g5, mając nadzieję, że twój goniec jest uwięziony na f4. Twój goniec wymyka się zamiast tego.",
+        "plan": "Grasz od razu Gg3!, oddając piona za inicjatywę. Po …g4 Se5! uwalnia twoje figury.",
+        "watch": "…Hxd4 spotyka c5! z ogromną inicjatywą; Gxc7?? traci twojego gońca do …Hxc7. Nie chwytaj."
+      }
+    },
+    "queens-gambit-declined": {
+      "root": {
+        "you": "Bronisz gambitu hetmańskiego odrzuconego Czarnymi: zajmujesz d5, pochłaniasz cxd5 albo odpowiadasz na Sf3 przez …Gb4 i uwalniasz swoje gońce …c5 w porę.",
+        "plan": "Grasz …e6, potem wybierasz przełamanie: …exd5 i …c6, …dxc4 przed …c5 albo …Gb7 dopiero po …b6 i roszadzie."
+      },
+      "exchange": {
+        "name": "cxd5: wymiana, centrum Carlsbad",
+        "you": "Przeciwnik wymienia cxd5, zostawiając ci c6/d5 przeciw c3/d4. Twoje centrum jest solidne; ich centrum to cel do podważenia.",
+        "plan": "Odbijasz …exd5, potem …c6 wspiera d5. Centralizuj figury, wymieniaj i na b4-b5 odpowiadaj …a5, …Gd6, …Gg4.",
+        "watch": "Uważaj na atak mniejszości: Wb1, potem b4-b5. Twoje …a5 zyskuje przestrzeń, zanim ich pionki ruszą.",
+        "example": "Twoja książkowa wymiana: …exd5, najpierw …c6, potem …Ge7, …Sbd7 i roszada — twoja tabija Carlsbad."
+      },
+      "harrwitz": {
+        "name": "Gf4: Harrwitz, …c5 wolne",
+        "you": "Przeciwnik czeka z Gf4 zamiast przypinać. Nic nie zatrzymuje twojego wyzwalającego przełamania, inaczej niż w liniach z Gg5.",
+        "plan": "Uderzasz …c5 od razu, w c4 i d4. Rozwijaj potem …Ge7 i …Sc6, z uwolnionym centrum.",
+        "watch": "Uważaj na dxc5: odpowiadasz …Sc6, rozwijając się z tempem, bez izolowanego pionka.",
+        "example": "Twoje darmowe przełamanie Semi-Tarrascha: …c5 od razu, …Sc6 rozwija się po dxc5."
+      },
+      "modern": {
+        "name": "Gg5: przypięcie, Tartakower",
+        "you": "Przeciwnik przypina Sf6 przez Gg5 i liczy, że …b6/…Gb7 przyjdą luźno. Twój spokojny rozwój odmawia tanich taktyk.",
+        "plan": "Grasz …Ge7 i …O-O, potem …h6 pyta gońca. Rozwijaj …b6/…Gb7 dopiero, gdy twój król jest bezpieczny.",
+        "watch": "Uważaj na kolejność: …h6 Gh4, potem …b6. Pośpiech z …Gb7 sprawia, że e4! rozwala twoje centrum przed roszadą.",
+        "example": "Twoja kolejność Tartakowera: najpierw rozwój i roszada, pytanie przez …h6, potem …b6 i …Gb7."
+      },
+      "vienna": {
+        "name": "Sf3: wiedeńskie przypięcie …Gb4",
+        "you": "Przeciwnik rozwija Sf3 przed Gg5, pozwalając ci przypiąć Sc3. Twój goniec zakłóca ich płynny rozwój strony królewskiej.",
+        "plan": "Grasz …Gb4, na Ha4+ odpowiadasz …Sc6 i bierzesz …dxc4 przed …c5 — nigdy nie zostawiając pionka d5 odizolowanym.",
+        "watch": "Uważaj na Ha4+: blokujesz …Sc6. Po Gg5 …dxc4 e4 nagrodą jest przestrzeń hetmańska, a nie odizolowany pionek.",
+        "example": "Twoja książkowa wiedeńska: przypięcie …Gb4, blok …Sc6, …dxc4 przed …c5, potem …Gd7 i …h6."
+      },
+      "trap-bf5": {
+        "name": "…Gf5? pośpiech — Hb3!",
+        "you": "Twój pośpieszny …Gf5 przed …c6 pozwolił Hb3 uderzyć w b7 i d5 naraz. Twój goniec wyszedł, zanim istniało wsparcie.",
+        "plan": "Grasz teraz …c6, by wesprzeć d5, a po Hxb7 odpowiadasz …Hb6, odzyskując materiał wzdłuż kolumny.",
+        "watch": "Uważaj na Hb3 bijące b7 i d5 razem. Jeden obrońca na dwa pola nigdy nie wystarczy — najpierw wsparcie.",
+        "example": "Twoje ograniczenie szkód: …c6 wspiera d5, a …Hb6 odzyskuje wymianę hetmanów."
+      },
+      "trap-bb7": {
+        "name": "…Gb7? przedwczesne — e4!",
+        "you": "Twoje pośpieszne …b6/…Gb7 przed …Ge7 i roszadą pozwala e4! otworzyć centrum przeciw f7, a twój goniec jest odcięty.",
+        "plan": "Bierzesz teraz …dxe4 — odmowa przegrywa centrum — potem …Gd6 i …Kf8 wytrzymują taktyki najlepiej, jak potrafisz.",
+        "watch": "Uważaj na Hg4 i Gc4 bijące f7. Twój król nigdy nie roszował, więc każda otwarta kolumna boli bardziej.",
+        "example": "Twoja wymuszona obrona po e4!: …dxe4, …Gd6 spotyka Se5, a …Kf8 schodzi z centralnych kolumn."
       }
     }
   }

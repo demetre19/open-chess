@@ -1,0 +1,106 @@
+{
+  "variations": {
+    "beat-alekhine": {
+      "root": {
+        "you": "Vous chassez leur cavalier avec e5, construisez d4 et gardez votre grand centre. Leur fuite décide si vous serrez, coincez ou frappez.",
+        "plan": "Vous jouez Cf3, reprenez Cxe5 et roquez. Refusez les échanges libérateurs : repliez Cf3, coincez c5 ou Cg5, et punissez les prises de pions."
+      },
+      "pin": {
+        "name": "…Fg4 : le clouage",
+        "you": "Ils clouent votre Cf3 et visent …Fxf3, espérant relâcher votre centre. Votre espace vaut plus que le clouage : vous dominez déjà le territoire.",
+        "plan": "Vous jouez Fe2, vous brisez le clouage et reliez vos tours. Gardez h3 pour plus tard, quand chasser le fou gagnera un tempo.",
+        "watch": "…Fxf3 peut échanger leur fou, mais votre reprise garde votre centre. Ne gaspillez pas h3 trop tôt."
+      },
+      "schmid": {
+        "name": "…Cb6 : ligne Schmid",
+        "you": "Ils reculent le cavalier en b6, espérant que votre échange les libère. Vous gardez le coin en place et fixez le cavalier au bord.",
+        "plan": "Vous jouez a4! pour fixer le cavalier, puis Cc3. Après …a5 et …dxe5, vous reprenez Cxe5 et gardez la tension sur d4.",
+        "watch": "…a5 empêche a4 de fonctionner deux fois, et …dxe5 invite une reprise de cavalier. Évitez les échanges directs qui leur donnent de l'air."
+      },
+      "capture": {
+        "name": "…dxe5 : prise principale",
+        "you": "Ils prennent votre pion e5 et ouvrent la colonne d pour eux. Votre reprise de cavalier garde le centre tendu au lieu de les libérer.",
+        "plan": "Vous reprenez Cxe5, pas dxe5. Votre cavalier reste fort en e5 et votre pion d4 continue de presser leur centre.",
+        "watch": "…c6 et …g6 sont leurs défenses principales. Contre …c6 vous développez Fe2 ; contre …g6, Fc4 vise f7."
+      },
+      "main-c6": {
+        "name": "…c6 : la carapace solide",
+        "you": "Ils soutiennent …Cb6 et …d5 avec c6 et gardent le centre fermé pour l'instant. Votre avantage d'espace demeure, mais développez avec patience.",
+        "plan": "Vous jouez Fe2 et O-O. Après …Ff5 et …Cd7, vous repliez Cf3 au lieu d'échanger votre fort cavalier en e5.",
+        "watch": "…Cd7 attaque votre cavalier en e5 et offre des échanges. Votre repli Cf3 les refuse et garde l'étau."
+      },
+      "nd7-retreat": {
+        "name": "…Cd7 : repliez, n'échangez pas",
+        "you": "Ils attaquent votre cavalier en e5 et espèrent un échange libérant leurs pièces. Votre cavalier semble reculer, mais votre centre reste coincé.",
+        "plan": "Vous repliez Cf3!, puis c4 et Cc3. Ni échange libérateur ni drame : votre avantage d'espace reste de leur côté de l'échiquier.",
+        "watch": "…Cxe5 libérerait leurs fous enfermés. Continuez de refuser jusqu'à ce que c4 et Cc3 rendent votre avantage confortable."
+      },
+      "kengis": {
+        "name": "…g6 : fianchetto Kengis",
+        "you": "Ils font le fianchetto contre votre centre pendant que votre cavalier est en e5. Vos fous peuvent viser f7 avant que leur roi ne s'installe.",
+        "plan": "Vous jouez Fc4, puis O-O et Te1. Après …c6 et …Fg7, Fb3 garde votre fou en sécurité et au centre.",
+        "watch": "…c6 soutient d5 et peut gagner de l'espace avec …b5. Votre Fb3 et c4 gardent leur cavalier passif."
+      },
+      "emms": {
+        "name": "…c6 Emms : l'espace d'abord",
+        "you": "Ils construisent la carapace Emms avec …c6, soutenant …Cb6 et une rupture …d5. Votre centre est fort : prenez de l'espace avant qu'ils le contestent.",
+        "plan": "Vous jouez c4 aussitôt ! N'autorisez pas d'abord les idées …dxe5. Après …Cb6, votre Cg5 frappe f7 et force leur fou à se déclarer.",
+        "watch": "…Cb6 vise votre pion c4. Cg5 est votre réponse : elle garde chaque tempo de votre côté."
+      },
+      "emms-ng5": {
+        "name": "…Cb6 : frappez avec Cg5",
+        "you": "Ils reculent en b6 et visent votre pion c4. Vous ignorez le signal et frappez la case molle f7 avant que leur fou ne trouve un abri.",
+        "plan": "Vous jouez Cg5!, attaquant f7. Après …Fxe2 Dxe2, votre dame reprend activement et vos pièces restent coordonnées.",
+        "watch": "…h6 chasse votre cavalier et …dxe5 libère leur centre. Après Cf3 et dxe5, vos fous s'ouvrent avec tempo."
+      },
+      "early-break": {
+        "name": "…dxe5 : la rupture précoce",
+        "you": "Ils rompent aussitôt et échangeront les fous après votre reprise. Le centre s'ouvre, mais votre avance d'activité vous donne des tactiques exactes.",
+        "plan": "Vous reprenez Cxe5. Après …Fxe2 Dxe2, surveillez f7 : un …Cd7 négligent laisse votre cavalier y frapper ensuite.",
+        "watch": "…Fxe2 vous enlève un fou, mais ouvre des lignes pour votre dame. Calculez Cxf7 seulement quand leur cavalier marche en d7."
+      },
+      "solid-e6": {
+        "name": "…e6 : la construction solide",
+        "you": "Ils soutiennent d5 et préparent …Fe7, visant un centre normal. Votre espace vous permet de développer et roquer avant toute rupture.",
+        "plan": "Vous jouez O-O, puis c4 et Cc3. Votre Fe3 suit, prêt à répondre à …d5 par le coin c5.",
+        "watch": "…d5 est leur rupture libératrice. Votre réponse n'est pas de prendre : c'est c5!, le coin par-delà le pion."
+      },
+      "d5-break": {
+        "name": "…d5?! : la rupture fautive",
+        "you": "Ils rompent avec …d5?! et offrent des échanges de pions pour libérer leurs pièces. Votre pion c peut ignorer d5 et se coincer au cœur de leur camp.",
+        "plan": "Vous poussez c5! au-delà du pion d5. Après …Fxf3, votre reprise au pion g, pas au fou, est le point de la ligne.",
+        "watch": "…Fxf3 presse forcément votre cavalier. Reprendre avec le pion garde vos deux fous et ouvre votre colonne g."
+      },
+      "gxf3": {
+        "name": "…Fxf3 : reprenez au pion",
+        "you": "Ils échangent en f3 espérant que votre reprise au fou les laisse respirer. Votre reprise au pion ouvre la colonne g et fixe leur structure.",
+        "plan": "Vous reprenez gxf3!, jamais Fxf3. Puis f4 scelle votre espace côté roi pendant que leur cavalier de b6 recule passivement.",
+        "watch": "…Cc8 recule passivement après la reprise au pion. …Cc4 semble audacieux, mais votre fou regagne ce pion."
+      },
+      "nc8": {
+        "name": "…Cc8 : repli passif",
+        "you": "Ils reculent le cavalier de b6 en c8, acceptant la passivité après gxf3. Vos fous restent une paire et votre centre domine.",
+        "plan": "Vous jouez f4, fixant leur structure et scellant votre espace côté roi. Votre colonne g et vos fous gardent la pression sans hâte.",
+        "watch": "Leur cavalier en c8 bloque le développement. Votre avantage grandit en améliorant vos pièces, pas en ouvrant le centre pour eux."
+      },
+      "nc4-raid": {
+        "name": "…Cc4?! : le raid sur le pion",
+        "you": "Ils sautent dans votre centre avec …Cc4?!, s'emparant de votre espace. Le cavalier est un appât : votre fou et votre dame gagnent le pion proprement.",
+        "plan": "Vous jouez Fxc4! dxc4 Da4. La quatrième rangée attaque leur nouveau pion c4 avant qu'aucun défenseur n'arrive pour le sauver.",
+        "watch": "Calculez d'abord l'ordre des reprises. Si vous hésitez, leur cavalier s'échappe ; prendre deux fois gagne un pion."
+      },
+      "wedge-grab": {
+        "name": "…cxd5 : prenez le coin",
+        "you": "Ils prennent votre pion-coin d5 avec …cxd5?, fissurant leur propre abri. Votre cavalier atterrit en b5 avec des fourchettes et la colonne c ouverte.",
+        "plan": "Vous écrasez avec Cb5 ! Il attaque a7 et menace Cc7+, fourchette roi et tour, pendant que leur roi reste bloqué au centre.",
+        "watch": "Leur pion en d5 bloque la sortie de leur roi. Votre menace de fourchette Cc7+ fait s'effondrer la prise sur-le-champ."
+      },
+      "king-grab": {
+        "name": "…Rxf7 : prenez en f7",
+        "you": "Ils prennent votre cavalier en f7 avec le roi, marchant dans le centre ouvert. Vos échecs de dame chassent ce roi loin de tout abri.",
+        "plan": "Vous chassez avec Dh5+ ! Le roi n'a aucune case sûre à proximité, et vos pièces envahissent les diagonales ouvertes avant tout rêve de roque.",
+        "watch": "Cette frappe marche parce que les deux fous de cases claires ont disparu. Échec d'abord ; calculez ensuite la chasse."
+      }
+    }
+  }
+}

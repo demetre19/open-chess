@@ -1,0 +1,106 @@
+{
+  "variations": {
+    "beat-alekhine": {
+      "root": {
+        "you": "Gonisz ich skoczka pionkiem e5, budujesz d4 i trzymasz swoje wielkie centrum. Ich droga ucieczki decyduje, czy ściskasz, klinujesz, czy uderzasz.",
+        "plan": "Grasz Sf3, odbijasz Sxe5 i roszujesz. Odmawiaj wymian wyzwalających: cofaj Sf3, klinuj c5 lub Sg5 i karz chciwe bicia pionów."
+      },
+      "pin": {
+        "name": "…Gg4: szpilka",
+        "you": "Przypinają twojego Sf3 i patrzą na …Gxf3, mając nadzieję, że twoje centrum się rozluźni. Twoja przestrzeń jest warta więcej niż szpilka — już prowadzisz terytorialnie.",
+        "plan": "Grasz Ge2, rozbijasz szpilkę i łączysz wieże. Zachowaj h3 na później, gdy gonienie gońca naprawdę zyska tempo.",
+        "watch": "…Gxf3 może wymienić ich gońca, ale twoje odbicie trzyma twoje centrum. Nie marnuj h3 zbyt wcześnie."
+      },
+      "schmid": {
+        "name": "…Sb6: wariant Schmid",
+        "you": "Cofają skoczka na b6, mając nadzieję, że twoja wymiana ich wyzwoli. Ty trzymasz klin w miejscu i unieruchamiasz skoczka na skraju.",
+        "plan": "Grasz a4! unieruchamiając skoczka, potem Sc3. Po …a5 i …dxe5 odbijasz Sxe5 i trzymasz napięcie na d4.",
+        "watch": "…a5 powstrzymuje a4 przed ponownym działaniem, a …dxe5 zaprasza do odbicia skoczkiem. Unikaj bezpośrednich wymian, które dadzą im oddech."
+      },
+      "capture": {
+        "name": "…dxe5: główne bicie",
+        "you": "Biorą twój pion e5 i otwierają dla siebie linię d. Twoje odbicie skoczkiem trzyma centrum w napięciu zamiast ich wyzwalać.",
+        "plan": "Odbijasz Sxe5, nie dxe5. Twój skoczek zostaje mocny na e5, a twój pion d4 nadal naciska na ich centrum.",
+        "watch": "…c6 i …g6 to ich główne obrony. Przeciw …c6 rozwijasz Ge2; przeciw …g6 Gc4 patrzy na f7."
+      },
+      "main-c6": {
+        "name": "…c6: solidna skorupa",
+        "you": "Wspierają …Sb6 i …d5 pionkiem c6, na razie trzymając centrum zamknięte. Twoja przewaga przestrzeni zostaje, ale rozwijaj się cierpliwie.",
+        "plan": "Grasz Ge2 i O-O. Po …Gf5 i …Sd7 cofasz Sf3 zamiast wymieniać swojego mocnego skoczka z e5.",
+        "watch": "…Sd7 atakuje twojego skoczka z e5 i oferuje wymiany. Twoje cofnięcie Sf3 je odrzuca i trzyma ścisk."
+      },
+      "nd7-retreat": {
+        "name": "…Sd7: cofnij się, nie wymieniaj",
+        "you": "Atakują twojego skoczka z e5 i mają nadzieję, że wymienisz się w ich wyzwolone figury. Twój skoczek wygląda na odparty, lecz twoje centrum nadal klinuje.",
+        "plan": "Cofasz Sf3!, potem c4 i Sc3. Bez wyzwalającej wymiany, bez dramatu — twoja przewaga przestrzeni po prostu zostaje po ich stronie planszy.",
+        "watch": "…Sxe5 wyzwoliłoby ich skrępowane gońce. Odmawiaj dalej, aż c4 i Sc3 uczynią twoją przewagę wygodną."
+      },
+      "kengis": {
+        "name": "…g6: fianchetto Kengisa",
+        "you": "Fianchettują przeciw twojemu centrum, gdy twój skoczek siedzi na e5. Twoje gońce mogą celować w f7, nim ich król się usadowi.",
+        "plan": "Grasz Gc4, potem O-O i We1. Po …c6 i …Gg7 Gb3 trzyma twojego gońca bezpiecznie i centralnie.",
+        "watch": "…c6 wspiera d5 i może zyskać przestrzeń przez …b5. Twój Gb3 i c4 trzymają ich skoczka biernie."
+      },
+      "emms": {
+        "name": "…c6 Emms: najpierw przestrzeń",
+        "you": "Budują skorupę Emms pionkiem …c6, wspierając …Sb6 i przełamanie …d5. Twoje centrum jest mocne, więc bierz przestrzeń, nim je zakwestionują.",
+        "plan": "Grasz c4 od razu! Nie pozwalaj najpierw na pomysły …dxe5. Po …Sb6 twój Sg5 uderza w f7 i zmusza ich gońca do zadeklarowania się.",
+        "watch": "…Sb6 patrzy na twój pion c4. Sg5 jest twoją odpowiedzią — trzyma każde tempo po twojej stronie."
+      },
+      "emms-ng5": {
+        "name": "…Sb6: uderz Sg5",
+        "you": "Cofają się na b6 i patrzą na twój pion c4. Ignorujesz podpowiedź i uderzasz w miękkie f7, zanim ich goniec znajdzie osłonę.",
+        "plan": "Grasz Sg5!, atakując f7. Po …Gxe2 Hxe2 twój hetman odbija aktywnie, a twoje figury zostają skoordynowane.",
+        "watch": "…h6 goni twojego skoczka i …dxe5 wyzwala ich centrum. Po Sf3 i dxe5 twoje gońce otwarte zyskują tempo."
+      },
+      "early-break": {
+        "name": "…dxe5: wczesne przełamanie",
+        "you": "Przełamują od razu i po twoim odbiciu wymienią gońce. Centrum się otwiera, ale twoja przewaga aktywności daje ci dokładną taktykę.",
+        "plan": "Odbijasz Sxe5. Po …Gxe2 Hxe2 uważaj na f7: niedbałe …Sd7 pozwala twojemu skoczkowi tam uderzyć.",
+        "watch": "…Gxe2 zabiera ci gońca, ale otwiera linie dla twojego hetmana. Obliczaj Sxf7 tylko, gdy ich skoczek wędruje na d7."
+      },
+      "solid-e6": {
+        "name": "…e6: solidna budowa",
+        "you": "Wspierają d5 i przygotowują …Ge7, celując w normalne centrum. Twoja przewaga przestrzeni pozwala ci rozwinąć się i roszować przed każdym przełamaniem.",
+        "plan": "Grasz O-O, potem c4 i Sc3. Twój Ge3 następuje, gotów powitać …d5 klinem c5.",
+        "watch": "…d5 to ich wyzwalające przełamanie. Twoją odpowiedzią nie jest bicie — jest c5!, klin za pionem."
+      },
+      "d5-break": {
+        "name": "…d5?!: błędne przełamanie",
+        "you": "Przełamują przez …d5?! i oferują wymiany pionów, by wyzwolić swoje figury. Twój pion c może zignorować d5 i zaklinować się głęboko w ich obozie.",
+        "plan": "Pchasz c5! obok piona d5. Po …Gxf3 twoje odbicie pionkiem g, nie gońcem, jest punktem tej linii.",
+        "watch": "…Gxf3 to wymuszona presja na twojego skoczka. Odbicie pionem trzyma oba gońce i otwiera twoją linię g."
+      },
+      "gxf3": {
+        "name": "…Gxf3: odbij pionem",
+        "you": "Wymieniają na f3, mając nadzieję, że twoje odbicie gońcem da im oddech. Twoje odbicie pionem otwiera linię g i ustala ich strukturę.",
+        "plan": "Odbijasz gxf3!, nigdy Gxf3. Potem f4 pieczętuje twoją przestrzeń po stronie królewskiej, gdy ich skoczek z b6 cofa się biernie.",
+        "watch": "…Sc8 cofa się biernie po odbiciu pionem. …Sc4 wygląda odważnie, ale twój goniec odzyskuje tego piona."
+      },
+      "nc8": {
+        "name": "…Sc8: bierne cofnięcie",
+        "you": "Cofają skoczka z b6 na c8, przyjmując bierność po gxf3. Twoje gońce zostają parą, a twoje centrum dominuje.",
+        "plan": "Grasz f4, ustalając ich strukturę i pieczętując swoją przestrzeń po stronie królewskiej. Twoja linia g i gońce trzymają presję bez pośpiechu.",
+        "watch": "Ich skoczek na c8 blokuje rozwój. Twoja przewaga rośnie przez poprawę figur, nie przez otwieranie centrum dla nich."
+      },
+      "nc4-raid": {
+        "name": "…Sc4?!: wypad na piona",
+        "you": "Skaczą w twoje centrum przez …Sc4?!, chwytają twoją przestrzeń. Skoczek jest przynętą: twój goniec i hetman wygrywają piona czysto.",
+        "plan": "Grasz Gxc4! dxc4 Ha4. Czwarta linia atakuje ich nowego piona c4, nim obrońca zdąży go uratować.",
+        "watch": "Najpierw oblicz kolejność odbić. Jeśli zawahasz się, ich skoczek ucieknie; bicie dwukrotne wygrywa piona."
+      },
+      "wedge-grab": {
+        "name": "…cxd5: chwyć klin",
+        "you": "Chwytają twój pion klinowy d5 przez …cxd5?, pękają własną osłonę. Twój skoczek ląduje na b5 z widłami i otwartą linią c.",
+        "plan": "Miażdżysz Sb5!. Atakuje a7 i grozi Sc7+, widły na króla i wieżę, gdy ich król zostaje uwięziony w centrum.",
+        "watch": "Ich pion na d5 blokuje ucieczkę króla. Twoja groźba wideł Sc7+ sprawia, że chwyt zawala się od razu."
+      },
+      "king-grab": {
+        "name": "…Kxf7: chwyt na f7",
+        "you": "Chwytają twojego skoczka na f7 królem, wchodząc w otwarte centrum. Twoje szachy hetmanem pędzą tego króla dalej od osłony.",
+        "plan": "Polujesz Hh5+!. Król nie ma w pobliżu bezpiecznego pola, a twoje figury zalewają otwarte przekątne, nim powstaną marzenia o roszadzie.",
+        "watch": "To uderzenie działa, bo zniknęły oba gońce pól jasnych. Najpierw szach; dopiero potem obliczaj polowanie."
+      }
+    }
+  }
+}

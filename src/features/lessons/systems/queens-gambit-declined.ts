@@ -31,8 +31,8 @@ const EXCH_TABITA = after('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 
 const EXCH_TABITA_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O Re8')
 const BLACKBURNE_QUIZ = after('d4 d5 c4 e6 Nc3 Nf6 Bf4 Be7 e3 O-O Nf3')
 const BLACKBURNE_QUIZ_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Bf4 Be7 e3 O-O Nf3')
-const VIENNA_TABITA = after('d4 d5 c4 e6 Nc3 Nf6 Bg5 dxc4 e3 b5 Bxf6 Qxf6 Nf3 Bb7 Bd3 Be7')
-const VIENNA_TABITA_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Bg5 dxc4 e3 b5 Bxf6 Qxf6 Nf3 Bb7 Bd3 Be7')
+const VIENNA_TABITA = after('d4 d5 c4 e6 Nc3 Nf6 Nf3 Bb4 Qa4+ Nc6 Bg5 dxc4 e4 Bd7 Qc2 h6')
+const VIENNA_TABITA_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Nf3 Bb4 Qa4+ Nc6 Bg5 dxc4 e4 Bd7 Qc2 h6')
 const RAGOZIN = after('d4 Nf6 c4 e6 Nf3 d5 Nc3 Bb4 Bg5 dxc4 e4 c5 Bxc4 cxd4 Nxd4 Qa5 Qc2')
 const RAGOZIN_LAST = lastMoveOf('d4 Nf6 c4 e6 Nf3 d5 Nc3 Bb4 Bg5 dxc4 e4 c5 Bxc4 cxd4 Nxd4 Qa5 Qc2')
 const TART_TABITA = after('d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 Bh4 b6 Bd3 Bb7')
@@ -72,69 +72,64 @@ const EXCH_THEIR_NOTES = {
   16: l('Your opponent castles. From here the only real breaks are e4 with f3, and the minority attack.', 'Tu rival enroca. Desde aquí las únicas rupturas reales son e4 con f3 y el ataque de minorías.'),
 }
 
-const EXCH_MIN = 'd4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3 O-O O-O Re8 Rab1 a5 a3 Bd6 b4 c5 dxc5 Bxc5'
+const EXCH_MIN = 'd4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Qc2 O-O Nf3 Re8 O-O Nf8 Rab1 a5 a3 Bd6 Rfe1 Bg4'
 const EXCH_MIN_NOTES = {
-  ...EXCH_NOTES,
-  19: l('Meet Rab1 with ...a5. You gain queenside space and prepare to answer b4 with ...b5 counterplay.', 'Responde a Tab1 con ...a5. Ganas espacio en el flanco de dama y preparas responder a b4 con contrajuego ...b5.'),
-  21: l('Support your coming ...c5 break with ...Bd6. Your bishop now eyes the centre from d6.', 'Apoya tu próxima ruptura ...c5 con ...Ad6. Tu alfil ahora mira el centro desde d6.'),
-  23: l('Strike with ...c5 the moment b4 arrives. You hit d4 at the peak of your opponent’s minority rush.', 'Golpea con ...c5 en el momento en que llega b4. Presionas d4 en el punto máximo de la prisa minoritaria rival.'),
-  25: l('Recapture ...Bxc5. Your bishop lands in the centre after trading the c5 pawn your opponent just took.', 'Recaptura ...Axc5. Tu alfil aterriza en el centro tras cambiar el peón de c5 que tu rival acaba de tomar.'),
+  1: l('Claim d5 first. This pawn is the anchor of your whole Carlsbad structure.', 'Reclama d5 primero. Este peón es el ancla de toda tu estructura Carlsbad.'),
+  3: l('Play ...e6 to open your f8 bishop and solidify the centre you just claimed.', 'Juega ...e6 para liberar tu alfil de f8 y reforzar el centro que acabas de reclamar.'),
+  5: l('Develop ...Nf6. You prepare to exchange on d5 with a recapture toward the centre next.', 'Desarrolla ...Cf6. Preparas cambiar en d5 con una recaptura hacia el centro después.'),
+  7: l('Recapture toward the centre with ...exd5. Your pawns on c6 and d5 now face c3 and d4.', 'Recaptura hacia el centro con ...exd5. Tus peones en c6 y d5 ahora enfrentan a c3 y d4.'),
+  9: l('Play ...c6 before anything else. It supports d5 and removes every ...Bf5 idea for now.', 'Juega ...c6 antes que nada. Apoya d5 y elimina por ahora toda idea de ...Af5.'),
+  11: l('Develop the bishop to e7 first. It supports your centre and prepares castling before anything else.', 'Desarrolla primero el alfil a e7. Apoya tu centro y prepara el enroque antes que nada.'),
+  13: l('Bring the queen knight to d7, eyeing the centre and clearing the c8 bishop’s diagonal.', 'Lleva el caballo de dama a d7, mirando el centro y liberando la diagonal de tu alfil de c8.'),
+  15: l('Castle now, before your opponent’s minority pawns start rolling.', 'Enroca ahora, antes de que los peones minoritarios de tu rival empiecen a avanzar.'),
+  17: l('Put your rook on e8. Centralise every piece and trade when you can.', 'Coloca tu torre en e8. Centraliza todas tus piezas y cambia cuando puedas.'),
+  19: l('Retreat ...Nf8, the Game 7 tabiya move. Your knight frees d7 for the light bishop’s route to g4.', 'Retrocede ...Cf8, la jugada de tabiya del Game 7. Tu caballo libera d7 para la ruta de tu alfil claro a g4.'),
+  21: l('Meet Rab1 with ...a5. You gain queenside space and prepare ...b5 counterplay against b4.', 'Responde a Tab1 con ...a5. Ganas espacio en el flanco de dama y preparas contrajuego ...b5 contra b4.'),
+  23: l('Centralise with ...Bd6. Your bishop eyes the centre and supports your queenside counterplay.', 'Centraliza con ...Ad6. Tu alfil mira el centro y apoya tu contrajuego en el flanco de dama.'),
+  25: l('Use the g4 hole: ...Bg4! Your bishop hits the f3 knight with tempo — after Nd2 your pieces are fully active.', 'Usa el hueco de g4: ¡...Ag4! Tu alfil golpea al caballo de f3 con tempo; tras Cd2 tus piezas están totalmente activas.'),
 }
 const EXCH_MIN_THEIR_NOTES = {
-  ...EXCH_THEIR_NOTES,
-  18: l('Your opponent starts the minority attack: Rab1 protects b4 so the pawns can roll.', 'Tu rival inicia el ataque de minorías: Tab1 protege b4 para que los peones avancen.'),
-  20: l('Your opponent plays a3, preparing b4 without hanging the pawn first.', 'Tu rival juega a3 y prepara b4 sin colgar primero el peón.'),
-  22: l('Your opponent pushes b4, ready to open the c file against your c6 pawn with b5.', 'Tu rival avanza b4, listo para abrir la columna c contra tu peón de c6 con b5.'),
-  24: l('Your opponent takes on c5. That capture opens lines — exactly the counterpressure you wanted.', 'Tu rival toma en c5. Esa captura abre líneas: exactamente la contrapresión que buscabas.'),
+  0: l('Your opponent claims d4 and offers the c4 pawn to pull your d5 pawn away.', 'Tu rival reclama d4 y ofrece el peón de c4 para alejar tu peón de d5.'),
+  2: l('Your opponent advances c4, fixing your d5 pawn as the first target.', 'Tu rival avanza c4 y fija tu peón de d5 como primer objetivo.'),
+  4: l('Your opponent develops Nc3, supporting d5 and eyeing your central pawns.', 'Tu rival desarrolla Cc3, apoyando d5 y mirando tus peones centrales.'),
+  6: l('Your opponent exchanges on d5, trading the c pawn for your centre pawn.', 'Tu rival cambia en d5, entregando el peón de c por tu peón central.'),
+  8: l('Your opponent pins your knight with Bg5. That pin never breaks d5 by itself.', 'Tu rival clava tu caballo con Ag5. Esa clavada nunca rompe d5 por sí sola.'),
+  10: l('Your opponent supports d4 with e3, keeping the e4 idea in reserve.', 'Tu rival apoya d4 con e3 y guarda la idea de e4 en reserva.'),
+  12: l('Your opponent develops Bd3, aiming at your kingside and keeping d4 guarded.', 'Tu rival desarrolla Ad3, apuntando a tu flanco de rey y guardando d4.'),
+  14: l('Your opponent plays Qc2, stopping ...Bf5 and quietly preparing the minority setup.', 'Tu rival juega Dc2, deteniendo ...Af5 y preparando en silencio la estructura de minorías.'),
+  16: l('Your opponent completes development with Nf3, still holding the extra centre pawn.', 'Tu rival completa su desarrollo con Cf3 y aún conserva el peón central de más.'),
+  18: l('Your opponent castles. From here only e4 and the minority attack are real breaks.', 'Tu rival enroca. Desde aquí solo e4 y el ataque de minorías son rupturas reales.'),
+  20: l('Your opponent starts the minority attack: Rab1 protects b4 so the pawns can roll.', 'Tu rival inicia el ataque de minorías: Tab1 protege b4 para que los peones avancen.'),
+  22: l('Your opponent plays a3, preparing b4 without hanging the pawn first.', 'Tu rival juega a3 y prepara b4 sin colgar primero el peón.'),
+  24: l('Your opponent plays Rfe1, keeping the e4 idea alive while b4 is prepared.', 'Tu rival juega Tfe1, manteniendo viva la idea de e4 mientras prepara b4.'),
 }
 
-const VIENNA = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 dxc4 e3 b5 Bxf6 Qxf6 Nf3 Bb7 Bd3 Be7'
+const SEMI_TAB1 = after('d4 d5 c4 e6 Nc3 Nf6 Nf3 c5 cxd5 Nxd5')
+const SEMI_TAB1_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Nf3 c5 cxd5 Nxd5')
+const SEMI_TAB2 = after('d4 d5 c4 e6 Nc3 Nf6 Nf3 c5 cxd5 Nxd5 g3 cxd4 Nxd5 exd5 Bg2 Bb4+')
+const SEMI_TAB2_LAST = lastMoveOf('d4 d5 c4 e6 Nc3 Nf6 Nf3 c5 cxd5 Nxd5 g3 cxd4 Nxd5 exd5 Bg2 Bb4+')
+const VIENNA = 'd4 d5 c4 e6 Nc3 Nf6 Nf3 Bb4 Qa4+ Nc6 Bg5 dxc4 e4 Bd7 Qc2 h6'
 const VIENNA_NOTES = {
   1: l('Claim d5. In the Vienna you will exchange it soon — on your timing, not theirs.', 'Reclama d5. En la Viena lo cambiarás pronto, en tu momento, no en el suyo.'),
-  3: l('Play ...e6, opening the f8 bishop and keeping d5 solid for now.', 'Juega ...e6, liberando el alfil de f8 y manteniendo d5 firme por ahora.'),
-  5: l('Develop ...Nf6. You wait for Bg5 before deciding how to exchange on c4 and d5.', 'Desarrolla ...Cf6. Esperas Ag5 antes de decidir cómo cambiar en c4 y d5.'),
-  7: l('Take on c4 now, before ...c5. Capturing first avoids an isolated d5 pawn and wins queenside space.', 'Toma en c4 ahora, antes de ...c5. Capturar primero evita un peón aislado en d5 y gana espacio en el flanco de dama.'),
-  9: l('Expand with ...b5. Your queenside majority and open lines are the whole point of dxc4 first.', 'Expándete con ...b5. Tu mayoría en el flanco de dama y las líneas abiertas son todo el sentido de dxc4 primero.'),
-  11: l('Recapture ...Qxf6. Your queen happily takes the bishop after Bg5 is traded.', 'Recaptura ...Dxf6. Tu dama toma feliz el alfil tras el cambio en g5.'),
-  13: l('Fianchetto with ...Bb7 once b5 is played. Your bishop guards the long diagonal from behind its pawns.', 'Fianchetta con ...Ab7 una vez jugado b5. Tu alfil guarda la diagonal larga tras sus peones.'),
-  15: l('Develop ...Be7 and finish your kingside. You cannot castle while the f8 bishop still sits at home.', 'Desarrolla ...Ae7 y completa tu flanco de rey. No puedes enrocar mientras el alfil de f8 siga en casa.'),
+  3: l('Play ...e6, opening the f8 bishop for its route to b4.', 'Juega ...e6 y abre la ruta de tu alfil de f8 hacia b4.'),
+  5: l('Develop ...Nf6 first. You wait for Nf3 before pinning with ...Bb4.', 'Desarrolla primero ...Cf6. Esperas Cf3 antes de clavar con ...Ab4.'),
+  7: l('Pin the knight with ...Bb4 — the characteristic Ragozin/Vienna move. Your bishop disrupts White’s smooth development.', 'Clava el caballo con ...Ab4: la jugada característica Ragozin/Viena. Tu alfil perturba el desarrollo tranquilo de las blancas.'),
+  9: l('Block the check with ...Nc6, developing with tempo and guarding your centre pawns.', 'Bloquea el jaque con ...Cc6, desarrollando con tempo y guardando tus peones centrales.'),
+  11: l('Take on c4 now, before any ...c5. Capturing first avoids an isolated d5 pawn after cxd5.', 'Toma en c4 ahora, antes de cualquier ...c5. Capturar primero evita un peón aislado en d5 tras cxd5.'),
+  13: l('Develop ...Bd7, the book Vienna move. Your light bishop prepares ...b5 expansion and guards the centre.', 'Desarrolla ...Ad7, la jugada de Viena del libro. Tu alfil claro prepara la expansión ...b5 y guarda el centro.'),
+  15: l('Ask the bishop a question with ...h6. After Bd2 your plan is to expand ...b5 with tempo.', 'Pregunta al alfil con ...h6. Tras Ad2 tu plan es expandirte ...b5 con tempo.'),
 }
 const VIENNA_THEIR_NOTES = {
   0: l('Your opponent claims d4 and offers c4 to pull your centre apart.', 'Tu rival reclama d4 y ofrece c4 para desarmar tu centro.'),
-  2: l('Your opponent fixes your d5 pawn with c4, inviting a capture before ...c5.', 'Tu rival fija tu peón de d5 con c4 e invita a una captura antes de ...c5.'),
-  4: l('Your opponent develops Nc3, pressing d5 and preparing to grab the centre with e-pawns.', 'Tu rival desarrolla Cc3, presionando d5 y preparando tomar el centro con peones e.'),
-  6: l('Your opponent pins your knight with Bg5, hoping ...dxc4 never comes cleanly.', 'Tu rival clava tu caballo con Ag5, esperando que ...dxc4 nunca llegue limpio.'),
-  8: l('Your opponent plays e3, conceding you the queenside space after dxc4.', 'Tu rival juega e3 y te concede el espacio del flanco de dama tras dxc4.'),
-  10: l('Your opponent trades bishops with Bxf6, opening your queen’s route to f6.', 'Tu rival cambia alfiles con Axf6 y abre el camino de tu dama a f6.'),
-  12: l('Your opponent develops Nf3, ready to castle and support d4 again.', 'Tu rival desarrolla Cf3, listo para enrocar y apoyar d4 otra vez.'),
-  14: l('Your opponent develops Bd3, aiming at your kingside while your bishop settles on b7.', 'Tu rival desarrolla Ad3, apuntando a tu flanco de rey mientras tu alfil se instala en b7.'),
+  2: l('Your opponent advances c4, inviting a capture before ...c5.', 'Tu rival avanza c4 e invita a una captura antes de ...c5.'),
+  4: l('Your opponent develops Nc3, pressing d5 — exactly the knight you pin next.', 'Tu rival desarrolla Cc3, presionando d5: exactamente el caballo que clavas después.'),
+  6: l('Your opponent develops Nf3, the move that lets you pin with ...Bb4.', 'Tu rival desarrolla Cf3, la jugada que te permite clavar con ...Ab4.'),
+  8: l('Your opponent checks with Qa4+, trying to force ...Nc6 and slow your ...c5 break.', 'Tu rival da jaque con Da4+, intentando forzar ...Cc6 y frenar tu ruptura ...c5.'),
+  10: l('Your opponent pins your knight with Bg5, hoping ...dxc4 never comes cleanly.', 'Tu rival clava tu caballo con Ag5, esperando que ...dxc4 nunca llegue limpio.'),
+  12: l('Your opponent grabs the centre with e4, the space the Vienna concedes you on the queenside.', 'Tu rival toma el centro con e4, el espacio que la Viena te concede en el flanco de dama.'),
+  14: l('Your opponent defends the c4 pawn with Qc2, eying your queenside expansion.', 'Tu rival defiende el peón de c4 con Dc2 y mira tu expansión en el flanco de dama.'),
 }
 
-const SEMI = 'd4 d5 c4 e6 Nc3 Nf6 Nf3 c5 cxd5 Nxd5 g3 cxd4 Nxd5 exd5 Bg2 Bb4+ Bd2 Bxd2+ Nxd2 Nc6'
-const SEMI_NOTES = {
-  1: l('Claim d5. The Semi-Tarrasch improves on the Tarrasch because you recapture that pawn with a knight, never leaving an isolated pawn.', 'Reclama d5. La Semi-Tarrasch mejora la Tarrasch porque recapturas ese peón con un caballo, sin dejar nunca un peón aislado.'),
-  3: l('Play ...e6, opening the f8 bishop while keeping your structure flexible.', 'Juega ...e6, liberando el alfil de f8 y manteniendo tu estructura flexible.'),
-  5: l('Develop ...Nf6 before striking. Your knight is the piece that recaptures on d5 later.', 'Desarrolla ...Cf6 antes de golpear. Tu caballo es la pieza que recapturará en d5 después.'),
-  7: l('Strike with ...c5, the Semi-Tarrasch break. You hit c4 and d4 before your opponent consolidates.', 'Golpea con ...c5, la ruptura Semi-Tarrasch. Presionas c4 y d4 antes de que tu rival se consolide.'),
-  9: l('Recapture ...Nxd5 with the knight. No isolated pawn — the improved Tarrasch idea in one move.', 'Recaptura ...Cxd5 con el caballo. Sin peón aislado: la idea de la Tarrasch mejorada en una jugada.'),
-  11: l('Take ...cxd4 and open the centre on your terms. Your pawns now point at d5 and the queenside.', 'Toma ...cxd4 y abre el centro en tus condiciones. Tus peones ahora apuntan a d5 y al flanco de dama.'),
-  13: l('Recapture ...exd5. Your centre pawn restores the d5 wedge every Semi-Tarrasch plan stands on.', 'Recaptura ...exd5. Tu peón central restablece la cuña de d5 sobre la que se apoya todo plan Semi-Tarrasch.'),
-  15: l('Play ...Bb4+ with check. You force Bd2 and trade your way into a healthier structure.', 'Juega ...Ab4+. Fuerzas Ad2 y cambias para llegar a una estructura más sana.'),
-  17: l('Trade ...Bxd2+. Your dark bishops come off and your knights keep the outposts.', 'Cambia ...Axd2+. Salen tus alfiles de casillas oscuras y tus caballos conservan los puestos avanzados.'),
-  19: l('Complete development with ...Nc6, pressuring d4 and ready to expand ...b5 or break ...d4.', 'Completa tu desarrollo con ...Cc6, presionando d4 y listo para expandirte ...b5 o romper ...d4.'),
-}
-const SEMI_THEIR_NOTES = {
-  0: l('Your opponent claims d4 and offers c4 to drag your centre off d5.', 'Tu rival reclama d4 y ofrece c4 para arrastrar tu centro fuera de d5.'),
-  2: l('Your opponent advances c4, inviting your ...c5 break before the centre settles.', 'Tu rival avanza c4 e invita a tu ruptura ...c5 antes de que el centro se asiente.'),
-  4: l('Your opponent develops Nc3, guarding d5 and the coming exchange.', 'Tu rival desarrolla Cc3, guardando d5 y el próximo cambio.'),
-  6: l('Your opponent develops Nf3 instead of Bg5 — no pin, so your ...c5 comes free.', 'Tu rival desarrolla Cf3 en vez de Ag5: sin clavada, tu ...c5 llega gratis.'),
-  8: l('Your opponent takes cxd5, handing your knight the d5 square.', 'Tu rival toma cxd5 y entrega la casilla d5 a tu caballo.'),
-  10: l('Your opponent fianchettos with g3, eyeing your d5 wedge from afar.', 'Tu rival fianchetta con g3 y mira tu cuña de d5 desde lejos.'),
-  12: l('Your opponent recaptures Nxd5. You answer by restoring the pawn chain.', 'Tu rival recaptura Cxd5. Respondes restableciendo la cadena de peones.'),
-  14: l('Your opponent develops Bg2 behind the fianchetto, still under pressure on d4.', 'Tu rival desarrolla Ag2 tras el fianchetto, aún bajo presión en d4.'),
-  16: l('Your opponent blocks the check with Bd2, offering the bishop trade you want.', 'Tu rival bloquea el jaque con Ad2 y ofrece el cambio de alfiles que deseas.'),
-  18: l('Your opponent recaptures Nxd2, finishing development but surrendering the bishop pair battle.', 'Tu rival recaptura Cxd2, completando su desarrollo pero cediendo la batalla de la pareja de alfiles.'),
-}
 
 const TART = 'd4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 Bh4 b6 Bd3 Bb7'
 const TART_NOTES = {
@@ -215,10 +210,10 @@ const QUEENS_GAMBIT_DECLINED_SETUP: Lesson = {
       ],
       answer: 0,
       why: l(
-        'After cxd5 exd5 your e pawn and c pawn have vanished into the exchange. You cannot break with pawns you do not have, so you centralise, trade pieces, and wait for dxc5 or b5 to open lines for you.',
-        'Tras cxd5 exd5 tus peones de e y c han desaparecido en el cambio. No puedes romper con peones que no tienes, así que centralizas, cambias piezas y esperas a que dxc5 o b5 te abran líneas.',
+        'After cxd5 exd5 your e pawn and c pawn have vanished into the exchange. You cannot break with pawns you do not have, so you centralise, trade pieces, and use holes like g4 — patience is the break.',
+        'Tras cxd5 exd5 tus peones de e y c han desaparecido en el cambio. No puedes romper con peones que no tienes, así que centralizas, cambias piezas y usas huecos como g4: la paciencia es la ruptura.',
       ),
-      arrows: arrows('plan', 'e8e4 f7f5'),
+      arrows: [...arrows('plan', 'e8e4'), ...arrows('route', 'c8g4')],
       marks: [...marks('key', 'd4'), ...marks('weak', 'e4')],
     },
     {
@@ -230,7 +225,7 @@ const QUEENS_GAMBIT_DECLINED_SETUP: Lesson = {
       line: EXCH_MIN,
       notes: EXCH_MIN_NOTES,
       theirNotes: EXCH_MIN_THEIR_NOTES,
-      text: l('Your opponent rolls Rab1, a3 and b4. Follow the modern antidote: ...a5, ...Bd6, then ...c5 at the peak.', 'Tu rival avanza Tab1, a3 y b4. Sigue el antídoto moderno: ...a5, ...Ad6 y luego ...c5 en el punto máximo.'),
+      text: l('The Game 7 tabiya goes via Qc2 and ...Nf8. Follow the antidote: ...a5, ...Bd6, then ...Bg4 with tempo.', 'La tabiya del Game 7 pasa por Dc2 y ...Cf8. Sigue el antídoto: ...a5, ...Ad6 y luego ...Ag4 con tempo.'),
     },
     {
       kind: 'walk',
@@ -241,7 +236,7 @@ const QUEENS_GAMBIT_DECLINED_SETUP: Lesson = {
       line: EXCH_MIN,
       notes: EXCH_MIN_NOTES,
       theirNotes: EXCH_MIN_THEIR_NOTES,
-      text: l('The minority antidote from memory. ...a5 gains space, ...Bd6 supports ...c5 — time it right.', 'El antídoto contra las minorías de memoria. ...a5 gana espacio, ...Ad6 apoya ...c5: busca el momento justo.'),
+      text: l('The minority antidote from memory. ...a5 gains space, ...Bd6 centralises, ...Bg4 hits with tempo.', 'El antídoto contra las minorías de memoria. ...a5 gana espacio, ...Ad6 centraliza, ...Ag4 golpea con tempo.'),
     },
     {
       kind: 'quiz',
@@ -249,9 +244,9 @@ const QUEENS_GAMBIT_DECLINED_SETUP: Lesson = {
       before: BLACKBURNE_QUIZ_LAST,
       text: l('Your opponent chose Bf4 instead of Bg5. What changes for your ...c5 break?', 'Tu rival eligió Af4 en vez de Ag5. ¿Qué cambia para tu ruptura ...c5?'),
       options: [
-        l('...c5 is suddenly free — nothing pins or pressures from g5, so you play it now', '...c5 de pronto es libre: nada clava ni presiona desde g5, así que la juegas ahora'),
-        l('...c5 stays impossible until your opponent plays e4 first', '...c5 sigue siendo imposible hasta que tu rival juegue e4 primero'),
-        l('...c5 loses a piece because Bf4 covers the c7 square', '...c5 pierde una pieza porque Af4 cubre la casilla c7'),
+        l('...c5 is free now — nothing pins from g5, so you strike at once', '...c5 ahora es libre: nada clava desde g5, así que golpeas de inmediato'),
+        l('...c5 stays blocked until your opponent lets you play ...e5 first', '...c5 sigue bloqueada hasta que tu rival te deje jugar ...e5 primero'),
+        l('...c5 loses a piece because the f4 bishop covers both c7 and d6', '...c5 pierde una pieza porque el alfil de f4 cubre c7 y d6 a la vez'),
       ],
       answer: 0,
       why: l(
@@ -266,10 +261,10 @@ const QUEENS_GAMBIT_DECLINED_SETUP: Lesson = {
       fen: EXCH_TABITA,
       before: EXCH_TABITA_LAST,
       text: l(
-        'Your Exchange recipe is patience with one sting: centralise everything, trade when offered, and answer b4-b5 with ...a5, ...Bd6 and ...c5. Never waste a tempo on ...f5 before your pieces are out — and never reach for ...Bf5 before ...c6. You will see why in the traps lesson.',
-        'Tu receta del Cambio es paciencia con un aguijón: centraliza todo, cambia cuando te lo ofrezcan y responde a b4-b5 con ...a5, ...Ad6 y ...c5. Nunca pierdas un tiempo con ...f5 antes de sacar tus piezas, y nunca busques ...Af5 antes de ...c6. Verás por qué en la lección de trampas.',
+        'Your Exchange recipe is patience with one sting: centralise everything, trade when offered, and meet Rab1/a3/b4 with ...a5, ...Bd6 and ...Bg4. Never waste a tempo on ...f5 before your pieces are out — and never reach for ...Bf5 before ...c6. You will see why in the traps lesson.',
+        'Tu receta del Cambio es paciencia con un aguijón: centraliza todo, cambia cuando te lo ofrezcan y responde a Tab1/a3/b4 con ...a5, ...Ad6 y ...Ag4. Nunca pierdas un tiempo con ...f5 antes de sacar tus piezas, y nunca busques ...Af5 antes de ...c6. Verás por qué en la lección de trampas.',
       ),
-      arrows: [...arrows('plan', 'b7b5 c7c5'), ...arrows('route', 'f8d6')],
+      arrows: [...arrows('plan', 'b7b5'), ...arrows('route', 'c8g4 f8d6')],
       marks: [...marks('key', 'c6'), ...marks('key', 'd5')],
     },
   ],
@@ -292,11 +287,11 @@ const QUEENS_GAMBIT_DECLINED_PLANS: Lesson = {
       fen: VIENNA_TABITA,
       before: VIENNA_TABITA_LAST,
       text: l(
-        'This is the quiet Vienna: you took dxc4 before ...c5, then grabbed space with ...b5. Your opponent’s e3 concedes the queenside, your f8 bishop is still home — so you cannot castle yet. Develop ...Be7 first, castle second.',
-        'Esta es la Viena tranquila: tomaste dxc4 antes de ...c5 y luego ganaste espacio con ...b5. El e3 rival concede el flanco de dama y tu alfil de f8 sigue en casa: aún no puedes enrocar. Desarrolla ...Ae7 primero, enroca después.',
+        'This is the book Vienna (Rizzitano, Game 10–12 lines): ...Bb4 pins Nc3, Qa4+ is met by ...Nc6, and you take ...dxc4 before any ...c5 — so no isolated d5 pawn. ...Bd7 develops the light bishop and ...h6 asks Bg5 where it is going; next comes ...b5 expansion.',
+        'Esta es la Viena del libro (líneas de los Games 10–12 de Rizzitano): ...Ab4 clava Cc3, Da4+ recibe ...Cc6 y tomas ...dxc4 antes de cualquier ...c5, sin peón aislado en d5. ...Ad7 desarrolla tu alfil claro y ...h6 pregunta a Ag5 adónde va; después viene la expansión ...b5.',
       ),
-      arrows: arrows('plan', 'b5b6 c8b7'),
-      marks: [...marks('key', 'b5'), ...marks('key', 'b7')],
+      arrows: [...arrows('plan', 'b7b5'), ...arrows('route', 'f8b4 c8d7')],
+      marks: [...marks('weak', 'c3'), ...marks('key', 'd5')],
     },
     {
       kind: 'walk',
@@ -307,7 +302,7 @@ const QUEENS_GAMBIT_DECLINED_PLANS: Lesson = {
       line: VIENNA,
       notes: VIENNA_NOTES,
       theirNotes: VIENNA_THEIR_NOTES,
-      text: l('Play the Vienna order by hand: ...dxc4 before ...c5, then ...b5 space.', 'Juega el orden de la Viena con tus manos: ...dxc4 antes de ...c5, luego espacio ...b5.'),
+      text: l('Play the book Vienna by hand: ...Bb4 pin, ...Nc6 block, ...dxc4 before ...c5, then ...Bd7 and ...h6.', 'Juega la Viena del libro con tus manos: clavada ...Ab4, bloqueo ...Cc6, ...dxc4 antes de ...c5, luego ...Ad7 y ...h6.'),
     },
     {
       kind: 'walk',
@@ -318,7 +313,7 @@ const QUEENS_GAMBIT_DECLINED_PLANS: Lesson = {
       line: VIENNA,
       notes: VIENNA_NOTES,
       theirNotes: VIENNA_THEIR_NOTES,
-      text: l('The Vienna from memory. Capture first, expand second, develop ...Be7 before castling.', 'La Viena de memoria. Captura primero, expándete después, desarrolla ...Ae7 antes de enrocar.'),
+      text: l('The Vienna from memory. Pin first, capture c4 before ...c5, develop ...Bd7, ask with ...h6.', 'La Viena de memoria. Clava primero, captura c4 antes de ...c5, desarrolla ...Ad7, pregunta con ...h6.'),
     },
     {
       kind: 'concept',
@@ -332,26 +327,26 @@ const QUEENS_GAMBIT_DECLINED_PLANS: Lesson = {
       marks: [...marks('key', 'c3'), ...marks('weak', 'd4')],
     },
     {
-      kind: 'walk',
-      fen: START,
-      before: START_LAST,
-      side: 'b',
-      mode: 'guided',
-      line: SEMI,
-      notes: SEMI_NOTES,
-      theirNotes: SEMI_THEIR_NOTES,
-      text: l('Play the Semi-Tarrasch break tabiya: ...c5 at once, recapture with the knight, then ...Bb4+.', 'Juega la tabiya de ruptura Semi-Tarrasch: ...c5 de inmediato, recaptura con el caballo y luego ...Ab4+.'),
+      kind: 'concept',
+      fen: SEMI_TAB1,
+      before: SEMI_TAB1_LAST,
+      text: l(
+        'This position is the Semi-Tarrasch: ...c5 the moment Nf3 appears, and the knight recaptures on d5. It is playable — but it commits your centre before you know where the bishops sit. Your repertoire answers Nf3 with the Vienna pin ...Bb4 instead, and keeps ...c5 in reserve. Remember the difference: ...c5 now is a system; ...c5 later is a weapon.',
+        'Esta posición es la Semi-Tarrasch: ...c5 en cuanto aparece Cf3, y el caballo recaptura en d5. Es jugable, pero compromete tu centro antes de saber dónde están los alfiles. Tu repertorio responde a Cf3 con la clavada vienesa ...Ab4 y guarda ...c5 en reserva. Recuerda la diferencia: ...c5 ahora es un sistema; ...c5 después es un arma.',
+      ),
+      arrows: [...arrows('plan', 'c7c5'), ...arrows('route', 'f6d5')],
+      marks: [...marks('key', 'd5'), ...marks('key', 'c5')],
     },
     {
-      kind: 'walk',
-      fen: START,
-      before: START_LAST,
-      side: 'b',
-      mode: 'recall',
-      line: SEMI,
-      notes: SEMI_NOTES,
-      theirNotes: SEMI_THEIR_NOTES,
-      text: l('The ...c5 break chapter from memory. Knight recaptures d5, never an isolated pawn.', 'El capítulo de la ruptura ...c5 de memoria. El caballo recaptura en d5, nunca un peón aislado.'),
+      kind: 'concept',
+      fen: SEMI_TAB2,
+      before: SEMI_TAB2_LAST,
+      text: l(
+        'When the break does land, the knight recaptures on d5 — never the pawn. The isolated d5 pawn is the price Black pays in the Tarrasch proper, and your whole move order exists to avoid paying it. Then ...Bb4+ checks their coordination before you castle: the break frees your pieces first and asks questions second.',
+        'Cuando la ruptura llega, el caballo recaptura en d5, nunca el peón. El peón aislado en d5 es el precio que las negras pagan en la Tarrasch propiamente dicha, y todo tu orden de jugadas existe para no pagarlo. Luego ...Ab4+ revisa su coordinación antes de enrocar: la ruptura libera primero tus piezas y pregunta después.',
+      ),
+      arrows: [...arrows('route', 'f8b4')],
+      marks: [...marks('key', 'd5')],
     },
     {
       kind: 'concept',
@@ -392,9 +387,9 @@ const QUEENS_GAMBIT_DECLINED_PLANS: Lesson = {
       before: TART_TABITA_LAST,
       text: l('Why do you capture c4 before ...c5 in the Vienna, but expand ...c5 only after the fianchetto here?', '¿Por qué capturas c4 antes de ...c5 en la Viena, pero te expandes ...c5 solo tras el fianchetto aquí?'),
       options: [
-        l('Capturing first avoids an isolated d5 pawn and wins queenside space; after ...Bb7 your ...c5 dismantles a centre your bishops already watch', 'Capturar primero evita un peón aislado en d5 y gana espacio en el flanco de dama; tras ...Ab7 tu ...c5 desarma un centro que tus alfiles ya vigilan'),
+        l('Capture first avoids an isolated d5 pawn; expand ...c5 after ...Bb7', 'Capturar primero evita un peón aislado en d5; expándete ...c5 tras ...Ab7'),
         l('Both orders are identical — the capture square never matters in the QGD', 'Ambos órdenes son idénticos: la casilla de captura nunca importa en el Gambito de Dama'),
-        l('...dxc4 first is only correct when your opponent has already castled kingside', '...dxc4 primero solo es correcto cuando tu rival ya enrocó corto'),
+        l('...dxc4 first only works when your opponent has already castled kingside', '...dxc4 primero solo funciona cuando tu rival ya enrocó corto'),
       ],
       answer: 0,
       why: l(
@@ -484,9 +479,9 @@ const QUEENS_GAMBIT_DECLINED_TRAPS: Lesson = {
       before: TRAP1_BEFORE_LAST,
       text: l('Before either ...Bf5 or ...Bb7, what comes first in your QGD development?', 'Antes de ...Af5 o de ...Ab7, ¿qué va primero en tu desarrollo del Gambito de Dama?'),
       options: [
-        l('...c6 in the Exchange and ...Be7/...O-O in the Tartakower — support d5 and develop the kingside before rushing a bishop', '...c6 en el Cambio y ...Ae7/...O-O en la Tartakower: apoya d5 y desarrolla el flanco de rey antes de apresurar un alfil'),
-        l('...Bf5 at once, because Qc2 is never played against you', '...Af5 de inmediato, porque Dc2 nunca se juega contra ti'),
-        l('...Bb7 at once, because the long diagonal defends itself', '...Ab7 de inmediato, porque la diagonal larga se defiende sola'),
+        l('...c6 first in the Exchange; ...Be7/O-O before ...b6 in the Tartakower', '...c6 primero en el Cambio; ...Ae7/O-O antes de ...b6 en la Tartakower'),
+        l('...Bf5 at once, because Qc2 is never really played against you these days', '...Af5 de inmediato, porque Dc2 nunca se juega realmente contra ti hoy en día'),
+        l('...Bb7 at once, because the long diagonal defends itself with no support', '...Ab7 de inmediato, porque la diagonal larga se defiende sola sin apoyo'),
       ],
       answer: 0,
       why: l(
