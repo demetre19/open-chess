@@ -5,6 +5,7 @@ import { SYSTEMS } from '../features/lessons/systems'
 import { VARIATIONS } from '../features/lessons/systems/variations/registry'
 import { BOTS } from '../features/play/bots'
 import { POOLS } from '../features/play/botChat'
+import { META_ANSWERS } from '../features/ask/answers'
 
 /**
  * Every leaf a content overlay (src/i18n/content/<lang>.json) must hold, with its expected shape:
@@ -46,6 +47,12 @@ export function contentKeys(): Map<string, unknown> {
   for (const term of TERMS) {
     for (const f of ['term', 'what', 'why', ...(term.features ? ['features'] : [])]) expected.set(`glossary.${term.id}.${f}`, 'string')
     expected.set(`glossary.${term.id}.match`, 'words')
+  }
+  for (const a of META_ANSWERS) {
+    expected.set(`askAnswers.${a.id}.q`, 'string')
+    expected.set(`askAnswers.${a.id}.a`, 'string')
+    expected.set(`askAnswers.${a.id}.match`, 'words')
+    expected.set(`askAnswers.${a.id}.links`, (a.links ?? []).length)
   }
   return expected
 }

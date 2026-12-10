@@ -124,6 +124,25 @@ export const variations: SystemVariations = {
       ),
     },
     {
+      id: 'g6-d4-grab',
+      line: 'e4 g6',
+      name: l('…g6: grab the centre now', '…g6: toma el centro ahora'),
+      you: l(
+        'Black fianchettos at once and concedes the centre for counterplay. Against this order you claim it directly.',
+        'Las negras fianchettan enseguida y ceden el centro por contrajuego. Contra este orden lo tomas directamente.',
+      ),
+      plan: l(
+        'You play d4. Nc3 defends it, Nf3 and g3 complete the build, and …c5 still meets your answer.',
+        'Juegas d4. Cc3 lo defiende, Cf3 y g3 completan la coraza, y …c5 sigue encontrando tu respuesta.',
+      ),
+      planArrows: 'd2d4',
+      watch: l(
+        '…c5 is their freeing lever against your pawn duo. Answer c3, then strike with d5 when they commit.',
+        '…c5 es su palanca liberadora contra tu dúo de peones. Responde c3 y luego golpea con d5 cuando se comprometan.',
+      ),
+      watchArrows: 'c7c5',
+    },
+    {
       id: 'bg7-pirc',
       line: 'e4 g6 d3 Bg7',
       name: l('...Bg7: the Pirc order', '...Ag7: el orden Pirc'),

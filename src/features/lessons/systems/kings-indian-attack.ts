@@ -18,7 +18,9 @@ const KIA_C5 = `${KIA_MAIN} c5 c3 Nc6 e5`
 const KIA_DXE4_BRANCH = 'e4 e6 d3 d5 Nd2 dxe4 dxe4'
 const KIA_DXE4 = `${KIA_DXE4_BRANCH} Nf6 Ngf3 Be7 g3 O-O Bg2 c5 O-O Nc6 c3`
 const KIA_PIRC_BRANCH = 'e4 g6 d3 Bg7 Nd2 d6 Ngf3 Nf6 g3 O-O Bg2 c5'
-const KIA_PIRC = `${KIA_PIRC_BRANCH} O-O Nc6 c3`
+const KIA_PIRC = 'e4 g6 d4 Bg7 Nc3 d6 Nf3 Nf6 g3 O-O Bg2 c5 O-O Nc6 d5'
+const KIA_BRANCH_DXE4 = `${KIA_MAIN} dxe4 dxe4 c5 e5`
+const KIA_BRANCH_DXE4_Q = `${KIA_MAIN} dxe4 dxe4 c5`
 const KIA_ATTACK_PREFIX = `${KIA_C5} Nd7 Re1 b5 Nf1 b4`
 const KIA_ATTACK = `${KIA_ATTACK_PREFIX} h4 a5 Bf4 a4 N1h2 Ba6`
 const KIA_D4 = 'e4 g6 d3 Bg7 Nd2 d6 Ngf3 Nf6 g3 O-O Bg2 c5 O-O Nc6 c3 b5 d4'
@@ -56,6 +58,8 @@ const FISCHER_BUILD = after(KIA_FISCHER_BUILD)
 const FISCHER_BUILD_LAST = lastMoveOf(KIA_FISCHER_BUILD)
 const FISCHER_MATE = after(KIA_FISCHER)
 const FISCHER_MATE_LAST = lastMoveOf(KIA_FISCHER)
+const BRANCH_DXE4_Q = after(KIA_BRANCH_DXE4_Q)
+const BRANCH_DXE4_Q_LAST = lastMoveOf(KIA_BRANCH_DXE4_Q)
 
 const KIA_MAIN_NOTES = {
   0: l('e4 claims the centre, but the KIA does not hurry to defend it conventionally. You are inviting Black to build a target.', 'e4 ocupa el centro, pero el Ataque Indio de Rey no se apura a defenderlo de forma convencional. Invitas a las negras a construir un objetivo.'),
@@ -107,13 +111,13 @@ const KIA_DXE4_THEIR_NOTES = {
 }
 const KIA_PIRC_NOTES = {
   0: l('e4 claims the centre first.', 'e4 ocupa primero el centro.'),
-  2: l('d3 chooses the flexible shell instead of a theoretical Pirc fight.', 'd3 elige la coraza flexible en vez de una lucha teórica del Pirc.'),
-  4: l('Nd2 supports e4 and keeps the same KIA move order despite Black’s fianchetto.', 'Cd2 apoya e4 y mantiene el mismo orden del Ataque Indio pese al fianchetto negro.'),
-  6: l('Ngf3 develops and watches e5. Black’s ...d6 now controls that square, so stay flexible.', 'Cgf3 desarrolla y vigila e5. El ...d6 negro controla ahora esa casilla, así que mantén flexibilidad.'),
+  2: l('d4 claims the centre at once against the Pirc fianchetto. Against ...g6 the direct grab is sound because Nc3 will defend the pawn.', 'd4 ocupa el centro de inmediato contra el fianchetto Pirc. Contra ...g6 la toma directa es sólida porque Cc3 defenderá el peón.'),
+  4: l('Nc3 defends d4 and keeps the flexible knight route to e2 or the kingside open.', 'Cc3 defiende d4 y conserva la ruta flexible del caballo a e2 o al flanco de rey.'),
+  6: l('Nf3 develops and reinforces the centre. ...d6 still guards e5, so the strike will come from d5 instead.', 'Cf3 desarrolla y refuerza el centro. ...d6 sigue vigilando e5, así que la ruptura vendrá de d5.'),
   8: l('g3 mirrors Black’s kingside shell. You are building pieces, not reacting to shadows.', 'g3 refleja la coraza negra. Estás construyendo piezas, no reaccionando a sombras.'),
   10: l('Bg2 completes the fianchetto. The long-diagonal staring match is normal in this branch.', 'Ag2 completa el fianchetto. El duelo de miradas en la gran diagonal es normal en esta rama.'),
   12: l('Castle before touching the centre. The Pirc move order does not change that rule.', 'Enroca antes de tocar el centro. El orden Pirc no cambia esa regla.'),
-  14: l('c3 blunts the g7 bishop and prepares d4. Because ...d6 guards e5, the central strike changes direction.', 'c3 amortigua al alfil de g7 y prepara d4. Como ...d6 vigila e5, la ruptura central cambia de dirección.'),
+  14: l('d5 is the central strike before Black coordinates: after ...cxd5 the open lines suit your bishops and knights, and ...e5 never gets played.', 'd5 es la ruptura central antes de que las negras se coordinen: tras ...cxd5 las líneas abiertas favorecen a tus alfiles y caballos, y ...e5 nunca se juega.'),
 }
 const KIA_PIRC_THEIR_NOTES = {
   1: l('Black chooses the Pirc shell at once, conceding the centre for counterplay.', 'Las negras eligen la coraza Pirc de inmediato, concediendo el centro por contrajuego.'),
@@ -121,8 +125,18 @@ const KIA_PIRC_THEIR_NOTES = {
   5: l('Black supports a later ...e5 and keeps e5 under control, making your favourite advance harder.', 'Las negras apoyan un futuro ...e5 y controlan e5, dificultando tu avance favorito.'),
   7: l('Black develops and prevents immediate central expansion; continue the shell rather than forcing matters.', 'Las negras desarrollan e impiden la expansión central inmediata; continúa la coraza en vez de forzar.'),
   9: l('Black castles before choosing a central break. Your king should reach safety too.', 'Las negras enrocan antes de elegir una ruptura central. Tu rey también debe llegar a salvo.'),
-  11: l('Black attacks the centre from the flank and prepares queenside play; c3 is the flexible answer.', 'Las negras atacan el centro desde el flanco y preparan juego lateral; c3 es la respuesta flexible.'),
-  13: l('Black develops and increases pressure on the central squares. Do not punch e5 into a prepared wall.', 'Las negras desarrollan y aumentan la presión central. No choques con e5 contra un muro preparado.'),
+  11: l('Black attacks the centre from the flank and prepares queenside play; meet the break calmly and finish castling first.', 'Las negras atacan el centro desde el flanco y preparan juego lateral; responde a la ruptura con calma y termina primero el enroque.'),
+  13: l('Black develops and increases pressure on d4. The answer is not e5 into the wall, but the d5 break before the pressure tells.', 'Las negras desarrollan y aumentan la presión sobre d4. La respuesta no es e5 contra el muro, sino la ruptura d5 antes de que la presión pese.'),
+}
+const KIA_BRANCH_DXE4_NOTES = {
+  ...KIA_MAIN_NOTES,
+  14: l('dxe4 recaptures toward the centre after Black releases the tension. The shell survives: knights, bishop and castle are already in place.', 'dxe4 recaptura hacia el centro después de que las negras sueltan la tensión. La coraza sobrevive: caballos, alfil y enroque ya están colocados.'),
+  16: l('e5 is the punch once Black\'s d-pawn has released the tension: it gains space with tempo on the f6 knight and fixes the kingside target.', 'e5 es el golpe cuando el peón d negro ya soltó la tensión: gana espacio con tiempo sobre el caballo de f6 y fija el objetivo del flanco de rey.'),
+}
+const KIA_BRANCH_DXE4_THEIR_NOTES = {
+  ...KIA_MAIN_THEIR_NOTES,
+  13: l('Black waits for the completed shell, then exchanges on e4 to simplify before your wedge forms. Recapture calmly; the release costs Black the central tension.', 'Las negras esperan a que completes la coraza y luego cambian en e4 para simplificar antes de que se forme tu cuña. Recaptura con calma; la cesión cuesta a las negras la tensión central.'),
+  15: l('With the centre simplified, Black strikes with ...c5 from the flank and eyes d4. But e5 punishes the release with tempo.', 'Con el centro simplificado, las negras golpean con ...c5 desde el flanco y miran d4. Pero e5 castiga la cesión con tiempo.'),
 }
 const KIA_C5_QUIZ = C5_STRIKE
 const KIA_C5_QUIZ_LAST = C5_STRIKE_LAST
@@ -179,7 +193,7 @@ const KINGS_INDIAN_ATTACK_SETUP: Lesson = {
       text: l('In the Pirc move order Black has ...d6 and ...c5. Why do you keep the shell instead of forcing e5?', 'En el orden Pirc las negras tienen ...d6 y ...c5. ¿Por qué mantienes la coraza en vez de forzar e5?'),
       options: [
         l('Because Black controls e5; first finish development, then use c3 and d4 as the flexible strike', 'Porque las negras controlan e5; primero completa el desarrollo y luego usa c3 y d4 como ruptura flexible'),
-        l('Because e5 is illegal in every Pirc structure, no matter where the pieces stand', 'Porque e5 es ilegal en toda estructura Pirc, sin importar dónde estén las piezas'),
+        l('Because e5 is illegal in every Pirc structure, no matter where the pieces stand or how Black developed', 'Porque e5 es ilegal en toda estructura Pirc, sin importar dónde estén las piezas ni cómo se desarrolló las negras'),
         l('Because the KIA must never attack the centre once Black fianchettoes', 'Porque el Ataque Indio nunca debe atacar el centro cuando las negras fianchettan'),
       ],
       answer: 0,
@@ -197,7 +211,7 @@ const KINGS_INDIAN_ATTACK_SETUP: Lesson = {
     { kind: 'walk', fen: START,
           before: START_LAST, side: 'w', mode: 'recall', line: KIA_DXE4, notes: KIA_DXE4_NOTES, theirNotes: KIA_DXE4_THEIR_NOTES, text: l('Black releases the centre with ...dxe4. From memory: recapture, keep the shell, and stay flexible.', 'Las negras sueltan el centro con ...dxe4. De memoria: recaptura, conserva la coraza y mantén flexibilidad.') },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'w', mode: 'recall', line: KIA_PIRC, notes: KIA_PIRC_NOTES, theirNotes: KIA_PIRC_THEIR_NOTES, text: l('Black chooses the Pirc move order. From memory: same shell, then c3 because e5 is controlled.', 'Las negras eligen el orden Pirc. De memoria: misma coraza y luego c3 porque e5 está controlado.') },
+          before: START_LAST, side: 'w', mode: 'recall', line: KIA_PIRC, notes: KIA_PIRC_NOTES, theirNotes: KIA_PIRC_THEIR_NOTES, text: l('Black chooses the Pirc move order. From memory: claim the centre with d4, build the shell, then break with d5.', 'Las negras eligen el orden Pirc. De memoria: ocupa el centro con d4, construye la coraza y rompe con d5.') },
     {
       kind: 'concept',
       fen: after(KIA_MAIN),
@@ -255,7 +269,7 @@ export const KINGS_INDIAN_ATTACK: Lesson[] = [
         text: l('Why close the centre with e5 before throwing the h-pawn?', '¿Por qué cerrar el centro con e5 antes de lanzar el peón h?'),
         options: [
           l('A fixed centre stops Black’s central counterplay and gives the flank attack time', 'Un centro fijo detiene el contrajuego central negro y da tiempo al ataque de flanco'),
-          l('The h-pawn cannot legally move while the e-pawn is still on e4', 'El peón h no puede moverse legalmente mientras el peón e siga en e4'),
+          l('The h-pawn cannot legally move at all while the e-pawn is still sitting on e4', 'El peón h no puede moverse legalmente en absoluto mientras el peón e siga sentado en e4'),
           l('e5 permanently traps both black knights on the queenside', 'e5 atrapa permanentemente a los dos caballos negros en el flanco de dama'),
         ],
         answer: 0,
@@ -271,10 +285,10 @@ export const KINGS_INDIAN_ATTACK: Lesson[] = [
         fen: ATTACK_PUZZLE,
           before: ATTACK_PUZZLE_LAST,
         text: l('The centre is fixed and Black is racing on the queenside. Start the attacking machine.', 'El centro está fijo y las negras corren en el flanco de dama. Arranca la máquina de ataque.'),
-        moves: uci(ATTACK_PUZZLE, 'h4 a5 Bf4 a4'),
+        moves: uci(ATTACK_PUZZLE, 'Bf4 a5 h4 a4'),
         why: l(
-          'h4! starts the hook against the castled king, while Bf4 develops with aim at the kingside. You do not need to stop every queenside step; your attack must arrive first.',
-          '¡h4! inicia el gancho contra el rey enrocado, mientras Af4 desarrolla apuntando al flanco de rey. No necesitas frenar cada paso lateral; tu ataque debe llegar primero.',
+          'Bf4! develops with aim at the kingside, and after ...a5 the hook h4 starts against the castled king. You do not need to stop every queenside step; your attack must arrive first.',
+          '¡Af4! desarrolla apuntando al flanco de rey y, tras ...a5, el gancho h4 inicia contra el rey enrocado. No necesitas frenar cada paso lateral; tu ataque debe llegar primero.',
         ),
         arrows: [...arrows('plan', 'h4h5'), ...arrows('route', 'c1f4')],
         marks: [marks('weak', 'g6')[0], marks('key', 'f4')[0]],
@@ -297,7 +311,7 @@ export const KINGS_INDIAN_ATTACK: Lesson[] = [
         text: l('Black has just expanded with ...b5. Why is d4 the KIA move here?', 'Las negras acaban de expandirse con ...b5. ¿Por qué d4 es la jugada del Ataque Indio aquí?'),
         options: [
           l('It uses the prepared c3 support to challenge the centre before Black coordinates', 'Usa el apoyo preparado de c3 para desafiar el centro antes de que las negras se coordinen'),
-          l('It wins the c5 pawn immediately because Black cannot recapture on d4', 'Gana el peón c5 inmediatamente porque las negras no pueden recapturar en d4'),
+          l('It wins the c5 pawn immediately on the spot because Black cannot recapture on d4', 'Gana el peón c5 inmediatamente en el acto porque las negras no pueden recapturar en d4'),
           l('It prevents ...e5 forever, leaving Black without any central break', 'Impide ...e5 para siempre, dejando a las negras sin ninguna ruptura central'),
         ],
         answer: 0,
@@ -424,6 +438,66 @@ export const KINGS_INDIAN_ATTACK: Lesson[] = [
         ),
         arrows: [...arrows('key', 'h6h7'), ...arrows('threat', 'h5g6 h4h8')],
         marks: marks('weak', 'h7 g8'),
+      },
+    ],
+  },
+  {
+    id: 'kings-indian-attack-branches',
+    category: 'systems',
+    system: 'kings-indian-attack',
+    level: 4,
+    side: 'w',
+    title: l('One shell, three branches', 'Una coraza, tres ramas'),
+    intro: l(
+      'You already know the shell. Now learn to read Black\'s last move: the ...c5 strike, the late ...dxe4 release after the shell, and the Pirc move order that arrives at the same setup by another road.',
+      'Ya conoces la coraza. Ahora aprende a leer la última jugada negra: el golpe ...c5, la cesión tardía ...dxe4 tras la coraza y el orden Pirc que llega a la misma estructura por otro camino.',
+    ),
+    steps: [
+      {
+        kind: 'concept',
+        fen: after(KIA_MAIN),
+        before: lastMoveOf(KIA_MAIN),
+        text: l(
+          'One shell, three Black stories. From this position Black can strike with ...c5, release with ...dxe4 now that the shell is complete, or have answered a Pirc move order with d4 and the same g3 shell. Recognise the branch first; the answer comes second.',
+          'Una coraza, tres historias negras. Desde esta posición las negras pueden golpear con ...c5, soltar con ...dxe4 ahora que la coraza está completa o haber respondido a un orden Pirc con d4 y la misma coraza g3. Reconoce primero la rama; la respuesta viene después.',
+        ),
+        arrows: [...arrows('plan', 'e4e5 c2c3 d3d4'), ...arrows('route', 'd2f1 f3h4')],
+        marks: [marks('key', 'e5')[0], marks('key', 'd4')[0], marks('key', 'g2')[0]],
+      },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: KIA_C5, notes: KIA_C5_NOTES, theirNotes: KIA_C5_THEIR_NOTES, text: l('Black uses the ...c5 counterpunch. Follow the guided line through c3 and the e5 strike.', 'Las negras usan el contragolpe ...c5. Sigue la línea guiada hasta c3 y la ruptura e5.') },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: KIA_C5, notes: KIA_C5_NOTES, theirNotes: KIA_C5_THEIR_NOTES, text: l('Repeat the ...c5 branch from memory: shell first, c3, then e5 when the knight commits.', 'Repite de memoria la rama ...c5: primero la coraza, c3 y luego e5 cuando el caballo se compromete.') },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: KIA_BRANCH_DXE4, notes: KIA_BRANCH_DXE4_NOTES, theirNotes: KIA_BRANCH_DXE4_THEIR_NOTES, text: l('Black waits until your shell is complete, then releases with ...dxe4. Follow the guided branch: recapture toward the centre, then punch e5.', 'Las negras esperan a que tu coraza esté completa y luego sueltan con ...dxe4. Sigue la rama guiada: recaptura hacia el centro y luego golpea e5.') },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: KIA_BRANCH_DXE4, notes: KIA_BRANCH_DXE4_NOTES, theirNotes: KIA_BRANCH_DXE4_THEIR_NOTES, text: l('Repeat the late ...dxe4 branch from memory: recapture dxe4, keep the shell, and strike e5 after ...c5.', 'Repite de memoria la rama tardía ...dxe4: recaptura dxe4, conserva la coraza y golpea e5 tras ...c5.') },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: KIA_PIRC, notes: KIA_PIRC_NOTES, theirNotes: KIA_PIRC_THEIR_NOTES, text: l('Black chooses the Pirc move order. Follow the guided branch: claim the centre with d4, build the shell, then break with d5.', 'Las negras eligen el orden Pirc. Sigue la rama guiada: ocupa el centro con d4, construye la coraza y rompe con d5.') },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: KIA_PIRC, notes: KIA_PIRC_NOTES, theirNotes: KIA_PIRC_THEIR_NOTES, text: l('Black chooses the Pirc move order. From memory: claim the centre with d4, build the shell, then break with d5.', 'Las negras eligen el orden Pirc. De memoria: ocupa el centro con d4, construye la coraza y rompe con d5.') },
+      {
+        kind: 'quiz',
+        fen: BRANCH_DXE4_Q,
+        before: BRANCH_DXE4_Q_LAST,
+        text: l('Black waited for the shell, then released with ...dxe4 and struck with ...c5. Why is e5 the strike now?', 'Las negras esperaron a la coraza, soltaron con ...dxe4 y golpearon con ...c5. ¿Por qué e5 es ahora la ruptura?'),
+        options: [
+          l('e5 gains space with tempo on the f6 knight now that the d-pawn has gone', 'e5 gana espacio con tiempo sobre el caballo de f6 ahora que el peón d desapareció'),
+          l('c3 must come first, because e5 loses the e-pawn to a recapture at once', 'c3 debe ir primero, porque e5 pierde el peón e ante una recaptura inmediata'),
+          l('The dxe4 recapture was wrong, so trade queens now to punish the release', 'La recaptura dxe4 fue un error, así que cambia damas ahora para castigar la cesión'),
+        ],
+        answer: 0,
+        why: l(
+          'With Black\'s d-pawn gone from d5, e5 no longer runs into a prepared clamp: it simply gains space with tempo on the f6 knight. c3-d4 remains a slower alternative, but the wedge is ready now.',
+          'Sin el peón d negro en d5, e5 ya no choca contra una pinza preparada: simplemente gana espacio con tiempo sobre el caballo de f6. c3-d4 sigue siendo una alternativa más lenta, pero la cuña está lista ahora.',
+        ),
+        arrows: arrows('key', 'e4e5'),
+        marks: [marks('key', 'e5')[0], marks('weak', 'f6')[0]],
+      },
+      {
+        kind: 'concept',
+        fen: after(KIA_BRANCH_DXE4),
+        before: lastMoveOf(KIA_BRANCH_DXE4),
+        text: l(
+          'Three branches, one reflex. Finish the shell first, then read Black\'s last central move: ...c5 invites c3-e5, the late ...dxe4 asks for a calm recapture and the e5 punch, and the Pirc order points to d4 and the d5 break. The shell never changes; only the answer does.',
+          'Tres ramas, un reflejo. Termina primero la coraza y luego lee la última jugada central negra: ...c5 invita a c3-e5, el tardío ...dxe4 pide una recaptura tranquila y el golpe e5, y el orden Pirc apunta a d4 y la ruptura d5. La coraza nunca cambia; solo cambia la respuesta.',
+        ),
+        marks: [marks('key', 'e5')[0], marks('key', 'g2')[0], marks('weak', 'f6')[0]],
+        arrows: arrows('plan', 'c3d4 e4e5'),
       },
     ],
   },

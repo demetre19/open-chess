@@ -41,6 +41,42 @@ export const variations: SystemVariations = {
       },
     },
     {
+      id: 'exch-nf3',
+      line: 'd4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nf3',
+      name: l('Nf3: the quick setup', 'Cf3: preparación rápida'),
+      you: l(
+        'Your opponent completes the setup quickly with Nf3 instead of the slow Qc2 idea. Simplicity is your friend here.',
+        'Tu rival completa rápido la preparación con Cf3 en lugar de la lenta idea Dc2. La sencillez te favorece.',
+      ),
+      plan: l(
+        'You castle …O-O at once, then …Re8 and …Nf8 come next: your Carlsbad pieces regroup while theirs sit.',
+        'Enrocas …O-O al instante y luego vienen …Te8 y …Cf8: tus piezas Carlsbad se reagrupan mientras las suyas esperan.',
+      ),
+      planArrows: 'e8g8',
+      watch: l(
+        'Watch Rab1 and the b4–b5 minority roll. Your …a5 gains space before their pawns start moving.',
+        'Vigila Tab1 y el avance de minorías b4–b5. Tu …a5 gana espacio antes de que sus peones se muevan.',
+      ),
+    },
+    {
+      id: 'exch-qc2',
+      line: 'd4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Qc2',
+      name: l('Qc2: the slow squeeze', 'Dc2: la presión lenta'),
+      you: l(
+        'Your opponent plays the slow squeeze: Qc2 aims at h7 and keeps every option. Patience is the whole defence.',
+        'Tu rival juega la presión lenta: Dc2 apunta a h7 y conserva todas las opciones. La paciencia es toda la defensa.',
+      ),
+      plan: l(
+        'You castle …O-O, then …Re8 and …Nf8 regroup. After …Rab1 a5 your queenside holds and …Bd6, …Bg4 wait.',
+        'Enrocas …O-O y luego reagrupas con …Te8 y …Cf8. Tras …Tab1 a5 tu flanco dama aguanta y esperan …Ad6 y …Ag4.',
+      ),
+      planArrows: 'e8g8',
+      watch: l(
+        'Watch the minority attack: Rab1 then b4–b5. Your …a5 must come early — space first, tactics later.',
+        'Vigila el ataque de minorías: Tab1 y luego b4–b5. Tu …a5 debe llegar pronto: espacio primero, táctica después.',
+      ),
+    },
+    {
       id: 'harrwitz',
       line: 'd4 d5 c4 e6 Nc3 Nf6 Bf4',
       name: l('Bf4: Harrwitz, …c5 is free', 'Bf4: Harrwitz, …c5 es libre'),

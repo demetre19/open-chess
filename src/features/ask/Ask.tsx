@@ -8,7 +8,8 @@ import { LESSONS } from '../lessons/lessonData'
 import { after } from '../lessons/systems/build'
 import { TERM_BY_ID, termText } from '../glossary/lookup'
 import { GlossaryText } from '../glossary/GlossaryText'
-import { matchQuestion, CONFIDENT } from './match'
+import { matchQuestion, matchMeta, CONFIDENT } from './match'
+import { META_BY_ID, metaText } from './answers'
 
 /**
  * Ask: a chat-style question box over the glossary — every answer is a pre-written glossary
@@ -16,7 +17,7 @@ import { matchQuestion, CONFIDENT } from './match'
  * door to the same texts the glossary and the lessons already carry.
  */
 
-type Msg = { role: 'user'; text: string } | { role: 'bot'; ids: string[]; also: string[] } | { role: 'bot-none'; also: string[] }
+type Msg = { role: 'user'; text: string } | { role: 'bot'; ids: string[]; also: string[] } | { role: 'bot-meta'; id: string; also: string[] } | { role: 'bot-none'; also: string[] }
 
 /** popular first chips: big systems every learner asks about */
 const CHIP_IDS = ['london-system', 'sicilian-system', 'queens-gambit-system', 'fork']
@@ -71,6 +72,39 @@ function AnswerCard({ id, onGlossary }: { id: string; onGlossary: () => void }) 
           {t('glossary.more')}
         </Link>
       </div>
+    </div>
+  )
+}
+
+/** A hand-written answer about the app itself, rendered like an AnswerCard: bold-leading question, **bold** segments, link buttons. */
+function MetaAnswerCard({ id, onGlossary }: { id: string; onGlossary: () => void }) {
+  const lang = useSettings((s) => s.lang)
+  const meta = META_BY_ID.get(id)
+  if (!meta) return null
+  const tx = metaText(meta, lang)
+  return (
+    <div className="min-w-0">
+      <p className="font-extrabold">{tx.q}</p>
+      <p className="mt-1 text-sm leading-snug text-fg">
+        {tx.a.split(/\*\*(.+?)\*\*/g).map((seg, i) =>
+          i % 2 ? (
+            <strong key={i}>
+              <GlossaryText text={seg} />
+            </strong>
+          ) : (
+            <GlossaryText key={i} text={seg} />
+          ),
+        )}
+      </p>
+      {tx.links.length > 0 && (
+        <div className="mt-2 flex flex-wrap gap-1.5">
+          {tx.links.map((l) => (
+            <Link key={`${l.to}-${l.label}`} to={l.to} onClick={onGlossary} className="btn min-h-8 px-2.5 text-xs">
+              {l.label}
+            </Link>
+          ))}
+        </div>
+      )}
     </div>
   )
 }
@@ -145,7 +179,13 @@ export function AskHost() {
   const answer = (question: string) => {
     const hits = matchQuestion(question, lang)
     const confident = hits.filter((h) => h.score >= CONFIDENT)
+    const meta = matchMeta(question, lang).filter((h) => h.score >= CONFIDENT)[0]
     const userMsg: Msg = { role: 'user', text: question }
+    // a confident meta answer wins over the glossary when it scores at least as well (ties go to meta)
+    if (meta && (!confident.length || meta.score >= confident[0].score)) {
+      setMsgs((m) => [...m, userMsg, { role: 'bot-meta', id: meta.id, also: confident.slice(0, 2).map((h) => h.id) }])
+      return
+    }
     if (!confident.length) {
       setMsgs((m) => [...m, userMsg, { role: 'bot-none', also: CHIP_IDS.filter((id) => TERM_BY_ID.has(id)) }])
       return
@@ -230,6 +270,16 @@ export function AskHost() {
                 <div key={i} className="max-w-[92%] rounded-2xl rounded-tl-sm bg-panel-2 px-3 py-2 text-sm text-fg-2">
                   {t('ask.fallback')}
                   {chips(m.also)}
+                </div>
+              ) : m.role === 'bot-meta' ? (
+                <div key={i} className="max-w-[97%] rounded-2xl rounded-tl-sm bg-panel-2 px-3 py-2" data-testid="ask-answer">
+                  <MetaAnswerCard id={m.id} onGlossary={() => setOpen(false)} />
+                  {m.also.length > 0 && (
+                    <div className="mt-2 border-t border-line pt-1.5">
+                      <p className="text-[11px] font-bold uppercase tracking-wide text-fg-3">{t('ask.alsoAsk')}</p>
+                      {chips(m.also)}
+                    </div>
+                  )}
                 </div>
               ) : (
                 <div key={i} className="max-w-[97%] rounded-2xl rounded-tl-sm bg-panel-2 px-3 py-2" data-testid="ask-answer">
