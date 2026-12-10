@@ -24346,6 +24346,60 @@
         "plan": "Roszujesz i kończysz rozwój. Naciskaj centrum figurami; nie wymuszaj zdobycia piona, któremu ich wieża już zapobiega.",
         "watch": "Ich centrum nadal ma przestrzeń. Partia nie jest wygrana: użyj zdrowszej gry figur, zanim się skoordynują."
       }
+    },
+    "beat-caro-kann": {
+      "root": {
+        "you": "Grasz dwoma skoczkami: szybkie figury, presja w centrum i bez powolnej debaty o pionkach. Ich odpowiedź decyduje, czy ściskasz przestrzeń, czy karzesz ich chciwość.",
+        "plan": "Grasz e4, Sf3 i Sc3. Przeciw …dxe4 odbijaj aktywnie; przeciw …d4 cofnij się i podkopuj; przeciw …Gg4 pozostań solidny."
+      },
+      "pin": {
+        "name": "…Gg4: szpilka",
+        "you": "Przypinają twojego skoczka i mają nadzieję, że …Gxf3 uszkodzi twoje piony. Nie panikuj: goniec wcześnie opuścił stronę hetmańską.",
+        "plan": "Grasz Ge2, zachowując h3 w rezerwie. Po …e6 d4 i e5 dają twojemu skoczkowi silny posterunek.",
+        "watch": "…Gxf3 jest zawsze ich groźbą. Odbijaj spokojnie; zdwojone piony mniej liczą się niż twoje aktywne centrum."
+      },
+      "push": {
+        "name": "…d4: grabież przestrzeni",
+        "you": "Gonią twojego skoczka i zdobywają przestrzeń, ale pion staje się stałym celem. Twoje figury zyskują wokół niego wyraźne pola.",
+        "plan": "Cofasz się na Se2, a potem używasz c3 do ataku na wysuniętego piona. Odbijaj figurami tylko wtedy, gdy taktyka jest bezpieczna.",
+        "watch": "…c5 wspiera piona. Jeśli zbyt wcześnie poluzujesz napięcie, ich centrum przetrwa bez wyzwania."
+      },
+      "capture": {
+        "name": "…dxe4: główne bicie",
+        "you": "Biorą piona, którego zaoferowałeś. Teraz twój skoczek wraca do centrum z tempem i dociera na c5, d6 i f6.",
+        "plan": "Odbijasz Sxe4. Na …Gf5 odpowiadaj Sg3, a potem h4 zadaje gońcowi pytania, zanim twoje figury ruszą na centrum.",
+        "watch": "Ich następny rozwój wybiera linię: …Gf5 jest solidny, …Sd7 niedbały, a …Sf6 zaprasza taktykę na linii e."
+      },
+      "queen-guard": {
+        "name": "…Hd6: luźna obrona",
+        "you": "Bronią piona hetmanem, ale jest on odsłonięty, a skoczek na c6 jest przypięty. Twoje figury mogą czysto odzyskać piona.",
+        "plan": "Grasz Sexd4. Przypięty skoczek nie może odbić, więc wysunięty pion pada, a twoja przewaga w rozwoju rośnie.",
+        "watch": "Najpierw oblicz szpilkę. Jeśli skoczek z c6 naprawdę znowu broni d4, to samo bicie może stracić figurę."
+      },
+      "central-counter": {
+        "name": "…e5: luźny kontratak",
+        "you": "Kontratakują w centrum, ale zostawiają piona na e5 z niewielu obrońcami. Twój atak może ukarać luźnego piona i ich odsłoniętego hetmana.",
+        "plan": "Bijesz Sxe5. Jeśli odbiją, twój szach hetmanem albo taktyki centralne wykorzystają odsłoniętego króla i luźne figury.",
+        "watch": "To taktyka, a nie plan pozycyjny. Przeliczuj za każdym razem, gdy ich skoczek lub hetman zmieni obrońców e5."
+      },
+      "bishop-outside": {
+        "name": "…Gf5: dumny goniec",
+        "you": "Rozwijają gońca, zanim go zamkną — ideał Caro. Twój skoczek może go nękać, bo każde pole wokół niego jest luźne.",
+        "plan": "Grasz Sg3, potem h4 i Se5. Nie goń bezmyślnie: każde posunięcie pionem musi też zyskać tempo na gońcu.",
+        "watch": "…h6 daje gońcowi h7. Goniec wygląda tam na pasywnego, ale nie oddawaj strony królewskiej bez rozwoju."
+      },
+      "nd7-trap": {
+        "name": "…Sd7: pułapka mata",
+        "you": "Blokują własną obronę d6 swoim hetmanem. Jeśli skoczek potem trafi na f6 bez troski, twoje figury mogą natychmiast skończyć partię.",
+        "plan": "Grasz He2. Gdy …Sgf6 całkowicie blokuje hetmana, Sd6 to mat; w przeciwnym razie presja trzyma ich króla w dyskomforcie.",
+        "watch": "Mat działa tylko dlatego, że e8, d8 i linia hetmana są zablokowane. Nie ucz się ciosu na pamięć bez jego warunków."
+      },
+      "nf6-pressure": {
+        "name": "…Sf6: atak na skoczka",
+        "you": "Rozwijają się i atakują twojego centralnego skoczka. Wymiana wygląda naturalnie, ale twój hetman może użyć linii e, zanim ich król będzie bezpieczny.",
+        "plan": "Grasz He2. Po …Sxe4 Hxe4 szybko centralizuj i uważaj na taktyki na e6, d6 i nie-roszadowanego króla.",
+        "watch": "Ich król wciąż jest w centrum. Ciche posunięcia marnują sens: rozwijaj się z groźbami, zanim okno się zamknie."
+      }
     }
   }
 }

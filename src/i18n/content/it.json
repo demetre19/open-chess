@@ -24323,6 +24323,60 @@
         "plan": "Arrocca e completa lo sviluppo. Premi il centro con i pezzi; non forzare una presa di pedone che la loro torre ora impedisce.",
         "watch": "Il loro centro ha ancora spazio. La partita non è vinta: usa il tuo gioco di pezzi più sano prima che si coordinino."
       }
+    },
+    "beat-caro-kann": {
+      "root": {
+        "you": "Usi i due cavalli: pezzi rapidi, pressione centrale e niente lente discussioni di pedoni. La loro risposta decide se stringi o punisci la loro avidità.",
+        "plan": "Giochi e4, Cf3 e Cc3. Contro …dxe4 ricattura con attività; contro …d4 fai un passo indietro e mina; contro …Ag4 resta solido."
+      },
+      "pin": {
+        "name": "…Ag4: l'inchiodaggio",
+        "you": "Inchiodano il tuo cavallo e sperano che …Axf3 danneggi i tuoi pedoni. Non farti prendere dal panico: l'alfiere ha lasciato presto il lato di donna.",
+        "plan": "Giochi Ae2, tenendo h3 in riserva. Dopo …e6, d4 ed e5 danno al tuo cavallo un forte avamposto.",
+        "watch": "…Axf3 è sempre la loro minaccia. Ricattura con calma; i pedoni doppiati contano meno del tuo centro attivo."
+      },
+      "push": {
+        "name": "…d4: la conquista di spazio",
+        "you": "Inseguono il tuo cavallo e prendono spazio, ma il pedone diventa un bersaglio fisso. I tuoi pezzi ottengono case chiare intorno a esso.",
+        "plan": "Indietreggi con Ce2, poi usi c3 per attaccare il pedone avanzato. Ricattura con i pezzi solo quando la tattica è sicura.",
+        "watch": "…c5 sostiene il pedone. Se allenti troppo presto la tensione, il loro centro sopravvive senza sfida."
+      },
+      "capture": {
+        "name": "…dxe4: la cattura principale",
+        "you": "Prendono il pedone che hai offerto. Ora il tuo cavallo torna al centro con tempo e raggiunge c5, d6 e f6.",
+        "plan": "Ricatturi Cxe4. A …Af5 rispondi Cg3, poi h4 fa domande all'alfiere prima che i tuoi pezzi invadano il centro.",
+        "watch": "Il loro prossimo sviluppo sceglie la linea: …Af5 è solido, …Cd7 sciatto e …Cf6 invita la tattica sulla colonna e."
+      },
+      "queen-guard": {
+        "name": "…Dd6: difesa sciolta",
+        "you": "Difendono il pedone con la donna, ma lei è esposta e il cavallo in c6 è inchiodato. I tuoi pezzi possono riconquistare il pedone con pulizia.",
+        "plan": "Giochi Cexd4. Il cavallo inchiodato non può ricatturare, così il pedone avanzato cade e il tuo vantaggio di sviluppo cresce.",
+        "watch": "Calcola prima l'inchiodatura. Se il cavallo in c6 difende davvero di nuovo d4, la stessa cattura può perdere un pezzo."
+      },
+      "central-counter": {
+        "name": "…e5: il contrattacco sciolto",
+        "you": "Contrattaccano al centro ma lasciano il pedone in e5 con pochi difensori. Il tuo attacco può punire il pedone sciolto e la loro donna esposta.",
+        "plan": "Catturi Cxe5. Se ricatturano, lo scacco di donna o le tattiche centrali sfruttano il re esposto e i pezzi sciolti.",
+        "watch": "È una tattica, non un piano posizionale. Ricalcola ogni volta che il loro cavallo o la loro donna cambia i difensori di e5."
+      },
+      "bishop-outside": {
+        "name": "…Af5: l'alfiere orgoglioso",
+        "you": "Sviluppano l'alfiere prima di rinchiuderlo: l'ideale della Caro. Il tuo cavallo può infastidirlo perché ogni casa intorno è sciolta.",
+        "plan": "Giochi Cg3, poi h4 e Ce5. Non inseguire senza pensare: ogni spinta di pedone deve anche guadagnare tempo sull'alfiere.",
+        "watch": "…h6 dà h7 all'alfiere. L'alfiere sembra passivo lì, ma non regalare il tuo lato di re senza sviluppo."
+      },
+      "nd7-trap": {
+        "name": "…Cd7: la trappola di matto",
+        "you": "Bloccano la difesa di d6 della loro stessa donna. Se poi il cavallo va a f6 con sciatteria, i tuoi pezzi possono chiudere subito la partita.",
+        "plan": "Giochi De2. Quando …Cgf6 blocca del tutto la donna, Cd6 è matto; altrimenti la pressione tiene a disagio il loro re.",
+        "watch": "Il matto funziona solo perché e8, d8 e la linea della donna sono bloccati. Non imparare a memoria il colpo senza le sue condizioni."
+      },
+      "nf6-pressure": {
+        "name": "…Cf6: attacca il cavallo",
+        "you": "Si sviluppano e attaccano il tuo cavallo centrale. Lo scambio sembra naturale, ma la tua donna può usare la colonna e prima che il loro re sia al sicuro.",
+        "plan": "Giochi De2. Dopo …Cxe4 Dxe4, centralizza in fretta e osserva le tattiche in e6, d6 e sul re non arroccato.",
+        "watch": "Il loro re è ancora al centro. Le mosse tranquille sprecano l'idea: sviluppa con minacce prima che la finestra si chiuda."
+      }
     }
   }
 }
