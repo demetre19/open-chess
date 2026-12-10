@@ -63,14 +63,14 @@ const RL_MAIN_THEIR_NOTES = {
   11: l('Black gains queenside space and chases the bishop, but creates hooks on a6 and b5; Bb3 simply preserves the piece.', 'Las negras ganan espacio lateral y persiguen al alfil, pero crean ganchos en a6 y b5; Ab3 simplemente conserva la pieza.'),
   13: l('Black reinforces e5 and completes the shell, but remains less active; your next plan is c3 followed by d4.', 'Las negras refuerzan e5 y completan la coraza, pero siguen menos activas; tu próximo plan es c3 seguido de d4.'),
 }
-const RL_D4 = 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 d4 exd4 O-O Be7 Re1 b5 Bb3 d6 c3 dxc3 Nxc3 O-O'
+const RL_D4 = 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 d4 exd4 Re1 Be7 Bb3 d6 c3 dxc3 Nxc3 O-O'
 const RL_D4_NOTES = {
   0: l('e4 claims the centre first.', 'e4 ocupa primero el centro.'),
   2: l('Nf3 develops while attacking e5.', 'Cf3 desarrolla mientras ataca e5.'),
   4: l('Bb5 pins the defender of the central pawn.', 'Ab5 clava al defensor del peón central.'),
   6: l('Ba4 keeps the bishop and the pressure.', 'Aa4 conserva el alfil y la presión.'),
-  8: l('d4 strikes at once. You offer central tension — and sometimes a pawn — for open lines and speed.', 'd4 golpea de inmediato. Ofreces tensión central, y a veces un peón, por líneas abiertas y velocidad.'),
-  10: l('Castle before counting pawns. Development and king safety are the price of the central break.', 'Enroca antes de contar peones. El desarrollo y la seguridad del rey son el precio de la ruptura central.'),
+  8: l('Castle first, then strike. The Marshall move order keeps the central break honest.', 'Enroca primero y luego golpea. El orden Marshall mantiene honesta la ruptura central.'),
+  10: l('d4 strikes at once. You offer central tension — and sometimes a pawn — for open lines and speed.', 'd4 golpea de inmediato. Ofreces tensión central, y a veces un peón, por líneas abiertas y velocidad.'),
   12: l('Re1 centralizes the rook and reinforces e4. The open file matters more than the pawn on d4.', 'Te1 centraliza la torre y refuerza e4. La columna abierta importa más que el peón de d4.'),
   14: l('Bb3 preserves the Spanish bishop again, still aiming into Black’s kingside.', 'Ab3 conserva otra vez al alfil español, apuntando aún hacia el rey negro.'),
   16: l('c3 undermines the advanced pawn instead of chasing it with the queen. Make Black prove the extra pawn.', 'c3 socava el peón avanzado en vez de perseguirlo con la dama. Haz que las negras demuestren su peón extra.'),
@@ -81,9 +81,9 @@ const RL_D4_THEIR_NOTES = {
   3: l('Black develops and defends e5, but the knight steps onto the pinning square; Bb5 uses it at once.', 'Las negras desarrollan y defienden e5, pero el caballo entra en la casilla de clavada; Ab5 lo usa enseguida.'),
   5: l('Black asks the bishop a question and gains queenside space; Ba4 refuses to release the pressure.', 'Las negras preguntan al alfil y ganan espacio lateral; Aa4 se niega a soltar la presión.'),
   7: l('Black attacks e4 before castling, so your d4 must be a decision rather than a habit.', 'Las negras atacan e4 antes de enrocar, así que tu d4 debe ser una decisión y no una costumbre.'),
-  9: l('Black wins a pawn and reduces the centre, but opens lines while behind in development; castling is your answer.', 'Las negras ganan un peón y reducen el centro, pero abren líneas estando atrasadas en desarrollo; enrocar es tu respuesta.'),
-  11: l('Black develops toward safety and keeps the extra pawn, but the queenside pieces remain asleep; Re1 increases the central pressure.', 'Las negras desarrollan hacia la seguridad y conservan el peón, pero el flanco de dama sigue dormido; Te1 aumenta la presión central.'),
-  13: l('Black chases the bishop and grabs space, yet spends another pawn move; Bb3 keeps your attacking piece.', 'Las negras persiguen al alfil y ganan espacio, pero gastan otra jugada de peón; Ab3 conserva tu pieza de ataque.'),
+  9: l('Black grabs e4 with the knight — the Marshall pawn. Now d4 strikes back in the centre.', 'Las negras toman e4 con el caballo: el peón Marshall. Ahora d4 golpea en el centro.'),
+  11: l('Black wins a pawn and reduces the centre, but opens lines while behind in development; castling is your answer.', 'Las negras ganan un peón y reducen el centro, pero abren líneas estando atrasadas en desarrollo; enrocar es tu respuesta.'),
+  13: l('Black develops toward safety and keeps the extra pawn, but the queenside pieces remain asleep; Re1 increases the central pressure.', 'Las negras desarrollan hacia la seguridad y conservan el peón, pero el flanco de dama sigue dormido; Te1 aumenta la presión central.'),
   15: l('Black reinforces e5 and prepares castling, but remains cramped; c3 attacks the pawn that is trying to hold the centre.', 'Las negras refuerzan e5 y preparan el enroque, pero siguen apretadas; c3 ataca el peón que intenta mantener el centro.'),
   17: l('Black grabs a second pawn for a moment, but allows your knight into the centre with tempo.', 'Las negras toman un segundo peón por un momento, pero permiten que tu caballo entre al centro con tiempo.'),
   19: l('Black finally castles and keeps material balance near, but your development and central squares tell the real story.', 'Las negras por fin enrocan y se acercan al equilibrio material, pero tu desarrollo y tus casillas centrales cuentan la verdadera historia.'),

@@ -16554,8 +16554,8 @@
           "2": "Cf3 développe tout en attaquant e5.",
           "4": "Fb5 cloue le défenseur du pion central.",
           "6": "Fa4 garde le fou et la pression.",
-          "8": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
-          "10": "Roquez avant de compter les pions. Le développement et la sécurité du roi sont le prix de la rupture centrale.",
+          "8": "Roquez d’abord, puis frappez. L’ordre Marshall garde la rupture centrale honnête.",
+          "10": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
           "12": "Te1 centralise la tour et renforce e4. La colonne ouverte compte plus que le pion en d4.",
           "14": "Fb3 préserve encore le fou espagnol, visant toujours le côté roi des Noirs.",
           "16": "c3 mine le pion avancé au lieu de le chasser avec la dame. Obligez les Noirs à prouver le pion supplémentaire.",
@@ -16566,8 +16566,8 @@
           "2": "Cf3 développe tout en attaquant e5.",
           "4": "Fb5 cloue le défenseur du pion central.",
           "6": "Fa4 garde le fou et la pression.",
-          "8": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
-          "10": "Roquez avant de compter les pions. Le développement et la sécurité du roi sont le prix de la rupture centrale.",
+          "8": "Roquez d’abord, puis frappez. L’ordre Marshall garde la rupture centrale honnête.",
+          "10": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
           "12": "Te1 centralise la tour et renforce e4. La colonne ouverte compte plus que le pion en d4.",
           "14": "Fb3 préserve encore le fou espagnol, visant toujours le côté roi des Noirs.",
           "16": "c3 mine le pion avancé au lieu de le chasser avec la dame. Obligez les Noirs à prouver le pion supplémentaire.",
@@ -16618,9 +16618,9 @@
           "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
           "5": "Les Noirs posent une question au fou et gagnent de l’espace à la dame ; Fa4 refuse de relâcher la pression.",
           "7": "Les Noirs attaquent e4 avant le roque, donc votre d4 doit être une décision plutôt qu’une habitude.",
-          "9": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
-          "11": "Les Noirs développent vers la sécurité et gardent le pion supplémentaire, mais les pièces à la dame restent endormies ; Te1 augmente la pression centrale.",
-          "13": "Les Noirs chassent le fou et gagnent de l’espace, pourtant dépensent encore un coup de pion ; Fb3 garde votre pièce d’attaque.",
+          "9": "Les Noirs saisissent e4 avec le cavalier : le pion Marshall. Maintenant d4 riposte au centre.",
+          "11": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
+          "13": "Les Noirs développent vers la sécurité et gardent le pion supplémentaire, mais les pièces à la dame restent endormies ; Te1 augmente la pression centrale.",
           "15": "Les Noirs renforcent e5 et préparent le roque, mais restent à l’étroit ; c3 attaque le pion qui essaie de tenir le centre.",
           "17": "Les Noirs saisissent un second pion pour un moment, mais permettent à votre cavalier d’entrer au centre avec tempo.",
           "19": "Les Noirs roquent enfin et gardent le matériel proche de l’équilibre, mais votre développement et vos cases centrales racontent la vraie histoire."
@@ -16630,9 +16630,9 @@
           "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
           "5": "Les Noirs posent une question au fou et gagnent de l’espace à la dame ; Fa4 refuse de relâcher la pression.",
           "7": "Les Noirs attaquent e4 avant le roque, donc votre d4 doit être une décision plutôt qu’une habitude.",
-          "9": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
-          "11": "Les Noirs développent vers la sécurité et gardent le pion supplémentaire, mais les pièces à la dame restent endormies ; Te1 augmente la pression centrale.",
-          "13": "Les Noirs chassent le fou et gagnent de l’espace, pourtant dépensent encore un coup de pion ; Fb3 garde votre pièce d’attaque.",
+          "9": "Les Noirs saisissent e4 avec le cavalier : le pion Marshall. Maintenant d4 riposte au centre.",
+          "11": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
+          "13": "Les Noirs développent vers la sécurité et gardent le pion supplémentaire, mais les pièces à la dame restent endormies ; Te1 augmente la pression centrale.",
           "15": "Les Noirs renforcent e5 et préparent le roque, mais restent à l’étroit ; c3 attaque le pion qui essaie de tenir le centre.",
           "17": "Les Noirs saisissent un second pion pour un moment, mais permettent à votre cavalier d’entrer au centre avec tempo.",
           "19": "Les Noirs roquent enfin et gardent le matériel proche de l’équilibre, mais votre développement et vos cases centrales racontent la vraie histoire."
@@ -17456,6 +17456,279 @@
           "b5 : attaquez le fou tout en ignorant le centre"
         ]
       }
+    },
+    "petroff-setup": {
+      "title": "Construisez la Petroff dès le premier coup",
+      "intro": "La Petroff ne défend pas e5 : elle contre-attaque e4. Construisez le répertoire à la main : la ligne moderne principale, le coup 3.d4 et la réponse …Fb4 à 3.Cc3, dans les ordres de coups exacts auxquels Dhopade fait confiance.",
+      "steps": [
+        "Voici la coque Petroff contre la ligne moderne principale : cavaliers échangés, fou en e7, roi en sécurité en g8, et votre cavalier redirigé vers c5. Les Blancs ont la vitesse et la paire de fous ; vous avez la structure plus saine et le final. Construisez-la maintenant vous-même.",
+        "Jouez la ligne moderne principale contre 3.Cxe5 : suivez les flèches et les raisons, l’ordre des coups d’abord.",
+        "Maintenant de mémoire. Mêmes coups, même chronométrage, sans flèches.",
+        "Les Blancs viennent de prendre en e5. Pourquoi 3…d6 doit-il venir avant toute capture en e4 ?",
+        "Les Blancs offrent l’échange de cavaliers avec 5.Cc3. Pourquoi Dhopade prend-il avec …Cxc3 au lieu de reculer ?",
+        "Les Blancs frappent le centre avec 3.d4. Suivez les flèches : Dhopade riposte avec …Cxe4 !.",
+        "La ligne principale 3.d4 de mémoire : …Cxe4, …d5, échangez les cavaliers, et le coup …c5 !.",
+        "Les Blancs recapturent avec le fou à la place. De mémoire : même rupture …c5, développement plus calme.",
+        "Les Blancs choisissent le classique 5.d4. De mémoire : construisez la tabiya avec …d5, …Fd6, le roque et …c6.",
+        "Les Blancs invitent les Quatre Cavaliers avec 3.Cc3. De mémoire : restez un joueur Petroff avec …Fb4 !?.",
+        "Vous avez reconstruit la Petroff de cinq façons. La constante est l’ordre des coups : …Cf6 contre-attaque, …d6 questionne d’abord le cavalier, …Cxe4 seulement ensuite. Contre 3.d4 vous frappez quand même avec …Cxe4 ! ; contre 3.Cc3 vous restez vous-même avec …Fb4 !?."
+      ],
+      "why": {
+        "3": "La capture prématurée est le plus vieux désastre Petroff : 3…Cxe4?? 4.De2 ! attaque le cavalier, et une défense négligente entre dans Cc6+, un échec découvert qui gagne la dame noire. Questionnez d’abord le cavalier, puis prenez : …d6, Cf3, …Cxe4, toujours dans cet ordre.",
+        "4": "La ligne moderne principale est un marché : les Blancs obtiennent un développement rapide et le long roque, les Noirs obtiennent les pions c doublés comme atout permanent de fin de partie. Lutter pour garder le cavalier avec …Cf6 ou …Cc5 aide seulement la vitesse des Blancs à compter."
+      },
+      "options": {
+        "3": [
+          "Le cavalier doit être questionné d’abord : saisir e4 immédiatement entre dans De2 avec un échec découvert mortel",
+          "…d6 prépare …Fe7, terminant le développement avant qu’un pion ne puisse être pris",
+          "…d6 gagne un tempo parce que le cavalier n’a aucune bonne case de retraite"
+        ],
+        "4": [
+          "L’échange gagne une pièce parce que le cavalier c3 est cloué au roi blanc",
+          "Reculer gaspille du temps ; échanger double les pions c des Blancs et donne aux Noirs la structure plus saine pour chaque final",
+          "Il prépare une rupture …d5 immédiate, saisissant le centre avant que les Blancs ne puissent roquer"
+        ]
+      },
+      "notes": {
+        "1": {
+          "1": "Miroitez le pion central. La Petroff commence en symétrie, mais c’est vous qui choisissez le combat.",
+          "3": "Contre-attaquez e4 au lieu de défendre e5. Ce coup de cavalier est l’âme de la Petroff.",
+          "5": "Questionnez d’abord le cavalier. …d6 doit venir avant la capture en e4 : l’ordre est toute l’ouverture.",
+          "7": "Maintenant prenez e4. Avec le cavalier blanc de retour en f3, la capture est sûre et égale.",
+          "9": "Échangez au lieu de reculer. Les pions c doublés sont votre atout de fin de partie à long terme.",
+          "11": "Développez le fou en e7 et préparez le petit roque. Solide ici est fort, pas passif.",
+          "13": "Roquez petit. Quoi que préparent les Blancs, votre roi appartient à g8 dans ce système.",
+          "15": "Redirigez le cavalier de dame via d7. Son prochain saut dépend de l’endroit où les Blancs placent le fou.",
+          "17": "Avec le fou en f4, …Cc5 est la bonne route : active, centrale, et frappant le camp des Blancs."
+        },
+        "2": {
+          "1": "Miroitez le pion central. La Petroff commence en symétrie, mais c’est vous qui choisissez le combat.",
+          "3": "Contre-attaquez e4 au lieu de défendre e5. Ce coup de cavalier est l’âme de la Petroff.",
+          "5": "Questionnez d’abord le cavalier. …d6 doit venir avant la capture en e4 : l’ordre est toute l’ouverture.",
+          "7": "Maintenant prenez e4. Avec le cavalier blanc de retour en f3, la capture est sûre et égale.",
+          "9": "Échangez au lieu de reculer. Les pions c doublés sont votre atout de fin de partie à long terme.",
+          "11": "Développez le fou en e7 et préparez le petit roque. Solide ici est fort, pas passif.",
+          "13": "Roquez petit. Quoi que préparent les Blancs, votre roi appartient à g8 dans ce système.",
+          "15": "Redirigez le cavalier de dame via d7. Son prochain saut dépend de l’endroit où les Blancs placent le fou.",
+          "17": "Avec le fou en f4, …Cc5 est la bonne route : active, centrale, et frappant le camp des Blancs."
+        },
+        "5": {
+          "1": "Miroitez le pion central et attendez de voir le troisième coup des Blancs.",
+          "3": "Contre-attaquez e4. Contre 3.d4 vous jouez toujours la Petroff, pas une défense passive.",
+          "5": "Frappez le cavalier en e4 avant que le centre des Blancs ne se consolide. Le choix de Dhopade : jamais le passif …exd4.",
+          "7": "Ancrez le cavalier avec …d5. Si les Blancs capturent en passant, vous développez avec tempo.",
+          "9": "Échangez le cavalier défiant plutôt que de reculer. Votre structure reste saine et compacte.",
+          "11": "Frappez la chaîne de pions blanche avec …c5 ! avant que les Blancs ne consolident. C’est le coup clé de toute la ligne.",
+          "13": "Poussez au-delà avec …d4 quand les Blancs serrent avec c4. Vous gagnez de l’espace à vos conditions.",
+          "15": "Développez le cavalier avec pression centrale. Le pion e5 est maintenant une cible permanente.",
+          "17": "Terminez le développement. Vos plans incluent …Fg4 ou …Fe6, …Dd7 et parfois même le long roque."
+        },
+        "6": {
+          "1": "Miroitez le pion central et attendez de voir le troisième coup des Blancs.",
+          "3": "Contre-attaquez e4. Contre 3.d4 vous jouez toujours la Petroff, pas une défense passive.",
+          "5": "Frappez le cavalier en e4 avant que le centre des Blancs ne se consolide. Le choix de Dhopade : jamais le passif …exd4.",
+          "7": "Ancrez le cavalier avec …d5. Si les Blancs capturent en passant, vous développez avec tempo.",
+          "9": "Échangez le cavalier défiant plutôt que de reculer. Votre structure reste saine et compacte.",
+          "11": "Frappez la chaîne de pions blanche avec …c5 ! avant que les Blancs ne consolident. C’est le coup clé de toute la ligne.",
+          "13": "Poussez au-delà avec …d4 quand les Blancs serrent avec c4. Vous gagnez de l’espace à vos conditions.",
+          "15": "Développez le cavalier avec pression centrale. Le pion e5 est maintenant une cible permanente.",
+          "17": "Terminez le développement. Vos plans incluent …Fg4 ou …Fe6, …Dd7 et parfois même le long roque."
+        },
+        "7": {
+          "1": "Miroitez le pion central.",
+          "3": "Contre-attaquez e4 avec le cavalier.",
+          "5": "Frappez en e4 avant que le centre ne se consolide.",
+          "7": "Ancrez le cavalier avec …d5.",
+          "9": "Échangez le cavalier défiant au lieu de reculer.",
+          "11": "Développez tranquillement. La recapture du fou est passive : vous pouvez vous permettre le développement le plus calme.",
+          "13": "Frappez le centre avec …c5 quand même. La rupture est le thème de chaque ligne 3.d4, avec ou sans la dame en d2.",
+          "15": "Développez vers le centre. Le pion e5 et la case d4 sont vos cibles permanentes."
+        },
+        "8": {
+          "1": "Miroitez le pion central.",
+          "3": "Contre-attaquez e4 avec le cavalier.",
+          "5": "Questionnez d’abord le cavalier e5 : toujours avant de prendre en e4.",
+          "7": "Maintenant la capture est sûre. Prenez e4.",
+          "9": "Accueillez le centre classique des Blancs avec votre propre ancre. …d5 soutient le cavalier et revendique votre part.",
+          "11": "Développez le fou activement. Il vise le côté roi pendant que votre cavalier reste planté en e4.",
+          "13": "Roquez vers la tabiya. Les deux camps connaissent cette position : les plans la décident.",
+          "15": "Soutenez d5 avec …c6. Solide, souple, et prêt pour …Ca6 ou …Ff5 selon les Blancs."
+        },
+        "9": {
+          "1": "Miroitez le pion central.",
+          "3": "Contre-attaquez e4 avec le cavalier.",
+          "5": "Restez un joueur Petroff : …Fb4 !? cloue, prépare un roque rapide et évite entièrement les Quatre Cavaliers.",
+          "7": "Roquez immédiatement. Le pion e5 est un prêt : vous le récupérerez dans quelques coups.",
+          "9": "Placez la tour sur la colonne e. Le cavalier en e5 est cloué sur la colonne du roi et doit reculer.",
+          "11": "Abandonnez la paire de fous pour récupérer le pion. La structure à la dame des Blancs paie le prix.",
+          "13": "Récupérez le pion e4. Le matériel est égal et votre structure est la plus saine.",
+          "15": "Postez le pion d sur une case sombre pour compléter votre fou restant. Le cavalier de b8 viendra en d7."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion du roi ; vous répondez symétriquement avant de contre-attaquer.",
+          "2": "Les Blancs développent et attaquent e5, espérant une défense passive ; votre …Cf6 ignore la menace.",
+          "4": "Les Blancs saisissent le pion e5 : le test critique de la Petroff. Votre …d6 doit questionner le cavalier immédiatement.",
+          "6": "Le cavalier recule en f3 et la tension de la colonne e se dégage ; seulement maintenant …Cxe4 est sûr pour vous.",
+          "8": "Les Blancs choisissent la ligne moderne principale : échangez le cavalier, développez vite et roquez long.",
+          "10": "Les Blancs acceptent des pions c doublés en échange de la vitesse : fous rapides, Dd2 et long roque.",
+          "12": "Le fou vient en f4 en visant c7 et en soutenant le long roque ; votre cavalier répond avec la route c5.",
+          "14": "Les Blancs connectent les tours et préparent le roque côté dame, parfois avec des idées Fh6.",
+          "16": "Les Blancs roquent long et déclarent la course de côtés opposés ; votre contre-jeu viendra à la dame avec …c5."
+        },
+        "2": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion du roi ; vous répondez symétriquement avant de contre-attaquer.",
+          "2": "Les Blancs développent et attaquent e5, espérant une défense passive ; votre …Cf6 ignore la menace.",
+          "4": "Les Blancs saisissent le pion e5 : le test critique de la Petroff. Votre …d6 doit questionner le cavalier immédiatement.",
+          "6": "Le cavalier recule en f3 et la tension de la colonne e se dégage ; seulement maintenant …Cxe4 est sûr pour vous.",
+          "8": "Les Blancs choisissent la ligne moderne principale : échangez le cavalier, développez vite et roquez long.",
+          "10": "Les Blancs acceptent des pions c doublés en échange de la vitesse : fous rapides, Dd2 et long roque.",
+          "12": "Le fou vient en f4 en visant c7 et en soutenant le long roque ; votre cavalier répond avec la route c5.",
+          "14": "Les Blancs connectent les tours et préparent le roque côté dame, parfois avec des idées Fh6.",
+          "16": "Les Blancs roquent long et déclarent la course de côtés opposés ; votre contre-jeu viendra à la dame avec …c5."
+        },
+        "5": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion du roi ; vous répondez symétriquement avant de contre-attaquer.",
+          "2": "Les Blancs développent et attaquent e5, espérant une défense passive ; votre …Cf6 ignore la menace.",
+          "4": "Les Blancs frappent le centre directement au lieu de prendre en e5 ; le relâchement permet votre …Cxe4.",
+          "6": "Les Blancs ferment le centre et gardent un avantage d’espace ; votre …d5 ancre le cavalier en e4.",
+          "8": "Le cavalier défie votre avant-poste e4 sans rien affaiblir ; l’échanger est la réponse propre.",
+          "10": "Les Blancs recapturent avec la dame et gardent les deux fous, mais n’ont pas le temps de consolider contre …c5 !.",
+          "12": "Les Blancs serrent avec c4 et gagnent de l’espace ; votre poussée …d4 prend la structure à vos conditions.",
+          "14": "Le fou se développe activement, visant h7 et couvrant e4 ; vous construisez simplement autour de lui.",
+          "16": "Les Blancs roquent petit et terminent la coque ; votre …Fe7 complète une position solide et riche en cibles."
+        },
+        "6": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion du roi ; vous répondez symétriquement avant de contre-attaquer.",
+          "2": "Les Blancs développent et attaquent e5, espérant une défense passive ; votre …Cf6 ignore la menace.",
+          "4": "Les Blancs frappent le centre directement au lieu de prendre en e5 ; le relâchement permet votre …Cxe4.",
+          "6": "Les Blancs ferment le centre et gardent un avantage d’espace ; votre …d5 ancre le cavalier en e4.",
+          "8": "Le cavalier défie votre avant-poste e4 sans rien affaiblir ; l’échanger est la réponse propre.",
+          "10": "Les Blancs recapturent avec la dame et gardent les deux fous, mais n’ont pas le temps de consolider contre …c5 !.",
+          "12": "Les Blancs serrent avec c4 et gagnent de l’espace ; votre poussée …d4 prend la structure à vos conditions.",
+          "14": "Le fou se développe activement, visant h7 et couvrant e4 ; vous construisez simplement autour de lui.",
+          "16": "Les Blancs roquent petit et terminent la coque ; votre …Fe7 complète une position solide et riche en cibles."
+        },
+        "7": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion du roi.",
+          "2": "Les Blancs développent et attaquent e5.",
+          "4": "Les Blancs frappent le centre directement avec d4.",
+          "6": "Les Blancs ferment le centre et gardent un avantage d’espace.",
+          "8": "Le cavalier défie votre avant-poste e4.",
+          "10": "Les Blancs recapturent avec le fou : plus tranquille que Dxd2 mais bien moins testant.",
+          "12": "Le fou vise votre côté roi ; ripostez au centre avant le roque des Blancs.",
+          "14": "Les Blancs renforcent d4 avec c3 ; continuez à développer avec pression centrale."
+        },
+        "8": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion du roi.",
+          "2": "Les Blancs développent et attaquent e5.",
+          "4": "Les Blancs saisissent le pion e5 : le test critique.",
+          "6": "Le cavalier recule et la colonne e se dégage.",
+          "8": "Les Blancs choisissent la ligne principale classique, construisant un centre complet au lieu d’échanger les cavaliers.",
+          "10": "Le fou se développe activement et vise votre cavalier e4.",
+          "12": "Les Blancs sécurisent le roi avant de presser avec c4.",
+          "14": "Les Blancs questionnent votre centre avec c4 ; …c6 est la réponse solide qui tient tout ensemble."
+        },
+        "9": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion du roi.",
+          "2": "Les Blancs développent et attaquent e5.",
+          "4": "Les Blancs invitent les Quatre Cavaliers ; votre …Fb4 décline l’invitation.",
+          "6": "Les Blancs saisissent le pion e5 mais ne peuvent pas le tenir : vos pièces pointent déjà la colonne e.",
+          "8": "Le fou défend et prépare le roque pendant que le cavalier est attaqué.",
+          "10": "Le cavalier retombe en d3, visant toujours votre fou ; vous échangez à vos conditions.",
+          "12": "Les Blancs acceptent des pions c doublés et gardent les deux fous en compensation.",
+          "14": "Les Blancs roquent et comptent sur la paire de fous ; votre meilleure structure et vos cases claires sont votre réponse."
+        }
+      }
+    },
+    "petroff-plans": {
+      "title": "Contre-jeu dans les structures Petroff",
+      "intro": "La Petroff est une ouverture de contre-attaquant. Apprenez où appartient le cavalier contre chaque structure blanche, comment fonctionne l’offensive à la dame, et quelles ruptures de pions transforment le solide en supérieur.",
+      "steps": [
+        "Le diagramme de contre-jeu de la ligne moderne principale. …c5 prend la case d4 et l’espace à la dame, puis …Da5, …Tb8 et …b5 construisent l’offensive contre le roi blanc. La paire de fous des Blancs semble jolie : votre structure joue la partie la plus longue.",
+        "La route du cavalier dépend du fou des Blancs. Contre Af4, le cavalier saute en c5, actif et central. Contre Ae3, il revient en f6 à la place, soutenant …c5 et restant souple. Même système, sauts différents : lisez le fou.",
+        "Les Blancs ont roqué long. Quel est le plan principal de contre-jeu des Noirs dans cette structure ?",
+        "Rb1 semble un coup d’attente utile, mais c’est le signal : …b5 ! frappe immédiatement. Si les Blancs prennent le pion, …Fe6 menace …Fxa2+ et la montée de la tour …Tb8 maintient l’attaque en marche. La vitesse de développement bat le matériel ici.",
+        "Lancez l’offensive à la dame, puis amenez la tour derrière le pion.",
+        "Contre 3.d4, le coup …c5 ! définit le jeu des Noirs. Si les Blancs serrent avec c4, vous poussez …d4 et prenez de l’espace ; puis …h6, …Fe6 ou …Fg4, …Dd7 et parfois même le long roque avec …g5 : la Petroff peut aussi attaquer.",
+        "Quand les Blancs gardent le fou avec Fd3 et ferment avec dxe5, le cavalier atterrit en c5 avec tempo. Restez solide, échangez-le contre le fou d3 quand il est offert, puis la rupture opportune …f6 ouvre la position exactement quand vos pièces sont prêtes.",
+        "Les Blancs pressent votre cavalier e4 avec Dc2. Dhopade joue 9…Ca6 !, en l’ignorant. Pourquoi le sacrifice de pion est-il sain ?",
+        "Le Gambit Cochrane : les Blancs donnent un cavalier pour deux pions et la marche de votre roi. Prenez-le au sérieux mais sans peur : accueillez 5.d4 et 5.Cc3 avec …c5 !, empêchant le centre rêvé des pions en d4, e4 et f4. Le matériel parlera plus tard."
+      ],
+      "why": {
+        "2": "Le roque de côtés opposés signifie attaquer là où vit le roi ennemi. …c5 contrôle déjà d4 ; la dame glisse en a5, la tour soutient le pion b, et …b5-b4 arrive vite. La même idée punit les coups lâches comme Fxb5 avec …Fe6 et des idées …Fxa2.",
+        "4": "…b5 ! est le coup Dhopade : la réponse exacte à Rb1. Après …Tb8, la colonne b est une autoroute, …b4 arrive, et les Blancs doivent déjà penser à la défense au lieu de l’attaque côté roi planifiée.",
+        "7": "La dame des Blancs finit exposée sur la colonne e : …Te8 gagne un tempo, …Cb4 la frappe encore, et les pièces actives des Noirs compensent largement le pion. Retenez l’idée : l’acceptation cupide est exactement ce que la Petroff punit."
+      },
+      "options": {
+        "2": [
+          "Une tempête de pions côté roi avec …f5 et …g5, attaquant directement le roi blanc",
+          "Une expansion à la dame avec …Da5, …Tb8 et …b5 : le roi blanc y vit",
+          "Une rupture …d5 immédiate, ouvrant le centre avant le développement des Blancs"
+        ],
+        "7": [
+          "Le cavalier a6 capturera en c4, donc les Blancs ne peuvent jamais vraiment prendre en e4",
+          "Un développement rapide bat le pion : après Fxe4 dxe4 Dxe4, les Noirs ripostent avec …Te8 et …Cb4, récupérant le pion avec l’initiative",
+          "Le cavalier est en fait immunisé parce que le capturer perd le pion c4"
+        ]
+      }
+    },
+    "petroff-traps": {
+      "title": "Pièges Petroff et punitions",
+      "intro": "La Petroff punit la cupidité et les mauvais ordres de coups, des deux côtés. Apprenez pourquoi la capture prématurée perd, comment écraser le gambit 3.Ac4, et l’échec découvert dans lequel vous ne devez jamais entrer.",
+      "steps": [
+        "Le plus vieux avertissement Petroff. Si vous saisissez e4 avant de questionner le cavalier : 3…Cxe4??, les Blancs jouent 4.De2 !, attaquant votre cavalier pendant que la colonne e est un pistolet chargé. La retraite négligente …Cf6?? perd la dame sur un échec découvert. N’apprenez jamais cela à vos dépens.",
+        "Les Noirs ont saisi e4 trop tôt et les Blancs ont joué De2. Que se passe-t-il après le négligent 4…Cf6??",
+        "Jouez la punition vous-même, pour ne jamais y entrer. Les Noirs viennent de reculer …Cf6?? : frappez.",
+        "Quand les Blancs copient l’Italienne avec 3.Ac4?!, remerciez-les et prenez le pion central. Le gambit 4.Cc3 Cxc3 5.dxc3 est le seul essai challengant, et la réponse de Dhopade est un coup clé précis.",
+        "Les Blancs ont ouvert la colonne d et visent f7. Pourquoi 5…f6 ! doit-il venir avant tout coup de développement ?",
+        "Jouez la punition exacte : sécurisez d’abord f7, puis développez.",
+        "La punition complète de mémoire : prenez le pion, acceptez le gambit, et jouez le clé …f6 ! avant de développer.",
+        "Les Blancs ont saisi en f7 avec le cavalier : cupide et prématuré. Réfutez-le immédiatement.",
+        "Le fou attaque votre cavalier e4 et bloque son propre pion d. Répondez avec le coup audacieux de Dhopade.",
+        "Vous pouvez connaître ceci sous le nom de Gambit Stafford : une arme piégeuse d’internet. Il est objectivement mauvais, et le répertoire de Dhopade n’y touche jamais : les Blancs le réfutent avec des coups précis et tranquilles. La réponse Petroff saine ici est toujours 3…d6. Les pièges sont pour vos adversaires, pas pour vous en dépendre."
+      ],
+      "why": {
+        "1": "Une fois les deux cavaliers partis de la colonne e, la dame blanche en e2 voit le roi noir en e8 : échec. Le cavalier atterrissant en c6 attaque simultanément la dame en d8, et aucun blocage ne la sauve. C’est pourquoi …d6 vient toujours en premier.",
+        "2": "Cc6+ ! est un échec découvert : la dame blanche tire le long de la colonne e pendant que le cavalier attaque la dame en d8. Bloquer avec …Fe7 ne change rien : le cavalier prend la dame, et même la recapture du roi laisse les Blancs une pièce pour une dame devant. Retenez le mécanisme ; craignez-le en tant que Noirs.",
+        "4": "Tout le gambit vise f7. Développer d’abord entre directement dans Cg5, quand le point f7 s’effondre. …f6 ! garde le pion e5 défendu, ferme la route du cavalier vers g5, et seulement alors les Noirs développent : simplement un pion devant.",
+        "5": "…f6 ! est le coup clé de toute la ligne. Avec e5 couvert et Cg5 impossible, …Cc6 se développe en sécurité : les Noirs gardent le pion central supplémentaire et un avantage clair dans chaque variante.",
+        "7": "…De7 ! est un échec et une attaque sur le cavalier en même temps : la colonne e ouverte est le point. Les Blancs doivent répondre à l’échec, et alors le cavalier en f7 tombe simplement. La cupidité en f7 perd sur-le-champ.",
+        "8": "…d5 ! garde audacieusement le cavalier en e4 : le pion le défend. Le plan des Blancs c3, Fc2 et d4 prend bien trop longtemps, et après …Fe7, c’est vous qui dictez le jeu. Dhopade préfère ce coup là où d’autres ne font que reculer."
+      },
+      "options": {
+        "1": [
+          "Les Blancs gagnent un pion après Dxe4, mais les Noirs gardent une position jouable",
+          "Rien : le cavalier est simplement de retour et la position est égale à nouveau",
+          "Cc6+ : un échec découvert de la dame blanche pendant que le cavalier attaque d8 : la dame noire est perdue"
+        ],
+        "4": [
+          "Parce que …f6 attaque la case e4 et prépare une rupture …d5 ultérieure au centre",
+          "Parce que 5…d6?? ou 5…Cc6?? permettent Cg5 avec un désastre en f7 : …f6 couvre e5 et tue l’idée dès la naissance",
+          "Parce que le pion f doit libérer f7 pour le roi, qui roquera à la main plus tard"
+        ]
+      },
+      "notes": {
+        "6": {
+          "1": "Miroitez le pion central.",
+          "3": "Contre-attaquez e4 avec le cavalier.",
+          "5": "Punissez immédiatement le fou prématuré. …Cxe4 ! prend le pion central pendant qu’il est à prendre.",
+          "7": "Acceptez le gambit. Les Blancs achètent de la vitesse de développement : vous achetez la structure et le matériel.",
+          "9": "Le coup clé : …f6 ! couvre e5 et tue chaque idée Cg5 avant sa naissance. Ne développez jamais avant de sécuriser ceci.",
+          "11": "Seulement maintenant développez. Avec f7 à l’épreuve des balles, les Noirs sont simplement meilleurs : un pion central supplémentaire, aucune faiblesse."
+        }
+      },
+      "theirNotes": {
+        "6": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion du roi.",
+          "2": "Les Blancs développent et attaquent e5.",
+          "4": "Le fou de style italien est une erreur contre la Petroff : le pion central est le prix.",
+          "6": "Les Blancs offrent le cavalier comme gambit, achetant des lignes ouvertes et des chances d’attaque contre f7.",
+          "8": "Les Blancs recapturent et ouvrent la colonne d. Tout l’enjeu est Cg5, frappant f7 avant votre consolidation.",
+          "10": "Les Blancs roquent et alignent les idées Te1 et Ch4-f4, mais vous consolidez déjà."
+        }
+      }
     }
   },
   "bots": {
@@ -18144,6 +18417,10 @@
     "morra-gambit": {
       "name": "Gambit Morra",
       "tagline": "Donnez un pion pour des lignes ouvertes, puis attaquez avant que les Noirs ne rattrapent"
+    },
+    "petroff": {
+      "name": "La Petroff",
+      "tagline": "Contre-attaquez e4, questionnez d’abord le cavalier, gagnez le final"
     }
   },
   "glossary": {
@@ -26938,6 +27215,750 @@
         "you": "Ils attaquent votre pion e5 et visent f7, espérant vous affoler. Votre retraite calme frappe leur fou et couvre tout.",
         "plan": "Vous reculez ...Cd6 en gagnant un temps, attaquant le fou de c4 tout en couvrant f7. Puis développez vite et roquez.",
         "watch": "Dxe5+ impressionne, mais après ...De7 leur sortie de dame précoce ne fait que leur coûter du temps de développement."
+      }
+    },
+    "alekhine": {
+      "root": {
+        "you": "Vous ne craignez pas le pion e5 en coin : vous l’avez invité. Votre cavalier recule en d5 et votre contre-jeu au centre décide du milieu de partie.",
+        "plan": "Vous sapeez le coin avec …d6 et …dxe5, puis vous combattez le centre avec …g6, …c6 et des idées de …c5. Leur espace est un prêt assorti d’intérêts."
+      },
+      "e5-wedge": {
+        "name": "2.e5 : le coin que vous vouliez",
+        "you": "Les Blancs poussent e5 et revendiquent de l’espace, mais le pion n’a pas encore de défenseurs. Votre cavalier recule avec un poison plein de tempo.",
+        "plan": "Vous reculez …Cd5, attaquez le pion et osez les Blancs à défendre un coin que vos pièces saperont coup après coup.",
+        "watch": "Le pion semble fort, mais chaque défenseur de e5 coûte aux Blancs un tempo que vous dépenserez en contre-jeu."
+      },
+      "d4-main": {
+        "name": "3.d4 : le défi classique",
+        "you": "Les Blancs construisent le centre complet avec d4. Votre réponse revendique les mêmes cases : d’abord …d6, puis l’échange de pions.",
+        "plan": "Vous jouez …d6, soutenez l’attaque contre e5, et après dxe5 vos pièces se déversent dans le centre abandonné par les Blancs.",
+        "watch": "Si les Blancs défendent e5 pour toujours, vous gagnez la guerre des tempos ; l’échange …dxe5 s’accompagne toujours du développement."
+      },
+      "nc3-capture": {
+        "name": "3.Cc3 : défendez-le ou perdez-le",
+        "you": "Les Blancs défendent le cavalier du coin au lieu de construire le centre. Vous prenez simplement le défenseur et occupez tout.",
+        "plan": "Vous capturez …Cxc3, détruisez la structure de pions et répondez d5 ensuite : le centre devient le vôtre, pas le leur.",
+        "watch": "Les deux recaptures affrontent …d5. Leurs pions doublés sont des cibles ; les vôtres sont un bélier contre leur centre faible."
+      },
+      "c4-chase": {
+        "name": "3.c4 : à la poursuite de votre cavalier",
+        "you": "Les Blancs chassent votre cavalier et gagnent de l’espace à la dame. Vous reculez et laissez leur propre pion devenir la prochaine cible.",
+        "plan": "Vous reculez …Cb6, invitez c5, puis frappez la chaîne surétendue avec …b6 et la pression …Fb7 sur les faiblesses.",
+        "watch": "Le pion en c5 semble fier mais plie : …b6 le sape et le fou en b7 surveille toute la diagonale."
+      },
+      "nf3-exchange": {
+        "name": "4.Cf3 : le test de l’échange",
+        "you": "Les Blancs développent et demandent comment vous prenez en e5. Votre échange …dxe5 ouvre le centre pour vos fous, pas pour les leurs.",
+        "plan": "Vous capturez …dxe5. Si Cxe5, suit la coque Kengis …g6 ; si dxe5, votre fou cloue et frappe le pion faible.",
+        "watch": "Vous décidez quelle recapture punir : le mauvais choix entre dans vos structures préparées …g6 ou …Fg4."
+      },
+      "kengis": {
+        "name": "5.Cxe5 : rencontrez le Kengis",
+        "you": "Les Blancs recapturent avec le cavalier en gardant l’avant-poste. Votre fianchetto …g6 est la réponse moderne de Burgess : le cavalier est une cible, pas un trophée.",
+        "plan": "Vous jouez …g6, fianchettez le fou derrière, et défiez le cavalier avec …Cd7 et des ruptures …c5 à votre rythme.",
+        "watch": "Ne saisissez jamais trop tôt avec des tours de …Cxe5 : …c6 d’abord garde le cavalier honnête et le centre à votre portée."
+      },
+      "dxe5-pin": {
+        "name": "5.dxe5 : la recapture de pion",
+        "you": "Les Blancs recapturent avec le pion et gardent une emprise sur votre position. Votre clouage …Fg4 rend ce pion faible, pas fier.",
+        "plan": "Vous clouez …Fg4, échangez en f3 et jouez …e6 : le pion e5 perd des défenseurs plus vite que vous ne perdez de l’espace.",
+        "watch": "Ne jouez pas l’automatique …g6 ici : Burgess avertit que 6.Ac4 c6 7.Cc3 fait de la version avec clouage le bon ordre."
+      },
+      "bc4-kengis": {
+        "name": "6.Ac4 : attaquer la coque",
+        "you": "Les Blancs développent le fou et visent votre cavalier et f7. Votre solide …c6 couvre d5 et prépare la rupture centrale.",
+        "plan": "Vous jouez …c6, roquez derrière le fianchetto, et accueillez Te1 par …O-O et …Fe6 : la coque Kengis tient tout.",
+        "watch": "Leur fou semble actif mais n’attaque rien de réel ; votre rupture …c5 plus tard le fera reculer avec perte de tempo."
+      },
+      "bxc3-centre": {
+        "name": "4.bxc3 : prenez le centre",
+        "you": "Les Blancs ouvrent la colonne b mais affaiblissent c3 et le centre. Votre …d5 revendique tout ce que les Blancs viennent de relâcher.",
+        "plan": "Vous jouez …d5 et …c5, frappant d4 avant qu’il ne s’établisse. Leurs pions doublés deviennent des cibles, les vôtres un mur.",
+        "watch": "La colonne c semble ouverte pour eux, mais vos ruptures centrales arrivent en premier : …c5 frappe avant l’arrivée de leurs tours."
+      },
+      "dxc3-centre": {
+        "name": "4.dxc3 : flanc dame ouvert",
+        "you": "Les Blancs recapturent vers le centre et ouvrent des lignes, mais votre …d5 relève le défi avant que leurs pièces ne se coordonnent.",
+        "plan": "Vous jouez …d5 et …c6, puis vous vous étendez à la dame avec …b5 et …c5 pendant que leur roi décide encore où vivre.",
+        "watch": "Leur Df3 semble agressif mais perd du temps ; votre majorité à la dame arrive plus vite que leurs idées côté roi."
+      },
+      "chase-bc4": {
+        "name": "Ac4 : la poursuite continue",
+        "you": "Les Blancs développent le fou et continuent de chasser votre cavalier. Votre …e6 soutient le cavalier en d5 et prépare des ruptures …f6.",
+        "plan": "Vous jouez …e6. Le cavalier reste souple en d5, et les tactiques …Cxc3 arrivent dès que les Blancs engagent Cc3.",
+        "watch": "c5 semble fort mais plie à …b6 : votre fou en b7 surveillera tout le flanc dame affaibli."
+      },
+      "chase-nc3": {
+        "name": "Cc3 : la poursuite se décide",
+        "you": "Les Blancs engagent Cc3 dans la poursuite au lieu de développer Ac4. Votre …e6 garde chaque capture centrale prête à jouer.",
+        "plan": "Vous jouez …e6, puis …Cxc3 dès que d4 viendra : les pions doublés sont des cibles, et …b6 sape c5 ensuite.",
+        "watch": "d4 semble être le but de la poursuite, mais …Cxc3 bxc3 laisse leur centre comme votre cible permanente."
+      },
+      "nc3-alt": {
+        "name": "4.Cc3 : capturez le défenseur",
+        "you": "Les Blancs défendent le coin avec Cc3 au lieu de Cf3. Votre synthèse …Cxc3 bxc3 dxe5! gagne la course au centre immédiatement.",
+        "plan": "Vous capturez …Cxc3 et frappez …dxe5 : les pions doublés restent en arrière pendant que vos pièces arrivent au centre les premières.",
+        "watch": "Aucun livre ne couvre 4.Cc3 en profondeur : l’idée cohérente …Cxc3 dxe5 est la réponse sûre de répertoire ici."
+      },
+      "c4-kengis": {
+        "name": "6.c4 : presser le Kengis",
+        "you": "Les Blancs pressent avec c4 au lieu de développer Ac4. Votre retraite …Cb6 invite la surréaction et vise c4.",
+        "plan": "Vous jouez …Cb6. Après Ae3 Fg7 Cc3 c5 ! le centre se rompt selon le calendrier et les voisins de dxe5 tombent dans l’ordre.",
+        "watch": "c4-c5 semble écrasant mais plie à …b6 : la chaîne de pions des Blancs devient votre cible de levier."
+      },
+      "nd2-kengis": {
+        "name": "Cd2 : le défi tranquille",
+        "you": "Les Blancs défient le cavalier tranquillement avec Cd2 au lieu de Te1. Votre roque …O-O complète d’abord la coque Kengis.",
+        "plan": "Vous roquez …O-O, puis …Cd7 et …c5 défient e5 selon votre horaire : le cavalier recule exactement quand vous le choisissez.",
+        "watch": "Cf3 ensuite semble naturel mais entre dans la pression …c5 dxe5 : votre rupture centrale arrive avant la coordination de leurs pièces."
+      },
+      "re1-kengis": {
+        "name": "Te1 : la montée de la tour",
+        "you": "Les Blancs montent la tour en e1 et demandent directement à propos de e5. Votre roque …O-O garde la coque et la bataille des tempos pour vous.",
+        "plan": "Vous roquez …O-O. Après Ab3 Fe6 la structure Kengis est complète : cavalier défié, rupture centrale préparée.",
+        "watch": "Te1 semble menaçant mais attaque un pion défendu par des idées …g6 : roquer d’abord ignore le regard complètement."
+      }
+    },
+    "benoni": {
+      "root": {
+        "you": "Vous donnez exprès le coin central aux Blancs, pion d5 compris. Votre rupture …c5 et le fianchetto font de ce pion votre cible.",
+        "plan": "Vous jouez …e6 et …c5, prenez …exd5 cxd5, puis construisez …d6, …g6 et …Fg7 pour que la rupture b5 arrive exactement quand les Blancs se sentent en sécurité."
+      },
+      "c4-space": {
+        "name": "2.c4 : l’invitation Benoni",
+        "you": "Les Blancs gagnent de l’espace à la dame et planifient le centre complet. Votre …e6 invite ce centre à exister, puis l’attaque.",
+        "plan": "Vous jouez …e6. Après Cf3 c5 le combat commence à vos conditions : le centre des Blancs doit faire ses preuves contre les idées …cxd4.",
+        "watch": "Ne craignez jamais l’avantage d’espace : chaque pion que les Blancs avancent au centre devient un crochet pour votre rupture …b5 plus tard."
+      },
+      "nf3-c5": {
+        "name": "3.Cf3 : le coup …c5",
+        "you": "Les Blancs complètent la structure classique et se sentent en sécurité. Votre …c5 frappe la base de leur centre avant qu’il ne s’établisse.",
+        "plan": "Vous rompez …c5 immédiatement. Après d5 exd5 cxd5 le coin Benoni est à vous d’attaquer avec …d6, …g6 et …b5.",
+        "watch": "dxc5 est la ligne Semi-Benoni : vous recapturez …Fxc5 et le centre reste tendu au lieu d’être cédé."
+      },
+      "d5-wedge": {
+        "name": "4.d5 : le coin offert",
+        "you": "Les Blancs poussent d5 et revendiquent le coin orgueilleux. Votre échange …exd5 accepte la structure que vous êtes venu combattre.",
+        "plan": "Vous capturez …exd5, puis cxd5 laisse votre pion en d6 comme geôlier du coin : chaque pion blanc autour est une cible.",
+        "watch": "Après cxd5 le pion d6 semble passif mais c’est tout le système : il fixe le centre des Blancs pour que …b5 le fasse levier."
+      },
+      "nc3-fianchetto": {
+        "name": "6.Cc3 : heure du fianchetto",
+        "you": "Les Blancs développent et soutiennent le coin. Votre fianchetto …g6 vise tout le centre depuis g7 pendant que le roi reste flexible.",
+        "plan": "Vous fianchettez …g6 et roquez …O-O via Fg7 : le fou en g7 plus …b5, c’est tout le moteur Benoni en une image.",
+        "watch": "Af4 semble actif mais entre dans votre rupture …b5 à venir avec tempo : développez …Fg7 d’abord, rompez ensuite."
+      },
+      "e4-tension": {
+        "name": "6.e4 : monter les enchères",
+        "you": "Les Blancs élèvent le centre avec e4 au lieu de développer le cavalier. Votre réponse …g6 garde la même recette Benoni contre lui.",
+        "plan": "Vous jouez …g6, roquez, et accueillez le grand centre avec …a6, …Tb8 et …b5 : le coin se rompt par le côté, pas par le front.",
+        "watch": "e4-e5 semble écrasant mais laisse des décisions en suspens : …Ce5 atterrit après Cc4 quand le centre s’étend trop."
+      },
+      "bf4-pressure": {
+        "name": "7.Af4 : se développer sous pression",
+        "you": "Les Blancs développent le fou et visent votre aile dame. Votre …Fg7 complète la coque et la rupture …b5 approche.",
+        "plan": "Vous fianchettez …Fg7, roquez, et préparez …a6-a4 plus …Tb8 : le coin est assiégé avant que les Blancs ne finissent de développer.",
+        "watch": "e3 semble solide mais ne bloque rien d’important : votre levier de rupture …b5 arrive toujours ensuite avec pleine force."
+      },
+      "a5-break": {
+        "name": "a5 : la rupture arrive",
+        "you": "Les Blancs sondent avec a5 et sentent le coin en sécurité pour toujours. Votre rupture …b5, c’est tout le système qui arrive à l’heure.",
+        "plan": "Vous rompez …b5. Après axb6 Txb6 la tour atterrit sur la colonne ouverte et les défenseurs du coin sont tous des cibles.",
+        "watch": "bxa5 en recapture perd la colonne a pour rien : votre tour prend b6 avec tempo et l’aile dame s’effondre vers l’intérieur."
+      },
+      "dxc5-semi": {
+        "name": "4.dxc5 : la Semi-Benoni",
+        "you": "Les Blancs refusent le coin et saisissent c5 à la place. Votre recapture …Fxc5 garde le centre tendu et vos pièces actives.",
+        "plan": "Vous recapturez …Fxc5, roquez, et frappez le centre avec …d5 dès que le cavalier blanc vient en c3 : tension, pas espace cédé.",
+        "watch": "Le pion en c5 est à vous pour le miner avec …b6 plus tard : la patience Semi-Benoni, pas le feu Benoni, gagne cette version."
+      },
+      "bb2-fianchetto": {
+        "name": "Fb2 : la longue diagonale",
+        "you": "Les Blancs fianchettent contre votre centre et visent g7. Votre …Fe6 développe la dernière pièce et défie toute la structure.",
+        "plan": "Vous jouez …Fe6, roquez en esprit sinon en coups, et accueillez le fianchetto avec des ruptures …d4 dès que le développement est terminé.",
+        "watch": "cxd5 vous offre le centre : après …exd5 vos pions roulent et leur fou en b2 regarde depuis la mauvaise diagonale."
+      },
+      "bd3-alt": {
+        "name": "Fd3 : le fou tranquille",
+        "you": "Les Blancs développent Fd3 au lieu de Fe2 dans la ligne e4. Votre roque …O-O garde la même recette Benoni contre lui.",
+        "plan": "Vous roquez …O-O, puis …a6 et …Tb8 préparent …b5 : le coin se rompt par le côté quel que soit le choix du fou.",
+        "watch": "Fd3 semble solide mais ne surveille rien que votre rupture …b5 ne réponde déjà."
+      },
+      "be2-main": {
+        "name": "Fe2 : le fou en attente",
+        "you": "Les Blancs développent Fe2 et attendent. Votre roque …O-O est la réponse Benoni : complétez la coque, rompez plus tard.",
+        "plan": "Vous roquez …O-O, puis …Te8 et …a6 : la rupture b5 est préparée pendant que le centre des Blancs respire encore votre air.",
+        "watch": "O-O ensuite ne change rien d’essentiel : votre rupture …b5 arrive à l’heure contre l’une ou l’autre adresse du roi."
+      },
+      "oo-re8": {
+        "name": "O-O : roquer vers la rupture",
+        "you": "Les Blancs roquent côté roi et se sentent terminés. Votre montée de tour …Te8 s’aligne derrière le coin pour la rupture à venir.",
+        "plan": "Vous jouez …Te8, puis …a6 et …Tb8 : chaque défenseur du coin sera défié avant que les Blancs ne consolident.",
+        "watch": "d5 ensuite de la part des Blancs entre dans les échanges …cxd5 cxd5 que vous accueillez : le coin a toujours été votre cible, pas leur arme."
+      },
+      "e5-wedge-b": {
+        "name": "e5 : la poussée du coin",
+        "you": "Les Blancs poussent e5 et montent la tension. Votre contre …c6 mine le coin exactement comme la théorie Benoni le prescrit.",
+        "plan": "Vous jouez …c6. Après des idées de …Ce5 et …b5, les pions du coin tombent dans l’ordre où vos pièces les attaquent.",
+        "watch": "dxe5 échange le coin contre votre centre : gardez les pions voisins de e5 et laissez …c6 faire la démolition."
+      },
+      "semi-nc3": {
+        "name": "Cc3 : la Semi se développe",
+        "you": "Les Blancs développent Cc3 dans la Semi-Benoni et visent le centre. Votre roque …O-O garde la tension que les Blancs doivent résoudre.",
+        "plan": "Vous roquez …O-O, puis …d5 frappe le centre dès que le développement le permet : patience Semi, feu Benoni.",
+        "watch": "e3 semble solide mais invite la tension …d5 cxd5 que vous accueillez : le centre reste à vous de rompre, pas à eux de garder."
+      },
+      "semi-b4": {
+        "name": "b4 : tenir le pion",
+        "you": "Les Blancs tiennent c5 avec b4 et gagnent de l’espace à la dame. Votre roque …O-O ignore le pion et développe avec tempo.",
+        "plan": "Vous roquez …O-O, puis …a6 et …b6 minent b4 : le pion saisi par les Blancs devient la cible que les Blancs défendent.",
+        "watch": "b5 ensuite entre dans …a6 ! en récupérant le pion : ne poursuivez jamais l’aile dame avec des pions que vous ne pouvez pas tenir."
+      }
+    },
+    "berlin": {
+      "root": {
+        "you": "Vous invitez le célèbre final berlinois exprès. La paire de fous et le mur solide sont votre récompense pour avoir abandonné le roque.",
+        "plan": "Vous jouez …Cf6 et …Cxe4, échangez les dames à vos conditions, puis dominez le final avec …Fd7, …Rc8 et des ruptures …c5."
+      },
+      "oo-open": {
+        "name": "4.O-O : l’invitation berlinoise",
+        "you": "Les Blancs roquent vite et vous lancent dans le final. Votre cavalier prend e4 et le mur célèbre commence.",
+        "plan": "Vous capturez …Cxe4. Après d4 vous reculez …Cd6 et échangez vers le final du Mur de Berlin où la connaissance de la route gagne.",
+        "watch": "Ne craignez jamais l’échange des dames ici : votre roi marche joyeusement vers c8/d7 pendant que leurs fous perdent des cibles."
+      },
+      "d4-sideline": {
+        "name": "4.d4 : la rupture immédiate",
+        "you": "Les Blancs rompent tout de suite au lieu de roquer. Votre prise de cavalier …Cxd4!? saisit le centre avec tempo et développement.",
+        "plan": "Vous jouez …Cxd4, puis …c6 soutient le pion : après Ac4 exd4 vous gagnez le centre que les Blancs viennent de donner.",
+        "watch": "Le pion en d4 est fort mais temporaire : …c6 et …exd4 arrivent toujours avant que les Blancs ne le consolident."
+      },
+      "wall-trade": {
+        "name": "5.d4 : vers le Mur",
+        "you": "Les Blancs défient le cavalier immédiatement. Votre retraite …Cd6 offre l’échange de dames qui définit toute la défense.",
+        "plan": "Vous jouez …Cd6, acceptez Bxc6 dxc6, et après dxe5 Cf5 les dames sortent : Rxd8 et le mur est construit.",
+        "watch": "Votre roi semble exposé au centre, mais chaque pièce blanche a moins de cibles que ne le promettent les manuels."
+      },
+      "re1-open": {
+        "name": "5.Te1 : le Berlin ouvert",
+        "you": "Les Blancs clouent votre cavalier sur la colonne e au lieu d’échanger les dames. Votre retraite …Cd6 garde la même coque solide.",
+        "plan": "Vous jouez …Cd6, accueillez Cxe5 par …Fe7, et après Af1 Cxe5 Txe5 O-O la position reflète le Mur avec les dames en jeu.",
+        "watch": "La tour en e5 semble dominante mais n’attaque rien : …d4 ensuite égalise immédiatement la lutte centrale."
+      },
+      "nxe5-open": {
+        "name": "6.Cxe5 : récupérer un pion",
+        "you": "Les Blancs prennent e5 et récupèrent le pion avec tempo. Votre calme …Fe7 développe et prépare à le récupérer proprement.",
+        "plan": "Vous jouez …Fe7. Après Af1 votre cavalier reprend …Cxe5, et Txe5 O-O laisse une harmonie parfaite derrière le mur.",
+        "watch": "N’arrachez pas avec des tours ici : d’abord le développement, et le pion revient sans concessions."
+      },
+      "queen-trade": {
+        "name": "Dxd8+ : dames dehors, mur en place",
+        "you": "Les Blancs en ont assez et échangent les dames avec échec. Votre roi recapture et commence la célèbre marche du final.",
+        "plan": "Vous recapturez …Rxd8, partez vers c8 via Fd7, et utilisez …c5, …a5-a4 et les échanges de tours pour dominer lentement la structure.",
+        "watch": "Votre roi est une pièce dans le final, pas une faiblesse : Fd7, Rc8, puis les fous attaquent."
+      },
+      "nc3-endgame": {
+        "name": "Cc3 : le test du final",
+        "you": "Les Blancs développent dans le final et testent le mur directement. Votre …Fd7 prépare …Rc8 et garde toutes les ruptures disponibles.",
+        "plan": "Vous jouez …Fd7, marchez …Rc8, et frappez …b6 plus …c5 chaque fois que les pièces blanches relâchent leur emprise sur le centre.",
+        "watch": "Le pion supplémentaire en e5 des Blancs tombe si vous échangez une paire de tours : patience d’abord, pression ensuite, rupture enfin."
+      },
+      "oo-centre": {
+        "name": "O-O : roquer vers le centre",
+        "you": "Les Blancs roquent après avoir récupéré le pion, mais votre centre est maintenant un coin roulant. Votre coup …d5 vient ensuite.",
+        "plan": "Vous poussez …d5, puis …cxd5 ouvre le jeu pour vos fous pendant que le roi blanc se tient dans le feu croisé.",
+        "watch": "Leur pion en d4 est passé mais fragile : …c5 le sape avant qu’il ne dame jamais."
+      },
+      "qe2-line": {
+        "name": "5.De2 : la ligne de la dame",
+        "you": "Les Blancs esquivent avec De2 au lieu de d4 ou Te1. Votre excursion de cavalier …Cg5! récupère le pion avec activité.",
+        "plan": "Vous jouez …Cg5. Après Cxg5 Dxg5 d4 De7 le pion central revient et les Blancs ont au plus assez pour l’égalité.",
+        "watch": "…Cd4! rôde dans cette ligne : le cavalier atterrit au centre dès que la dame blanche marche négligemment."
+      },
+      "bxc6-trade": {
+        "name": "Bxc6 : échanger vers le Mur",
+        "you": "Les Blancs échangent le fou et clarifient la structure. Votre recapture …dxc6 construit le mur avec la paire de fous intacte.",
+        "plan": "Vous recapturez …dxc6. Après dxe5 Cf5 les dames sortent et le final berlinois que vous vouliez est sur l’échiquier.",
+        "watch": "La chaîne de pions c6/d5 semble statique mais c’est tout l’intérêt : …Rc8 et les ruptures …c5 en font une forteresse."
+      },
+      "dxe5-endgame": {
+        "name": "dxe5 : le final commence",
+        "you": "Les Blancs saisissent le pion en e5 et échangeront les dames ensuite. Votre …Cf5 centralise le cavalier pour le long combat du final.",
+        "plan": "Vous jouez …Cf5. Après Dxd8+ Rxd8 votre roi marche via Fd7 et Rc8 pendant que les deux fous couvrent chaque case de rupture.",
+        "watch": "Le pion e5 tombe si vous échangez une paire de tours : patience d’abord, pression ensuite, rupture enfin, toujours dans cet ordre."
+      },
+      "dxe5-direct": {
+        "name": "6.dxe5 : saisir le pion",
+        "you": "Les Blancs saisissent e5 avant d’échanger les fous et attendent une compensation. Votre …Cxb5 gagne un temps de pièce en le reprenant.",
+        "plan": "Vous capturez …Cxb5. Après a4 d6 la chaîne de pions est à vous pour l’assiéger avec …Fe7 et des idées de …Cxe5 quand vous serez prêt.",
+        "watch": "Te1 ensuite entre dans les tactiques …Cbd4 ! : ne saisissez jamais e5 avec la tour surveillant le centre."
+      }
+    },
+    "grunfeld": {
+      "root": {
+        "you": "Vous donnez volontairement un large centre aux Blancs, puis vous traitez chaque pion comme une cible fixe. Votre fou de g7 et …c5 créent la pression.",
+        "plan": "Vous jouez …Cf6, …g6 et …d5. Après l'échange, prenez en c3 ou contre-attaquez avec …Cb6, puis attaquez d4 par …c5."
+      },
+      "bg5": {
+        "name": "Fg5 : le clouage anti-Grünfeld",
+        "you": "Ils évitent l'échange et tournent autour de votre cavalier, mais le fou s'est engagé tôt. Votre contre-attaque commence avant que le clouage n'existe.",
+        "plan": "Vous jouez …Ce4 aussitôt. Après Cxe4 dxe4, gardez votre appui central et frappez d4 par …c5 avant qu'ils ne se dégagent.",
+        "watch": "Cxe4 donne à votre pion e doublé un poste dans leur camp. Ne reculez pas timidement ; votre activité est l'essentiel."
+      },
+      "flexible-nf3": {
+        "name": "Cf3 : retenue flexible",
+        "you": "Ils défendent le centre sans encore le choisir. Votre plan reste inchangé, mais leur dame peut bientôt attaquer d5 et b7.",
+        "plan": "Vous jouez …Fg7. Si Db3 attaque le pion, répondez par …dxc4 puis roquez ; s'ils échangent plus tard, revenez au même siège.",
+        "watch": "Db3 est le système russe. Le passif …e6 enfermerait votre fou, alors répondez avec activité."
+      },
+      "exchange": {
+        "name": "cxd5 : l'invitation à l'échange",
+        "you": "Ils échangent vers le centre et laissent votre cavalier arriver en d5. Vous acceptez ce poste et les forcez à révéler leur structure.",
+        "plan": "Vous reprenez …Cxd5. Si e4 suit, prenez en c3 ; si Cf3 reste calme, jouez le fianchetto et roquez avant de frapper d4.",
+        "watch": "Ne flottez pas après la reprise : e4 chasse votre cavalier, et le jeu lent laisse leur centre se consolider."
+      },
+      "quiet-nf3": {
+        "name": "Cf3 : l'échange tranquille",
+        "you": "Ils refusent e4 et gardent un centre compact. Votre plan s'adapte sans mourir : le fou de g7 presse encore le seul pion fier.",
+        "plan": "Vous jouez …Fg7, roquez et répondez à Fc4 par …Cb6. Puis …c5 et …Cc6 attaquent d4 avant que leurs pièces ne se coordonnent.",
+        "watch": "Fc4 attaque votre cavalier avec tempo. La retraite …Cb6 est un contrecoup car leur fou doit encore perdre un coup."
+      },
+      "classical-exchange": {
+        "name": "e4 : le centre classique",
+        "you": "Ils construisent le centre de pions idéal et chassent votre cavalier. Vous vouliez précisément cela : les pions rigides en c3, d4 et e4 deviennent des cibles.",
+        "plan": "Vous jouez …Cxc3 avant que la retraite soit nécessaire. Après bxc3, jouez le fianchetto et frappez avec …c5, …Cc6 et le roque.",
+        "watch": "Fc4, Ce2 et Fe3 défendent classiquement le centre. Vous devez continuer à interroger d4 au lieu d'admirer leur espace."
+      }
+    },
+    "kings-indian-attack": {
+      "root": {
+        "you": "Vous construisez la coque souple de l’Attaque Indienne du Roi contre les structures françaises et Pirc — d3, Cd2, Cf3, g3 — puis vous frappez plus tard.",
+        "plan": "Vous jouez e4, d3, Cd2 et Cf3, fianchettez avec g3/Fg2, puis choisissez votre rupture : coin e5, centre d4 ou attaque Ch4–f5."
+      },
+      "e6-french": {
+        "name": "1...e6 : l’accueil français",
+        "you": "Les Noirs répondent avec la coque française et invitent votre construction KIA. Votre d3 garde toutes les options centrales ouvertes pour plus tard.",
+        "plan": "Vous jouez d3, pas un d4 immédiat : Cd2 ensuite vous laisse choisir e5, dxe4 ou d4 une fois la structure noire visible.",
+        "watch": "Se précipiter en d4 entre dans les tactiques …dxe4 : le joueur KIA attend, compte les défenseurs, et frappe avec l’information complète."
+      },
+      "d5-centre": {
+        "name": "...d5 : le centre offert",
+        "you": "Les Noirs prennent le centre avec tempo. Votre Cd2 développe souplement : dxe4, e5 et d4 restent tous à votre menu.",
+        "plan": "Vous jouez Cd2. Après …Cf6 Cgf3 votre coque est complète et le choix central est le vôtre, pas celui des Noirs.",
+        "watch": "exd5 exd5 échange vers la passivité : gardez la tension avec Cd2 et laissez les Noirs s’engager en premier."
+      },
+      "nf6-shell": {
+        "name": "...Cf6 : terminer la coque",
+        "you": "Les Noirs développent naturellement et visent e4. Votre Cgf3 termine la seconde moitié de la coque, souple avec chaque pièce prête.",
+        "plan": "Vous jouez Cgf3, puis g3 et Fg2 : le roque vient naturellement et le choix e5/d4 mûrit sans hâte.",
+        "watch": "…dxe4 est toujours votre option à accepter : dxe4 en recapture garde le centre à vous quel que soit votre choix."
+      },
+      "g6-fianchetto": {
+        "name": "...g6 : la question du fianchetto",
+        "you": "Les Noirs fianchettent et visent votre centre. Votre g3 reflète l’idée tout en gardant e5 et d4 comme vos ruptures personnelles.",
+        "plan": "Vous jouez g3, puis Fg2 et O-O : le fou sur la longue diagonale plus le coin e5, c’est le KIA en une image.",
+        "watch": "…c5 est la réponse des Noirs à tout KIA : l’accueillir avec c3 puis e5 transforme leur rupture en votre coin."
+      },
+      "dxe4-answer": {
+        "name": "...dxe4 : acceptez le cadeau",
+        "you": "Les Noirs capturent en e4 et ouvrent le centre pour vous. Votre recapture dxe4 garde le pion et tous les rêves d’attaque en vie.",
+        "plan": "Vous recapturez dxe4, jouez Cf3 et g3 ensuite, et accueillez …c5 par c3 : le centre est à vous de rompre quand vous êtes prêt.",
+        "watch": "Cxe4 Cxe4 échange vers l’égalité au mieux : la recapture de pion garde l’attaque pour laquelle tout votre système est construit."
+      },
+      "c5-break": {
+        "name": "...c5 : accueillir la rupture",
+        "you": "Les Noirs frappent avec …c5 contre votre coque complète. Votre c3 prépare e5, transformant leur rupture en votre coin.",
+        "plan": "Vous jouez c3. Après …Cc6 e5, le coin étrangle leur centre pendant que votre fou en g2 se renforce à chaque coup.",
+        "watch": "dxc5 offre aux Noirs le centre que vous venez de refuser : gardez les pions en e4/d3 et laissez …c5 aider votre coin e5 à la place."
+      },
+      "bg7-pirc": {
+        "name": "...Fg7 : l’ordre Pirc",
+        "you": "Les Noirs fianchettent d’abord et s’interrogent sur votre centre. Votre Cd2 garde la flexibilité KIA contre cet ordre aussi.",
+        "plan": "Vous jouez Cd2, puis …d6 Cf6 g3 : la même coque arrive par une autre route, et …c5 rencontre toujours votre réponse c3/e5.",
+        "watch": "L’ordre moderne ne change rien d’essentiel : d’abord la coque, ensuite le choix central, enfin l’attaque, toujours dans cet ordre."
+      },
+      "e5-wedge": {
+        "name": "e5 : le coin que vous avez construit",
+        "you": "Les Noirs terminent leur développement et le moment arrive. Votre coin e5 étrangle le centre et ouvre les vues du fou de g2.",
+        "plan": "Vous poussez e5. Le cavalier doit reculer, d4 vient ensuite, et Ch4–f5 est maintenant une vraie route d’attaque contre leur roi.",
+        "watch": "dxe5 dxe5 échange votre coin contre leur centre : poussez au-delà avec e5 et gardez chaque pion étranglant sur l’échiquier."
+      }
+    },
+    "morra-gambit": {
+      "root": {
+        "you": "Vous offrez un pion, pas une astuce bon marché : chaque pièce sort vite, et les colonnes c et d deviennent vos routes d’attaque.",
+        "plan": "Vous jouez e4, d4 et c3, puis Cxc3, Cf3, Ac4 et le roque. Frappez d6, chronométrez e5 et gardez leur roi au centre."
+      },
+      "central-counter": {
+        "name": "…d5 : la contre au centre",
+        "you": "Ils défient votre centre avant de prendre le pion. Votre gambit devient un Alapin où leur dame est la cible.",
+        "plan": "Vous prenez en d5, recapturez en d4 et développez Cc3 avec tempo. Leurs mouvements précoces de dame vous offrent l’initiative.",
+        "watch": "…Dxd5 laisse la dame exposée. Ne vous accrochez pas à c3 ; le tempo sur leur dame est votre compensation."
+      },
+      "compact-decline": {
+        "name": "…d6 : le refus compact",
+        "you": "Ils gardent un centre compact et refusent vos colonnes ouvertes. Votre récompense est un avantage d’espace stable sans sacrifice à justifier.",
+        "plan": "Vous recapturez cxd4, puis développez Cc3 et Cf3. Protégez e4 avant de roquer pour que leur truc …Cxe4 ne fonctionne jamais.",
+        "watch": "…Cf6, …g6 et …Fg7 construisent une coque solide. Votre pion e4 est le point lâche qu’ils sonderont en premier."
+      },
+      "accepted": {
+        "name": "…dxc3 : le gambit accepté",
+        "you": "Ils gagnent un pion mais dépensent du temps sur une capture de flanc. Vos pièces s’éveillent en premier et les colonnes ouvertes sont vos routes.",
+        "plan": "Vous recapturez Cxc3, puis Cf3, Ac4 et le roque. Pressez d6 et f7 avant que leur pion supplémentaire ne compte.",
+        "watch": "Leur prochain choix nomme la défense : …Cc6 est classique, …e6 peut être Chicago et …a6 attend votre structure."
+      },
+      "classical-nc6": {
+        "name": "…Cc6 : la défense classique",
+        "you": "Ils développent et gardent e5, la façon la plus saine de garder le pion. Vos cavaliers gagnent des cases centrales pendant qu’ils sont encore lents.",
+        "plan": "Vous jouez Cf3, puis Ac4. Surveillez si …d6 ou …e6 vient en premier ; chaque ordre demande un chronométrage différent de e5.",
+        "watch": "…d6 construit le mur classique, tandis que …e6 pointe vers la Sibérienne. Ne pilotez pas votre dame trop tôt en automatique."
+      },
+      "waiting-a6": {
+        "name": "…a6 : la coque en attente",
+        "you": "Ils dépensent un coup à retenir b5 avant de développer. Votre fou peut occuper c4 immédiatement, mais leur …b5 peut suivre avec tempo.",
+        "plan": "Vous jouez Ac4 et continuez à développer. Si …b5 l’attaque, utilisez la case f7 exposée plutôt que de reculer passivement.",
+        "watch": "…b5 chasse votre fou pendant que leur roi est encore central. La tactique du coin de dame commence quand f7 est mou."
+      },
+      "chicago-e6": {
+        "name": "…e6 : l’ordre Chicago",
+        "you": "Ils émoussèrent votre fou à venir et gardent les deux cavaliers à la maison. Votre vitesse compte plus que récupérer le pion.",
+        "plan": "Vous jouez Ac4, Cf3 et roquez vite. Si …a6 et …b5 s’étendent, gardez le fou actif sur la diagonale a2–g8.",
+        "watch": "…a6, …b5 et …Ta7–d7 construisent le bouclier Chicago. Préparez Ca4 avant que leur tour ne neutralise d6."
+      },
+      "first-wall": {
+        "name": "…d6 : le premier mur",
+        "you": "Ils fixent un pion en d6, solide mais désormais visible sur votre future colonne d. Votre fou a déjà une cible permanente.",
+        "plan": "Vous jouez Ac4. Ensuite roquez, utilisez De2 et Td1, et souvenez-vous : e5 seulement quand leur cavalier est arrivé en f6.",
+        "watch": "Leur prochain coup choisit la forme : …e6 est classique, …Cf6 est cupide et …a6 demande si votre chronométrage est exact."
+      },
+      "siberian-e6": {
+        "name": "…e6 : la structure sibérienne",
+        "you": "Ils émoussèrent votre fou tout en gardant …Cf6 et …Dc7 prêts. Votre développement est normal jusqu’à ce que leur dame annonce le piège.",
+        "plan": "Vous jouez Ac4, roquez et accueillez …Dc7 par Cb5 avant De2. Puis e5 gagne en force pendant que leur roi est central.",
+        "watch": "…Dc7 est le signal : ils veulent les tactiques …Cg4 et …Cd4. N’y répondez jamais par De2 automatique."
+      },
+      "early-nf6": {
+        "name": "…Cf6 : le cavalier précoce",
+        "you": "Ils mettent le cavalier en f6 avant de préparer avec …a6 ou …e6. Votre rupture e5 vient maintenant avec tempo.",
+        "plan": "Vous jouez e5 immédiatement. S’ils reprennent la pièce, Axf7+ traîne le roi en avant et Dxd8 récolte la dame.",
+        "watch": "La tactique demande un calcul exact. S’ils reculent simplement, votre espace et votre développement remboursent déjà le pion."
+      },
+      "premature-a6": {
+        "name": "…a6 : le chronométrage avant le développement",
+        "you": "Ils préparent l’expansion à la dame mais laissent f6 vide. Votre rupture e5 ne frappe aucun cavalier encore, donc le chronométrage devient la leçon.",
+        "plan": "Vous roquez et terminez le développement d’abord. Gardez e5 pour …Cf6, quand il gagne du temps au lieu de devenir une cible fixe.",
+        "watch": "Si vous précipitez e5, …e6 le bloque sans cible ni soutien. C’est le piège inverse que votre ordre de coups doit éviter."
+      },
+      "classical-e6": {
+        "name": "…e6 : la coque classique",
+        "you": "Ils bloquent votre fou et acceptent un fou léger passif. Votre structure devient simple : roquez, connectez les tours et pressez d6.",
+        "plan": "Vous roquez, puis jouez De2, Td1 et Ae3. Quand …e5 arrête votre rupture, empilez sur d6 et utilisez le trou d5.",
+        "watch": "…Cf6 attaque e4 et …Fe7 termine leur mur. Un développement rapide compte parce que leur roi est sur le point de roquer."
+      },
+      "chicago-be7": {
+        "name": "…Fe7 : le roque retardé",
+        "you": "Ils développent le fou mais gardent souvent le roi au centre. Votre tour doit revendiquer d1 avant que le bouclier Chicago ne se ferme.",
+        "plan": "Vous jouez Td1, puis Ae3. Si …Ta7–d7 couvre d6, passez à Ca4 et questionnez la chaîne relâchée à la dame.",
+        "watch": "…Ta7–d7 est leur machine défensive. La pression passive échoue une fois la tour en d7, alors préparez la rupture à la dame."
+      },
+      "rook-first-chicago": {
+        "name": "…Ta7 : le Chicago de la tour d’abord",
+        "you": "Vous repérez leur montée de tour commencer avant la fin du développement. Leur roi est coincé, et la chaîne a6-b5 est déjà lâche.",
+        "plan": "Vous jouez Ae3 et centralisez. Soyez prêts pour des sacrifices Ca4 ou Cb5 qui ouvrent la diagonale a4–e8 avant le roque.",
+        "watch": "…Td7 et …Fb7 complètent le bouclier. Une fois consolidés, votre déficit de pion comptera plus que votre pression."
+      }
+    },
+    "petroff": {
+      "root": {
+        "you": "Vous ne défendez pas e5 passivement. Vous contre-attaquez e4, forcez les Blancs à prouver le centre, et faites confiance à votre structure plus saine.",
+        "plan": "Vous jouez …e5 et …Cf6. Contre Cxe5, questionnez le cavalier avec …d6 avant de prendre e4 ; contre d4, frappez avec …Cxe4."
+      },
+      "italian-bishop": {
+        "name": "Ac4 : le fou prématuré",
+        "you": "Ils copient une structure italienne et laissent e4 sans défense. Vous pouvez prendre le pion central avant que leur coque d’attaque n’existe.",
+        "plan": "Vous prenez …Cxe4, acceptez le gambit après Cc3, et assurez tout avec la clé …f6 avant de développer.",
+        "watch": "Leur seule idée est la vitesse contre f7. Ne développez jamais négligemment tant que Cg5 est possible."
+      },
+      "three-knights": {
+        "name": "Cc3 : l’invitation des Quatre Cavaliers",
+        "you": "Ils invitent un jeu symétrique des Quatre Cavaliers. Vous pouvez rester un joueur Petroff au lieu d’entrer dans leur jeu miroir tranquille.",
+        "plan": "Vous clouez avec …Fb4, roquez vite, placez une tour en e8 et récupérez e5 tout en endommageant leur structure à la dame.",
+        "watch": "Cxe5 gagne un pion seulement temporairement. Votre pression sur la colonne e signifie que le cavalier doit reculer et le prêt est remboursé."
+      },
+      "knight-takes": {
+        "name": "Cxe5 : la prise critique",
+        "you": "Ils prennent e5 et testent si vous connaissez l’ordre Petroff. Saisir e4 maintenant entre dans le plus vieux piège de l’ouverture.",
+        "plan": "Vous questionnez le cavalier avec …d6 d’abord. Seulement après son recul vous prenez e4 et égalisez avec un centre sain.",
+        "watch": "Le prématuré …Cxe4 est accueilli par De2 et des tours de découverte. L’ordre des coups n’est pas une décoration ici."
+      },
+      "modern-strike": {
+        "name": "d4 : le coup moderne",
+        "you": "Ils attaquent votre centre avant de rien prendre. Leur chronométrage lâche vous permet encore de contre-attaquer e4 immédiatement.",
+        "plan": "Vous sautez …Cxe4, ancrez avec …d5, échangez le cavalier qui vous défie et frappez la chaîne avec …c5.",
+        "watch": "Le passif …exd4 concède le centre. Votre contre-attaque est le point ; ne devenez pas un défenseur sans nécessité."
+      },
+      "knight-retreat": {
+        "name": "Cf3 : le cavalier recule",
+        "you": "Leur cavalier quitte e5 et la colonne e est libre. Votre prise en e4 est maintenant sûre parce que le tour tactique a disparu.",
+        "plan": "Vous prenez …Cxe4. Puis lisez le cinquième coup des Blancs : échangez contre Cc3, ancrez avec …d5 contre d4 ou Fd3."
+      },
+      "cochrane": {
+        "name": "Cxf7 : le sacrifice Cochrane",
+        "you": "Ils sacrifient un cavalier pour des pions et la marche de votre roi. Vous avez du matériel en plus, donc la précision compte plus que la peur.",
+        "plan": "Vous prenez …Rxf7, puis répondez à d4 comme à Cc3 par …c5 pour que leur centre rêvé ne devienne jamais une masse roulante.",
+        "watch": "Leur compensation dépend des pions centraux avançant ensemble. Si vous les gelez, la pièce manquante parlera plus tard."
+      },
+      "millennium-bishop": {
+        "name": "Fd3 : attaquer le cavalier",
+        "you": "Ils attaquent votre cavalier avancé mais bloquent leur propre pion d. Vous pouvez garder l’avant-poste au lieu de reculer mollement.",
+        "plan": "Vous le soutenez avec …d5, développez …Fe7 et roquez. Leur lent plan Cc3, Fc2 et d4 vous offre un jeu central facile."
+      },
+      "nimzowitsch-trade": {
+        "name": "Cc3 : l’échange moderne",
+        "you": "Ils défient votre cavalier et offrent un marché : vitesse et long roque pour vous, pions c doublés et le final pour vous.",
+        "plan": "Vous prenez …Cxc3, développez …Fe7, roquez et lisez leur fou : …Cc5 contre Af4, …Cf6 contre Ae3.",
+        "watch": "Ne reculez pas juste pour garder un cavalier fier. Leur vitesse de développement devient dangereuse quand vous gaspillez le tempo."
+      },
+      "classical-centre": {
+        "name": "d4 : le centre classique",
+        "you": "Ils construisent un centre complet au lieu d’échanger votre cavalier. Vous avez besoin de votre propre ancre avant que leur espace ne devienne pression.",
+        "plan": "Vous jouez …d5, …Fd6, roquez et soutenez tout avec …c6. Plus tard …Ca6 peut ignorer les attaques sur le cavalier.",
+        "watch": "c4 questionne d5 pendant que Dc2 questionne e4. Un développement solide d’abord rend les deux questions inoffensives."
+      },
+      "bishop-e3": {
+        "name": "Ae3 : le fou flexible",
+        "you": "Leur fou ne protège rien d’important en c7 et reste flexible. Votre cavalier devrait garder la flexibilité aussi plutôt que sauter tôt.",
+        "plan": "Vous roquez, amenez le cavalier via d7 en f6, puis frappez avec …c5 et construisez …Da5, …Tb8 et …b5."
+      },
+      "bishop-f4": {
+        "name": "Af4 : le fou actif",
+        "you": "Leur fou vise c7 et soutient le long roque. Il donne aussi à votre cavalier une route claire parce que c5 devient actif et sûr.",
+        "plan": "Vous roquez, jouez …Cd7 et sautez …Cc5. Puis …c5 lance l’offensive à la dame contre leur roi côté dame.",
+        "watch": "Les roques de côtés opposés sont une course. N’admirez pas leur attaque ; votre vague de pions à la dame doit commencer immédiatement."
+      },
+      "center-bishop": {
+        "name": "Fd3 : gardez le fou actif",
+        "you": "Ils développent activement et attaquent votre cavalier avant de fermer le centre. Votre réponse est encore une ancre centrale audacieuse.",
+        "plan": "Vous jouez …d5. Après dxe5 le cavalier atterrit en c5 avec tempo, échange contre le fou, et …f6 devient votre rupture."
+      },
+      "knight-grab": {
+        "name": "Cxe5 : le cavalier cupide",
+        "you": "Ils saisissent un pion pendant que leur roi est encore au centre. Vous pouvez utiliser la colonne e ouverte avant que le cavalier ne s’échappe.",
+        "plan": "Vous jouez …d5, et si Cxf7 avidement alors …De7 donne échec tout en attaquant le cavalier. Il tombe simplement.",
+        "watch": "Ne poursuivez pas le matériel avant de donner l’échec. La colonne e ouverte est le mécanisme qui fait fonctionner la réfutation."
+      },
+      "modern-close": {
+        "name": "dxe5 : fermer le centre",
+        "you": "Ils ferment le centre et gardent un espace supplémentaire, mais votre cavalier n’est pas encore chassé. Vous pouvez lui donner une ancre ferme.",
+        "plan": "Vous jouez …d5, échangez le cavalier défiant après Cd2, et frappez la chaîne avec l’essentiel …c5."
+      },
+      "bishop-recapture": {
+        "name": "Fxd2 : la recapture tranquille",
+        "you": "Ils recapturent tranquillement et gardent la dame hors du centre. Cela vous teste moins, donc un simple développement suffit pleinement.",
+        "plan": "Vous développez …Fe7, frappez quand même avec …c5 après Fd3, et utilisez …Cc6 pour presser e5 et d4."
+      },
+      "queen-recapture": {
+        "name": "Dxd2 : la recapture active",
+        "you": "Ils gardent les deux fous et centralisent la dame, mais n’ont pas le temps de consolider la chaîne de pions si vous frappez maintenant.",
+        "plan": "Vous frappez avec …c5. Si c4 serre, poussez …d4, développez …Cc6 et terminez avec …Fe7 avant de choisir votre roi.",
+        "watch": "Le pion e5 est une cible permanente une fois le développement terminé. Ne laissez pas leur avantage d’espace devenir stable."
+      }
+    },
+    "ruy-lopez": {
+      "root": {
+        "you": "Vous jouez la Ruy Lopez pour presser e5 sans précipitation. Leur troisième coup choisit entre construire lentement, combattre un gambit ou punir la cupidité.",
+        "plan": "Vous développez avec Cf3 et Fb5, roquez tôt, préservez le fou, puis préparez c3–d4. Votre cavalier s’améliore souvent via Cd2–f1."
+      },
+      "classical": {
+        "name": "…Fc5 : contre-jeu classique",
+        "you": "Ils pointent le fou vers f2 et invitent une escarmouche centrale. Votre solide structure espagnole peut exploiter le tempo qu’ils dépensent à le déplacer encore.",
+        "plan": "Vous jouez c3 et d4 avant que leur fou ne devienne gênant. S’ils prennent e4, roquez et ouvrez le centre contre leurs pièces lâches.",
+        "watch": "…Cf6 et …exd4 créent une pression rapide sur e4. Ne défendez pas passivement ; votre réponse est l’espace central et le développement."
+      },
+      "morphy": {
+        "name": "…a6 : la question Morphy",
+        "you": "Ils dépensent un tempo à demander à votre fou de décider. Vous gardez le clouage en vie et faites de leur expansion à la dame un crochet à long terme.",
+        "plan": "Vous reculez Fa4, roquez, puis protégez le fou avec Fb3 s’il est chassé. Votre levier principal reste c3 suivi de d4.",
+        "watch": "…b5 gagne de l’espace mais laisse a6 et b5 comme crochets. N’échangez pas en c6 simplement parce que le clouage semble tentant."
+      },
+      "schliemann": {
+        "name": "…f5 : le gambit Schliemann",
+        "you": "Ils offrent un pion pour des lignes ouvertes et relâchent l’abri de leur roi. Votre développement calme les oblige à prouver le sacrifice.",
+        "plan": "Vous jouez Cc3, acceptez avec exf5 quand c’est offert, centralisez le cavalier en d4, et roquez avant d’attaquer le pion e avancé.",
+        "watch": "…e4 chasse votre cavalier mais s’étend trop. Si vous poursuivez des pions avant la sécurité du roi, leur activité devient réelle."
+      },
+      "nf6": {
+        "name": "…Cf6 : pression sur e4",
+        "you": "Ils développent et attaquent votre pion e avant que vous ne choisissiez le centre. Vous pouvez roquer en premier parce que e4 n’est pas vraiment pendu.",
+        "plan": "Vous roquez, puis répondez à …Fe7 par Te1 et construisez c3–d4. S’ils prennent e4 tôt, votre colonne e ouverte devient l’arme.",
+        "watch": "…Cxe4 est jouable, pas une bourde. Votre gain de temps dépend d’une pression centrale rapide, pas de reprendre du matériel."
+      },
+      "modern-steinitz": {
+        "name": "…d6 : Steinitz moderne",
+        "you": "Ils renforcent e5 et gardent la position compacte, mais le fou en f8 reste passif. Votre rupture centrale gagne en force.",
+        "plan": "Vous jouez d4, accueillez …b5 par Fb3, et utilisez c3 pour saper tout pion en d4. Votre développement compte plus que récupérer du matériel.",
+        "watch": "…Cxd4 peut mener aux idées de l’Arche de Noé après des captures de dame imprudentes. Gardez votre dame hors de la route du rouleau de pions."
+      },
+      "closed": {
+        "name": "…Fe7 : la coque fermée",
+        "you": "Ils choisissent la solide Défense Fermée et acceptent un fou passif. Vous pouvez renforcer e4 avant d’ouvrir le centre.",
+        "plan": "Vous jouez Te1, préservez le fou après …b5, puis préparez c3 et d4. Votre étranglement est patient, pas une ruée sur les pions.",
+        "watch": "…Ca5 peut chasser votre fou plus tard. Gardez-le avec Fc2 ou Fb3 et utilisez le cavalier hors-jeu comme cible centrale."
+      },
+      "open-spanish": {
+        "name": "…Cxe4 : l’Espagnole ouverte",
+        "you": "Ils prennent e4 avant de terminer leur développement. Votre colonne et vos leviers centraux comptent plus que récupérer le pion immédiatement.",
+        "plan": "Vous attaquez le cavalier avec Te1, accueillez …d5 par d3, et redemandez pendant que leur roi est encore au centre.",
+        "watch": "…d5 soutient le cavalier. Si vous précipitez la récupération, les Noirs terminent leur développement et votre initiative s’évapore."
+      },
+      "na5-chase": {
+        "name": "…Ca5 : chasser le fou",
+        "you": "Ils gagnent un tempo sur votre fou mais garent le cavalier loin du centre. Votre meilleure punition est une action centrale, pas côté dame.",
+        "plan": "Vous gardez le fou avec Fc2, laissez …c5 venir, puis jouez d4. Votre large centre expose le cavalier absent en a5.",
+        "watch": "…c5 soutient leur expansion mais ne défend pas le centre. Ne perdez pas vos propres tempos à chasser b5 en premier."
+      },
+      "castled-shell": {
+        "name": "…O-O : la coque de la ligne principale",
+        "you": "Ils roquent dans la position Closed classique. Votre centre est prêt, et les deux camps se battent maintenant pour savoir quand la tension se brise.",
+        "plan": "Vous jouez d4, puis améliorez le cavalier avec Cd2–f1. Votre patience garde e5 sous pression et libère c2 pour le fou.",
+        "watch": "…Te8 renforce la colonne e. Ne forcez pas le centre avant que vos pièces ne s’améliorent ; l’étranglement espagnol récompense la préparation."
+      }
+    },
+    "scandinavian": {
+      "root": {
+        "you": "Vous échangez le pion central dès le premier coup et ne vous excusez jamais. Votre dame recapture, se développe vite, et vos structures font le reste.",
+        "plan": "Vous recapturez …Dxd5, reculez …Da5 contre Cc3 ou clouez …Fg4 contre Cf3, puis construisez le triangle c6/e6 avec …Cf6 et …Ff5."
+      },
+      "exd5-trade": {
+        "name": "2.exd5 : l’échange accepté",
+        "you": "Les Blancs acceptent l’échange central et attendent un avantage de développement gratuit. Votre recapture de dame collecte l’échange de pions à vos conditions.",
+        "plan": "Vous recapturez …Dxd5. La dame semble exposée, mais chaque tempo que les Blancs dépensent à la chasser développe votre structure.",
+        "watch": "Ne saisissez jamais de pions supplémentaires tôt dans la Scandi : la sécurité de la dame et le développement rapide valent plus que du matériel impossible à tenir."
+      },
+      "nc3-qa5": {
+        "name": "3.Cc3 : la dame recule",
+        "you": "Les Blancs développent avec tempo et attaquent votre dame. Votre retraite …Da5 garde la tension et vise b4 et l’aile dame.",
+        "plan": "Vous jouez …Da5, puis …Cf6 et …c6 : le centre standard où votre fou sort en f5 avant …e6.",
+        "watch": "La dame en a5 semble acculée mais est en sécurité : …c6 et …Dc7 la sauvent toujours avant que les pièges blancs ne tombent."
+      },
+      "nf3-pin": {
+        "name": "3.Cf3 : la réponse du clouage",
+        "you": "Les Blancs développent tranquillement au lieu de chasser votre dame. Votre clouage …Fg4 demande ce que vaut leur centre sans défenseurs.",
+        "plan": "Vous clouez …Fg4, développez …Cc6, et après d4 Cf6 votre dame atteint a5 avec …e6 à suivre : pression sans risque.",
+        "watch": "h3 semble ennuyeux mais ne gagne rien : …Fxf3 échange vers vos structures préférées avec tempo."
+      },
+      "d4-gambit": {
+        "name": "3.d4 : votre contre-gambit",
+        "you": "Les Blancs construisent le centre immédiatement. Votre réponse …e5 gambit un pion pour saisir l’initiative avant que leur centre ne s’établisse.",
+        "plan": "Vous offrez …e5. Si dxe5, …Dxd1+ échange les dames vers votre structure de fin de partie favorite avec des pièces actives.",
+        "watch": "Le pion est une vraie compensation que vous pouvez prouver : …Fb4 cloue Cc3 et …Cge7 développe avant que les Blancs ne consolident."
+      },
+      "standard-centre": {
+        "name": "4.Cf3 : le centre standard",
+        "you": "Les Blancs terminent leur développement et s’interrogent sur votre fou de cases sombres. Votre …c6 construit le triangle et libère …Ff5.",
+        "plan": "Vous jouez …c6, développez …Ff5 hors de la chaîne, et seulement ensuite …e6 : le fou d’abord, le pion ensuite, toujours dans cet ordre.",
+        "watch": "Jouer …e6 avant …Ff5 enterre votre fou derrière la chaîne : le seul péché structurel que ce système ne pardonne jamais."
+      },
+      "bc4-outside": {
+        "name": "6.Ac4 : le fou provoqué",
+        "you": "Les Blancs développent le fou et visent f7. Votre …Ff5 développe hors de la chaîne de pions et demande à leur fou ce qu’il attaque.",
+        "plan": "Vous jouez …Ff5. Après Ad2 e6 votre structure est complète : dame en sécurité en a5/c7, fous actifs, centre solide.",
+        "watch": "Cg5 semble ennuyeux mais ne gagne rien contre …e6 : votre roi roque en sécurité pendant que leur cavalier erre."
+      },
+      "queen-trade": {
+        "name": "dxe5 : les dames sortent",
+        "you": "Les Blancs acceptent votre pion de gambit et échangent les dames ensuite. Votre final est la compensation : fous, développement et cibles.",
+        "plan": "Vous échangez …Dxd1+, développez …Cc6 et …Cge7, et roquez vers la position que votre pion vous a achetée.",
+        "watch": "Rxd1 semble passif mais c’est tout votre point : chaque pièce blanche doit encore mériter ses cases de développement."
+      },
+      "bb4-pin": {
+        "name": "Cc3 Fb4 : le clouage acheté",
+        "you": "Les Blancs défendent le centre avec Cc3 au lieu de prendre. Votre clouage …Fb4 rend le pion e5 intouchable et le cavalier misérable.",
+        "plan": "Vous clouez …Fb4 et reculez …Da5 après Ad2, gardant le pion du gambit et l’initiative gratuitement.",
+        "watch": "Comptez les recaptures en b4 avant de saisir : le clouage ne paie que lorsque votre dame s’échappe avec tempo, pas dans un coin."
+      },
+      "bc4-retreat": {
+        "name": "Ac4 : le fou se développe",
+        "you": "Les Blancs développent Ac4 au lieu de Cf3 et visent f7. Votre …Ff5 développe hors de la chaîne et demande à leur fou ce qu’il attaque.",
+        "plan": "Vous jouez …Ff5. Après Ad2 e6 votre structure est complète : dame en sécurité, fous actifs, centre solide en c6/e6.",
+        "watch": "Cg5 semble ennuyeux mais ne gagne rien contre …e6 : votre roi roque en sécurité pendant que leur cavalier erre."
+      }
+    },
+    "trompowsky": {
+      "root": {
+        "you": "Vous clouez le cavalier f6 dès le deuxième coup et posez des questions inconfortables aux Noirs dès le début. Votre échange de fou endommage leur structure.",
+        "plan": "Vous jouez Ag5 immédiatement, accueillez …Ce4 par Af4, et construisez avec f3 plus e3/e4 : le clouage reste utile longtemps après l’échange."
+      },
+      "ne4-main": {
+        "name": "Ag5 Ce4 : le cavalier botte",
+        "you": "Les Noirs bottent votre fou avec …Ce4 et saisissent la case centrale. Votre retraite Af4 garde l’esprit du clouage et développe avec tempo.",
+        "plan": "Vous reculez Af4. Après …d5 f3 expulse le cavalier, et e3 complète la coque autour de vos avant-postes favoris.",
+        "watch": "Axf6 gxf6 semble tentant mais offre la paire de fous aux Noirs gratuitement : Af4 garde la tension que les Noirs détestent."
+      },
+      "d5-trade": {
+        "name": "Ag5 d5 : échanger le clouage",
+        "you": "Les Noirs défient le centre et invitent à l’échange. Votre Axf6 endommage leur structure de pions avant qu’elle ne se forme.",
+        "plan": "Vous échangez Axf6. Après gxf6 e3, vos pions centraux et votre avance de développement valent plus que leurs fous.",
+        "watch": "e4 immédiat entre dans …dxe4 : construisez e3 d’abord, et la rupture centrale vient quand leur structure ne peut pas répondre."
+      },
+      "g6-trade": {
+        "name": "Ag5 g6 : l’invitation au fianchetto",
+        "you": "Les Noirs fianchettent et vous osent à échanger. Votre Axf6 accepte : …exf6 endommage le côté roi tout autant.",
+        "plan": "Vous échangez Axf6 et jouez e3 ensuite : après …exf6 l’abri de leur roi a des trous que vos pièces visiteront toute la partie.",
+        "watch": "Le fou de f8 n’attaque pas f6 après …g6 : Axf6 est sûr ici, contrairement à l’ordre …d5 où suit …gxf6."
+      },
+      "d5-structure": {
+        "name": "gxf6 : le côté roi endommagé",
+        "you": "Les Noirs recapturent avec le pion g et ouvrent la colonne g contre leur propre roi. Votre e3 consolide le centre que vous avez gagné.",
+        "plan": "Vous jouez e3, roquez ensuite, et laissez les pions doublés en f devenir des faiblesses permanentes où vos pièces s’installeront.",
+        "watch": "Leur paire de fous a besoin de lignes ouvertes que vous contrôlez : gardez le centre fermé avec des pions et ils resteront décoratifs."
+      },
+      "f3-expel": {
+        "name": "f3 : expulser le cavalier",
+        "you": "Les Noirs saisissent le centre avec …d5 et le cavalier trône fièrement en e4. Votre f3 pose les deux questions à la fois.",
+        "plan": "Vous jouez f3. Après …Cf6 e3, votre centre est construit, leur cavalier est sans domicile, et le travail du clouage est fait.",
+        "watch": "fxe4 dxe4 offre le centre aux Noirs : expulsez d’abord le cavalier, ne capturez rien, et gardez chaque levier de pion pour vous."
+      },
+      "exf6-structure": {
+        "name": "exf6 : l’autre dégât",
+        "you": "Les Noirs recapturent avec le pion e et le centre s’ouvre vers leur roi. Votre e3 accueille la position qu’ils ont choisie.",
+        "plan": "Vous jouez e3 et roquez : les pions doublés en f plus la colonne e ouverte sont des cibles que vos tours collecteront toute la partie.",
+        "watch": "Leur fou fianchetté siège maintenant derrière des pions en ruine : …Fg7 défend de moins en moins chaque fois que vous échangez des pièces côté dame."
+      },
+      "c5-break": {
+        "name": "Ag5 c5 : la poussée centrale",
+        "you": "Les Noirs poussent …c5 contre votre clouage et prennent l’avance au centre. Votre d4 garde la tension et votre fou reste utile.",
+        "plan": "Vous gardez d4 joué et construisez e3/c4 ensuite : le clouage sur f6 pose encore des questions à chaque coup.",
+        "watch": "cxd5 cxd5 échange votre centre pour rien : gardez d4 et laissez e3/c4 décider la lutte centrale en votre faveur."
+      },
+      "e6-pin": {
+        "name": "Ag5 e6 : la réponse solide",
+        "you": "Les Noirs soutiennent solidement le centre avec …e6 au lieu de botter. Votre rupture e4 saisit l’espace avant que …d5 n’arrive.",
+        "plan": "Vous poussez e4. Après …Cxe4 dxe4 vos pions possèdent le centre et le fou du clouage recule avec tempo à revendre.",
+        "watch": "…d5 ensuite est accueilli par exd5 : ne laissez jamais les Noirs égaliser le centre gratuitement après votre rupture e4."
+      },
+      "bf5-after": {
+        "name": "e3 Af5 : le fou s’éveille",
+        "you": "Les Noirs développent le fou en f5 après la structure échangée. Votre Cc3 développe avec tempo et vise e4.",
+        "plan": "Vous jouez Cc3, puis c4 : la rupture centrale vient pendant que leurs fous se coordonnent encore autour de pions endommagés.",
+        "watch": "Fd3 Fxf3 échange vers leur structure favorite : gardez les fous en jeu et laissez c4 décider du centre."
+      },
+      "e6-after": {
+        "name": "e3 e6 : la recapture tranquille",
+        "you": "Les Noirs jouent le tranquille …e6 et complètent la coque. Votre rupture c4 défie le centre que les Noirs viennent de construire calmement.",
+        "plan": "Vous poussez c4. Après …c6 cxd5 exd5 vos pions gardent l’emprise et leur côté roi endommagé reste une cible.",
+        "watch": "…c5 ensuite est accueilli par dxc5 : ne laissez jamais la coque tranquille des Noirs devenir une rupture centrale …c5 gratuite."
+      },
+      "nxe4-take": {
+        "name": "e4 Cxe4 : l’échange central",
+        "you": "Les Noirs capturent votre rupture e4 avec le cavalier. Votre recapture dxe4 possède le centre pour lequel l’échange fut livré.",
+        "plan": "Vous recapturez dxe4, puis Cf3 et c4 : les pions que les Noirs ont échangés deviennent votre avantage central permanent.",
+        "watch": "Axf6 Axf6 ensuite échange vers leur paire de fous : gardez le fou du clouage et laissez le centre de pions parler."
+      },
+      "h6-retreat": {
+        "name": "e4 h6 : le fou recule",
+        "you": "Les Noirs chassent votre fou avec …h6 au lieu d’échanger. Votre échange Axf6 accepte le défi et garde le centre pour vous.",
+        "plan": "Vous échangez Axf6 immédiatement. Après …exf6 le centre est à vous et leur côté roi est en ruine : reculer en h4 ne fait que perdre du temps.",
+        "watch": "Les retraites en h4 perdent du temps pendant que …g5 arrive gratuitement : échangez en f6 et faites de chaque pion …h6 une faiblesse que vous visiterez plus tard."
       }
     }
   }

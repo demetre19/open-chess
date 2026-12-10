@@ -106,7 +106,7 @@ describe('pickSystem', () => {
   })
 
   it('stays silent when the game is no known system', () => {
-    expect(pickSystem(fensOf('e4 e5 Nf3 Nc6 Bb5'), 'w')).toBeNull()
+    expect(pickSystem(fensOf('e4 e5 Nf3 d6'), 'w')).toBeNull()
   })
 })
 
