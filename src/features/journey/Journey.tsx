@@ -5,10 +5,10 @@ import type { TFunction } from 'i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BookOpen, CalendarCheck, CaretRight, ClockCounterClockwise, Crosshair, Crown, Eye, Fire, GraduationCap, Horse, Lightning, PuzzlePiece, Rocket, Sword, Target } from '@phosphor-icons/react'
 import { PageHeader, Panel, ProgressBar, SkeletonText, useNow } from '../../ui/kit'
-import { db, kvGet } from '../../db/db'
+import { db, kvGet, kvSet } from '../../db/db'
 import { useSettings } from '../../settings'
 import { localDay } from '../../i18n/format'
-import { xpTotal, levelProgress } from '../xp'
+import { xpTotal, levelProgress, levelOf } from '../xp'
 import { GOAL_IDS, goalProgress } from '../goals/progress'
 import { masteryTracks, atlasProgress, type TrackId } from '../mastery/mastery'
 import { loadThemeProgress, nextTheme, themeProgress, type ProgressByTheme } from '../puzzles/curriculum'
@@ -21,6 +21,8 @@ import { AchievementsGrid } from '../achievements/AchievementsPage'
 import { dueCount, loadMemory } from '../lessons/practice'
 import { buildJourney, type JourneyStep } from './plan'
 import { claimCompletedQuests, questProgress, questsForDay, type QuestKind } from '../quests/quests'
+import { COLORS, GEAR, STAGE_IDS, STAGE_MIN_LEVEL, colorUnlocked, evolutionOf, ownedGear, type PawnStyle } from '../evolution/evolution'
+import { GEAR_ICON, PawnAvatar } from '../evolution/PawnAvatar'
 
 /** Every ladder points at the surface that raises it — the same map the Goals atlas uses. */
 const TRACK_WHERE: Record<TrackId, string> = {
@@ -115,7 +117,7 @@ export default function Journey() {
   }, [])
 
   const state = useLiveQuery(async () => {
-    const [xp, attempts, games, drills, lessonRows, endgameRows, gymDaysRow, rushBest, unlocked, storedPlan, memory, questClaims, learnStreakRow, themeP, league] =
+    const [xp, attempts, games, drills, lessonRows, endgameRows, gymDaysRow, rushBest, unlocked, storedPlan, memory, questClaims, learnStreakRow, pawnStyleRow, themeP, league] =
       await Promise.all([
         xpTotal(),
         db.puzzleAttempts.toArray(),
@@ -130,6 +132,7 @@ export default function Journey() {
         loadMemory(),
         kvGet<Record<string, string[]>>('questClaims', {}),
         kvGet<{ last: string }>('learnStreak', { last: '' }),
+        kvGet<PawnStyle>('pawnStyle', {}),
         loadThemeProgress(),
         loadLeague(),
       ])
@@ -185,6 +188,10 @@ export default function Journey() {
         practice: learnStreakRow.last === todayKey ? 1 : 0,
         gym: gymDaysArr.includes(todayKey) ? 1 : 0,
       },
+      pawnStyle: pawnStyleRow,
+      notationLv: mastery.find((tr) => tr.id === 'notation')?.level ?? 0,
+      endgameLv: mastery.find((tr) => tr.id === 'endgames')?.level ?? 0,
+      masteryTotal: mastery.reduce((sum, tr) => sum + tr.level, 0),
     }
   }, [now])
 
@@ -205,6 +212,19 @@ export default function Journey() {
       })
     : []
 
+  const xpLevel = state ? levelOf(state.xp) : 1
+  const stageIdx = state ? evolutionOf(xpLevel, state.pawnStyle.floor ?? 0, state.masteryTotal) : 0
+  const dressStats = state ? { xpLevel, achCount: Object.keys(state.unlocked).length, notationLv: state.notationLv, endgameLv: state.endgameLv } : { xpLevel: 1, achCount: 0, notationLv: 0, endgameLv: 0 }
+  const myGear = state ? ownedGear(state.unlocked) : []
+  const equippedGear = (state?.pawnStyle.gear ?? []).filter((g) => myGear.includes(g))
+  const colorId =
+    stageIdx === 6
+      ? 'royal'
+      : state?.pawnStyle.color && COLORS.some((c) => c.id === state.pawnStyle.color) && colorUnlocked(state.pawnStyle.color, dressStats)
+        ? state.pawnStyle.color
+        : 'classic'
+  const colorCss = COLORS.find((c) => c.id === colorId)?.css ?? '#454b57'
+  const setStyle = (patchStyle: Partial<PawnStyle>) => void kvSet('pawnStyle', { ...state?.pawnStyle, ...patchStyle })
   const dayKey = localDay(now)
   const questProg = state ? questProgress(questsForDay(dayKey), state.questCounts) : []
   const questGuard = useRef('')
@@ -268,6 +288,81 @@ export default function Journey() {
                 ))}
               </ol>
             </Panel>
+
+            <section data-testid="pawn-panel">
+              <Panel className="p-4">
+                <div className="flex items-center gap-4">
+                  <PawnAvatar stage={stageIdx} color={colorCss} gear={equippedGear} />
+                  <div className="min-w-0 flex-1">
+                    <div className="text-sm font-bold text-fg-3">{t('evolution.title')}</div>
+                    <div className={stageIdx === 6 ? 'text-2xl font-black text-[var(--warn,#c9a227)]' : 'text-2xl font-black'}>{t(`evolution.stage.${STAGE_IDS[stageIdx]}`)}</div>
+                    {stageIdx < 5 ? (
+                      <>
+                        <div className="text-xs font-bold text-fg-3">{t('evolution.nextAt', { level: STAGE_MIN_LEVEL[stageIdx + 1] })}</div>
+                        <ProgressBar value={Math.max(0, xpLevel - STAGE_MIN_LEVEL[stageIdx])} max={Math.max(1, STAGE_MIN_LEVEL[stageIdx + 1] - STAGE_MIN_LEVEL[stageIdx])} className="mt-2" />
+                      </>
+                    ) : stageIdx === 5 ? (
+                      <div className="text-xs font-bold text-fg-3">{t('evolution.nextGolden')}</div>
+                    ) : (
+                      <div className="text-xs font-bold text-fg-3">{t('evolution.maxStage')}</div>
+                    )}
+                  </div>
+                </div>
+                <div className="mt-4 grid grid-cols-4 gap-2">
+                  {(['tactics', 'endgames', 'notation', 'lessons'] as const).map((id) => (
+                    <div key={id} className="text-center">
+                      <div className="truncate text-[11px] font-bold text-fg-3">{t(`mastery.track.${id}`)}</div>
+                      <ProgressBar value={state.mastery.find((tr) => tr.id === id)?.level ?? 0} max={10} className="mt-1" />
+                    </div>
+                  ))}
+                </div>
+                <div className="mt-4">
+                  <div className="text-sm font-bold">{t('evolution.gearTitle')}</div>
+                  {myGear.length ? (
+                    <div className="mt-2 flex flex-wrap gap-2">
+                      {GEAR.filter((g) => myGear.includes(g.id)).map((g) => {
+                        const Icon = GEAR_ICON[g.icon]
+                        const on = equippedGear.includes(g.id)
+                        return (
+                          <button
+                            key={g.id}
+                            type="button"
+                            aria-pressed={on}
+                            onClick={() => setStyle({ gear: on ? equippedGear.filter((x) => x !== g.id) : [...equippedGear, g.id] })}
+                            className={`flex min-h-11 items-center gap-1.5 rounded-full border-2 px-3 text-xs font-bold ${on ? 'border-accent bg-accent/15 text-fg' : 'border-line bg-panel-2 text-fg-3'}`}
+                          >
+                            <Icon size={16} weight="fill" aria-hidden="true" /> {t(`evolution.gear.${g.id}`)}
+                          </button>
+                        )
+                      })}
+                    </div>
+                  ) : (
+                    <p className="mt-1 text-sm text-fg-3">{t('evolution.gearHint')}</p>
+                  )}
+                </div>
+                <div className="mt-4">
+                  <div className="text-sm font-bold">{t('evolution.colorsTitle')}</div>
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    {COLORS.map((c) => {
+                      const unlocked = colorUnlocked(c.id, dressStats)
+                      const on = colorId === c.id
+                      return (
+                        <button
+                          key={c.id}
+                          type="button"
+                          aria-label={t(`evolution.color.${c.id}`)}
+                          aria-pressed={on}
+                          disabled={!unlocked}
+                          onClick={() => setStyle({ color: c.id })}
+                          className={`h-11 w-11 rounded-full border-4 ${on ? 'border-accent' : 'border-line'} ${unlocked ? '' : 'opacity-30'}`}
+                          style={{ background: c.css }}
+                        />
+                      )
+                    })}
+                  </div>
+                </div>
+              </Panel>
+            </section>
 
             <section data-testid="journey-steps">
               <h2 className="mb-2 text-lg font-extrabold">{t('journey.today')}</h2>

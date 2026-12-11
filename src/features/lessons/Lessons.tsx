@@ -8,11 +8,13 @@ import { CATEGORIES, LESSONS } from './lessonData'
 import { SYSTEMS, type SystemInfo } from './systems'
 import { NodeCircle, Road, PATH_ZIGZAG, PathDots, pathStates } from '../../ui/Path'
 import { EXAM_PASS, dueCount, liveStreak, loadMemory, type Streak } from './practice'
+import { levelOf, xpTotal } from '../xp'
+import { ROAD, STAGE_GLYPHS, evolutionOf, placementFloor, type PawnStyle } from '../evolution/evolution'
 import { repairLessonCompletions } from './completion'
 import { LESSON_MISTAKES_PREFIX, MISS_PREFIX, hasDrill, partAvailable } from './systems/drill'
 
 const FAMILIES: SystemInfo['family'][] = ['white-d4', 'white-e4', 'white-flank', 'vs-e4', 'vs-d4', 'beat']
-import { db } from '../../db/db'
+import { db, kvGet, kvSet } from '../../db/db'
 import { useSettings } from '../../settings'
 import { Board } from '../../board/Board'
 import { localize } from '../../i18n/content'
@@ -45,9 +47,13 @@ export default function Lessons() {
     const due = dueCount(memory)
     return { due, streak: liveStreak((streak?.value as Streak | undefined) ?? { last: '', count: 0, best: 0 }), exams: new Map(exams.map((r) => [r.id.slice('examBest:'.length), r.value as number])) }
   }, [])
+  const pawnStyle = useLiveQuery(() => kvGet<PawnStyle>('pawnStyle', {}), [])
+  const xpLevel = useLiveQuery(() => xpTotal().then(levelOf), [])
   const lessonMisses = (id: string) => waiting?.get(LESSON_MISTAKES_PREFIX + id) ?? 0
   const total = LESSONS.length
   const completed = LESSONS.filter((l) => done.has(l.id)).length
+  const showPlacement = pawnStyle !== undefined && !pawnStyle.floor && (xpLevel ?? 0) < 3 && completed === 0
+  const roadStage = evolutionOf(xpLevel ?? 1, pawnStyle?.floor ?? 0)
   const next = LESSONS.find((l) => !done.has(l.id))
 
   return (
@@ -55,6 +61,44 @@ export default function Lessons() {
       <PageHeader title={t('lessons.title')} right={<span className="tabular text-ui font-semibold text-fg-3">{completed}/{total}</span>} />
       <div className="px-4 lg:px-6">
         {/* the daily habit: spaced reviews of everything practised, and the streak that keeps them going */}
+        {showPlacement && (
+          <Panel className="mb-5 p-4" data-testid="pawn-placement">
+            <h2 className="text-lg font-extrabold">{t('evolution.placementTitle')}</h2>
+            <p className="mt-1 text-sm text-fg-3">{t('evolution.placementSub')}</p>
+            <div className="mt-3 grid gap-2 sm:grid-cols-3">
+              {(['new', 'knows', 'regular'] as const).map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  className="btn btn-lg"
+                  onClick={() => void kvSet('pawnStyle', { ...pawnStyle, floor: placementFloor(c, { xpLevel: xpLevel ?? 1, lessonsDone: completed }) })}
+                >
+                  {t(`evolution.opt.${c}`)}
+                </button>
+              ))}
+            </div>
+          </Panel>
+        )}
+        <Panel className="mb-5 p-4" data-testid="pawn-road">
+          <h2 className="text-lg font-extrabold">{t('evolution.roadTitle')}</h2>
+          <ol className="mt-3 space-y-3">
+            {ROAD.map((row, i) => (
+              <li key={row.stage} className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
+                <span className="text-xl leading-none" aria-hidden="true">{STAGE_GLYPHS[i]}</span>
+                <span className={i === roadStage ? 'font-extrabold text-accent' : 'font-bold'}>{t(`evolution.stage.${row.stage}`)}</span>
+                {i === roadStage && <span className="text-xs font-bold text-fg-3">{t('evolution.youAreHere')}</span>}
+                {i < roadStage && <span className="text-xs font-extrabold text-accent" aria-hidden="true">✓</span>}
+                <span className="flex flex-wrap gap-1.5">
+                  {row.steps.map((s) => (
+                    <Link key={`${row.stage}-${s.label}`} to={s.to} className="btn min-h-11">
+                      {t(`evolution.road.${s.label}`)}
+                    </Link>
+                  ))}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </Panel>
         <Panel className="mb-5 flex flex-wrap items-center gap-3 p-4" data-testid="daily-review">
           <span className="flex items-center gap-1 text-lg font-extrabold text-orange-500">
             <Fire size={24} weight="fill" /> {memo?.streak ?? 0}

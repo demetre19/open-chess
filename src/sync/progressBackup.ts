@@ -78,7 +78,7 @@ export function clearProgressBackup() {
 }
 
 /** kv records worth a second copy: everything a streak, a best score or an unlock is made of. */
-const MIRRORED_KV = new Set(['srs', 'learnStreak', 'gymDays', 'achievements', 'rushBest', 'sprintBests', 'notationBests', 'questClaims'])
+const MIRRORED_KV = new Set(['srs', 'learnStreak', 'gymDays', 'achievements', 'rushBest', 'sprintBests', 'notationBests', 'questClaims', 'pawnStyle'])
 export const isMirroredKv = (id: string) => MIRRORED_KV.has(id) || id.startsWith('examBest:')
 
 const MAX_MIRRORED = 300
