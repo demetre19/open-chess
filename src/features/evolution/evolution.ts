@@ -48,6 +48,7 @@ export interface PawnStyle {
   color?: string
   gear?: string[]
   floor?: number
+  style?: string
 }
 
 export interface ColorDef {
@@ -171,3 +172,16 @@ export const ROAD: { stage: StageId; steps: RoadStep[] }[] = [
     steps: [{ to: '/journey', label: 'mastery' }],
   },
 ]
+
+export const STYLE_IDS = ['goblin', 'eldritch', 'steampunk'] as const
+export type StyleId = (typeof STYLE_IDS)[number]
+
+/** The chosen character set (stored in pawnStyle); anything unknown falls back to goblin. */
+export function resolveStyle(id: string | undefined): StyleId {
+  return (STYLE_IDS as readonly string[]).includes(id ?? '') ? (id as StyleId) : 'goblin'
+}
+
+/** Which piece sprite a stage renders: the Golden Pawn is the pawn, made gold. */
+export function stagePiece(stage: number): string {
+  return stage >= STAGE_IDS.length - 1 ? 'pawn' : STAGE_IDS[Math.max(0, stage)]
+}

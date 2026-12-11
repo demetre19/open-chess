@@ -21,7 +21,7 @@ import { AchievementsGrid } from '../achievements/AchievementsPage'
 import { dueCount, loadMemory } from '../lessons/practice'
 import { buildJourney, type JourneyStep } from './plan'
 import { claimCompletedQuests, questProgress, questsForDay, type QuestKind } from '../quests/quests'
-import { COLORS, GEAR, STAGE_IDS, STAGE_MIN_LEVEL, colorUnlocked, evolutionOf, ownedGear, type PawnStyle } from '../evolution/evolution'
+import { COLORS, GEAR, STAGE_IDS, STAGE_MIN_LEVEL, STYLE_IDS, colorUnlocked, evolutionOf, ownedGear, resolveStyle, type PawnStyle } from '../evolution/evolution'
 import { GEAR_ICON, PawnAvatar } from '../evolution/PawnAvatar'
 
 /** Every ladder points at the surface that raises it — the same map the Goals atlas uses. */
@@ -224,6 +224,7 @@ export default function Journey() {
         ? state.pawnStyle.color
         : 'classic'
   const colorCss = COLORS.find((c) => c.id === colorId)?.css ?? '#454b57'
+  const styleId = resolveStyle(state?.pawnStyle.style)
   const setStyle = (patchStyle: Partial<PawnStyle>) => void kvSet('pawnStyle', { ...state?.pawnStyle, ...patchStyle })
   const dayKey = localDay(now)
   const questProg = state ? questProgress(questsForDay(dayKey), state.questCounts) : []
@@ -291,8 +292,8 @@ export default function Journey() {
 
             <section data-testid="pawn-panel">
               <Panel className="p-4">
-                <div className="flex items-center gap-4">
-                  <PawnAvatar stage={stageIdx} color={colorCss} gear={equippedGear} />
+                <div className="flex flex-col items-center text-center">
+                  <PawnAvatar stage={stageIdx} styleId={styleId} gear={equippedGear} glow={colorCss} height={224} />
                   <div className="min-w-0 flex-1">
                     <div className="text-sm font-bold text-fg-3">{t('evolution.title')}</div>
                     <div className={stageIdx === 6 ? 'text-2xl font-black text-[var(--warn,#c9a227)]' : 'text-2xl font-black'}>{t(`evolution.stage.${STAGE_IDS[stageIdx]}`)}</div>
@@ -307,6 +308,24 @@ export default function Journey() {
                       <div className="text-xs font-bold text-fg-3">{t('evolution.maxStage')}</div>
                     )}
                   </div>
+                </div>
+                <div className="mt-4 text-left">
+                  <div className="text-sm font-bold">{t('evolution.styleTitle')}</div>
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    {STYLE_IDS.map((id) => (
+                      <button
+                        key={id}
+                        type="button"
+                        aria-pressed={styleId === id}
+                        onClick={() => setStyle({ style: id })}
+                        className={`flex min-h-11 items-center gap-2 rounded-full border-2 py-1 pl-1 pr-3 text-xs font-bold ${styleId === id ? 'border-accent bg-accent/15 text-fg' : 'border-line bg-panel-2 text-fg-3'}`}
+                      >
+                        <img src={`${import.meta.env.BASE_URL}pawn/${id}/pawn-front.webp`} alt="" className="h-9 w-9 rounded-full object-cover" />
+                        {t(`evolution.style.${id}`)}
+                      </button>
+                    ))}
+                  </div>
+                  <p className="mt-1 text-xs text-fg-3">{t('evolution.rotateHint')}</p>
                 </div>
                 <div className="mt-4 grid grid-cols-4 gap-2">
                   {(['tactics', 'endgames', 'notation', 'lessons'] as const).map((id) => (

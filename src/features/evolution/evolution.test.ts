@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { colorUnlocked, evolutionOf, GOLDEN_MASTERY_TOTAL, ownedGear, placementFloor, stageForLevel, STAGE_IDS, type DressStats } from './evolution'
+import { colorUnlocked, evolutionOf, GOLDEN_MASTERY_TOTAL, ownedGear, placementFloor, resolveStyle, stageForLevel, stagePiece, STAGE_IDS, STYLE_IDS, type DressStats } from './evolution'
 
 describe('evolution stages', () => {
   it('maps XP levels onto the piece ladder', () => {
@@ -56,5 +56,23 @@ describe('dress-up unlocks', () => {
     expect(ownedGear({})).toEqual([])
     expect(ownedGear({ 'first-win': 123, 'level-5': 999, other: 1 })).toEqual(['sword', 'medal'])
     expect(ownedGear({ 'pawn-promotion': 5, 'gym-streak-15': 6 })).toEqual(['crown', 'flame'])
+  })
+})
+
+describe('character styles', () => {
+  it('resolves known styles and falls back to goblin', () => {
+    expect(resolveStyle('goblin')).toBe('goblin')
+    expect(resolveStyle('eldritch')).toBe('eldritch')
+    expect(resolveStyle('steampunk')).toBe('steampunk')
+    expect(resolveStyle('sparkly')).toBe('goblin')
+    expect(resolveStyle(undefined)).toBe('goblin')
+    expect(STYLE_IDS).toHaveLength(3)
+  })
+
+  it('the Golden Pawn renders the pawn sprite', () => {
+    expect(stagePiece(0)).toBe('pawn')
+    expect(stagePiece(3)).toBe('rook')
+    expect(stagePiece(5)).toBe('king')
+    expect(stagePiece(6)).toBe('pawn')
   })
 })
