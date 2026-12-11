@@ -850,6 +850,21 @@
         "name": "Dame contre tour",
         "idea": "Gagnant mais délicat : poussez le défenseur vers le bord, attendez que la tour s'éloigne de son roi et récoltez la fourchette. La patience d'abord — la fourchette viendra.",
         "steps": "1. La dame gagne — mais seulement en brisant la défense de son roi par la tour.\n2. Centralise : les échecs et les clouages de ta dame réduisent les cases sur lesquelles la tour peut se placer.\n3. L'idée clé est le zugzwang — force la tour à s'éloigner de son roi, puis fais une fourchette contre les deux pièces.\n4. Approche ton roi pour aider à la chasse. C'est un travail long et précis ; même les grands maîtres y ont échoué sur l'échiquier."
+      },
+      "queen-and-pawn-vs-queen": {
+        "name": "Dame et pion contre dame",
+        "idea": "Levez le blocus par un transfert de dame avec échec, promouvez le pion et gagnez la dame adverse dans la collision.",
+        "steps": "1. Leur dame occupe la case de promotion : avancer le pion ne sert encore à rien.\n2. Transférez votre dame avec échec vers le pion : chaque échec force leur roi ou leur dame à répondre.\n3. Quand les échecs chassent leur dame de la case de promotion, poussez le pion et promouvez.\n4. Terminez la collision : donnez échec pour forcer l'échange de dames et garder la dame de plus."
+      },
+      "rook-vs-bishop": {
+        "name": "Tour contre fou",
+        "idea": "Confinez le roi acculé avec votre roi, forcez le fou à s'interposer et faites mat sur la dernière rangée.",
+        "steps": "1. Votre roi couvre les cases de fuite du roi acculé sur la rangée devant lui.\n2. Attaquez le fou avec votre tour sur sa colonne : il doit reculer vers le coin.\n3. Quand il s'interpose près de son roi, capturez-le avec échec : mat sur la dernière rangée."
+      },
+      "rook-vs-pawn": {
+        "name": "Tour contre pion",
+        "idea": "Coupez le pion, prenez-le avec la tour et terminez par le mat classique de la tour.",
+        "steps": "1. Placez-vous entre le pion et sa case de promotion : votre roi escorte la coupure de la tour.\n2. Attaquez le pion avec la tour jusqu'à le prendre ; le roi adverse ne peut pas le protéger indéfiniment.\n3. Terminez par le mat classique roi et tour : coupez, approchez, matez."
       }
     },
     "path": "Le parcours de finales",

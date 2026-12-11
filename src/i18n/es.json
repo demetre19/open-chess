@@ -850,6 +850,21 @@
         "name": "Dama contra torre",
         "idea": "Ganador pero delicado: empuja al defensor hacia el borde, espera a que la torre se separe de su rey y cosecha el ataque doble. Paciencia primero — el doble llegará.",
         "steps": "1. La dama gana, pero solo rompiendo la protección que la torre da a su rey.\n2. Centraliza: los jaques y clavadas de tu dama reducen las casillas en las que la torre puede situarse.\n3. La idea clave es el zugzwang: obliga a la torre a separarse de su rey y luego ataca a rey y torre con una horquilla.\n4. Acerca tu rey para ayudar en la caza. Es un trabajo largo y preciso; incluso los grandes maestros han fallado sobre el tablero."
+      },
+      "queen-and-pawn-vs-queen": {
+        "name": "Dama y peón contra dama",
+        "idea": "Levanta el bloqueo con una transferencia de dama con jaque, corona el peón y gana la dama defensora en la colisión.",
+        "steps": "1. Su dama ocupa la casilla de coronación: aún no sirve avanzar el peón.\n2. Transfiere tu dama con jaque hacia el peón: cada jaque obliga a responder a su rey o a su dama.\n3. Cuando los jaques desplacen a su dama de la casilla de coronación, empuja el peón y corona.\n4. Termina la colisión: da jaque para obligar el cambio de damas y quedar con dama de más."
+      },
+      "rook-vs-bishop": {
+        "name": "Torre contra alfil",
+        "idea": "Encierra al rey acorralado con tu rey, obliga al alfil a interponerse y da mate en la última fila.",
+        "steps": "1. Tu rey cubre las casillas de escape del rey acorralado en la fila anterior.\n2. Ataca el alfil con tu torre por su columna: debe retroceder hacia la esquina.\n3. Cuando se interponga junto a su rey, captúralo con jaque: mate en la última fila."
+      },
+      "rook-vs-pawn": {
+        "name": "Torre contra peón",
+        "idea": "Corta el paso al peón, captúralo con la torre y remata con el mate clásico de torre.",
+        "steps": "1. Métete entre el peón y su casilla de coronación: tu rey escolta el corte de la torre.\n2. Ataca el peón con la torre hasta capturarlo; el rey enemigo no puede protegerlo para siempre.\n3. Remata con el mate clásico de rey y torre: corta, acércate y da mate."
       }
     },
     "path": "La ruta de finales",

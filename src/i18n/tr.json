@@ -850,6 +850,21 @@
         "name": "Kraliçe vs kale",
         "idea": "Kazandıran ama zorlu: Savunmacıyı kenara doğru itin, kalenin şahından uzaklaşmasını bekleyin ve çatalı hasat edin. Önce sabır; çatal gelecektir.",
         "steps": "1. Vezir kazanır; ama ancak kalenin şahına verdiği korumayı kırarak.\n2. Vezirinizi merkezileştirin: şah çekerek ve bağlayarak kalenin durabileceği kareleri daraltın.\n3. Anahtar fikir zugzwang'dir: kaleyi şahından uzaklaşmaya zorlayın, sonra şah ve kaleye çatal yapın.\n4. Avlanmaya yardım etmesi için şahınızı yaklaştırın. Bu uzun ve kesin bir iştir; büyükustalar bile tahta başında başarısız olmuştur."
+      },
+      "queen-and-pawn-vs-queen": {
+        "name": "Vezir ve piyon, vezire karşı",
+        "idea": "Şah çeken vezir transferiyle ablukayı kaldırın, piyonunuzu vezir yapın ve çarpışmada savunmacının vezirini kazanın.",
+        "steps": "1. Rakip vezir terfi karesini işgal ediyor — piyonu sürmek henüz işe yaramaz.\n2. Vezirinizi şah çekerek piyonun yanına taşıyın: her şah, rakip şahı veya veziri cevap vermeye zorlar.\n3. Şahlar rakip veziri terfi karesinden sürünce piyonu sürün ve terfi edin.\n4. Çarpışmayı bitirin: vezir değişimini zorlamak için şah çekin ve fazladan vezirle kalın."
+      },
+      "rook-vs-bishop": {
+        "name": "Kale file karşı",
+        "idea": "Köşeye sıkışmış şahı kendi şahınızla kapatın, fili araya girmeye zorlayın ve son sırada mat edin.",
+        "steps": "1. Şahınız, köşeye sıkışmış şahın önündeki sırada kaçış karelerini kapatır.\n2. Kalenizle filin sütunundan saldırın — köşeye çekilmek zorundadır.\n3. Şahının yanına araya girince şah çekerek alın: son sırada mat."
+      },
+      "rook-vs-pawn": {
+        "name": "Kale, piyona karşı",
+        "idea": "Piyonun yolunu kesin, kaleyle alın ve klasik kale matıyla bitirin.",
+        "steps": "1. Piyonla terfi karesi arasına girin: şahınız kalenin kesimini korur.\n2. Piyona kalenizle saldırın ve alıncaya dek sürdürün; rakip şah onu sonsuza dek koruyamaz.\n3. Klasik şah-kale matıyla bitirin: kesin, yaklaşın, mat edin."
       }
     },
     "path": "Oyun sonu yolu",

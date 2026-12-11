@@ -35,10 +35,12 @@ describe('endgame pattern curriculum', () => {
 
   it('every pattern has its i18n name and key idea in English (parity covers the rest)', () => {
     // widened by assignment, not cast: the JSON's literal keys are a subtype of this record
-    const patterns: Record<string, { name?: string; idea?: string }> = en.endgames.patterns
+    const patterns: Record<string, { name?: string; idea?: string; steps?: string }> = en.endgames.patterns
     for (const p of PATTERNS) {
       expect(patterns[p.id]?.name, `${p.id}.name`).toBeTruthy()
       expect(patterns[p.id]?.idea, `${p.id}.idea`).toBeTruthy()
+      // the trainer renders this at failure time; a missing key shows the raw key string to users
+      expect(patterns[p.id]?.steps, `${p.id}.steps`).toBeTruthy()
     }
   })
 

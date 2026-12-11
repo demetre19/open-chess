@@ -35,6 +35,8 @@ export const PATH_ORDER: string[] = [
   'bridge',
   'vancura',
   'rook-vs-knight',
+  'rook-vs-bishop',
+  'rook-vs-pawn',
   // minor pieces and queens: technicalities
   'q-vs-pawn',
   'kbbk',
@@ -42,6 +44,7 @@ export const PATH_ORDER: string[] = [
   'bishop-and-pawn',
   'knight-and-pawn',
   'q-vs-rook',
+  'queen-and-pawn-vs-queen',
   'triangulation',
   'kbnk',
 ]

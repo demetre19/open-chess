@@ -396,6 +396,96 @@ const builders: Record<string, Builder> = {
     { role: 'd', type: 'k' },
     { role: 'd', type: 'r' },
   ]),
+  'rook-vs-bishop': (rng) => {
+    const board = empty()
+    // The domination mate (EG36 family): the enemy king is cornered on the back rank, your king
+    // covers the flights on the rank in front of it, and the bishop can only delay by interposing
+    // next to the corner — where your rook takes it with mate. Your rook attacks the bishop
+    // up its file from below (EG36's Rf2!), so the bishop retreats onto the interposition square.
+    const cf = pick(rng, [0, 7] as const)
+    const inward = cf === 0 ? 1 : -1
+    const dkf = pick(rng, [cf, cf + inward] as const)
+    board[sq(dkf, 7)] = { role: 'd', type: 'k' }
+    const kingFiles = [0, 1, 2, 3].map((k) => dkf + k * inward).filter((f) => f >= 0 && !(f > 7))
+    const kingSpots = kingFiles.flatMap((f) => [sq(f, 5), sq(f, 4)]).filter((s) => !board[s])
+    board[pick(rng, kingSpots)] = { role: 'a', type: 'k' }
+    const interpose = sq(dkf + inward, 7)
+    const bishopSpots = ALL.filter(
+      (s) =>
+        Math.abs(fileOf(s) - fileOf(interpose)) === 7 - rankOf(s) &&
+        rankOf(s) >= 2 &&
+        rankOf(s) <= 6 &&
+        fileOf(s) !== dkf &&
+        !board[s],
+    )
+    if (!bishopSpots.length) return null
+    const bishopSq = pick(rng, bishopSpots)
+    board[bishopSq] = { role: 'd', type: 'b' }
+    const rookSpots = ranksBetween(0, 3).filter(
+      (s) => fileOf(s) === fileOf(bishopSq) && rankOf(s) < rankOf(bishopSq) && !board[s],
+    )
+    if (!place(board, rng, 'a', 'r', rookSpots)) return null
+    return board
+  },
+  'rook-vs-pawn': (rng) => {
+    const board = empty()
+    // A pawn race against the rook: the pawn is far advanced and escorted by its king.
+    // Cut it off, take it, and mate with the rook.
+    const pf = int(rng, 8)
+    const pawn = sq(pf, pick(rng, [4, 5, 5, 6] as const))
+    board[pawn] = { role: 'd', type: 'p' }
+    if (!placeNear(board, rng, 'd', 'k', ALL, (s) => chebyshev(s, pawn) <= 2)) return null
+    if (!placeNear(board, rng, 'a', 'k', ALL, (s) => chebyshev(s, pawn) >= 3)) return null
+    if (!place(board, rng, 'a', 'r', ALL)) return null
+    return board
+  },
+  'queen-and-pawn-vs-queen': (rng) => {
+    const board = empty()
+    // Lifting the blockade (EG180): the enemy queen sits on the queening square, the enemy king
+    // stands far away on a diagonal your queen can check along, and your own king stays clear of
+    // the collision. Queen transfers with check, the pawn queens, and the queens trade off.
+    const pf = 1 + int(rng, 6)
+    const pawn = sq(pf, 6)
+    board[pawn] = { role: 'a', type: 'p' }
+    board[sq(pf, 7)] = { role: 'd', type: 'q' }
+    // the checking square: one step diagonally below the pawn, on either side
+    const cf = pick(rng, [pf - 1, pf + 1] as const)
+    const onCheckDiagonal = (s: number) => Math.abs(fileOf(s) - cf) === Math.abs(rankOf(s) - 5)
+    // the enemy king stands on a diagonal through the checking square, far from the pawn
+    const kingSpots = ALL.filter(
+      (s) => onCheckDiagonal(s) && rankOf(s) <= 2 && chebyshev(s, pawn) >= 4 && !board[s],
+    )
+    if (!kingSpots.length) return null
+    const dkSq = pick(rng, kingSpots)
+    board[dkSq] = { role: 'd', type: 'k' }
+    // your king stays near your corner, off both checking diagonals so it never blocks the transfer
+    if (
+      !placeNear(
+        board,
+        rng,
+        'a',
+        'k',
+        ALL,
+        (s) => rankOf(s) <= 2 && Math.abs(fileOf(s) - pf) <= 3 && chebyshev(s, dkSq) >= 2 && !onCheckDiagonal(s),
+      )
+    )
+      return null
+    // your queen starts on a diagonal through the checking square (the transfer is one move away)
+    // but must not already check the enemy king along a file, rank or diagonal
+    const queenSpots = ALL.filter(
+      (s) =>
+        onCheckDiagonal(s) &&
+        rankOf(s) < 5 &&
+        !board[s] &&
+        chebyshev(s, dkSq) >= 2 &&
+        fileOf(s) !== fileOf(dkSq) &&
+        rankOf(s) !== rankOf(dkSq) &&
+        Math.abs(fileOf(s) - fileOf(dkSq)) !== Math.abs(rankOf(s) - rankOf(dkSq)),
+    )
+    if (!queenSpots.length) return null
+    board[pick(rng, queenSpots)] = { role: 'a', type: 'q' }
+    return board
+  },
 }
 
 

@@ -59,6 +59,8 @@ export const PATTERNS: EndgamePattern[] = [
   { id: 'cutoff', category: 'rook', material: { attacker: ['r', 'p'], defender: ['r'] }, goal: 'promote', verdict: 'win', baseElo: 1400 },
   { id: 'bridge', category: 'rook', material: { attacker: ['r', 'p', 'p'], defender: ['r'] }, goal: 'promote', verdict: 'win', baseElo: 1500 },
   { id: 'rook-vs-knight', category: 'rook', material: { attacker: ['r'], defender: ['n'] }, goal: 'mate', verdict: 'win', baseElo: 1500, hard: true },
+  { id: 'rook-vs-bishop', category: 'rook', material: { attacker: ['r'], defender: ['b'] }, goal: 'mate', verdict: 'win', baseElo: 1500, hard: true },
+  { id: 'rook-vs-pawn', category: 'rook', material: { attacker: ['r'], defender: ['p'] }, goal: 'mate', verdict: 'win', baseElo: 1400 },
 
   // minor pieces and queen
   { id: 'wrong-bishop', category: 'minor', material: { attacker: ['b', 'p'], defender: [] }, goal: 'hold', hold: 8, verdict: 'drawish', baseElo: 1400 },
@@ -67,6 +69,7 @@ export const PATTERNS: EndgamePattern[] = [
   { id: 'knight-and-pawn', category: 'minor', material: { attacker: ['n', 'p'], defender: [] }, goal: 'promote', verdict: 'win', baseElo: 1400 },
   { id: 'q-vs-pawn', category: 'queen', material: { attacker: ['q'], defender: ['p'] }, goal: 'mate', verdict: 'win', baseElo: 1400 },
   { id: 'q-vs-rook', category: 'queen', material: { attacker: ['q'], defender: ['r'] }, goal: 'mate', verdict: 'win', baseElo: 1500, hard: true },
+  { id: 'queen-and-pawn-vs-queen', category: 'queen', material: { attacker: ['q', 'p'], defender: ['q'] }, goal: 'mate', verdict: 'win', baseElo: 1500, hard: true },
 ]
 
 export const PATTERN_BY_ID = new Map(PATTERNS.map((p) => [p.id, p]))
