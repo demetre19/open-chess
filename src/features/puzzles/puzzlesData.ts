@@ -5,6 +5,7 @@ import { playUci, uid } from '../../chess/util'
 import { DEFAULT_GLICKO, updateGlicko, type Glicko } from './glicko'
 import { themeProgress } from './curriculum'
 import { unlock } from '../achievements/achievements'
+import { backupRating, backupThemeSolves, readProgressBackup } from '../../sync/progressBackup'
 
 export interface Puzzle {
   id: string
@@ -210,12 +211,18 @@ export async function triedIn(puzzleId: string, mode: PuzzleAttemptRow['mode']):
 }
 
 export async function getPuzzleRating(): Promise<Glicko> {
-  return kvGet<Glicko>('puzzleRating', DEFAULT_GLICKO)
+  const stored = await kvGet<Glicko & { games?: number }>('puzzleRating', DEFAULT_GLICKO)
+  // a pristine rating with a mirror behind it: the IndexedDB copy was lost, resurrect from localStorage
+  if (!stored.games) {
+    const backed = readProgressBackup()?.rating
+    if (backed) return { ...DEFAULT_GLICKO, rating: backed }
+  }
+  return stored
 }
 
 export async function recordAttempt(p: Puzzle, solved: boolean, mode: PuzzleAttemptRow['mode'], rated: boolean, theme?: string, completed = solved) {
   // read-modify-write of the rating: a sync pull or another tab must not slip in between
-  return db.transaction('rw', db.kv, db.puzzleAttempts, async () => {
+  const ratingAfter = await db.transaction('rw', db.kv, db.puzzleAttempts, async () => {
     let ratingAfter: number | undefined
     if (rated) {
       const g: Glicko & { games?: number } = await getPuzzleRating()
@@ -232,16 +239,22 @@ export async function recordAttempt(p: Puzzle, solved: boolean, mode: PuzzleAtte
       completed,
       mode,
       theme,
+      themes: p.themes,
       date: Date.now(),
       ratingAfter,
     })
     // mastery levels are counted across all attempts of the theme — the crossing is a moment
     if (solved && theme) {
-      const count = await db.puzzleAttempts.filter((a) => !a.deleted && a.solved && a.theme === theme).count()
+      const count = await db.puzzleAttempts.filter((a) => !a.deleted && a.solved && (a.theme === theme || a.themes?.includes(theme) === true)).count()
       if (themeProgress(count).level >= 3) void unlock('puzzle-level-3')
     }
     return ratingAfter
   })
+  // mirror into localStorage: if the attempts table is ever lost, the path and
+  // the rating come back from this copy instead of resetting to zero
+  if (solved) backupThemeSolves(p.themes, p.id)
+  if (ratingAfter !== undefined) backupRating(ratingAfter)
+  return ratingAfter
 }
 
 /** Lichess theme tags offered in the hub, in groups: the ones present in the bundled puzzles often enough to play a session. */

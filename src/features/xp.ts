@@ -1,5 +1,6 @@
 import { kvGet, kvSet } from '../db/db'
 import { unlock } from './achievements/achievements'
+import { backupXp, readProgressBackup } from '../sync/progressBackup'
 
 /**
  * Persistent XP across sessions: the gamification backbone. Levels grow on a square-root curve —
@@ -9,13 +10,16 @@ import { unlock } from './achievements/achievements'
 const KEY = 'xp:total'
 
 export async function xpTotal(): Promise<number> {
-  return kvGet(KEY, 0)
+  const stored = await kvGet(KEY, 0)
+  // the localStorage mirror resurrects XP if the IndexedDB copy was lost
+  return Math.max(stored, readProgressBackup()?.xp ?? 0)
 }
 
 export async function xpAdd(amount: number): Promise<number> {
   const before = await xpTotal()
   const next = before + amount
   await kvSet(KEY, next)
+  backupXp(next)
   // the level achievement fires at the crossing, once — the popup belongs to the moment it happened
   if (levelOf(before) < 5 && levelOf(next) >= 5) void unlock('level-5')
   return next

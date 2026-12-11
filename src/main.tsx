@@ -13,6 +13,9 @@ import { applyInitialDocumentSettings } from './settings'
 // before waiting for the language chunk: App only applies the theme after its first render
 applyInitialDocumentSettings()
 
+// ask the browser to keep our storage: an evicted IndexedDB is lost progress
+void navigator.storage?.persist?.().catch(() => {})
+
 // a lazy screen whose chunk vanished with a new deploy: reload once onto the new version
 window.addEventListener('vite:preloadError', (e) => {
   if (reloadOnce()) e.preventDefault()

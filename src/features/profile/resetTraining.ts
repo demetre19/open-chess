@@ -1,4 +1,5 @@
 import { db } from '../../db/db'
+import { clearProgressBackup } from '../../sync/progressBackup'
 
 /**
  * Wipes training progress back to a first visit: XP and level, lesson progress, practice reviews,
@@ -19,4 +20,6 @@ export async function resetTraining({ games }: { games: boolean }) {
   })
   // games in progress belong to the old record too
   for (const k of ['bot', 'local', 'variant']) localStorage.removeItem(`oc-live-${k}`)
+  // a deliberate reset must not be undone by the localStorage progress mirror
+  clearProgressBackup()
 }

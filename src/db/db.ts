@@ -59,6 +59,8 @@ export interface PuzzleAttemptRow extends SyncRow {
   mode: 'rated' | 'rush' | 'daily' | 'theme' | 'mistakes'
   /** the theme trained, for mode 'theme' */
   theme?: string
+  /** every theme the puzzle carries: mastery counts clean solves in any mode */
+  themes?: string[]
   date: number
   ratingAfter?: number
 }

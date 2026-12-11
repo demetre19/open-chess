@@ -1,4 +1,5 @@
 import { db } from '../../db/db'
+import { readProgressBackup } from '../../sync/progressBackup'
 
 /**
  * The puzzle curriculum: an ordered path through the tactical motifs, with mastery levels per
@@ -121,22 +122,38 @@ export function nextTheme(progress: ProgressByTheme): CurriculumTheme | null {
   return null
 }
 
+/**
+ * Distinct solved puzzles per theme, across every mode: a clean solve counts for
+ * every theme its puzzle carries, so rated, rush and daily training feed the path
+ * too. Legacy theme-mode rows carry only `theme`; the localStorage backup is
+ * unioned in so the counts survive a lost attempts table.
+ */
+export function countThemeSolves(
+  rows: readonly { puzzleId: string; solved: boolean; deleted?: boolean; theme?: string; themes?: string[] }[],
+  backupSolves?: Record<string, string[]>,
+): Map<string, number> {
+  const distinct = new Map<string, Set<string>>()
+  const add = (theme: string, puzzleId: string) => {
+    let set = distinct.get(theme)
+    if (!set) distinct.set(theme, (set = new Set()))
+    set.add(puzzleId)
+  }
+  for (const row of rows) {
+    if (row.deleted || !row.solved) continue
+    const themes = row.themes?.length ? row.themes : row.theme ? [row.theme] : []
+    for (const theme of themes) add(theme, row.puzzleId)
+  }
+  if (backupSolves) for (const [theme, ids] of Object.entries(backupSolves)) for (const id of ids) add(theme, id)
+  const out = new Map<string, number>()
+  for (const [theme, set] of distinct) out.set(theme, set.size)
+  return out
+}
+
 /** Solved counts per theme across all time, derived from recorded attempts. */
 export async function loadThemeProgress(): Promise<ProgressByTheme> {
-  const rows = await db.puzzleAttempts.where('mode').equals('theme').toArray()
-  const solved = new Map<string, number>()
-  // one puzzle solved twice is still one puzzle — count distinct puzzles per theme
-  const distinct = new Map<string, Set<string>>()
-  for (const row of rows) {
-    if (row.deleted || !row.solved || !row.theme) continue
-    const set = distinct.get(row.theme) ?? new Set<string>()
-    if (!set.has(row.puzzleId)) {
-      set.add(row.puzzleId)
-      distinct.set(row.theme, set)
-      solved.set(row.theme, set.size)
-    }
-  }
+  const rows = await db.puzzleAttempts.toArray()
+  const counts = countThemeSolves(rows, readProgressBackup()?.themeSolved)
   const out: ProgressByTheme = new Map()
-  for (const [theme, count] of solved) out.set(theme, themeProgress(count))
+  for (const [theme, count] of counts) out.set(theme, themeProgress(count))
   return out
 }

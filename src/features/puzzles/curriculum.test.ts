@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { CURRICULUM, LEVEL_THRESHOLDS, themeProgress, tierUnlocked, unlockGap, MAX_LEVEL, type ProgressByTheme } from './curriculum'
+import { CURRICULUM, LEVEL_THRESHOLDS, countThemeSolves, themeProgress, tierUnlocked, unlockGap, MAX_LEVEL, type ProgressByTheme } from './curriculum'
 import { THEMES } from './puzzlesData'
 
 function progress(entries: [string, number][]): ProgressByTheme {
@@ -121,5 +121,36 @@ describe('nextTheme', () => {
     const { nextTheme, CURRICULUM } = await import('./curriculum')
     const p = progress(CURRICULUM.map((c) => [c.id, 100]))
     expect(nextTheme(p)).toBeNull()
+  })
+})
+
+describe('countThemeSolves', () => {
+  const row = (over: Partial<Parameters<typeof countThemeSolves>[0][number]>) => ({ puzzleId: 'p1', solved: true, ...over })
+
+  it('counts a clean solve for every theme its puzzle carries, in any mode', () => {
+    const counts = countThemeSolves([row({ themes: ['fork', 'hangingPiece'] }), row({ puzzleId: 'p2', themes: ['fork'] })])
+    expect(counts.get('fork')).toBe(2)
+    expect(counts.get('hangingPiece')).toBe(1)
+  })
+
+  it('reads legacy theme-mode rows that carry only the trained theme', () => {
+    const counts = countThemeSolves([row({ theme: 'pin' }), row({ puzzleId: 'p2', theme: 'pin' })])
+    expect(counts.get('pin')).toBe(2)
+  })
+
+  it('skips unsolved and deleted rows, and counts one puzzle once', () => {
+    const counts = countThemeSolves([
+      row({ solved: false, themes: ['fork'] }),
+      row({ puzzleId: 'p2', deleted: true, themes: ['fork'] }),
+      row({ themes: ['fork'] }),
+      row({ themes: ['fork'] }),
+    ])
+    expect(counts.get('fork')).toBe(1)
+  })
+
+  it('unions the localStorage backup so a lost attempts table keeps its counts', () => {
+    const counts = countThemeSolves([row({ themes: ['fork'] })], { fork: ['p1', 'p9'], pin: ['p7'] })
+    expect(counts.get('fork')).toBe(2)
+    expect(counts.get('pin')).toBe(1)
   })
 })
