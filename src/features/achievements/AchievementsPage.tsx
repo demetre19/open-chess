@@ -31,6 +31,31 @@ const ICONS = {
  * the exact unlock condition — visible progress toward unlocks is the rule (PRD §4b R3), mystery
  * is reserved for nothing: a trainer tells you what to do, a casino hides it.
  */
+/** The collection grid, shared with the journey dashboard. */
+export function AchievementsGrid({ unlocked }: { unlocked: Partial<Record<AchievementId, number>> | undefined }) {
+  const { t } = useTranslation()
+  const ids = Object.keys(ACHIEVEMENTS) as AchievementId[]
+  return (
+    <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      {ids.map((id) => {
+        const at = unlocked?.[id]
+        const Icon = ICONS[ACHIEVEMENTS[id].icon]
+        return (
+          <Panel key={id} className={`flex flex-col items-center gap-1.5 p-4 text-center ${at ? '' : 'opacity-60'}`}>
+            <span className={`grid h-12 w-12 place-items-center rounded-full ${at ? 'bg-warn/20 text-warn' : 'bg-raise text-fg-3'}`}>
+              {at ? <Icon size={26} weight="fill" /> : <LockSimple size={22} weight="bold" />}
+            </span>
+            <p className="text-sm font-bold leading-tight">{t(`achievements.${id}`)}</p>
+            <p className="text-xs leading-snug text-fg-3">
+              {at ? new Date(at).toLocaleDateString() : t(`achievements.how.${id}`)}
+            </p>
+          </Panel>
+        )
+      })}
+    </div>
+  )
+}
+
 export default function Achievements() {
   const { t } = useTranslation()
   const state = useLiveQuery(async () => {
@@ -64,23 +89,7 @@ export default function Achievements() {
             <span className="text-right font-bold">{state.streak}</span>
           </Panel>
         )}
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {ids.map((id) => {
-            const at = state?.unlocked[id]
-            const Icon = ICONS[ACHIEVEMENTS[id].icon]
-            return (
-              <Panel key={id} className={`flex flex-col items-center gap-1.5 p-4 text-center ${at ? '' : 'opacity-60'}`}>
-                <span className={`grid h-12 w-12 place-items-center rounded-full ${at ? 'bg-warn/20 text-warn' : 'bg-raise text-fg-3'}`}>
-                  {at ? <Icon size={26} weight="fill" /> : <LockSimple size={22} weight="bold" />}
-                </span>
-                <p className="text-sm font-bold leading-tight">{t(`achievements.${id}`)}</p>
-                <p className="text-xs leading-snug text-fg-3">
-                  {at ? new Date(at).toLocaleDateString() : t(`achievements.how.${id}`)}
-                </p>
-              </Panel>
-            )
-          })}
-        </div>
+        <AchievementsGrid unlocked={state?.unlocked} />
       </div>
     </div>
   )

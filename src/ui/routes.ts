@@ -20,6 +20,7 @@ const PuzzleRated = lazy(() => import('../features/puzzles/PuzzleRated'))
 const PuzzleRush = lazy(() => import('../features/puzzles/PuzzleRush'))
 const PuzzleMistakes = lazy(() => import('../features/puzzles/PuzzleMistakes'))
 const AchievementsPage = lazy(() => import('../features/achievements/AchievementsPage'))
+const Journey = lazy(() => import('../features/journey/Journey'))
 const Openings = lazy(() => import('../features/openings/Openings'))
 const DrillTrainer = lazy(() => import('../features/openings/DrillTrainer'))
 const Endgames = lazy(() => import('../features/endgames/Endgames'))
@@ -105,6 +106,7 @@ export const APP_ROUTES: AppRoute[] = [
   { path: 'review/:id', element: page(Review), title: 'review.title', section: '/games', skeleton: 'board' },
   { path: 'training', element: page(Training), title: 'training.title', section: '/', skeleton: 'hub' },
   { path: 'goals', element: page(Goals), title: 'goals.title', section: '/', skeleton: 'hub' },
+  { path: 'journey', element: page(Journey), title: 'journey.title', section: '/', skeleton: 'hub' },
   { path: 'clones', element: page(CloneManager), title: 'clone.title', section: '/play', skeleton: 'hub' },
   { path: 'puzzles/rated', element: page(PuzzleRated), title: 'nav.puzzles', section: '/puzzles', skeleton: 'board' },
   { path: 'puzzles/daily', element: () => createElement(PuzzleRated, { daily: true }), title: 'puzzles.daily', section: '/puzzles', skeleton: 'board' },

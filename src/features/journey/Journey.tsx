@@ -1,0 +1,325 @@
+import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+import type { TFunction } from 'i18next'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { CalendarCheck, CaretRight, ClockCounterClockwise, Crosshair, Crown, Fire, GraduationCap, Horse, Lightning, Rocket } from '@phosphor-icons/react'
+import { PageHeader, Panel, ProgressBar, SkeletonText, useNow } from '../../ui/kit'
+import { db, kvGet } from '../../db/db'
+import { useSettings } from '../../settings'
+import { localDay } from '../../i18n/format'
+import { xpTotal, levelProgress } from '../xp'
+import { GOAL_IDS, goalProgress } from '../goals/progress'
+import { masteryTracks, atlasProgress, type TrackId } from '../mastery/mastery'
+import { loadThemeProgress, nextTheme, themeProgress, type ProgressByTheme } from '../puzzles/curriculum'
+import { buildPath, pathKey } from '../endgames/path'
+import { loadLeague } from '../league/store'
+import { dailyPuzzle, triedIn } from '../puzzles/puzzlesData'
+import { buildPlan, buildProfile, dayProgress, planIsCurrent, type WeeklyPlan } from '../weaknesses/profile'
+import { ACHIEVEMENTS, unlockedAchievements } from '../achievements/achievements'
+import { AchievementsGrid } from '../achievements/AchievementsPage'
+import { buildJourney, type JourneyStep } from './plan'
+
+/** Every ladder points at the surface that raises it — the same map the Goals atlas uses. */
+const TRACK_WHERE: Record<TrackId, string> = {
+  training: '/achievements',
+  tactics: '/puzzles/rated',
+  calculation: '/puzzles',
+  openings: '/openings',
+  endgames: '/endgames',
+  lessons: '/lessons',
+  stars: '/lessons',
+  competition: '/league',
+  botGames: '/play',
+  consistency: '/puzzles/daily',
+  mistakes: '/puzzles/mistakes',
+  notation: '/lessons/notation',
+}
+
+const STEP_ICON = {
+  streak: Fire,
+  daily: CalendarCheck,
+  reviews: ClockCounterClockwise,
+  weak: Crosshair,
+  theme: Lightning,
+  endgame: Crown,
+  lesson: GraduationCap,
+  rush: Rocket,
+  play: Horse,
+} as const
+
+function stepText(step: JourneyStep, themeP: ProgressByTheme, t: TFunction): { title: string; sub?: string } {
+  const themeLabel = (id: string) => t(`themes.${id}`, id)
+  switch (step.kind) {
+    case 'streak':
+      return { title: t('journey.step.streak', { count: step.count ?? 0 }), sub: t('journey.step.streakSub') }
+    case 'daily':
+      return { title: t('puzzles.daily'), sub: t('journey.step.dailySub') }
+    case 'reviews':
+      return { title: t('journey.step.reviews', { count: step.count ?? 0 }), sub: t('journey.step.reviewsSub') }
+    case 'weak':
+      return { title: t('journey.step.weak'), sub: t('journey.step.weakSub', { theme: themeLabel(step.theme ?? ''), count: step.count ?? 0 }) }
+    case 'theme': {
+      const p = themeP.get(step.theme ?? '') ?? themeProgress(0)
+      return {
+        title: t('home.tacticsPath'),
+        sub: `${themeLabel(step.theme ?? '')} · ${t('puzzles.toNextLevel', { solved: p.intoLevel, needed: p.neededForNext, level: p.level + 1 })}`,
+      }
+    }
+    case 'endgame':
+      return { title: t('home.endgamePath'), sub: step.patternId ? t(`endgames.patterns.${step.patternId}.name`) : undefined }
+    case 'lesson':
+      return { title: t('journey.step.lesson'), sub: t('journey.step.lessonSub') }
+    case 'rush':
+      return { title: t('journey.step.rush'), sub: `${t('puzzles.rush3')} · ${t('puzzles.best')}: ${step.best ?? 0}` }
+    case 'play':
+      return { title: t('home.playBot'), sub: t('home.playBotSub') }
+  }
+}
+
+/**
+ * Your journey: the level you have earned, today's personalised next steps, the weekly
+ * weakness plan, every learning ladder and the achievement collection — one screen for
+ * "where am I and what next", reached from the trophy button beside the level chip.
+ * Everything is derived from the training history, like the rest of the gamification.
+ */
+export default function Journey() {
+  const { t } = useTranslation()
+  const lang = useSettings((s) => s.lang)
+  const now = useNow()
+  const [dailyDone, setDailyDone] = useState<boolean | null>(null)
+  useEffect(() => {
+    let live = true
+    void dailyPuzzle()
+      .then(async (p) => {
+        if (live && p) setDailyDone(await triedIn(p.id, 'daily'))
+      })
+      .catch(() => {})
+    return () => {
+      live = false
+    }
+  }, [])
+
+  const state = useLiveQuery(async () => {
+    const [xp, attempts, games, drills, lessonRows, endgameRows, gymDaysRow, rushBest, unlocked, storedPlan, dueReviews, themeP, league] =
+      await Promise.all([
+        xpTotal(),
+        db.puzzleAttempts.toArray(),
+        db.games.filter((g) => !g.deleted).toArray(),
+        db.drillAttempts.toArray(),
+        db.lessonProgress.filter((l) => !l.deleted).toArray(),
+        db.endgames.toArray(),
+        db.kv.get('gymDays'),
+        kvGet<Record<string, number>>('rushBest', {}),
+        unlockedAchievements(),
+        kvGet<WeeklyPlan | null>('weeklyPlan', null),
+        db.repertoire.where('due').below(Date.now()).filter((r) => !r.deleted).count(),
+        loadThemeProgress(),
+        loadLeague(),
+      ])
+    const progress = goalProgress(attempts, games, drills)
+    const distinct = <T,>(rows: T[], key: (row: T) => string) => new Set(rows.map(key)).size
+    const completions = attempts.filter((a) => !a.deleted && (a.solved || a.completed))
+    const correctDrills = drills.filter((d) => d.correct)
+    const mastery = masteryTracks({
+      xp,
+      puzzleCompletions: distinct(completions, (a) => a.puzzleId),
+      themeLevels: [...themeP.values()].reduce((n, p) => n + p.level, 0),
+      openingRecalls: distinct(correctDrills.filter((d) => d.kind !== 'endgame'), (d) => d.epd),
+      endgameBelts: buildPath(pathKey(endgameRows)).reduce((n, node) => n + node.belt, 0),
+      lessonsCompleted: lessonRows.filter((l) => l.completed).length,
+      lessonStars: lessonRows.reduce((n, l) => n + (l.stars ?? 0), 0),
+      leagueRating: league?.rating.rating ?? 0,
+      botGames: games.filter((g) => !g.deleted && g.source === 'bot' && g.result !== '*').length,
+      longestStreak: progress.longestStreak,
+      mistakeSolves: distinct(completions.filter((a) => a.mode === 'mistakes'), (a) => a.puzzleId),
+      gymDays: Array.isArray(gymDaysRow?.value) ? gymDaysRow.value.length : 0,
+    })
+    const profile = buildProfile(games)
+    const plan = planIsCurrent(storedPlan, new Date()) ? storedPlan : profile.games >= 3 ? buildPlan(profile, new Date(), profile.mistakes.length > 0) : null
+    const planDay = plan?.days.find((d) => d.day === localDay(now)) ?? null
+    const frontier = buildPath(pathKey(endgameRows)).find((n) => n.state === 'frontier' || n.state === 'open')
+    return {
+      xp,
+      progress,
+      mastery,
+      themeP,
+      unlocked,
+      dueReviews,
+      rushBest3: rushBest['3'] ?? 0,
+      nextThemeId: nextTheme(themeP)?.id ?? null,
+      weakTheme: profile.weaknesses[0]?.theme ?? null,
+      weakCount: profile.weaknesses[0]?.count ?? 0,
+      endgamePatternId: frontier?.pattern.id ?? null,
+      lessonInProgress: lessonRows.filter((l) => !l.completed).sort((a, b) => b.updatedAt - a.updatedAt)[0]?.lessonId ?? null,
+      planDay,
+      planDone: planDay ? dayProgress(planDay, attempts) : 0,
+    }
+  }, [now])
+
+  const weekday = new Intl.DateTimeFormat(lang, { weekday: 'short' })
+  const lp = state ? levelProgress(state.xp) : null
+  const steps = state
+    ? buildJourney({
+        streak: state.progress.streak,
+        trainedToday: GOAL_IDS.some((id) => state.progress.today.counts[id] > 0),
+        dailyDone,
+        dueReviews: state.dueReviews,
+        weakTheme: state.weakTheme,
+        weakCount: state.weakCount,
+        nextThemeId: state.nextThemeId,
+        endgamePatternId: state.endgamePatternId,
+        lessonInProgress: state.lessonInProgress,
+        rushBest3: state.rushBest3,
+      })
+    : []
+
+  return (
+    <div className="mx-auto max-w-3xl pb-8">
+      <PageHeader
+        title={t('journey.title')}
+        back="/"
+        right={
+          state && state.progress.streak > 0 ? (
+            <span className="tabular flex items-center gap-1.5 text-sm font-extrabold text-[var(--accent-mark,var(--win-text))]">
+              <Fire size={20} weight="fill" aria-hidden="true" />
+              {t('goals.streak', { count: state.progress.streak })}
+            </span>
+          ) : undefined
+        }
+      />
+      <div className="grid gap-5 px-4 lg:px-6">
+        {!state || !lp ? (
+          <Panel className="space-y-3 p-4">
+            <SkeletonText width="60%" />
+            <SkeletonText width="80%" />
+          </Panel>
+        ) : (
+          <>
+            <Panel className="p-4">
+              <div className="flex items-end justify-between gap-3">
+                <div>
+                  <div className="text-sm font-bold text-fg-3">{t('mastery.playerLevel')}</div>
+                  <div className="text-3xl font-black">{t('mastery.level', { level: lp.level })}</div>
+                </div>
+                <span className="tabular text-sm font-bold text-fg-2">{t('mastery.xp', { xp: state.xp })}</span>
+              </div>
+              <ProgressBar value={lp.into} max={lp.span} className="mt-3" />
+              <div className="mt-1.5 flex items-center justify-between gap-3 text-xs text-fg-3">
+                <span className="tabular">
+                  {lp.into} / {lp.span}
+                </span>
+                <span className="tabular">
+                  {t('journey.bestStreak', { count: state.progress.longestStreak })}
+                </span>
+              </div>
+              <ol className="mt-4 grid grid-cols-7 gap-1.5" aria-label={t('goals.week')}>
+                {state.progress.week.map((d) => (
+                  <li
+                    key={d.day}
+                    className={`flex flex-col items-center gap-1.5 rounded-lg px-1 py-2 ${d.day === state.progress.today.day ? 'bg-raise' : ''}`}
+                  >
+                    <span className="text-[11px] font-bold text-fg-3">{weekday.format(d.date)}</span>
+                    <span className={`h-2.5 w-2.5 rounded-full ${d.met > 0 ? 'bg-accent' : 'bg-line'}`} aria-hidden="true" />
+                    <span className="tabular text-[11px] text-fg-3">{d.met}</span>
+                  </li>
+                ))}
+              </ol>
+            </Panel>
+
+            <section data-testid="journey-steps">
+              <h2 className="mb-2 text-lg font-extrabold">{t('journey.today')}</h2>
+              <Panel className="divide-y divide-line overflow-hidden">
+                {steps.map((step, i) => {
+                  const Icon = STEP_ICON[step.kind]
+                  const { title, sub } = stepText(step, state.themeP, t)
+                  return (
+                    <Link key={`${step.kind}-${step.to}`} to={step.to} className="block px-4 py-3 transition-colors duration-150 hover:bg-raise">
+                      <div className="flex items-center gap-3">
+                        <span
+                          className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${i === 0 ? 'bg-accent text-white' : 'bg-raise text-fg-2'}`}
+                        >
+                          <Icon size={20} weight="fill" aria-hidden="true" />
+                        </span>
+                        <span className="min-w-0 flex-1">
+                          <span className="block truncate font-bold">{title}</span>
+                          {sub && <span className="tabular block truncate text-sm text-fg-3">{sub}</span>}
+                        </span>
+                        <CaretRight size={18} className="shrink-0 text-fg-3" />
+                      </div>
+                    </Link>
+                  )
+                })}
+              </Panel>
+            </section>
+
+            {state.planDay && (
+              <section>
+                <h2 className="mb-2 text-lg font-extrabold">{t('journey.weekPlan')}</h2>
+                <Panel className="overflow-hidden">
+                  <Link to="/training" className="block px-4 py-3 transition-colors duration-150 hover:bg-raise">
+                    <div className="flex items-center gap-3">
+                      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-raise text-fg-2">
+                        <Crosshair size={20} weight="fill" aria-hidden="true" />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block truncate font-bold">
+                          {state.planDay.theme === 'mistakes' ? t('puzzles.mistakes') : t(`themes.${state.planDay.theme}`, state.planDay.theme)}
+                        </span>
+                        <span className="tabular block truncate text-sm text-fg-3">
+                          {t('journey.weekPlanSub', { done: state.planDone, count: state.planDay.count })}
+                        </span>
+                      </span>
+                      <CaretRight size={18} className="shrink-0 text-fg-3" />
+                    </div>
+                  </Link>
+                </Panel>
+              </section>
+            )}
+
+            <section data-testid="mastery-atlas">
+              <div className="mb-2 flex items-center justify-between gap-2">
+                <h2 className="text-lg font-extrabold">{t('mastery.title')}</h2>
+                <span className="tabular text-sm font-bold text-fg-3">{t('mastery.atlasProgress', atlasProgress(state.mastery))}</span>
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {state.mastery.map((track) => (
+                  <Link
+                    key={track.id}
+                    to={TRACK_WHERE[track.id]}
+                    className="block rounded-xl transition-transform duration-150 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
+                    <Panel className={`h-full p-3 transition-colors duration-150 hover:bg-raise ${track.maxed ? 'border border-warn/50 bg-warn/5' : ''}`}>
+                      <div className="flex items-center gap-2">
+                        <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-full text-xs font-black ${track.level ? 'bg-accent/15 text-accent' : 'bg-raise text-fg-3'}`}>
+                          {track.level}
+                        </span>
+                        <div className="min-w-0 flex-1">
+                          <div className="truncate text-sm font-extrabold">{t(`mastery.track.${track.id}`)}</div>
+                          <div className="tabular text-xs text-fg-3">
+                            {track.maxed ? t('mastery.maxed') : t('mastery.next', { value: track.value, next: track.nextAt })}
+                          </div>
+                        </div>
+                      </div>
+                      <ProgressBar value={track.ratio} max={1} className="mt-2" />
+                    </Panel>
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            <section>
+              <div className="mb-2 flex items-center justify-between gap-2">
+                <h2 className="text-lg font-extrabold">{t('achievements.title')}</h2>
+                <span className="tabular text-sm font-bold text-fg-3">
+                  {(Object.keys(ACHIEVEMENTS) as (keyof typeof ACHIEVEMENTS)[]).filter((id) => state.unlocked[id]).length}/{Object.keys(ACHIEVEMENTS).length}
+                </span>
+              </div>
+              <AchievementsGrid unlocked={state.unlocked} />
+            </section>
+          </>
+        )}
+      </div>
+    </div>
+  )
+}

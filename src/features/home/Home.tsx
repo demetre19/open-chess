@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { loadThemeProgress, nextTheme, themeProgress } from '../puzzles/curriculum'
 import { buildPath, pathKey } from '../endgames/path'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CaretRight, DownloadSimple, GithubLogo } from '@phosphor-icons/react'
+import { CaretRight, DownloadSimple, GithubLogo, Trophy } from '@phosphor-icons/react'
 import { PieceIcon } from '../../board/PieceIcon'
 import { Board } from '../../board/Board'
 import { EmptyState, LinkCard, LinkRow, Panel, Skeleton, SkeletonRows, SkeletonText, useNow } from '../../ui/kit'
@@ -81,9 +81,12 @@ export function Home() {
       </div>
       <div className="mb-4 flex items-start justify-between gap-3">
         <h1 className="text-xl font-extrabold tracking-tight text-balance lg:text-2xl">{t('home.greeting')}</h1>
-        <div className="pt-1">
+        <Link to="/journey" data-testid="home-journey" aria-label={t('journey.title')} className="flex shrink-0 items-center gap-2 pt-1">
+          <span className="grid h-11 w-11 place-items-center rounded-full bg-warn/20 text-warn">
+            <Trophy size={22} weight="fill" aria-hidden="true" />
+          </span>
           <LevelChip />
-        </div>
+        </Link>
       </div>
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
