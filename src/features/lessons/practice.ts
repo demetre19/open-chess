@@ -158,11 +158,22 @@ export function schedule(m: Memory | undefined, rightFirstTime: boolean, now = D
   return { ease: Math.min(3, cur.ease + 0.05), interval, due: now + interval * DAY, reps: cur.reps + 1, lapses: cur.lapses }
 }
 
-/** Grades a finished round: every item it asked, once, by whether its first answer was right. */
-export async function gradeRound(results: Map<string, { item: PracticeItem; rightFirstTime: boolean }>, now = Date.now()) {
-  const memory = await loadMemory()
-  for (const [key, r] of results) memory.set(key, schedule(memory.get(key), r.rightFirstTime, now))
-  await kvSet(SRS_KEY, Object.fromEntries(pruneMemory(memory)))
+let gradeChain: Promise<unknown> = Promise.resolve()
+
+/**
+ * Grades one answered item and persists it immediately. Sessions used to grade only when the
+ * queue emptied, so leaving early — or closing the tab — lost every review already done and
+ * the due count never moved. Serialized so rapid answers cannot overwrite each other's save.
+ */
+export function gradeItem(item: PracticeItem, rightFirstTime: boolean, now = Date.now()): Promise<void> {
+  const run = gradeChain.then(async () => {
+    const key = itemKey(item)
+    const memory = await loadMemory()
+    memory.set(key, schedule(memory.get(key), rightFirstTime, now))
+    await kvSet(SRS_KEY, Object.fromEntries(pruneMemory(memory)))
+  })
+  gradeChain = run.catch(() => undefined)
+  return run
 }
 
 /** Marks items missed during a lesson: due again tomorrow, and weighted in the next round. */

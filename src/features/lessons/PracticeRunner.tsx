@@ -32,7 +32,7 @@ import {
   buildExam,
   buildRound,
   dueItems,
-  gradeRound,
+  gradeItem,
   itemKey,
   itemStep,
   loadMemory,
@@ -136,7 +136,6 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   }
 
   const finish = async (results: Map<string, Outcome>) => {
-    await gradeRound(results)
     const streak = await touchStreak()
     const right = [...results.values()].filter((r) => r.rightFirstTime).length
     let best: number | undefined
@@ -154,7 +153,11 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   const next = () => {
     if (!queue || !item) return
     const key = itemKey(item)
-    if (!outcomes.current.has(key)) outcomes.current.set(key, { item, rightFirstTime: !wrong })
+    if (!outcomes.current.has(key)) {
+      outcomes.current.set(key, { item, rightFirstTime: !wrong })
+      // persist each first answer as it happens: leaving mid-session keeps the reviews done
+      void gradeItem(item, !wrong)
+    }
     const rest = queue.slice(1)
     // practice and review: wrong goes back in, later — until right. An exam asks once.
     if (wrong && kind !== 'exam') rest.splice(requeueAt(rest.length), 0, item)

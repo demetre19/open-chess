@@ -1,6 +1,13 @@
-import { describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { LESSONS } from './lessonData'
-import { buildExam, buildRound, dueCount, dueItems, itemKey, itemStep, lessonItems, liveStreak, pruneMemory, requeueAt, schedule, type Memory } from './practice'
+import { buildExam, buildRound, dueCount, dueItems, gradeItem, itemKey, itemStep, lessonItems, liveStreak, pruneMemory, requeueAt, schedule, type Memory } from './practice'
+
+// gradeItem persists through kvSet: back the store with a Map so tests stay deterministic
+const store = vi.hoisted(() => new Map<string, unknown>())
+vi.mock('../../db/db', () => ({
+  kvGet: async (id: string, fb: unknown) => (store.has(id) ? store.get(id) : fb),
+  kvSet: async (id: string, v: unknown) => void store.set(id, v),
+}))
 
 const DAY = 24 * 60 * 60 * 1000
 const NOW = Date.UTC(2026, 11, 7, 12)
@@ -131,5 +138,28 @@ describe('learning streak', () => {
     expect(liveStreak({ last: today, count: 4, best: 4 }, local)).toBe(4)
     expect(liveStreak({ last: '2026-12-06', count: 4, best: 4 }, local)).toBe(4)
     expect(liveStreak({ last: '2026-12-05', count: 4, best: 4 }, local)).toBe(0)
+  })
+})
+
+describe('incremental grading (gradeItem)', () => {
+  beforeEach(() => store.clear())
+  const items = lessonItems(setup)
+  const mem = () => store.get('srs') as Record<string, Memory>
+
+  it('persists a right answer immediately: scheduled out of due, reps up', async () => {
+    await gradeItem(items[0], true, NOW)
+    expect(mem()[itemKey(items[0])]).toMatchObject({ reps: 1, due: NOW + DAY })
+    expect(dueCount(new Map(Object.entries(mem())), NOW)).toBe(0)
+  })
+
+  it('persists a wrong answer as a lapse due tomorrow', async () => {
+    await gradeItem(items[0], false, NOW)
+    expect(mem()[itemKey(items[0])]).toMatchObject({ reps: 0, lapses: 1, due: NOW + DAY })
+  })
+
+  it('two rapid grades both persist (serialized, no lost update)', async () => {
+    await Promise.all([gradeItem(items[0], true, NOW), gradeItem(items[1], false, NOW)])
+    expect(mem()[itemKey(items[0])]?.reps).toBe(1)
+    expect(mem()[itemKey(items[1])]?.lapses).toBe(1)
   })
 })
