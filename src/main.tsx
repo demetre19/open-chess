@@ -9,6 +9,7 @@ import { registerSW } from 'virtual:pwa-register'
 import { useUpdate } from './ui/UpdateBanner'
 import { reloadOnce } from './ui/ErrorBoundary'
 import { applyInitialDocumentSettings } from './settings'
+import { restoreProgressMirror } from './sync/restore'
 
 // before waiting for the language chunk: App only applies the theme after its first render
 applyInitialDocumentSettings()
@@ -39,10 +40,12 @@ if (Capacitor.isNativePlatform()) {
   })
 }
 
-void i18nReady.then(() =>
+void i18nReady.then(async () => {
+  // resurrect any mirrored kv record IndexedDB lost (eviction, bad restore) before first paint
+  await restoreProgressMirror()
   createRoot(document.getElementById('root')!).render(
     <StrictMode>
       <App />
     </StrictMode>,
-  ),
-)
+  )
+})

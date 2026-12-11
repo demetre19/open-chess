@@ -1,7 +1,5 @@
 import type { LessonProgressRow, SyncRow } from '../db/db'
-
-/** kv rows holding records ("best of"): merged by taking the max per key instead of last write wins. */
-const MAX_MERGED = new Set(['rushBest'])
+import { mergeKvValues } from './progressBackup'
 
 /**
  * A timestamp for a merge that must be pushed back: newer than both copies even when the other
@@ -9,16 +7,19 @@ const MAX_MERGED = new Set(['rushBest'])
  */
 const pushBack = (local: SyncRow, remote: SyncRow) => Math.max(Date.now(), local.updatedAt + 1, remote.updatedAt + 1)
 
+const kvValue = (r: SyncRow) => (r as unknown as { value?: unknown }).value
+
 /** The row to keep when a remote row arrives; null keeps the local one. */
 export function mergeRow(tbl: string, local: SyncRow | undefined, remote: SyncRow): SyncRow | null {
-  if (local && tbl === 'kv' && MAX_MERGED.has(remote.id) && !local.deleted && !remote.deleted) {
-    const a = ((local as unknown as { value?: Record<string, number> }).value ?? {}) as Record<string, number>
-    const b = ((remote as unknown as { value?: Record<string, number> }).value ?? {}) as Record<string, number>
-    const value: Record<string, number> = { ...a }
-    for (const [k, v] of Object.entries(b)) value[k] = Math.max(v, value[k] ?? 0)
-    const sameAsRemote = Object.keys(value).every((k) => value[k] === b[k])
-    // a merge that differs from the server must be pushed back, so it gets a fresh timestamp
-    return { ...remote, value, updatedAt: sameAsRemote ? remote.updatedAt : pushBack(local, remote) } as SyncRow
+  if (local && tbl === 'kv' && !local.deleted && !remote.deleted) {
+    // progress records that only ever grow — bests, unlocks, streak days, SRS memory, quest
+    // claims — merge by their own rule instead of last write wins, so a second device can
+    // never regress them. The merged value goes back to the server when it differs from it.
+    const value = mergeKvValues(remote.id, kvValue(local), kvValue(remote))
+    if (value !== undefined) {
+      const sameAsRemote = JSON.stringify(value) === JSON.stringify(kvValue(remote))
+      return { ...remote, value, updatedAt: sameAsRemote ? remote.updatedAt : pushBack(local, remote) } as SyncRow
+    }
   }
   if (local && tbl === 'kv' && remote.id === 'puzzleRating' && !local.deleted && !remote.deleted) {
     // the rating is one Glicko state, so two devices' results can't be combined: keep the copy that has

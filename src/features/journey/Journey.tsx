@@ -1,9 +1,9 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CalendarCheck, CaretRight, ClockCounterClockwise, Crosshair, Crown, Fire, GraduationCap, Horse, Lightning, Rocket } from '@phosphor-icons/react'
+import { BookOpen, CalendarCheck, CaretRight, ClockCounterClockwise, Crosshair, Crown, Eye, Fire, GraduationCap, Horse, Lightning, PuzzlePiece, Rocket, Sword, Target } from '@phosphor-icons/react'
 import { PageHeader, Panel, ProgressBar, SkeletonText, useNow } from '../../ui/kit'
 import { db, kvGet } from '../../db/db'
 import { useSettings } from '../../settings'
@@ -20,6 +20,7 @@ import { ACHIEVEMENTS, unlockedAchievements } from '../achievements/achievements
 import { AchievementsGrid } from '../achievements/AchievementsPage'
 import { dueCount, loadMemory } from '../lessons/practice'
 import { buildJourney, type JourneyStep } from './plan'
+import { claimCompletedQuests, questProgress, questsForDay, type QuestKind } from '../quests/quests'
 
 /** Every ladder points at the surface that raises it — the same map the Goals atlas uses. */
 const TRACK_WHERE: Record<TrackId, string> = {
@@ -48,6 +49,18 @@ const STEP_ICON = {
   rush: Rocket,
   play: Horse,
 } as const
+
+const QUEST_ICON: Record<QuestKind, typeof Fire> = {
+  puzzles: PuzzlePiece,
+  cleanPuzzles: Lightning,
+  mistakes: Target,
+  cards: BookOpen,
+  endgames: Crown,
+  games: Sword,
+  lessons: GraduationCap,
+  practice: ClockCounterClockwise,
+  gym: Eye,
+}
 
 function stepText(step: JourneyStep, themeP: ProgressByTheme, t: TFunction): { title: string; sub?: string } {
   const themeLabel = (id: string) => t(`themes.${id}`, id)
@@ -102,7 +115,7 @@ export default function Journey() {
   }, [])
 
   const state = useLiveQuery(async () => {
-    const [xp, attempts, games, drills, lessonRows, endgameRows, gymDaysRow, rushBest, unlocked, storedPlan, memory, themeP, league] =
+    const [xp, attempts, games, drills, lessonRows, endgameRows, gymDaysRow, rushBest, unlocked, storedPlan, memory, questClaims, learnStreakRow, themeP, league] =
       await Promise.all([
         xpTotal(),
         db.puzzleAttempts.toArray(),
@@ -115,6 +128,8 @@ export default function Journey() {
         unlockedAchievements(),
         kvGet<WeeklyPlan | null>('weeklyPlan', null),
         loadMemory(),
+        kvGet<Record<string, string[]>>('questClaims', {}),
+        kvGet<{ last: string }>('learnStreak', { last: '' }),
         loadThemeProgress(),
         loadLeague(),
       ])
@@ -140,6 +155,9 @@ export default function Journey() {
     const plan = planIsCurrent(storedPlan, new Date()) ? storedPlan : profile.games >= 3 ? buildPlan(profile, new Date(), profile.mistakes.length > 0) : null
     const planDay = plan?.days.find((d) => d.day === localDay(now)) ?? null
     const frontier = buildPath(pathKey(endgameRows)).find((n) => n.state === 'frontier' || n.state === 'open')
+    const todayKey = localDay(now)
+    const gymDaysArr = Array.isArray(gymDaysRow?.value) ? (gymDaysRow.value as string[]) : []
+    const cleanToday = new Set(attempts.filter((a) => !a.deleted && a.solved && a.puzzleId && localDay(a.date) === todayKey).map((a) => a.puzzleId)).size
     return {
       xp,
       progress,
@@ -155,6 +173,18 @@ export default function Journey() {
       lessonInProgress: lessonRows.filter((l) => !l.completed).sort((a, b) => b.updatedAt - a.updatedAt)[0]?.lessonId ?? null,
       planDay,
       planDone: planDay ? dayProgress(planDay, attempts) : 0,
+      questClaims,
+      questCounts: {
+        puzzles: progress.today.counts.puzzles,
+        mistakes: progress.today.counts.mistakes,
+        cards: progress.today.counts.cards,
+        endgames: progress.today.counts.endgames,
+        games: progress.today.counts.games,
+        cleanPuzzles: cleanToday,
+        lessons: lessonRows.filter((l) => localDay(l.updatedAt) === todayKey).length,
+        practice: learnStreakRow.last === todayKey ? 1 : 0,
+        gym: gymDaysArr.includes(todayKey) ? 1 : 0,
+      },
     }
   }, [now])
 
@@ -174,6 +204,17 @@ export default function Journey() {
         rushBest3: state.rushBest3,
       })
     : []
+
+  const dayKey = localDay(now)
+  const questProg = state ? questProgress(questsForDay(dayKey), state.questCounts) : []
+  const questGuard = useRef('')
+  useEffect(() => {
+    if (!state || !questProg.some((p) => p.done)) return
+    const guard = `${dayKey}:${(state.questClaims[dayKey] ?? []).join(',')}:${questProg.filter((p) => p.done).map((p) => p.def.id).join(',')}`
+    if (questGuard.current === guard) return
+    questGuard.current = guard
+    void claimCompletedQuests(dayKey, questProg)
+  }, [state, dayKey, questProg])
 
   return (
     <div className="mx-auto max-w-3xl pb-8">
@@ -249,6 +290,37 @@ export default function Journey() {
                         <CaretRight size={18} className="shrink-0 text-fg-3" />
                       </div>
                     </Link>
+                  )
+                })}
+              </Panel>
+            </section>
+
+            <section data-testid="daily-quests">
+              <h2 className="mb-2 text-lg font-extrabold">{t('quests.title')}</h2>
+              <Panel className="divide-y divide-line overflow-hidden">
+                {questProg.map((p) => {
+                  const Icon = QUEST_ICON[p.def.kind]
+                  const claimed = (state.questClaims[dayKey] ?? []).includes(p.def.id)
+                  return (
+                    <div key={p.def.id} className="flex items-center gap-3 px-4 py-3">
+                      <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${claimed ? 'bg-accent text-white' : 'bg-raise text-fg-2'}`}>
+                        <Icon size={20} weight="fill" aria-hidden="true" />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block truncate font-bold">{t(`quests.${p.def.id}.name`, { need: p.def.need })}</span>
+                        <span className="mt-1.5 block w-36 sm:w-48">
+                          <ProgressBar value={Math.min(p.have, p.def.need)} max={p.def.need} />
+                        </span>
+                      </span>
+                      <span className="tabular shrink-0 text-right">
+                        <span className="block text-sm font-bold text-fg-2">
+                          {Math.min(p.have, p.def.need)}/{p.def.need}
+                        </span>
+                        <span className={`block text-xs font-bold ${claimed ? 'text-[var(--accent-mark,var(--win-text))]' : 'text-fg-3'}`}>
+                          {claimed ? t('quests.claimed') : t('quests.reward', { xp: p.def.reward })}
+                        </span>
+                      </span>
+                    </div>
                   )
                 })}
               </Panel>

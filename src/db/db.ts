@@ -2,6 +2,7 @@ import Dexie, { type EntityTable } from 'dexie'
 import type { MoveReview } from '../features/review/classify'
 import type { PvLine } from '../engine/engine'
 import type { GameResult } from '../chess/types'
+import { backupKv, isMirroredKv } from '../sync/progressBackup'
 
 /** Every synced row carries these. */
 export interface SyncRow {
@@ -224,4 +225,7 @@ export async function kvGet<T>(id: string, fallback: T): Promise<T> {
 
 export async function kvSet<T>(id: string, value: T) {
   await put<KvRow>('kv', { id, value })
+  // keep the localStorage mirror current for progress records, so an evicted
+  // IndexedDB row can be restored at boot (src/sync/restore.ts)
+  if (isMirroredKv(id)) backupKv(id, value)
 }
