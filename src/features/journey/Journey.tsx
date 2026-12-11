@@ -293,7 +293,7 @@ export default function Journey() {
             <section data-testid="pawn-panel">
               <Panel className="p-4">
                 <div className="flex flex-col items-center text-center">
-                  <PawnAvatar stage={stageIdx} styleId={styleId} gear={equippedGear} glow={colorCss} height={224} />
+                  <PawnAvatar stage={stageIdx} styleId={styleId} gear={equippedGear} glow={colorCss} height={172} />
                   <div className="min-w-0 flex-1">
                     <div className="text-sm font-bold text-fg-3">{t('evolution.title')}</div>
                     <div className={stageIdx === 6 ? 'text-2xl font-black text-[var(--warn,#c9a227)]' : 'text-2xl font-black'}>{t(`evolution.stage.${STAGE_IDS[stageIdx]}`)}</div>

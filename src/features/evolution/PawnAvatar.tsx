@@ -118,7 +118,7 @@ export function PawnAvatar({
           style={{
             height: height * 0.94,
             transform: f.flip ? 'scaleX(-1)' : undefined,
-            filter: `${gold ? 'sepia(1) saturate(2.4) hue-rotate(6deg) brightness(1.03) ' : ''}drop-shadow(0 12px 10px rgba(0,0,0,0.55))`,
+            filter: `${gold ? 'sepia(1) saturate(2.4) hue-rotate(6deg) brightness(1.03) ' : 'contrast(1.05) saturate(1.07) '}drop-shadow(0 12px 10px rgba(0,0,0,0.55))`,
           }}
         />
       )}
