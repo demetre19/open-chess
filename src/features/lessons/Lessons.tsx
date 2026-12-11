@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -48,6 +48,7 @@ export default function Lessons() {
     return { due, streak: liveStreak((streak?.value as Streak | undefined) ?? { last: '', count: 0, best: 0 }), exams: new Map(exams.map((r) => [r.id.slice('examBest:'.length), r.value as number])) }
   }, [])
   const pawnStyle = useLiveQuery(() => kvGet<PawnStyle>('pawnStyle', {}), [])
+  const [roadOpen, setRoadOpen] = useState(false)
   const xpLevel = useLiveQuery(() => xpTotal().then(levelOf), [])
   const lessonMisses = (id: string) => waiting?.get(LESSON_MISTAKES_PREFIX + id) ?? 0
   const total = LESSONS.length
@@ -79,26 +80,6 @@ export default function Lessons() {
             </div>
           </Panel>
         )}
-        <Panel className="mb-5 p-4" data-testid="pawn-road">
-          <h2 className="text-lg font-extrabold">{t('evolution.roadTitle')}</h2>
-          <ol className="mt-3 space-y-3">
-            {ROAD.map((row, i) => (
-              <li key={row.stage} className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
-                <span className="text-xl leading-none" aria-hidden="true">{STAGE_GLYPHS[i]}</span>
-                <span className={i === roadStage ? 'font-extrabold text-accent' : 'font-bold'}>{t(`evolution.stage.${row.stage}`)}</span>
-                {i === roadStage && <span className="text-xs font-bold text-fg-3">{t('evolution.youAreHere')}</span>}
-                {i < roadStage && <span className="text-xs font-extrabold text-accent" aria-hidden="true">✓</span>}
-                <span className="flex flex-wrap gap-1.5">
-                  {row.steps.map((s) => (
-                    <Link key={`${row.stage}-${s.label}`} to={s.to} className="btn min-h-11">
-                      {t(`evolution.road.${s.label}`)}
-                    </Link>
-                  ))}
-                </span>
-              </li>
-            ))}
-          </ol>
-        </Panel>
         <Panel className="mb-5 flex flex-wrap items-center gap-3 p-4" data-testid="daily-review">
           <span className="flex items-center gap-1 text-lg font-extrabold text-orange-500">
             <Fire size={24} weight="fill" /> {memo?.streak ?? 0}
@@ -354,6 +335,38 @@ export default function Lessons() {
             </section>
           )
         })}
+        <Panel className="mb-5 p-4" data-testid="pawn-road">
+          <button
+            type="button"
+            className="flex min-h-11 w-full items-center gap-2 text-left"
+            aria-expanded={roadOpen}
+            onClick={() => setRoadOpen((o) => !o)}
+          >
+            <CaretRight size={18} className={`shrink-0 text-fg-3 transition-transform duration-150 ${roadOpen ? 'rotate-90' : ''}`} aria-hidden="true" />
+            <span className="text-lg font-extrabold">{t('evolution.roadTitle')}</span>
+            <span className="text-sm font-bold text-accent">{t(`evolution.stage.${ROAD[roadStage].stage}`)}</span>
+            <span className="text-xs font-bold text-fg-3">{t('evolution.youAreHere')}</span>
+          </button>
+          {roadOpen && (
+            <ol className="mt-3 space-y-3">
+            {ROAD.map((row, i) => (
+              <li key={row.stage} className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
+                <span className="text-xl leading-none" aria-hidden="true">{STAGE_GLYPHS[i]}</span>
+                <span className={i === roadStage ? 'font-extrabold text-accent' : 'font-bold'}>{t(`evolution.stage.${row.stage}`)}</span>
+                {i === roadStage && <span className="text-xs font-bold text-fg-3">{t('evolution.youAreHere')}</span>}
+                {i < roadStage && <span className="text-xs font-extrabold text-accent" aria-hidden="true">✓</span>}
+                <span className="flex flex-wrap gap-1.5">
+                  {row.steps.map((s) => (
+                    <Link key={`${row.stage}-${s.label}`} to={s.to} className="btn min-h-11">
+                      {t(`evolution.road.${s.label}`)}
+                    </Link>
+                  ))}
+                </span>
+              </li>
+            ))}
+            </ol>
+          )}
+        </Panel>
       </div>
     </div>
   )
