@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { levelOf, levelProgress, puzzleSolveXp } from './xp'
+import { levelOf, levelProgress, puzzleBaseXp, puzzleSolveXp } from './xp'
 
 describe('levels', () => {
   it('starts at level 1', () => {
@@ -37,8 +37,23 @@ describe('puzzle solve XP', () => {
     expect(puzzleSolveXp(600_000, true, true)).toEqual({ amount: 10, mult: 1 })
   })
 
-  it('pays a flat completion reward when helped, nothing on failure', () => {
-    expect(puzzleSolveXp(1_000, false, true)).toEqual({ amount: 4, mult: 1 })
+  it('pays half the base when helped, nothing on failure', () => {
+    expect(puzzleSolveXp(1_000, false, true)).toEqual({ amount: 5, mult: 1 })
     expect(puzzleSolveXp(1_000, false, false)).toEqual({ amount: 0, mult: 1 })
+  })
+
+  it('scales the base with puzzle rating', () => {
+    expect(puzzleBaseXp(600)).toBe(5)
+    expect(puzzleBaseXp(800)).toBe(5)
+    expect(puzzleBaseXp(1000)).toBe(10)
+    expect(puzzleBaseXp(1200)).toBe(15)
+    expect(puzzleBaseXp(2000)).toBe(35)
+    expect(puzzleBaseXp(3000)).toBe(40)
+  })
+
+  it('multiplies the scaled base by speed, halves it when helped', () => {
+    expect(puzzleSolveXp(5_000, true, true, 2000)).toEqual({ amount: 70, mult: 2 })
+    expect(puzzleSolveXp(120_000, true, true, 2000)).toEqual({ amount: 35, mult: 1 })
+    expect(puzzleSolveXp(1_000, false, true, 2000)).toEqual({ amount: 18, mult: 1 })
   })
 })

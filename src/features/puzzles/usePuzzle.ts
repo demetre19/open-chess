@@ -18,6 +18,8 @@ export interface PuzzleLine {
   also?: string[]
   /** the move that led to `fen`, marked until the solver plays */
   before?: [string, string] | null
+  /** pool rating when the line comes from the puzzle pool: scales the XP base (see `puzzleBaseXp`) */
+  rating?: number
 }
 
 /** Shared pace, so puzzles, lessons and the opening trainer feel the same. */
@@ -96,6 +98,8 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   const awardedRef = useRef(false)
   /** the tutorial was watched this attempt: a later clean finish counts as helped for XP */
   const assistedRef = useRef(false)
+  /** rating of the line on the clock, read by `finish` (which closes over the first line) */
+  const ratingRef = useRef(1000)
   const [gain, setGain] = useState<PuzzleGain | null>(null)
 
   const later = (fn: () => void, ms: number) => {
@@ -132,6 +136,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     startedAtRef.current = Date.now()
     awardedRef.current = false
     assistedRef.current = false
+    ratingRef.current = puzzle.rating ?? 1000
     setGain(null)
     setOwner(puzzle)
     setFailed(false)
@@ -167,7 +172,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     if (!optsRef.current.xp || awardedRef.current) return
     awardedRef.current = true
     const clean = solved && !assistedRef.current
-    const { amount, mult } = puzzleSolveXp(Date.now() - startedAtRef.current, clean, completed)
+    const { amount, mult } = puzzleSolveXp(Date.now() - startedAtRef.current, clean, completed, ratingRef.current)
     if (amount > 0) {
       setGain({ amount, mult })
       void xpAdd(amount)

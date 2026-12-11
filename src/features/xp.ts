@@ -35,14 +35,25 @@ export function levelProgress(xp: number): { into: number; span: number; level: 
 }
 
 /**
- * Puzzle XP: a clean solve pays 10 x a speed multiplier (<=15s x2, <=45s x1.5); a helped
- * completion (played to the end after a miss, hint or the tutorial) pays a flat 4; a failed
- * line pays nothing. Speed only ever adds — a slow solve still pays the base.
+ *harder puzzles pay more: the base grows 5 XP per 200 rating points from 800 (5 XP there,
+ * 10 at 1000, 35 at 2000), capped at +35 — the same shape as endgame XP scaling with Elo.
+ * Unrated lines (lesson exercises) sit at the 1000 default.
  */
-export function puzzleSolveXp(elapsedMs: number, clean: boolean, completed: boolean): { amount: number; mult: number } {
+export function puzzleBaseXp(rating: number): number {
+  return 5 + Math.min(35, Math.max(0, Math.round((rating - 800) / 200)) * 5)
+}
+
+/**
+ * Puzzle XP: a clean solve pays the rating-scaled base x a speed multiplier (<=15s x2,
+ * <=45s x1.5); a helped completion (played to the end after a miss, hint or the tutorial)
+ * pays half the base; a failed line pays nothing. Speed only ever adds — a slow solve
+ * still pays the base.
+ */
+export function puzzleSolveXp(elapsedMs: number, clean: boolean, completed: boolean, rating = 1000): { amount: number; mult: number } {
+  const base = puzzleBaseXp(rating)
   if (clean) {
     const mult = elapsedMs <= 15_000 ? 2 : elapsedMs <= 45_000 ? 1.5 : 1
-    return { amount: Math.round(10 * mult), mult }
+    return { amount: Math.round(base * mult), mult }
   }
-  return completed ? { amount: 4, mult: 1 } : { amount: 0, mult: 1 }
+  return completed ? { amount: Math.max(2, Math.ceil(base / 2)), mult: 1 } : { amount: 0, mult: 1 }
 }
