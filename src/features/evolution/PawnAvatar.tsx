@@ -1,24 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Brain, Crown, Flame, GraduationCap, Medal, Shield, Star, Sword } from '@phosphor-icons/react'
-import { GEAR, STAGE_GLYPHS, stagePiece, type GearIconKey, type StyleId } from './evolution'
-
-export const GEAR_ICON: Record<GearIconKey, typeof Sword> = {
-  sword: Sword,
-  crown: Crown,
-  shield: Shield,
-  flame: Flame,
-  medal: Medal,
-  brain: Brain,
-  cap: GraduationCap,
-  star: Star,
-}
-
-const SLOTS = [
-  { top: 2, right: 2 },
-  { top: 2, left: 2 },
-  { bottom: 2, right: 2 },
-] as const
+import { STAGE_GLYPHS, stagePiece, type StyleId } from './evolution'
 
 /** Turnaround frames in rotation order; the return half reuses side/three-quarter flipped. */
 const FRAMES = [
@@ -33,39 +15,26 @@ const FRAMES = [
 const mod = (n: number) => ((n % FRAMES.length) + FRAMES.length) % FRAMES.length
 
 /**
- * Your learning piece rendered from the character sheets (public/pawn/<style>/): drag or tap
- * to spin through front / three-quarter / side / back frames on its pedestal. The Golden
- * Pawn is the pawn sprite under a gold filter. Falls back to the piece glyph if a sprite
- * fails to load.
+ * Your learning piece rendered from the character sheets (public/pawn/<style>/): the sprite
+ * fills its square box whole (object-fit contain, never cropped). Drag or tap to spin
+ * through front / three-quarter / side / back frames. The Golden Pawn is the pawn sprite
+ * under a gold filter. Falls back to the piece glyph if a sprite fails to load.
  */
-export function PawnAvatar({
-  stage,
-  styleId,
-  gear,
-  glow,
-  height = 220,
-}: {
-  stage: number
-  styleId: StyleId
-  gear: string[]
-  glow: string
-  height?: number
-}) {
+export function PawnAvatar({ stage, styleId, height = 172 }: { stage: number; styleId: StyleId; height?: number }) {
   const { t } = useTranslation()
   const [frame, setFrame] = useState(0)
   const [broken, setBroken] = useState(false)
   const drag = useRef<{ x: number; base: number; moved: boolean } | null>(null)
-  const shown = GEAR.filter((g) => gear.includes(g.id)).slice(0, 3)
   const piece = stagePiece(stage)
   const f = FRAMES[mod(frame)]
-  const src = `${import.meta.env.BASE_URL}pawn/${styleId}/${piece}-${f.view}.webp`
+  const src = `${import.meta.env.BASE_URL}pawn/${styleId}/${piece}-${f.view}.webp?v=2`
   const gold = stage >= 6
   useEffect(() => setBroken(false), [src])
   const turn = (delta: number) => setFrame((v) => mod(v + delta))
   return (
     <span
       className="relative grid touch-none place-items-center select-none"
-      style={{ height, cursor: 'grab', minWidth: height * 0.7 }}
+      style={{ height, width: height, cursor: 'grab' }}
       role="button"
       tabIndex={0}
       aria-label={t('evolution.rotateHint')}
@@ -93,19 +62,8 @@ export function PawnAvatar({
         if (e.key === 'ArrowLeft') turn(-1)
       }}
     >
-      <span className="absolute rounded-full" style={{ width: height * 0.66, height: height * 0.66, background: glow, opacity: 0.16 }} aria-hidden="true" />
-      <span
-        className="absolute bottom-1 left-1/2 -translate-x-1/2 rounded-[50%]"
-        style={{
-          width: height * 0.74,
-          height: height * 0.15,
-          background: 'radial-gradient(ellipse at 50% 35%, #3d434f, #22262f 75%)',
-          border: '1.5px solid #4a515f',
-        }}
-        aria-hidden="true"
-      />
       {broken ? (
-        <span className="relative z-[1] leading-none" style={{ fontSize: height * 0.62, color: glow }}>
+        <span className="leading-none" style={{ fontSize: height * 0.62 }}>
           {STAGE_GLYPHS[stage] ?? STAGE_GLYPHS[0]}
         </span>
       ) : (
@@ -114,27 +72,16 @@ export function PawnAvatar({
           alt=""
           draggable={false}
           onError={() => setBroken(true)}
-          className="relative z-[1]"
+          className="absolute inset-0"
           style={{
-            height: height * 0.94,
+            width: '100%',
+            height: '100%',
+            objectFit: 'contain',
             transform: f.flip ? 'scaleX(-1)' : undefined,
-            filter: `${gold ? 'sepia(1) saturate(2.4) hue-rotate(6deg) brightness(1.03) ' : 'contrast(1.05) saturate(1.07) '}drop-shadow(0 12px 10px rgba(0,0,0,0.55))`,
+            filter: `${gold ? 'sepia(1) saturate(2.4) hue-rotate(6deg) brightness(1.03) ' : 'contrast(1.05) saturate(1.07) '}drop-shadow(0 12px 10px rgba(0,0,0,0.35))`,
           }}
         />
       )}
-      {shown.map((g, i) => {
-        const Icon = GEAR_ICON[g.icon]
-        return (
-          <Icon
-            key={g.id}
-            size={Math.round(height * 0.15)}
-            weight="fill"
-            className="absolute z-[2] text-[var(--warn,#c9a227)] drop-shadow"
-            style={SLOTS[i]}
-            aria-hidden="true"
-          />
-        )
-      })}
     </span>
   )
 }

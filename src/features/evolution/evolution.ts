@@ -45,77 +45,8 @@ export function placementFloor(choice: PlacementChoice, signals: { xpLevel: numb
 }
 
 export interface PawnStyle {
-  color?: string
-  gear?: string[]
   floor?: number
   style?: string
-}
-
-export interface ColorDef {
-  id: string
-  css: string
-}
-
-export const COLORS: ColorDef[] = [
-  { id: 'classic', css: '#454b57' },
-  { id: 'noir', css: '#15151a' },
-  { id: 'crimson', css: '#b3352c' },
-  { id: 'azure', css: '#2f6fb2' },
-  { id: 'emerald', css: '#1f8a5b' },
-  { id: 'royal', css: '#c9a227' },
-]
-
-export interface DressStats {
-  xpLevel: number
-  achCount: number
-  notationLv: number
-  endgameLv: number
-}
-
-export function colorUnlocked(id: string, s: DressStats): boolean {
-  switch (id) {
-    case 'classic':
-      return true
-    case 'noir':
-      return s.xpLevel >= 3
-    case 'crimson':
-      return s.achCount >= 5
-    case 'azure':
-      return s.notationLv >= 2
-    case 'emerald':
-      return s.endgameLv >= 3
-    case 'royal':
-      return s.xpLevel >= 15
-    default:
-      return false
-  }
-}
-
-export type GearIconKey = 'sword' | 'crown' | 'shield' | 'flame' | 'medal' | 'brain' | 'cap' | 'star'
-
-export interface GearDef {
-  id: string
-  /** the existing achievement that earns this gear */
-  achievement: string
-  icon: GearIconKey
-}
-
-export const GEAR: GearDef[] = [
-  { id: 'sword', achievement: 'first-win', icon: 'sword' },
-  { id: 'champion-blade', achievement: 'flawless-game', icon: 'sword' },
-  { id: 'crown', achievement: 'pawn-promotion', icon: 'crown' },
-  { id: 'endgame-crown', achievement: 'first-endgame-convert', icon: 'crown' },
-  { id: 'shield', achievement: 'mistakes-5-mastered', icon: 'shield' },
-  { id: 'flame', achievement: 'gym-streak-15', icon: 'flame' },
-  { id: 'medal', achievement: 'level-5', icon: 'medal' },
-  { id: 'brain', achievement: 'puzzle-level-3', icon: 'brain' },
-  { id: 'cap', achievement: 'lessons-5', icon: 'cap' },
-  { id: 'star', achievement: 'gym-perfect-run', icon: 'star' },
-]
-
-/** Gear owned right now: the achievements behind it are already unlocked. */
-export function ownedGear(unlocked: Record<string, unknown>): string[] {
-  return GEAR.filter((g) => g.achievement in unlocked).map((g) => g.id)
 }
 
 /** The training road: each evolution stage's syllabus steps, all existing surfaces. */

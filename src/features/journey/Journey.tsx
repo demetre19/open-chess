@@ -21,8 +21,8 @@ import { AchievementsGrid } from '../achievements/AchievementsPage'
 import { dueCount, loadMemory } from '../lessons/practice'
 import { buildJourney, type JourneyStep } from './plan'
 import { claimCompletedQuests, questProgress, questsForDay, type QuestKind } from '../quests/quests'
-import { COLORS, GEAR, STAGE_IDS, STAGE_MIN_LEVEL, STYLE_IDS, colorUnlocked, evolutionOf, ownedGear, resolveStyle, type PawnStyle } from '../evolution/evolution'
-import { GEAR_ICON, PawnAvatar } from '../evolution/PawnAvatar'
+import { STAGE_IDS, STAGE_MIN_LEVEL, STYLE_IDS, evolutionOf, resolveStyle, type PawnStyle } from '../evolution/evolution'
+import { PawnAvatar } from '../evolution/PawnAvatar'
 
 /** Every ladder points at the surface that raises it — the same map the Goals atlas uses. */
 const TRACK_WHERE: Record<TrackId, string> = {
@@ -189,8 +189,6 @@ export default function Journey() {
         gym: gymDaysArr.includes(todayKey) ? 1 : 0,
       },
       pawnStyle: pawnStyleRow,
-      notationLv: mastery.find((tr) => tr.id === 'notation')?.level ?? 0,
-      endgameLv: mastery.find((tr) => tr.id === 'endgames')?.level ?? 0,
       masteryTotal: mastery.reduce((sum, tr) => sum + tr.level, 0),
     }
   }, [now])
@@ -214,16 +212,6 @@ export default function Journey() {
 
   const xpLevel = state ? levelOf(state.xp) : 1
   const stageIdx = state ? evolutionOf(xpLevel, state.pawnStyle.floor ?? 0, state.masteryTotal) : 0
-  const dressStats = state ? { xpLevel, achCount: Object.keys(state.unlocked).length, notationLv: state.notationLv, endgameLv: state.endgameLv } : { xpLevel: 1, achCount: 0, notationLv: 0, endgameLv: 0 }
-  const myGear = state ? ownedGear(state.unlocked) : []
-  const equippedGear = (state?.pawnStyle.gear ?? []).filter((g) => myGear.includes(g))
-  const colorId =
-    stageIdx === 6
-      ? 'royal'
-      : state?.pawnStyle.color && COLORS.some((c) => c.id === state.pawnStyle.color) && colorUnlocked(state.pawnStyle.color, dressStats)
-        ? state.pawnStyle.color
-        : 'classic'
-  const colorCss = COLORS.find((c) => c.id === colorId)?.css ?? '#454b57'
   const styleId = resolveStyle(state?.pawnStyle.style)
   const setStyle = (patchStyle: Partial<PawnStyle>) => void kvSet('pawnStyle', { ...state?.pawnStyle, ...patchStyle })
   const dayKey = localDay(now)
@@ -293,7 +281,7 @@ export default function Journey() {
             <section data-testid="pawn-panel">
               <Panel className="p-4">
                 <div className="flex flex-col items-center text-center">
-                  <PawnAvatar stage={stageIdx} styleId={styleId} gear={equippedGear} glow={colorCss} height={172} />
+                  <PawnAvatar stage={stageIdx} styleId={styleId} height={172} />
                   <div className="min-w-0 flex-1">
                     <div className="text-sm font-bold text-fg-3">{t('evolution.title')}</div>
                     <div className={stageIdx === 6 ? 'text-2xl font-black text-[var(--warn,#c9a227)]' : 'text-2xl font-black'}>{t(`evolution.stage.${STAGE_IDS[stageIdx]}`)}</div>
@@ -320,7 +308,7 @@ export default function Journey() {
                         onClick={() => setStyle({ style: id })}
                         className={`flex min-h-11 items-center gap-2 rounded-full border-2 py-1 pl-1 pr-3 text-xs font-bold ${styleId === id ? 'border-accent bg-accent/15 text-fg' : 'border-line bg-panel-2 text-fg-3'}`}
                       >
-                        <img src={`${import.meta.env.BASE_URL}pawn/${id}/pawn-front.webp`} alt="" className="h-9 w-9 rounded-full object-cover" />
+                        <img src={`${import.meta.env.BASE_URL}pawn/${id}/pawn-front.webp?v=2`} alt="" className="h-9 w-9 rounded-full object-contain" />
                         {t(`evolution.style.${id}`)}
                       </button>
                     ))}
@@ -335,52 +323,7 @@ export default function Journey() {
                     </div>
                   ))}
                 </div>
-                <div className="mt-4">
-                  <div className="text-sm font-bold">{t('evolution.gearTitle')}</div>
-                  {myGear.length ? (
-                    <div className="mt-2 flex flex-wrap gap-2">
-                      {GEAR.filter((g) => myGear.includes(g.id)).map((g) => {
-                        const Icon = GEAR_ICON[g.icon]
-                        const on = equippedGear.includes(g.id)
-                        return (
-                          <button
-                            key={g.id}
-                            type="button"
-                            aria-pressed={on}
-                            onClick={() => setStyle({ gear: on ? equippedGear.filter((x) => x !== g.id) : [...equippedGear, g.id] })}
-                            className={`flex min-h-11 items-center gap-1.5 rounded-full border-2 px-3 text-xs font-bold ${on ? 'border-accent bg-accent/15 text-fg' : 'border-line bg-panel-2 text-fg-3'}`}
-                          >
-                            <Icon size={16} weight="fill" aria-hidden="true" /> {t(`evolution.gear.${g.id}`)}
-                          </button>
-                        )
-                      })}
-                    </div>
-                  ) : (
-                    <p className="mt-1 text-sm text-fg-3">{t('evolution.gearHint')}</p>
-                  )}
-                </div>
-                <div className="mt-4">
-                  <div className="text-sm font-bold">{t('evolution.colorsTitle')}</div>
-                  <div className="mt-2 flex flex-wrap gap-2">
-                    {COLORS.map((c) => {
-                      const unlocked = colorUnlocked(c.id, dressStats)
-                      const on = colorId === c.id
-                      return (
-                        <button
-                          key={c.id}
-                          type="button"
-                          aria-label={t(`evolution.color.${c.id}`)}
-                          aria-pressed={on}
-                          disabled={!unlocked}
-                          onClick={() => setStyle({ color: c.id })}
-                          className={`h-11 w-11 rounded-full border-4 ${on ? 'border-accent' : 'border-line'} ${unlocked ? '' : 'opacity-30'}`}
-                          style={{ background: c.css }}
-                        />
-                      )
-                    })}
-                  </div>
-                </div>
-              </Panel>
+                              </Panel>
             </section>
 
             <section data-testid="journey-steps">

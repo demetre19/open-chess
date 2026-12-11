@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { colorUnlocked, evolutionOf, GOLDEN_MASTERY_TOTAL, ownedGear, placementFloor, resolveStyle, stageForLevel, stagePiece, STAGE_IDS, STYLE_IDS, type DressStats } from './evolution'
+import { evolutionOf, GOLDEN_MASTERY_TOTAL, placementFloor, resolveStyle, stageForLevel, stagePiece, STAGE_IDS, STYLE_IDS } from './evolution'
 
 describe('evolution stages', () => {
   it('maps XP levels onto the piece ladder', () => {
@@ -35,27 +35,6 @@ describe('evolution stages', () => {
     expect(placementFloor('regular', sig)).toBe(2)
     expect(placementFloor('new', { xpLevel: 1, lessonsDone: 9 })).toBe(1)
     expect(placementFloor('new', { xpLevel: 8, lessonsDone: 0 })).toBe(2)
-  })
-})
-
-describe('dress-up unlocks', () => {
-  const base: DressStats = { xpLevel: 1, achCount: 0, notationLv: 0, endgameLv: 0 }
-
-  it('colours unlock from the stats that already exist', () => {
-    expect(colorUnlocked('classic', base)).toBe(true)
-    expect(colorUnlocked('noir', { ...base, xpLevel: 3 })).toBe(true)
-    expect(colorUnlocked('crimson', { ...base, achCount: 5 })).toBe(true)
-    expect(colorUnlocked('azure', { ...base, notationLv: 2 })).toBe(true)
-    expect(colorUnlocked('emerald', { ...base, endgameLv: 3 })).toBe(true)
-    expect(colorUnlocked('royal', { ...base, xpLevel: 15 })).toBe(true)
-    expect(colorUnlocked('royal', base)).toBe(false)
-    expect(colorUnlocked('plaid', { ...base, xpLevel: 99, achCount: 99 })).toBe(false)
-  })
-
-  it('gear is owned exactly when its achievement is unlocked', () => {
-    expect(ownedGear({})).toEqual([])
-    expect(ownedGear({ 'first-win': 123, 'level-5': 999, other: 1 })).toEqual(['sword', 'medal'])
-    expect(ownedGear({ 'pawn-promotion': 5, 'gym-streak-15': 6 })).toEqual(['crown', 'flame'])
   })
 })
 
