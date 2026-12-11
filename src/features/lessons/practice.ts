@@ -162,7 +162,7 @@ export function schedule(m: Memory | undefined, rightFirstTime: boolean, now = D
 export async function gradeRound(results: Map<string, { item: PracticeItem; rightFirstTime: boolean }>, now = Date.now()) {
   const memory = await loadMemory()
   for (const [key, r] of results) memory.set(key, schedule(memory.get(key), r.rightFirstTime, now))
-  await kvSet(SRS_KEY, Object.fromEntries(memory))
+  await kvSet(SRS_KEY, Object.fromEntries(pruneMemory(memory)))
 }
 
 /** Marks items missed during a lesson: due again tomorrow, and weighted in the next round. */
@@ -170,23 +170,38 @@ export async function markMissed(items: PracticeItem[], now = Date.now()) {
   if (!items.length) return
   const memory = await loadMemory()
   for (const it of items) memory.set(itemKey(it), schedule(memory.get(itemKey(it)), false, now))
-  await kvSet(SRS_KEY, Object.fromEntries(memory))
+  await kvSet(SRS_KEY, Object.fromEntries(pruneMemory(memory)))
 }
 
 /** Everything due for review, most overdue first, as items — only ones that still exist. */
+/** The item a memory key points at, or null when the lesson or step no longer exists. */
+export function resolveMemoryItem(key: string): PracticeItem | null {
+  const [lessonId, second, rest] = key.split('|')
+  const lesson = LESSON_BY_ID.get(lessonId)
+  if (!lesson) return null
+  // a walk position: recover its move (and its step, for the note) from the lesson's walks
+  if (second === 'pos') return lessonItems(lesson).find((x) => x.fen === rest) ?? null
+  const it: PracticeItem = { lessonId, src: Number(second), whole: rest === 'whole' || undefined }
+  return itemStep(it) ? it : null
+}
+
+/** How many reviews are actually waiting: due entries that still resolve to a real item. */
+export function dueCount(memory: Map<string, Memory>, now = Date.now()): number {
+  let n = 0
+  for (const [key, m] of memory) if (m.due <= now && resolveMemoryItem(key)) n++
+  return n
+}
+
+/** Drops stale keys (renamed lessons, edited steps) so they cannot count as due forever. */
+export function pruneMemory(memory: Map<string, Memory>): Map<string, Memory> {
+  return new Map([...memory].filter(([key]) => resolveMemoryItem(key)))
+}
+
 export function dueItems(memory: Map<string, Memory>, now = Date.now(), cap = 20): PracticeItem[] {
   return [...memory]
     .filter(([, m]) => m.due <= now)
     .sort((a, b) => a[1].due - b[1].due)
-    .map(([key]) => {
-      const [lessonId, second, rest] = key.split('|')
-      const lesson = LESSON_BY_ID.get(lessonId)
-      if (!lesson) return null
-      // a walk position: recover its move (and its step, for the note) from the lesson's walks
-      if (second === 'pos') return lessonItems(lesson).find((x) => x.fen === rest) ?? null
-      const it: PracticeItem = { lessonId, src: Number(second), whole: rest === 'whole' || undefined }
-      return itemStep(it) ? it : null
-    })
+    .map(([key]) => resolveMemoryItem(key))
     .filter((x): x is PracticeItem => !!x)
     .slice(0, cap)
 }

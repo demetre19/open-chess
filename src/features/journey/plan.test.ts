@@ -34,7 +34,7 @@ describe('buildJourney', () => {
   it('orders daily, reviews, weak spot and path theme after the streak', () => {
     const steps = buildJourney({ ...base, dailyDone: false, dueReviews: 4, weakTheme: 'pin', weakCount: 7, nextThemeId: 'fork' })
     expect(steps.map((s) => s.kind)).toEqual(['daily', 'reviews', 'weak', 'theme'])
-    expect(steps[1]).toMatchObject({ to: '/openings', count: 4 })
+    expect(steps[1]).toMatchObject({ to: '/practice/review', count: 4 })
     expect(steps[2]).toMatchObject({ to: '/puzzles/rated?theme=pin', theme: 'pin', count: 7 })
   })
 

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { LESSONS } from './lessonData'
-import { buildExam, buildRound, dueItems, itemKey, itemStep, lessonItems, liveStreak, requeueAt, schedule, type Memory } from './practice'
+import { buildExam, buildRound, dueCount, dueItems, itemKey, itemStep, lessonItems, liveStreak, pruneMemory, requeueAt, schedule, type Memory } from './practice'
 
 const DAY = 24 * 60 * 60 * 1000
 const NOW = Date.UTC(2026, 11, 7, 12)
@@ -45,6 +45,21 @@ describe('spaced repetition', () => {
     const due = dueItems(memory, NOW)
     expect(due.map(itemKey)).toEqual([itemKey(items[0]), itemKey(items[1])])
     for (const it of due) expect(itemStep(it)).toBeDefined()
+  })
+
+  it('the due count only counts entries that still resolve to a real item', () => {
+    const items = lessonItems(setup)
+    const mem = (due: number): Memory => ({ ease: 2.5, interval: 1, due, reps: 1, lapses: 0 })
+    const memory = new Map<string, Memory>([
+      [itemKey(items[0]), mem(NOW - DAY)],
+      [itemKey(items[1]), mem(NOW + DAY)],
+      ['ghost-lesson|0', mem(NOW - DAY)],
+      [`${setup.id}|999`, mem(NOW - DAY)],
+      [`${setup.id}|pos|8/8/8/8/8/8/8/8 w - - 0 1`, mem(NOW - DAY)],
+    ])
+    expect(dueCount(memory, NOW)).toBe(1)
+    expect(pruneMemory(memory).size).toBe(2)
+    expect(dueItems(memory, NOW).map(itemKey)).toEqual([itemKey(items[0])])
   })
 })
 

@@ -18,6 +18,7 @@ import { dailyPuzzle, triedIn } from '../puzzles/puzzlesData'
 import { buildPlan, buildProfile, dayProgress, planIsCurrent, type WeeklyPlan } from '../weaknesses/profile'
 import { ACHIEVEMENTS, unlockedAchievements } from '../achievements/achievements'
 import { AchievementsGrid } from '../achievements/AchievementsPage'
+import { dueCount, loadMemory } from '../lessons/practice'
 import { buildJourney, type JourneyStep } from './plan'
 
 /** Every ladder points at the surface that raises it — the same map the Goals atlas uses. */
@@ -101,7 +102,7 @@ export default function Journey() {
   }, [])
 
   const state = useLiveQuery(async () => {
-    const [xp, attempts, games, drills, lessonRows, endgameRows, gymDaysRow, rushBest, unlocked, storedPlan, dueReviews, themeP, league] =
+    const [xp, attempts, games, drills, lessonRows, endgameRows, gymDaysRow, rushBest, unlocked, storedPlan, memory, themeP, league] =
       await Promise.all([
         xpTotal(),
         db.puzzleAttempts.toArray(),
@@ -113,7 +114,7 @@ export default function Journey() {
         kvGet<Record<string, number>>('rushBest', {}),
         unlockedAchievements(),
         kvGet<WeeklyPlan | null>('weeklyPlan', null),
-        db.repertoire.where('due').below(Date.now()).filter((r) => !r.deleted).count(),
+        loadMemory(),
         loadThemeProgress(),
         loadLeague(),
       ])
@@ -145,7 +146,7 @@ export default function Journey() {
       mastery,
       themeP,
       unlocked,
-      dueReviews,
+      dueReviews: dueCount(memory, now),
       rushBest3: rushBest['3'] ?? 0,
       nextThemeId: nextTheme(themeP)?.id ?? null,
       weakTheme: profile.weaknesses[0]?.theme ?? null,

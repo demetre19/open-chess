@@ -42,7 +42,7 @@ export function buildJourney(input: JourneyInput): JourneyStep[] {
   const steps: JourneyStep[] = []
   if (input.streak > 0 && !input.trainedToday) steps.push({ kind: 'streak', to: '/puzzles/rated', count: input.streak })
   if (input.dailyDone !== true) steps.push({ kind: 'daily', to: '/puzzles/daily' })
-  if (input.dueReviews > 0) steps.push({ kind: 'reviews', to: '/openings', count: input.dueReviews })
+  if (input.dueReviews > 0) steps.push({ kind: 'reviews', to: '/practice/review', count: input.dueReviews })
   if (input.weakTheme) steps.push({ kind: 'weak', to: `/puzzles/rated?theme=${input.weakTheme}`, theme: input.weakTheme, count: input.weakCount })
   // the weak-spot step already walks this theme when it is also the path's next one
   if (input.nextThemeId && input.nextThemeId !== input.weakTheme) steps.push({ kind: 'theme', to: `/puzzles/rated?theme=${input.nextThemeId}`, theme: input.nextThemeId })

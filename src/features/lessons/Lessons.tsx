@@ -7,7 +7,7 @@ import { PageHeader, Panel } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
 import { SYSTEMS, type SystemInfo } from './systems'
 import { NodeCircle, Road, PATH_ZIGZAG, PathDots, pathStates } from '../../ui/Path'
-import { EXAM_PASS, liveStreak, type Streak } from './practice'
+import { EXAM_PASS, dueCount, liveStreak, loadMemory, type Streak } from './practice'
 import { repairLessonCompletions } from './completion'
 import { LESSON_MISTAKES_PREFIX, MISS_PREFIX, hasDrill, partAvailable } from './systems/drill'
 
@@ -37,13 +37,12 @@ export default function Lessons() {
   const drillMisses = (system: string) => waiting?.get(MISS_PREFIX + system) ?? 0
   // the memory layer: reviews due today, the learning streak, each system's best exam score
   const memo = useLiveQuery(async () => {
-    const [srs, streak, exams] = await Promise.all([
-      db.kv.get('srs'),
+    const [memory, streak, exams] = await Promise.all([
+      loadMemory(),
       db.kv.get('learnStreak'),
       db.kv.filter((r) => r.id.startsWith('examBest:')).toArray(),
     ])
-    const now = Date.now()
-    const due = srs ? Object.values(srs.value as Record<string, { due: number }>).filter((m) => m.due <= now).length : 0
+    const due = dueCount(memory)
     return { due, streak: liveStreak((streak?.value as Streak | undefined) ?? { last: '', count: 0, best: 0 }), exams: new Map(exams.map((r) => [r.id.slice('examBest:'.length), r.value as number])) }
   }, [])
   const lessonMisses = (id: string) => waiting?.get(LESSON_MISTAKES_PREFIX + id) ?? 0
