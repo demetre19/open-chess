@@ -76,6 +76,17 @@ Dependabot opens a grouped PR every week with the minor npm updates (`chore(deps
 
 Merging the release PR is a public step (tag, release and APK): an agent confirms it with the maintainer before doing it.
 
+## Tooling gotchas (hard-won)
+
+Learned the hard way in omp/agent sessions; do not rediscover these:
+
+- **Edit/write channels can mangle `<`, `>` and `=>` into literal HTML entities** (`&lt;`, `PUT &gt;14:`), corrupting files or breaking the edit parser. Reliable path: create files with a quoted heredoc (`cat > file <<'EOF'`) and edit with python anchored string replacements (`assert count == 1` per anchor, two-phase: verify all anchors before writing anything). Raw `<`, `>`, `=>` and `&&` transmit fine inside bash heredocs.
+- **The `edit` tool needs absolute paths** plus the `[path#TAG]` snapshot from the latest `read`; a stale tag or surprising ranges mean: stop and re-read first.
+- **Browser verification**: use Playwright (`page.$`, not `page.querySelector` — that throws in this harness). Click board squares via the `cg-board` bounding box (file `a`=0 left, rank 8 at top). Spawn local Stockfish with **no arguments** — `stockfish -q` hangs the UCI handshake.
+- **Dexie seeding in-page**: raw `indexedDB.open('open-chess')` works after app boot (schema v5). Rows need `id`/`updatedAt`/`date`; kv rows are `{id, value, updatedAt}` (puzzleAttempts also `puzzleId`, `rating`, `solved`, `mode`). Count in a **new** transaction — the seeding transaction is inactive after it completes (`TransactionInactiveError` otherwise).
+- **Preview/e2e lock**: never leave `vite preview` running — its project lock blocks e2e. Kill stray `stockfish`, `vite preview` and `vite-node` processes after engine/preview work. Start preview detached: `(CI=1 npx vite preview --port 4180 --strictPort > /tmp/prev.log 2>&1 &)`. Run e2e as `(E2E_PREBUILT=1 npm run e2e > /tmp/e2e.log 2>&1 &)` and watch with a bounded `until grep` loop instead of polling.
+- **Commit kernel** (eval python): `d = await commit.draft(repo="open-chess")` prints the selected paths itself — there is no `d.summary()` method. Always `await d.drop('.devin/self-compact-note.md')` before `d.commit(...)`; re-create and re-drop the draft if the kernel resets.
+
 ## Local files (not pushed)
 
 - `todo.md`: a local task list, ignored by git. Agents in worktrees do not see it; give them their tasks in the prompt.
