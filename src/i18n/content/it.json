@@ -18776,6 +18776,66 @@
           "Scambia sempre a materiale pari prima di attaccare"
         ]
       }
+    },
+    "masterclass-kasparov-fight": {
+      "title": "La scuola di Kasparov: il pedone inarrestabile",
+      "intro": "Garry Kasparov giocava una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Karpov, 1993 — guarda un unico pedone camminare fino alla promozione perché i pezzi bianchi non si sono mai organizzati.",
+      "steps": [
+        "Il cavallo bianco è appena tornato in c1 e la torre in a2 è già cacciata. Kasparov non attacca ancora il re: fa rotolare il suo pedone di c: c3, c2, promozione.",
+        "Giocano i Neri — Kasparov, 1993. Trova la spinta vincente del pedone.",
+        "Cosa rendeva il pedone inarrestabile?"
+      ],
+      "why": {
+        "1": "c3! Cxa2 c2! Dd4 cxd1=D+ — il pedone cammina semplicemente e promuove con scacco. Cavallo e torre bianchi sono troppo aggrovigliati per fermarlo, e prendere il pedone in a2 perde solo un tempo. La lezione di Kasparov: quando i pezzi nemici sono scoordinati, le spinte di pedone colpiscono come pugni.",
+        "2": "Cc1 e Ta2 sembrano attivi ma non difendono nulla: il percorso del pedone c3-c2-d1=D non ha nessun pezzo bianco in grado di arrivare in tempo. Il coordinamento batte l’attività."
+      },
+      "options": {
+        "2": [
+          "I suoi pezzi erano aggrovigliati: nessuno arrivava in c2",
+          "Il pedone era custodito dalla torre in a2 da sempre",
+          "Il matto seguiva comunque alla mossa successiva"
+        ]
+      }
+    },
+    "masterclass-fischer-clarity": {
+      "title": "La scuola di Fischer: la mossa più chiara",
+      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma — la partita del secolo, New York 1956, contro Donald Byrne, a tredici anni.",
+      "steps": [
+        "Byrne ha appena giocato Rf1, prendendo materiale e minacciando l’alfiere in c4. La prossima mossa di Fischer è il sacrificio tranquillo più famoso mai giocato: niente scacco né cattura, un alfiere offerto in e6.",
+        "Giocano i Neri — Fischer, tredici anni. Trova la mossa che i computer classificano ancora prima.",
+        "Perché Ae6!! funziona?"
+      ],
+      "why": {
+        "1": "Ae6!! Axb6 Axc4+ Rg1 Ce2+ — l’alfiere viene semplicemente offerto. Prenderlo trascina la donna bianca via da c5, e lo scacco in c4 più il raccolto del cavallo spingono il re allo scoperto. Chiarezza, non caos: una deviazione, poi scacchi forzati.",
+        "2": "Ae6 devia la donna da c5, la difensore del lato di re. Dopo Axb6 lo scacco Axc4+ guadagna un tempo e Ce2+ inizia il raccolto: ogni risposta bianca cammina nello scacco successivo."
+      },
+      "options": {
+        "2": [
+          "Attira la donna e fa uscire il re",
+          "Vince la donna con la forza alla mossa successiva",
+          "È un disperato senza alcun seguito"
+        ]
+      }
+    },
+    "masterclass-carlsen-closing": {
+      "title": "La scuola di Carlsen: chiudere la partita",
+      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ernst, Wijk aan Zee 2004: il momento in cui la pressione diventa finale.",
+      "steps": [
+        "Carlsen sta già vincendo: la parte difficile è dimostrarlo. Il re nero in h8 ha pochi difensori dopo …h6. Carlsen non va alla deriva: colpisce.",
+        "Giocano i Bianchi — Carlsen, 2004. Trova il colpo di conversione.",
+        "Cosa sta facendo Carlsen, qui?"
+      ],
+      "why": {
+        "1": "Axh6! gxh6 Txh6+! Cxh6 Dxe7 — l’alfiere strappa la copertura del re, lo scacco di torre costringe il cavallo a prendere, e Dxe7 recupera l’alfiere con gli interessi (gxf7 dopo). La lezione di Carlsen: quando stai vincendo, non andare alla deriva: converti con mosse forzate mentre il vantaggio è caldo.",
+        "2": "Carlsen vince oggettivamente a valanga. Il principio: il gioco forzato impedisce il controgioco; Axh6! apre il re prima che i Neri possano organizzare una difesa."
+      },
+      "options": {
+        "2": [
+          "Convertire la vittoria con mosse forzate",
+          "Sperare che i Neri sbaglino sotto pressione",
+          "Cercare un miracolo da una posizione persa"
+        ]
+      }
     }
   },
   "bots": {

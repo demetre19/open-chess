@@ -1,0 +1,64 @@
+{
+  "lessons": {
+    "masterclass-kasparov-fight": {
+      "title": "Szkoła Kasparowa: niepowstrzymany pionek",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Biały skoczek właśnie cofnął się na c1, a wieża na a2 jest już polowana. Kasparow jeszcze nie atakuje króla — toczy swojego pionka z c: c3, c2, promocja.",
+        "Czarne grają — Kasparow, 1993. Znajdź przełom pionkiem.",
+        "Co czyniło pionka niepowstrzymanym?"
+      ],
+      "why": {
+        "1": "c3! Nxa2 c2! Qd4 cxd1=Q+ — pionek po prostu idzie i promuje się z szachem. Skoczek i wieża białych są zbyt zaplątani, by go zatrzymać, a zabranie pionka na a2 tylko traci tempo. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "2": "Nc1 i Ra2 wyglądają aktywnie, ale niczego nie bronią: na trasie pionka c3-c2-d1=Q żadna biała figura nie zdąży na czas. Koordynacja wygrywa z aktywnością."
+      },
+      "options": {
+        "2": [
+          "Jego figury były zaplątane — nikt nie dotarł do c2",
+          "Pionek był cały czas strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-fischer-clarity": {
+      "title": "Szkoła Fischera: najjaśniejszy ruch",
+      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu — Partia Stulecia, Nowy Jork 1956, przeciw Donaldowi Byrne’owi, gdy miał trzynaście lat.",
+      "steps": [
+        "Byrne właśnie zagrał Kf1, zgarniając materiał i grożąc gońcowi na c4. Następny ruch Fischera to najbardziej znane ciche poświęcenie w historii — bez szacha, bez bicia: goniec ofiarowany na e6.",
+        "Czarne grają — Fischer, trzynaście lat. Znajdź ruch, który komputery nadal stawiają na pierwszym miejscu.",
+        "Dlaczego Be6!! działa?"
+      ],
+      "why": {
+        "1": "Be6!! Bxb6 Bxc4+ Kg1 Ne2+ — goniec jest po prostu oddawany. Jego wzięcie odciąga białego hetmana z c5, a szach na c4 i żniwa skoczka wypychają króla na otwartą przestrzeń. Jasność, nie chaos: jedno odwrócenie, potem wymuszone szachy.",
+        "2": "Be6 odciąga hetmana z c5, obrońcę strony królewskiej. Po Bxb6 szach Bxc4+ wygrywa tempo, a Ne2+ rozpoczyna żniwa — każda odpowiedź białych wpada w następny szach."
+      },
+      "options": {
+        "2": [
+          "Odciąga hetmana i wyciąga króla",
+          "Wymusza wygranie hetmana w następnym ruchu",
+          "To desperado bez żadnej kontynuacji"
+        ]
+      }
+    },
+    "masterclass-carlsen-closing": {
+      "title": "Szkoła Carlsena: zamknąć partię",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Ernst, Wijk aan Zee 2004: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Carlsen już wygrywa — trudniej to udowodnić. Czarny król na h8 jest krótki na obrońców po …h6. Carlsen nie dryfuje: uderza.",
+        "Białe grają — Carlsen, 2004. Znajdź cios kończący.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "1": "Bxh6! gxh6 Rxh6+! Nxh6 Qxe7 — goniec rozrywa osłonę króla, szach wieżą zmusza skoczka do wzięcia, a Qxe7 odzyskuje gońca z procentem (potem gxf7). Lekcja Carlsena: gdy wygrywasz, nie dryfuj — przekształcaj wymuszonymi ruchami, póki przewaga jest gorąca.",
+        "2": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "2": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    }
+  }
+}

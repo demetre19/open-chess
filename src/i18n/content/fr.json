@@ -18776,6 +18776,66 @@
           "Échange toujours à matériel égal avant d’attaquer"
         ]
       }
+    },
+    "masterclass-kasparov-fight": {
+      "title": "L’école de Kasparov : le pion imparable",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "steps": [
+        "Le cavalier blanc vient de reculer en c1 et la tour en a2 est déjà chassée. Kasparov n’attaque pas encore le roi — il fait rouler son pion de c : c3, c2, dame.",
+        "Les Noirs jouent — Kasparov, 1993. Trouve la percée du pion.",
+        "Qu’est-ce qui rendait le pion inarrêtable ?"
+      ],
+      "why": {
+        "1": "c3 ! Cxa2 c2 ! Dd4 cxd1=D+ — le pion marche simplement et fait dame avec échec. Le cavalier et la tour blancs sont trop emmêlés pour l’arrêter, et prendre le pion en a2 ne fait que perdre un temps. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing.",
+        "2": "Cc1 et Ta2 ont l’air actifs mais ne défendent rien : le chemin du pion c3-c2-d1=D n’a aucune pièce blanche capable d’y arriver à temps. La coordination bat l’activité."
+      },
+      "options": {
+        "2": [
+          "Ses pièces étaient emmêlées — personne n’atteignait c2",
+          "Le pion était gardé par la tour en a2 depuis le début",
+          "Le mat suivait dès le coup suivant de toute façon"
+        ]
+      }
+    },
+    "masterclass-fischer-clarity": {
+      "title": "L’école de Fischer : le coup le plus clair",
+      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame — la partie du siècle, New York 1956, contre Donald Byrne, à treize ans.",
+      "steps": [
+        "Byrne vient de jouer Rf1, prenant du matériel et menaçant le fou en c4. Le prochain coup de Fischer est le sacrifice calme le plus célèbre jamais joué — ni échec ni capture : un fou offert en e6.",
+        "Les Noirs jouent — Fischer, treize ans. Trouve le coup que les ordinateurs classent toujours premier.",
+        "Pourquoi Fe6 !! fonctionne-t-il ?"
+      ],
+      "why": {
+        "1": "Fe6 !! Axb6 Axc4+ Rg1 Ce2+ — le fou est simplement offert. Le prendre attire la dame blanche loin de c5, et l’échec en c4 plus la récolte du cavalier poussent le roi au grand air. La clarté, pas le chaos : une déviation, puis des échecs forcés.",
+        "2": "Fe6 détourne la dame de c5, la défenseure du côté roi. Après Axb6 l’échec Axc4+ gagne un temps et Ce2+ commence la récolte — chaque réponse blanche marche dans l’échec suivant."
+      },
+      "options": {
+        "2": [
+          "Il attire la dame et fait sortir le roi",
+          "Il gagne la dame de force au coup suivant",
+          "C’est un désespéré sans aucune suite"
+        ]
+      }
+    },
+    "masterclass-carlsen-closing": {
+      "title": "L’école de Carlsen : fermer la partie",
+      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Ernst, Wijk aan Zee 2004 : le moment où la pression devient achèvement.",
+      "steps": [
+        "Carlsen gagne déjà — le plus dur est de le prouver. Le roi noir en h8 manque de défenseurs après …h6. Carlsen ne dérive pas : il frappe.",
+        "Les Blancs jouent — Carlsen, 2004. Trouve le coup de conversion.",
+        "Que fait Carlsen ici ?"
+      ],
+      "why": {
+        "1": "Fxh6 ! gxh6 Txh6+ ! Cxh6 Dxe7 — le fou déchire la couverture du roi, l’échec de tour force le cavalier à prendre, et Dxe7 récupère le fou avec les intérêts (gxf7 ensuite). La leçon de Carlsen : quand vous gagnez, ne dérivez pas — convertissez avec des coups forcés pendant que l’avantage est chaud.",
+        "2": "Carlsen gagne objectivement à plate couture. Le principe : le jeu forcé empêche le contre-jeu — Fxh6 ! ouvre le roi avant que les Noirs puissent organiser une défense."
+      },
+      "options": {
+        "2": [
+          "Convertir la victoire avec des coups forcés",
+          "Espérer que les Noirs fautent sous pression",
+          "Tenter un miracle depuis une position perdue"
+        ]
+      }
     }
   },
   "bots": {

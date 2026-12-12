@@ -335,6 +335,11 @@ export default function Lessons() {
             </section>
           )
         })}
+        <div className="mb-5">
+          <Link to="/masterclass" className="btn btn-lg w-full sm:w-auto">
+            {t('masterclass.title')}
+          </Link>
+        </div>
         <Panel className="mb-5 p-4" data-testid="pawn-road">
           <button
             type="button"

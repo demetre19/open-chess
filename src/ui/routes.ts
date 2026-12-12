@@ -26,6 +26,7 @@ const DrillTrainer = lazy(() => import('../features/openings/DrillTrainer'))
 const Endgames = lazy(() => import('../features/endgames/Endgames'))
 const EndgameTrainer = lazy(() => import('../features/endgames/EndgameTrainer'))
 const Lessons = lazy(() => import('../features/lessons/Lessons'))
+const Masterclass = lazy(() => import('../features/masterclass/Masterclass'))
 const NotationGym = lazy(() => import('../features/notation/NotationGym'))
 const LessonPlayer = lazy(() => import('../features/lessons/LessonPlayer'))
 const PracticeRunner = lazy(() => import('../features/lessons/PracticeRunner'))
@@ -83,6 +84,7 @@ export const APP_ROUTES: AppRoute[] = [
   { path: 'variants', element: page(VariantsHub), title: 'variants.title', skeleton: 'hub', nav: { label: 'variants.title', icon: 'variants', rail: 'top', mobile: 'more' } },
   { path: 'puzzles', element: page(PuzzlesHub), title: 'nav.puzzles', skeleton: 'hub', nav: { label: 'nav.puzzles', icon: 'puzzles', rail: 'top', mobile: 'bar' } },
   { path: 'lessons', element: page(Lessons), title: 'nav.learn', skeleton: 'hub', nav: { label: 'nav.learn', icon: 'learn', rail: 'top', mobile: 'bar' } },
+  { path: 'masterclass', element: page(Masterclass), title: 'masterclass.title', skeleton: 'hub', nav: { label: 'masterclass.title', icon: 'learn', rail: 'top', mobile: 'more' } },
   { path: 'openings', element: page(Openings), title: 'nav.openings', skeleton: 'board', nav: { label: 'nav.openings', icon: 'openings', rail: 'top', mobile: 'more' } },
   { path: 'endgames', element: page(Endgames), title: 'nav.endgames', skeleton: 'hub', nav: { label: 'nav.endgames', icon: 'endgames', rail: 'top', mobile: 'more' } },
   { path: 'analysis', element: page(Analysis), title: 'nav.analysis', skeleton: 'board', nav: { label: 'nav.analysis', icon: 'analysis', rail: 'top', mobile: 'more' } },
