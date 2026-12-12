@@ -420,18 +420,17 @@
       "title": "La scuola di Fischer: la mossa chiara contro Sharp",
       "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
       "steps": [
-        "Guarda le ultime mosse. Sharp ha appena vinto un pedone. Fischer non reagisce: migliora il suo pezzo peggiore.",
         "Nessuna tattica vince ancora. La mossa più chiara migliora il pezzo peggiore e conserva ogni opzione. Trova la mossa che non perde nulla e non si impegna prematuramente.",
         "Giocano i Bianchi — Fischer, 1956 vs Sharp. Trova la mossa più chiara.",
         "La logica: la mossa più chiara non ha richiesto più di un ply di eliminazione — ogni alternativa permetteva controgioco. La chiarezza è una tecnica: trova la mossa che non perde nulla.",
         "Perché Ae6!! funziona?"
       ],
       "why": {
-        "2": "Bb3! Rc5 — niente dramma, niente scommessa: la mossa chiaramente migliore migliora la posizione su ogni asse insieme. Quando una sola mossa conserva il vantaggio, trovala per eliminazione.",
-        "4": "Ae6 devia la donna da c5, la difensore del lato di re. Dopo Axb6 lo scacco Axc4+ guadagna un tempo e Ce2+ inizia il raccolto: ogni risposta bianca cammina nello scacco successivo."
+        "1": "Bb3! Rc5 — niente dramma, niente scommessa: la mossa chiaramente migliore migliora la posizione su ogni asse insieme. Quando una sola mossa conserva il vantaggio, trovala per eliminazione.",
+        "3": "Ae6 devia la donna da c5, la difensore del lato di re. Dopo Axb6 lo scacco Axc4+ guadagna un tempo e Ce2+ inizia il raccolto: ogni risposta bianca cammina nello scacco successivo."
       },
       "options": {
-        "4": [
+        "3": [
           "Attira la donna e fa uscire il re",
           "Vince la donna con la forza alla mossa successiva",
           "È un disperato senza alcun seguito"
@@ -515,6 +514,49 @@
       ],
       "why": {
         "2": "Qxe7! Bg2 — niente dramma, niente scommessa: la mossa chiaramente migliore migliora la posizione su ogni asse insieme. Quando una sola mossa conserva il vantaggio, trovala per eliminazione.",
+        "4": "Ae6 devia la donna da c5, la difensore del lato di re. Dopo Axb6 lo scacco Axc4+ guadagna un tempo e Ce2+ inizia il raccolto: ogni risposta bianca cammina nello scacco successivo."
+      },
+      "options": {
+        "4": [
+          "Attira la donna e fa uscire il re",
+          "Vince la donna con la forza alla mossa successiva",
+          "È un disperato senza alcun seguito"
+        ]
+      }
+    },
+    "masterclass-fischer-8": {
+      "title": "La scuola di Fischer: la mossa chiara contro Reshevsky",
+      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "steps": [
+        "Nessuna tattica vince ancora. La mossa più chiara migliora il pezzo peggiore e conserva ogni opzione. Trova la mossa che non perde nulla e non si impegna prematuramente.",
+        "Giocano i Neri — Fischer, 1961 vs Reshevsky. Trova la mossa più chiara.",
+        "La logica: la mossa più chiara non ha richiesto più di un ply di eliminazione — ogni alternativa permetteva controgioco. La chiarezza è una tecnica: trova la mossa che non perde nulla.",
+        "Perché Ae6!! funziona?"
+      ],
+      "why": {
+        "1": "Bxe4+! Nxe4 — niente dramma, niente scommessa: la mossa chiaramente migliore migliora la posizione su ogni asse insieme. Quando una sola mossa conserva il vantaggio, trovala per eliminazione.",
+        "3": "Ae6 devia la donna da c5, la difensore del lato di re. Dopo Axb6 lo scacco Axc4+ guadagna un tempo e Ce2+ inizia il raccolto: ogni risposta bianca cammina nello scacco successivo."
+      },
+      "options": {
+        "3": [
+          "Attira la donna e fa uscire il re",
+          "Vince la donna con la forza alla mossa successiva",
+          "È un disperato senza alcun seguito"
+        ]
+      }
+    },
+    "masterclass-fischer-9": {
+      "title": "La scuola di Fischer: la mossa chiara contro Reshevsky",
+      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "steps": [
+        "Guarda le ultime mosse. Reshevsky ha appena vinto un pedone. Fischer non reagisce: migliora il suo pezzo peggiore.",
+        "Nessuna tattica vince ancora. La mossa più chiara migliora il pezzo peggiore e conserva ogni opzione. Trova la mossa che non perde nulla e non si impegna prematuramente.",
+        "Giocano i Neri — Fischer, 1961 vs Reshevsky. Trova la mossa più chiara.",
+        "La logica: la mossa più chiara non ha richiesto più di un ply di eliminazione — ogni alternativa permetteva controgioco. La chiarezza è una tecnica: trova la mossa che non perde nulla.",
+        "Perché Ae6!! funziona?"
+      ],
+      "why": {
+        "2": "Nxb5! Nf6+ — niente dramma, niente scommessa: la mossa chiaramente migliore migliora la posizione su ogni asse insieme. Quando una sola mossa conserva il vantaggio, trovala per eliminazione.",
         "4": "Ae6 devia la donna da c5, la difensore del lato di re. Dopo Axb6 lo scacco Axc4+ guadagna un tempo e Ce2+ inizia il raccolto: ogni risposta bianca cammina nello scacco successivo."
       },
       "options": {
@@ -718,6 +760,204 @@
           "Convertire la vittoria con mosse forzate",
           "Sperare che i Neri sbaglino sotto pressione",
           "Cercare un miracolo da una posizione persa"
+        ]
+      }
+    },
+    "masterclass-hikaru-2": {
+      "title": "La scuola di Nakamura: scacchi veloci contro Eryomenko",
+      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "steps": [
+        "Guarda le ultime mosse. Eryomenko è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
+        "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
+        "Giocano i Bianchi — Nakamura, 1997 vs Eryomenko. Trova il colpo.",
+        "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
+        "Cosa fa funzionare un colpo negli scacchi veloci?"
+      ],
+      "why": {
+        "2": "cxd6! Bxf3 — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+      },
+      "options": {
+        "4": [
+          "Le mosse forzate riducono le sue opzioni",
+          "Il matto segue comunque alla mossa successiva",
+          "I contatori lo chiamano pari a prima vista"
+        ]
+      }
+    },
+    "masterclass-hikaru-3": {
+      "title": "La scuola di Nakamura: scacchi veloci contro Eryomenko",
+      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "steps": [
+        "Guarda le ultime mosse. Eryomenko è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
+        "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
+        "Giocano i Bianchi — Nakamura, 1997 vs Eryomenko. Trova il colpo.",
+        "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
+        "Cosa fa funzionare un colpo negli scacchi veloci?"
+      ],
+      "why": {
+        "2": "b3! Rxc1+ — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+      },
+      "options": {
+        "4": [
+          "Le mosse forzate riducono le sue opzioni",
+          "Il matto segue comunque alla mossa successiva",
+          "I contatori lo chiamano pari a prima vista"
+        ]
+      }
+    },
+    "masterclass-hikaru-4": {
+      "title": "La scuola di Nakamura: scacchi veloci contro Lepan",
+      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "steps": [
+        "Guarda le ultime mosse. Lepan è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
+        "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
+        "Giocano i Neri — Nakamura, 1997 vs Lepan. Trova il colpo.",
+        "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
+        "Cosa fa funzionare un colpo negli scacchi veloci?"
+      ],
+      "why": {
+        "2": "e4! Bxg7 — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+      },
+      "options": {
+        "4": [
+          "Le mosse forzate riducono le sue opzioni",
+          "Il matto segue comunque alla mossa successiva",
+          "I contatori lo chiamano pari a prima vista"
+        ]
+      }
+    },
+    "masterclass-hikaru-5": {
+      "title": "La scuola di Nakamura: scacchi veloci contro Lepan",
+      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "steps": [
+        "Guarda le ultime mosse. Lepan è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
+        "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
+        "Giocano i Neri — Nakamura, 1997 vs Lepan. Trova il colpo.",
+        "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
+        "Cosa fa funzionare un colpo negli scacchi veloci?"
+      ],
+      "why": {
+        "2": "exf3! Bxf8 — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+      },
+      "options": {
+        "4": [
+          "Le mosse forzate riducono le sue opzioni",
+          "Il matto segue comunque alla mossa successiva",
+          "I contatori lo chiamano pari a prima vista"
+        ]
+      }
+    },
+    "masterclass-hikaru-6": {
+      "title": "La scuola di Nakamura: scacchi veloci contro Krush",
+      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "steps": [
+        "Guarda le ultime mosse. Krush è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
+        "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
+        "Giocano i Bianchi — Nakamura, 1998 vs Krush. Trova il colpo.",
+        "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
+        "Cosa fa funzionare un colpo negli scacchi veloci?"
+      ],
+      "why": {
+        "2": "Nd5! Bxd5 — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+      },
+      "options": {
+        "4": [
+          "Le mosse forzate riducono le sue opzioni",
+          "Il matto segue comunque alla mossa successiva",
+          "I contatori lo chiamano pari a prima vista"
+        ]
+      }
+    },
+    "masterclass-hikaru-7": {
+      "title": "La scuola di Nakamura: scacchi veloci contro Zemanian",
+      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "steps": [
+        "Guarda le ultime mosse. Zemanian è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
+        "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
+        "Giocano i Bianchi — Nakamura, 1998 vs Zemanian. Trova il colpo.",
+        "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
+        "Cosa fa funzionare un colpo negli scacchi veloci?"
+      ],
+      "why": {
+        "2": "Bf3! Nxd4 — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+      },
+      "options": {
+        "4": [
+          "Le mosse forzate riducono le sue opzioni",
+          "Il matto segue comunque alla mossa successiva",
+          "I contatori lo chiamano pari a prima vista"
+        ]
+      }
+    },
+    "masterclass-hikaru-8": {
+      "title": "La scuola di Nakamura: scacchi veloci contro Zemanian",
+      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "steps": [
+        "Guarda le ultime mosse. Zemanian è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
+        "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
+        "Giocano i Bianchi — Nakamura, 1998 vs Zemanian. Trova il colpo.",
+        "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
+        "Cosa fa funzionare un colpo negli scacchi veloci?"
+      ],
+      "why": {
+        "2": "Bf2! Bxf2+ — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+      },
+      "options": {
+        "4": [
+          "Le mosse forzate riducono le sue opzioni",
+          "Il matto segue comunque alla mossa successiva",
+          "I contatori lo chiamano pari a prima vista"
+        ]
+      }
+    },
+    "masterclass-hikaru-9": {
+      "title": "La scuola di Nakamura: scacchi veloci contro Sedgwick",
+      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "steps": [
+        "Guarda le ultime mosse. Sedgwick è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
+        "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
+        "Giocano i Neri — Nakamura, 1999 vs Sedgwick. Trova il colpo.",
+        "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
+        "Cosa fa funzionare un colpo negli scacchi veloci?"
+      ],
+      "why": {
+        "2": "Qe3! Qxe3 — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+      },
+      "options": {
+        "4": [
+          "Le mosse forzate riducono le sue opzioni",
+          "Il matto segue comunque alla mossa successiva",
+          "I contatori lo chiamano pari a prima vista"
+        ]
+      }
+    },
+    "masterclass-hikaru-10": {
+      "title": "La scuola di Nakamura: scacchi veloci contro Rajlich",
+      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "steps": [
+        "Guarda le ultime mosse. Rajlich è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
+        "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
+        "Giocano i Bianchi — Nakamura, 1999 vs Rajlich. Trova il colpo.",
+        "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
+        "Cosa fa funzionare un colpo negli scacchi veloci?"
+      ],
+      "why": {
+        "2": "Nd5! Bxd5 — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+      },
+      "options": {
+        "4": [
+          "Le mosse forzate riducono le sue opzioni",
+          "Il matto segue comunque alla mossa successiva",
+          "I contatori lo chiamano pari a prima vista"
         ]
       }
     }
