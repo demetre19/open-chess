@@ -18756,6 +18756,26 @@
           "13": "Les Noirs développent et augmentent la pression sur les cases centrales. Ne frappez pas e5 dans un mur préparé."
         }
       }
+    },
+    "tal-school-sacrifice": {
+      "title": "L’école de Tal : le sacrifice de cavalier",
+      "intro": "Mikhaïl Tal ne calculait pas comme une machine. Il créait des complications auxquelles l’adversaire ne survivait pas — et ses sacrifices tenaient parce que la géométrie était juste. Voici son match de championnat du monde contre Botvinnik, 1961.",
+      "steps": [
+        "Le roi de Botvinnik en b8 est enfermé par son propre pion en b7 et sa tour en c8. Tal va sacrifier une pièce — et gagner quand même. Regarde le roi, pas le matériel.",
+        "Les Blancs jouent — Tal joue, 1961. Trouve le sacrifice. Compte les cases du roi avant de compter le matériel.",
+        "Qu’est-ce que Tal a compris ici que les compteurs de matériel ratent ?"
+      ],
+      "why": {
+        "1": "Cxe5 ! Rxd4 Cd7+ ! Axd7 cxd7 ! La tour prend en d4, le cavalier en échec attire le fou, et cxd7 laisse un pion passé en septième rangée pendant que le roi noir reste enfermé par ses propres pions. Tal avait une pièce de moins et gagnait largement — le roi, pas le matériel, est la vraie monnaie.",
+        "2": "Tal comptait les cases de fuite, pas les points : une fois le pion de c repris en d7, le roi noir reste bloqué par son pion en b7 pendant que le pion passé avance. Un sacrifice qui brise la cage se rembourse lui-même."
+      },
+      "options": {
+        "2": [
+          "Un roi piégé vaut plus qu’une pièce — sacrifie pour ouvrir sa cage",
+          "Les sacrifices ne marchent que si le mat suit immédiatement",
+          "Échange toujours à matériel égal avant d’attaquer"
+        ]
+      }
     }
   },
   "bots": {
