@@ -18761,16 +18761,18 @@
       "title": "Szkoła Tala: poświęcenie skoczka",
       "intro": "Michaił Tal nie kalkulował jak maszyna. Tworzył komplikacje, których przeciwnik nie przetrwał — a jego poświęcenia trzymały się, bo geometria była właściwa. To jego mecz o mistrzostwo świata z Botwinnikiem, 1961.",
       "steps": [
-        "Król Botwinnika na b8 jest zamknięty przez własnego piona na b7 i wieżę na c8. Tal zaraz odda figurę — i i tak wygra. Patrz na króla, nie na materiał.",
+        "Zobacz, jak tu dotarliśmy. Botwinnik właśnie wziął pionka na e5 ruchem …Bxe5. Przed uderzeniem policz pola ucieczki czarnego króla — i to, kto kontroluje d7.",
+        "Król Botwinnika na b8 jest zamknięty przez własnego piona na b7 i wieżę na c8. Czarne właśnie wzięły piona na e5 ruchem …Bxe5. Ruch białych — najpierw policz pola ucieczki czarnego króla i to, kto kontroluje d7.",
         "Ruch białych — Tal gra, 1961. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: skoczek nigdy nie był celem — celem była droga pionka. Nxe5 odciąga wieżę na d4, Nd7+ wciąga gońca z e8 na d7, a cxd7! odzyskuje w pionka przechodniego na siódmej linii. Czarny król, nadal zamknięty przez piona na b7, nie może go zatrzymać. Poświęcenie jest zdrowe, gdy każda odpowiedź wroga traci coś poza oddaną figurą.",
         "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
       ],
       "why": {
-        "1": "Nxe5! Rxd4 Nd7+! Bxd7 cxd7! Wieża bierze na d4, szach skoczkiem odciąga gońca, a cxd7 zostawia pionka przechodniego na siódmej linii, podczas gdy czarny król wciąż jest zamknięty przez własne piony. Tal był figurę w plecy i wygrywał na odległość — królem, nie materiałem, płaci się w tej grze.",
-        "2": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+        "2": "Nxe5! Rxd4 Nd7+! Bxd7 cxd7! Wieża bierze na d4, szach skoczkiem odciąga gońca, a cxd7 zostawia pionka przechodniego na siódmej linii, podczas gdy czarny król wciąż jest zamknięty przez własne piony. Tal był figurę w plecy i wygrywał na odległość — królem, nie materiałem, płaci się w tej grze.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
       },
       "options": {
-        "2": [
+        "4": [
           "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
           "Poświęcenia działają tylko, gdy mate następuje natychmiast",
           "Zawsze wymieniaj do równego materiału przed atakiem"
@@ -18781,16 +18783,18 @@
       "title": "Szkoła Kasparowa: niepowstrzymany pionek",
       "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
       "steps": [
-        "Biały skoczek właśnie cofnął się na c1, a wieża na a2 jest już polowana. Kasparow jeszcze nie atakuje króla — toczy swojego pionka z c: c3, c2, promocja.",
+        "Zobacz ostatnie ruchy. Skoczek Karpowa właśnie cofnął się na c1, a wieża na a2 jest już polowana. Kasparow nie reaguje na odwrót — ładuje przełom pionkiem.",
+        "Biały skoczek właśnie cofnął się na c1, a wieża na a2 jest już polowana. Zanim cokolwiek uderzysz, spójrz na czarnego piona z c: jego droga c3-c2-d1 stoi otworem i żadna biała figura nie zdąży na czas.",
         "Czarne grają — Kasparow, 1993. Znajdź przełom pionkiem.",
+        "Logika: pionek nigdy nie był zagrożony zbiciem — był zagrożony spóźnieniem. c3! zmusza skoczka do stracenia tempa na a2, c2! wyprzedza blokadę hetmana na d4, a cxd1=Q+ promuje z szachem. Kasparow najpierw pyta, co robią figury wroga, a nie co mówi materiał.",
         "Co czyniło pionka niepowstrzymanym?"
       ],
       "why": {
-        "1": "c3! Nxa2 c2! Qd4 cxd1=Q+ — pionek po prostu idzie i promuje się z szachem. Skoczek i wieża białych są zbyt zaplątani, by go zatrzymać, a zabranie pionka na a2 tylko traci tempo. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
-        "2": "Nc1 i Ra2 wyglądają aktywnie, ale niczego nie bronią: na trasie pionka c3-c2-d1=Q żadna biała figura nie zdąży na czas. Koordynacja wygrywa z aktywnością."
+        "2": "c3! Nxa2 c2! Qd4 cxd1=Q+ — pionek po prostu idzie i promuje się z szachem. Skoczek i wieża białych są zbyt zaplątani, by go zatrzymać, a zabranie pionka na a2 tylko traci tempo. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "4": "Nc1 i Ra2 wyglądają aktywnie, ale niczego nie bronią: na trasie pionka c3-c2-d1=Q żadna biała figura nie zdąży na czas. Koordynacja wygrywa z aktywnością."
       },
       "options": {
-        "2": [
+        "4": [
           "Jego figury były zaplątane — nikt nie dotarł do c2",
           "Pionek był cały czas strzeżony przez wieżę z a2",
           "Mat następował i tak w kolejnym ruchu"
@@ -18801,16 +18805,18 @@
       "title": "Szkoła Fischera: najjaśniejszy ruch",
       "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu — Partia Stulecia, Nowy Jork 1956, przeciw Donaldowi Byrne’owi, gdy miał trzynaście lat.",
       "steps": [
-        "Byrne właśnie zagrał Kf1, zgarniając materiał i grożąc gońcowi na c4. Następny ruch Fischera to najbardziej znane ciche poświęcenie w historii — bez szacha, bez bicia: goniec ofiarowany na e6.",
+        "Zobacz ostatnie ruchy. Byrne właśnie zapędził króla na f1 szachami, zgarniając po drodze materiał. Fischer nie odbiera. Zauważ białego hetmana na c5: jedynego obrońcę strony królewskiej.",
+        "Byrne właśnie zagrał Kf1, zgarniając materiał i grożąc gońcowi na c4. Zanim wybierzesz, zauważ dwie rzeczy: biały hetman na c5 jest jedynym obrońcą strony królewskiej, a czarny skoczek na c3 jest o jeden skok od e2.",
         "Czarne grają — Fischer, trzynaście lat. Znajdź ruch, który komputery nadal stawiają na pierwszym miejscu.",
+        "Logika: Be6!! było odwróceniem, nie kombinacją obliczaną do końca. Hetman jest odciągnięty z c5 — miejsca, skąd strzegł c4 i strony królewskiej — a każdy kolejny ruch czarnych jest szachem. Fischer zobaczył ruch, który umożliwił wszystkie wymuszone szachy.",
         "Dlaczego Be6!! działa?"
       ],
       "why": {
-        "1": "Be6!! Bxb6 Bxc4+ Kg1 Ne2+ — goniec jest po prostu oddawany. Jego wzięcie odciąga białego hetmana z c5, a szach na c4 i żniwa skoczka wypychają króla na otwartą przestrzeń. Jasność, nie chaos: jedno odwrócenie, potem wymuszone szachy.",
-        "2": "Be6 odciąga hetmana z c5, obrońcę strony królewskiej. Po Bxb6 szach Bxc4+ wygrywa tempo, a Ne2+ rozpoczyna żniwa — każda odpowiedź białych wpada w następny szach."
+        "2": "Be6!! Bxb6 Bxc4+ Kg1 Ne2+ — goniec jest po prostu oddawany. Jego wzięcie odciąga białego hetmana z c5, a szach na c4 i żniwa skoczka wypychają króla na otwartą przestrzeń. Jasność, nie chaos: jedno odwrócenie, potem wymuszone szachy.",
+        "4": "Be6 odciąga hetmana z c5, obrońcę strony królewskiej. Po Bxb6 szach Bxc4+ wygrywa tempo, a Ne2+ rozpoczyna żniwa — każda odpowiedź białych wpada w następny szach."
       },
       "options": {
-        "2": [
+        "4": [
           "Odciąga hetmana i wyciąga króla",
           "Wymusza wygranie hetmana w następnym ruchu",
           "To desperado bez żadnej kontynuacji"
@@ -18821,16 +18827,739 @@
       "title": "Szkoła Carlsena: zamknąć partię",
       "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Ernst, Wijk aan Zee 2004: moment, gdy presja staje się finiszem.",
       "steps": [
-        "Carlsen już wygrywa — trudniej to udowodnić. Czarny król na h8 jest krótki na obrońców po …h6. Carlsen nie dryfuje: uderza.",
+        "Zobacz ostatnie ruchy. Carlsen właśnie dał szacha Qxe6+ i hxg6 — osłona czarnego króla jest już rozdarta. Finisz to kwestia ruchów, nie idei.",
+        "Carlsen już wygrywa — trudniej to udowodnić. Po …h6 czarnemu królowi na h8 brakuje obrońców, a biała wieża i hetman już patrzą na kolumnę h. Zanim uderzysz, zobacz, co naprawdę trzyma pionek na h6.",
         "Białe grają — Carlsen, 2004. Znajdź cios kończący.",
+        "Logika: Carlsen już wygrywał, więc poświęcenie nie jest hazardem — jest techniką realizacji. Bxh6! zdziera osłonę króla, Rxh6+ zmusza skoczka do zużycia się na h6, a Qxe7 odzyskuje gońca z procentem. Wygrane pozycje kończy się sekwencjami wymuszającymi, nie dryfowaniem.",
         "Co tu robi Carlsen?"
       ],
       "why": {
-        "1": "Bxh6! gxh6 Rxh6+! Nxh6 Qxe7 — goniec rozrywa osłonę króla, szach wieżą zmusza skoczka do wzięcia, a Qxe7 odzyskuje gońca z procentem (potem gxf7). Lekcja Carlsena: gdy wygrywasz, nie dryfuj — przekształcaj wymuszonymi ruchami, póki przewaga jest gorąca.",
-        "2": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+        "2": "Bxh6! gxh6 Rxh6+! Nxh6 Qxe7 — goniec rozrywa osłonę króla, szach wieżą zmusza skoczka do wzięcia, a Qxe7 odzyskuje gońca z procentem (potem gxf7). Lekcja Carlsena: gdy wygrywasz, nie dryfuj — przekształcaj wymuszonymi ruchami, póki przewaga jest gorąca.",
+        "4": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
       },
       "options": {
-        "2": [
+        "4": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    },
+    "masterclass-tal-2": {
+      "title": "Szkoła Tala: poświęcenie przeciw Klasup",
+      "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
+      "steps": [
+        "Zobacz, jak tu dotarliśmy. Klasup właśnie coś wziął — Tal nie odbiera. Zauważ pola ucieczki króla i kto jest związany.",
+        "Król na e5 nie ma pól ucieczki. Przed każdym poświęceniem: policz je — król bez pól jest już przegrany, cokolwiek mówi materiał.",
+        "Białe grają — Tal, 1952 vs Klasup. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: figurą nigdy nie był cel — celem była droga pionka. Każda odpowiedź straciła więcej niż oddana figura: odwrócony obrońca, otwarta linia, zniknięte pole ucieczki. Licz, co stracił król, nie co ty dałeś.",
+        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+      ],
+      "why": {
+        "2": "Qxg4! Qxg4 — materiał nigdy nie był celem: poświęcenie odciąga i otwiera linie ku królowi bez pól ucieczki. Każda odpowiedź wroga traci coś ponad oddaną figurę. Poświęcenie jest zdrowe, gdy mówi to geometria, a nie licznik.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+      },
+      "options": {
+        "4": [
+          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
+          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
+          "Zawsze wymieniaj do równego materiału przed atakiem"
+        ]
+      }
+    },
+    "masterclass-tal-3": {
+      "title": "Szkoła Tala: poświęcenie przeciw Segal",
+      "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
+      "steps": [
+        "Zobacz, jak tu dotarliśmy. Segal właśnie coś wziął — Tal nie odbiera. Zauważ pola ucieczki króla i kto jest związany.",
+        "Król na g7 nie ma pól ucieczki. Przed każdym poświęceniem: policz je — król bez pól jest już przegrany, cokolwiek mówi materiał.",
+        "Białe grają — Tal, 1952 vs Segal. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: figurą nigdy nie był cel — celem była droga pionka. Każda odpowiedź straciła więcej niż oddana figura: odwrócony obrońca, otwarta linia, zniknięte pole ucieczki. Licz, co stracił król, nie co ty dałeś.",
+        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+      ],
+      "why": {
+        "2": "Rxd7! Rxd7 — materiał nigdy nie był celem: poświęcenie odciąga i otwiera linie ku królowi bez pól ucieczki. Każda odpowiedź wroga traci coś ponad oddaną figurę. Poświęcenie jest zdrowe, gdy mówi to geometria, a nie licznik.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+      },
+      "options": {
+        "4": [
+          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
+          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
+          "Zawsze wymieniaj do równego materiału przed atakiem"
+        ]
+      }
+    },
+    "masterclass-tal-4": {
+      "title": "Szkoła Tala: poświęcenie przeciw Lozov",
+      "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
+      "steps": [
+        "Zobacz, jak tu dotarliśmy. Lozov właśnie coś wziął — Tal nie odbiera. Zauważ pola ucieczki króla i kto jest związany.",
+        "Król na g8 nie ma pól ucieczki. Przed każdym poświęceniem: policz je — król bez pól jest już przegrany, cokolwiek mówi materiał.",
+        "Białe grają — Tal, 1952 vs Lozov. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: figurą nigdy nie był cel — celem była droga pionka. Każda odpowiedź straciła więcej niż oddana figura: odwrócony obrońca, otwarta linia, zniknięte pole ucieczki. Licz, co stracił król, nie co ty dałeś.",
+        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+      ],
+      "why": {
+        "2": "Nxf7! Kxf7 — materiał nigdy nie był celem: poświęcenie odciąga i otwiera linie ku królowi bez pól ucieczki. Każda odpowiedź wroga traci coś ponad oddaną figurę. Poświęcenie jest zdrowe, gdy mówi to geometria, a nie licznik.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+      },
+      "options": {
+        "4": [
+          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
+          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
+          "Zawsze wymieniaj do równego materiału przed atakiem"
+        ]
+      }
+    },
+    "masterclass-tal-5": {
+      "title": "Szkoła Tala: poświęcenie przeciw Klevitzki",
+      "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
+      "steps": [
+        "Zobacz, jak tu dotarliśmy. Klevitzki właśnie coś wziął — Tal nie odbiera. Zauważ pola ucieczki króla i kto jest związany.",
+        "Król na g1 nie ma pól ucieczki. Przed każdym poświęceniem: policz je — król bez pól jest już przegrany, cokolwiek mówi materiał.",
+        "Czarne grają — Tal, 1952 vs Klevitzki. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: figurą nigdy nie był cel — celem była droga pionka. Każda odpowiedź straciła więcej niż oddana figura: odwrócony obrońca, otwarta linia, zniknięte pole ucieczki. Licz, co stracił król, nie co ty dałeś.",
+        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+      ],
+      "why": {
+        "2": "Ng4! Nxg4 — materiał nigdy nie był celem: poświęcenie odciąga i otwiera linie ku królowi bez pól ucieczki. Każda odpowiedź wroga traci coś ponad oddaną figurę. Poświęcenie jest zdrowe, gdy mówi to geometria, a nie licznik.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+      },
+      "options": {
+        "4": [
+          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
+          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
+          "Zawsze wymieniaj do równego materiału przed atakiem"
+        ]
+      }
+    },
+    "masterclass-tal-6": {
+      "title": "Szkoła Tala: poświęcenie przeciw Klevitzki",
+      "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
+      "steps": [
+        "Zobacz, jak tu dotarliśmy. Klevitzki właśnie coś wziął — Tal nie odbiera. Zauważ pola ucieczki króla i kto jest związany.",
+        "Król na f2 nie ma pól ucieczki. Przed każdym poświęceniem: policz je — król bez pól jest już przegrany, cokolwiek mówi materiał.",
+        "Czarne grają — Tal, 1952 vs Klevitzki. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: figurą nigdy nie był cel — celem była droga pionka. Każda odpowiedź straciła więcej niż oddana figura: odwrócony obrońca, otwarta linia, zniknięte pole ucieczki. Licz, co stracił król, nie co ty dałeś.",
+        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+      ],
+      "why": {
+        "2": "Nxd4! cxd4 — materiał nigdy nie był celem: poświęcenie odciąga i otwiera linie ku królowi bez pól ucieczki. Każda odpowiedź wroga traci coś ponad oddaną figurę. Poświęcenie jest zdrowe, gdy mówi to geometria, a nie licznik.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+      },
+      "options": {
+        "4": [
+          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
+          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
+          "Zawsze wymieniaj do równego materiału przed atakiem"
+        ]
+      }
+    },
+    "masterclass-tal-7": {
+      "title": "Szkoła Tala: poświęcenie przeciw Zaid",
+      "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
+      "steps": [
+        "Zobacz, jak tu dotarliśmy. Zaid właśnie coś wziął — Tal nie odbiera. Zauważ pola ucieczki króla i kto jest związany.",
+        "Król na e8 nie ma pól ucieczki. Przed każdym poświęceniem: policz je — król bez pól jest już przegrany, cokolwiek mówi materiał.",
+        "Białe grają — Tal, 1952 vs Zaid. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: figurą nigdy nie był cel — celem była droga pionka. Każda odpowiedź straciła więcej niż oddana figura: odwrócony obrońca, otwarta linia, zniknięte pole ucieczki. Licz, co stracił król, nie co ty dałeś.",
+        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+      ],
+      "why": {
+        "2": "a4! Bxh3 — materiał nigdy nie był celem: poświęcenie odciąga i otwiera linie ku królowi bez pól ucieczki. Każda odpowiedź wroga traci coś ponad oddaną figurę. Poświęcenie jest zdrowe, gdy mówi to geometria, a nie licznik.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+      },
+      "options": {
+        "4": [
+          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
+          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
+          "Zawsze wymieniaj do równego materiału przed atakiem"
+        ]
+      }
+    },
+    "masterclass-tal-8": {
+      "title": "Szkoła Tala: poświęcenie przeciw Zaid",
+      "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
+      "steps": [
+        "Zobacz, jak tu dotarliśmy. Zaid właśnie coś wziął — Tal nie odbiera. Zauważ pola ucieczki króla i kto jest związany.",
+        "Król na g8 nie ma pól ucieczki. Przed każdym poświęceniem: policz je — król bez pól jest już przegrany, cokolwiek mówi materiał.",
+        "Białe grają — Tal, 1952 vs Zaid. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: figurą nigdy nie był cel — celem była droga pionka. Każda odpowiedź straciła więcej niż oddana figura: odwrócony obrońca, otwarta linia, zniknięte pole ucieczki. Licz, co stracił król, nie co ty dałeś.",
+        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+      ],
+      "why": {
+        "2": "Rxc6! Rxb7 — materiał nigdy nie był celem: poświęcenie odciąga i otwiera linie ku królowi bez pól ucieczki. Każda odpowiedź wroga traci coś ponad oddaną figurę. Poświęcenie jest zdrowe, gdy mówi to geometria, a nie licznik.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+      },
+      "options": {
+        "4": [
+          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
+          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
+          "Zawsze wymieniaj do równego materiału przed atakiem"
+        ]
+      }
+    },
+    "masterclass-tal-9": {
+      "title": "Szkoła Tala: poświęcenie przeciw Gradus",
+      "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
+      "steps": [
+        "Zobacz, jak tu dotarliśmy. Gradus właśnie coś wziął — Tal nie odbiera. Zauważ pola ucieczki króla i kto jest związany.",
+        "Król na g1 nie ma pól ucieczki. Przed każdym poświęceniem: policz je — król bez pól jest już przegrany, cokolwiek mówi materiał.",
+        "Czarne grają — Tal, 1953 vs Gradus. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: figurą nigdy nie był cel — celem była droga pionka. Każda odpowiedź straciła więcej niż oddana figura: odwrócony obrońca, otwarta linia, zniknięte pole ucieczki. Licz, co stracił król, nie co ty dałeś.",
+        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+      ],
+      "why": {
+        "2": "Ne6! Nxe6 — materiał nigdy nie był celem: poświęcenie odciąga i otwiera linie ku królowi bez pól ucieczki. Każda odpowiedź wroga traci coś ponad oddaną figurę. Poświęcenie jest zdrowe, gdy mówi to geometria, a nie licznik.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+      },
+      "options": {
+        "4": [
+          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
+          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
+          "Zawsze wymieniaj do równego materiału przed atakiem"
+        ]
+      }
+    },
+    "masterclass-tal-10": {
+      "title": "Szkoła Tala: poświęcenie przeciw Erepov",
+      "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
+      "steps": [
+        "Zobacz, jak tu dotarliśmy. Erepov właśnie coś wziął — Tal nie odbiera. Zauważ pola ucieczki króla i kto jest związany.",
+        "Król na a6 nie ma pól ucieczki. Przed każdym poświęceniem: policz je — król bez pól jest już przegrany, cokolwiek mówi materiał.",
+        "Białe grają — Tal, 1953 vs Erepov. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
+        "Logika: figurą nigdy nie był cel — celem była droga pionka. Każda odpowiedź straciła więcej niż oddana figura: odwrócony obrońca, otwarta linia, zniknięte pole ucieczki. Licz, co stracił król, nie co ty dałeś.",
+        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+      ],
+      "why": {
+        "2": "Nxf7! Bxg4 — materiał nigdy nie był celem: poświęcenie odciąga i otwiera linie ku królowi bez pól ucieczki. Każda odpowiedź wroga traci coś ponad oddaną figurę. Poświęcenie jest zdrowe, gdy mówi to geometria, a nie licznik.",
+        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
+      },
+      "options": {
+        "4": [
+          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
+          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
+          "Zawsze wymieniaj do równego materiału przed atakiem"
+        ]
+      }
+    },
+    "masterclass-kasparov-2": {
+      "title": "Szkoła Kasparowa: przełom przeciw Galle",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Figury wroga są nieskoordynowane, a front pionków gotowy do ruszenia. Kasparow najpierw pyta, co robi wróg — potem uderza w koordynację.",
+        "Białe grają — Kasparow, 1976 vs Galle. Znajdź przełom.",
+        "Logika: przełom zadziałał, bo obrońcy byli nieskoordynowani — każda figura wroga stawiła czoła zagrożeniu samotnie. Najpierw koordynacja, potem uderzenie.",
+        "Co sprawia, że przełom Kasparowa działa?"
+      ],
+      "why": {
+        "1": "Rxd5! exd5 — przełom ląduje, bo obrońcy są nieskoordynowani: każda figura wroga sama nie może sprostać zagrożeniu. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "3": "Kasparow najpierw pyta, co robią figury wroga. Nieskoordynowani obrońcy stawiają czoła każdemu zagrożeniu w pojedynkę: licz koordynację przed materiałem."
+      },
+      "options": {
+        "3": [
+          "Obrońcy nieskoordynowani, każdy sam",
+          "Pionek był strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-kasparov-3": {
+      "title": "Szkoła Kasparowa: przełom przeciw Roos",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Roos się organizuje — Kasparow nie. Zauważ, które figury wroga są przywiązane do złych pól.",
+        "Figury wroga są nieskoordynowane, a front pionków gotowy do ruszenia. Kasparow najpierw pyta, co robi wróg — potem uderza w koordynację.",
+        "Czarne grają — Kasparow, 1976 vs Roos. Znajdź przełom.",
+        "Logika: przełom zadziałał, bo obrońcy byli nieskoordynowani — każda figura wroga stawiła czoła zagrożeniu samotnie. Najpierw koordynacja, potem uderzenie.",
+        "Co sprawia, że przełom Kasparowa działa?"
+      ],
+      "why": {
+        "2": "Nf4! Bxf4 — przełom ląduje, bo obrońcy są nieskoordynowani: każda figura wroga sama nie może sprostać zagrożeniu. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "4": "Kasparow najpierw pyta, co robią figury wroga. Nieskoordynowani obrońcy stawiają czoła każdemu zagrożeniu w pojedynkę: licz koordynację przed materiałem."
+      },
+      "options": {
+        "4": [
+          "Obrońcy nieskoordynowani, każdy sam",
+          "Pionek był strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-kasparov-4": {
+      "title": "Szkoła Kasparowa: przełom przeciw Dunne",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Figury wroga są nieskoordynowane, a front pionków gotowy do ruszenia. Kasparow najpierw pyta, co robi wróg — potem uderza w koordynację.",
+        "Czarne grają — Kasparow, 1976 vs Dunne. Znajdź przełom.",
+        "Logika: przełom zadziałał, bo obrońcy byli nieskoordynowani — każda figura wroga stawiła czoła zagrożeniu samotnie. Najpierw koordynacja, potem uderzenie.",
+        "Co sprawia, że przełom Kasparowa działa?"
+      ],
+      "why": {
+        "1": "Nc5! Bxc5 — przełom ląduje, bo obrońcy są nieskoordynowani: każda figura wroga sama nie może sprostać zagrożeniu. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "3": "Kasparow najpierw pyta, co robią figury wroga. Nieskoordynowani obrońcy stawiają czoła każdemu zagrożeniu w pojedynkę: licz koordynację przed materiałem."
+      },
+      "options": {
+        "3": [
+          "Obrońcy nieskoordynowani, każdy sam",
+          "Pionek był strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-kasparov-5": {
+      "title": "Szkoła Kasparowa: przełom przeciw Rogers",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Rogers się organizuje — Kasparow nie. Zauważ, które figury wroga są przywiązane do złych pól.",
+        "Figury wroga są nieskoordynowane, a front pionków gotowy do ruszenia. Kasparow najpierw pyta, co robi wróg — potem uderza w koordynację.",
+        "Białe grają — Kasparow, 1976 vs Rogers. Znajdź przełom.",
+        "Logika: przełom zadziałał, bo obrońcy byli nieskoordynowani — każda figura wroga stawiła czoła zagrożeniu samotnie. Najpierw koordynacja, potem uderzenie.",
+        "Co sprawia, że przełom Kasparowa działa?"
+      ],
+      "why": {
+        "2": "Ncd5! Nxb3 — przełom ląduje, bo obrońcy są nieskoordynowani: każda figura wroga sama nie może sprostać zagrożeniu. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "4": "Kasparow najpierw pyta, co robią figury wroga. Nieskoordynowani obrońcy stawiają czoła każdemu zagrożeniu w pojedynkę: licz koordynację przed materiałem."
+      },
+      "options": {
+        "4": [
+          "Obrońcy nieskoordynowani, każdy sam",
+          "Pionek był strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-kasparov-6": {
+      "title": "Szkoła Kasparowa: przełom przeciw Rogers",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Rogers się organizuje — Kasparow nie. Zauważ, które figury wroga są przywiązane do złych pól.",
+        "Figury wroga są nieskoordynowane, a front pionków gotowy do ruszenia. Kasparow najpierw pyta, co robi wróg — potem uderza w koordynację.",
+        "Białe grają — Kasparow, 1976 vs Rogers. Znajdź przełom.",
+        "Logika: przełom zadziałał, bo obrońcy byli nieskoordynowani — każda figura wroga stawiła czoła zagrożeniu samotnie. Najpierw koordynacja, potem uderzenie.",
+        "Co sprawia, że przełom Kasparowa działa?"
+      ],
+      "why": {
+        "2": "Nxd6! Bxd1 — przełom ląduje, bo obrońcy są nieskoordynowani: każda figura wroga sama nie może sprostać zagrożeniu. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "4": "Kasparow najpierw pyta, co robią figury wroga. Nieskoordynowani obrońcy stawiają czoła każdemu zagrożeniu w pojedynkę: licz koordynację przed materiałem."
+      },
+      "options": {
+        "4": [
+          "Obrońcy nieskoordynowani, każdy sam",
+          "Pionek był strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-kasparov-7": {
+      "title": "Szkoła Kasparowa: przełom przeciw Sendur",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Sendur się organizuje — Kasparow nie. Zauważ, które figury wroga są przywiązane do złych pól.",
+        "Figury wroga są nieskoordynowane, a front pionków gotowy do ruszenia. Kasparow najpierw pyta, co robi wróg — potem uderza w koordynację.",
+        "Białe grają — Kasparow, 1976 vs Sendur. Znajdź przełom.",
+        "Logika: przełom zadziałał, bo obrońcy byli nieskoordynowani — każda figura wroga stawiła czoła zagrożeniu samotnie. Najpierw koordynacja, potem uderzenie.",
+        "Co sprawia, że przełom Kasparowa działa?"
+      ],
+      "why": {
+        "2": "f5! Bxc7 — przełom ląduje, bo obrońcy są nieskoordynowani: każda figura wroga sama nie może sprostać zagrożeniu. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "4": "Kasparow najpierw pyta, co robią figury wroga. Nieskoordynowani obrońcy stawiają czoła każdemu zagrożeniu w pojedynkę: licz koordynację przed materiałem."
+      },
+      "options": {
+        "4": [
+          "Obrońcy nieskoordynowani, każdy sam",
+          "Pionek był strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-kasparov-8": {
+      "title": "Szkoła Kasparowa: przełom przeciw Sendur",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Sendur się organizuje — Kasparow nie. Zauważ, które figury wroga są przywiązane do złych pól.",
+        "Figury wroga są nieskoordynowane, a front pionków gotowy do ruszenia. Kasparow najpierw pyta, co robi wróg — potem uderza w koordynację.",
+        "Białe grają — Kasparow, 1976 vs Sendur. Znajdź przełom.",
+        "Logika: przełom zadziałał, bo obrońcy byli nieskoordynowani — każda figura wroga stawiła czoła zagrożeniu samotnie. Najpierw koordynacja, potem uderzenie.",
+        "Co sprawia, że przełom Kasparowa działa?"
+      ],
+      "why": {
+        "2": "Rad1! Rxd1 — przełom ląduje, bo obrońcy są nieskoordynowani: każda figura wroga sama nie może sprostać zagrożeniu. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "4": "Kasparow najpierw pyta, co robią figury wroga. Nieskoordynowani obrońcy stawiają czoła każdemu zagrożeniu w pojedynkę: licz koordynację przed materiałem."
+      },
+      "options": {
+        "4": [
+          "Obrońcy nieskoordynowani, każdy sam",
+          "Pionek był strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-kasparov-9": {
+      "title": "Szkoła Kasparowa: przełom przeciw Panchenko",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Panchenko się organizuje — Kasparow nie. Zauważ, które figury wroga są przywiązane do złych pól.",
+        "Figury wroga są nieskoordynowane, a front pionków gotowy do ruszenia. Kasparow najpierw pyta, co robi wróg — potem uderza w koordynację.",
+        "Białe grają — Kasparow, 1978 vs Panchenko. Znajdź przełom.",
+        "Logika: przełom zadziałał, bo obrońcy byli nieskoordynowani — każda figura wroga stawiła czoła zagrożeniu samotnie. Najpierw koordynacja, potem uderzenie.",
+        "Co sprawia, że przełom Kasparowa działa?"
+      ],
+      "why": {
+        "2": "Be4! Bxe4 — przełom ląduje, bo obrońcy są nieskoordynowani: każda figura wroga sama nie może sprostać zagrożeniu. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "4": "Kasparow najpierw pyta, co robią figury wroga. Nieskoordynowani obrońcy stawiają czoła każdemu zagrożeniu w pojedynkę: licz koordynację przed materiałem."
+      },
+      "options": {
+        "4": [
+          "Obrońcy nieskoordynowani, każdy sam",
+          "Pionek był strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-kasparov-10": {
+      "title": "Szkoła Kasparowa: przełom przeciw Panchenko",
+      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Panchenko się organizuje — Kasparow nie. Zauważ, które figury wroga są przywiązane do złych pól.",
+        "Figury wroga są nieskoordynowane, a front pionków gotowy do ruszenia. Kasparow najpierw pyta, co robi wróg — potem uderza w koordynację.",
+        "Białe grają — Kasparow, 1978 vs Panchenko. Znajdź przełom.",
+        "Logika: przełom zadziałał, bo obrońcy byli nieskoordynowani — każda figura wroga stawiła czoła zagrożeniu samotnie. Najpierw koordynacja, potem uderzenie.",
+        "Co sprawia, że przełom Kasparowa działa?"
+      ],
+      "why": {
+        "2": "Ke2! Rgxg7 — przełom ląduje, bo obrońcy są nieskoordynowani: każda figura wroga sama nie może sprostać zagrożeniu. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści.",
+        "4": "Kasparow najpierw pyta, co robią figury wroga. Nieskoordynowani obrońcy stawiają czoła każdemu zagrożeniu w pojedynkę: licz koordynację przed materiałem."
+      },
+      "options": {
+        "4": [
+          "Obrońcy nieskoordynowani, każdy sam",
+          "Pionek był strzeżony przez wieżę z a2",
+          "Mat następował i tak w kolejnym ruchu"
+        ]
+      }
+    },
+    "masterclass-fischer-2": {
+      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Sharp",
+      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Sharp właśnie wygrał pionka. Fischer nie reaguje — poprawia swoją najgorszą figurę.",
+        "Żadna taktyka jeszcze nie wygrywa. Najjaśniejszy ruch poprawia najgorszą figurę i zachowuje wszystkie opcje. Znajdź ruch, który nic nie traci i niczego przedwcześnie nie zobowiązuje.",
+        "Białe grają — Fischer, 1956 vs Sharp. Znajdź najjaśniejszy ruch.",
+        "Logika: najjaśniejszy ruch nie wymagał więcej niż jednego ply eliminacji — każda alternatywa pozwalała na kontrę. Jasność jest techniką: znajdź ruch, który nic nie traci.",
+        "Dlaczego Be6!! działa?"
+      ],
+      "why": {
+        "2": "Qa3! a5 — bez dramatu, bez hazardu: wyraźnie najlepszy ruch poprawia pozycję na każdej osi naraz. Gdy tylko jeden ruch zachowuje przewagę, znajdź go przez eliminację.",
+        "4": "Be6 odciąga hetmana z c5, obrońcę strony królewskiej. Po Bxb6 szach Bxc4+ wygrywa tempo, a Ne2+ rozpoczyna żniwa — każda odpowiedź białych wpada w następny szach."
+      },
+      "options": {
+        "4": [
+          "Odciąga hetmana i wyciąga króla",
+          "Wymusza wygranie hetmana w następnym ruchu",
+          "To desperado bez żadnej kontynuacji"
+        ]
+      }
+    },
+    "masterclass-fischer-3": {
+      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Sharp",
+      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Sharp właśnie wygrał pionka. Fischer nie reaguje — poprawia swoją najgorszą figurę.",
+        "Żadna taktyka jeszcze nie wygrywa. Najjaśniejszy ruch poprawia najgorszą figurę i zachowuje wszystkie opcje. Znajdź ruch, który nic nie traci i niczego przedwcześnie nie zobowiązuje.",
+        "Białe grają — Fischer, 1956 vs Sharp. Znajdź najjaśniejszy ruch.",
+        "Logika: najjaśniejszy ruch nie wymagał więcej niż jednego ply eliminacji — każda alternatywa pozwalała na kontrę. Jasność jest techniką: znajdź ruch, który nic nie traci.",
+        "Dlaczego Be6!! działa?"
+      ],
+      "why": {
+        "2": "Bb3! Rc5 — bez dramatu, bez hazardu: wyraźnie najlepszy ruch poprawia pozycję na każdej osi naraz. Gdy tylko jeden ruch zachowuje przewagę, znajdź go przez eliminację.",
+        "4": "Be6 odciąga hetmana z c5, obrońcę strony królewskiej. Po Bxb6 szach Bxc4+ wygrywa tempo, a Ne2+ rozpoczyna żniwa — każda odpowiedź białych wpada w następny szach."
+      },
+      "options": {
+        "4": [
+          "Odciąga hetmana i wyciąga króla",
+          "Wymusza wygranie hetmana w następnym ruchu",
+          "To desperado bez żadnej kontynuacji"
+        ]
+      }
+    },
+    "masterclass-fischer-4": {
+      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Walz",
+      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "steps": [
+        "Żadna taktyka jeszcze nie wygrywa. Najjaśniejszy ruch poprawia najgorszą figurę i zachowuje wszystkie opcje. Znajdź ruch, który nic nie traci i niczego przedwcześnie nie zobowiązuje.",
+        "Czarne grają — Fischer, 1956 vs Walz. Znajdź najjaśniejszy ruch.",
+        "Logika: najjaśniejszy ruch nie wymagał więcej niż jednego ply eliminacji — każda alternatywa pozwalała na kontrę. Jasność jest techniką: znajdź ruch, który nic nie traci.",
+        "Dlaczego Be6!! działa?"
+      ],
+      "why": {
+        "1": "Qd7! fxe7 — bez dramatu, bez hazardu: wyraźnie najlepszy ruch poprawia pozycję na każdej osi naraz. Gdy tylko jeden ruch zachowuje przewagę, znajdź go przez eliminację.",
+        "3": "Be6 odciąga hetmana z c5, obrońcę strony królewskiej. Po Bxb6 szach Bxc4+ wygrywa tempo, a Ne2+ rozpoczyna żniwa — każda odpowiedź białych wpada w następny szach."
+      },
+      "options": {
+        "3": [
+          "Odciąga hetmana i wyciąga króla",
+          "Wymusza wygranie hetmana w następnym ruchu",
+          "To desperado bez żadnej kontynuacji"
+        ]
+      }
+    },
+    "masterclass-fischer-5": {
+      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Sharp",
+      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Sharp właśnie wygrał pionka. Fischer nie reaguje — poprawia swoją najgorszą figurę.",
+        "Żadna taktyka jeszcze nie wygrywa. Najjaśniejszy ruch poprawia najgorszą figurę i zachowuje wszystkie opcje. Znajdź ruch, który nic nie traci i niczego przedwcześnie nie zobowiązuje.",
+        "Białe grają — Fischer, 1956 vs Sharp. Znajdź najjaśniejszy ruch.",
+        "Logika: najjaśniejszy ruch nie wymagał więcej niż jednego ply eliminacji — każda alternatywa pozwalała na kontrę. Jasność jest techniką: znajdź ruch, który nic nie traci.",
+        "Dlaczego Be6!! działa?"
+      ],
+      "why": {
+        "2": "Bc2! c5 — bez dramatu, bez hazardu: wyraźnie najlepszy ruch poprawia pozycję na każdej osi naraz. Gdy tylko jeden ruch zachowuje przewagę, znajdź go przez eliminację.",
+        "4": "Be6 odciąga hetmana z c5, obrońcę strony królewskiej. Po Bxb6 szach Bxc4+ wygrywa tempo, a Ne2+ rozpoczyna żniwa — każda odpowiedź białych wpada w następny szach."
+      },
+      "options": {
+        "4": [
+          "Odciąga hetmana i wyciąga króla",
+          "Wymusza wygranie hetmana w następnym ruchu",
+          "To desperado bez żadnej kontynuacji"
+        ]
+      }
+    },
+    "masterclass-fischer-6": {
+      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Sharp",
+      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Sharp właśnie wygrał pionka. Fischer nie reaguje — poprawia swoją najgorszą figurę.",
+        "Żadna taktyka jeszcze nie wygrywa. Najjaśniejszy ruch poprawia najgorszą figurę i zachowuje wszystkie opcje. Znajdź ruch, który nic nie traci i niczego przedwcześnie nie zobowiązuje.",
+        "Białe grają — Fischer, 1956 vs Sharp. Znajdź najjaśniejszy ruch.",
+        "Logika: najjaśniejszy ruch nie wymagał więcej niż jednego ply eliminacji — każda alternatywa pozwalała na kontrę. Jasność jest techniką: znajdź ruch, który nic nie traci.",
+        "Dlaczego Be6!! działa?"
+      ],
+      "why": {
+        "2": "dxe5! dxe5 — bez dramatu, bez hazardu: wyraźnie najlepszy ruch poprawia pozycję na każdej osi naraz. Gdy tylko jeden ruch zachowuje przewagę, znajdź go przez eliminację.",
+        "4": "Be6 odciąga hetmana z c5, obrońcę strony królewskiej. Po Bxb6 szach Bxc4+ wygrywa tempo, a Ne2+ rozpoczyna żniwa — każda odpowiedź białych wpada w następny szach."
+      },
+      "options": {
+        "4": [
+          "Odciąga hetmana i wyciąga króla",
+          "Wymusza wygranie hetmana w następnym ruchu",
+          "To desperado bez żadnej kontynuacji"
+        ]
+      }
+    },
+    "masterclass-fischer-7": {
+      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Walz",
+      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Walz właśnie wygrał pionka. Fischer nie reaguje — poprawia swoją najgorszą figurę.",
+        "Żadna taktyka jeszcze nie wygrywa. Najjaśniejszy ruch poprawia najgorszą figurę i zachowuje wszystkie opcje. Znajdź ruch, który nic nie traci i niczego przedwcześnie nie zobowiązuje.",
+        "Czarne grają — Fischer, 1956 vs Walz. Znajdź najjaśniejszy ruch.",
+        "Logika: najjaśniejszy ruch nie wymagał więcej niż jednego ply eliminacji — każda alternatywa pozwalała na kontrę. Jasność jest techniką: znajdź ruch, który nic nie traci.",
+        "Dlaczego Be6!! działa?"
+      ],
+      "why": {
+        "2": "Qxe7! Bg2 — bez dramatu, bez hazardu: wyraźnie najlepszy ruch poprawia pozycję na każdej osi naraz. Gdy tylko jeden ruch zachowuje przewagę, znajdź go przez eliminację.",
+        "4": "Be6 odciąga hetmana z c5, obrońcę strony królewskiej. Po Bxb6 szach Bxc4+ wygrywa tempo, a Ne2+ rozpoczyna żniwa — każda odpowiedź białych wpada w następny szach."
+      },
+      "options": {
+        "4": [
+          "Odciąga hetmana i wyciąga króla",
+          "Wymusza wygranie hetmana w następnym ruchu",
+          "To desperado bez żadnej kontynuacji"
+        ]
+      }
+    },
+    "masterclass-carlsen-2": {
+      "title": "Szkoła Carlsena: zamykanie przeciw Fant",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Pozycja jest wygrana — zadanie to realizacja. Szukaj wymuszonej sekwencji kończącej opór: szachy i bicia najpierw, spokojne ruchy później, jeśli trzeba.",
+        "Białe grają — Carlsen, 2001 vs Fant. Znajdź cios kończący.",
+        "Logika: realizacja jest techniką — ruchy wymuszone najpierw, spokojne później. Przewaga jest nietrwała: zużyj ją, póki jest gorąca.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "1": "Nxe6+! Qxe6 — cios realizacyjny: ruchy wymuszone, póki przewaga jest gorąca, zanim przeciwnik się zorganizuje. Wygrane pozycje kończy się sekwencjami, nie dryfowaniem.",
+        "3": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "3": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    },
+    "masterclass-carlsen-3": {
+      "title": "Szkoła Carlsena: zamykanie przeciw Fant",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Carlsen zaciska — każdy ruch zwęża opcje czarnych. Zauważ, że czarne nie zrobiły postępu.",
+        "Pozycja jest wygrana — zadanie to realizacja. Szukaj wymuszonej sekwencji kończącej opór: szachy i bicia najpierw, spokojne ruchy później, jeśli trzeba.",
+        "Białe grają — Carlsen, 2001 vs Fant. Znajdź cios kończący.",
+        "Logika: realizacja jest techniką — ruchy wymuszone najpierw, spokojne później. Przewaga jest nietrwała: zużyj ją, póki jest gorąca.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "2": "Rxe6! Kxe6 — cios realizacyjny: ruchy wymuszone, póki przewaga jest gorąca, zanim przeciwnik się zorganizuje. Wygrane pozycje kończy się sekwencjami, nie dryfowaniem.",
+        "4": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "4": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    },
+    "masterclass-carlsen-4": {
+      "title": "Szkoła Carlsena: zamykanie przeciw Johansen",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Pozycja jest wygrana — zadanie to realizacja. Szukaj wymuszonej sekwencji kończącej opór: szachy i bicia najpierw, spokojne ruchy później, jeśli trzeba.",
+        "Białe grają — Carlsen, 2001 vs Johansen. Znajdź cios kończący.",
+        "Logika: realizacja jest techniką — ruchy wymuszone najpierw, spokojne później. Przewaga jest nietrwała: zużyj ją, póki jest gorąca.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "1": "Bxf7! Qxf7 — cios realizacyjny: ruchy wymuszone, póki przewaga jest gorąca, zanim przeciwnik się zorganizuje. Wygrane pozycje kończy się sekwencjami, nie dryfowaniem.",
+        "3": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "3": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    },
+    "masterclass-carlsen-5": {
+      "title": "Szkoła Carlsena: zamykanie przeciw Johansen",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Carlsen zaciska — każdy ruch zwęża opcje czarnych. Zauważ, że czarne nie zrobiły postępu.",
+        "Pozycja jest wygrana — zadanie to realizacja. Szukaj wymuszonej sekwencji kończącej opór: szachy i bicia najpierw, spokojne ruchy później, jeśli trzeba.",
+        "Białe grają — Carlsen, 2001 vs Johansen. Znajdź cios kończący.",
+        "Logika: realizacja jest techniką — ruchy wymuszone najpierw, spokojne później. Przewaga jest nietrwała: zużyj ją, póki jest gorąca.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "2": "Qf2! Nd8 — cios realizacyjny: ruchy wymuszone, póki przewaga jest gorąca, zanim przeciwnik się zorganizuje. Wygrane pozycje kończy się sekwencjami, nie dryfowaniem.",
+        "4": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "4": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    },
+    "masterclass-carlsen-6": {
+      "title": "Szkoła Carlsena: zamykanie przeciw Johansen",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Carlsen zaciska — każdy ruch zwęża opcje czarnych. Zauważ, że czarne nie zrobiły postępu.",
+        "Pozycja jest wygrana — zadanie to realizacja. Szukaj wymuszonej sekwencji kończącej opór: szachy i bicia najpierw, spokojne ruchy później, jeśli trzeba.",
+        "Białe grają — Carlsen, 2001 vs Johansen. Znajdź cios kończący.",
+        "Logika: realizacja jest techniką — ruchy wymuszone najpierw, spokojne później. Przewaga jest nietrwała: zużyj ją, póki jest gorąca.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "2": "Nxe5! Qd6 — cios realizacyjny: ruchy wymuszone, póki przewaga jest gorąca, zanim przeciwnik się zorganizuje. Wygrane pozycje kończy się sekwencjami, nie dryfowaniem.",
+        "4": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "4": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    },
+    "masterclass-carlsen-7": {
+      "title": "Szkoła Carlsena: zamykanie przeciw Johansen",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Carlsen zaciska — każdy ruch zwęża opcje czarnych. Zauważ, że czarne nie zrobiły postępu.",
+        "Pozycja jest wygrana — zadanie to realizacja. Szukaj wymuszonej sekwencji kończącej opór: szachy i bicia najpierw, spokojne ruchy później, jeśli trzeba.",
+        "Białe grają — Carlsen, 2001 vs Johansen. Znajdź cios kończący.",
+        "Logika: realizacja jest techniką — ruchy wymuszone najpierw, spokojne później. Przewaga jest nietrwała: zużyj ją, póki jest gorąca.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "2": "Rxa4! Rxh5 — cios realizacyjny: ruchy wymuszone, póki przewaga jest gorąca, zanim przeciwnik się zorganizuje. Wygrane pozycje kończy się sekwencjami, nie dryfowaniem.",
+        "4": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "4": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    },
+    "masterclass-carlsen-8": {
+      "title": "Szkoła Carlsena: zamykanie przeciw Flaata",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Carlsen zaciska — każdy ruch zwęża opcje czarnych. Zauważ, że czarne nie zrobiły postępu.",
+        "Pozycja jest wygrana — zadanie to realizacja. Szukaj wymuszonej sekwencji kończącej opór: szachy i bicia najpierw, spokojne ruchy później, jeśli trzeba.",
+        "Białe grają — Carlsen, 2001 vs Flaata. Znajdź cios kończący.",
+        "Logika: realizacja jest techniką — ruchy wymuszone najpierw, spokojne później. Przewaga jest nietrwała: zużyj ją, póki jest gorąca.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "2": "Nxf7! Qxf7 — cios realizacyjny: ruchy wymuszone, póki przewaga jest gorąca, zanim przeciwnik się zorganizuje. Wygrane pozycje kończy się sekwencjami, nie dryfowaniem.",
+        "4": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "4": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    },
+    "masterclass-carlsen-9": {
+      "title": "Szkoła Carlsena: zamykanie przeciw Flaata",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Carlsen zaciska — każdy ruch zwęża opcje czarnych. Zauważ, że czarne nie zrobiły postępu.",
+        "Pozycja jest wygrana — zadanie to realizacja. Szukaj wymuszonej sekwencji kończącej opór: szachy i bicia najpierw, spokojne ruchy później, jeśli trzeba.",
+        "Białe grają — Carlsen, 2001 vs Flaata. Znajdź cios kończący.",
+        "Logika: realizacja jest techniką — ruchy wymuszone najpierw, spokojne później. Przewaga jest nietrwała: zużyj ją, póki jest gorąca.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "2": "Qd5+! Kh8 — cios realizacyjny: ruchy wymuszone, póki przewaga jest gorąca, zanim przeciwnik się zorganizuje. Wygrane pozycje kończy się sekwencjami, nie dryfowaniem.",
+        "4": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "4": [
+          "Przekształca wygraną wymuszonymi ruchami",
+          "Mając nadzieję, że czarne dadzą plamę pod presją",
+          "Szukając cudu z wyraźnie gorszej pozycji"
+        ]
+      }
+    },
+    "masterclass-carlsen-10": {
+      "title": "Szkoła Carlsena: zamykanie przeciw Scheffknecht",
+      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "steps": [
+        "Zobacz ostatnie ruchy. Carlsen zaciska — każdy ruch zwęża opcje czarnych. Zauważ, że czarne nie zrobiły postępu.",
+        "Pozycja jest wygrana — zadanie to realizacja. Szukaj wymuszonej sekwencji kończącej opór: szachy i bicia najpierw, spokojne ruchy później, jeśli trzeba.",
+        "Białe grają — Carlsen, 2001 vs Scheffknecht. Znajdź cios kończący.",
+        "Logika: realizacja jest techniką — ruchy wymuszone najpierw, spokojne później. Przewaga jest nietrwała: zużyj ją, póki jest gorąca.",
+        "Co tu robi Carlsen?"
+      ],
+      "why": {
+        "2": "Qf6+! Kg8 — cios realizacyjny: ruchy wymuszone, póki przewaga jest gorąca, zanim przeciwnik się zorganizuje. Wygrane pozycje kończy się sekwencjami, nie dryfowaniem.",
+        "4": "Carlsen wygrywa obiektywnie na odległość. Zasada: wymuszona gra zapobiega kontrze — Bxh6! otwiera króla, zanim czarne zdążą się zorganizować."
+      },
+      "options": {
+        "4": [
           "Przekształca wygraną wymuszonymi ruchami",
           "Mając nadzieję, że czarne dadzą plamę pod presją",
           "Szukając cudu z wyraźnie gorszej pozycji"
