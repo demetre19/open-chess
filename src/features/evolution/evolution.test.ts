@@ -43,9 +43,10 @@ describe('character styles', () => {
     expect(resolveStyle('goblin')).toBe('goblin')
     expect(resolveStyle('eldritch')).toBe('eldritch')
     expect(resolveStyle('steampunk')).toBe('steampunk')
-    expect(resolveStyle('sparkly')).toBe('goblin')
-    expect(resolveStyle(undefined)).toBe('goblin')
-    expect(STYLE_IDS).toHaveLength(3)
+    expect(resolveStyle('sparkly')).toBe('summer-fairy')
+    expect(resolveStyle(undefined)).toBe('summer-fairy')
+    expect(STYLE_IDS).toHaveLength(5)
+    expect(STYLE_IDS[0]).toBe('summer-fairy')
   })
 
   it('the Golden Pawn renders the pawn sprite', () => {

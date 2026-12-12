@@ -104,13 +104,16 @@ export const ROAD: { stage: StageId; steps: RoadStep[] }[] = [
   },
 ]
 
-export const STYLE_IDS = ['goblin', 'eldritch', 'steampunk'] as const
+export const STYLE_IDS = ['summer-fairy', 'winter-fairy', 'goblin', 'eldritch', 'steampunk'] as const
 export type StyleId = (typeof STYLE_IDS)[number]
 
-/** The chosen character set (stored in pawnStyle); anything unknown falls back to goblin. */
+/** The chosen character set (stored in pawnStyle); anything unknown falls back to summer-fairy, the first choice. */
 export function resolveStyle(id: string | undefined): StyleId {
-  return (STYLE_IDS as readonly string[]).includes(id ?? '') ? (id as StyleId) : 'goblin'
+  return (STYLE_IDS as readonly string[]).includes(id ?? '') ? (id as StyleId) : 'summer-fairy'
 }
+
+/** Styles with dedicated Golden Pawn art (the rest fall back to the gold filter on the pawn). */
+export const GOLDEN_ART_STYLES: readonly string[] = ['winter-fairy', 'goblin', 'summer-fairy']
 
 /** Which piece sprite a stage renders: the Golden Pawn is the pawn, made gold. */
 export function stagePiece(stage: number): string {

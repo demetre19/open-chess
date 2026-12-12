@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { STAGE_GLYPHS, stagePiece, type StyleId } from './evolution'
+import { GOLDEN_ART_STYLES, STAGE_GLYPHS, stagePiece, type StyleId } from './evolution'
 
 /** Turnaround frames in rotation order; the return half reuses side/three-quarter flipped. */
 const FRAMES = [
@@ -27,8 +27,10 @@ export function PawnAvatar({ stage, styleId, height = 172 }: { stage: number; st
   const drag = useRef<{ x: number; base: number; moved: boolean } | null>(null)
   const piece = stagePiece(stage)
   const f = FRAMES[mod(frame)]
-  const src = `${import.meta.env.BASE_URL}pawn/${styleId}/${piece}-${f.view}.webp?v=2`
   const gold = stage >= 6
+  const realGold = gold && GOLDEN_ART_STYLES.includes(styleId)
+  const stem = realGold ? 'golden' : piece
+  const src = `${import.meta.env.BASE_URL}pawn/${styleId}/${stem}-${f.view}.webp?v=2`
   useEffect(() => setBroken(false), [src])
   const turn = (delta: number) => setFrame((v) => mod(v + delta))
   return (
@@ -78,7 +80,7 @@ export function PawnAvatar({ stage, styleId, height = 172 }: { stage: number; st
             height: '100%',
             objectFit: 'contain',
             transform: f.flip ? 'scaleX(-1)' : undefined,
-            filter: `${gold ? 'sepia(1) saturate(2.4) hue-rotate(6deg) brightness(1.03) ' : 'contrast(1.05) saturate(1.07) '}drop-shadow(0 12px 10px rgba(0,0,0,0.35))`,
+            filter: `${gold && !realGold ? 'sepia(1) saturate(2.4) hue-rotate(6deg) brightness(1.03) ' : 'contrast(1.05) saturate(1.07) '}drop-shadow(0 12px 10px rgba(0,0,0,0.35))`,
           }}
         />
       )}
