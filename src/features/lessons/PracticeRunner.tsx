@@ -328,7 +328,6 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
             {!summary && step && item && (
               <>
                 {itemLesson && <p className="mb-1 text-xs font-bold uppercase tracking-wide text-fg-3">{localize(itemLesson.title, lang, `lessons.${itemLesson.id}.title`)}</p>}
-                {itemLesson && kind !== 'exam' && <MethodCard text={localize(itemLesson.intro, lang, `lessons.${itemLesson.id}.intro`)} />}
                 {step.kind === 'quiz' && (
                   <span className="mb-2 inline-flex items-center gap-1.5 rounded-full bg-warn/20 px-2.5 py-1 text-xs font-extrabold uppercase tracking-wide text-fg">
                     <Question size={16} weight="bold" /> {t('lessons.question')}
@@ -375,6 +374,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                     </p>
                   </div>
                 )}
+                {itemLesson && kind !== 'exam' && <MethodCard text={localize(itemLesson.intro, lang, `lessons.${itemLesson.id}.intro`)} />}
                 {step.kind === 'walk' && (
                   <p className="tabular mt-1 text-xs font-bold text-fg-3">{t('lessons.walk.progress', { done: wk.progress.done, total: wk.progress.total })}</p>
                 )}

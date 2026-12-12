@@ -912,7 +912,6 @@ export default function LessonPlayer() {
                       </span>
                       <span className="text-sm text-fg-3">{t('lessons.practice')}</span>
                     </div>
-                    <MethodCard text={localize(lesson.intro, lang, `lessons.${lesson.id}.intro`)} />
                     {practiceArrow && (
                       <div className="pop mt-2 rounded-xl border-2 border-success-strong/60 bg-success-strong/10 px-3.5 py-2.5" data-testid="practice-theory">
                         <p className="text-ui font-semibold leading-snug text-fg">
@@ -920,6 +919,9 @@ export default function LessonPlayer() {
                         </p>
                       </div>
                     )}
+                    <div className="mt-2">
+                      <MethodCard text={localize(lesson.intro, lang, `lessons.${lesson.id}.intro`)} />
+                    </div>
                   </>
                 )}
                 {step.kind === 'quiz' && (
