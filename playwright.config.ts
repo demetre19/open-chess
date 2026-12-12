@@ -12,9 +12,10 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   use: { baseURL: `http://localhost:${port}`, locale: 'en-US', trace: 'on-first-retry' },
   projects: [
-    { name: 'desktop', use: { viewport: { width: 1280, height: 860 } } },
+    // --mute-audio: the suite plays hundreds of moves; nobody on this machine wants to hear them
+    { name: 'desktop', use: { viewport: { width: 1280, height: 860 }, launchOptions: { args: ['--mute-audio'] } } },
     // the phone layout (bottom bar, stacked board screens) on the quick page checks only
-    { name: 'mobile', use: { ...devices['Pixel 7'], locale: 'en-US' }, grep: /@mobile/ },
+    { name: 'mobile', use: { ...devices['Pixel 7'], locale: 'en-US', launchOptions: { args: ['--mute-audio'] } }, grep: /@mobile/ },
     // webkit matters twice over: it is every iOS browser, and decodeAudioData once wedged the whole
     // app behind a single click — the tagged smoke checks keep that class of freeze visible
     { name: 'webkit', use: { ...devices['Desktop Safari'], locale: 'en-US' }, grep: /@webkit/ },
