@@ -299,19 +299,20 @@ export default function Journey() {
                 </div>
                 <div className="mt-4 text-left">
                   <div className="text-sm font-bold">{t('evolution.styleTitle')}</div>
-                  <div className="mt-2 flex flex-wrap gap-2">
-                    {STYLE_IDS.map((id) => (
-                      <button
-                        key={id}
-                        type="button"
-                        aria-pressed={styleId === id}
-                        onClick={() => setStyle({ style: id })}
-                        className={`flex min-h-11 items-center gap-2 rounded-full border-2 py-1 pl-1 pr-3 text-xs font-bold ${styleId === id ? 'border-accent bg-accent/15 text-fg' : 'border-line bg-panel-2 text-fg-3'}`}
-                      >
-                        <img src={`${import.meta.env.BASE_URL}pawn/${id}/pawn-front.webp?v=2`} alt="" className="h-9 w-9 rounded-full object-contain" />
-                        {t(`evolution.style.${id}`)}
-                      </button>
-                    ))}
+                  <div className="mt-2 flex items-center gap-2">
+                    <img src={`${import.meta.env.BASE_URL}pawn/${styleId}/pawn-front.webp?v=2`} alt="" className="h-11 w-11 shrink-0 rounded-full object-contain" />
+                    <select
+                      aria-label={t('evolution.styleTitle')}
+                      value={styleId}
+                      onChange={(e) => setStyle({ style: e.target.value })}
+                      className="min-h-11 min-w-0 flex-1 rounded-full border-2 border-line bg-panel-2 px-3 text-sm font-bold text-fg"
+                    >
+                      {STYLE_IDS.map((id) => (
+                        <option key={id} value={id}>
+                          {t(`evolution.style.${id}`)}
+                        </option>
+                      ))}
+                    </select>
                   </div>
                   <p className="mt-1 text-xs text-fg-3">{t('evolution.rotateHint')}</p>
                 </div>
