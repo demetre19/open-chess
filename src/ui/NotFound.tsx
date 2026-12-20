@@ -2,6 +2,7 @@ import { useEffect, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { PageHeader, Panel } from './kit'
+import { reloadFreshOnce } from './ErrorBoundary'
 
 /**
  * Any route the app doesn't know, e.g. an old or mistyped link. A screen whose record is missing (a deleted game,
@@ -15,6 +16,10 @@ export function NotFound({ title, body, action }: { title?: string; body?: React
   useEffect(() => {
     document.title = `${heading} · Learn Chess Free`
   }, [heading, pathname])
+  // version skew: only the catch-all uses the default texts; one fresh reload may land on a build that knows this route
+  useEffect(() => {
+    if (!title && !body && !action && pathname !== '/') reloadFreshOnce()
+  }, [title, body, action, pathname])
   return (
     <div className="mx-auto max-w-2xl pb-8">
       <PageHeader title={heading} />
