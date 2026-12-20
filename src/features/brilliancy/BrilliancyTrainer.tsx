@@ -23,10 +23,16 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
     { key: 'sound', title: t('brilliancy.judge.optSound'), sub: t('brilliancy.judge.optSoundSub') },
     { key: 'blunder', title: t('brilliancy.judge.optBlunder'), sub: t('brilliancy.judge.optBlunderSub') },
   ]
-  const highlights = new Map<string, string>([
-    [c.candidate.slice(0, 2), 'hint-from'],
-    [c.candidate.slice(2, 4), 'hint-to'],
-  ])
+  // memoized: Board bails out on shallow prop equality, and a fresh Map every render would defeat it
+  const highlights = useMemo(
+    () =>
+      new Map<string, string>([
+        [c.candidate.slice(0, 2), 'hint-from'],
+        [c.candidate.slice(2, 4), 'hint-to'],
+      ]),
+    [c],
+  )
+  const line = useMemo(() => formatLine(c.fen, c.line), [c])
   const pick = (key: string) => {
     if (picked) return
     setPicked(key)
@@ -63,7 +69,7 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
           <p className="mt-2 text-sm text-fg-2">{t(`brilliancy.judge.reveal${cap(c.verdict)}Body` as never)}</p>
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.judge.lineLabel')}</p>
           <p className="mt-1 font-mono text-sm" data-testid="judge-line">
-            {formatLine(c.fen, c.line)}
+            {line}
           </p>
           <button
             type="button"
@@ -93,9 +99,13 @@ function FindDrill({ onAttempt }: { onAttempt: Attempt }) {
   const p = FIND_PUZZLES[idx]
   const fens = useMemo(() => lineFens(p.fen, p.line), [p])
   const fen = solved && step > 0 ? fens[step - 1] : p.fen
-  const highlights = new Map<string, string>()
-  if (hintUsed && !solved) highlights.set(p.solution.slice(0, 2), 'hint-from')
-  if (wrongTo && !solved) highlights.set(wrongTo, 'wrong')
+  const highlights = useMemo(() => {
+    const map = new Map<string, string>()
+    if (hintUsed && !solved) map.set(p.solution.slice(0, 2), 'hint-from')
+    if (wrongTo && !solved) map.set(wrongTo, 'wrong')
+    return map
+  }, [hintUsed, solved, wrongTo, p])
+  const shownLine = useMemo(() => formatLine(p.fen, p.line.slice(0, step)), [p, step])
   const onMove = (from: string, to: string) => {
     if (solved) return
     if (from + to === p.solution) {
@@ -174,7 +184,7 @@ function FindDrill({ onAttempt }: { onAttempt: Attempt }) {
             >
               <CaretRight size={18} weight="bold" aria-hidden />
             </button>
-            <span className="font-mono text-sm">{formatLine(p.fen, p.line.slice(0, step))}</span>
+            <span className="font-mono text-sm">{shownLine}</span>
           </div>
           <button type="button" data-testid="find-next" className="btn btn-primary mt-4 w-full" onClick={nextPuzzle}>
             {t('brilliancy.find.nextPuzzle')}
@@ -190,18 +200,21 @@ function EngineerDrill() {
   const [state, setState] = useState<EngineerState>({ knightGuard: true, rookGuard: false, targetPawn: true })
   const [played, setPlayed] = useState(false)
   const verdict = engineerVerdict(state)
-  const baseFen = engineerFen(state)
+  const baseFen = useMemo(() => engineerFen(state), [state])
   const fen = useMemo(() => {
     if (!played) return baseFen
     const chess = new Chess(baseFen)
     applyUci(chess, ENGINEER_CANDIDATE)
     return chess.fen()
   }, [played, baseFen])
-  const highlights = new Map<string, string>()
-  if (state.targetPawn && !played) {
-    highlights.set('d3', 'hint-from')
-    highlights.set('h7', 'hint-to')
-  }
+  const highlights = useMemo(() => {
+    const map = new Map<string, string>()
+    if (state.targetPawn && !played) {
+      map.set('d3', 'hint-from')
+      map.set('h7', 'hint-to')
+    }
+    return map
+  }, [state.targetPawn, played])
   const set = (patch: Partial<EngineerState>) => {
     setState((s) => ({ ...s, ...patch }))
     setPlayed(false)
