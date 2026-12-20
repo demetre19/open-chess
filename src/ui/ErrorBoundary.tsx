@@ -18,7 +18,19 @@ export function reloadOnce(): boolean {
   } catch {
     return false
   }
-  location.reload()
+  // Drop the service worker and its caches before reloading: a plain reload can land back on the
+  // stale shell that just failed to load the chunk, whose router then reports the new route as not found
+  void (async () => {
+    try {
+      const regs = (await navigator.serviceWorker?.getRegistrations()) ?? []
+      await Promise.all(regs.map((r) => r.unregister()))
+      const keys = await caches.keys()
+      await Promise.all(keys.map((k) => caches.delete(k)))
+    } catch {
+      // best effort: the reload below still runs
+    }
+    location.reload()
+  })()
   return true
 }
 

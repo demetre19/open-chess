@@ -22,6 +22,21 @@ test('hub card opens the trainer @mobile @webkit', { tag: ['@mobile', '@webkit']
   await expect(page.getByTestId('judge-option-brilliant')).toBeVisible()
 })
 
+test('trainer heals itself when its chunk fails to load once', async ({ page }) => {
+  let failed = false
+  await page.route('**/BrilliancyTrainer-*.js', async (route) => {
+    if (!failed) {
+      failed = true
+      await route.abort()
+    } else {
+      await route.continue()
+    }
+  })
+  await page.goto('/#/puzzles/brilliancy')
+  // the app drops its service worker/caches and reloads onto the current build instead of erroring
+  await expect(page.getByTestId('judge-option-brilliant')).toBeVisible({ timeout: 15000 })
+})
+
 test('judge: verdict reveal shows the line, next case advances', async ({ page }) => {
   await page.goto('/#/puzzles/brilliancy')
   await expect(page.locator('cg-board').first()).toBeVisible()
@@ -72,4 +87,11 @@ test('engineer: removing the guard makes it brilliant and playable', async ({ pa
   await expect(page.getByTestId('engineer-play')).toBeDisabled()
   await page.locator('[data-testid="engineer-toggle-pawn"]').getByText('Pawn on h7').click()
   await expect(verdict).toContainText('Brilliant')
+})
+
+test('trainer opens from a service-worker cached session', async ({ page }) => {
+  await page.goto('/#/puzzles/brilliancy')
+  await expect(page.getByTestId('judge-option-brilliant')).toBeVisible()
+  await page.reload()
+  await expect(page.getByTestId('judge-option-brilliant')).toBeVisible()
 })
