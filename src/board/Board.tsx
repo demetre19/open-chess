@@ -161,9 +161,13 @@ function BoardView({
       },
     })
     const stopKnightArrows = bendKnightArrows(el.current)
+    const instance = api.current
     return () => {
       stopKnightArrows()
-      api.current?.destroy()
+      // capture this effect's own instance: StrictMode double-mounts, and destroying
+      // whatever the ref points at then would kill the live second board, not this one
+      instance?.destroy()
+      if (api.current === instance) api.current = null
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
