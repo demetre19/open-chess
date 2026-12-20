@@ -15,6 +15,13 @@ async function move(page: Page, from: string, to: string) {
   await clickSquare(page, to)
 }
 
+test('hub card opens the trainer @mobile @webkit', { tag: ['@mobile', '@webkit'] }, async ({ page }) => {
+  await page.goto('/#/puzzles')
+  await page.getByText('Brilliancy trainer', { exact: true }).click()
+  await expect(page.locator('cg-board').first()).toBeVisible()
+  await expect(page.getByTestId('judge-option-brilliant')).toBeVisible()
+})
+
 test('judge: verdict reveal shows the line, next case advances', async ({ page }) => {
   await page.goto('/#/puzzles/brilliancy')
   await expect(page.locator('cg-board').first()).toBeVisible()
@@ -26,6 +33,10 @@ test('judge: verdict reveal shows the line, next case advances', async ({ page }
   // second case is the guarded blunder: picking brilliant must not be marked correct path again is covered by reveal text
   await page.getByTestId('judge-option-blunder').click()
   await expect(page.getByTestId('judge-reveal')).toContainText('guards hold')
+  // third case: the sound-but-already-winning sacrifice is great, not brilliant
+  await page.getByTestId('judge-next').click()
+  await page.getByTestId('judge-option-sound').click()
+  await expect(page.getByTestId('judge-reveal')).toContainText('already winning')
 })
 
 test('find: playing the solution solves, next puzzle advances', async ({ page }) => {
@@ -55,4 +66,10 @@ test('engineer: removing the guard makes it brilliant and playable', async ({ pa
   await expect(verdict).toContainText('Brilliant')
   await page.getByTestId('engineer-play').click()
   await expect(verdict).toContainText('Played')
+  // tapping the toggle LABEL TEXT (as a finger would) must toggle too
+  await page.locator('[data-testid="engineer-toggle-pawn"]').getByText('Pawn on h7').click()
+  await expect(verdict).toContainText('No target')
+  await expect(page.getByTestId('engineer-play')).toBeDisabled()
+  await page.locator('[data-testid="engineer-toggle-pawn"]').getByText('Pawn on h7').click()
+  await expect(verdict).toContainText('Brilliant')
 })
