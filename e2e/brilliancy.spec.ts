@@ -37,6 +37,49 @@ test('trainer heals itself when its chunk fails to load once', async ({ page }) 
   await expect(page.getByTestId('judge-option-brilliant')).toBeVisible({ timeout: 15000 })
 })
 
+test('trainer heals itself when its chunk hangs (tap looks dead)', async ({ page }) => {
+  test.setTimeout(90_000)
+  await page.goto('/#/puzzles')
+  // wait until the service worker precache actually holds the chunk, then drop it like a stale install would
+  await expect
+    .poll(
+      async () =>
+        page.evaluate(async () => {
+          for (const name of await caches.keys()) {
+            const c = await caches.open(name)
+            for (const k of await c.keys()) if (k.url.includes('BrilliancyTrainer-')) return true
+          }
+          return false
+        }),
+      { timeout: 15000 },
+    )
+    .toBe(true)
+  await page.evaluate(async () => {
+    for (const name of await caches.keys()) {
+      const c = await caches.open(name)
+      for (const k of await c.keys()) if (k.url.includes('BrilliancyTrainer-')) await c.delete(k)
+    }
+  })
+  let hung = false
+  await page.route('**/BrilliancyTrainer-*.js', async (route) => {
+    if (!hung) {
+      hung = true
+      // never settle: the stale-worker hang that leaves the previous screen up and taps looking dead
+      await Promise.withResolvers<never>().promise
+    } else {
+      await route.continue()
+    }
+  })
+  await page.goto('/#/puzzles/brilliancy')
+  // after the chunk timeout the boundary drops the worker/caches and reloads onto a working chunk
+  await expect(page.getByTestId('judge-option-brilliant')).toBeVisible({ timeout: 45_000 })
+})
+
+test('unknown route shows Page not found instead of looping', async ({ page }) => {
+  await page.goto('/#/no-such-screen')
+  await expect(page.getByText('Page not found')).toBeVisible({ timeout: 20000 })
+})
+
 test('judge: verdict reveal shows the line, next case advances', async ({ page }) => {
   await page.goto('/#/puzzles/brilliancy')
   await expect(page.locator('cg-board').first()).toBeVisible()

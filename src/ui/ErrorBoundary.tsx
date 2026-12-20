@@ -2,7 +2,21 @@ import { Component, type ErrorInfo, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 
 const RELOADED = 'oc-chunk-reload'
+const NF_HEALED = 'oc-notfound-heal'
 const RELOAD_EVERY_MS = 5 * 60 * 1000
+
+/** Unregister every service worker and clear all caches; true when there was anything to drop. */
+async function dropServiceWorkers(): Promise<boolean> {
+  try {
+    const regs = (await navigator.serviceWorker?.getRegistrations()) ?? []
+    await Promise.all(regs.map((r) => r.unregister()))
+    const keys = await caches.keys()
+    await Promise.all(keys.map((k) => caches.delete(k)))
+    return regs.length > 0 || keys.length > 0
+  } catch {
+    return false
+  }
+}
 
 /**
  * After a deploy the old hashed chunks are gone, so a lazy screen fails to load. One reload picks up the
@@ -20,17 +34,25 @@ export function reloadOnce(): boolean {
   }
   // Drop the service worker and its caches before reloading: a plain reload can land back on the
   // stale shell that just failed to load the chunk, whose router then reports the new route as not found
-  void (async () => {
-    try {
-      const regs = (await navigator.serviceWorker?.getRegistrations()) ?? []
-      await Promise.all(regs.map((r) => r.unregister()))
-      const keys = await caches.keys()
-      await Promise.all(keys.map((k) => caches.delete(k)))
-    } catch {
-      // best effort: the reload below still runs
-    }
-    location.reload()
-  })()
+  void dropServiceWorkers().then(() => location.reload())
+  return true
+}
+
+/**
+ * A route this shell does not know may mean the shell itself is stale: an old precached build serving a
+ * link the current build created. Drop the service worker and reload onto the network build, once per
+ * session; a genuinely unknown route then still shows Page not found instead of looping.
+ */
+export function reloadFreshOnce(): boolean {
+  try {
+    if (sessionStorage.getItem(NF_HEALED)) return false
+    sessionStorage.setItem(NF_HEALED, '1')
+  } catch {
+    return false
+  }
+  void dropServiceWorkers().then((had) => {
+    if (had) location.reload()
+  })
   return true
 }
 
