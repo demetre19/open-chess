@@ -41,7 +41,7 @@ test('find: playing the solution solves, next puzzle advances', async ({ page })
 test('find: a wrong move shows feedback and does not solve', async ({ page }) => {
   await page.goto('/#/puzzles/brilliancy')
   await page.getByRole('radio', { name: 'Find it' }).click()
-  await move(page, 'f3', 'e5')
+  await move(page, 'f3', 'd4')
   await expect(page.getByTestId('find-feedback')).toContainText('does not work')
   await expect(page.getByTestId('find-next')).toHaveCount(0)
 })
