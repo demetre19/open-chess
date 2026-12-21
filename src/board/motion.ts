@@ -10,7 +10,7 @@
  */
 
 // small enough to read as a lean, never a wobble: a knight's hop peaks near 3 degrees
-const MAX_TILT = 4
+const MAX_TILT = 3.5
 const MIN_DRIFT = 0.07 // px/ms of horizontal drift below which the piece stays upright
 const MIN_SPEED = 0.05 // px/ms below which the piece reads as settled
 
@@ -18,6 +18,7 @@ interface Tracked {
   x: number
   y: number
   t: number
+  tilt: number
   moved: boolean
 }
 
@@ -27,7 +28,7 @@ interface Tracked {
  */
 function tiltOf(vx: number): number {
   if (Math.abs(vx) < MIN_DRIFT) return 0
-  return Math.max(-MAX_TILT, Math.min(MAX_TILT, vx * 5))
+  return Math.max(-MAX_TILT, Math.min(MAX_TILT, vx * 4))
 }
 
 export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => void {
@@ -44,6 +45,13 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
     if (!pr.width) return
     const ring = document.createElement('div')
     ring.className = 'move-fx-ring'
+    const board = host.querySelector('cg-board')?.getBoundingClientRect()
+    if (board) {
+      const sq = board.width / 8
+      const col = Math.floor((pr.left + pr.width / 2 - board.left) / sq)
+      const rowUp = 7 - Math.floor((pr.top + pr.height / 2 - board.top) / sq)
+      ring.classList.add((col + rowUp) % 2 === 0 ? 'on-dark' : 'on-light')
+    }
     ring.style.width = `${pr.width}px`
     ring.style.height = `${pr.height}px`
     ring.style.left = `${pr.left - lr.left}px`
@@ -66,7 +74,7 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
       const cy = Number(m[2])
       const prev = tracked.get(p)
       if (!prev) {
-        tracked.set(p, { x: cx, y: cy, t: now, moved: false })
+        tracked.set(p, { x: cx, y: cy, t: now, tilt: 0, moved: false })
         continue
       }
       const dt = Math.max(now - prev.t, 1)
@@ -74,7 +82,10 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
       const vy = (cy - prev.y) / dt
       const speed = Math.hypot(vx, vy)
       // drags follow the finger: the tilt belongs to chessground's own flights, not the user's hand
-      if (!p.classList.contains('dragging')) p.style.rotate = `${tiltOf(vx).toFixed(2)}deg`
+      if (!p.classList.contains('dragging')) {
+        prev.tilt += (tiltOf(vx) - prev.tilt) * 0.45
+        p.style.rotate = `${prev.tilt.toFixed(2)}deg`
+      }
       if (speed > MIN_SPEED) prev.moved = true
       prev.x = cx
       prev.y = cy
