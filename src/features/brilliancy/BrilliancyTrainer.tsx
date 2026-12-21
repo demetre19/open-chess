@@ -1,9 +1,10 @@
-import { useEffect, useMemo, useRef, useState, type TouchEvent } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
 import { CaretLeft, CaretRight, Lightbulb } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
-import { PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
+import { BoardLayout } from '../../board/BoardLayout'
+import { Panel, Segmented, Toggle } from '../../ui/kit'
 import { FIND_PUZZLES, JUDGE_CASES, applyUci, formatLine, lineFens, type JudgeCase, type JudgeVerdict } from './data'
 import { harvestBrilliancies, type HarvestedBrilliancy } from './harvest'
 import { loadMinedBrilliancies, loadMinedJudgeCases, type MinedBrilliancy, type MinedJudgeCase } from './mined'
@@ -85,27 +86,24 @@ function PracticeLine({
         lastMove={pz.lastMove}
         highlights={pz.highlights}
       />
-      <div className="mt-3">
-        <p className="text-xs font-semibold uppercase tracking-wide text-fg-3">{label}</p>
-        <div className="mt-2 flex items-center gap-2">
-          <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="practice-step">
-            {progress}/{line.length}
-          </span>
-          <span className="font-mono text-sm" data-testid="practice-line">
-            {shownLine}
-          </span>
-        </div>
-        <p
-          className={`mt-2 min-h-5 text-sm font-semibold ${done ? 'text-success-strong' : 'text-danger'}`}
-          aria-live="polite"
-          data-testid="practice-feedback"
-        >
-          {done ? t('brilliancy.practiceDone') : pz.status === 'wrong' ? t('brilliancy.practiceWrong') : ''}
-        </p>
-        <button type="button" data-testid="practice-stop" className="btn mt-1 w-full" onClick={onStop}>
+      <div className="mt-2 flex flex-wrap items-center gap-2">
+        <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="practice-step">
+          {progress}/{line.length}
+        </span>
+        <span className="order-5 min-w-0 basis-full truncate font-mono text-sm sm:order-none sm:basis-auto sm:flex-1" data-testid="practice-line" title={label}>
+          {shownLine}
+        </span>
+        <button type="button" data-testid="practice-stop" className="btn shrink-0" onClick={onStop}>
           {t('brilliancy.practiceStop')}
         </button>
       </div>
+      <p
+        className={`mt-1 min-h-5 text-sm font-semibold ${done ? 'text-success-strong' : 'text-danger'}`}
+        aria-live="polite"
+        data-testid="practice-feedback"
+      >
+        {done ? t('brilliancy.practiceDone') : pz.status === 'wrong' ? t('brilliancy.practiceWrong') : ''}
+      </p>
     </div>
   )
 }
@@ -174,7 +172,19 @@ function buildJudgePools(mined: MinedBrilliancy[], cases: MinedJudgeCase[]): Jud
   }
 }
 
-function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mined: MinedBrilliancy[]; judgeCases: MinedJudgeCase[] }) {
+function JudgeDrill({
+  onAttempt,
+  mined,
+  judgeCases,
+  switcher,
+  sideHeader,
+}: {
+  onAttempt: Attempt
+  mined: MinedBrilliancy[]
+  judgeCases: MinedJudgeCase[]
+  switcher: ReactNode
+  sideHeader: ReactNode
+}) {
   const { t } = useTranslation()
   const [item, setItem] = useState<JudgeItem>(() => curatedItem(JUDGE_CASES[0]))
   const [picked, setPicked] = useState<string | null>(null)
@@ -261,98 +271,122 @@ function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mine
     setItem(next)
   }
   return (
-    <div className="flex flex-col gap-4">
-      <Panel className="p-4">
-        <p className="text-sm text-fg-2">
-          {t(side === 'b' ? 'brilliancy.judge.promptBlack' : 'brilliancy.judge.prompt', { move: item.candidateSan })}
-        </p>
-        <p className="mt-1 text-right text-xs font-semibold tabular-nums text-fg-3" data-testid="judge-pool">
-          {t('brilliancy.judge.cases', { total: pools.brilliant.length + pools.sound.length + pools.blunder.length + JUDGE_CASES.length })}
-        </p>
-        <div className="mt-3" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
-          {picked && practicing ? (
-            <PracticeLine fen={item.fen} line={item.line} side={side} label={t('brilliancy.judge.lineLabel')} onStop={() => setPracticing(false)} />
-          ) : (
-            <Board fen={fen} orientation={side} movable="none" highlights={highlights} />
-          )}
+    <BoardLayout
+      top={switcher}
+      board={
+        <>
+          <div className="flex items-baseline justify-between gap-3 px-1 pt-1">
+            <p className="text-sm text-fg-2">
+              {t(side === 'b' ? 'brilliancy.judge.promptBlack' : 'brilliancy.judge.prompt', { move: item.candidateSan })}
+            </p>
+            <p className="shrink-0 text-xs font-semibold tabular-nums text-fg-3" data-testid="judge-pool">
+              {t('brilliancy.judge.cases', { total: pools.brilliant.length + pools.sound.length + pools.blunder.length + JUDGE_CASES.length })}
+            </p>
+          </div>
+          <div className="mt-2" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
+            {picked && practicing ? (
+              <PracticeLine fen={item.fen} line={item.line} side={side} label={t('brilliancy.judge.lineLabel')} onStop={() => setPracticing(false)} />
+            ) : (
+              <Board fen={fen} orientation={side} movable="none" highlights={highlights} />
+            )}
+          </div>
+        </>
+      }
+      bottom={
+        // stepping lives directly under the board: the line is watched on the board, not scrolled to.
+        // always rendered so the board never resizes when the verdict lands
+        <div className="flex flex-wrap items-center gap-2 pt-2">
           {picked && !practicing && (
-            // stepping lives directly under the board: the line is watched on the board, not scrolled to
-            <div className="mt-3">
-              <p className="text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.judge.lineLabel')}</p>
-              <div className="mt-2 flex items-center gap-2">
-                <button
-                  type="button"
-                  className="btn btn-icon"
-                  aria-label={t('common.back')}
-                  data-testid="judge-line-prev"
-                  disabled={step <= 0}
-                  onClick={() => setStep(step - 1)}
-                >
-                  <CaretLeft size={18} weight="bold" aria-hidden />
-                </button>
-                <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="judge-line-step">
-                  {step}/{item.line.length}
-                </span>
-                <button
-                  type="button"
-                  className="btn btn-icon"
-                  aria-label={t('common.next')}
-                  data-testid="judge-line-next"
-                  disabled={step >= item.line.length}
-                  onClick={() => setStep(step + 1)}
-                >
-                  <CaretRight size={18} weight="bold" aria-hidden />
-                </button>
-                <span className="font-mono text-sm" data-testid="judge-line">
-                  {shownLine}
-                </span>
-              </div>
-              <button type="button" data-testid="judge-practice" className="btn mt-2 w-full" onClick={() => setPracticing(true)}>
+            <>
+              <button
+                type="button"
+                className="btn btn-icon"
+                aria-label={t('common.back')}
+                data-testid="judge-line-prev"
+                disabled={step <= 0}
+                onClick={() => setStep(step - 1)}
+              >
+                <CaretLeft size={18} weight="bold" aria-hidden />
+              </button>
+              <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="judge-line-step">
+                {step}/{item.line.length}
+              </span>
+              <button
+                type="button"
+                className="btn btn-icon"
+                aria-label={t('common.next')}
+                data-testid="judge-line-next"
+                disabled={step >= item.line.length}
+                onClick={() => setStep(step + 1)}
+              >
+                <CaretRight size={18} weight="bold" aria-hidden />
+              </button>
+              <span className="order-5 min-w-0 basis-full truncate font-mono text-sm sm:order-none sm:basis-auto sm:flex-1" data-testid="judge-line">
+                {shownLine}
+              </span>
+              <button type="button" data-testid="judge-practice" className="btn shrink-0" onClick={() => setPracticing(true)}>
                 {t('brilliancy.practice')}
               </button>
-            </div>
+            </>
           )}
         </div>
-      </Panel>
-      <div className="flex flex-col gap-2">
-        {options.map((o) => {
-          // the lesson quiz palette: a tinted border and wash, never a saturated fill
-          const tone = !picked
-            ? 'border-line bg-panel-2 hover:bg-raise'
-            : o.key === correctKey
-              ? 'border-success-strong bg-success-strong/15'
-              : o.key === picked
-                ? 'border-danger bg-danger/10 opacity-70'
-                : 'border-line bg-panel-2 opacity-60'
-          return (
-            <button
-              key={o.key}
-              type="button"
-              data-testid={`judge-option-${o.key}`}
-              disabled={!!picked}
-              onClick={() => pick(o.key)}
-              className={`flex w-full flex-col items-stretch gap-1 whitespace-normal rounded-xl border-2 px-4 py-3 text-left transition-colors duration-150 ${tone}`}
-            >
-              <span className="block w-full text-left font-bold">{o.title}</span>
-              <span className="block w-full text-left text-sm font-normal opacity-80">{o.sub}</span>
-            </button>
-          )
-        })}
-      </div>
-      {picked && (
-        <Panel className="p-4" data-testid="judge-reveal">
-          <h2 className="text-base font-extrabold">{revealTitle}</h2>
-          <p className="mt-2 text-sm text-fg-2">{revealBody}</p>
-          <button type="button" data-testid="judge-next" className="btn btn-primary mt-4 w-full" onClick={advance}>
-            {t('brilliancy.nextCase')}
-          </button>
-        </Panel>
-      )}
-    </div>
+      }
+      side={
+        <div className="flex flex-col gap-4">
+          {sideHeader}
+          <div className="flex flex-col gap-2">
+            {options.map((o) => {
+              // the lesson quiz palette: a tinted border and wash, never a saturated fill
+              const tone = !picked
+                ? 'border-line bg-panel-2 hover:bg-raise'
+                : o.key === correctKey
+                  ? 'border-success-strong bg-success-strong/15'
+                  : o.key === picked
+                    ? 'border-danger bg-danger/10 opacity-70'
+                    : 'border-line bg-panel-2 opacity-60'
+              return (
+                <button
+                  key={o.key}
+                  type="button"
+                  data-testid={`judge-option-${o.key}`}
+                  disabled={!!picked}
+                  onClick={() => pick(o.key)}
+                  className={`flex w-full flex-col items-stretch gap-1 whitespace-normal rounded-xl border-2 px-4 py-3 text-left transition-colors duration-150 ${tone}`}
+                >
+                  <span className="block w-full text-left font-bold">{o.title}</span>
+                  <span className="block w-full text-left text-sm font-normal opacity-80">{o.sub}</span>
+                </button>
+              )
+            })}
+          </div>
+          {picked && (
+            <Panel className="p-4" data-testid="judge-reveal">
+              <h2 className="text-base font-extrabold">{revealTitle}</h2>
+              <p className="mt-2 text-sm text-fg-2">{revealBody}</p>
+              <button type="button" data-testid="judge-next" className="btn btn-primary mt-4 w-full" onClick={advance}>
+                {t('brilliancy.nextCase')}
+              </button>
+            </Panel>
+          )}
+        </div>
+      }
+    />
   )
 }
 
-function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harvested: HarvestedBrilliancy[]; mined: MinedBrilliancy[] }) {
+function FindDrill({
+  onAttempt,
+  harvested,
+  mined,
+  switcher,
+  sideHeader,
+}: {
+  onAttempt: Attempt
+  harvested: HarvestedBrilliancy[]
+  mined: MinedBrilliancy[]
+  switcher: ReactNode
+  sideHeader: ReactNode
+}) {
   const { t } = useTranslation()
   const [idx, setIdx] = useState(0)
   const [hintUsed, setHintUsed] = useState(false)
@@ -407,106 +441,118 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
     setPracticing(false)
   }
   return (
-    <div className="flex flex-col gap-4">
-      <Panel className="p-4">
-        <p className="text-sm text-fg-2">{t(side === 'b' ? 'brilliancy.find.promptBlack' : 'brilliancy.find.prompt')}</p>
-        <p className="mt-1 text-right text-xs font-semibold tabular-nums text-fg-3" data-testid="find-position">
-          {t('brilliancy.find.position', { pos: (idx % pool.length) + 1, total: pool.length })}
-        </p>
-        <div className="mt-3" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
-          {solved && practicing ? (
-            <PracticeLine fen={p.fen} line={p.line} side={side} label={t('brilliancy.find.lineLabel')} onStop={() => setPracticing(false)} />
-          ) : (
-            <Board fen={fen} orientation={side} movable={solved ? 'none' : side} onMove={onMove} highlights={highlights} />
-          )}
-          {solved && !practicing && (
-            // stepping lives directly under the board: the line is watched on the board, not scrolled to
-            <div className="mt-3">
-              <p className="text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.find.lineLabel')}</p>
-              <div className="mt-2 flex items-center gap-2">
-                <button
-                  type="button"
-                  className="btn btn-icon"
-                  aria-label={t('common.back')}
-                  data-testid="find-line-prev"
-                  disabled={step <= 0}
-                  onClick={() => setStep(step - 1)}
-                >
-                  <CaretLeft size={18} weight="bold" aria-hidden />
-                </button>
-                <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="find-line-step">
-                  {step}/{p.line.length}
-                </span>
-                <button
-                  type="button"
-                  className="btn btn-icon"
-                  aria-label={t('common.next')}
-                  data-testid="find-line-next"
-                  disabled={step >= p.line.length}
-                  onClick={() => setStep(step + 1)}
-                >
-                  <CaretRight size={18} weight="bold" aria-hidden />
-                </button>
-                <span className="font-mono text-sm" data-testid="find-line">
-                  {shownLine}
-                </span>
-              </div>
-              <button type="button" data-testid="find-practice" className="btn mt-2 w-full" onClick={() => setPracticing(true)}>
-                {t('brilliancy.practice')}
-              </button>
-            </div>
-          )}
-        </div>
-        {!solved && (
-          <>
-            <p className="mt-3 min-h-5 text-sm font-semibold text-danger" aria-live="polite" data-testid="find-feedback">
-              {wrongTo ? t('brilliancy.find.wrongTry') : ''}
+    <BoardLayout
+      top={switcher}
+      board={
+        <>
+          <div className="flex items-baseline justify-between gap-3 px-1 pt-1">
+            <p className="text-sm text-fg-2">{t(side === 'b' ? 'brilliancy.find.promptBlack' : 'brilliancy.find.prompt')}</p>
+            <p className="shrink-0 text-xs font-semibold tabular-nums text-fg-3" data-testid="find-position">
+              {t('brilliancy.find.position', { pos: (idx % pool.length) + 1, total: pool.length })}
             </p>
-            <div className="mt-2 flex gap-2">
+          </div>
+          <div className="mt-2" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
+            {solved && practicing ? (
+              <PracticeLine fen={p.fen} line={p.line} side={side} label={t('brilliancy.find.lineLabel')} onStop={() => setPracticing(false)} />
+            ) : (
+              <Board fen={fen} orientation={side} movable={solved ? 'none' : side} onMove={onMove} highlights={highlights} />
+            )}
+          </div>
+        </>
+      }
+      bottom={
+        // stepping lives directly under the board: the line is watched on the board, not scrolled to.
+        // always rendered so the board never resizes when the solve lands
+        <div className="flex flex-wrap items-center gap-2 pt-2">
+          {solved && !practicing && (
+            <>
               <button
                 type="button"
-                data-testid="find-hint"
-                className="btn flex-1"
-                disabled={hintUsed}
-                onClick={() => setHintUsed(true)}
+                className="btn btn-icon"
+                aria-label={t('common.back')}
+                data-testid="find-line-prev"
+                disabled={step <= 0}
+                onClick={() => setStep(step - 1)}
               >
-                <Lightbulb size={18} weight="bold" aria-hidden />
-                {hintUsed ? t('brilliancy.find.hintUsed') : t('brilliancy.find.hint')}
+                <CaretLeft size={18} weight="bold" aria-hidden />
               </button>
-            </div>
-          </>
-        )}
-      </Panel>
-      {solved && (
-        <Panel className="border-l-4 border-accent p-4">
-          <h2 className="text-base font-extrabold text-accent">{t('brilliancy.find.solvedTitle')}</h2>
-          <p className="mt-2 text-sm text-fg-2">
-            {p.kind === 'harvested'
-              ? t(p.harvest.gap === null ? 'brilliancy.find.bodyHarvestedPlain' : 'brilliancy.find.bodyHarvested', {
-                  opponent: p.harvest.opponent,
-                  move: p.harvest.san,
-                  net: p.harvest.net,
-                  winBefore: p.harvest.winBefore,
-                  gap: p.harvest.gap,
-                })
-              : p.kind === 'mined'
-                ? t(p.mined.gap === null ? 'brilliancy.find.bodyMinedPlain' : 'brilliancy.find.bodyMined', {
-                    move: p.mined.san,
-                    winBefore: p.mined.winBefore,
-                    gap: p.mined.gap,
-                  })
-                : t(`brilliancy.find.body${cap(p.bodyKey)}` as never)}
-          </p>
-          <button type="button" data-testid="find-next" className="btn btn-primary mt-4 w-full" onClick={nextPuzzle}>
-            {t('brilliancy.find.nextPuzzle')}
-          </button>
-        </Panel>
-      )}
-    </div>
+              <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="find-line-step">
+                {step}/{p.line.length}
+              </span>
+              <button
+                type="button"
+                className="btn btn-icon"
+                aria-label={t('common.next')}
+                data-testid="find-line-next"
+                disabled={step >= p.line.length}
+                onClick={() => setStep(step + 1)}
+              >
+                <CaretRight size={18} weight="bold" aria-hidden />
+              </button>
+              <span className="order-5 min-w-0 basis-full truncate font-mono text-sm sm:order-none sm:basis-auto sm:flex-1" data-testid="find-line">
+                {shownLine}
+              </span>
+              <button type="button" data-testid="find-practice" className="btn shrink-0" onClick={() => setPracticing(true)}>
+                {t('brilliancy.practice')}
+              </button>
+            </>
+          )}
+        </div>
+      }
+      side={
+        <div className="flex flex-col gap-4">
+          {sideHeader}
+          {!solved && (
+            <>
+              <p className="mt-3 min-h-5 text-sm font-semibold text-danger" aria-live="polite" data-testid="find-feedback">
+                {wrongTo ? t('brilliancy.find.wrongTry') : ''}
+              </p>
+              <div className="mt-2 flex gap-2">
+                <button
+                  type="button"
+                  data-testid="find-hint"
+                  className="btn flex-1"
+                  disabled={hintUsed}
+                  onClick={() => setHintUsed(true)}
+                >
+                  <Lightbulb size={18} weight="bold" aria-hidden />
+                  {hintUsed ? t('brilliancy.find.hintUsed') : t('brilliancy.find.hint')}
+                </button>
+              </div>
+            </>
+          )}
+          {solved && (
+            <Panel className="border-l-4 border-accent p-4">
+              <h2 className="text-base font-extrabold text-accent">{t('brilliancy.find.solvedTitle')}</h2>
+              <p className="mt-2 text-sm text-fg-2">
+                {p.kind === 'harvested'
+                  ? t(p.harvest.gap === null ? 'brilliancy.find.bodyHarvestedPlain' : 'brilliancy.find.bodyHarvested', {
+                      opponent: p.harvest.opponent,
+                      move: p.harvest.san,
+                      net: p.harvest.net,
+                      winBefore: p.harvest.winBefore,
+                      gap: p.harvest.gap,
+                    })
+                  : p.kind === 'mined'
+                    ? t(p.mined.gap === null ? 'brilliancy.find.bodyMinedPlain' : 'brilliancy.find.bodyMined', {
+                        move: p.mined.san,
+                        winBefore: p.mined.winBefore,
+                        gap: p.mined.gap,
+                      })
+                    : t(`brilliancy.find.body${cap(p.bodyKey)}` as never)}
+              </p>
+              <button type="button" data-testid="find-next" className="btn btn-primary mt-4 w-full" onClick={nextPuzzle}>
+                {t('brilliancy.find.nextPuzzle')}
+              </button>
+            </Panel>
+          )}
+        </div>
+      }
+    />
   )
 }
 
-function EngineerDrill() {
+function EngineerDrill({ switcher, sideHeader }: { switcher: ReactNode; sideHeader: ReactNode }) {
   const { t } = useTranslation()
   const [state, setState] = useState<EngineerState>({ knightGuard: true, rookGuard: false, targetPawn: true })
   const [played, setPlayed] = useState(false)
@@ -533,73 +579,81 @@ function EngineerDrill() {
   const border =
     verdict.kind === 'blunder' ? 'border-danger' : verdict.kind === 'noTarget' ? 'border-line-strong' : 'border-accent'
   return (
-    <div className="flex flex-col gap-4">
-      <Panel className="p-4">
-        <p className="text-sm text-fg-2">{t('brilliancy.engineer.intro')}</p>
-        <div className="mt-3">
-          <Board fen={fen} orientation="w" movable="none" highlights={highlights} />
+    <BoardLayout
+      top={switcher}
+      board={
+        <>
+          <p className="px-1 pt-1 text-sm text-fg-2">{t('brilliancy.engineer.intro')}</p>
+          <div className="mt-2">
+            <Board fen={fen} orientation="w" movable="none" highlights={highlights} />
+          </div>
+        </>
+      }
+      side={
+        <div className="flex flex-col gap-4">
+          {sideHeader}
+          <Panel className="divide-y divide-line px-4">
+            <div data-testid="engineer-toggle-knight">
+              <Toggle
+                checked={state.knightGuard}
+                onChange={(v) => set({ knightGuard: v })}
+                label={t('brilliancy.engineer.togKnight')}
+                hint={t('brilliancy.engineer.togKnightHint')}
+              />
+            </div>
+            <div data-testid="engineer-toggle-rook">
+              <Toggle
+                checked={state.rookGuard}
+                onChange={(v) => set({ rookGuard: v })}
+                label={t('brilliancy.engineer.togRook')}
+                hint={t('brilliancy.engineer.togRookHint')}
+              />
+            </div>
+            <div data-testid="engineer-toggle-pawn">
+              <Toggle
+                checked={state.targetPawn}
+                onChange={(v) => set({ targetPawn: v })}
+                label={t('brilliancy.engineer.togPawn')}
+                hint={t('brilliancy.engineer.togPawnHint')}
+              />
+            </div>
+          </Panel>
+          <Panel className={`border-l-4 ${border} p-4`} data-testid="engineer-verdict">
+            {played ? (
+              <>
+                <h2 className="text-base font-extrabold">{t('brilliancy.engineer.playedTitle', { move: 'Bxh7' })}</h2>
+                <p className="mt-2 text-sm text-fg-2">{t('brilliancy.engineer.playedBody')}</p>
+              </>
+            ) : (
+              <>
+                <h2 className="text-base font-extrabold">{t(`brilliancy.engineer.verdict${cap(verdict.kind)}Title` as never)}</h2>
+                <p className="mt-2 text-sm text-fg-2">{t(`brilliancy.engineer.verdict${cap(verdict.kind)}Body` as never)}</p>
+              </>
+            )}
+          </Panel>
+          <button
+            type="button"
+            data-testid="engineer-play"
+            className="btn btn-primary w-full"
+            disabled={played || verdict.kind === 'noTarget' || verdict.kind === 'blunder'}
+            onClick={() => setPlayed(true)}
+          >
+            {verdict.kind === 'brilliant'
+              ? t('brilliancy.engineer.playBrilliant', { move: 'Bxh7' })
+              : t('brilliancy.engineer.playGreat', { move: 'Bxh7' })}
+          </button>
+          <Panel className="p-4">
+            <h2 className="mb-2 text-base font-extrabold">{t('brilliancy.engineer.recipeTitle')}</h2>
+            <ul className="list-disc space-y-1 pl-5 text-sm text-fg-2">
+              <li>{t('brilliancy.engineer.recipe1')}</li>
+              <li>{t('brilliancy.engineer.recipe2')}</li>
+              <li>{t('brilliancy.engineer.recipe3')}</li>
+              <li>{t('brilliancy.engineer.recipe4')}</li>
+            </ul>
+          </Panel>
         </div>
-      </Panel>
-      <Panel className="divide-y divide-line px-4">
-        <div data-testid="engineer-toggle-knight">
-          <Toggle
-            checked={state.knightGuard}
-            onChange={(v) => set({ knightGuard: v })}
-            label={t('brilliancy.engineer.togKnight')}
-            hint={t('brilliancy.engineer.togKnightHint')}
-          />
-        </div>
-        <div data-testid="engineer-toggle-rook">
-          <Toggle
-            checked={state.rookGuard}
-            onChange={(v) => set({ rookGuard: v })}
-            label={t('brilliancy.engineer.togRook')}
-            hint={t('brilliancy.engineer.togRookHint')}
-          />
-        </div>
-        <div data-testid="engineer-toggle-pawn">
-          <Toggle
-            checked={state.targetPawn}
-            onChange={(v) => set({ targetPawn: v })}
-            label={t('brilliancy.engineer.togPawn')}
-            hint={t('brilliancy.engineer.togPawnHint')}
-          />
-        </div>
-      </Panel>
-      <Panel className={`border-l-4 ${border} p-4`} data-testid="engineer-verdict">
-        {played ? (
-          <>
-            <h2 className="text-base font-extrabold">{t('brilliancy.engineer.playedTitle', { move: 'Bxh7' })}</h2>
-            <p className="mt-2 text-sm text-fg-2">{t('brilliancy.engineer.playedBody')}</p>
-          </>
-        ) : (
-          <>
-            <h2 className="text-base font-extrabold">{t(`brilliancy.engineer.verdict${cap(verdict.kind)}Title` as never)}</h2>
-            <p className="mt-2 text-sm text-fg-2">{t(`brilliancy.engineer.verdict${cap(verdict.kind)}Body` as never)}</p>
-          </>
-        )}
-      </Panel>
-      <button
-        type="button"
-        data-testid="engineer-play"
-        className="btn btn-primary w-full"
-        disabled={played || verdict.kind === 'noTarget' || verdict.kind === 'blunder'}
-        onClick={() => setPlayed(true)}
-      >
-        {verdict.kind === 'brilliant'
-          ? t('brilliancy.engineer.playBrilliant', { move: 'Bxh7' })
-          : t('brilliancy.engineer.playGreat', { move: 'Bxh7' })}
-      </button>
-      <Panel className="p-4">
-        <h2 className="mb-2 text-base font-extrabold">{t('brilliancy.engineer.recipeTitle')}</h2>
-        <ul className="list-disc space-y-1 pl-5 text-sm text-fg-2">
-          <li>{t('brilliancy.engineer.recipe1')}</li>
-          <li>{t('brilliancy.engineer.recipe2')}</li>
-          <li>{t('brilliancy.engineer.recipe3')}</li>
-          <li>{t('brilliancy.engineer.recipe4')}</li>
-        </ul>
-      </Panel>
-    </div>
+      }
+    />
   )
 }
 
@@ -640,35 +694,37 @@ export default function BrilliancyTrainer() {
     counted.current.add(id)
     setScore((s) => ({ asked: s.asked + 1, right: s.right + (correct ? 1 : 0) }))
   }
-  return (
-    <div className="mx-auto max-w-md pb-8">
-      <PageHeader
-        title={t('brilliancy.title')}
-        right={
-          score.asked > 0 ? (
-            <span className="text-ui font-semibold tabular-nums text-fg-3">
-              {t('brilliancy.score', { right: score.right, asked: score.asked })}
-            </span>
-          ) : undefined
-        }
+  // both board-layout slots are shared by every drill: the mode switcher rides above
+  // the board, the title and score head the side panel
+  const switcher = (
+    <div className="mx-auto w-full max-w-md">
+      <Segmented<Mode>
+        value={mode}
+        label={t('brilliancy.title')}
+        onChange={setMode}
+        options={[
+          { value: 'judge', label: t('brilliancy.modeJudge') },
+          { value: 'find', label: t('brilliancy.modeFind') },
+          { value: 'engineer', label: t('brilliancy.modeEngineer') },
+        ]}
       />
-      <div className="px-4 lg:px-6">
-        <Segmented<Mode>
-          value={mode}
-          label={t('brilliancy.title')}
-          onChange={setMode}
-          options={[
-            { value: 'judge', label: t('brilliancy.modeJudge') },
-            { value: 'find', label: t('brilliancy.modeFind') },
-            { value: 'engineer', label: t('brilliancy.modeEngineer') },
-          ]}
-        />
-        <div className="mt-4">
-          {mode === 'judge' && <JudgeDrill onAttempt={attempt} mined={mined} judgeCases={judgeCases} />}
-          {mode === 'find' && <FindDrill onAttempt={attempt} harvested={harvested} mined={mined} />}
-          {mode === 'engineer' && <EngineerDrill />}
-        </div>
-      </div>
     </div>
+  )
+  const sideHeader = (
+    <div className="flex items-baseline justify-between gap-3">
+      <h1 className="text-lg font-extrabold">{t('brilliancy.title')}</h1>
+      {score.asked > 0 && (
+        <span className="text-ui font-semibold tabular-nums text-fg-3">
+          {t('brilliancy.score', { right: score.right, asked: score.asked })}
+        </span>
+      )}
+    </div>
+  )
+  return (
+    <>
+      {mode === 'judge' && <JudgeDrill onAttempt={attempt} mined={mined} judgeCases={judgeCases} switcher={switcher} sideHeader={sideHeader} />}
+      {mode === 'find' && <FindDrill onAttempt={attempt} harvested={harvested} mined={mined} switcher={switcher} sideHeader={sideHeader} />}
+      {mode === 'engineer' && <EngineerDrill switcher={switcher} sideHeader={sideHeader} />}
+    </>
   )
 }
