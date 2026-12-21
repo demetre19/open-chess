@@ -48,6 +48,30 @@ the fork was closed once the own-domain site verified live.
   the next visit. Nothing to purge server-side; hashed assets cache forever,
   `index.html` revalidates.
 
+## The backup relay (`/xfer`)
+
+Copying a backup link in the profile uploads the (already compressed, opaque)
+payload to a tiny relay on the same box and copies a short link instead;
+the payload is deleted on first read or after five minutes, whichever comes
+first. If the relay is unreachable the copy silently falls back to the long
+self-contained link, so the feature degrades rather than breaks.
+
+- **Service:** `server/xferd.py` (stdlib only) installed at `/opt/chess-xfer/xferd.py`,
+  run by `server/chess-xfer.service` (`/etc/systemd/system/chess-xfer.service`)
+  as a systemd dynamic user. Payloads live in `/var/lib/private/chess-xfer`
+  (mode 0700, owned by that throwaway user alone, outside every web root).
+- **Apache:** the chess TLS vhost proxies only the `/xfer` prefix to the
+  service on `127.0.0.1:8471` (`ProxyPass`/`ProxyPassReverse` plus a
+  `LimitRequestBody` in `chess.massiveorganic.com.au-le-ssl.conf`). Everything
+  else stays pure static. The service is unreachable from outside directly.
+- **Updating it:** copy the new `xferd.py` over `/opt/chess-xfer/xferd.py` and
+  `sudo systemctl restart chess-xfer`. It is not part of `dist/`; the rsync
+  deploy neither ships nor deletes it.
+- **Shape lock:** the service only stores text matching `ocb1.` plus the
+  base64url alphabet — compressed binary in text form. Nothing else is ever
+  written to disk, nothing is ever executed, and responses are `text/plain`
+  with `nosniff`.
+
 ## Android (separate artifact)
 
 `npm run android` builds the same `dist/` and syncs it into the Capacitor

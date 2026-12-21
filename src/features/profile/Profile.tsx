@@ -32,7 +32,7 @@ import { RatingChart } from './RatingChart'
 import { useSettings } from '../../settings'
 import { exportBackup, importBackup, signInWithEmail, signInWithGoogle, signOut, syncConfigured, syncNow, useSync } from '../../sync/sync'
 import { saveTextFile } from '../../ui/files'
-import { decodeTransfer, encodeTransfer, transferLink } from '../../sync/transfer'
+import { encodeTransfer, resolvePasted, shortLink, transferLink, uploadTransfer } from '../../sync/transfer'
 import { fmtDecimal, localDay } from '../../i18n/format'
 import { PieceIcon } from '../../board/PieceIcon'
 import { addOutcome, emptyWdl, gameOutcome, gameSpeed, outcomeScore, SPEEDS, userAccuracy, wdlGames, type Wdl } from './gameFilter'
@@ -564,7 +564,16 @@ function BackupPanel() {
     setError(null)
     setCopying(true)
     try {
-      await navigator.clipboard.writeText(transferLink(await encodeTransfer(await exportBackup())))
+      const encoded = await encodeTransfer(await exportBackup())
+      let link = transferLink(encoded)
+      try {
+        // the relay keeps the payload for five minutes and the copied link stays short;
+        // offline or in dev there is no relay, and the self-contained long link still works
+        link = shortLink(await uploadTransfer(encoded))
+      } catch {
+        /* long link fallback */
+      }
+      await navigator.clipboard.writeText(link)
       toast(t('profile.copiedLink'), 'success')
     } catch {
       setError(t('profile.copyLinkError'))
@@ -575,12 +584,12 @@ function BackupPanel() {
   const restorePasted = async () => {
     setError(null)
     try {
-      await importBackup(await decodeTransfer(pasted))
+      await importBackup(await resolvePasted(pasted))
       setPasted('')
       setPasteOpen(false)
       toast(t('profile.restored'), 'success')
     } catch (e) {
-      setError(backupError(e))
+      setError(e instanceof Error && e.message === 'link expired' ? t('profile.linkExpired') : backupError(e))
     }
   }
   return (
