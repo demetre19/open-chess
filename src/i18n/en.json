@@ -27,6 +27,7 @@
     "nextCase": "Next case",
     "judge": {
       "prompt": "White to move. Candidate: {{move}}!? A piece sacrifice is on the table — judge it before you play it.",
+      "promptBlack": "Black to move. Candidate: {{move}}!? A piece sacrifice is on the table — judge it before you play it.",
       "optBrilliant": "!! Brilliant — it works",
       "optBrilliantSub": "A sound sacrifice: the best move, and accepting does not save Black",
       "optSound": "Sound, but ordinary",
@@ -39,7 +40,12 @@
       "revealGreatTitle": "! Great — sound, but you were already winning",
       "revealGreatBody": "Look at d8: Black's queen is gone — you were already completely winning before the sacrifice (the classifier requires win% below 97 to call a move brilliant). The sacrifice is still the strongest move, so it is great; but compare the first case, where the queen on d8 meant you were not winning yet. That one-piece difference is the whole lesson: count the material before judging the move.",
       "revealBlunderTitle": "?? Unsound — the guards hold",
-      "revealBlunderBody": "With a knight on f6 and a rook behind the pawn on h8, two guards cover h7: after …Rxh7 the knight fork only trades into a lost exchange, and the attack dies. A sacrifice that fails the soundness check is a blunder, however brave it looks."
+      "revealBlunderBody": "With a knight on f6 and a rook behind the pawn on h8, two guards cover h7: after …Rxh7 the knight fork only trades into a lost exchange, and the attack dies. A sacrifice that fails the soundness check is a blunder, however brave it looks.",
+      "revealMinedBrilliantTitle": "!! Brilliant — the sacrifice works",
+      "revealMinedSoundTitle": "! Sound — correct, but already winning",
+      "revealMinedSoundBody": "{{move}} is the best move here — the sacrifice holds up. But the position was already winning before it ({{winBefore}}%), so it asks no courage: sound, not brilliant.",
+      "revealMinedBlunderTitle": "?? Unsound — the sacrifice fails",
+      "revealMinedBlunderBody": "{{move}} does not work. The piece can simply be taken, and the attack does not compensate: best play costs the mover {{margin}} points of winning chances. A sacrifice that fails the soundness check is a blunder, however brave it looks."
     },
     "find": {
       "prompt": "White to move — find the brilliant move. One move decides the attack.",

@@ -27,6 +27,7 @@
     "nextCase": "下一案例",
     "judge": {
       "prompt": "白方走棋。候选：{{move}}！？桌上摆着一次弃子——先判断，再落子。",
+      "promptBlack": "黑方走棋。候选：{{move}}！？桌上摆着一次弃子——先判断，再落子。",
       "optBrilliant": "！！妙手——可行",
       "optBrilliantSub": "一记成立的弃子：是最佳着法，对方接受也救不了自己",
       "optSound": "成立，但只是普通好棋",
@@ -39,7 +40,12 @@
       "revealGreatTitle": "！强手——成立，但你已大胜在先",
       "revealGreatBody": "看看 d8：黑方的后不见了——在弃子之前你就已经是完全胜势（分类器要求胜率低于 97% 才称妙手）。弃子仍然是最强的着法，所以算强手；但请对比第一个局面：d8 上有后，意味着你还没有赢。这一子之差就是全部教训：判断着法之前，先数子力。",
       "revealBlunderTitle": "？？不成立——守卫稳固",
-      "revealBlunderBody": "f6 有马、h8 在兵后有车，两名守卫护住 h7：……Rxh7 后马的叉子只换到一盘亏棋，攻势随之瓦解。通不过成立性检验的弃子，无论看起来多勇敢，都是失误。"
+      "revealBlunderBody": "f6 有马、h8 在兵后有车，两名守卫护住 h7：……Rxh7 后马的叉子只换到一盘亏棋，攻势随之瓦解。通不过成立性检验的弃子，无论看起来多勇敢，都是失误。",
+      "revealMinedBrilliantTitle": "!! 妙手——弃子成立",
+      "revealMinedSoundTitle": "! 成立——但此前已是胜势",
+      "revealMinedSoundBody": "{{move}}是此时的最佳着法——弃子成立。但在此之前局面已是胜势（{{winBefore}}%），无需勇气：成立，而非妙手。",
+      "revealMinedBlunderTitle": "?? 不成立——弃子失败",
+      "revealMinedBlunderBody": "{{move}}不成立。弃子可以被简单吃掉，攻势不足以补偿：最佳应对让弃子方损失{{margin}}个胜率点。通不过成立性检验的弃子，无论看起来多勇敢，都是失误。"
     },
     "find": {
       "prompt": "白方走棋——找出妙手。一步定攻守。",
