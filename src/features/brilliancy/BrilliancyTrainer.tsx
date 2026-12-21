@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, type TouchEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
 import { CaretLeft, CaretRight, Lightbulb } from '@phosphor-icons/react'
@@ -19,6 +19,28 @@ type FindItem =
   | { kind: 'mined'; id: string; fen: string; solution: string; line: string[]; mined: MinedBrilliancy }
 
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
+
+/**
+ * Swipe right steps the line forward, swipe left back. Only clearly horizontal swipes count:
+ * vertical scrolls and taps must never move the line.
+ */
+function useSwipeSteps(active: boolean, max: number, setStep: (fn: (step: number) => number) => void) {
+  const start = useRef<{ x: number; y: number } | null>(null)
+  return {
+    onTouchStart: (e: TouchEvent) => {
+      start.current = { x: e.touches[0].clientX, y: e.touches[0].clientY }
+    },
+    onTouchEnd: (e: TouchEvent) => {
+      const s = start.current
+      start.current = null
+      if (!s || !active) return
+      const dx = e.changedTouches[0].clientX - s.x
+      const dy = e.changedTouches[0].clientY - s.y
+      if (Math.abs(dx) < 40 || Math.abs(dx) <= Math.abs(dy)) return
+      setStep((step) => (dx > 0 ? Math.min(max, step + 1) : Math.max(0, step - 1)))
+    },
+  }
+}
 
 /** One judge case at runtime: the curated teaching cases and the mined ones share this shape. */
 type JudgeItem = {
@@ -91,6 +113,7 @@ function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mine
   const [step, setStep] = useState(0)
   // the curated teaching cases always come first, in their fixed order; this is the next one to show
   const curatedNext = useRef(1)
+  const swipe = useSwipeSteps(!!picked, item.line.length, setStep)
   const pools = useMemo(() => buildJudgePools(mined, judgeCases), [mined, judgeCases])
   const correctKey: string = item.correctKey
   const options: { key: string; title: string; sub: string }[] = [
@@ -173,8 +196,42 @@ function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mine
         <p className="text-sm text-fg-2">
           {t(side === 'b' ? 'brilliancy.judge.promptBlack' : 'brilliancy.judge.prompt', { move: item.candidateSan })}
         </p>
-        <div className="mt-3">
+        <div className="mt-3" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
           <Board fen={fen} orientation={side} movable="none" highlights={highlights} />
+          {picked && (
+            // stepping lives directly under the board: the line is watched on the board, not scrolled to
+            <div className="mt-3">
+              <p className="text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.judge.lineLabel')}</p>
+              <div className="mt-2 flex items-center gap-2">
+                <button
+                  type="button"
+                  className="btn btn-icon"
+                  aria-label={t('common.back')}
+                  data-testid="judge-line-prev"
+                  disabled={step <= 0}
+                  onClick={() => setStep(step - 1)}
+                >
+                  <CaretLeft size={18} weight="bold" aria-hidden />
+                </button>
+                <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="judge-line-step">
+                  {step}/{item.line.length}
+                </span>
+                <button
+                  type="button"
+                  className="btn btn-icon"
+                  aria-label={t('common.next')}
+                  data-testid="judge-line-next"
+                  disabled={step >= item.line.length}
+                  onClick={() => setStep(step + 1)}
+                >
+                  <CaretRight size={18} weight="bold" aria-hidden />
+                </button>
+                <span className="font-mono text-sm" data-testid="judge-line">
+                  {shownLine}
+                </span>
+              </div>
+            </div>
+          )}
         </div>
       </Panel>
       <div className="flex flex-col gap-2">
@@ -206,35 +263,6 @@ function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mine
         <Panel className="p-4" data-testid="judge-reveal">
           <h2 className="text-base font-extrabold">{revealTitle}</h2>
           <p className="mt-2 text-sm text-fg-2">{revealBody}</p>
-          <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.judge.lineLabel')}</p>
-          <div className="mt-2 flex items-center gap-2">
-            <button
-              type="button"
-              className="btn btn-icon"
-              aria-label={t('common.back')}
-              data-testid="judge-line-prev"
-              disabled={step <= 0}
-              onClick={() => setStep(step - 1)}
-            >
-              <CaretLeft size={18} weight="bold" aria-hidden />
-            </button>
-            <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="judge-line-step">
-              {step}/{item.line.length}
-            </span>
-            <button
-              type="button"
-              className="btn btn-icon"
-              aria-label={t('common.next')}
-              data-testid="judge-line-next"
-              disabled={step >= item.line.length}
-              onClick={() => setStep(step + 1)}
-            >
-              <CaretRight size={18} weight="bold" aria-hidden />
-            </button>
-            <span className="font-mono text-sm" data-testid="judge-line">
-              {shownLine}
-            </span>
-          </div>
           <button type="button" data-testid="judge-next" className="btn btn-primary mt-4 w-full" onClick={advance}>
             {t('brilliancy.nextCase')}
           </button>
@@ -261,6 +289,7 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
     [harvested, mined],
   )
   const p = pool[idx % pool.length]
+  const swipe = useSwipeSteps(solved, p.line.length, setStep)
   const side: 'w' | 'b' = p.fen.split(' ')[1] === 'b' ? 'b' : 'w'
   const fens = useMemo(() => lineFens(p.fen, p.line), [p])
   const fen = solved && step > 0 ? fens[step - 1] : p.fen
@@ -299,8 +328,42 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
     <div className="flex flex-col gap-4">
       <Panel className="p-4">
         <p className="text-sm text-fg-2">{t(side === 'b' ? 'brilliancy.find.promptBlack' : 'brilliancy.find.prompt')}</p>
-        <div className="mt-3">
+        <div className="mt-3" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
           <Board fen={fen} orientation={side} movable={solved ? 'none' : side} onMove={onMove} highlights={highlights} />
+          {solved && (
+            // stepping lives directly under the board: the line is watched on the board, not scrolled to
+            <div className="mt-3">
+              <p className="text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.find.lineLabel')}</p>
+              <div className="mt-2 flex items-center gap-2">
+                <button
+                  type="button"
+                  className="btn btn-icon"
+                  aria-label={t('common.back')}
+                  data-testid="find-line-prev"
+                  disabled={step <= 0}
+                  onClick={() => setStep(step - 1)}
+                >
+                  <CaretLeft size={18} weight="bold" aria-hidden />
+                </button>
+                <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="find-line-step">
+                  {step}/{p.line.length}
+                </span>
+                <button
+                  type="button"
+                  className="btn btn-icon"
+                  aria-label={t('common.next')}
+                  data-testid="find-line-next"
+                  disabled={step >= p.line.length}
+                  onClick={() => setStep(step + 1)}
+                >
+                  <CaretRight size={18} weight="bold" aria-hidden />
+                </button>
+                <span className="font-mono text-sm" data-testid="find-line">
+                  {shownLine}
+                </span>
+              </div>
+            </div>
+          )}
         </div>
         {!solved && (
           <>
@@ -342,31 +405,6 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
                   })
                 : t(`brilliancy.find.body${cap(p.bodyKey)}` as never)}
           </p>
-          <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.find.lineLabel')}</p>
-          <div className="mt-2 flex items-center gap-2">
-            <button
-              type="button"
-              className="btn btn-icon"
-              aria-label={t('common.back')}
-              disabled={step <= 0}
-              onClick={() => setStep(step - 1)}
-            >
-              <CaretLeft size={18} weight="bold" aria-hidden />
-            </button>
-            <span className="min-w-12 text-center text-sm font-semibold tabular-nums">
-              {step}/{p.line.length}
-            </span>
-            <button
-              type="button"
-              className="btn btn-icon"
-              aria-label={t('common.next')}
-              disabled={step >= p.line.length}
-              onClick={() => setStep(step + 1)}
-            >
-              <CaretRight size={18} weight="bold" aria-hidden />
-            </button>
-            <span className="font-mono text-sm">{shownLine}</span>
-          </div>
           <button type="button" data-testid="find-next" className="btn btn-primary mt-4 w-full" onClick={nextPuzzle}>
             {t('brilliancy.find.nextPuzzle')}
           </button>
