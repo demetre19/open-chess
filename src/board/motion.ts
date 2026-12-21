@@ -11,7 +11,7 @@
 
 // small enough to read as a lean, never a wobble: a knight's hop peaks near 3 degrees
 const MAX_TILT = 4
-const MIN_DRIFT = 0.03 // px/ms of horizontal drift below which the piece stays upright
+const MIN_DRIFT = 0.07 // px/ms of horizontal drift below which the piece stays upright
 const MIN_SPEED = 0.05 // px/ms below which the piece reads as settled
 
 interface Tracked {
@@ -54,13 +54,6 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
     setTimeout(() => ring.remove(), 600)
   }
 
-  function squash(p: HTMLElement) {
-    p.style.scale = '1.045'
-    setTimeout(() => {
-      p.style.scale = '1'
-    }, 60)
-  }
-
   function frame() {
     const active = new Set(activePieces())
     const now = performance.now()
@@ -92,10 +85,7 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
       tracked.delete(p)
       p.style.rotate = '0deg'
       // a pulse only where the piece truly travelled: drops that never moved and cancelled drags stay quiet
-      if (st.moved && p.isConnected) {
-        pulse(p)
-        squash(p)
-      }
+      if (st.moved && p.isConnected) pulse(p)
     }
     raf = tracked.size || active.size ? requestAnimationFrame(frame) : 0
   }
@@ -122,10 +112,7 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
   return () => {
     observer.disconnect()
     if (raf) cancelAnimationFrame(raf)
-    for (const p of tracked.keys()) {
-      p.style.rotate = ''
-      p.style.scale = ''
-    }
+    for (const p of tracked.keys()) p.style.rotate = ''
     tracked.clear()
     fx.replaceChildren()
   }

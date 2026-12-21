@@ -454,7 +454,7 @@ html.board-open .mobile-nav {
 }
 /* arcade piece motion: chessground owns transform, these individual properties compose with it */
 cg-board piece {
-  transition: rotate 120ms ease-out, scale 140ms ease-out;
+  transition: rotate 120ms ease-out;
 }
 .move-fx-layer {
   position: absolute;
