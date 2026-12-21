@@ -27,6 +27,7 @@
     "nextCase": "Cas suivant",
     "judge": {
       "prompt": "Traits aux Blancs. Candidate : {{move}}!? Un sacrifice de pièce est sur la table — jugez-le avant de le jouer.",
+      "promptBlack": "Trait aux Noirs. Candidate : {{move}}!? Un sacrifice de pièce est sur la table — jugez-le avant de le jouer.",
       "optBrilliant": "!! Brillant — ça marche",
       "optBrilliantSub": "Un sacrifice sain : le meilleur coup, et accepter ne sauve pas les Noirs",
       "optSound": "Sain, mais ordinaire",
@@ -39,7 +40,12 @@
       "revealGreatTitle": "! Excellent — sain, mais vous gagniez déjà",
       "revealGreatBody": "Regardez d8 : la dame noire a disparu — vous étiez déjà complètement gagnant avant le sacrifice (le classifieur exige moins de 97 % pour dire brillant). Le sacrifice reste le coup le plus fort, donc il est excellent ; mais comparez le premier cas, où la dame en d8 signifiait que vous ne gagniez pas encore. Cette différence d’une pièce est toute la leçon : comptez le matériel avant de juger le coup.",
       "revealBlunderTitle": "?? Malsain — les gardes tiennent",
-      "revealBlunderBody": "Avec un cavalier en f6 et une tour derrière le pion en h8, deux gardes couvrent h7 : après …Rxh7 la fourchette du cavalier n’échange que vers une pièce perdue et l’attaque meurt. Un sacrifice qui échoue au test de solidité est une gaffe, aussi courageux qu’il paraisse."
+      "revealBlunderBody": "Avec un cavalier en f6 et une tour derrière le pion en h8, deux gardes couvrent h7 : après …Rxh7 la fourchette du cavalier n’échange que vers une pièce perdue et l’attaque meurt. Un sacrifice qui échoue au test de solidité est une gaffe, aussi courageux qu’il paraisse.",
+      "revealMinedBrilliantTitle": "!! Brillant — le sacrifice fonctionne",
+      "revealMinedSoundTitle": "! Correct — mais déjà gagnant",
+      "revealMinedSoundBody": "{{move}} est le meilleur coup — le sacrifice tient. Mais la position était déjà gagnante avant ({{winBefore}} %) : il ne demande aucun courage. Correct — pas brillant.",
+      "revealMinedBlunderTitle": "?? Insoutenable — le sacrifice échoue",
+      "revealMinedBlunderBody": "{{move}} ne fonctionne pas. La pièce peut simplement être prise, et l’attaque ne compense pas : le meilleur jeu coûte au sacrifiant {{margin}} points de chances de gain. Un sacrifice qui échoue au test de solidité est une erreur, si courageux soit-il."
     },
     "find": {
       "prompt": "Traits aux Blancs — trouvez le coup brillant. Un seul coup décide de l’attaque.",

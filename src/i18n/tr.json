@@ -27,6 +27,7 @@
     "nextCase": "Sonraki durum",
     "judge": {
       "prompt": "Beyaz oynar. Aday: {{move}}!? Masada bir taş fedası var — oynamadan önce yargıla.",
+      "promptBlack": "Siyah oynar. Aday: {{move}}!? Masada bir taş fedası var — oynamadan önce yargıla.",
       "optBrilliant": "!! Parlak — işe yarıyor",
       "optBrilliantSub": "Sağlam bir feda: en iyi hamle ve kabul etmek Siyah'ı kurtarmıyor",
       "optSound": "Sağlam ama sıradan",
@@ -39,7 +40,12 @@
       "revealGreatTitle": "! Büyük — sağlam ama zaten kazanıyordun",
       "revealGreatBody": "d8'e bak: siyah vezir yok — fedadan önce zaten tamamen kazanıyordun (sınıflandırıcı parlak demek için %97 altında ister). Feda hâlâ en güçlü hamle, bu yüzden büyük; ama ilk örnekle karşılaştır: orada d8'deki vezir henüz kazanmadığın anlamına geliyordu. Tek taşlık bu fark bütün derstir: hamleyi yargılamadan önce materyali say.",
       "revealBlunderTitle": "?? Çürük — bekçiler tutuyor",
-      "revealBlunderBody": "f6'da bir at ve h8'de piyonun arkasında bir kale ile iki bekçi h7'yi koruyor: …Rxh7 sonrası at çatalları sadece kaybedilmiş bir takasa giriyor ve saldırı ölüyor. Sağlamlık testinden geçemeyen bir feda, ne kadar cesur görünürse görünsün, hatadır."
+      "revealBlunderBody": "f6'da bir at ve h8'de piyonun arkasında bir kale ile iki bekçi h7'yi koruyor: …Rxh7 sonrası at çatalları sadece kaybedilmiş bir takasa giriyor ve saldırı ölüyor. Sağlamlık testinden geçemeyen bir feda, ne kadar cesur görünürse görünsün, hatadır.",
+      "revealMinedBrilliantTitle": "!! Parlak — feda işe yarıyor",
+      "revealMinedSoundTitle": "! Sağlam — ama zaten kazanıyordun",
+      "revealMinedSoundBody": "{{move}} buradaki en iyi hamle — feda geçerli. Ama konum zaten kazanıyordu (%{{winBefore}}), yani cesaret gerektirmiyor: sağlam, parlak değil.",
+      "revealMinedBlunderTitle": "?? Geçersiz — feda başarısız",
+      "revealMinedBlunderBody": "{{move}} işe yaramıyor. Taş basitçe alınabilir ve saldırı telafi etmiyor: en iyi oyun, feda edene %{{margin}} kazanma şansına mal oluyor. Sağlamlık testini geçemeyen bir feda, ne kadar cesur görünürse görünsün hatadır."
     },
     "find": {
       "prompt": "Beyaz oynar — parlak hamleyi bul. Saldırıyı tek hamle belirler.",

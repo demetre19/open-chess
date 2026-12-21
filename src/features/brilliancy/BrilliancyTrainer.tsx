@@ -4,9 +4,9 @@ import { Chess } from 'chess.js'
 import { CaretLeft, CaretRight, Lightbulb } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
-import { FIND_PUZZLES, JUDGE_CASES, applyUci, formatLine, lineFens } from './data'
+import { FIND_PUZZLES, JUDGE_CASES, applyUci, formatLine, lineFens, type JudgeCase, type JudgeVerdict } from './data'
 import { harvestBrilliancies, type HarvestedBrilliancy } from './harvest'
-import { loadMinedBrilliancies, type MinedBrilliancy } from './mined'
+import { loadMinedBrilliancies, loadMinedJudgeCases, type MinedBrilliancy, type MinedJudgeCase } from './mined'
 import { ENGINEER_CANDIDATE, engineerFen, engineerVerdict, type EngineerState } from './engineer'
 
 type Mode = 'judge' | 'find' | 'engineer'
@@ -20,46 +20,161 @@ type FindItem =
 
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
 
-function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
+/** One judge case at runtime: the curated teaching cases and the mined ones share this shape. */
+type JudgeItem = {
+  kind: 'curated' | 'mined'
+  id: string
+  fen: string
+  candidate: string
+  candidateSan: string
+  line: string[]
+  correctKey: 'brilliant' | 'sound' | 'blunder'
+  focusSquare?: string
+  /** Curated cases resolve their reveal through the static per-verdict keys. */
+  verdict?: JudgeVerdict
+  /** Mined cases carry the measured numbers their reveal templates interpolate. */
+  winBefore?: number
+  margin?: number | null
+}
+
+const curatedItem = (c: JudgeCase): JudgeItem => ({
+  kind: 'curated',
+  id: c.id,
+  fen: c.fen,
+  candidate: c.candidate,
+  candidateSan: c.candidateSan,
+  line: c.line,
+  correctKey: c.verdict === 'great' ? 'sound' : c.verdict,
+  focusSquare: c.focusSquare,
+  verdict: c.verdict,
+})
+
+type JudgePools = Record<'brilliant' | 'sound' | 'blunder', JudgeItem[]> & {
+  cursor: Record<'brilliant' | 'sound' | 'blunder', number>
+}
+
+/** Mined cases grouped by verdict: the rotation draws one class at random, in rating order within it. */
+function buildJudgePools(mined: MinedBrilliancy[], cases: MinedJudgeCase[]): JudgePools {
+  const fromCase = (c: MinedJudgeCase): JudgeItem => ({
+    kind: 'mined',
+    id: `mj-${c.id}`,
+    fen: c.fen,
+    candidate: c.candidate,
+    candidateSan: c.candidateSan,
+    line: c.line,
+    correctKey: c.verdict,
+    winBefore: c.winBefore,
+    margin: c.margin,
+  })
+  return {
+    brilliant: mined.map((b): JudgeItem => ({
+      kind: 'mined',
+      id: `mb-${b.id}`,
+      fen: b.fen,
+      candidate: b.solution,
+      candidateSan: b.san,
+      line: b.line,
+      correctKey: 'brilliant',
+      winBefore: b.winBefore,
+      margin: b.gap,
+    })),
+    sound: cases.filter((c) => c.verdict === 'sound').map(fromCase),
+    blunder: cases.filter((c) => c.verdict === 'blunder').map(fromCase),
+    cursor: { brilliant: 0, sound: 0, blunder: 0 },
+  }
+}
+
+function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mined: MinedBrilliancy[]; judgeCases: MinedJudgeCase[] }) {
   const { t } = useTranslation()
-  const [idx, setIdx] = useState(0)
+  const [item, setItem] = useState<JudgeItem>(() => curatedItem(JUDGE_CASES[0]))
   const [picked, setPicked] = useState<string | null>(null)
   const [step, setStep] = useState(0)
-  const c = JUDGE_CASES[idx]
-  const correctKey: string = c.verdict === 'great' ? 'sound' : c.verdict
+  // the curated teaching cases always come first, in their fixed order; this is the next one to show
+  const curatedNext = useRef(1)
+  const pools = useMemo(() => buildJudgePools(mined, judgeCases), [mined, judgeCases])
+  const correctKey: string = item.correctKey
   const options: { key: string; title: string; sub: string }[] = [
     { key: 'brilliant', title: t('brilliancy.judge.optBrilliant'), sub: t('brilliancy.judge.optBrilliantSub') },
     { key: 'sound', title: t('brilliancy.judge.optSound'), sub: t('brilliancy.judge.optSoundSub') },
     { key: 'blunder', title: t('brilliancy.judge.optBlunder'), sub: t('brilliancy.judge.optBlunderSub') },
   ]
-  const fens = useMemo(() => lineFens(c.fen, c.line), [c])
-  const fen = picked && step > 0 ? fens[step - 1] : c.fen
+  const side: 'w' | 'b' = item.fen.split(' ')[1] === 'b' ? 'b' : 'w'
+  const fens = useMemo(() => lineFens(item.fen, item.line), [item])
+  const fen = picked && step > 0 ? fens[step - 1] : item.fen
   // memoized: Board bails out on shallow prop equality, and a fresh Map every render would defeat it.
   // Before the verdict the candidate is marked; while stepping, the move just played.
   const highlights = useMemo(() => {
-    const uci = picked && step > 0 ? c.line[step - 1] : c.candidate
+    const uci = picked && step > 0 ? item.line[step - 1] : item.candidate
     const map = new Map<string, string>([
       [uci.slice(0, 2), 'hint-from'],
       [uci.slice(2, 4), 'hint-to'],
     ])
     // the didactic anchor, kept distinct from the move pair: the square the reveal text inspects
-    if (picked && c.focusSquare) map.set(c.focusSquare, 'right')
+    if (picked && item.focusSquare) map.set(item.focusSquare, 'right')
     return map
-  }, [c, picked, step])
-  const shownLine = useMemo(() => formatLine(c.fen, c.line.slice(0, step)), [c, step])
+  }, [item, picked, step])
+  const shownLine = useMemo(() => formatLine(item.fen, item.line.slice(0, step)), [item, step])
+  const revealTitle =
+    item.kind === 'curated'
+      ? t(`brilliancy.judge.reveal${cap(item.verdict ?? 'brilliant')}Title` as never)
+      : t(`brilliancy.judge.revealMined${cap(item.correctKey)}Title` as never)
+  const revealBody = (() => {
+    if (item.kind === 'curated') return t(`brilliancy.judge.reveal${cap(item.verdict ?? 'brilliant')}Body` as never)
+    if (item.correctKey === 'brilliant')
+      return t(item.margin === null ? 'brilliancy.find.bodyMinedPlain' : 'brilliancy.find.bodyMined', {
+        move: item.candidateSan,
+        winBefore: item.winBefore,
+        gap: item.margin,
+      })
+    return t(`brilliancy.judge.revealMined${cap(item.correctKey)}Body` as never, {
+      move: item.candidateSan,
+      winBefore: item.winBefore,
+      margin: item.margin,
+    })
+  })()
   const pick = (key: string) => {
     if (picked) return
     setPicked(key)
     // the candidate goes on the board at once: the line is what follows it
     setStep(1)
-    onAttempt(`judge-${c.id}`, key === correctKey)
+    onAttempt(`judge-${item.id}`, key === correctKey)
+  }
+  const advance = () => {
+    setPicked(null)
+    setStep(0)
+    if (curatedNext.current < JUDGE_CASES.length) {
+      setItem(curatedItem(JUDGE_CASES[curatedNext.current]))
+      curatedNext.current += 1
+      return
+    }
+    const classes = (['brilliant', 'sound', 'blunder'] as const).filter((k) => pools[k].length)
+    if (!classes.length) {
+      // the mined files have not arrived yet (or failed to load): wrap the curated teaching cases
+      curatedNext.current = 1
+      setItem(curatedItem(JUDGE_CASES[0]))
+      return
+    }
+    // a random verdict class each time — a fixed rotation would make the answer predictable;
+    // within a class the cases come in rating order, easiest first
+    let cls = classes[Math.floor(Math.random() * classes.length)]
+    let next = pools[cls][pools.cursor[cls] % pools[cls].length]
+    if (next.fen.split(' ').slice(0, 2).join(' ') === item.fen.split(' ').slice(0, 2).join(' ')) {
+      // the same position with a different candidate back to back reads as a mistake, not a lesson
+      pools.cursor[cls] += 1
+      cls = classes[Math.floor(Math.random() * classes.length)]
+      next = pools[cls][pools.cursor[cls] % pools[cls].length]
+    }
+    pools.cursor[cls] += 1
+    setItem(next)
   }
   return (
     <div className="flex flex-col gap-4">
       <Panel className="p-4">
-        <p className="text-sm text-fg-2">{t('brilliancy.judge.prompt', { move: c.candidateSan })}</p>
+        <p className="text-sm text-fg-2">
+          {t(side === 'b' ? 'brilliancy.judge.promptBlack' : 'brilliancy.judge.prompt', { move: item.candidateSan })}
+        </p>
         <div className="mt-3">
-          <Board fen={fen} orientation="w" movable="none" highlights={highlights} />
+          <Board fen={fen} orientation={side} movable="none" highlights={highlights} />
         </div>
       </Panel>
       <div className="flex flex-col gap-2">
@@ -89,8 +204,8 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
       </div>
       {picked && (
         <Panel className="p-4" data-testid="judge-reveal">
-          <h2 className="text-base font-extrabold">{t(`brilliancy.judge.reveal${cap(c.verdict)}Title` as never)}</h2>
-          <p className="mt-2 text-sm text-fg-2">{t(`brilliancy.judge.reveal${cap(c.verdict)}Body` as never)}</p>
+          <h2 className="text-base font-extrabold">{revealTitle}</h2>
+          <p className="mt-2 text-sm text-fg-2">{revealBody}</p>
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.judge.lineLabel')}</p>
           <div className="mt-2 flex items-center gap-2">
             <button
@@ -104,14 +219,14 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
               <CaretLeft size={18} weight="bold" aria-hidden />
             </button>
             <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="judge-line-step">
-              {step}/{c.line.length}
+              {step}/{item.line.length}
             </span>
             <button
               type="button"
               className="btn btn-icon"
               aria-label={t('common.next')}
               data-testid="judge-line-next"
-              disabled={step >= c.line.length}
+              disabled={step >= item.line.length}
               onClick={() => setStep(step + 1)}
             >
               <CaretRight size={18} weight="bold" aria-hidden />
@@ -120,16 +235,7 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
               {shownLine}
             </span>
           </div>
-          <button
-            type="button"
-            data-testid="judge-next"
-            className="btn btn-primary mt-4 w-full"
-            onClick={() => {
-              setPicked(null)
-              setStep(0)
-              setIdx((idx + 1) % JUDGE_CASES.length)
-            }}
-          >
+          <button type="button" data-testid="judge-next" className="btn btn-primary mt-4 w-full" onClick={advance}>
             {t('brilliancy.nextCase')}
           </button>
         </Panel>
@@ -374,6 +480,8 @@ export default function BrilliancyTrainer() {
   const [harvested, setHarvested] = useState<HarvestedBrilliancy[]>([])
   // the volume pool: brilliancies mined offline from the app's Lichess puzzle set, as a rating ladder
   const [mined, setMined] = useState<MinedBrilliancy[]>([])
+  // the judge pool: sound and unsound sacrifices mined in the same offline pass
+  const [judgeCases, setJudgeCases] = useState<MinedJudgeCase[]>([])
   useEffect(() => {
     let live = true
     harvestBrilliancies()
@@ -384,6 +492,11 @@ export default function BrilliancyTrainer() {
     loadMinedBrilliancies()
       .then((m) => {
         if (live) setMined(m)
+      })
+      .catch(() => {})
+    loadMinedJudgeCases()
+      .then((j) => {
+        if (live) setJudgeCases(j)
       })
       .catch(() => {})
     return () => {
@@ -421,7 +534,7 @@ export default function BrilliancyTrainer() {
           ]}
         />
         <div className="mt-4">
-          {mode === 'judge' && <JudgeDrill onAttempt={attempt} />}
+          {mode === 'judge' && <JudgeDrill onAttempt={attempt} mined={mined} judgeCases={judgeCases} />}
           {mode === 'find' && <FindDrill onAttempt={attempt} harvested={harvested} mined={mined} />}
           {mode === 'engineer' && <EngineerDrill />}
         </div>

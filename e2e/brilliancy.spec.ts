@@ -139,6 +139,45 @@ test('find: the mined pool extends the drill after the curated puzzles', async (
   expect(id).toBeTruthy()
 })
 
+test('judge: after the curated cases the mined rotation serves all three verdicts', async ({ page }) => {
+  // deterministic-ish rotation: the mocked rolls cycle brilliant -> sound -> blunder whatever the phase,
+  // and classifying by the candidate SAN makes the test immune to phase shifts from other random consumers
+  await page.addInitScript(() => {
+    const rs = [0.01, 0.5, 0.99]
+    let i = 0
+    Math.random = () => rs[i++ % rs.length]
+  })
+  const { Chess } = await import('chess.js')
+  const sanOf = (fen: string, uci: string) => new Chess(fen).move({ from: uci.slice(0, 2), to: uci.slice(2, 4), promotion: uci[4] }).san
+  const findRows = JSON.parse(readFileSync('public/data/brilliancy/find.json', 'utf8')) as [string, string, string, string, number, number, number | null][]
+  const judgeRows = JSON.parse(readFileSync('public/data/brilliancy/judge.json', 'utf8')) as [string, string, string, 's' | 'b', string, number, number, number | null][]
+  const classOf = new Map<string, 'brilliant' | 'sound' | 'blunder'>()
+  for (const r of findRows.filter((r) => r[6] === null || r[6] >= 8).slice(0, 6)) classOf.set(sanOf(r[1], r[2]), 'brilliant')
+  for (const r of judgeRows.filter((r) => r[3] === 's').slice(0, 6)) classOf.set(sanOf(r[1], r[2]), 'sound')
+  for (const r of judgeRows.filter((r) => r[3] === 'b').slice(0, 6)) classOf.set(sanOf(r[1], r[2]), 'blunder')
+  const expectedText = { brilliant: 'real sacrifice', sound: 'already winning', blunder: 'does not work' } as const
+  await page.goto('/#/puzzles/brilliancy')
+  await expect(page.getByTestId('judge-option-brilliant')).toBeVisible()
+  const seen = new Set<string>()
+  // the walk is timing-independent: while the mined files are still loading the drill wraps the curated
+  // cases, so keep advancing until a candidate matches a mined row, then verify each verdict class once
+  for (let iter = 0; iter < 14 && seen.size < 3; iter++) {
+    const body = await page.locator('body').innerText()
+    const candidate = body.match(/Candidate: (\S+?)!\?/)?.[1]
+    const cls = candidate ? classOf.get(candidate) : undefined
+    if (!cls) {
+      await page.getByTestId('judge-option-brilliant').click()
+      await page.getByTestId('judge-next').click()
+      continue
+    }
+    await page.getByTestId(`judge-option-${cls}`).click()
+    await expect(page.getByTestId('judge-reveal')).toContainText(expectedText[cls])
+    seen.add(cls)
+    if (seen.size < 3) await page.getByTestId('judge-next').click()
+  }
+  expect([...seen].sort()).toEqual(['blunder', 'brilliant', 'sound'])
+})
+
 test('find: a wrong move shows feedback and does not solve', async ({ page }) => {
   await page.goto('/#/puzzles/brilliancy')
   await page.getByRole('radio', { name: 'Find it' }).click()

@@ -27,6 +27,7 @@
     "nextCase": "Siguiente caso",
     "judge": {
       "prompt": "Juegan las blancas. Candidata: {{move}}!? Hay un sacrificio de pieza sobre la mesa: júzgalo antes de jugarlo.",
+      "promptBlack": "Juegan las negras. Candidata: {{move}}!? Hay un sacrificio de pieza sobre la mesa: júzgalo antes de jugarlo.",
       "optBrilliant": "!! Brillante: funciona",
       "optBrilliantSub": "Un sacrificio correcto: la mejor jugada, y aceptar no salva a las negras",
       "optSound": "Correcto, pero ordinario",
@@ -39,7 +40,12 @@
       "revealGreatTitle": "! Grande: correcto, pero ya ibas ganando",
       "revealGreatBody": "Mira d8: la dama negra ya no está — ya estabas ganando por completo antes del sacrificio (el clasificador exige menos del 97% para llamar brillante a una jugada). El sacrificio sigue siendo la jugada más fuerte, así que es grande; pero compara el primer caso, donde la dama en d8 significaba que aún no ganabas. Esa diferencia de una pieza es toda la lección: cuenta el material antes de juzgar la jugada.",
       "revealBlunderTitle": "?? Incorrecto: los defensores aguantan",
-      "revealBlunderBody": "Con un caballo en f6 y una torre tras el peón en h8, dos defensores cubren h7: tras …Rxh7 el tenedor del caballo solo cambia a un intercambio perdido y el ataque muere. Un sacrificio que falla la prueba de corrección es un error grave, por valiente que parezca."
+      "revealBlunderBody": "Con un caballo en f6 y una torre tras el peón en h8, dos defensores cubren h7: tras …Rxh7 el tenedor del caballo solo cambia a un intercambio perdido y el ataque muere. Un sacrificio que falla la prueba de corrección es un error grave, por valiente que parezca.",
+      "revealMinedBrilliantTitle": "!! Brillante — el sacrificio funciona",
+      "revealMinedSoundTitle": "! Correcto — pero ya ganabas",
+      "revealMinedSoundBody": "{{move}} es la mejor jugada: el sacrificio se sostiene. Pero la posición ya era ganadora antes ({{winBefore}}%), así que no pide valentía: correcta, no brillante.",
+      "revealMinedBlunderTitle": "?? Insostenible — el sacrificio falla",
+      "revealMinedBlunderBody": "{{move}} no funciona. La pieza se puede tomar sin más, y el ataque no compensa: la mejor defensa cuesta al bando que se sacrifica {{margin}} puntos de probabilidad de victoria. Un sacrificio que no supera la prueba de solidez es un error, por valiente que parezca."
     },
     "find": {
       "prompt": "Juegan las blancas: encuentra la jugada brillante. Una jugada decide el ataque.",

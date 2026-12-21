@@ -27,6 +27,7 @@
     "nextCase": "Następny przypadek",
     "judge": {
       "prompt": "Ruch białych. Kandydat: {{move}}!? Na stole jest poświęcenie figury — oceń je, zanim je zagrasz.",
+      "promptBlack": "Ruch czarnych. Kandydat: {{move}}!? Na stole jest poświęcenie figury — oceń je, zanim je zagrasz.",
       "optBrilliant": "!! Błyskotliwy — działa",
       "optBrilliantSub": "Zdrowy poświęcenie: najlepszy ruch, a przyjęcie nie ratuje czarnych",
       "optSound": "Zdrowy, ale zwyczajny",
@@ -39,7 +40,12 @@
       "revealGreatTitle": "! Świetny — zdrowy, ale już wygrywałeś",
       "revealGreatBody": "Spójrz na d8: czarnego hetmana nie ma — przed ofiarą byłeś już całkowicie wygrany (klasyfikator wymaga poniżej 97%, by ruch nazwać błyskotliwym). Ofiara wciąż jest najsilniejszym ruchem, więc jest świetna; ale porównaj pierwszy przypadek, gdzie hetman na d8 oznaczał, że jeszcze nie wygrywałeś. Ta różnica jednej figury to cała lekcja: policz materiał przed oceną ruchu.",
       "revealBlunderTitle": "?? Niezdrowy — strażnicy trzymają",
-      "revealBlunderBody": "Z koniem na f6 i wieżą za pionem na h8 dwaj strażnicy kryją h7: po …Rxh7 widły konia wymieniają tylko do przegranej wymiany, a atak umiera. Poświęcenie, które nie przechodzi testu poprawności, jest błędem — jakkolwiek odważnie wygląda."
+      "revealBlunderBody": "Z koniem na f6 i wieżą za pionem na h8 dwaj strażnicy kryją h7: po …Rxh7 widły konia wymieniają tylko do przegranej wymiany, a atak umiera. Poświęcenie, które nie przechodzi testu poprawności, jest błędem — jakkolwiek odważnie wygląda.",
+      "revealMinedBrilliantTitle": "!! Błyskotliwe — poświęcenie działa",
+      "revealMinedSoundTitle": "! Poprawne — ale wygrywałeś już wcześniej",
+      "revealMinedSoundBody": "{{move}} to najlepszy ruch — poświęcenie się broni. Ale pozycja była już wygrana wcześniej ({{winBefore}}%), więc nie wymaga odwagi: poprawne, nie błyskotliwe.",
+      "revealMinedBlunderTitle": "?? Niepoprawne — poświęcenie zawodzi",
+      "revealMinedBlunderBody": "{{move}} nie działa. Figurę można po prostu zbić, a atak nie rekompensuje straty: najlepsza gra kosztuje poświęcającego {{margin}} punktów szans na zwycięstwo. Poświęcenie, które nie przechodzi próby poprawności, to błąd — choćby wyglądało dzielnie."
     },
     "find": {
       "prompt": "Ruch białych — znajdź błyskotliwy ruch. Jeden ruch decyduje o ataku.",

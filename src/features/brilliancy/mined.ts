@@ -58,3 +58,70 @@ export function loadMinedBrilliancies(): Promise<MinedBrilliancy[]> {
   }
   return cache
 }
+
+/**
+ * A Judge-drill case mined by the same offline pass. Rows in judge.json:
+ * [id, fen, candidateUci, verdict, lineMovesSpaceJoined, rating, winBefore, margin]
+ * verdict 's' — the sacrifice is best but the mover was already winning (winBefore >= 97);
+ * verdict 'b' — a sac-shaped move in a brilliant position that the engine refutes,
+ * with margin the win% it costs against best play. winBefore is always the mover's win%
+ * before the candidate. Brilliant verdicts are not stored here: the drill reuses find.json rows.
+ */
+export interface MinedJudgeCase {
+  id: string
+  fen: string
+  candidate: string
+  candidateSan: string
+  verdict: 'sound' | 'blunder'
+  line: string[]
+  rating: number
+  winBefore: number
+  margin: number | null
+}
+
+type JudgeRow = [string, string, string, 's' | 'b', string, number, number, number | null]
+
+let judgeCache: Promise<MinedJudgeCase[]> | null = null
+
+/** Same delivery contract as the Find pool: fetched once, invalid rows dropped silently. */
+export function loadMinedJudgeCases(): Promise<MinedJudgeCase[]> {
+  if (!judgeCache) {
+    judgeCache = fetch(`${import.meta.env.BASE_URL}data/brilliancy/judge.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`)
+        return r.json()
+      })
+      .then((rows: JudgeRow[]) => {
+        const out: MinedJudgeCase[] = []
+        for (const [id, fen, candidate, verdict, lineStr, rating, winBefore, margin] of rows) {
+          try {
+            if (verdict !== 's' && verdict !== 'b') continue
+            const c = new Chess(fen)
+            const move = c.move({ from: candidate.slice(0, 2), to: candidate.slice(2, 4), promotion: candidate[4] })
+            if (!move) continue
+            const line = lineStr.split(' ')
+            if (line[0] !== candidate || line.length < 2) continue
+            out.push({
+              id,
+              fen,
+              candidate,
+              candidateSan: move.san,
+              verdict: verdict === 's' ? 'sound' : 'blunder',
+              line,
+              rating,
+              winBefore,
+              margin,
+            })
+          } catch {
+            continue
+          }
+        }
+        return out
+      })
+      .catch(() => {
+        judgeCache = null
+        return []
+      })
+  }
+  return judgeCache
+}

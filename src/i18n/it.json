@@ -27,6 +27,7 @@
     "nextCase": "Caso successivo",
     "judge": {
       "prompt": "Tocca al Bianco. Candidata: {{move}}!? Un sacrificio di pezzo è sul tavolo: giudicalo prima di giocarlo.",
+      "promptBlack": "Tocca al Nero. Candidata: {{move}}!? Un sacrificio di pezzo è sul tavolo: giudicalo prima di giocarlo.",
       "optBrilliant": "!! Brillante — funziona",
       "optBrilliantSub": "Un sacrificio corretto: la mossa migliore, e accettare non salva il Nero",
       "optSound": "Corretto, ma ordinario",
@@ -39,7 +40,12 @@
       "revealGreatTitle": "! Grande — corretto, ma stavi già vincendo",
       "revealGreatBody": "Guarda d8: la donna nera non c’è più — eri già completamente in vantaggio prima del sacrificio (il classificatore richiede sotto il 97% per dire brillante). Il sacrificio resta la mossa più forte, quindi è grande; ma confronta il primo caso, dove la donna in d8 significava che non stavi ancora vincendo. Quella differenza di un pezzo è tutta la lezione: conta il materiale prima di giudicare la mossa.",
       "revealBlunderTitle": "?? Scorretto — le guardie tengono",
-      "revealBlunderBody": "Con un cavallo in f6 e una torre dietro il pedone in h8, due guardie coprono h7: dopo …Rxh7 l’inforcata del cavallo scambia solo verso un pezzo perso e l’attacco muore. Un sacrificio che fallisce il test di correttezza è un errore grave, per quanto coraggioso sembri."
+      "revealBlunderBody": "Con un cavallo in f6 e una torre dietro il pedone in h8, due guardie coprono h7: dopo …Rxh7 l’inforcata del cavallo scambia solo verso un pezzo perso e l’attacco muore. Un sacrificio che fallisce il test di correttezza è un errore grave, per quanto coraggioso sembri.",
+      "revealMinedBrilliantTitle": "!! Brillante — il sacrificio funziona",
+      "revealMinedSoundTitle": "! Corretto — ma già vinto",
+      "revealMinedSoundBody": "{{move}} è la mossa migliore: il sacrificio regge. Ma la posizione era già vinta prima ({{winBefore}}%), quindi non chiede coraggio: corretta, non brillante.",
+      "revealMinedBlunderTitle": "?? Insostenibile — il sacrificio fallisce",
+      "revealMinedBlunderBody": "{{move}} non funziona. Il pezzo può essere semplicemente preso e l’attacco non compensa: il gioco migliore costa a chi sacrifica {{margin}} punti di probabilità di vittoria. Un sacrificio che non supera la prova di solidità è un errore, per quanto coraggioso sembri."
     },
     "find": {
       "prompt": "Tocca al Bianco: trova la mossa brillante. Una mossa decide l’attacco.",
