@@ -145,8 +145,6 @@ export default function PuzzlesHub() {
           }
         />
 
-        <MistakeThemes />
-
         <ModeRow
           to="/puzzles/daily"
           icon={<AppIcon name="daily" size={22} />}
@@ -226,6 +224,9 @@ export default function PuzzlesHub() {
         <CurriculumGrid />
 
         <MoreThemes />
+
+        {/* loads asynchronously and can be tall: below everything it can never shift a tap target */}
+        <MistakeThemes />
       </div>
     </div>
   )

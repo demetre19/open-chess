@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Target } from '@phosphor-icons/react'
 import { Panel } from '../../ui/kit'
-import { mistakeThemeCounts, type MistakeThemeCount } from './mistakeThemes'
+import { mistakeThemeCounts } from './mistakes'
+import type { MistakeThemeCount } from './mistakeThemes'
 import { THEMES } from './puzzlesData'
 
 /** The learner's recurring mistake themes from reviewed games, each with targeted training. */

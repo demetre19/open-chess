@@ -1,12 +1,12 @@
-import { db, type GameRow, type PuzzleAttemptRow } from '../../db/db'
-import type { Quality } from '../review/classify'
+import { db, kvGet, kvSet, type GameRow, type PuzzleAttemptRow } from '../../db/db'
+import { BAD_QUALITIES, type Quality } from '../review/classify'
 import { parseGame } from '../review/analyze'
 import type { Puzzle } from './puzzlesData'
 import { Chess } from 'chess.js'
 import { sharedEngine, type Score } from '../../engine/engine'
 import { playUci } from '../../chess/util'
 import { mistakeSchedule, type MemorySchedule } from './mistakeSchedule'
-import { themeOfPly, type MistakeTheme } from './mistakeThemes'
+import { themeOfPly, type MistakeTheme, type MistakeThemeCount } from './mistakeThemes'
 import { reviewedUserGames } from '../../db/games'
 
 export interface MistakePuzzle extends Puzzle {
@@ -30,39 +30,101 @@ export interface ScheduledMistake extends MistakePuzzle {
 
 const BAD: Quality[] = ['blunder', 'miss', 'mistake']
 
+interface Extraction {
+  /** the id:updatedAt pairs of the games this was extracted from — a hit means nothing relevant changed */
+  fingerprint: string
+  puzzles: MistakePuzzle[]
+  counts: MistakeThemeCount[]
+}
+
+/**
+ * One pass over the reviewed games producing both the puzzles and the theme counts: parsing a
+ * game with chess.js is the expensive part, so no move is ever replayed twice. Counting follows
+ * countMistakeThemes (every bad move, inaccuracies included); puzzles follow mistakesFromGame
+ * (inaccuracies and truncated reviews cannot be drilled, so they build no puzzle).
+ */
+function extractMistakes(games: GameRow[]): { puzzles: MistakePuzzle[]; counts: MistakeThemeCount[] } {
+  const counts = new Map<MistakeTheme, number>()
+  const puzzles: MistakePuzzle[] = []
+  for (const game of [...games].sort((a, b) => b.date - a.date)) {
+    const review = game.review
+    if (!review || !game.userColor) continue
+    let parsed: ReturnType<typeof parseGame>
+    try {
+      parsed = parseGame(game.pgn)
+    } catch {
+      continue
+    }
+    for (const m of review.moves) {
+      if (m.color !== game.userColor || !BAD_QUALITIES.includes(m.quality)) continue
+      const theme = themeOfPly(review, parsed.fens, m.ply)
+      counts.set(theme, (counts.get(theme) ?? 0) + 1)
+      if (!BAD.includes(m.quality) || !m.bestUci || m.ply < 2) continue
+      // puzzles start one move earlier: the opponent's move is the setup, as in the Lichess set
+      puzzles.push({
+        id: `m:${game.id}:${m.ply}`,
+        fen: parsed.fens[m.ply - 2],
+        moves: [parsed.moves[m.ply - 2].uci, m.bestUci],
+        rating: 0,
+        themes: [],
+        gameId: game.id,
+        san: m.san,
+        bestSan: playUci(new Chess(parsed.fens[m.ply - 1]), m.bestUci)?.san ?? m.bestSan ?? '',
+        playedUci: parsed.moves[m.ply - 1].uci,
+        theme,
+        quality: m.quality,
+        opponent: game.userColor === 'w' ? game.black : game.white,
+      })
+    }
+  }
+  return { puzzles, counts: [...counts.entries()].map(([theme, count]) => ({ theme, count })).sort((a, b) => b.count - a.count) }
+}
+
 /**
  * Exercises from the user's own reviewed games: the position after the opponent's move,
  * where the user went wrong, and the engine's best move as the answer.
  */
 export function mistakesFromGame(game: GameRow): MistakePuzzle[] {
-  const review = game.review
-  if (!review || !game.userColor) return []
-  let parsed: ReturnType<typeof parseGame>
-  try {
-    parsed = parseGame(game.pgn)
-  } catch {
-    return []
-  }
-  const out: MistakePuzzle[] = []
-  for (const m of review.moves) {
-    if (m.color !== game.userColor || !BAD.includes(m.quality) || !m.bestUci || m.ply < 2) continue
-    // puzzles start one move earlier: the opponent's move is the setup, as in the Lichess set
-    out.push({
-      id: `m:${game.id}:${m.ply}`,
-      fen: parsed.fens[m.ply - 2],
-      moves: [parsed.moves[m.ply - 2].uci, m.bestUci],
-      rating: 0,
-      themes: [],
-      gameId: game.id,
-      san: m.san,
-      bestSan: playUci(new Chess(parsed.fens[m.ply - 1]), m.bestUci)?.san ?? m.bestSan ?? '',
-      playedUci: parsed.moves[m.ply - 1].uci,
-      theme: themeOfPly(review, parsed.fens, m.ply),
-      quality: m.quality,
-      opponent: game.userColor === 'w' ? game.black : game.white,
-    })
-  }
-  return out
+  return extractMistakes([game]).puzzles
+}
+
+const EXTRACTION_KEY = 'mistakeExtraction-v1'
+
+async function loadExtraction(): Promise<Extraction> {
+  const games = await reviewedUserGames()
+  // exact rather than hashed: a false hit would serve stale puzzles until the next review
+  const fingerprint = games.map((g) => `${g.id}:${g.updatedAt}`).sort().join('|')
+  const cached = await kvGet<Extraction | null>(EXTRACTION_KEY, null)
+  if (cached?.fingerprint === fingerprint) return cached
+  const fresh: Extraction = { fingerprint, ...extractMistakes(games) }
+  await kvSet(EXTRACTION_KEY, fresh)
+  return fresh
+}
+
+// the hub asks twice at once (theme panel and due count): one computation serves both
+let inflight: Promise<Extraction> | null = null
+
+/**
+ * The extracted mistakes of the reviewed games, cached in kv: reviews never change once written,
+ * so the expensive replay of every game happens once per new review instead of once per visit.
+ */
+export function mistakeExtraction(): Promise<Extraction> {
+  inflight ??= loadExtraction().then(
+    (x) => {
+      inflight = null
+      return x
+    },
+    (e) => {
+      inflight = null
+      throw e
+    },
+  )
+  return inflight
+}
+
+/** The learner's most common mistake themes across all reviewed games, worst first. */
+export async function mistakeThemeCounts(): Promise<MistakeThemeCount[]> {
+  return (await mistakeExtraction()).counts
 }
 
 /** Whether a puzzle is on today's list: due for review, or never tried. */
@@ -72,17 +134,12 @@ const TURN: Record<MemorySchedule['status'], number> = { due: 0, new: 1, upcomin
 
 /** All of them: the ones due for review first, then the new ones; within each, worst first. */
 export async function mistakePuzzles(now = Date.now()): Promise<ScheduledMistake[]> {
-  const [games, attempts] = await Promise.all([
-    reviewedUserGames(),
-    db.puzzleAttempts.where('mode').equals('mistakes').toArray(),
-  ])
+  const [ext, attempts] = await Promise.all([mistakeExtraction(), db.puzzleAttempts.where('mode').equals('mistakes').toArray()])
   const byPuzzle = new Map<string, PuzzleAttemptRow[]>()
   for (const a of attempts) byPuzzle.set(a.puzzleId, [...(byPuzzle.get(a.puzzleId) ?? []), a])
   const solved = new Set(attempts.filter((a) => a.solved && !a.deleted).map((a) => a.puzzleId))
   const rank = (q: Quality) => BAD.indexOf(q)
-  return games
-    .sort((a, b) => b.date - a.date)
-    .flatMap(mistakesFromGame)
+  return ext.puzzles
     .map((p) => ({ ...p, schedule: mistakeSchedule(byPuzzle.get(p.id) ?? [], now) }))
     .sort((a, b) => TURN[a.schedule.status] - TURN[b.schedule.status] || Number(solved.has(a.id)) - Number(solved.has(b.id)) || rank(a.quality) - rank(b.quality))
 }
@@ -137,19 +194,36 @@ export async function isGoodAlternative(fen: string, uci: string, bestUci: strin
   return best !== null && goodEnough(best, alt)
 }
 
+const VERDICTS_KEY = 'mistakeVerdicts-v1'
+
 /**
  * Drops blunder-labelled puzzles whose played move checks out at search depth after all:
  * a review cut short can brand a winning move a blunder and store a weaker "best" move,
- * so the strongest claim is re-verified before it is offered as a lesson.
+ * so the strongest claim is re-verified before it is offered as a lesson. Verdicts are kept
+ * in kv keyed by the moves they belong to: two depth-14 searches per blunder are far too
+ * slow to run again on every visit, and a re-reviewed game changes the key on its own.
  */
 export async function verifyMistakePuzzles(list: ScheduledMistake[]): Promise<ScheduledMistake[]> {
+  const verdicts = await kvGet<Record<string, boolean>>(VERDICTS_KEY, {})
   const out: ScheduledMistake[] = []
+  let changed = false
   for (const p of list) {
     if (p.quality !== 'blunder' || !p.playedUci) {
       out.push(p)
       continue
     }
-    if (!(await isGoodAlternative(p.fen, p.playedUci, p.moves[1]))) out.push(p)
+    const key = `${p.id}:${p.playedUci}:${p.moves[1]}`
+    const known = verdicts[key]
+    if (known === false) continue
+    if (known === true) {
+      out.push(p)
+      continue
+    }
+    const valid = !(await isGoodAlternative(p.fen, p.playedUci, p.moves[1]))
+    verdicts[key] = valid
+    changed = true
+    if (valid) out.push(p)
   }
+  if (changed) await kvSet(VERDICTS_KEY, verdicts)
   return out
 }
