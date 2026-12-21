@@ -6,6 +6,7 @@ import { Board } from '../../board/Board'
 import { PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
 import { FIND_PUZZLES, JUDGE_CASES, applyUci, formatLine, lineFens } from './data'
 import { harvestBrilliancies, type HarvestedBrilliancy } from './harvest'
+import { loadMinedBrilliancies, type MinedBrilliancy } from './mined'
 import { ENGINEER_CANDIDATE, engineerFen, engineerVerdict, type EngineerState } from './engineer'
 
 type Mode = 'judge' | 'find' | 'engineer'
@@ -15,6 +16,7 @@ type Attempt = (id: string, correct: boolean) => void
 type FindItem =
   | { kind: 'curated'; id: string; fen: string; solution: string; line: string[]; bodyKey: 'gift' | 'fork' }
   | { kind: 'harvested'; id: string; fen: string; solution: string; line: string[]; harvest: HarvestedBrilliancy }
+  | { kind: 'mined'; id: string; fen: string; solution: string; line: string[]; mined: MinedBrilliancy }
 
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
 
@@ -136,7 +138,7 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
   )
 }
 
-function FindDrill({ onAttempt, harvested }: { onAttempt: Attempt; harvested: HarvestedBrilliancy[] }) {
+function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harvested: HarvestedBrilliancy[]; mined: MinedBrilliancy[] }) {
   const { t } = useTranslation()
   const [idx, setIdx] = useState(0)
   const [hintUsed, setHintUsed] = useState(false)
@@ -148,8 +150,9 @@ function FindDrill({ onAttempt, harvested }: { onAttempt: Attempt; harvested: Ha
     () => [
       ...FIND_PUZZLES.map((x): FindItem => ({ kind: 'curated', id: x.id, fen: x.fen, solution: x.solution, line: x.line, bodyKey: x.bodyKey })),
       ...harvested.map((h): FindItem => ({ kind: 'harvested', id: h.id, fen: h.fen, solution: h.solution, line: h.line, harvest: h })),
+      ...mined.map((m): FindItem => ({ kind: 'mined', id: m.id, fen: m.fen, solution: m.solution, line: m.line, mined: m })),
     ],
-    [harvested],
+    [harvested, mined],
   )
   const p = pool[idx % pool.length]
   const side: 'w' | 'b' = p.fen.split(' ')[1] === 'b' ? 'b' : 'w'
@@ -225,7 +228,13 @@ function FindDrill({ onAttempt, harvested }: { onAttempt: Attempt; harvested: Ha
                   winBefore: p.harvest.winBefore,
                   gap: p.harvest.gap,
                 })
-              : t(`brilliancy.find.body${cap(p.bodyKey)}` as never)}
+              : p.kind === 'mined'
+                ? t(p.mined.gap === null ? 'brilliancy.find.bodyMinedPlain' : 'brilliancy.find.bodyMined', {
+                    move: p.mined.san,
+                    winBefore: p.mined.winBefore,
+                    gap: p.mined.gap,
+                  })
+                : t(`brilliancy.find.body${cap(p.bodyKey)}` as never)}
           </p>
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.find.lineLabel')}</p>
           <div className="mt-2 flex items-center gap-2">
@@ -363,11 +372,18 @@ export default function BrilliancyTrainer() {
   const [mode, setMode] = useState<Mode>('judge')
   // the personal pool: brilliant moves saved from the user's own reviewed games, appended after the curated set
   const [harvested, setHarvested] = useState<HarvestedBrilliancy[]>([])
+  // the volume pool: brilliancies mined offline from the app's Lichess puzzle set, as a rating ladder
+  const [mined, setMined] = useState<MinedBrilliancy[]>([])
   useEffect(() => {
     let live = true
     harvestBrilliancies()
       .then((h) => {
         if (live) setHarvested(h.items)
+      })
+      .catch(() => {})
+    loadMinedBrilliancies()
+      .then((m) => {
+        if (live) setMined(m)
       })
       .catch(() => {})
     return () => {
@@ -406,7 +422,7 @@ export default function BrilliancyTrainer() {
         />
         <div className="mt-4">
           {mode === 'judge' && <JudgeDrill onAttempt={attempt} />}
-          {mode === 'find' && <FindDrill onAttempt={attempt} harvested={harvested} />}
+          {mode === 'find' && <FindDrill onAttempt={attempt} harvested={harvested} mined={mined} />}
           {mode === 'engineer' && <EngineerDrill />}
         </div>
       </div>

@@ -46,6 +46,8 @@
       "promptBlack": "Black to move — find the brilliant move. One move decides the attack.",
       "bodyHarvested": "From your game against {{opponent}}. {{move}} is a real sacrifice — the piece can simply be taken — yet the engine measures it {{gap}}% clear of any other move, and you were not already winning ({{winBefore}}%). That conjunction is what makes a move brilliant.",
       "bodyHarvestedPlain": "From your game against {{opponent}}. {{move}} is a real sacrifice — the piece can simply be taken — yet the engine confirms it is the best move, and you were not already winning ({{winBefore}}%). That conjunction is what makes a move brilliant.",
+      "bodyMined": "{{move}} is a real sacrifice — the piece can simply be taken — yet the engine measures it {{gap}}% clear of any other move, and the position was not already winning ({{winBefore}}%). That conjunction is what makes a move brilliant.",
+      "bodyMinedPlain": "{{move}} is a real sacrifice — the piece can simply be taken — yet the engine confirms it is the best move, and the position was not already winning ({{winBefore}}%). That conjunction is what makes a move brilliant.",
       "hint": "Hint — piece",
       "hintUsed": "Hint used (− first try)",
       "wrongTry": "That move does not work. Calculate the opponent's best reply before trying again.",
