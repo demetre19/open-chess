@@ -25,6 +25,8 @@ Before calling something done: `lint`, `test` and `typecheck` pass, and `e2e` to
 
 **Live site = chess.massiveorganic.com.au** (own Apache host `massiveorganic.com.au`, docroot `/var/www/chess.massiveorganic.com.au`): publish = `npm run build` + `rsync -az --delete dist/ massiveorganic.com.au:/var/www/chess.massiveorganic.com.au/` per [docs/manual-deploy.md](docs/manual-deploy.md). GitHub is the git remote/fork PR queue only — do not rely on GitHub Pages/Actions for the live site.
 
+The box also runs the **backup relay** behind `/xfer` (since `b058182`): `server/xferd.py` as the hardened systemd unit `chess-xfer` (dynamic user, isolated `/var/lib/private/chess-xfer` store, five-minute TTL, destructive reads), proxied by the chess TLS vhost — the only dynamic endpoint; everything else stays static. It is not part of `dist/` and the rsync deploy never touches it; full setup/update notes in [docs/manual-deploy.md](docs/manual-deploy.md).
+
 The `data:*` scripts (openings, puzzles, avatars, sounds) regenerate data in `public/data` and `src/assets` by downloading whole databases. Run them only when that is the task.
 
 ## Project rules
