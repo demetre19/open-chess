@@ -6,7 +6,7 @@ import { db, SYNC_TABLES, type SyncRow } from '../db/db'
 import { mergeRow } from './merge'
 import { readBackupClones } from './backup'
 import { serialRunner } from './runner'
-import { backupSettings, settingsPatch, useSettings } from '../settings'
+import { backupSettings, settingsPatch, shouldApplySettings, settingsAt, useSettings } from '../settings'
 import { confirmSheet, toast } from '../ui/kit'
 
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
@@ -271,9 +271,11 @@ function clearDeviceState() {
 /** Full local backup as JSON (works without an account): live rows, clones and settings, without the Lichess token. */
 export async function exportBackup(): Promise<string> {
   const out: Record<string, unknown[]> = {}
-  for (const name of SYNC_TABLES) out[name] = await table(name).filter((r) => !r.deleted).toArray()
+  // tombstones travel too: a deletion is newer information than the row it removed, and the
+  // merge below gives it the same last-write-wins treatment as everything else
+  for (const name of SYNC_TABLES) out[name] = await table(name).toArray()
   // clones are local only (never synced), so the backup is the only copy that travels
-  return JSON.stringify({ app: 'open-chess', version: 1, exportedAt: Date.now(), tables: out, clones: await db.clones.toArray(), settings: backupSettings() })
+  return JSON.stringify({ app: 'open-chess', version: 1, exportedAt: Date.now(), settingsAt: settingsAt(), tables: out, clones: await db.clones.toArray(), settings: backupSettings() })
 }
 
 /** Restores a backup in one transaction (a bad file changes nothing); newer local rows are kept. */
@@ -294,19 +296,29 @@ export async function importBackup(json: string) {
     await db.clones.bulkPut(clones.filter((c, i) => !localClones[i] || localClones[i]!.createdAt < c.createdAt))
     for (const [name, list] of rows) {
       const local = await table(name).bulkGet(list.map((r) => r.id))
+      // the same merge the live sync runs: newer always wins, progress never moves backwards,
+      // a newer deletion beats older content and never the other way round
       const write = list.flatMap((row, i) => {
-        const l = local[i]
-        if (!l || l.updatedAt < row.updatedAt) return [row]
-        // deleted here after the backup was made: restoring means bringing it back, so it must beat the tombstone
-        if (l.deleted && !row.deleted) return [{ ...row, updatedAt: Date.now() }]
-        return []
+        const merged = mergeRow(name, local[i] ?? undefined, row)
+        return merged ? [merged] : []
       })
       await table(name).bulkPut(write)
     }
   })
   // older backups have no settings; the token, if any, never came from a file
-  const settings = useSettings.getState()
-  settings.set(settingsPatch(parsed.settings, settings))
+  const backupAt = typeof (parsed as { settingsAt?: unknown }).settingsAt === 'number' ? ((parsed as { settingsAt?: number }).settingsAt as number) : 0
+  const localAt = settingsAt()
+  if (shouldApplySettings(backupAt, localAt)) {
+    const settings = useSettings.getState()
+    settings.set(settingsPatch(parsed.settings, settings))
+    // the applied settings are the backup's, so the stamp is the backup's: a newer local change
+    // afterwards must still win, and re-importing the same copy must not look newer than it is
+    try {
+      if (backupAt) localStorage.setItem('oc-settings-at', String(backupAt))
+    } catch {
+      /* storage unavailable */
+    }
+  }
   // restored rows keep their old updatedAt, which can be below the push cursor: push everything once
   runner.invalidate()
   localStorage.removeItem(PUSH_KEY)

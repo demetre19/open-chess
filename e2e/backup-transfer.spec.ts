@@ -33,20 +33,25 @@ async function seed(page: Page, store: string, rows: object[]) {
   )
 }
 
-async function readKv(page: Page, id: string) {
-  return page.evaluate(async (id) => {
-    const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const req = indexedDB.open('open-chess')
-      req.onsuccess = () => resolve(req.result)
-      req.onerror = () => reject(req.error)
-    })
-    return new Promise((resolve, reject) => {
-      const rq = db.transaction('kv', 'readonly').objectStore('kv').get(id)
-      rq.onsuccess = () => resolve(rq.result)
-      rq.onerror = () => reject(rq.error)
-    })
-  }, id)
+async function readRow(page: Page, store: string, id: string) {
+  return page.evaluate(
+    async ({ store, id }) => {
+      const db = await new Promise<IDBDatabase>((resolve, reject) => {
+        const req = indexedDB.open('open-chess')
+        req.onsuccess = () => resolve(req.result)
+        req.onerror = () => reject(req.error)
+      })
+      return new Promise((resolve, reject) => {
+        const rq = db.transaction(store, 'readonly').objectStore(store).get(id)
+        rq.onsuccess = () => resolve(rq.result)
+        rq.onerror = () => reject(rq.error)
+      })
+    },
+    { store, id },
+  )
 }
+
+const readKv = (page: Page, id: string) => readRow(page, 'kv', id)
 
 /** Seeds a marker row and copies the transfer link of the profile that holds it. */
 async function makeLink(page: Page) {
@@ -96,4 +101,44 @@ test('garbage in the paste box is rejected without changing anything', async ({ 
   await page.locator('[data-testid="backup-paste-input"]').fill('total garbage')
   await page.locator('[data-testid="backup-paste-restore"]').click()
   await expect(page.locator('#backup [role="alert"]')).toBeVisible()
+})
+
+test('newer always wins: rows never regress and deletions travel with their timestamp', async ({ page, browser }) => {
+  // device A: an older live row, a newer tombstone, and an older live row doomed to lose to B's tombstone
+  await page.goto('/')
+  await seed(page, 'games', [
+    { id: 'keep-newer', updatedAt: 1000, pgn: 'a-version' },
+    { id: 'delete-propagates', updatedAt: 2000, deleted: true },
+    { id: 'not-resurrected', updatedAt: 1000, pgn: 'a-version' },
+  ])
+  await page.goto('/#/profile')
+  await page.locator('[data-testid="backup-copy-link"]').click()
+  await expect(page.locator('[data-testid="backup-copy-link"]')).toBeEnabled()
+  const link = await page.evaluate(() => navigator.clipboard.readText())
+
+  // device B: the same rows one step ahead or behind, arranged so each merge direction is tested
+  const other = await (browser as Browser).newPage()
+  try {
+    await other.goto('/')
+    await seed(other, 'games', [
+      { id: 'keep-newer', updatedAt: 2000, pgn: 'b-version' },
+      { id: 'delete-propagates', updatedAt: 1000, pgn: 'b-version' },
+      { id: 'not-resurrected', updatedAt: 2000, deleted: true },
+    ])
+    await other.goto(link)
+    await other.waitForURL(/#\/profile/, { timeout: 15000 })
+
+    // B's newer row survives A's older copy
+    const kept = (await readRow(other, 'games', 'keep-newer')) as { pgn?: string }
+    expect(kept?.pgn).toBe('b-version')
+    // A's newer deletion removes B's older live copy
+    const gone = (await readRow(other, 'games', 'delete-propagates')) as { deleted?: boolean }
+    expect(gone?.deleted).toBe(true)
+    // A's older live row does not resurrect what B deleted later
+    const dead = (await readRow(other, 'games', 'not-resurrected')) as { deleted?: boolean; pgn?: string }
+    expect(dead?.deleted).toBe(true)
+    expect(dead?.pgn).toBeUndefined()
+  } finally {
+    await other.close()
+  }
 })
