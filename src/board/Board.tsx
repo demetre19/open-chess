@@ -18,6 +18,7 @@ import { cornerPercent, squareCell, toSide, type BoardSide } from './geometry'
 import { useBoardPrefs } from './useBoardPrefs'
 import { VisionLayer } from './VisionLayer'
 import { addPremove, plyOf, premoveLegal, virtualPlacement, type Premove } from './premoves'
+import { attachBoardMotion } from './motion'
 import { PromotionPicker } from './PromotionPicker'
 import { recordPromotion } from '../features/achievements/achievements'
 
@@ -64,6 +65,7 @@ function BoardView({
 }: BoardProps) {
   const { t } = useTranslation()
   const el = useRef<HTMLDivElement>(null)
+  const fxEl = useRef<HTMLDivElement>(null)
   const api = useRef<Api | null>(null)
   const onMoveRef = useRef(onMove)
   onMoveRef.current = onMove
@@ -161,9 +163,11 @@ function BoardView({
       },
     })
     const stopKnightArrows = bendKnightArrows(el.current)
+    const stopMotion = fxEl.current ? attachBoardMotion(el.current, fxEl.current) : () => {}
     const instance = api.current
     return () => {
       stopKnightArrows()
+      stopMotion()
       // capture this effect's own instance: StrictMode double-mounts, and destroying
       // whatever the ref points at then would kill the live second board, not this one
       instance?.destroy()
@@ -233,6 +237,7 @@ function BoardView({
     <div className={`relative aspect-square w-full select-none ${className}`}>
       {/* chessground rounds the board down to whole pixels per square: centre it so the spare pixels split on both sides */}
       <div ref={el} style={{ position: 'absolute', inset: 0 }} className="[&_cg-container]:left-1/2 [&_cg-container]:-translate-x-1/2" />
+      <div ref={fxEl} className="move-fx-layer" aria-hidden />
       {vision > 0 && <VisionLayer fen={fen} orientation={side} numbers={vision === 2} />}
       {badge && badgePos && <QualityBadge quality={badge.quality} style={badgePos} />}
       {outcome && kings && <OutcomeMarks kings={kings} outcome={outcome} orientation={side} />}

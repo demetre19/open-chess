@@ -452,6 +452,43 @@ html.board-open .mobile-nav {
 .nav-sheet[data-instant]::backdrop {
   transition: none;
 }
+/* arcade piece motion: chessground owns transform, these individual properties compose with it */
+cg-board piece {
+  transition: scale 140ms ease-out;
+}
+.move-fx-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+.move-fx-ring {
+  position: absolute;
+  border-radius: 9999px;
+  border: 5px solid color-mix(in srgb, var(--accent) 55%, white);
+  box-shadow:
+    0 0 7px 2px color-mix(in srgb, var(--accent) 70%, white),
+    inset 0 0 5px 1px color-mix(in srgb, var(--accent) 45%, transparent);
+  opacity: 0;
+  pointer-events: none;
+  animation: move-fx-pulse 380ms ease-out forwards;
+}
+@keyframes move-fx-pulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .move-fx-ring {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .nav-sheet {
     transition-property: opacity;
