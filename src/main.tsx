@@ -26,10 +26,19 @@ if (Capacitor.isNativePlatform()) {
   // a service worker inside the WebView would serve stale assets after an update
   void navigator.serviceWorker?.getRegistrations().then((rs) => rs.forEach((r) => void r.unregister()))
 } else if (import.meta.env.PROD) {
+  // within the boot window the user cannot be mid-game, so a waiting update applies itself: a shell
+  // stuck behind an untapped banner (or a poisoned cache) heals on the next cold start. After the
+  // window the banner asks instead, because a reload would cut a game or a Rush short.
+  const bootAt = Date.now()
+  const BOOT_UPDATE_MS = 15_000
   // registered here rather than from a lazy chunk, so the worker is already there when the page finishes loading
   const update = registerSW({
     immediate: true,
-    onNeedRefresh: () => useUpdate.setState({ apply: () => void update(true) }),
+    onNeedRefresh: () => {
+      const apply = () => void update(true)
+      if (Date.now() - bootAt < BOOT_UPDATE_MS) apply()
+      else useUpdate.setState({ apply })
+    },
     // an installed app can stay open for days: look for a new version when it comes back and every hour
     onRegisteredSW: (_url, reg) => {
       if (!reg) return
