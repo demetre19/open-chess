@@ -243,6 +243,60 @@ test('engineer: removing the guard makes it brilliant and playable', async ({ pa
   await expect(verdict).toContainText('Brilliant')
 })
 
+test('judge: the line can be drilled move by move, with replies automatic', async ({ page }) => {
+  test.setTimeout(90_000)
+  await page.goto('/#/puzzles/brilliancy')
+  // the first case is the curated Greek Gift: the verdict, then drilling its 15-ply line
+  await page.getByTestId('judge-option-brilliant').click()
+  await page.getByTestId('judge-practice').click()
+  const step = page.getByTestId('practice-step')
+  const feedback = page.getByTestId('practice-feedback')
+  await expect(step).toHaveText('0/15')
+  // the board becomes interactive one effect after mount — faster-than-human clicks would be swallowed
+  await page.waitForTimeout(300)
+  // a correct move advances, then the opponent reply lands on its own
+  await move(page, 'd3', 'h7')
+  await expect(step).toHaveText('2/15')
+  // a wrong move is rejected: feedback, no progress, the piece snaps back
+  await move(page, 'a2', 'a3')
+  await expect(feedback).toHaveText('Not the move — try again')
+  await expect(step).toHaveText('2/15')
+  await expect(feedback).toHaveText('')
+  // the rest of the combination, each pair of plies confirmed before the next move
+  const rest: [string, string, string][] = [
+    ['f3', 'g5', '4/15'],
+    ['d1', 'h5', '6/15'],
+    ['h5', 'f7', '8/15'],
+    ['f7', 'h5', '10/15'],
+    ['h5', 'h7', '12/15'],
+    ['h7', 'h8', '14/15'],
+  ]
+  for (const [from, to, expected] of rest) {
+    await move(page, from, to)
+    await expect(step).toHaveText(expected)
+  }
+  await move(page, 'h8', 'g7')
+  await expect(step).toHaveText('15/15')
+  await expect(feedback).toHaveText('Line complete — well done')
+  // stopping returns to the passive stepping controls
+  await page.getByTestId('practice-stop').click()
+  await expect(page.getByTestId('judge-line-step')).toBeVisible()
+})
+
+test('find: drilling is offered after the solve and restarts the line', async ({ page }) => {
+  await page.goto('/#/puzzles/brilliancy')
+  await page.getByRole('radio', { name: 'Find it' }).click()
+  await move(page, 'f3', 'g5')
+  await page.getByTestId('find-practice').click()
+  const step = page.getByTestId('practice-step')
+  await expect(step).toHaveText('0/5')
+  // the board becomes interactive one effect after mount — faster-than-human clicks would be swallowed
+  await page.waitForTimeout(300)
+  // the solution move itself is played again: drilling is the whole line, start to end
+  await move(page, 'f3', 'g5')
+  await expect(step).toHaveText('2/5')
+})
+
 test('trainer opens from a service-worker cached session', async ({ page }) => {
   await page.goto('/#/puzzles/brilliancy')
   await expect(page.getByTestId('judge-option-brilliant')).toBeVisible()
