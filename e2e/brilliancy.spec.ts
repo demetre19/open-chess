@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { test, expect, type Page } from '@playwright/test'
 
 async function clickSquare(page: Page, sq: string, orientation: 'white' | 'black' = 'white') {
@@ -113,6 +114,29 @@ test('find: playing the solution solves, next puzzle advances', async ({ page })
   await page.getByTestId('find-next').click()
   await move(page, 'e5', 'f7')
   await expect(page.getByTestId('find-next')).toBeVisible()
+})
+
+test('find: the mined pool extends the drill after the curated puzzles', async ({ page }) => {
+  // the generated data file ships with the app: row order is the rating ladder the drill follows
+  const rows = JSON.parse(readFileSync('public/data/brilliancy/find.json', 'utf8')) as [string, string, string, string, number, number, number | null][]
+  // the drill drops rows whose margin is too small to be fair — find the first it keeps
+  const kept = rows.find((r) => r[6] === null || r[6] >= 8)!
+  const [id, fen, solution] = kept
+  const orientation = fen.split(' ')[1] === 'b' ? 'black' : 'white'
+  await page.goto('/#/puzzles/brilliancy')
+  await page.getByRole('radio', { name: 'Find it' }).click()
+  await move(page, 'f3', 'g5')
+  await expect(page.getByTestId('find-next')).toBeVisible()
+  await page.getByTestId('find-next').click()
+  await move(page, 'e5', 'f7')
+  await expect(page.getByTestId('find-next')).toBeVisible()
+  await page.getByTestId('find-next').click()
+  // puzzle three is the first mined row: solve it and the explanation names the conjunction
+  await clickSquare(page, solution.slice(0, 2), orientation)
+  await clickSquare(page, solution.slice(2, 4), orientation)
+  await expect(page.getByTestId('find-next')).toBeVisible()
+  await expect(page.locator('body')).toContainText('real sacrifice')
+  expect(id).toBeTruthy()
 })
 
 test('find: a wrong move shows feedback and does not solve', async ({ page }) => {
