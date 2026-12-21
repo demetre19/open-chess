@@ -453,6 +453,9 @@ html.board-open .mobile-nav {
   transition: none;
 }
 /* arcade piece motion: chessground owns transform, these individual properties compose with it */
+cg-board piece {
+  transform-origin: 50% 100%;
+}
 .move-fx-layer {
   position: absolute;
   inset: 0;
@@ -476,7 +479,7 @@ html.board-open .mobile-nav {
 @keyframes move-fx-pulse {
   0% {
     transform: scale(0.6);
-    opacity: 0.7;
+    opacity: 0.45;
   }
   100% {
     transform: scale(1.35);
