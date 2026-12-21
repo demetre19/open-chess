@@ -86,6 +86,14 @@ test('judge: verdict reveal shows the line, next case advances', async ({ page }
   await page.getByTestId('judge-option-brilliant').click()
   await expect(page.getByTestId('judge-reveal')).toBeVisible()
   await expect(page.getByTestId('judge-line')).toContainText('Bxh7+')
+  // the line steps on the board: picking puts the candidate up as move 1 of 15
+  await expect(page.getByTestId('judge-line-step')).toHaveText('1/15')
+  await page.getByTestId('judge-line-next').click()
+  await expect(page.getByTestId('judge-line-step')).toHaveText('2/15')
+  await expect(page.getByTestId('judge-line')).toContainText('Kxh7')
+  await page.getByTestId('judge-line-prev').click()
+  await expect(page.getByTestId('judge-line-step')).toHaveText('1/15')
+  await expect(page.getByTestId('judge-line')).not.toContainText('Kxh7')
   await page.getByTestId('judge-next').click()
   await expect(page.getByTestId('judge-option-brilliant')).toBeEnabled()
   // second case is the guarded blunder: picking brilliant must not be marked correct path again is covered by reveal text

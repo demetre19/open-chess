@@ -1,6 +1,6 @@
 import { Chess, type Square } from 'chess.js'
 import { describe, expect, it } from 'vitest'
-import { FIND_PUZZLES, JUDGE_CASES, applyUci, lineFens, lineSans } from './data'
+import { FIND_PUZZLES, JUDGE_CASES, applyUci, formatLine, lineFens, lineSans } from './data'
 import { ENGINEER_BASE_FEN, ENGINEER_CANDIDATE, engineerFen, engineerVerdict } from './engineer'
 
 describe('engineerVerdict', () => {
@@ -65,5 +65,23 @@ describe('drill data', () => {
     const chess = new Chess(gift.fen)
     for (const uci of gift.line) applyUci(chess, uci)
     expect(chess.isCheckmate()).toBe(true)
+  })
+})
+
+describe('formatLine', () => {
+  const gift = JUDGE_CASES.find((c) => c.id === 'gift')!
+
+  it('increments the move number only after each black reply', () => {
+    expect(formatLine(gift.fen, gift.line.slice(0, 5))).toBe('1. Bxh7+ Kxh7 2. Ng5+ Kg8 3. Qh5')
+  })
+
+  it('leaves mid-line black replies unnumbered', () => {
+    const out = formatLine(gift.fen, gift.line.slice(0, 4))
+    expect(out).toBe('1. Bxh7+ Kxh7 2. Ng5+ Kg8')
+    expect(out).not.toContain('\u2026')
+  })
+
+  it('labels the first move with the ellipsis when the line starts with Black to move', () => {
+    expect(formatLine('4k3/8/8/8/8/8/8/4K3 b - - 0 12', ['e8e7', 'e1e2'])).toBe('12\u2026 Ke7 13. Ke2')
   })
 })

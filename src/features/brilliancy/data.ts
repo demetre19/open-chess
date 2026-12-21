@@ -9,6 +9,8 @@ export interface JudgeCase {
   candidateSan: string
   verdict: JudgeVerdict
   line: string[]
+  /** The square the reveal explanation points at: what actually decides the verdict. */
+  focusSquare?: string
 }
 
 export interface FindPuzzle {
@@ -38,7 +40,7 @@ const GIFT_LINE = [
 export const JUDGE_CASES: JudgeCase[] = [
   { id: 'gift', fen: GIFT_FEN, candidate: 'd3h7', candidateSan: 'Bxh7+', verdict: 'brilliant', line: GIFT_LINE },
   { id: 'guarded', fen: GUARDED_FEN, candidate: 'd3h7', candidateSan: 'Bxh7+', verdict: 'blunder', line: ['d3h7', 'h8h7', 'f3g5', 'g8h8', 'g5h7', 'h8h7'] },
-  { id: 'winning', fen: WINNING_FEN, candidate: 'd3h7', candidateSan: 'Bxh7+', verdict: 'great', line: GIFT_LINE.slice(0, 5) },
+  { id: 'winning', fen: WINNING_FEN, candidate: 'd3h7', candidateSan: 'Bxh7+', verdict: 'great', line: GIFT_LINE.slice(0, 5), focusSquare: 'd8' },
 ]
 
 export const FIND_PUZZLES: FindPuzzle[] = [
@@ -70,13 +72,16 @@ export function formatLine(fen: string, ucis: string[]): string {
   let moveNo = Number(parts[5] ?? 1)
   let white = parts[1] !== 'b'
   return lineSans(fen, ucis)
-    .map((san) => {
+    .map((san, i) => {
       if (white) {
         white = false
         return `${moveNo}. ${san}`
       }
       white = true
-      return `${moveNo}… ${san}`
+      // black's reply carries no number unless the line itself starts with Black to move ("12…")
+      const label = i === 0 ? `${moveNo}… ${san}` : san
+      moveNo += 1
+      return label
     })
     .join(' ')
 }
