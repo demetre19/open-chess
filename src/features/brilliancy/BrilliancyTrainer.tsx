@@ -68,8 +68,12 @@ function PracticeLine({
   const [done, setDone] = useState(false)
   const pz = usePuzzle(puzzle, { setupMove: false, onDone: () => setDone(true) })
   const fens = useMemo(() => lineFens(fen, line), [fen, line])
-  // the hook owns the position; ply progress is derived by matching it against the line
-  const progress = pz.fen === fen ? 0 : fens.indexOf(pz.fen) + 1
+  // the hook owns the position; ply progress is derived by matching it against the line.
+  // sticky: a rejected move leaves the line, and its frozen position must not zero the count
+  const matched = pz.fen === fen ? 0 : fens.indexOf(pz.fen) + 1
+  const lastProgress = useRef(0)
+  if (matched > 0) lastProgress.current = matched
+  const progress = matched > 0 ? matched : lastProgress.current
   const shownLine = useMemo(() => formatLine(fen, line), [fen, line])
   return (
     <div className="mt-3">
