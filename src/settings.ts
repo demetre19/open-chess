@@ -110,7 +110,10 @@ export const useSettings = create<Settings>()(
       sparring: false,
       chatAssistant: false,
       opponentBand: 'masters',
-      set: (patch) => set(patch),
+      set: (patch) => {
+        stampSettings()
+        set(patch)
+      },
     }),
     {
       name: 'oc-settings',
@@ -128,6 +131,37 @@ export const useSettings = create<Settings>()(
  * take the credential with it. The settings value stays the one the UI reads; this key is its
  * durable copy, kept in step by the subscription below.
  */
+/** When the user last changed a setting here; backups carry it so an older copy can never overwrite newer choices. */
+const SETTINGS_AT_KEY = 'oc-settings-at'
+
+function stampSettings() {
+  try {
+    localStorage.setItem(SETTINGS_AT_KEY, String(Date.now()))
+  } catch {
+    /* storage unavailable */
+  }
+}
+
+/** 0 when the user never changed a setting on this device: nothing local to protect. */
+export function settingsAt(): number {
+  try {
+    return Number(localStorage.getItem(SETTINGS_AT_KEY)) || 0
+  } catch {
+    return 0
+  }
+}
+
+/**
+ * Whether a backup's settings may apply here. A device that never changed a setting takes whatever
+ * the backup holds; otherwise only a strictly newer copy wins, so shuttling links back and forth
+ * can never send the user's choices backwards. Backups from before this rule have no stamp and
+ * lose to any local change.
+ */
+export function shouldApplySettings(backupAt: number, localAt: number): boolean {
+  if (localAt === 0) return true
+  return backupAt > localAt
+}
+
 const TOKEN_KEY = 'oc-lichess-token'
 
 function storedToken(): string | null {

@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { backupSettings, detectLang, mergeSettings, preferredSide, settingsPatch, useSettings } from './settings'
+import { backupSettings, detectLang, mergeSettings, preferredSide, settingsPatch, shouldApplySettings, useSettings } from './settings'
 
 describe('settings in backups', () => {
   const current = { ...useSettings.getState(), lichessToken: 'lip_secret' }
@@ -21,6 +21,21 @@ describe('settings in backups', () => {
 
   it('ignores a backup without settings', () => {
     expect(settingsPatch(undefined, current)).toEqual({})
+  })
+})
+
+describe('the settings timestamp rule', () => {
+  it('a device that never changed a setting takes whatever the backup holds', () => {
+    expect(shouldApplySettings(100, 0)).toBe(true)
+    // backups from before the rule carry no stamp: they still apply on a fresh device
+    expect(shouldApplySettings(0, 0)).toBe(true)
+  })
+  it('only a strictly newer copy wins once anything was changed locally', () => {
+    expect(shouldApplySettings(200, 100)).toBe(true)
+    expect(shouldApplySettings(100, 200)).toBe(false)
+    expect(shouldApplySettings(100, 100)).toBe(false)
+    // an unstamped legacy backup can never undo a local choice
+    expect(shouldApplySettings(0, 200)).toBe(false)
   })
 })
 
