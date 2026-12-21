@@ -20,7 +20,7 @@
   },
   "brilliancy": {
     "title": "Allenatore di brillantezze",
-    "score": "{{right}}/{{asked}}",
+    "score": "✓ {{right}}/{{asked}}",
     "modeJudge": "Giudica",
     "modeFind": "Trova",
     "modeEngineer": "Crea",
@@ -45,7 +45,8 @@
       "revealMinedSoundTitle": "! Corretto — ma già vinto",
       "revealMinedSoundBody": "{{move}} è la mossa migliore: il sacrificio regge. Ma la posizione era già vinta prima ({{winBefore}}%), quindi non chiede coraggio: corretta, non brillante.",
       "revealMinedBlunderTitle": "?? Insostenibile — il sacrificio fallisce",
-      "revealMinedBlunderBody": "{{move}} non funziona. Il pezzo può essere semplicemente preso e l’attacco non compensa: il gioco migliore costa a chi sacrifica {{margin}} punti di probabilità di vittoria. Un sacrificio che non supera la prova di solidità è un errore, per quanto coraggioso sembri."
+      "revealMinedBlunderBody": "{{move}} non funziona. Il pezzo può essere semplicemente preso e l’attacco non compensa: il gioco migliore costa a chi sacrifica {{margin}} punti di probabilità di vittoria. Un sacrificio che non supera la prova di solidità è un errore, per quanto coraggioso sembri.",
+      "cases": "{{total}} posizioni"
     },
     "find": {
       "prompt": "Tocca al Bianco: trova la mossa brillante. Una mossa decide l’attacco.",
@@ -61,7 +62,8 @@
       "bodyGift": "Ng5+ dà scacco e copre le case di fuga del re, guadagnando il tempo per Qh5. Le mosse tranquille lasciano consolidare il Nero; gli scacchi non aspettano.",
       "bodyFork": "Nxf7+! sacrifica il cavallo: dopo …Kxf7, Qf3+ vince il re allo scoperto e le altre vie (…Ke6) non salvano il Nero. Accettare e rifiutare perdono.",
       "lineLabel": "Percorri la linea",
-      "nextPuzzle": "Prossimo problema"
+      "nextPuzzle": "Prossimo problema",
+      "position": "Puzzle {{pos}} di {{total}}"
     },
     "engineer": {
       "intro": "Attiva le guardie del Nero. Ottieni una posizione in cui Bxh7+! è davvero brillante — poi giocalo.",

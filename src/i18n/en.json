@@ -20,7 +20,7 @@
   },
   "brilliancy": {
     "title": "Brilliancy trainer",
-    "score": "{{right}}/{{asked}}",
+    "score": "✓ {{right}}/{{asked}}",
     "modeJudge": "Judge it",
     "modeFind": "Find it",
     "modeEngineer": "Engineer it",
@@ -45,7 +45,8 @@
       "revealMinedSoundTitle": "! Sound — correct, but already winning",
       "revealMinedSoundBody": "{{move}} is the best move here — the sacrifice holds up. But the position was already winning before it ({{winBefore}}%), so it asks no courage: sound, not brilliant.",
       "revealMinedBlunderTitle": "?? Unsound — the sacrifice fails",
-      "revealMinedBlunderBody": "{{move}} does not work. The piece can simply be taken, and the attack does not compensate: best play costs the mover {{margin}} points of winning chances. A sacrifice that fails the soundness check is a blunder, however brave it looks."
+      "revealMinedBlunderBody": "{{move}} does not work. The piece can simply be taken, and the attack does not compensate: best play costs the mover {{margin}} points of winning chances. A sacrifice that fails the soundness check is a blunder, however brave it looks.",
+      "cases": "{{total}} positions"
     },
     "find": {
       "prompt": "White to move — find the brilliant move. One move decides the attack.",
@@ -61,7 +62,8 @@
       "bodyGift": "Ng5+ gives check and covers the king's flight squares, buying the tempo for Qh5. Quiet moves let Black consolidate; checks do not wait.",
       "bodyFork": "Nxf7+! sacrifices the knight: after …Kxf7, Qf3+ wins the king into the open and the extra routes (…Ke6) do not save Black. Accepting and declining both lose.",
       "lineLabel": "Step the line",
-      "nextPuzzle": "Next puzzle"
+      "nextPuzzle": "Next puzzle",
+      "position": "Puzzle {{pos}} of {{total}}"
     },
     "engineer": {
       "intro": "Toggle Black's guards. Reach a position where Bxh7+! is genuinely brilliant — then play it.",

@@ -196,6 +196,9 @@ function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mine
         <p className="text-sm text-fg-2">
           {t(side === 'b' ? 'brilliancy.judge.promptBlack' : 'brilliancy.judge.prompt', { move: item.candidateSan })}
         </p>
+        <p className="mt-1 text-right text-xs font-semibold tabular-nums text-fg-3" data-testid="judge-pool">
+          {t('brilliancy.judge.cases', { total: pools.brilliant.length + pools.sound.length + pools.blunder.length + JUDGE_CASES.length })}
+        </p>
         <div className="mt-3" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
           <Board fen={fen} orientation={side} movable="none" highlights={highlights} />
           {picked && (
@@ -328,6 +331,9 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
     <div className="flex flex-col gap-4">
       <Panel className="p-4">
         <p className="text-sm text-fg-2">{t(side === 'b' ? 'brilliancy.find.promptBlack' : 'brilliancy.find.prompt')}</p>
+        <p className="mt-1 text-right text-xs font-semibold tabular-nums text-fg-3" data-testid="find-position">
+          {t('brilliancy.find.position', { pos: (idx % pool.length) + 1, total: pool.length })}
+        </p>
         <div className="mt-3" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
           <Board fen={fen} orientation={side} movable={solved ? 'none' : side} onMove={onMove} highlights={highlights} />
           {solved && (

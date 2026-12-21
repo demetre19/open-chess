@@ -20,7 +20,7 @@
   },
   "brilliancy": {
     "title": "Trener błyskotliwości",
-    "score": "{{right}}/{{asked}}",
+    "score": "✓ {{right}}/{{asked}}",
     "modeJudge": "Oceń",
     "modeFind": "Znajdź",
     "modeEngineer": "Zbuduj",
@@ -45,7 +45,8 @@
       "revealMinedSoundTitle": "! Poprawne — ale wygrywałeś już wcześniej",
       "revealMinedSoundBody": "{{move}} to najlepszy ruch — poświęcenie się broni. Ale pozycja była już wygrana wcześniej ({{winBefore}}%), więc nie wymaga odwagi: poprawne, nie błyskotliwe.",
       "revealMinedBlunderTitle": "?? Niepoprawne — poświęcenie zawodzi",
-      "revealMinedBlunderBody": "{{move}} nie działa. Figurę można po prostu zbić, a atak nie rekompensuje straty: najlepsza gra kosztuje poświęcającego {{margin}} punktów szans na zwycięstwo. Poświęcenie, które nie przechodzi próby poprawności, to błąd — choćby wyglądało dzielnie."
+      "revealMinedBlunderBody": "{{move}} nie działa. Figurę można po prostu zbić, a atak nie rekompensuje straty: najlepsza gra kosztuje poświęcającego {{margin}} punktów szans na zwycięstwo. Poświęcenie, które nie przechodzi próby poprawności, to błąd — choćby wyglądało dzielnie.",
+      "cases": "{{total}} pozycji"
     },
     "find": {
       "prompt": "Ruch białych — znajdź błyskotliwy ruch. Jeden ruch decyduje o ataku.",
@@ -61,7 +62,8 @@
       "bodyGift": "Ng5+ daje szacha i kryje pola ucieczki króla, zyskując tempo na Qh5. Ciche ruchy pozwalają czarnym się skonsolidować; szachy nie czekają.",
       "bodyFork": "Nxf7+! poświęca konia: po …Kxf7 Qf3+ wygrywa króla na otwartej przestrzeni, a pozostałe drogi (…Ke6) nie ratują czarnych. Przyjęcie i odmowa przegrywają.",
       "lineLabel": "Przejdź linię",
-      "nextPuzzle": "Następna zagadka"
+      "nextPuzzle": "Następna zagadka",
+      "position": "Puzzle {{pos}} z {{total}}"
     },
     "engineer": {
       "intro": "Przełącz strażników czarnych. Doprowadź do pozycji, w której Bxh7+! jest naprawdę błyskotliwy — potem go zagraj.",
