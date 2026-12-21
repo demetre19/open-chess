@@ -43,6 +43,9 @@
     },
     "find": {
       "prompt": "Juegan las blancas: encuentra la jugada brillante. Una jugada decide el ataque.",
+      "promptBlack": "Juegan las negras: encuentra la jugada brillante. Una jugada decide el ataque.",
+      "bodyHarvested": "De tu partida contra {{opponent}}. {{move}} es un sacrificio real — la pieza puede ser capturada sin más — pero el motor la mide un {{gap}}% por encima de cualquier otra jugada, y aún no estabas ganando ({{winBefore}}%). Esa conjunción es lo que hace brillante a una jugada.",
+      "bodyHarvestedPlain": "De tu partida contra {{opponent}}. {{move}} es un sacrificio real — la pieza puede ser capturada sin más — pero el motor confirma que es la mejor jugada, y aún no estabas ganando ({{winBefore}}%). Esa conjunción es lo que hace brillante a una jugada.",
       "hint": "Pista: la pieza",
       "hintUsed": "Pista usada (− primer intento)",
       "wrongTry": "Esa jugada no funciona. Calcula la mejor respuesta del rival antes de reintentar.",

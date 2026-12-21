@@ -43,6 +43,9 @@
     },
     "find": {
       "prompt": "Tocca al Bianco: trova la mossa brillante. Una mossa decide l’attacco.",
+      "promptBlack": "Tocca al Nero: trova la mossa brillante. Una mossa decide l’attacco.",
+      "bodyHarvested": "Dalla tua partita contro {{opponent}}. {{move}} è un vero sacrificio — il pezzo può essere semplicemente catturato — eppure per il motore è superiore di un {{gap}}% a qualsiasi altra mossa, e non eri ancora in vantaggio ({{winBefore}}%). Quella congiunzione è ciò che rende brillante una mossa.",
+      "bodyHarvestedPlain": "Dalla tua partita contro {{opponent}}. {{move}} è un vero sacrificio — il pezzo può essere semplicemente catturato — eppure per il motore è la mossa migliore, e non eri ancora in vantaggio ({{winBefore}}%). Quella congiunzione è ciò che rende brillante una mossa.",
       "hint": "Suggerimento: il pezzo",
       "hintUsed": "Suggerimento usato (− primo tentativo)",
       "wrongTry": "Quella mossa non funziona. Calcola la miglior risposta avversaria prima di riprovare.",

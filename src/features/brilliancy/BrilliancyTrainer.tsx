@@ -1,14 +1,20 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
 import { CaretLeft, CaretRight, Lightbulb } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
 import { FIND_PUZZLES, JUDGE_CASES, applyUci, formatLine, lineFens } from './data'
+import { harvestBrilliancies, type HarvestedBrilliancy } from './harvest'
 import { ENGINEER_CANDIDATE, engineerFen, engineerVerdict, type EngineerState } from './engineer'
 
 type Mode = 'judge' | 'find' | 'engineer'
 type Attempt = (id: string, correct: boolean) => void
+
+/** The Find drill pool: the curated teaching puzzles, then the brilliancies saved from the user's games. */
+type FindItem =
+  | { kind: 'curated'; id: string; fen: string; solution: string; line: string[]; bodyKey: 'gift' | 'fork' }
+  | { kind: 'harvested'; id: string; fen: string; solution: string; line: string[]; harvest: HarvestedBrilliancy }
 
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1)
 
@@ -130,7 +136,7 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
   )
 }
 
-function FindDrill({ onAttempt }: { onAttempt: Attempt }) {
+function FindDrill({ onAttempt, harvested }: { onAttempt: Attempt; harvested: HarvestedBrilliancy[] }) {
   const { t } = useTranslation()
   const [idx, setIdx] = useState(0)
   const [hintUsed, setHintUsed] = useState(false)
@@ -138,7 +144,15 @@ function FindDrill({ onAttempt }: { onAttempt: Attempt }) {
   const [solved, setSolved] = useState(false)
   const [wrongTo, setWrongTo] = useState<string | null>(null)
   const [step, setStep] = useState(0)
-  const p = FIND_PUZZLES[idx]
+  const pool = useMemo<FindItem[]>(
+    () => [
+      ...FIND_PUZZLES.map((x): FindItem => ({ kind: 'curated', id: x.id, fen: x.fen, solution: x.solution, line: x.line, bodyKey: x.bodyKey })),
+      ...harvested.map((h): FindItem => ({ kind: 'harvested', id: h.id, fen: h.fen, solution: h.solution, line: h.line, harvest: h })),
+    ],
+    [harvested],
+  )
+  const p = pool[idx % pool.length]
+  const side: 'w' | 'b' = p.fen.split(' ')[1] === 'b' ? 'b' : 'w'
   const fens = useMemo(() => lineFens(p.fen, p.line), [p])
   const fen = solved && step > 0 ? fens[step - 1] : p.fen
   const highlights = useMemo(() => {
@@ -165,7 +179,7 @@ function FindDrill({ onAttempt }: { onAttempt: Attempt }) {
     }
   }
   const nextPuzzle = () => {
-    setIdx((idx + 1) % FIND_PUZZLES.length)
+    setIdx((idx + 1) % pool.length)
     setHintUsed(false)
     setFirstDone(false)
     setSolved(false)
@@ -175,9 +189,9 @@ function FindDrill({ onAttempt }: { onAttempt: Attempt }) {
   return (
     <div className="flex flex-col gap-4">
       <Panel className="p-4">
-        <p className="text-sm text-fg-2">{t('brilliancy.find.prompt')}</p>
+        <p className="text-sm text-fg-2">{t(side === 'b' ? 'brilliancy.find.promptBlack' : 'brilliancy.find.prompt')}</p>
         <div className="mt-3">
-          <Board fen={fen} orientation="w" movable={solved ? 'none' : 'w'} onMove={onMove} highlights={highlights} />
+          <Board fen={fen} orientation={side} movable={solved ? 'none' : side} onMove={onMove} highlights={highlights} />
         </div>
         {!solved && (
           <>
@@ -202,7 +216,17 @@ function FindDrill({ onAttempt }: { onAttempt: Attempt }) {
       {solved && (
         <Panel className="border-l-4 border-accent p-4">
           <h2 className="text-base font-extrabold text-accent">{t('brilliancy.find.solvedTitle')}</h2>
-          <p className="mt-2 text-sm text-fg-2">{t(`brilliancy.find.body${cap(p.bodyKey)}` as never)}</p>
+          <p className="mt-2 text-sm text-fg-2">
+            {p.kind === 'harvested'
+              ? t(p.harvest.gap === null ? 'brilliancy.find.bodyHarvestedPlain' : 'brilliancy.find.bodyHarvested', {
+                  opponent: p.harvest.opponent,
+                  move: p.harvest.san,
+                  net: p.harvest.net,
+                  winBefore: p.harvest.winBefore,
+                  gap: p.harvest.gap,
+                })
+              : t(`brilliancy.find.body${cap(p.bodyKey)}` as never)}
+          </p>
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.find.lineLabel')}</p>
           <div className="mt-2 flex items-center gap-2">
             <button
@@ -337,6 +361,19 @@ function EngineerDrill() {
 export default function BrilliancyTrainer() {
   const { t } = useTranslation()
   const [mode, setMode] = useState<Mode>('judge')
+  // the personal pool: brilliant moves saved from the user's own reviewed games, appended after the curated set
+  const [harvested, setHarvested] = useState<HarvestedBrilliancy[]>([])
+  useEffect(() => {
+    let live = true
+    harvestBrilliancies()
+      .then((h) => {
+        if (live) setHarvested(h.items)
+      })
+      .catch(() => {})
+    return () => {
+      live = false
+    }
+  }, [])
   const [score, setScore] = useState({ asked: 0, right: 0 })
   const counted = useRef<Set<string>>(new Set())
   const attempt: Attempt = (id, correct) => {
@@ -369,7 +406,7 @@ export default function BrilliancyTrainer() {
         />
         <div className="mt-4">
           {mode === 'judge' && <JudgeDrill onAttempt={attempt} />}
-          {mode === 'find' && <FindDrill onAttempt={attempt} />}
+          {mode === 'find' && <FindDrill onAttempt={attempt} harvested={harvested} />}
           {mode === 'engineer' && <EngineerDrill />}
         </div>
       </div>
