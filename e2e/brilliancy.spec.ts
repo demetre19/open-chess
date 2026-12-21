@@ -178,6 +178,34 @@ test('judge: after the curated cases the mined rotation serves all three verdict
   expect([...seen].sort()).toEqual(['blunder', 'brilliant', 'sound'])
 })
 
+test('judge: the line stepper sits under the board and swipe right/left steps it', async ({ page }) => {
+  const swipeBoard = async (dx: number, dy: number) => {
+    await page.locator('cg-board').first().evaluate((el, [ddx, ddy]) => {
+      const r = el.getBoundingClientRect()
+      const x0 = r.left + r.width / 2
+      const y0 = r.top + r.height / 2
+      const mk = (x: number, y: number) => new Touch({ identifier: 1, target: el, clientX: x, clientY: y })
+      el.dispatchEvent(new TouchEvent('touchstart', { touches: [mk(x0, y0)], changedTouches: [mk(x0, y0)], bubbles: true }))
+      el.dispatchEvent(new TouchEvent('touchend', { touches: [], changedTouches: [mk(x0 + ddx, y0 + ddy)], bubbles: true }))
+    }, [dx, dy])
+  }
+  await page.goto('/#/puzzles/brilliancy')
+  await page.getByTestId('judge-option-brilliant').click()
+  await expect(page.getByTestId('judge-line-step')).toHaveText(/^1\//)
+  // directly below the board: stepping is watched on the board without scrolling to it
+  const boardBox = await page.locator('cg-board').first().boundingBox()
+  const stepBox = await page.getByTestId('judge-line-step').boundingBox()
+  expect(stepBox!.y - (boardBox!.y + boardBox!.height)).toBeLessThan(160)
+  // swipe right steps forward, swipe left steps back
+  await swipeBoard(90, 0)
+  await expect(page.getByTestId('judge-line-step')).toHaveText(/^2\//)
+  await swipeBoard(-90, 0)
+  await expect(page.getByTestId('judge-line-step')).toHaveText(/^1\//)
+  // vertical swipes are scrolling, not stepping
+  await swipeBoard(10, 90)
+  await expect(page.getByTestId('judge-line-step')).toHaveText(/^1\//)
+})
+
 test('find: a wrong move shows feedback and does not solve', async ({ page }) => {
   await page.goto('/#/puzzles/brilliancy')
   await page.getByRole('radio', { name: 'Find it' }).click()
