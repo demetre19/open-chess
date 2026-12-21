@@ -20,7 +20,7 @@
   },
   "brilliancy": {
     "title": "Parlak hamle antrenörü",
-    "score": "{{right}}/{{asked}}",
+    "score": "✓ {{right}}/{{asked}}",
     "modeJudge": "Yargıla",
     "modeFind": "Bul",
     "modeEngineer": "İnşa et",
@@ -45,7 +45,8 @@
       "revealMinedSoundTitle": "! Sağlam — ama zaten kazanıyordun",
       "revealMinedSoundBody": "{{move}} buradaki en iyi hamle — feda geçerli. Ama konum zaten kazanıyordu (%{{winBefore}}), yani cesaret gerektirmiyor: sağlam, parlak değil.",
       "revealMinedBlunderTitle": "?? Geçersiz — feda başarısız",
-      "revealMinedBlunderBody": "{{move}} işe yaramıyor. Taş basitçe alınabilir ve saldırı telafi etmiyor: en iyi oyun, feda edene %{{margin}} kazanma şansına mal oluyor. Sağlamlık testini geçemeyen bir feda, ne kadar cesur görünürse görünsün hatadır."
+      "revealMinedBlunderBody": "{{move}} işe yaramıyor. Taş basitçe alınabilir ve saldırı telafi etmiyor: en iyi oyun, feda edene %{{margin}} kazanma şansına mal oluyor. Sağlamlık testini geçemeyen bir feda, ne kadar cesur görünürse görünsün hatadır.",
+      "cases": "{{total}} konum"
     },
     "find": {
       "prompt": "Beyaz oynar — parlak hamleyi bul. Saldırıyı tek hamle belirler.",
@@ -61,7 +62,8 @@
       "bodyGift": "Ng5+ şah çeker ve kralın kaçış karelerini kapar, Qh5 için tempo kazandırır. Sessiz hamleler Siyah'ın toparlanmasına izin verir; şahlar beklemez.",
       "bodyFork": "Nxf7+! atı feda eder: …Kxf7 sonrası Qf3+ açıkta kralı kazanır ve diğer yollar (…Ke6) Siyah'ı kurtarmaz. Kabul de red de kaybeder.",
       "lineLabel": "Hatta ilerle",
-      "nextPuzzle": "Sonraki bulmaca"
+      "nextPuzzle": "Sonraki bulmaca",
+      "position": "Bulmaca {{pos}}/{{total}}"
     },
     "engineer": {
       "intro": "Siyah'ın bekçilerini aç/kapat. Bxh7+!'nin gerçekten parlak olduğu bir konuma gel — sonra oyna.",

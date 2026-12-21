@@ -20,7 +20,7 @@
   },
   "brilliancy": {
     "title": "妙手训练营",
-    "score": "{{right}}/{{asked}}",
+    "score": "✓ {{right}}/{{asked}}",
     "modeJudge": "判断",
     "modeFind": "寻找",
     "modeEngineer": "构造",
@@ -45,7 +45,8 @@
       "revealMinedSoundTitle": "! 成立——但此前已是胜势",
       "revealMinedSoundBody": "{{move}}是此时的最佳着法——弃子成立。但在此之前局面已是胜势（{{winBefore}}%），无需勇气：成立，而非妙手。",
       "revealMinedBlunderTitle": "?? 不成立——弃子失败",
-      "revealMinedBlunderBody": "{{move}}不成立。弃子可以被简单吃掉，攻势不足以补偿：最佳应对让弃子方损失{{margin}}个胜率点。通不过成立性检验的弃子，无论看起来多勇敢，都是失误。"
+      "revealMinedBlunderBody": "{{move}}不成立。弃子可以被简单吃掉，攻势不足以补偿：最佳应对让弃子方损失{{margin}}个胜率点。通不过成立性检验的弃子，无论看起来多勇敢，都是失误。",
+      "cases": "{{total}} 个局面"
     },
     "find": {
       "prompt": "白方走棋——找出妙手。一步定攻守。",
@@ -61,7 +62,8 @@
       "bodyGift": "Ng5+ 将军并封住王的逃格，赢得时间走 Qh5。安静的着法让黑方稳住阵脚；将军可不等。",
       "bodyFork": "Nxf7+! 弃马：……Kxf7 后 Qf3+ 把王赶到开阔地，其他路线（……Ke6）也救不了黑方。接受与拒绝都是输。",
       "lineLabel": "逐步看路线",
-      "nextPuzzle": "下个习题"
+      "nextPuzzle": "下个习题",
+      "position": "谜题 {{pos}}/{{total}}"
     },
     "engineer": {
       "intro": "开关黑方的守卫。构造出 Bxh7+! 真正成为妙手的局面——然后走出来。",

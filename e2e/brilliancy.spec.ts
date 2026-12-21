@@ -206,6 +206,18 @@ test('judge: the line stepper sits under the board and swipe right/left steps it
   await expect(page.getByTestId('judge-line-step')).toHaveText(/^1\//)
 })
 
+test('the drills surface how deep the pools are', async ({ page }) => {
+  const findRows = JSON.parse(readFileSync('public/data/brilliancy/find.json', 'utf8')) as [string, string, string, string, number, number, number | null][]
+  const judgeRows = JSON.parse(readFileSync('public/data/brilliancy/judge.json', 'utf8')) as [string, string, string, 's' | 'b', string, number, number, number | null][]
+  const keptFind = findRows.filter((r) => r[6] === null || r[6] >= 8).length
+  const sound = judgeRows.filter((r) => r[3] === 's').length
+  const blunder = judgeRows.filter((r) => r[3] === 'b').length
+  await page.goto('/#/puzzles/brilliancy')
+  await expect(page.getByTestId('judge-pool')).toHaveText(`${3 + keptFind + sound + blunder} positions`)
+  await page.getByRole('radio', { name: 'Find it' }).click()
+  await expect(page.getByTestId('find-position')).toHaveText(`Puzzle 1 of ${2 + keptFind}`)
+})
+
 test('find: a wrong move shows feedback and does not solve', async ({ page }) => {
   await page.goto('/#/puzzles/brilliancy')
   await page.getByRole('radio', { name: 'Find it' }).click()

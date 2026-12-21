@@ -20,7 +20,7 @@
   },
   "brilliancy": {
     "title": "ブリリアント・トレーナー",
-    "score": "{{right}}/{{asked}}",
+    "score": "✓ {{right}}/{{asked}}",
     "modeJudge": "判定",
     "modeFind": "見つける",
     "modeEngineer": "作る",
@@ -45,7 +45,8 @@
       "revealMinedSoundTitle": "! 健全——ただしすでに勝っている",
       "revealMinedSoundBody": "{{move}}はここでの最善手——捨て駒は成立する。だが局面はすでに勝ちだった（{{winBefore}}%）。勇気は要らない——健全だがブリリアントではない。",
       "revealMinedBlunderTitle": "?? 不成立——捨て駒は敗れる",
-      "revealMinedBlunderBody": "{{move}}は成立しない。駒はただ取られるだけで、攻撃は見合わない——最善の対応で捨てた側は勝率を{{margin}}ポイント失う。健全性テストに落ちる捨て駒は、どれほど勇ましく見えても悪手だ。"
+      "revealMinedBlunderBody": "{{move}}は成立しない。駒はただ取られるだけで、攻撃は見合わない——最善の対応で捨てた側は勝率を{{margin}}ポイント失う。健全性テストに落ちる捨て駒は、どれほど勇ましく見えても悪手だ。",
+      "cases": "{{total}} 局面"
     },
     "find": {
       "prompt": "白の手番——ブリリアントな一手を探せ。一手で攻撃が決まる。",
@@ -61,7 +62,8 @@
       "bodyGift": "Ng5+はチェックでキングの逃げマスを塞ぎ、Qh5へのテンポを稼ぐ。静かな手は黒に立て直しを許す。チェックは待ってくれない。",
       "bodyFork": "Nxf7+!はナイトを捨てる：…Kxf7の後Qf3+でキングを野外に出し、他の逃げ道（…Ke6）も黒を救わない。受けても断っても負けだ。",
       "lineLabel": "変化を辿る",
-      "nextPuzzle": "次の問題"
+      "nextPuzzle": "次の問題",
+      "position": "パズル {{pos}}/{{total}}"
     },
     "engineer": {
       "intro": "黒のガードを切り替えよう。Bxh7+!が本当にブリリアントになる局面を作って——そして打とう。",

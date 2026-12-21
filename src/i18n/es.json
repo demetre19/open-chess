@@ -20,7 +20,7 @@
   },
   "brilliancy": {
     "title": "Entrenador de brillanteces",
-    "score": "{{right}}/{{asked}}",
+    "score": "✓ {{right}}/{{asked}}",
     "modeJudge": "Juzgar",
     "modeFind": "Encontrar",
     "modeEngineer": "Crear",
@@ -45,7 +45,8 @@
       "revealMinedSoundTitle": "! Correcto — pero ya ganabas",
       "revealMinedSoundBody": "{{move}} es la mejor jugada: el sacrificio se sostiene. Pero la posición ya era ganadora antes ({{winBefore}}%), así que no pide valentía: correcta, no brillante.",
       "revealMinedBlunderTitle": "?? Insostenible — el sacrificio falla",
-      "revealMinedBlunderBody": "{{move}} no funciona. La pieza se puede tomar sin más, y el ataque no compensa: la mejor defensa cuesta al bando que se sacrifica {{margin}} puntos de probabilidad de victoria. Un sacrificio que no supera la prueba de solidez es un error, por valiente que parezca."
+      "revealMinedBlunderBody": "{{move}} no funciona. La pieza se puede tomar sin más, y el ataque no compensa: la mejor defensa cuesta al bando que se sacrifica {{margin}} puntos de probabilidad de victoria. Un sacrificio que no supera la prueba de solidez es un error, por valiente que parezca.",
+      "cases": "{{total}} posiciones"
     },
     "find": {
       "prompt": "Juegan las blancas: encuentra la jugada brillante. Una jugada decide el ataque.",
@@ -61,7 +62,8 @@
       "bodyGift": "Ng5+ da jaque y cubre las casillas de huida del rey, ganando el tempo para Qh5. Las jugadas tranquilas dejan consolidar a las negras; los jaques no esperan.",
       "bodyFork": "Nxf7+! sacrifica el caballo: tras …Kxf7, Qf3+ gana al rey en campo abierto y las demás rutas (…Ke6) tampoco salvan a las negras. Aceptar y rechazar pierden.",
       "lineLabel": "Recorre la línea",
-      "nextPuzzle": "Siguiente problema"
+      "nextPuzzle": "Siguiente problema",
+      "position": "Puzzle {{pos}} de {{total}}"
     },
     "engineer": {
       "intro": "Activa los defensores de las negras. Logra una posición donde Bxh7+! sea realmente brillante y luego juégala.",

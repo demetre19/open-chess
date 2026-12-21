@@ -20,7 +20,7 @@
   },
   "brilliancy": {
     "title": "Entraîneur de brillances",
-    "score": "{{right}}/{{asked}}",
+    "score": "✓ {{right}}/{{asked}}",
     "modeJudge": "Juger",
     "modeFind": "Trouver",
     "modeEngineer": "Créer",
@@ -45,7 +45,8 @@
       "revealMinedSoundTitle": "! Correct — mais déjà gagnant",
       "revealMinedSoundBody": "{{move}} est le meilleur coup — le sacrifice tient. Mais la position était déjà gagnante avant ({{winBefore}} %) : il ne demande aucun courage. Correct — pas brillant.",
       "revealMinedBlunderTitle": "?? Insoutenable — le sacrifice échoue",
-      "revealMinedBlunderBody": "{{move}} ne fonctionne pas. La pièce peut simplement être prise, et l’attaque ne compense pas : le meilleur jeu coûte au sacrifiant {{margin}} points de chances de gain. Un sacrifice qui échoue au test de solidité est une erreur, si courageux soit-il."
+      "revealMinedBlunderBody": "{{move}} ne fonctionne pas. La pièce peut simplement être prise, et l’attaque ne compense pas : le meilleur jeu coûte au sacrifiant {{margin}} points de chances de gain. Un sacrifice qui échoue au test de solidité est une erreur, si courageux soit-il.",
+      "cases": "{{total}} positions"
     },
     "find": {
       "prompt": "Traits aux Blancs — trouvez le coup brillant. Un seul coup décide de l’attaque.",
@@ -61,7 +62,8 @@
       "bodyGift": "Ng5+ donne échec et couvre les cases de fuite du roi, gagnant le tempo pour Qh5. Les coups calmes laissent les Noirs se consolider ; les échecs n’attendent pas.",
       "bodyFork": "Nxf7+! sacrifie le cavalier : après …Kxf7, Qf3+ gagne le roi à découvert et les autres routes (…Ke6) ne sauvent pas les Noirs. Accepter et refuser perdent.",
       "lineLabel": "Parcourir la ligne",
-      "nextPuzzle": "Problème suivant"
+      "nextPuzzle": "Problème suivant",
+      "position": "Puzzle {{pos}} sur {{total}}"
     },
     "engineer": {
       "intro": "Activez les gardes des Noirs. Obtenez une position où Bxh7+! est vraiment brillant — puis jouez-le.",
