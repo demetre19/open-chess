@@ -37,47 +37,68 @@ interface Extraction {
   counts: MistakeThemeCount[]
 }
 
+/** Per-game extraction result as stored in the incremental cache. */
+interface GameExtraction {
+  updatedAt: number
+  puzzles: MistakePuzzle[]
+  counts: MistakeThemeCount[]
+}
+
 /**
- * One pass over the reviewed games producing both the puzzles and the theme counts: parsing a
- * game with chess.js is the expensive part, so no move is ever replayed twice. Counting follows
+ * The mistakes of one reviewed game, both the puzzles and the theme counts. Counting follows
  * countMistakeThemes (every bad move, inaccuracies included); puzzles follow mistakesFromGame
  * (inaccuracies and truncated reviews cannot be drilled, so they build no puzzle).
  */
-function extractMistakes(games: GameRow[]): { puzzles: MistakePuzzle[]; counts: MistakeThemeCount[] } {
+function extractGame(game: GameRow): { puzzles: MistakePuzzle[]; counts: MistakeThemeCount[] } {
   const counts = new Map<MistakeTheme, number>()
   const puzzles: MistakePuzzle[] = []
-  for (const game of [...games].sort((a, b) => b.date - a.date)) {
-    const review = game.review
-    if (!review || !game.userColor) continue
-    let parsed: ReturnType<typeof parseGame>
-    try {
-      parsed = parseGame(game.pgn)
-    } catch {
-      continue
-    }
-    for (const m of review.moves) {
-      if (m.color !== game.userColor || !BAD_QUALITIES.includes(m.quality)) continue
-      const theme = themeOfPly(review, parsed.fens, m.ply)
-      counts.set(theme, (counts.get(theme) ?? 0) + 1)
-      if (!BAD.includes(m.quality) || !m.bestUci || m.ply < 2) continue
-      // puzzles start one move earlier: the opponent's move is the setup, as in the Lichess set
-      puzzles.push({
-        id: `m:${game.id}:${m.ply}`,
-        fen: parsed.fens[m.ply - 2],
-        moves: [parsed.moves[m.ply - 2].uci, m.bestUci],
-        rating: 0,
-        themes: [],
-        gameId: game.id,
-        san: m.san,
-        bestSan: playUci(new Chess(parsed.fens[m.ply - 1]), m.bestUci)?.san ?? m.bestSan ?? '',
-        playedUci: parsed.moves[m.ply - 1].uci,
-        theme,
-        quality: m.quality,
-        opponent: game.userColor === 'w' ? game.black : game.white,
-      })
-    }
+  const review = game.review
+  if (!review || !game.userColor) return { puzzles, counts: [] }
+  let parsed: ReturnType<typeof parseGame>
+  try {
+    parsed = parseGame(game.pgn)
+  } catch {
+    return { puzzles, counts: [] }
   }
-  return { puzzles, counts: [...counts.entries()].map(([theme, count]) => ({ theme, count })).sort((a, b) => b.count - a.count) }
+  for (const m of review.moves) {
+    if (m.color !== game.userColor || !BAD_QUALITIES.includes(m.quality)) continue
+    const theme = themeOfPly(review, parsed.fens, m.ply)
+    counts.set(theme, (counts.get(theme) ?? 0) + 1)
+    if (!BAD.includes(m.quality) || !m.bestUci || m.ply < 2) continue
+    // puzzles start one move earlier: the opponent's move is the setup, as in the Lichess set
+    puzzles.push({
+      id: `m:${game.id}:${m.ply}`,
+      fen: parsed.fens[m.ply - 2],
+      moves: [parsed.moves[m.ply - 2].uci, m.bestUci],
+      rating: 0,
+      themes: [],
+      gameId: game.id,
+      san: m.san,
+      bestSan: playUci(new Chess(parsed.fens[m.ply - 1]), m.bestUci)?.san ?? m.bestSan ?? '',
+      playedUci: parsed.moves[m.ply - 1].uci,
+      theme,
+      quality: m.quality,
+      opponent: game.userColor === 'w' ? game.black : game.white,
+    })
+  }
+  return { puzzles, counts: [...counts.entries()].map(([theme, count]) => ({ theme, count })) }
+}
+
+/** Theme counts of several games merged into one worst-first list. */
+function mergeCounts(perGame: MistakeThemeCount[][]): MistakeThemeCount[] {
+  const merged = new Map<MistakeTheme, number>()
+  for (const counts of perGame) for (const { theme, count } of counts) merged.set(theme, (merged.get(theme) ?? 0) + count)
+  return [...merged.entries()].map(([theme, count]) => ({ theme, count })).sort((a, b) => b.count - a.count)
+}
+
+/**
+ * One pass over the reviewed games producing both the puzzles and the theme counts: parsing a
+ * game with chess.js is the expensive part, so no move is ever replayed twice.
+ */
+function extractMistakes(games: GameRow[]): { puzzles: MistakePuzzle[]; counts: MistakeThemeCount[] } {
+  const sorted = [...games].sort((a, b) => b.date - a.date)
+  const parts = sorted.map(extractGame)
+  return { puzzles: parts.flatMap((p) => p.puzzles), counts: mergeCounts(parts.map((p) => p.counts)) }
 }
 
 /**
@@ -88,30 +109,65 @@ export function mistakesFromGame(game: GameRow): MistakePuzzle[] {
   return extractMistakes([game]).puzzles
 }
 
-const EXTRACTION_KEY = 'mistakeExtraction-v1'
+const EXTRACTION_KEY = 'mistakeExtraction-v2'
+const LEGACY_EXTRACTION_KEY = 'mistakeExtraction-v1'
+
+/** A macrotask yield so a long extraction never freezes the screen it was triggered from. */
+const yieldToUi = () => new Promise<void>((resolve) => setTimeout(resolve, 0))
 
 async function loadExtraction(): Promise<Extraction> {
   const games = await reviewedUserGames()
   // exact rather than hashed: a false hit would serve stale puzzles until the next review
   const fingerprint = games.map((g) => `${g.id}:${g.updatedAt}`).sort().join('|')
-  const cached = await kvGet<Extraction | null>(EXTRACTION_KEY, null)
-  if (cached?.fingerprint === fingerprint) return cached
-  const fresh: Extraction = { fingerprint, ...extractMistakes(games) }
-  await kvSet(EXTRACTION_KEY, fresh)
+  // a repeat visit within the session answers from memory: no IndexedDB round-trips at all
+  if (settled?.fingerprint === fingerprint) return settled
+  const cache = await kvGet<{ games: Record<string, GameExtraction> } | null>(EXTRACTION_KEY, null)
+  const perGame = new Map<string, GameExtraction>()
+  const dirty: GameRow[] = []
+  for (const game of games) {
+    const hit = cache?.games[game.id]
+    if (hit && hit.updatedAt === game.updatedAt) perGame.set(game.id, hit)
+    else dirty.push(game)
+  }
+  // only the new or re-reviewed games are replayed; unchanged ones come back from the cache.
+  // One game costs milliseconds, but the first-ever pass over a large library does not:
+  // yield whenever a slice runs long, so the screen stays alive while it crunches.
+  let slice = performance.now()
+  for (const game of dirty) {
+    perGame.set(game.id, { updatedAt: game.updatedAt, ...extractGame(game) })
+    if (performance.now() - slice > 30) {
+      await yieldToUi()
+      slice = performance.now()
+    }
+  }
+  const sorted = [...games].sort((a, b) => b.date - a.date)
+  const parts = sorted.map((g) => perGame.get(g.id)!).filter(Boolean)
+  const fresh: Extraction = {
+    fingerprint,
+    puzzles: parts.flatMap((p) => p.puzzles),
+    counts: mergeCounts(parts.map((p) => p.counts)),
+  }
+  if (dirty.length > 0 || Object.keys(cache?.games ?? {}).length !== games.length || !cache) {
+    await kvSet(EXTRACTION_KEY, { games: Object.fromEntries(perGame) })
+    // the v1 whole-library blob is dead weight in a synced table once v2 exists
+    void db.kv.where('id').equals(LEGACY_EXTRACTION_KEY).modify({ deleted: true }).catch(() => {})
+  }
   return fresh
 }
 
 // the hub asks twice at once (theme panel and due count): one computation serves both
 let inflight: Promise<Extraction> | null = null
+let settled: Extraction | null = null
 
 /**
- * The extracted mistakes of the reviewed games, cached in kv: reviews never change once written,
- * so the expensive replay of every game happens once per new review instead of once per visit.
+ * The extracted mistakes of the reviewed games, cached per game in kv: reviews never change once
+ * written, so only newly reviewed games are ever replayed — the full-library pass happens once.
  */
 export function mistakeExtraction(): Promise<Extraction> {
   inflight ??= loadExtraction().then(
     (x) => {
       inflight = null
+      settled = x
       return x
     },
     (e) => {
