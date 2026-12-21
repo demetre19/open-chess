@@ -8,6 +8,7 @@ import { FIND_PUZZLES, JUDGE_CASES, applyUci, formatLine, lineFens, type JudgeCa
 import { harvestBrilliancies, type HarvestedBrilliancy } from './harvest'
 import { loadMinedBrilliancies, loadMinedJudgeCases, type MinedBrilliancy, type MinedJudgeCase } from './mined'
 import { ENGINEER_CANDIDATE, engineerFen, engineerVerdict, type EngineerState } from './engineer'
+import { usePuzzle, type PuzzleLine } from '../puzzles/usePuzzle'
 
 type Mode = 'judge' | 'find' | 'engineer'
 type Attempt = (id: string, correct: boolean) => void
@@ -40,6 +41,69 @@ function useSwipeSteps(active: boolean, max: number, setStep: (fn: (step: number
       setStep((step) => (dx > 0 ? Math.min(max, step + 1) : Math.max(0, step - 1)))
     },
   }
+}
+
+/**
+ * Drill mode: the solver plays every move of the line and the opponent replies
+ * automatically — the puzzle player with the solver moving first, so a brilliancy
+ * drilled here feels exactly like solving a puzzle. The full line stays visible:
+ * this is practice for understanding, not an exam.
+ */
+function PracticeLine({
+  fen,
+  line,
+  side,
+  label,
+  onStop,
+}: {
+  fen: string
+  line: string[]
+  side: 'w' | 'b'
+  label: string
+  onStop: () => void
+}) {
+  const { t } = useTranslation()
+  const puzzle = useMemo<PuzzleLine>(() => ({ fen, moves: line }), [fen, line])
+  // completed, not solved: a drill finished after wrong-move retries is still a finished drill
+  const [done, setDone] = useState(false)
+  const pz = usePuzzle(puzzle, { setupMove: false, onDone: () => setDone(true) })
+  const fens = useMemo(() => lineFens(fen, line), [fen, line])
+  // the hook owns the position; ply progress is derived by matching it against the line
+  const progress = pz.fen === fen ? 0 : fens.indexOf(pz.fen) + 1
+  const shownLine = useMemo(() => formatLine(fen, line), [fen, line])
+  return (
+    <div className="mt-3">
+      <Board
+        fen={pz.fen}
+        orientation={side}
+        movable={pz.status === 'playing' || pz.status === 'correct' ? side : 'none'}
+        onMove={pz.onMove}
+        lastMove={pz.lastMove}
+        highlights={pz.highlights}
+      />
+      <div className="mt-3">
+        <p className="text-xs font-semibold uppercase tracking-wide text-fg-3">{label}</p>
+        <div className="mt-2 flex items-center gap-2">
+          <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="practice-step">
+            {progress}/{line.length}
+          </span>
+          <span className="font-mono text-sm" data-testid="practice-line">
+            {shownLine}
+          </span>
+        </div>
+        <p
+          className={`mt-2 min-h-5 text-sm font-semibold ${done ? 'text-success-strong' : 'text-danger'}`}
+          aria-live="polite"
+          data-testid="practice-feedback"
+        >
+          {done ? t('brilliancy.practiceDone') : pz.status === 'wrong' ? t('brilliancy.practiceWrong') : ''}
+        </p>
+        <button type="button" data-testid="practice-stop" className="btn mt-1 w-full" onClick={onStop}>
+          {t('brilliancy.practiceStop')}
+        </button>
+      </div>
+    </div>
+  )
 }
 
 /** One judge case at runtime: the curated teaching cases and the mined ones share this shape. */
@@ -111,9 +175,10 @@ function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mine
   const [item, setItem] = useState<JudgeItem>(() => curatedItem(JUDGE_CASES[0]))
   const [picked, setPicked] = useState<string | null>(null)
   const [step, setStep] = useState(0)
+  const [practicing, setPracticing] = useState(false)
   // the curated teaching cases always come first, in their fixed order; this is the next one to show
   const curatedNext = useRef(1)
-  const swipe = useSwipeSteps(!!picked, item.line.length, setStep)
+  const swipe = useSwipeSteps(!!picked && !practicing, item.line.length, setStep)
   const pools = useMemo(() => buildJudgePools(mined, judgeCases), [mined, judgeCases])
   const correctKey: string = item.correctKey
   const options: { key: string; title: string; sub: string }[] = [
@@ -165,6 +230,7 @@ function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mine
   const advance = () => {
     setPicked(null)
     setStep(0)
+    setPracticing(false)
     if (curatedNext.current < JUDGE_CASES.length) {
       setItem(curatedItem(JUDGE_CASES[curatedNext.current]))
       curatedNext.current += 1
@@ -200,8 +266,12 @@ function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mine
           {t('brilliancy.judge.cases', { total: pools.brilliant.length + pools.sound.length + pools.blunder.length + JUDGE_CASES.length })}
         </p>
         <div className="mt-3" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
-          <Board fen={fen} orientation={side} movable="none" highlights={highlights} />
-          {picked && (
+          {picked && practicing ? (
+            <PracticeLine fen={item.fen} line={item.line} side={side} label={t('brilliancy.judge.lineLabel')} onStop={() => setPracticing(false)} />
+          ) : (
+            <Board fen={fen} orientation={side} movable="none" highlights={highlights} />
+          )}
+          {picked && !practicing && (
             // stepping lives directly under the board: the line is watched on the board, not scrolled to
             <div className="mt-3">
               <p className="text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.judge.lineLabel')}</p>
@@ -233,6 +303,9 @@ function JudgeDrill({ onAttempt, mined, judgeCases }: { onAttempt: Attempt; mine
                   {shownLine}
                 </span>
               </div>
+              <button type="button" data-testid="judge-practice" className="btn mt-2 w-full" onClick={() => setPracticing(true)}>
+                {t('brilliancy.practice')}
+              </button>
             </div>
           )}
         </div>
@@ -283,6 +356,7 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
   const [solved, setSolved] = useState(false)
   const [wrongTo, setWrongTo] = useState<string | null>(null)
   const [step, setStep] = useState(0)
+  const [practicing, setPracticing] = useState(false)
   const pool = useMemo<FindItem[]>(
     () => [
       ...FIND_PUZZLES.map((x): FindItem => ({ kind: 'curated', id: x.id, fen: x.fen, solution: x.solution, line: x.line, bodyKey: x.bodyKey })),
@@ -292,7 +366,7 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
     [harvested, mined],
   )
   const p = pool[idx % pool.length]
-  const swipe = useSwipeSteps(solved, p.line.length, setStep)
+  const swipe = useSwipeSteps(solved && !practicing, p.line.length, setStep)
   const side: 'w' | 'b' = p.fen.split(' ')[1] === 'b' ? 'b' : 'w'
   const fens = useMemo(() => lineFens(p.fen, p.line), [p])
   const fen = solved && step > 0 ? fens[step - 1] : p.fen
@@ -326,6 +400,7 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
     setSolved(false)
     setWrongTo(null)
     setStep(0)
+    setPracticing(false)
   }
   return (
     <div className="flex flex-col gap-4">
@@ -335,8 +410,12 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
           {t('brilliancy.find.position', { pos: (idx % pool.length) + 1, total: pool.length })}
         </p>
         <div className="mt-3" onTouchStart={swipe.onTouchStart} onTouchEnd={swipe.onTouchEnd}>
-          <Board fen={fen} orientation={side} movable={solved ? 'none' : side} onMove={onMove} highlights={highlights} />
-          {solved && (
+          {solved && practicing ? (
+            <PracticeLine fen={p.fen} line={p.line} side={side} label={t('brilliancy.find.lineLabel')} onStop={() => setPracticing(false)} />
+          ) : (
+            <Board fen={fen} orientation={side} movable={solved ? 'none' : side} onMove={onMove} highlights={highlights} />
+          )}
+          {solved && !practicing && (
             // stepping lives directly under the board: the line is watched on the board, not scrolled to
             <div className="mt-3">
               <p className="text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.find.lineLabel')}</p>
@@ -368,6 +447,9 @@ function FindDrill({ onAttempt, harvested, mined }: { onAttempt: Attempt; harves
                   {shownLine}
                 </span>
               </div>
+              <button type="button" data-testid="find-practice" className="btn mt-2 w-full" onClick={() => setPracticing(true)}>
+                {t('brilliancy.practice')}
+              </button>
             </div>
           )}
         </div>
