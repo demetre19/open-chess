@@ -49,6 +49,7 @@ const Analysis = timedLazy(() => import('../features/analysis/Analysis'))
 const Games = timedLazy(() => import('../features/profile/Games'))
 const Import = timedLazy(() => import('../features/import/Import'))
 const Profile = timedLazy(() => import('../features/profile/Profile'))
+const RestoreBackup = timedLazy(() => import('../features/profile/RestoreBackup'))
 const SettingsPage = timedLazy(() => import('../features/profile/SettingsPage'))
 
 /** A fresh player per lesson: going back/forward between lessons must not carry the last one's state. */
@@ -146,6 +147,8 @@ export const APP_ROUTES: AppRoute[] = [
   { path: 'practice/lesson/:id', element: () => createElement(PracticeRoute, { kind: 'lesson' }), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },
   { path: 'practice/exam/:id', element: () => createElement(PracticeRoute, { kind: 'exam' }), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },
   { path: 'practice/review', element: () => createElement(PracticeRoute, { kind: 'review' }), title: 'nav.learn', titleFromHeading: true, section: '/lessons', skeleton: 'board' },
+  // a copied backup link lands here with the payload as the param, then forwards to the profile
+  { path: 'restore/:blob', element: page(RestoreBackup), title: 'nav.profile', section: '/profile', skeleton: 'hub' },
   { path: '*', element: page(NotFound), skeleton: 'hub' },
 ]
 

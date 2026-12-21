@@ -6,6 +6,8 @@ import {
   ArrowsClockwise,
   CaretRight,
   CircleNotch,
+  ClipboardText,
+  Copy,
   DownloadSimple,
   EnvelopeSimple,
   Fire,
@@ -30,6 +32,7 @@ import { RatingChart } from './RatingChart'
 import { useSettings } from '../../settings'
 import { exportBackup, importBackup, signInWithEmail, signInWithGoogle, signOut, syncConfigured, syncNow, useSync } from '../../sync/sync'
 import { saveTextFile } from '../../ui/files'
+import { decodeTransfer, encodeTransfer, transferLink } from '../../sync/transfer'
 import { fmtDecimal, localDay } from '../../i18n/format'
 import { PieceIcon } from '../../board/PieceIcon'
 import { addOutcome, emptyWdl, gameOutcome, gameSpeed, outcomeScore, SPEEDS, userAccuracy, wdlGames, type Wdl } from './gameFilter'
@@ -526,6 +529,18 @@ function BackupPanel() {
   const file = useRef<HTMLInputElement>(null)
   // a failed export or restore stays on screen, with its cause, until the next attempt
   const [error, setError] = useState<string | null>(null)
+  const [copying, setCopying] = useState(false)
+  const [pasteOpen, setPasteOpen] = useState(false)
+  const [pasted, setPasted] = useState('')
+  // importBackup checks the whole backup before writing, so a bad one leaves everything as it was
+  const backupError = (e: unknown) => {
+    const msg = e instanceof Error ? e.message : ''
+    return e instanceof SyntaxError || msg === 'not an Open Chess backup'
+      ? t('profile.backupNotOurs')
+      : msg.startsWith('bad ')
+        ? t('profile.backupDamaged')
+        : t('profile.backupReadError')
+  }
   const download = async () => {
     setError(null)
     try {
@@ -541,15 +556,31 @@ function BackupPanel() {
       await importBackup(await f.text())
       toast(t('profile.restored'), 'success')
     } catch (e) {
-      // importBackup checks the whole file before writing, so a bad file leaves everything as it was
-      const msg = e instanceof Error ? e.message : ''
-      setError(
-        e instanceof SyntaxError || msg === 'not an Open Chess backup'
-          ? t('profile.backupNotOurs')
-          : msg.startsWith('bad ')
-            ? t('profile.backupDamaged')
-            : t('profile.backupReadError'),
-      )
+      setError(backupError(e))
+    }
+  }
+  // the copyable link carries the whole backup in its hash: opening it on the other device is the transfer
+  const copyLink = async () => {
+    setError(null)
+    setCopying(true)
+    try {
+      await navigator.clipboard.writeText(transferLink(await encodeTransfer(await exportBackup())))
+      toast(t('profile.copiedLink'), 'success')
+    } catch {
+      setError(t('profile.copyLinkError'))
+    } finally {
+      setCopying(false)
+    }
+  }
+  const restorePasted = async () => {
+    setError(null)
+    try {
+      await importBackup(await decodeTransfer(pasted))
+      setPasted('')
+      setPasteOpen(false)
+      toast(t('profile.restored'), 'success')
+    } catch (e) {
+      setError(backupError(e))
     }
   }
   return (
@@ -577,7 +608,29 @@ function BackupPanel() {
               if (f) void restore(f)
             }}
           />
+          <button className="btn" data-testid="backup-copy-link" disabled={copying} aria-busy={copying} onClick={() => void copyLink()}>
+            {copying ? <CircleNotch size={18} weight="bold" className="animate-spin motion-reduce:animate-none" /> : <Copy size={18} weight="bold" />}{' '}
+            {t('profile.copyLink')}
+          </button>
+          <button className="btn" data-testid="backup-paste-toggle" aria-expanded={pasteOpen} onClick={() => setPasteOpen((v) => !v)}>
+            <ClipboardText size={18} weight="bold" /> {t('profile.pasteLink')}
+          </button>
         </div>
+        {pasteOpen && (
+          <div className="mt-3 flex flex-col gap-2">
+            <textarea
+              data-testid="backup-paste-input"
+              className="field min-h-20 w-full resize-y"
+              placeholder={t('profile.pastePlaceholder')}
+              value={pasted}
+              onChange={(e) => setPasted(e.target.value)}
+            />
+            <button className="btn btn-primary" data-testid="backup-paste-restore" disabled={!pasted.trim()} onClick={() => void restorePasted()}>
+              {t('profile.pasteRestore')}
+            </button>
+          </div>
+        )}
+        <p className="mt-3 text-sm text-fg-2">{t('profile.transferHint')}</p>
         {error && (
           <p role="alert" className="mt-3 flex items-start gap-2 text-sm font-semibold text-danger">
             <WarningCircle size={18} weight="bold" className="mt-px shrink-0" aria-hidden />
