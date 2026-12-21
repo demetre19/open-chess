@@ -16,6 +16,7 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
   const { t } = useTranslation()
   const [idx, setIdx] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
+  const [step, setStep] = useState(0)
   const c = JUDGE_CASES[idx]
   const correctKey: string = c.verdict === 'great' ? 'sound' : c.verdict
   const options: { key: string; title: string; sub: string }[] = [
@@ -23,19 +24,26 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
     { key: 'sound', title: t('brilliancy.judge.optSound'), sub: t('brilliancy.judge.optSoundSub') },
     { key: 'blunder', title: t('brilliancy.judge.optBlunder'), sub: t('brilliancy.judge.optBlunderSub') },
   ]
-  // memoized: Board bails out on shallow prop equality, and a fresh Map every render would defeat it
-  const highlights = useMemo(
-    () =>
-      new Map<string, string>([
-        [c.candidate.slice(0, 2), 'hint-from'],
-        [c.candidate.slice(2, 4), 'hint-to'],
-      ]),
-    [c],
-  )
-  const line = useMemo(() => formatLine(c.fen, c.line), [c])
+  const fens = useMemo(() => lineFens(c.fen, c.line), [c])
+  const fen = picked && step > 0 ? fens[step - 1] : c.fen
+  // memoized: Board bails out on shallow prop equality, and a fresh Map every render would defeat it.
+  // Before the verdict the candidate is marked; while stepping, the move just played.
+  const highlights = useMemo(() => {
+    const uci = picked && step > 0 ? c.line[step - 1] : c.candidate
+    const map = new Map<string, string>([
+      [uci.slice(0, 2), 'hint-from'],
+      [uci.slice(2, 4), 'hint-to'],
+    ])
+    // the didactic anchor, kept distinct from the move pair: the square the reveal text inspects
+    if (picked && c.focusSquare) map.set(c.focusSquare, 'right')
+    return map
+  }, [c, picked, step])
+  const shownLine = useMemo(() => formatLine(c.fen, c.line.slice(0, step)), [c, step])
   const pick = (key: string) => {
     if (picked) return
     setPicked(key)
+    // the candidate goes on the board at once: the line is what follows it
+    setStep(1)
     onAttempt(`judge-${c.id}`, key === correctKey)
   }
   return (
@@ -43,40 +51,74 @@ function JudgeDrill({ onAttempt }: { onAttempt: Attempt }) {
       <Panel className="p-4">
         <p className="text-sm text-fg-2">{t('brilliancy.judge.prompt', { move: c.candidateSan })}</p>
         <div className="mt-3">
-          <Board fen={c.fen} orientation="w" movable="none" highlights={highlights} />
+          <Board fen={fen} orientation="w" movable="none" highlights={highlights} />
         </div>
       </Panel>
       <div className="flex flex-col gap-2">
-        {options.map((o) => (
-          <button
-            key={o.key}
-            type="button"
-            data-testid={`judge-option-${o.key}`}
-            disabled={!!picked}
-            onClick={() => pick(o.key)}
-            className={`btn w-full flex-col items-stretch whitespace-normal text-left ${
-              picked ? (o.key === correctKey ? 'btn-primary' : o.key === picked ? 'btn-danger' : 'opacity-60') : ''
-            }`}
-          >
-            <span className="block w-full text-left font-bold">{o.title}</span>
-            <span className="block w-full text-left text-sm font-normal opacity-80">{o.sub}</span>
-          </button>
-        ))}
+        {options.map((o) => {
+          // the lesson quiz palette: a tinted border and wash, never a saturated fill
+          const tone = !picked
+            ? 'border-line bg-panel-2 hover:bg-raise'
+            : o.key === correctKey
+              ? 'border-success-strong bg-success-strong/15'
+              : o.key === picked
+                ? 'border-danger bg-danger/10 opacity-70'
+                : 'border-line bg-panel-2 opacity-60'
+          return (
+            <button
+              key={o.key}
+              type="button"
+              data-testid={`judge-option-${o.key}`}
+              disabled={!!picked}
+              onClick={() => pick(o.key)}
+              className={`flex w-full flex-col items-stretch gap-1 whitespace-normal rounded-xl border-2 px-4 py-3 text-left transition-colors duration-150 ${tone}`}
+            >
+              <span className="block w-full text-left font-bold">{o.title}</span>
+              <span className="block w-full text-left text-sm font-normal opacity-80">{o.sub}</span>
+            </button>
+          )
+        })}
       </div>
       {picked && (
         <Panel className="p-4" data-testid="judge-reveal">
           <h2 className="text-base font-extrabold">{t(`brilliancy.judge.reveal${cap(c.verdict)}Title` as never)}</h2>
           <p className="mt-2 text-sm text-fg-2">{t(`brilliancy.judge.reveal${cap(c.verdict)}Body` as never)}</p>
           <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-fg-3">{t('brilliancy.judge.lineLabel')}</p>
-          <p className="mt-1 font-mono text-sm" data-testid="judge-line">
-            {line}
-          </p>
+          <div className="mt-2 flex items-center gap-2">
+            <button
+              type="button"
+              className="btn btn-icon"
+              aria-label={t('common.back')}
+              data-testid="judge-line-prev"
+              disabled={step <= 0}
+              onClick={() => setStep(step - 1)}
+            >
+              <CaretLeft size={18} weight="bold" aria-hidden />
+            </button>
+            <span className="min-w-12 text-center text-sm font-semibold tabular-nums" data-testid="judge-line-step">
+              {step}/{c.line.length}
+            </span>
+            <button
+              type="button"
+              className="btn btn-icon"
+              aria-label={t('common.next')}
+              data-testid="judge-line-next"
+              disabled={step >= c.line.length}
+              onClick={() => setStep(step + 1)}
+            >
+              <CaretRight size={18} weight="bold" aria-hidden />
+            </button>
+            <span className="font-mono text-sm" data-testid="judge-line">
+              {shownLine}
+            </span>
+          </div>
           <button
             type="button"
             data-testid="judge-next"
             className="btn btn-primary mt-4 w-full"
             onClick={() => {
               setPicked(null)
+              setStep(0)
               setIdx((idx + 1) % JUDGE_CASES.length)
             }}
           >
