@@ -30,12 +30,15 @@ export default function PuzzleMistakes() {
   const recorded = useRef<string | null>(null)
 
   useEffect(() => {
-    void mistakePuzzles().then(verifyMistakePuzzles).then((items) => {
+    void mistakePuzzles().then(async (items) => {
       const themed = theme ? items.filter((p) => p.theme === theme) : items
       const today = themed.filter(forToday)
       setAll(items)
+      // only the run being practised is verified: two depth-14 searches per blunder up front
+      // kept the board hidden behind a skeleton for minutes on a phone
+      const run = today.length ? today : themed
+      setList(await verifyMistakePuzzles(run))
       // nothing due: practising ahead beats an empty screen
-      setList(today.length ? today : themed)
       setEverything(!today.length)
     })
   }, [])
@@ -119,12 +122,15 @@ export default function PuzzleMistakes() {
                 <p className="tabular min-w-0 flex-1 font-semibold text-fg-2">{t('puzzles.memoryCounts', { due: counts.due, fresh: counts.new, learned: counts.mastered })}</p>
                 {everything
                   ? pending > 0 && (
-                      <button className="btn btn-ghost -mr-3 shrink-0 text-sm text-accent" onClick={() => start(all.filter(forToday), false)}>
+                      <button
+                        className="btn btn-ghost -mr-3 shrink-0 text-sm text-accent"
+                        onClick={() => void verifyMistakePuzzles(all.filter(forToday)).then((v) => start(v, false))}
+                      >
                         {t('puzzles.memoryToday')}
                       </button>
                     )
                   : (
-                      <button className="btn btn-ghost -mr-3 shrink-0 text-sm text-accent" onClick={() => start(all, true)}>
+                      <button className="btn btn-ghost -mr-3 shrink-0 text-sm text-accent" onClick={() => void verifyMistakePuzzles(all).then((v) => start(v, true))}>
                         {t('puzzles.memoryAll')}
                       </button>
                     )}

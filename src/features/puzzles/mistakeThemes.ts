@@ -1,7 +1,6 @@
 import { explainPly, explanationTheme, type Theme } from '../review/explain'
 import { BAD_QUALITIES, type MoveReview } from '../review/classify'
 import { parseGame } from '../review/analyze'
-import { reviewedUserGames } from '../../db/games'
 import type { GameRow } from '../../db/db'
 
 /**
@@ -47,7 +46,3 @@ export function countMistakeThemes(games: GameRow[]): MistakeThemeCount[] {
   return [...counts.entries()].map(([theme, count]) => ({ theme, count })).sort((a, b) => b.count - a.count)
 }
 
-/** The learner's most common mistake themes across all reviewed games, worst first. */
-export async function mistakeThemeCounts(): Promise<MistakeThemeCount[]> {
-  return countMistakeThemes(await reviewedUserGames())
-}
