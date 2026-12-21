@@ -43,6 +43,9 @@
     },
     "find": {
       "prompt": "Ruch białych — znajdź błyskotliwy ruch. Jeden ruch decyduje o ataku.",
+      "promptBlack": "Ruch czarnych — znajdź błyskotliwy ruch. Jeden ruch decyduje o ataku.",
+      "bodyHarvested": "Z twojej partii przeciwko {{opponent}}. {{move}} to prawdziwa ofiara — figurę można po prostu zbić — a jednak silnik ocenia ten ruch o {{gap}}% lepiej niż każdy inny, choć nie wygrywałeś jeszcze ({{winBefore}}%). To połączenie czyni ruch błyskotliwym.",
+      "bodyHarvestedPlain": "Z twojej partii przeciwko {{opponent}}. {{move}} to prawdziwa ofiara — figurę można po prostu zbić — a jednak silnik potwierdza, że to najlepszy ruch, choć nie wygrywałeś jeszcze ({{winBefore}}%). To połączenie czyni ruch błyskotliwym.",
       "hint": "Podpowiedź — figura",
       "hintUsed": "Podpowiedź użyta (− pierwsza próba)",
       "wrongTry": "Ten ruch nie działa. Oblicz najlepszą odpowiedź przeciwnika przed ponowną próbą.",
