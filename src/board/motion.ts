@@ -9,7 +9,9 @@
  *  - the pulse rings live in a plain overlay sibling, never inside chessground's own tree
  */
 
-const MAX_TILT = 12 // degrees on the fastest cross-board move; shorter hops lean less
+// small enough to read as a lean, never a wobble: a knight's hop peaks near 3 degrees
+const MAX_TILT = 4
+const MIN_DRIFT = 0.03 // px/ms of horizontal drift below which the piece stays upright
 const MIN_SPEED = 0.05 // px/ms below which the piece reads as settled
 
 interface Tracked {
@@ -19,12 +21,13 @@ interface Tracked {
   moved: boolean
 }
 
-/** Lean into the run: horizontal travel decides direction, vertical drops lean a touch forward. */
-function tiltOf(vx: number, vy: number, speed: number): number {
-  if (speed < MIN_SPEED) return 0
-  const mag = Math.min(MAX_TILT, speed * 8)
-  const dir = Math.abs(vx) > 0.02 ? Math.sign(vx) : vy > 0 ? 1 : -1
-  return dir * mag
+/**
+ * Only horizontal travel can lean in 2d: a piece sliding sideways tilts into the run like a
+ * running animal, a purely vertical push stays upright — leaning it sideways would be noise.
+ */
+function tiltOf(vx: number): number {
+  if (Math.abs(vx) < MIN_DRIFT) return 0
+  return Math.max(-MAX_TILT, Math.min(MAX_TILT, vx * 5))
 }
 
 export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => void {
@@ -52,7 +55,7 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
   }
 
   function squash(p: HTMLElement) {
-    p.style.scale = '1.07'
+    p.style.scale = '1.045'
     setTimeout(() => {
       p.style.scale = '1'
     }, 60)
@@ -78,7 +81,7 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
       const vy = (cy - prev.y) / dt
       const speed = Math.hypot(vx, vy)
       // drags follow the finger: the tilt belongs to chessground's own flights, not the user's hand
-      if (!p.classList.contains('dragging')) p.style.rotate = `${tiltOf(vx, vy, speed).toFixed(2)}deg`
+      if (!p.classList.contains('dragging')) p.style.rotate = `${tiltOf(vx).toFixed(2)}deg`
       if (speed > MIN_SPEED) prev.moved = true
       prev.x = cx
       prev.y = cy
