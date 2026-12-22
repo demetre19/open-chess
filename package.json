@@ -21,7 +21,8 @@
     "android": "npm run build && npx cap sync android",
     "postinstall": "node scripts/copy-engine.mjs",
     "e2e": "playwright test",
-    "data:drills": "vite-node scripts/build-system-drills.mts"
+    "data:drills": "vite-node scripts/build-system-drills.mts",
+    "data:celebrity-clones": "vite-node scripts/build-celebrity-clones.mts"
   },
   "dependencies": {
     "@capacitor/android": "^8.6.3",
