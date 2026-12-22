@@ -454,7 +454,7 @@ html.board-open .mobile-nav {
 }
 /* arcade piece motion: chessground owns transform, these individual properties compose with it */
 cg-board piece {
-  transform-origin: 50% 100%;
+  transform-origin: 50% 0;
 }
 .move-fx-layer {
   position: absolute;

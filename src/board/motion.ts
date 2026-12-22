@@ -1,56 +1,36 @@
 /**
- * Arcade-style piece motion, layered over chessground without touching it. The geometry is
- * base-anchored on purpose: transform-origin sits at the piece's bottom centre, so the base
- * never leaves chessground's perfectly straight glide path while the top leans into the run
- * and the piece stretches a touch along its direction of travel — sideways slides lean,
- * straight pushes stretch taller, diagonals do both.
+ * Arcade-style piece motion, layered over chessground without touching it. The flight itself
+ * is a perfectly straight, upright glide — chessground's own — and the speed illusion lives
+ * entirely in the landing: the piece's top stays centred on the square while the bottom
+ * swings a tiny bit in the direction of travel, like momentum skidding the base forward
+ * before it settles. Sideways travel swings the base sideways (a rotation pivoted at the
+ * top), vertical travel stretches the base a touch further along the push — the only way a
+ * 2d glyph can follow through vertically.
  *
  * Two seams make this safe:
- *  - chessground owns `transform` and rewrites it every frame. The tilt is composed INTO that
- *    very string — `translate(x, y) rotate(t) scale(sx, sy)` — never into the individual
- *    `rotate`/`scale` css properties: those multiply chessground's translation vector itself
- *    (spec order puts `transform` innermost), which bends the piece off its straight line.
- *    Inside one transform list the translation stays outermost and perfectly straight, while
- *    rotate/scale pivot the glyph about its base. Composition happens in a mutation observer
- *    on the style attribute — a microtask right after chessground's own write, inside the
- *    same frame, so the two never fight and no frame ever renders without the lean.
+ *  - the swing runs as a web animation whose keyframes embed chessground's own resting
+ *    translate, so the position never warps; the moment chessground writes a new position
+ *    (a new flight, a grab) the swing is cancelled and the glide owns the piece again
  *  - the pulse rings live in a plain overlay sibling, never inside chessground's own tree
  */
 
-// small enough to read as a lean, never a wobble: a knight's hop peaks under 2 degrees
-const MAX_TILT = 2.5
-const MIN_DRIFT = 0.07 // px/ms of horizontal drift below which the piece does not lean
-const MAX_STRETCH = 0.035 // 3.5% lengthwise give at full speed, anchored at the base
-const MIN_SPEED = 0.05 // px/ms below which the piece reads as settled
+const SWING_ROT = 2.2 // degrees of base sway at full horizontal travel
+const SWING_STRETCH = 0.025 // lengthwise follow-through at full vertical travel
+const SWING_MS = 240 // one critically damped swing: out fast, back smooth, never a wobble
+const MIN_TRAVEL = 8 // px below which a drop never really went anywhere
 
 interface Tracked {
+  x0: number
+  y0: number
   x: number
   y: number
-  t: number
-  tilt: number
-  sx: number
-  sy: number
-  moved: boolean
-}
-
-/**
- * Only horizontal travel can lean in 2d: a piece sliding sideways tilts into the run like a
- * running animal, a purely vertical push stays upright — leaning it sideways would be noise.
- */
-function tiltOf(vx: number): number {
-  if (Math.abs(vx) < MIN_DRIFT) return 0
-  return Math.max(-MAX_TILT, Math.min(MAX_TILT, vx * 3))
-}
-
-/** Cartoon stretch along the direction of travel: speed along an axis lengthens the piece on it. */
-function stretchOf(v: number): number {
-  return 1 + Math.min(MAX_STRETCH, Math.abs(v) * 0.022)
 }
 
 export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => void {
   if (typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {}
 
   const tracked = new Map<HTMLElement, Tracked>()
+  const swings = new Map<HTMLElement, Animation>()
 
   function pulse(p: HTMLElement) {
     const pr = p.getBoundingClientRect()
@@ -75,57 +55,70 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
     setTimeout(() => ring.remove(), 600)
   }
 
-  /** Settling strips the compose back to chessground's own translate — blanking the transform
-   *  instead would teleport the piece, since the translate IS its position. */
-  function strip(p: HTMLElement) {
-    const rest = p.style.transform.match(/^(translate\([^)]*\))/)
-    if (rest) p.style.transform = rest[1]
+  /**
+   * The landing follow-through: pivot at the top (transform-origin 50% 0 in styles.css), so
+   * the top of the piece stays centred on the square while the base kicks along the travel
+   * direction and settles back. One swing, no oscillation — the rotation sign is negative
+   * for rightward travel because a clockwise rotation about the top swings the base left.
+   */
+  function swing(p: HTMLElement, st: Tracked) {
+    const dx = st.x - st.x0
+    const dy = st.y - st.y0
+    const len = Math.hypot(dx, dy)
+    if (len < MIN_TRAVEL) return
+    const base = p.style.transform.match(/^(translate\([^)]*\))/)
+    if (!base) return
+    const t = base[1]
+    const rot = ((-dx / len) * SWING_ROT).toFixed(2)
+    const sy = (1 + (dy / len) * SWING_STRETCH).toFixed(4)
+    swings.get(p)?.cancel()
+    swings.set(
+      p,
+      p.animate(
+        [
+          { transform: `${t} rotate(0deg) scale(1, 1)` },
+          { transform: `${t} rotate(${rot}deg) scale(1, ${sy})`, offset: 0.35 },
+          { transform: `${t} rotate(0deg) scale(1, 1)` },
+        ],
+        { duration: SWING_MS, easing: 'ease-out' },
+      ),
+    )
   }
 
   /**
-   * Runs on every chessground transform write, in the same frame. Positions come off the
-   * leading translate() of the string: exact chessground values even after composition, and
-   * immune to the feedback a bounding box or computed matrix would pick up from the tilt.
+   * Positions come off the leading translate() of chessground's own transform string. Only
+   * the travel vector matters: where the flight started and where it touched down.
    */
   function onStyleWrite(p: HTMLElement) {
     const raw = p.style.transform
-    // our own compose echoes back through the observer; chessground never writes rotate
     if (raw.includes('rotate(')) return
     const m = raw.match(/^translate\((-?[\d.]+)px,\s*(-?[\d.]+)px\)/)
     if (!m) return
-    const animating = p.classList.contains('anim')
-    const dragging = p.classList.contains('dragging')
-    if (!animating && !dragging) return
+    // any real position write means chessground owns the piece again: a swing in progress dies
+    if (swings.has(p) && (p.classList.contains('anim') || p.classList.contains('dragging'))) {
+      swings.get(p)?.cancel()
+      swings.delete(p)
+    }
+    if (!p.classList.contains('anim') && !p.classList.contains('dragging')) return
     const cx = Number(m[1])
     const cy = Number(m[2])
-    const now = performance.now()
     const prev = tracked.get(p)
     if (!prev) {
-      tracked.set(p, { x: cx, y: cy, t: now, tilt: 0, sx: 1, sy: 1, moved: false })
+      tracked.set(p, { x0: cx, y0: cy, x: cx, y: cy })
       return
     }
-    const dt = Math.max(now - prev.t, 1)
-    const vx = (cx - prev.x) / dt
-    const vy = (cy - prev.y) / dt
-    if (Math.hypot(vx, vy) > MIN_SPEED) prev.moved = true
     prev.x = cx
     prev.y = cy
-    prev.t = now
-    // drags follow the finger: the lean belongs to chessground's own flights, not the user's hand
-    if (!animating || dragging) return
-    prev.tilt += (tiltOf(vx) - prev.tilt) * 0.45
-    prev.sx += (stretchOf(vx) - prev.sx) * 0.45
-    prev.sy += (stretchOf(vy) - prev.sy) * 0.45
-    p.style.transform = `${m[0]} rotate(${prev.tilt.toFixed(2)}deg) scale(${prev.sx.toFixed(4)}, ${prev.sy.toFixed(4)})`
   }
 
   function settle(p: HTMLElement) {
     const st = tracked.get(p)
     if (!st) return
     tracked.delete(p)
-    strip(p)
+    if (!p.isConnected) return
+    swing(p, st)
     // a pulse only where the piece truly travelled: drops that never moved and cancelled drags stay quiet
-    if (st.moved && p.isConnected) pulse(p)
+    if (Math.hypot(st.x - st.x0, st.y - st.y0) >= MIN_TRAVEL) pulse(p)
   }
 
   const styleObs = new MutationObserver((recs) => {
@@ -162,7 +155,8 @@ export function attachBoardMotion(host: HTMLElement, fx: HTMLElement): () => voi
   return () => {
     styleObs.disconnect()
     classObs.disconnect()
-    for (const p of tracked.keys()) strip(p)
+    for (const a of swings.values()) a.cancel()
+    swings.clear()
     tracked.clear()
     fx.replaceChildren()
   }
