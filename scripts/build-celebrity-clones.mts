@@ -730,7 +730,7 @@ async function main() {
         console.log(`saved ${player.key}: games ${entry.games}, analysed ${entry.analysedGames}, elo ${entry.elo}, book ${Object.keys(entry.book).length} positions -> ${OUT}`)
       } catch (e) {
         failures.push(player.key)
-        console.error(`FAILED ${player.key}: ${e instanceof Error ? e.message : String(e)}`)
+        console.error(`FAILED ${player.key}:`, e)
       }
     }
 
