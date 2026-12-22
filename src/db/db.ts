@@ -120,7 +120,7 @@ export interface BookRow {
 export interface CloneRow {
   id: string
   name: string
-  source: 'chesscom' | 'lichess' | 'local'
+  source: 'chesscom' | 'lichess' | 'local' | 'celebrity'
   username: string
   period: 'all' | 'recent' | 'year' | 'yearAgo'
   createdAt: number

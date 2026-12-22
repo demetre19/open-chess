@@ -1,8 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ArrowsClockwise, Trash, UsersThree } from '@phosphor-icons/react'
+import { ArrowsClockwise, Plus, Trash, UsersThree } from '@phosphor-icons/react'
 import { ConfirmSheet, PageHeader, Panel, Segmented, toast, useOnline } from '../../ui/kit'
 import { db, type CloneRow } from '../../db/db'
 import { sharedEngine } from '../../engine/engine'
@@ -14,6 +14,7 @@ import { botGameUrl, resumeUrl } from '../play/resume'
 import { NotFoundError, RateLimitError, rememberedUser } from '../import/sources'
 import { NoGamesError, buildClone, type BuildOptions, type BuildProgress } from './build'
 import { PERIODS, cloneBot, errorRates, favourites, type ClonePeriod, type CloneSource } from './clone'
+import { alreadyInstalled, celebrityToRow, loadCelebrities, type CelebrityPlayer } from './celebrities'
 
 /** The usernames the import screen remembers, as a starting point. */
 const remembered = (source: CloneSource) => (source === 'local' ? '' : rememberedUser(source))
@@ -35,6 +36,22 @@ export default function CloneManager() {
   // playing a clone starts a new game: a saved one against another bot is only replaced after asking
   const { guard, sheet: replaceSheet } = useReplaceSaved()
   const [saved] = useState(() => loadLiveGame('bot'))
+  const [celebs, setCelebs] = useState<CelebrityPlayer[]>([])
+  // the prebuilt clones shipped with the app; no file, no section
+  useEffect(() => {
+    let alive = true
+    void loadCelebrities().then((players) => {
+      if (alive) setCelebs(players)
+    })
+    return () => {
+      alive = false
+    }
+  }, [])
+  const installedCelebs = new Map((clones ?? []).filter((c) => c.source === 'celebrity').map((c) => [c.username, c] as const))
+  const addCelebrity = async (player: CelebrityPlayer) => {
+    if (await alreadyInstalled(player.key)) return
+    await db.clones.put(celebrityToRow(player))
+  }
 
   const pickSource = (s: CloneSource) => {
     setSource(s)
@@ -145,6 +162,30 @@ export default function CloneManager() {
           <p className="text-xs text-fg-3">{t('clone.note')}</p>
         </Panel>
 
+        {celebs.length > 0 && (
+          <section>
+            <h2 className="mb-2 text-lg font-extrabold">{t('clone.celebrities')}</h2>
+            <p className="mb-3 text-fg-2">{t('clone.celebritiesIntro', { count: celebs.reduce((sum, p) => sum + p.games, 0) })}</p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {celebs.map((p) => {
+                const row = installedCelebs.get(p.key)
+                return (
+                  <CelebrityCard
+                    key={p.key}
+                    player={p}
+                    installed={row}
+                    saved={saved}
+                    onAdd={addCelebrity}
+                    onPlay={(to) => {
+                      if (row) guard(`clone-${row.id}`, () => nav(to))
+                    }}
+                  />
+                )
+              })}
+            </div>
+          </section>
+        )}
+
         <section>
           <h2 className="mb-2 text-lg font-extrabold">{t('clone.yours')}</h2>
           {clones && clones.length === 0 ? (
@@ -158,7 +199,10 @@ export default function CloneManager() {
                   busy={busy}
                   saved={saved}
                   onPlay={(to) => guard(`clone-${c.id}`, () => nav(to))}
-                  onUpdate={() => void run({ source: c.source, username: c.username, period: c.period, name: c.name, id: c.id })}
+                  onUpdate={() => {
+                    const s = c.source
+                    if (s !== 'celebrity') void run({ source: s, username: c.username, period: c.period, name: c.name, id: c.id })
+                  }}
                   onDelete={() => setRemoving(c)}
                 />
               ))}
@@ -231,9 +275,11 @@ function CloneCard({
         <button className="btn btn-primary" onClick={() => onPlay(playUrl)}>
           {resuming ? t('play.continue') : t('clone.play')}
         </button>
-        <button className="btn" onClick={onUpdate} disabled={busy}>
-          <ArrowsClockwise size={18} weight="bold" /> {t('clone.update')}
-        </button>
+        {clone.source !== 'celebrity' && (
+          <button className="btn" onClick={onUpdate} disabled={busy}>
+            <ArrowsClockwise size={18} weight="bold" /> {t('clone.update')}
+          </button>
+        )}
         <button className="btn btn-ghost ml-auto" onClick={onDelete} aria-label={t('common.delete')}>
           <Trash size={18} weight="bold" />
         </button>
@@ -242,6 +288,72 @@ function CloneCard({
   )
 }
 
+function CelebrityCard({
+  player,
+  installed,
+  saved,
+  onAdd,
+  onPlay,
+}: {
+  player: CelebrityPlayer
+  /** the installed clone row, when this celebrity was already added */
+  installed: CloneRow | undefined
+  saved: LiveGame | null
+  onAdd: (player: CelebrityPlayer) => Promise<void>
+  onPlay: (to: string) => void
+}) {
+  const { t } = useTranslation()
+  const [adding, setAdding] = useState(false)
+  // before it is added, a throwaway row gives the avatar its name and colour
+  const pending = useMemo(() => celebrityToRow(player), [player])
+  const bot = cloneBot(installed ?? pending, '')
+  const rates = errorRates(player.errors)
+  // the game saved against this very clone is continued, not replaced
+  const resuming = saved?.botId === bot.id
+  const playUrl = resuming ? resumeUrl(bot.id, saved) : botGameUrl(bot.id)
+  const add = () => {
+    setAdding(true)
+    void onAdd(player).finally(() => setAdding(false))
+  }
+  return (
+    <Panel className="p-4">
+      <div className="flex items-center gap-3">
+        <BotAvatar bot={bot} size={48} />
+        <div className="min-w-0 flex-1">
+          <div className="truncate text-lg font-extrabold">
+            {player.name} <span className="tabular font-semibold text-fg-3">{player.elo}</span>
+          </div>
+          <div className="truncate text-sm text-fg-3">{t(`clone.celebs.${player.key}`)}</div>
+        </div>
+      </div>
+      <p className="mt-2 text-ui text-fg-2">{t('clone.games', { count: player.games })}</p>
+      {rates && (
+        <dl className="mt-1 grid gap-1 text-ui">
+          <Fact
+            label={t('clone.errors')}
+            value={t('clone.errorRates', { blunders: fmtDecimal(rates.blunder * 100), mistakes: fmtDecimal(rates.mistake * 100) })}
+          />
+        </dl>
+      )}
+      <div className="mt-3 flex flex-wrap gap-2">
+        {installed ? (
+          <>
+            <button className="btn btn-primary" onClick={() => onPlay(playUrl)}>
+              {resuming ? t('play.continue') : t('clone.play')}
+            </button>
+            <button className="btn" disabled>
+              {t('clone.added')}
+            </button>
+          </>
+        ) : (
+          <button className="btn btn-primary" onClick={add} disabled={adding}>
+            <Plus size={18} weight="bold" /> {t('clone.add')}
+          </button>
+        )}
+      </div>
+    </Panel>
+  )
+}
 function Fact({ label, value }: { label: string; value: string }) {
   return (
     <div className="flex gap-2">

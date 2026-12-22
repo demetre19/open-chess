@@ -12,7 +12,8 @@ import { budgetMs, playAtElo, rankMoves, type Bot, type BotClock, type GameHisto
  * they do in each phase of the game.
  */
 
-export type CloneSource = CloneRow['source']
+/** The sources a clone can be built from here; celebrity clones arrive prebuilt and are only installed. */
+export type CloneSource = Exclude<CloneRow['source'], 'celebrity'>
 export type ClonePeriod = CloneRow['period']
 export type CloneErrors = NonNullable<CloneRow['errors']>
 type Band = 'inaccuracy' | 'mistake' | 'blunder'

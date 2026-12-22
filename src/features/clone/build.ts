@@ -22,10 +22,12 @@ import { userAccuracy } from '../profile/gameFilter'
 
 /** enough to cover their openings without a long download */
 const MAX_GAMES = 150
-/** games run through the engine when too few of the player's moves were reviewed already */
-const ENGINE_GAMES = 6
-/** reviewed moves that make the engine pass unnecessary */
-const ENOUGH_MOVES = 300
+/** newest unreviewed games the engine pass covers at most */
+const ENGINE_GAMES_CAP = 100
+/** games the engine pass always measures when the player has that many */
+const ENGINE_GAMES_MIN = 50
+/** measured moves at which deeper measurement stops changing the picture */
+const ENOUGH_MOVES = 1500
 const FALLBACK_ELO = 1200
 
 export class NoGamesError extends Error {}
@@ -124,11 +126,13 @@ export async function buildClone(opts: BuildOptions, engine: Engine, progress: (
   const reviewed = games.filter((g) => errorsFromReview(errors, g))
   const counted = () => PHASES.reduce((s, p) => s + errors[p].moves, 0)
   if (counted() < ENOUGH_MOVES) {
-    const todo = games.filter((g) => !g.review).slice(0, ENGINE_GAMES)
+    const todo = games.filter((g) => !g.review).slice(0, ENGINE_GAMES_CAP)
     for (const [i, g] of todo.entries()) {
       progress({ step: 'analyse', done: i, total: todo.length })
       await errorsFromEngine(errors, engine, g, () => !signal.aborted)
       if (signal.aborted) throw new DOMException('Aborted', 'AbortError')
+      // below the floor every game is measured; past it, stop once the picture is deep enough
+      if (i + 1 >= ENGINE_GAMES_MIN && counted() >= ENOUGH_MOVES) break
     }
   }
 
