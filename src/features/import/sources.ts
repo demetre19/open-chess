@@ -40,7 +40,10 @@ export class NotFoundError extends Error {}
 export class RateLimitError extends Error {}
 
 async function get(url: string, init?: RequestInit): Promise<Response> {
-  const res = await fetch(url, init)
+  // chess.com asks API clients to identify themselves; browsers drop this forbidden header, node applies it
+  const headers = new Headers(init?.headers)
+  headers.set('User-Agent', 'open-chess training app (https://chess.massiveorganic.com.au)')
+  const res = await fetch(url, { ...init, headers })
   if (res.status === 404) throw new NotFoundError()
   if (res.status === 429) throw new RateLimitError()
   if (!res.ok) throw new Error(`${new URL(url).host} ${res.status}`)

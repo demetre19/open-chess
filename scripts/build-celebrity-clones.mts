@@ -38,6 +38,7 @@ import {
 import { parseInfo, type Engine, type PvLine, type SearchResult } from '../src/engine/engine'
 import { START_FEN } from '../src/chess/util'
 import {
+  NotFoundError,
   RateLimitError,
   chesscomArchives,
   chesscomMonth,
@@ -379,7 +380,11 @@ async function fetchChesscom(player: CelebPlayer): Promise<CloneGame[]> {
     if (!archiveMonth(url)) continue
     if (scanned >= MAX_MONTHS || out.length >= CAP_GAMES) break
     scanned++
-    const games = await withRateLimitRetry(`${player.key} ${url}`, () => chesscomMonth(url))
+    // chess.com lists some months that 404 when fetched: a gap in their archive, not a reason to drop the player
+    const games = await withRateLimitRetry(`${player.key} ${url}`, () => chesscomMonth(url)).catch((e) => {
+      if (e instanceof NotFoundError) return []
+      throw e
+    })
     for (const g of games) {
       const game = fromRemote(g, player.username)
       if (game && isStandardPgn(game.pgn)) out.push(game)
