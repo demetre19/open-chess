@@ -281,6 +281,8 @@ export function cloneBot(clone: CloneRow, bio: string): Bot {
     hue: cloneHue(clone.username),
     style: 'calm',
     bio: { es: bio, en: bio },
+    // celebrity clones carry a portrait named after their key; player-built clones keep the initial tile
+    ...(clone.source === 'celebrity' ? { avatar: clone.username } : {}),
     clone,
   }
 }
