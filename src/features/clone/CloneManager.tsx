@@ -41,7 +41,8 @@ export default function CloneManager() {
   useEffect(() => {
     let alive = true
     void loadCelebrities().then((players) => {
-      if (alive) setCelebs(players)
+      // alphabetical by the name on the card, so a player is found by scanning, not by memory of the roster order
+      if (alive) setCelebs([...players].sort((a, b) => a.name.localeCompare(b.name)))
     })
     return () => {
       alive = false
