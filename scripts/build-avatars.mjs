@@ -25,6 +25,37 @@ const LOOKS = {
   elena: { skin: SKIN.light, head: 'mediumStraight', hair: '724133', clothes: '111827', face: 'serious', accessory: 'glasses4' },
 }
 
+
+/** The celebrity clones' looks, tuned per player: hair, skin, glasses, beard and resting face
+ *  after their best-known appearance. Cartoon portraits, not likenesses — Open Peeps is CC0. */
+const CELEB_LOOKS = {
+  carlsen: { skin: SKIN.light, head: 'short2', hair: '9a7b4f', clothes: '1f2937', face: 'calm', facialHair: 'full3' },
+  nakamura: { skin: SKIN.fair, head: 'medium2', hair: '2c1b18', clothes: '7c2d12', face: 'cheeky' },
+  caruana: { skin: SKIN.light, head: 'short1', hair: '2c1b18', clothes: '1e3a5f', face: 'serious', accessory: 'glasses' },
+  firouzja: { skin: SKIN.fair, head: 'short3', hair: '2c1b18', clothes: '111827', face: 'driven' },
+  gukesh: { skin: SKIN.brown, head: 'short2', hair: '1c1310', clothes: '7f1d1d', face: 'calm' },
+  pragg: { skin: SKIN.brown, head: 'short4', hair: '1c1310', clothes: '0f766e', face: 'smile' },
+  nepo: { skin: SKIN.light, head: 'bun', hair: '2c1b18', clothes: '374151', face: 'driven', facialHair: 'goatee1' },
+  ding: { skin: SKIN.fair, head: 'short1', hair: '1c1310', clothes: '1f2937', face: 'smile', accessory: 'glasses2' },
+  sindarov: { skin: SKIN.fair, head: 'short5', hair: '1c1310', clothes: '1d4ed8', face: 'smile' },
+  giri: { skin: SKIN.tan, head: 'short3', hair: '2c1b18', clothes: '4b5563', face: 'cheeky' },
+  so: { skin: SKIN.tan, head: 'short1', hair: '1c1310', clothes: '1e3a5f', face: 'calm', accessory: 'glasses' },
+  aronian: { skin: SKIN.tan, head: 'short4', hair: '2c1b18', clothes: '7c3aed', face: 'smileBig' },
+  erigaisi: { skin: SKIN.dark, head: 'short2', hair: '1c1310', clothes: '111827', face: 'serious', facialHair: 'chin' },
+  kasparov: { skin: SKIN.fair, head: 'short1', hair: '4a4039', clothes: '111827', face: 'driven' },
+  karpov: { skin: SKIN.light, head: 'grayShort', hair: 'c9c2bb', clothes: '334155', face: 'serious' },
+  fischer: { skin: SKIN.fair, head: 'mediumStraight', hair: '724133', clothes: '1f2937', face: 'suspicious' },
+  tal: { skin: SKIN.fair, head: 'medium1', hair: '2c1b18', clothes: '450a0a', face: 'cheeky' },
+  capablanca: { skin: SKIN.tan, head: 'pomp', hair: '2c1b18', clothes: '1c1917', face: 'calm' },
+  alekhine: { skin: SKIN.fair, head: 'pomp', hair: '6b4f35', clothes: '292524', face: 'suspicious' },
+  anand: { skin: SKIN.dark, head: 'short1', hair: '3a3532', clothes: '78350f', face: 'smile', facialHair: 'moustache1' },
+  kramnik: { skin: SKIN.light, head: 'short2', hair: 'b58143', clothes: '1f2937', face: 'serious' },
+  polgar: { skin: SKIN.light, head: 'mediumStraight', hair: '8a5a2b', clothes: '9f1239', face: 'smile' },
+  morphy: { skin: SKIN.light, head: 'medium2', hair: '4a312c', clothes: '292524', face: 'cute' },
+  erdogmus: { skin: SKIN.light, head: 'short2', hair: '3b2a24', clothes: '0e7490', face: 'smile' },
+  gurel: { skin: SKIN.light, head: 'short3', hair: '2c1b18', clothes: '166534', face: 'driven' },
+}
+
 const MOODS = {
   neutral: (l) => l.face,
   happy: () => 'smileLOL',
@@ -34,7 +65,7 @@ const MOODS = {
 const out = 'src/assets/bots'
 mkdirSync(out, { recursive: true })
 
-for (const [id, l] of Object.entries(LOOKS)) {
+for (const [id, l] of Object.entries({ ...LOOKS, ...CELEB_LOOKS })) {
   for (const [mood, face] of Object.entries(MOODS)) {
     const svg = createAvatar(openPeeps, {
       seed: id,
