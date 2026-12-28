@@ -472,6 +472,16 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
           )
         })}
       </div>
+      <Link to="/openings/logic" className="mt-3 flex items-center gap-3 rounded-lg bg-panel-2 p-3" data-testid="logic-entry">
+        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-accent-lo text-white">
+          <Brain size={18} weight="fill" />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-bold">{t('openings.logic.title')}</span>
+          <span className="block text-sm text-fg-3">{t('openings.logic.openSub')}</span>
+        </span>
+        <CaretRight size={18} weight="bold" className="shrink-0 text-fg-3" />
+      </Link>
       {(() => {
         const gaps = [...coverage.values()].flatMap((cov) => cov.gaps).sort((a, b) => b.share - a.share).slice(0, 3)
         if (!gaps.length) return null

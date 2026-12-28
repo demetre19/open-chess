@@ -8,6 +8,8 @@ Instructions for coding agents working on Open Chess: what the project is, how w
 
 A free, offline chess training app: bots, game review, puzzles, openings, lessons and analysis with Stockfish on the user's own device. It is a PWA (GitHub Pages) and also an Android APK built with Capacitor from the same code. Product context is in [PRODUCT.md](PRODUCT.md), design in [DESIGN.md](DESIGN.md), and the guide for contributors in [CONTRIBUTING.md](CONTRIBUTING.md).
 
+**Learn the logic** (`/openings/logic`, see [docs/logic-learning.md](docs/logic-learning.md)): predict-the-why gates every drill move that has a nameable reason, and the screen adds the idea-annotated line walker, the branch fork (mechanical square diffs, cached evals only) and idea-level mastery with transfer cards. Idea state is the `logic-ideas:v1` kv record, graded by the repertoire SM-2 core.
+
 ## Commands
 
 ```bash

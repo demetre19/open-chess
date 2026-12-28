@@ -28,6 +28,14 @@ const phase = (page: Page) => page.evaluate(() => document.querySelector<HTMLEle
 async function myTurn(page: Page) {
   await expect.poll(() => phase(page), { timeout: 15_000 }).toBe('user')
   await page.waitForTimeout(450)
+  // pattern A gate: the board stays locked until the why is answered correctly
+  const correct = page.getByTestId('predict-why').locator('[data-why-correct="true"]')
+  if ((await correct.isVisible().catch(() => false)) && (await correct.isEnabled().catch(() => false))) {
+    await correct.click()
+    // the unlock re-renders the board movable; let chessground apply it before square clicks land
+    await expect(page.getByTestId('predict-why-unlocked')).toBeVisible({ timeout: 3000 }).catch(() => {})
+    await page.waitForTimeout(300)
+  }
 }
 
 /** piece placement read off chessground's squares (white at the bottom) */

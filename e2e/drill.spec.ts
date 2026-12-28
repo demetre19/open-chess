@@ -2,6 +2,10 @@ import { test, expect, type Page } from '@playwright/test'
 import { Chess } from 'chess.js'
 
 async function clickSquare(page: Page, sq: string, orientation: 'white' | 'black' = 'white') {
+  // on the stacked mobile layout, acting on the panel below scrolls the board up; bring it back,
+  // then let the scroll settle or the coordinates below are taken mid-flight on the wrong squares
+  await page.locator('cg-board').first().scrollIntoViewIfNeeded()
+  await page.waitForTimeout(350)
   const box = (await page.locator('cg-board').first().boundingBox())!
   const f = 'abcdefgh'.indexOf(sq[0])
   const r = Number(sq[1]) - 1
@@ -82,26 +86,36 @@ async function awaitUserTurn(page: Page) {
   // the settle wait lets chessground apply the movable config before the clicks land
   await expect(page.locator('[data-drill-phase="user"]')).toBeVisible({ timeout: 10_000 })
   await page.waitForTimeout(300)
+  // pattern A gate: answer the why first when the move has one, or the board stays locked
+  const correct = page.getByTestId('predict-why').locator('[data-why-correct="true"]')
+  if ((await correct.isVisible().catch(() => false)) && (await correct.isEnabled().catch(() => false))) {
+    await correct.click()
+    // the unlock re-renders the board movable; let chessground apply it before square clicks land
+    await expect(page.getByTestId('predict-why-unlocked')).toBeVisible({ timeout: 3000 }).catch(() => {})
+    await page.waitForTimeout(300)
+  }
 }
 
 
 test('drill @mobile @webkit: correct moves score XP, a miss replays the line, clean walks finish the session', async ({ page }) => {
   const rows = cardsFor('e4 e5 Nf3 Nc6 Bc4', 'w')
   await page.goto('/#/openings/trainer/w')
-  await expect(page.locator('cg-board')).toBeVisible()
+  await expect(page.locator('cg-board')).toBeVisible({ timeout: 15_000 })
   await seed(page, 'repertoire', rows)
   await page.reload()
-  await expect(page.locator('cg-board')).toBeVisible()
+  await expect(page.locator('cg-board')).toBeVisible({ timeout: 15_000 })
 
   // one full clean walk: every move waits for its turn; the opponent answers by itself
   await awaitUserTurn(page)
   // the hint explains the principle before the move, without naming it
   await page.getByRole('button', { name: /hint/i }).click()
-  await expect(page.getByText(/claims the center/i)).toBeVisible({ timeout: 3000 })
+  await expect(page.getByTestId('why-line').getByText(/claims the center/i)).toBeVisible({ timeout: 3000 })
+  // the hint re-render lands with the unlock; settle before square clicks, as in awaitUserTurn
+  await page.waitForTimeout(300)
   await move(page, 'e2', 'e4')
   await expect(page.getByText(/[1-9]\d* XP/).first()).toBeVisible({ timeout: 5000 })
   // the why lands with the correct move: e2e4 claims the center
-  await expect(page.getByText(/claims the center/i)).toBeVisible({ timeout: 5000 })
+  await expect(page.getByTestId('logic-train').getByText(/claims the center/i)).toBeVisible({ timeout: 5000 })
   await awaitUserTurn(page)
   await move(page, 'g1', 'f3')
   await awaitUserTurn(page)
@@ -130,10 +144,10 @@ test('drill as black: the opponent moves first, then the user recalls', async ({
   // a caro-kann line: black answers 1.e4 with c6 and recaptures on e4
   const rows = cardsFor('e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5', 'b')
   await page.goto('/#/openings/trainer/b')
-  await expect(page.locator('cg-board')).toBeVisible()
+  await expect(page.locator('cg-board')).toBeVisible({ timeout: 15_000 })
   await seed(page, 'repertoire', rows)
   await page.reload()
-  await expect(page.locator('cg-board')).toBeVisible()
+  await expect(page.locator('cg-board')).toBeVisible({ timeout: 15_000 })
 
   // white opens e4 by itself, then black is asked: c6
   await awaitUserTurn(page)

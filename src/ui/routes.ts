@@ -37,6 +37,7 @@ const AchievementsPage = timedLazy(() => import('../features/achievements/Achiev
 const Journey = timedLazy(() => import('../features/journey/Journey'))
 const Openings = timedLazy(() => import('../features/openings/Openings'))
 const DrillTrainer = timedLazy(() => import('../features/openings/DrillTrainer'))
+const LogicLearn = timedLazy(() => import('../features/openings/LogicLearn'))
 const Endgames = timedLazy(() => import('../features/endgames/Endgames'))
 const EndgameTrainer = timedLazy(() => import('../features/endgames/EndgameTrainer'))
 const Lessons = timedLazy(() => import('../features/lessons/Lessons'))
@@ -139,6 +140,7 @@ export const APP_ROUTES: AppRoute[] = [
   { path: 'puzzles/vision', element: page(VisionTrainer), title: 'puzzles.visionTrainer', section: '/puzzles', skeleton: 'board' },
   { path: 'puzzles/brilliancy', element: page(BrilliancyTrainer), title: 'brilliancy.title', section: '/puzzles', skeleton: 'board' },
   { path: 'openings/trainer/:color', element: page(DrillTrainer), title: 'openings.trainer', section: '/openings', skeleton: 'board' },
+  { path: 'openings/logic', element: page(LogicLearn), title: 'openings.logic.title', section: '/openings', skeleton: 'board' },
   { path: 'endgames/train/:patternId', element: page(EndgameTrainer), title: (p) => `endgames.patterns.${p.patternId}.name`, section: '/endgames', skeleton: 'board' },
   // the lesson's name is in lessonData, which stays in the lesson chunk: the shell reads it from the h1
   { path: 'lessons/notation', element: page(NotationGym), title: 'notation.title', section: '/lessons', skeleton: 'hub' },

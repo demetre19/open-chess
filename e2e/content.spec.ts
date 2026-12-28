@@ -17,6 +17,14 @@ async function move(page: Page, from: string, to: string) {
 async function awaitUserTurn(page: Page) {
   await expect(page.locator('[data-drill-phase="user"]')).toBeVisible({ timeout: 10_000 })
   await page.waitForTimeout(300)
+  // pattern A gate: answer the why first when the move has one, or the board stays locked
+  const correct = page.getByTestId('predict-why').locator('[data-why-correct="true"]')
+  if ((await correct.isVisible().catch(() => false)) && (await correct.isEnabled().catch(() => false))) {
+    await correct.click()
+    // the unlock re-renders the board movable; let chessground apply it before square clicks land
+    await expect(page.getByTestId('predict-why-unlocked')).toBeVisible({ timeout: 3000 }).catch(() => {})
+    await page.waitForTimeout(300)
+  }
 }
 
 test('starter pack installs in one tap and the drill uses it', async ({ page }) => {

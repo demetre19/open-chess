@@ -7,6 +7,9 @@ import { BoardLayout } from '../../board/BoardLayout'
 import { CoinDrop, Panel } from '../../ui/kit'
 import { useDrill } from './useDrill'
 import { whyMove, whyText } from './whyMove'
+import { PredictWhy } from './PredictWhy'
+import { gradeIdea, predictQuestion, type IdeaStates, type WhyKey } from './logic'
+import { loadIdeaStates, saveIdeaStates } from './ideaStore'
 import { levelProgress } from '../xp'
 import { LevelChip } from '../LevelChip'
 import { packTheory } from './theory'
@@ -326,7 +329,28 @@ export default function DrillTrainer() {
   }
   useEffect(() => addToTrain(drill.lastCorrect, 'mine'), [drill.lastCorrect]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => addToTrain(drill.lastOpponent, 'theirs'), [drill.lastOpponent]) // eslint-disable-line react-hooks/exhaustive-deps
-  const canMove = drill.phase === 'user'
+  // pattern A gate: while the why is unanswered the board stays locked; a correct pick unlocks it
+  const [, setIdeaStates] = useState<IdeaStates>({})
+  const [whyUnlocked, setWhyUnlocked] = useState(true)
+  useEffect(() => {
+    void loadIdeaStates().then(setIdeaStates)
+  }, [])
+  const armedKey = drill.armed ? `${drill.armed.fen}|${drill.armed.uci}` : null
+  // a why answered once stays answered for the session: undoing a miss returns to the same
+  // position, and re-asking the identical question there teaches nothing
+  const unlockedKeys = useRef<Set<string>>(new Set())
+  useEffect(() => {
+    if (!drill.armed || !armedKey) return
+    setWhyUnlocked(unlockedKeys.current.has(armedKey) || !predictQuestion(drill.armed.fen, drill.armed.uci))
+  }, [armedKey]) // eslint-disable-line react-hooks/exhaustive-deps
+  const recordWhyAttempt = (idea: WhyKey, correct: boolean) => {
+    setIdeaStates((prev) => {
+      const next: IdeaStates = { ...prev, [idea]: gradeIdea(prev[idea], correct) }
+      void saveIdeaStates(next)
+      return next
+    })
+  }
+  const canMove = drill.phase === 'user' && whyUnlocked
   const { score } = drill
   const accuracy = score.corrects + score.misses ? Math.round((score.corrects / (score.corrects + score.misses)) * 100) : 100
 
@@ -397,7 +421,7 @@ export default function DrillTrainer() {
               <div className="pop">
                 <div className="flex flex-wrap items-center gap-2">
                   <p className="text-lg font-bold">{t('openings.yourMove')}</p>
-                  {drill.armed && (
+                  {whyUnlocked && drill.armed && (
                     <button className="btn btn-ghost flex items-center gap-1 text-sm text-accent" onClick={() => (hintFor === drill.armed!.uci ? setHintArrowFor(drill.armed!.uci) : setHintFor(drill.armed!.uci))}>
                       <Lightbulb size={16} weight="bold" /> {t('openings.drill.hint')}
                     </button>
@@ -406,8 +430,21 @@ export default function DrillTrainer() {
                 <div className="mt-1.5">
                   <BoardNotesSwitch />
                 </div>
-                {drill.armed && hintFor === drill.armed.uci && <WhyLine fenBefore={drill.armed.fen} uci={drill.armed.uci} system={system} />}
-                {drill.armed && drill.armed.reps < 2 && hintFor !== drill.armed.uci && !vc?.open && (
+                {drill.armed && (
+                  <PredictWhy
+                    key={`${drill.armed.fen}|${drill.armed.uci}`}
+                    fenBefore={drill.armed.fen}
+                    uci={drill.armed.uci}
+                    unlocked={armedKey ? unlockedKeys.current.has(armedKey) : false}
+                    onCorrect={() => {
+                      if (armedKey) unlockedKeys.current.add(armedKey)
+                      setWhyUnlocked(true)
+                    }}
+                    onAttempt={recordWhyAttempt}
+                  />
+                )}
+                {whyUnlocked && drill.armed && hintFor === drill.armed.uci && <WhyLine fenBefore={drill.armed.fen} uci={drill.armed.uci} system={system} />}
+                {whyUnlocked && drill.armed && drill.armed.reps < 2 && hintFor !== drill.armed.uci && !vc?.open && (
                   <PreMoveTeaching fen={drill.armed.fen} uci={drill.armed.uci} system={system} />
                 )}
               </div>
